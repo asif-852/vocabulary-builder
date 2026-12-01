@@ -3,30 +3,43 @@ import { VocabSourceId } from '../data/vocabSchema';
 import { SOURCES_INFO, getSetWordRange } from '../data/catalog';
 import { useSetWords } from '../hooks/useSetWords';
 import { useStudyProgress } from '../hooks/useStudyProgress';
+import type { FavouritesApi } from '../hooks/useFavourites';
 import { DataLoadState } from './DataLoadState';
-import { ArrowLeft, BookOpen, CheckCircle, GraduationCap } from 'lucide-react';
+import { ArrowLeft, BookOpen, CheckCircle, GraduationCap, Star } from 'lucide-react';
 
 interface SetHubViewProps {
   sourceId: VocabSourceId;
   setNumber: number;
+  isFavouritesSet?: boolean;
+  setLabel: string;
   onBackToHome: () => void;
   onStartStudy: () => void;
   onStartPractice: () => void;
   progress: ReturnType<typeof useStudyProgress>;
+  favourites: FavouritesApi;
 }
 
 export const SetHubView: React.FC<SetHubViewProps> = ({
   sourceId,
   setNumber,
+  isFavouritesSet = false,
+  setLabel,
   onBackToHome,
   onStartStudy,
   onStartPractice,
-  progress
+  progress,
+  favourites
 }) => {
   const sourceInfo = SOURCES_INFO[sourceId];
-  const { words: setWords, loading, error, retry } = useSetWords(sourceId, setNumber);
+  const favIds = isFavouritesSet ? favourites.getSourceFavouriteIds(sourceId) : undefined;
+  const { words: setWords, loading, error, retry } = useSetWords(
+    sourceId,
+    setNumber,
+    favIds ? { favouriteIds: favIds } : undefined
+  );
   const { startWordIndex, endWordIndex } = getSetWordRange(sourceId, setNumber);
   const setProgress = progress.getSetProgress(sourceId, setNumber);
+  const backLabel = isFavouritesSet ? 'Back to Favourites' : 'Back to Set List';
 
   if (loading || error) {
     return (
@@ -35,8 +48,36 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
         error={error}
         onRetry={retry}
         onBack={onBackToHome}
-        backLabel="Back to Set List"
+        backLabel={backLabel}
       />
+    );
+  }
+
+  if (isFavouritesSet && setWords.length === 0) {
+    return (
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
+        <div>
+          <button
+            onClick={onBackToHome}
+            className="pill-button"
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+          >
+            <ArrowLeft size={16} />
+            <span>{backLabel}</span>
+          </button>
+        </div>
+        <div style={{
+          backgroundColor: '#ffffff',
+          border: '1px solid var(--border-color)',
+          borderRadius: 'var(--radius-lg)',
+          padding: '28px 24px',
+          textAlign: 'center',
+          color: 'var(--text-secondary)',
+          boxShadow: 'var(--shadow-sm)'
+        }}>
+          This favourites set is empty now.
+        </div>
+      </div>
     );
   }
 
@@ -50,7 +91,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
         >
           <ArrowLeft size={16} />
-          <span>Back to Set List</span>
+          <span>{backLabel}</span>
         </button>
       </div>
 
@@ -66,49 +107,59 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
         gap: '16px'
       }}>
         <div>
-          <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.05em' }}>
-            {sourceInfo.title}
+          <div style={{
+            fontSize: '0.85rem',
+            color: isFavouritesSet ? '#92400e' : 'var(--text-muted)',
+            fontWeight: 600,
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em'
+          }}>
+            {isFavouritesSet ? `${sourceInfo.title} · Favourites` : sourceInfo.title}
           </div>
           <h2 style={{ fontSize: '1.75rem', fontWeight: 700, color: 'var(--text-primary)', marginTop: '4px' }}>
-            Set {setNumber}
+            {setLabel}
           </h2>
           <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
-            Words {startWordIndex}–{endWordIndex} · {setWords.length} Words in this set
+            {isFavouritesSet
+              ? `${setWords.length} word${setWords.length === 1 ? '' : 's'} · sorted A–Z`
+              : `Words ${startWordIndex}–${endWordIndex} · ${setWords.length} Words in this set`}
           </p>
         </div>
 
         {/* Study Progress Indicator */}
-        <div style={{
-          backgroundColor: '#f8fafc',
-          border: '1px solid #e2e8f0',
-          borderRadius: 'var(--radius-md)',
-          padding: '12px 16px',
-          display: 'flex',
-          flexDirection: 'column',
-          gap: '8px'
-        }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-            <span style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', fontWeight: 500 }}>
-              Set Study Status
-            </span>
-            <span style={{
-              fontSize: '0.8rem',
-              fontWeight: 600,
-              color: setProgress.status === 'completed' ? 'var(--success)' : 'var(--accent-primary)'
-            }}>
-              {setProgress.studiedCount} / {setProgress.totalCount} words studied ({setProgress.percentage}%)
-            </span>
+        {!isFavouritesSet && (
+          <div style={{
+            backgroundColor: '#f8fafc',
+            border: '1px solid #e2e8f0',
+            borderRadius: 'var(--radius-md)',
+            padding: '12px 16px',
+            display: 'flex',
+            flexDirection: 'column',
+            gap: '8px'
+          }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+              <span style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', fontWeight: 500 }}>
+                Set Study Status
+              </span>
+              <span style={{
+                fontSize: '0.8rem',
+                fontWeight: 600,
+                color: setProgress.status === 'completed' ? 'var(--success)' : 'var(--accent-primary)'
+              }}>
+                {setProgress.studiedCount} / {setProgress.totalCount} ({setProgress.percentage}%)
+              </span>
+            </div>
+            <div className="progress-bar-track">
+              <div
+                className="progress-bar-fill"
+                style={{
+                  width: `${setProgress.percentage}%`,
+                  backgroundColor: setProgress.status === 'completed' ? 'var(--success)' : 'var(--accent-primary)'
+                }}
+              />
+            </div>
           </div>
-          <div className="progress-bar-track">
-            <div
-              className="progress-bar-fill"
-              style={{
-                width: `${setProgress.percentage}%`,
-                backgroundColor: setProgress.status === 'completed' ? 'var(--success)' : 'var(--accent-primary)'
-              }}
-            />
-          </div>
-        </div>
+        )}
 
         {/* Two Primary Action Cards */}
         <div style={{
@@ -227,7 +278,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
         {/* Word preview list within set */}
         <div style={{ marginTop: '16px', borderTop: '1px solid #e2e8f0', paddingTop: '16px' }}>
           <div style={{ fontSize: '0.85rem', fontWeight: 600, color: 'var(--text-muted)', marginBottom: '8px' }}>
-            Words in Set {setNumber} ({setWords.length}):
+            Words in {setLabel} ({setWords.length}){isFavouritesSet ? ' · tap ★ to remove' : ''}:
           </div>
           <div style={{
             display: 'flex',
@@ -235,6 +286,36 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
             gap: '6px'
           }}>
             {setWords.map(w => {
+              if (isFavouritesSet) {
+                return (
+                  <span
+                    key={w.id}
+                    style={{
+                      fontSize: '0.8rem',
+                      padding: '3px 6px 3px 8px',
+                      borderRadius: '4px',
+                      backgroundColor: '#f1f5f9',
+                      color: 'var(--text-secondary)',
+                      border: '1px solid #e2e8f0',
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '4px'
+                    }}
+                  >
+                    <span>{w.word}</span>
+                    <button
+                      type="button"
+                      aria-label={`Remove ${w.word} from favourites`}
+                      title="Remove from favourites"
+                      onClick={() => favourites.removeFavourite(w.id)}
+                      style={{ display: 'inline-flex', padding: '1px' }}
+                    >
+                      <Star size={12} fill="#f59e0b" color="#f59e0b" />
+                    </button>
+                  </span>
+                );
+              }
+
               const studied = progress.isWordStudied(w.id);
               return (
                 <span

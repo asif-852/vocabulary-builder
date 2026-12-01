@@ -1,14 +1,19 @@
 import React, { useEffect, useRef } from 'react';
 import { VocabSourceId } from '../data/vocabSchema';
 import { SOURCES_INFO, getSourceSetsMeta } from '../data/catalog';
+import { getFavouriteSetCount } from '../data/favourites';
 import { useStudyProgress } from '../hooks/useStudyProgress';
-import { RotateCcw, CheckCircle2, Lock, X, BookOpen } from 'lucide-react';
+import type { FavouritesApi } from '../hooks/useFavourites';
+import { BackupControls } from './BackupControls';
+import { RotateCcw, CheckCircle2, Lock, X, BookOpen, Star } from 'lucide-react';
 
 interface HomeViewProps {
   activeSource: VocabSourceId;
   onSelectSource: (sourceId: VocabSourceId) => void;
   onSelectSet: (sourceId: VocabSourceId, setNumber: number) => void;
+  onOpenFavourites: (sourceId: VocabSourceId) => void;
   progress: ReturnType<typeof useStudyProgress>;
+  favourites: FavouritesApi;
   isDrawerOpen: boolean;
   onCloseDrawer: () => void;
 }
@@ -17,7 +22,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
   activeSource,
   onSelectSource,
   onSelectSet,
+  onOpenFavourites,
   progress,
+  favourites,
   isDrawerOpen,
   onCloseDrawer
 }) => {
@@ -171,8 +178,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
             Your progress is stored privately in this browser. No account or sign-in needed.
           </p>
           <p className="storage-info-text">
-            It won&apos;t sync to your other devices, and clearing your browser data will reset it.
+            It won&apos;t sync to your other devices, and clearing your browser data will reset it. Export a backup file to keep it safe.
           </p>
+          <div style={{ marginTop: '4px' }}>
+            <BackupControls progress={progress} favourites={favourites} />
+          </div>
         </div>
         </aside>
       </div>
@@ -325,6 +335,50 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </div>
             );
           })}
+
+          {(() => {
+            const favCount = favourites.getFavouriteCount(activeSource);
+            const favSets = getFavouriteSetCount(favCount);
+            return (
+              <div
+                onClick={() => onOpenFavourites(activeSource)}
+                style={{
+                  backgroundColor: '#fffbeb',
+                  border: '1px solid #fcd34d',
+                  borderRadius: 'var(--radius-md)',
+                  padding: '14px 12px',
+                  cursor: 'pointer',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '8px',
+                  transition: 'all 0.15s ease',
+                  boxShadow: 'var(--shadow-sm)'
+                }}
+                onMouseEnter={(e) => {
+                  warmSource();
+                  e.currentTarget.style.borderColor = '#f59e0b';
+                  e.currentTarget.style.transform = 'translateY(-1px)';
+                }}
+                onTouchStart={warmSource}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.borderColor = '#fcd34d';
+                  e.currentTarget.style.transform = 'none';
+                }}
+              >
+                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                  <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                  <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
+                    Favourite Words
+                  </span>
+                </div>
+                <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
+                  {favCount > 0
+                    ? `${favCount} word${favCount === 1 ? '' : 's'} · ${favSets} set${favSets === 1 ? '' : 's'}`
+                    : 'No words yet · Tap ☆ on a card'}
+                </div>
+              </div>
+            );
+          })()}
         </div>
       </section>
     </div>

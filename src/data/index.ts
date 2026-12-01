@@ -1,5 +1,6 @@
 import { VocabWord, VocabSet, VocabSourceId } from './vocabSchema';
 import { SOURCES_INFO } from './catalog';
+import { FAV_SET_SIZE, sortFavouriteWords } from './favourites';
 import gre333Url from './gre333.json?url';
 import wordsmart1Url from './wordsmart1.json?url';
 import wordsmart2Url from './wordsmart2.json?url';
@@ -100,13 +101,27 @@ export function getSetWords(sourceId: VocabSourceId, setNumber: number): VocabWo
   return words.filter(w => w.setNumber === setNumber);
 }
 
+export function getFavouriteSetWords(
+  sourceId: VocabSourceId,
+  favouriteIds: string[],
+  setNumber: number
+): VocabWord[] {
+  const idSet = new Set(favouriteIds);
+  const favWords = getSourceWords(sourceId).filter(w => idSet.has(w.id));
+  const sorted = sortFavouriteWords(favWords);
+  return sorted.slice((setNumber - 1) * FAV_SET_SIZE, setNumber * FAV_SET_SIZE);
+}
+
 /**
- * Checks whether any word in a set needs cross-corpus fallback for FindMeaningMode distractors.
+ * Checks whether any word in the given list needs cross-corpus fallback for FindMeaningMode distractors.
  */
-export function setNeedsAllCorporaForMeaning(sourceId: VocabSourceId, setNumber: number, count = 3): boolean {
+export function wordsNeedAllCorporaForMeaning(
+  sourceId: VocabSourceId,
+  setWords: VocabWord[],
+  count = 3
+): boolean {
   const corpus = getSourceWords(sourceId);
-  if (corpus.length === 0) return false;
-  const setWords = corpus.filter(w => w.setNumber === setNumber);
+  if (corpus.length === 0 || setWords.length === 0) return false;
   return setWords.some(targetWord => {
     const targetLower = targetWord.word.toLowerCase();
     const lowerSyns = new Set([
@@ -124,6 +139,13 @@ export function setNeedsAllCorporaForMeaning(sourceId: VocabSourceId, setNumber:
     });
     return samePos.length < count;
   });
+}
+
+/**
+ * Checks whether any word in a set needs cross-corpus fallback for FindMeaningMode distractors.
+ */
+export function setNeedsAllCorporaForMeaning(sourceId: VocabSourceId, setNumber: number, count = 3): boolean {
+  return wordsNeedAllCorporaForMeaning(sourceId, getSetWords(sourceId, setNumber), count);
 }
 
 export function getSourceSets(sourceId: VocabSourceId): VocabSet[] {

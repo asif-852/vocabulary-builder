@@ -1,12 +1,17 @@
 import React, { useState } from 'react';
 import { VocabWord, VocabSourceId } from '../../data/vocabSchema';
 import { useSetWords } from '../../hooks/useSetWords';
+import type { FavouritesApi } from '../../hooks/useFavourites';
 import { DataLoadState } from '../DataLoadState';
+import { MissedWordsPanel } from './MissedWordsPanel';
 import { ArrowLeft, ArrowRight, RotateCcw, Check, X } from 'lucide-react';
 
 interface SentenceCompletionModeProps {
   sourceId: VocabSourceId;
   setNumber: number;
+  setLabel: string;
+  favourites: FavouritesApi;
+  isFavouritesSet?: boolean;
   onBackToHub: () => void;
 }
 
@@ -19,9 +24,18 @@ interface QuestionState {
 export const SentenceCompletionMode: React.FC<SentenceCompletionModeProps> = ({
   sourceId,
   setNumber,
+  setLabel,
+  favourites,
+  isFavouritesSet = false,
   onBackToHub
 }) => {
-  const { words, loading, error, retry } = useSetWords(sourceId, setNumber);
+  const { words, loading, error, retry } = useSetWords(
+    sourceId,
+    setNumber,
+    isFavouritesSet
+      ? { favouriteIds: favourites.getSourceFavouriteIds(sourceId), freezeFavourites: true }
+      : undefined
+  );
 
   if (loading || error) {
     return (
@@ -35,14 +49,33 @@ export const SentenceCompletionMode: React.FC<SentenceCompletionModeProps> = ({
     );
   }
 
-  return <SentenceCompletionContent setNumber={setNumber} onBackToHub={onBackToHub} words={words} />;
+  if (words.length === 0) {
+    return (
+      <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
+        <p style={{ color: 'var(--text-secondary)', marginBottom: '12px' }}>No words in this set.</p>
+        <button onClick={onBackToHub} className="pill-button">Back to Practice Modes</button>
+      </div>
+    );
+  }
+
+  return (
+    <SentenceCompletionContent
+      setLabel={setLabel}
+      favourites={favourites}
+      isFavouritesSet={isFavouritesSet}
+      onBackToHub={onBackToHub}
+      words={words}
+    />
+  );
 };
 
 const SentenceCompletionContent: React.FC<{
-  setNumber: number;
+  setLabel: string;
+  favourites: FavouritesApi;
+  isFavouritesSet: boolean;
   onBackToHub: () => void;
   words: VocabWord[];
-}> = ({ setNumber, onBackToHub, words }) => {
+}> = ({ setLabel, favourites, isFavouritesSet, onBackToHub, words }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, QuestionState>>({});
 
@@ -89,6 +122,7 @@ const SentenceCompletionContent: React.FC<{
 
   if (isComplete) {
     const scorePct = Math.round((totalCorrect / words.length) * 100);
+    const missedWords = words.filter((_, i) => answers[i]?.isAnswered && !answers[i].isCorrect);
     return (
       <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
         <div style={{
@@ -118,7 +152,7 @@ const SentenceCompletionContent: React.FC<{
           </div>
 
           <h2 style={{ fontSize: '1.5rem', fontWeight: 700, color: 'var(--text-primary)' }}>
-            Set {setNumber}: Sentence Completion Complete!
+            {setLabel}: Sentence Completion Complete!
           </h2>
 
           <p style={{ fontSize: '1rem', color: 'var(--text-secondary)' }}>
@@ -142,6 +176,8 @@ const SentenceCompletionContent: React.FC<{
               Back to Practice Modes
             </button>
           </div>
+
+          {!isFavouritesSet && <MissedWordsPanel missedWords={missedWords} favourites={favourites} />}
         </div>
       </div>
     );
@@ -168,7 +204,7 @@ const SentenceCompletionContent: React.FC<{
         </button>
 
         <div className="practice-top-title">
-          Set {setNumber}: Sentence Completion
+          {setLabel}: Sentence Completion
         </div>
 
         <div className="practice-top-score">

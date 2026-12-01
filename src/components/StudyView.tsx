@@ -1,19 +1,30 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { VocabWord, VocabSourceId } from '../data/vocabSchema';
 import { useSetWords } from '../hooks/useSetWords';
 import { useStudyProgress } from '../hooks/useStudyProgress';
+import type { FavouritesApi } from '../hooks/useFavourites';
 import { DataLoadState } from './DataLoadState';
-import { ArrowLeft, ArrowRight, Check, Eye, EyeOff, Volume2 } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check, Eye, EyeOff, Star, Volume2 } from 'lucide-react';
 
 interface StudyViewProps {
   sourceId: VocabSourceId;
   setNumber: number;
+  isFavouritesSet?: boolean;
+  setLabel: string;
   onBackToSet: () => void;
   progress: ReturnType<typeof useStudyProgress>;
+  favourites: FavouritesApi;
 }
 
 export const StudyView: React.FC<StudyViewProps> = (props) => {
-  const { words, loading, error, retry } = useSetWords(props.sourceId, props.setNumber);
+  const favIds = props.isFavouritesSet
+    ? props.favourites.getSourceFavouriteIds(props.sourceId)
+    : undefined;
+  const { words, loading, error, retry } = useSetWords(
+    props.sourceId,
+    props.setNumber,
+    favIds ? { favouriteIds: favIds, freezeFavourites: true } : undefined
+  );
 
   if (loading || error) {
     return (
@@ -33,12 +44,16 @@ export const StudyView: React.FC<StudyViewProps> = (props) => {
 const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
   sourceId,
   setNumber,
+  isFavouritesSet = false,
+  setLabel,
   onBackToSet,
   progress,
+  favourites,
   words
 }) => {
 
   const getInitialIndex = (): number => {
+    if (isFavouritesSet) return 0;
     try {
       const saved = localStorage.getItem(`vocab_builder_study_idx_${sourceId}_${setNumber}`);
       if (saved !== null) {
@@ -66,15 +81,26 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
   });
 
   const [activeAudioId, setActiveAudioId] = useState<'word' | number | null>(null);
+  const [toast, setToast] = useState<string | null>(null);
+  const toastTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (toastTimerRef.current !== null) {
+        window.clearTimeout(toastTimerRef.current);
+      }
+    };
+  }, []);
 
   // Save current word index so navigating away and returning preserves the visited word
   useEffect(() => {
+    if (isFavouritesSet) return;
     try {
       localStorage.setItem(`vocab_builder_study_idx_${sourceId}_${setNumber}`, currentIndex.toString());
     } catch {
       // ignore
     }
-  }, [sourceId, setNumber, currentIndex]);
+  }, [sourceId, setNumber, currentIndex, isFavouritesSet]);
 
   // Stop any ongoing speech when navigating between words or when unmounting
   useEffect(() => {
@@ -126,22 +152,35 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
     });
   }, []);
 
+  const handleToggleFavourite = useCallback(() => {
+    if (!currentWord) return;
+    const wasFav = favourites.isFavourite(currentWord.id);
+    favourites.toggleFavourite(currentWord.id);
+    setToast(wasFav ? 'Removed from Favourites' : 'Added to Favourites');
+    if (toastTimerRef.current !== null) {
+      window.clearTimeout(toastTimerRef.current);
+    }
+    toastTimerRef.current = window.setTimeout(() => setToast(null), 1500);
+  }, [currentWord, favourites]);
+
   const handleNext = useCallback(() => {
-    if (currentWord) {
+    if (currentWord && !isFavouritesSet) {
       progress.markWordStudied(currentWord.id, true);
     }
     if (currentIndex < words.length - 1) {
       setCurrentIndex(prev => prev + 1);
     } else {
       // Finished set - reset saved index back to 0 so next study begins fresh
-      try {
-        localStorage.setItem(`vocab_builder_study_idx_${sourceId}_${setNumber}`, '0');
-      } catch {
-        // ignore
+      if (!isFavouritesSet) {
+        try {
+          localStorage.setItem(`vocab_builder_study_idx_${sourceId}_${setNumber}`, '0');
+        } catch {
+          // ignore
+        }
       }
       onBackToSet();
     }
-  }, [currentIndex, words.length, currentWord, progress, onBackToSet, sourceId, setNumber]);
+  }, [currentIndex, words.length, currentWord, progress, onBackToSet, sourceId, setNumber, isFavouritesSet]);
 
   const handlePrev = useCallback(() => {
     if (currentIndex > 0) {
@@ -158,6 +197,9 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
       if (e.key === ' ' || e.key === 'e' || e.key === 'E') {
         e.preventDefault();
         toggleExplanation();
+      } else if ((e.key === 'f' || e.key === 'F') && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        e.preventDefault();
+        handleToggleFavourite();
       } else if (e.key === 'ArrowRight') {
         e.preventDefault();
         handleNext();
@@ -169,7 +211,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [toggleExplanation, handleNext, handlePrev]);
+  }, [toggleExplanation, handleToggleFavourite, handleNext, handlePrev]);
 
   if (!currentWord) {
     return (
@@ -183,6 +225,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
   }
 
   const isStudied = progress.isWordStudied(currentWord.id);
+  const isFav = favourites.isFavourite(currentWord.id);
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '760px', margin: '0 auto', width: '100%' }}>
@@ -200,7 +243,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
 
         {/* Center: Set X · Word Y of Z */}
         <div className="study-top-info">
-          Set {setNumber} · Word {currentIndex + 1} of {words.length}
+          {setLabel} · Word {currentIndex + 1} of {words.length}
         </div>
 
         {/* Right: Explanation Toggle Switch */}
@@ -225,6 +268,30 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
       {/* 5.2 The Study Word Card */}
       {/* ZERO-JUMP LAYOUT STABILITY CONTAINER */}
       <div className="study-card">
+        <button
+          type="button"
+          onClick={handleToggleFavourite}
+          aria-pressed={isFav}
+          aria-label={isFav ? 'Remove from favourites' : 'Add to favourites'}
+          title={isFav ? 'Remove from favourites (F)' : 'Add to favourites (F)'}
+          style={{
+            position: 'absolute',
+            top: '12px',
+            right: '12px',
+            width: '36px',
+            height: '36px',
+            borderRadius: '50%',
+            display: 'inline-flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            backgroundColor: isFav ? '#fffbeb' : '#ffffff',
+            border: `1px solid ${isFav ? '#fcd34d' : 'var(--border-color)'}`,
+            transition: 'background-color 0.15s, border-color 0.15s'
+          }}
+        >
+          <Star size={18} color={isFav ? '#f59e0b' : '#94a3b8'} fill={isFav ? '#f59e0b' : 'none'} />
+        </button>
+
         {/* WORD HEADER ROW: English word is anchored at top-left.
             Bangla meaning appears inline beside it when explanation is on.
             Word never jumps! */}
@@ -234,7 +301,8 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             flexWrap: 'wrap',
             alignItems: 'baseline',
             gap: '8px',
-            lineHeight: 1.2
+            lineHeight: 1.2,
+            paddingRight: '48px'
           }}
         >
           <h2
@@ -408,36 +476,40 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
         </button>
 
         {/* Studied Toggle Pill */}
-        <button
-          onClick={() => progress.markWordStudied(currentWord.id, !isStudied)}
-          className="pill-button study-nav-studied"
-          style={{
-            display: 'inline-flex',
-            alignItems: 'center',
-            gap: '6px',
-            borderRadius: 'var(--radius-full)',
-            fontWeight: 500,
-            border: isStudied ? '1px solid #86efac' : '1px solid var(--border-color)',
-            backgroundColor: isStudied ? '#f0fdf4' : '#ffffff',
-            color: isStudied ? '#15803d' : 'var(--text-secondary)',
-            cursor: 'pointer'
-          }}
-        >
-          <div style={{
-            width: '14px',
-            height: '14px',
-            borderRadius: '3px',
-            border: isStudied ? '1px solid #16a34a' : '1px solid #94a3b8',
-            backgroundColor: isStudied ? '#16a34a' : '#ffffff',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            color: '#ffffff'
-          }}>
-            {isStudied && <Check size={10} strokeWidth={3} />}
-          </div>
-          <span>{isStudied ? 'Marked as studied' : 'Mark as studied'}</span>
-        </button>
+        {isFavouritesSet ? (
+          <div aria-hidden="true" />
+        ) : (
+          <button
+            onClick={() => progress.markWordStudied(currentWord.id, !isStudied)}
+            className="pill-button study-nav-studied"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              borderRadius: 'var(--radius-full)',
+              fontWeight: 500,
+              border: isStudied ? '1px solid #86efac' : '1px solid var(--border-color)',
+              backgroundColor: isStudied ? '#f0fdf4' : '#ffffff',
+              color: isStudied ? '#15803d' : 'var(--text-secondary)',
+              cursor: 'pointer'
+            }}
+          >
+            <div style={{
+              width: '14px',
+              height: '14px',
+              borderRadius: '3px',
+              border: isStudied ? '1px solid #16a34a' : '1px solid #94a3b8',
+              backgroundColor: isStudied ? '#16a34a' : '#ffffff',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              color: '#ffffff'
+            }}>
+              {isStudied && <Check size={10} strokeWidth={3} />}
+            </div>
+            <span>{isStudied ? 'Marked as studied' : 'Mark as studied'}</span>
+          </button>
+        )}
 
         {/* Next / Finish Button */}
         <button
@@ -457,6 +529,27 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
           {currentIndex === words.length - 1 ? <Check size={16} /> : <ArrowRight size={16} />}
         </button>
       </div>
+
+      {toast && (
+        <div
+          role="status"
+          style={{
+            position: 'fixed',
+            bottom: '24px',
+            left: '50%',
+            transform: 'translateX(-50%)',
+            backgroundColor: '#0f172a',
+            color: '#ffffff',
+            padding: '8px 16px',
+            borderRadius: 'var(--radius-full)',
+            fontSize: '0.85rem',
+            boxShadow: 'var(--shadow-md)',
+            zIndex: 50
+          }}
+        >
+          {toast}
+        </div>
+      )}
     </div>
   );
 };

@@ -4,15 +4,18 @@ import {
   isSourceLoaded,
   areAllSourcesLoaded,
   getSetWords,
+  getFavouriteSetWords,
   loadSourceWords,
   loadAllCorpusWords,
-  setNeedsAllCorporaForMeaning,
+  wordsNeedAllCorporaForMeaning,
   prefetchBanglaFont
 } from '../data/index';
 
 interface UseSetWordsOptions {
   /** Set true in FindMeaningMode so rare POS cross-corpus distractor fallbacks are loaded if needed. */
   ensureMeaningCrossCorpus?: boolean;
+  favouriteIds?: string[];
+  freezeFavourites?: boolean;
 }
 
 interface UseSetWordsResult {
@@ -25,17 +28,21 @@ interface UseSetWordsResult {
 function getReadyWords(
   sourceId: VocabSourceId,
   setNumber: number,
-  ensureMeaningCrossCorpus: boolean
+  ensureMeaningCrossCorpus: boolean,
+  favIds?: string[]
 ): VocabWord[] | null {
   if (!isSourceLoaded(sourceId)) return null;
+  const words = favIds
+    ? getFavouriteSetWords(sourceId, favIds, setNumber)
+    : getSetWords(sourceId, setNumber);
   if (
     ensureMeaningCrossCorpus &&
-    setNeedsAllCorporaForMeaning(sourceId, setNumber) &&
+    wordsNeedAllCorporaForMeaning(sourceId, words) &&
     !areAllSourcesLoaded()
   ) {
     return null;
   }
-  return getSetWords(sourceId, setNumber);
+  return words;
 }
 
 export function useSetWords(
@@ -44,6 +51,11 @@ export function useSetWords(
   options: UseSetWordsOptions = {}
 ): UseSetWordsResult {
   const ensureMeaningCrossCorpus = Boolean(options.ensureMeaningCrossCorpus);
+  const [frozenIds] = useState<string[] | undefined>(() => options.favouriteIds);
+  const effectiveFavIds = options.favouriteIds
+    ? (options.freezeFavourites ? (frozenIds ?? options.favouriteIds) : options.favouriteIds)
+    : undefined;
+  const favKey = effectiveFavIds ? effectiveFavIds.join('|') : '';
   const [attempt, setAttempt] = useState(0);
 
   const [state, setState] = useState<{
@@ -52,9 +64,9 @@ export function useSetWords(
     loading: boolean;
     error: string | null;
   }>(() => {
-    const ready = getReadyWords(sourceId, setNumber, ensureMeaningCrossCorpus);
+    const ready = getReadyWords(sourceId, setNumber, ensureMeaningCrossCorpus, effectiveFavIds);
     return {
-      key: `${sourceId}:${setNumber}:${ensureMeaningCrossCorpus}`,
+      key: `${sourceId}:${setNumber}:${ensureMeaningCrossCorpus}:${favKey}`,
       words: ready ?? [],
       loading: ready === null,
       error: null
@@ -66,8 +78,8 @@ export function useSetWords(
   }, []);
 
   useEffect(() => {
-    const currentKey = `${sourceId}:${setNumber}:${ensureMeaningCrossCorpus}`;
-    const ready = getReadyWords(sourceId, setNumber, ensureMeaningCrossCorpus);
+    const currentKey = `${sourceId}:${setNumber}:${ensureMeaningCrossCorpus}:${favKey}`;
+    const ready = getReadyWords(sourceId, setNumber, ensureMeaningCrossCorpus, effectiveFavIds);
     if (ready !== null) {
       setState({ key: currentKey, words: ready, loading: false, error: null });
       return;
@@ -78,13 +90,16 @@ export function useSetWords(
 
     (async () => {
       await loadSourceWords(sourceId);
-      if (ensureMeaningCrossCorpus && setNeedsAllCorporaForMeaning(sourceId, setNumber)) {
+      const loadedWords = effectiveFavIds
+        ? getFavouriteSetWords(sourceId, effectiveFavIds, setNumber)
+        : getSetWords(sourceId, setNumber);
+      if (ensureMeaningCrossCorpus && wordsNeedAllCorporaForMeaning(sourceId, loadedWords)) {
         await loadAllCorpusWords();
       }
       if (!cancelled) {
         setState({
           key: currentKey,
-          words: getSetWords(sourceId, setNumber),
+          words: loadedWords,
           loading: false,
           error: null
         });
@@ -103,15 +118,15 @@ export function useSetWords(
     return () => {
       cancelled = true;
     };
-  }, [sourceId, setNumber, ensureMeaningCrossCorpus, attempt]);
+  }, [sourceId, setNumber, ensureMeaningCrossCorpus, favKey, effectiveFavIds, attempt]);
 
   const retry = useCallback(() => {
     setAttempt(a => a + 1);
   }, []);
 
-  const currentKey = `${sourceId}:${setNumber}:${ensureMeaningCrossCorpus}`;
+  const currentKey = `${sourceId}:${setNumber}:${ensureMeaningCrossCorpus}:${favKey}`;
   if (state.key !== currentKey) {
-    const ready = getReadyWords(sourceId, setNumber, ensureMeaningCrossCorpus);
+    const ready = getReadyWords(sourceId, setNumber, ensureMeaningCrossCorpus, effectiveFavIds);
     return {
       words: ready ?? [],
       loading: ready === null,

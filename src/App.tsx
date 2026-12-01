@@ -1,10 +1,15 @@
 import React, { Suspense, lazy, useState, useEffect, useLayoutEffect, useRef } from 'react';
 import { VocabSourceId } from './data/vocabSchema';
+import { getFavouriteSetSize } from './data/favourites';
 import { useStudyProgress } from './hooks/useStudyProgress';
+import { useFavourites } from './hooks/useFavourites';
 import { Header } from './components/Header';
 import { HomeView } from './components/HomeView';
 import type { PracticeModeId } from './components/practice/PracticeHub';
 
+const FavouritesHubView = lazy(() =>
+  import('./components/FavouritesHubView').then(m => ({ default: m.FavouritesHubView }))
+);
 const SetHubView = lazy(() =>
   import('./components/SetHubView').then(m => ({ default: m.SetHubView }))
 );
@@ -38,10 +43,11 @@ const ViewFallback: React.FC = () => (
 
 type AppView =
   | { type: 'home' }
-  | { type: 'set_hub'; sourceId: VocabSourceId; setNumber: number }
-  | { type: 'study'; sourceId: VocabSourceId; setNumber: number }
-  | { type: 'practice_hub'; sourceId: VocabSourceId; setNumber: number }
-  | { type: 'practice_drill'; sourceId: VocabSourceId; setNumber: number; mode: PracticeModeId };
+  | { type: 'fav_hub'; sourceId: VocabSourceId }
+  | { type: 'set_hub'; sourceId: VocabSourceId; setNumber: number; fav?: boolean }
+  | { type: 'study'; sourceId: VocabSourceId; setNumber: number; fav?: boolean }
+  | { type: 'practice_hub'; sourceId: VocabSourceId; setNumber: number; fav?: boolean }
+  | { type: 'practice_drill'; sourceId: VocabSourceId; setNumber: number; mode: PracticeModeId; fav?: boolean };
 
 const SCROLL_STORAGE_KEY = 'vocab_builder_scroll_positions';
 
@@ -68,16 +74,21 @@ function getViewKey(v: AppView, source: VocabSourceId): string {
   switch (v.type) {
     case 'home':
       return `home_${source}`;
+    case 'fav_hub':
+      return `fav_hub_${v.sourceId}`;
     case 'set_hub':
-      return `set_hub_${v.sourceId}_${v.setNumber}`;
+      return `${v.fav ? 'fav_' : ''}set_hub_${v.sourceId}_${v.setNumber}`;
     case 'study':
-      return `study_${v.sourceId}_${v.setNumber}`;
+      return `${v.fav ? 'fav_' : ''}study_${v.sourceId}_${v.setNumber}`;
     case 'practice_hub':
-      return `practice_hub_${v.sourceId}_${v.setNumber}`;
+      return `${v.fav ? 'fav_' : ''}practice_hub_${v.sourceId}_${v.setNumber}`;
     case 'practice_drill':
-      return `drill_${v.sourceId}_${v.setNumber}_${v.mode}`;
+      return `${v.fav ? 'fav_' : ''}drill_${v.sourceId}_${v.setNumber}_${v.mode}`;
   }
 }
+
+const formatSetLabel = (setNumber: number, fav?: boolean) =>
+  fav ? `Favourites Set ${setNumber}` : `Set ${setNumber}`;
 
 export const App: React.FC = () => {
   const [view, setView] = useState<AppView>({ type: 'home' });
@@ -94,6 +105,7 @@ export const App: React.FC = () => {
     return 'gre333';
   });
   const progress = useStudyProgress();
+  const favourites = useFavourites();
 
   const scrollPositions = useRef<Record<string, number>>(loadSavedScrolls());
   const isRestoringRef = useRef<boolean>(false);
@@ -179,24 +191,34 @@ export const App: React.FC = () => {
     }
   };
 
-  const handleSelectSet = (sourceId: VocabSourceId, setNumber: number) => {
+  const handleOpenFavourites = (sourceId: VocabSourceId) => {
     handleSelectSource(sourceId);
-    navigateTo({ type: 'set_hub', sourceId, setNumber });
+    navigateTo({ type: 'fav_hub', sourceId });
   };
 
-  const handleStartStudy = (sourceId: VocabSourceId, setNumber: number) => {
+  const handleSelectSet = (sourceId: VocabSourceId, setNumber: number, fav?: boolean) => {
     handleSelectSource(sourceId);
-    navigateTo({ type: 'study', sourceId, setNumber });
+    navigateTo({ type: 'set_hub', sourceId, setNumber, fav });
   };
 
-  const handleStartPractice = (sourceId: VocabSourceId, setNumber: number) => {
+  const handleStartStudy = (sourceId: VocabSourceId, setNumber: number, fav?: boolean) => {
     handleSelectSource(sourceId);
-    navigateTo({ type: 'practice_hub', sourceId, setNumber });
+    navigateTo({ type: 'study', sourceId, setNumber, fav });
   };
 
-  const handleSelectPracticeMode = (sourceId: VocabSourceId, setNumber: number, mode: PracticeModeId) => {
+  const handleStartPractice = (sourceId: VocabSourceId, setNumber: number, fav?: boolean) => {
     handleSelectSource(sourceId);
-    navigateTo({ type: 'practice_drill', sourceId, setNumber, mode });
+    navigateTo({ type: 'practice_hub', sourceId, setNumber, fav });
+  };
+
+  const handleSelectPracticeMode = (
+    sourceId: VocabSourceId,
+    setNumber: number,
+    mode: PracticeModeId,
+    fav?: boolean
+  ) => {
+    handleSelectSource(sourceId);
+    navigateTo({ type: 'practice_drill', sourceId, setNumber, mode, fav });
   };
 
   return (
@@ -214,7 +236,9 @@ export const App: React.FC = () => {
             activeSource={activeSource}
             onSelectSource={handleSelectSource}
             onSelectSet={handleSelectSet}
+            onOpenFavourites={handleOpenFavourites}
             progress={progress}
+            favourites={favourites}
             isDrawerOpen={isDrawerOpen}
             onCloseDrawer={() => setIsDrawerOpen(false)}
           />
@@ -222,29 +246,55 @@ export const App: React.FC = () => {
 
         {view.type !== 'home' && (
           <Suspense fallback={<ViewFallback />}>
+            {view.type === 'fav_hub' && (
+              <div className="inner-hub-wrap">
+                <FavouritesHubView
+                  sourceId={view.sourceId}
+                  favourites={favourites}
+                  onBackToHome={() => {
+                    handleSelectSource(view.sourceId);
+                    handleGoHome();
+                  }}
+                  onSelectFavSet={(setNumber) => handleSelectSet(view.sourceId, setNumber, true)}
+                />
+              </div>
+            )}
+
             {view.type === 'set_hub' && (
               <div className="inner-hub-wrap">
                 <SetHubView
                   sourceId={view.sourceId}
                   setNumber={view.setNumber}
+                  isFavouritesSet={Boolean(view.fav)}
+                  setLabel={formatSetLabel(view.setNumber, view.fav)}
                   onBackToHome={() => {
-                    handleSelectSource(view.sourceId);
-                    handleGoHome();
+                    if (view.fav) {
+                      navigateTo({ type: 'fav_hub', sourceId: view.sourceId });
+                    } else {
+                      handleSelectSource(view.sourceId);
+                      handleGoHome();
+                    }
                   }}
-                  onStartStudy={() => handleStartStudy(view.sourceId, view.setNumber)}
-                  onStartPractice={() => handleStartPractice(view.sourceId, view.setNumber)}
+                  onStartStudy={() => handleStartStudy(view.sourceId, view.setNumber, view.fav)}
+                  onStartPractice={() => handleStartPractice(view.sourceId, view.setNumber, view.fav)}
                   progress={progress}
+                  favourites={favourites}
                 />
               </div>
             )}
 
             {view.type === 'study' && (
               <StudyView
-                key={`study_${view.sourceId}_${view.setNumber}`}
+                key={`study_${view.fav ? 'fav_' : ''}${view.sourceId}_${view.setNumber}`}
                 sourceId={view.sourceId}
                 setNumber={view.setNumber}
-                onBackToSet={() => navigateTo({ type: 'set_hub', sourceId: view.sourceId, setNumber: view.setNumber })}
+                isFavouritesSet={Boolean(view.fav)}
+                setLabel={formatSetLabel(view.setNumber, view.fav)}
+                onBackToSet={() =>
+                  navigateTo({ type: 'set_hub', sourceId: view.sourceId, setNumber: view.setNumber, fav: view.fav })
+                }
                 progress={progress}
+                favourites={favourites}
               />
             )}
 
@@ -253,8 +303,16 @@ export const App: React.FC = () => {
                 <PracticeHub
                   sourceId={view.sourceId}
                   setNumber={view.setNumber}
-                  onBackToSet={() => navigateTo({ type: 'set_hub', sourceId: view.sourceId, setNumber: view.setNumber })}
-                  onSelectMode={(mode) => handleSelectPracticeMode(view.sourceId, view.setNumber, mode)}
+                  setLabel={formatSetLabel(view.setNumber, view.fav)}
+                  favouriteWordCount={
+                    view.fav
+                      ? getFavouriteSetSize(favourites.getFavouriteCount(view.sourceId), view.setNumber)
+                      : undefined
+                  }
+                  onBackToSet={() =>
+                    navigateTo({ type: 'set_hub', sourceId: view.sourceId, setNumber: view.setNumber, fav: view.fav })
+                  }
+                  onSelectMode={(mode) => handleSelectPracticeMode(view.sourceId, view.setNumber, mode, view.fav)}
                 />
               </div>
             )}
@@ -263,37 +321,92 @@ export const App: React.FC = () => {
               <>
                 {view.mode === 'meaning' && (
                   <FindMeaningMode
+                    key={`drill_${view.fav ? 'fav_' : ''}${view.sourceId}_${view.setNumber}_${view.mode}`}
                     sourceId={view.sourceId}
                     setNumber={view.setNumber}
-                    onBackToHub={() => navigateTo({ type: 'practice_hub', sourceId: view.sourceId, setNumber: view.setNumber })}
+                    setLabel={formatSetLabel(view.setNumber, view.fav)}
+                    isFavouritesSet={Boolean(view.fav)}
+                    favourites={favourites}
+                    onBackToHub={() =>
+                      navigateTo({
+                        type: 'practice_hub',
+                        sourceId: view.sourceId,
+                        setNumber: view.setNumber,
+                        fav: view.fav
+                      })
+                    }
                   />
                 )}
                 {view.mode === 'sentence' && (
                   <SentenceCompletionMode
+                    key={`drill_${view.fav ? 'fav_' : ''}${view.sourceId}_${view.setNumber}_${view.mode}`}
                     sourceId={view.sourceId}
                     setNumber={view.setNumber}
-                    onBackToHub={() => navigateTo({ type: 'practice_hub', sourceId: view.sourceId, setNumber: view.setNumber })}
+                    setLabel={formatSetLabel(view.setNumber, view.fav)}
+                    isFavouritesSet={Boolean(view.fav)}
+                    favourites={favourites}
+                    onBackToHub={() =>
+                      navigateTo({
+                        type: 'practice_hub',
+                        sourceId: view.sourceId,
+                        setNumber: view.setNumber,
+                        fav: view.fav
+                      })
+                    }
                   />
                 )}
                 {view.mode === 'multi_synonym' && (
                   <MultiSynonymMode
+                    key={`drill_${view.fav ? 'fav_' : ''}${view.sourceId}_${view.setNumber}_${view.mode}`}
                     sourceId={view.sourceId}
                     setNumber={view.setNumber}
-                    onBackToHub={() => navigateTo({ type: 'practice_hub', sourceId: view.sourceId, setNumber: view.setNumber })}
+                    setLabel={formatSetLabel(view.setNumber, view.fav)}
+                    isFavouritesSet={Boolean(view.fav)}
+                    favourites={favourites}
+                    onBackToHub={() =>
+                      navigateTo({
+                        type: 'practice_hub',
+                        sourceId: view.sourceId,
+                        setNumber: view.setNumber,
+                        fav: view.fav
+                      })
+                    }
                   />
                 )}
                 {view.mode === 'single_synonym' && (
                   <SingleSynonymMode
+                    key={`drill_${view.fav ? 'fav_' : ''}${view.sourceId}_${view.setNumber}_${view.mode}`}
                     sourceId={view.sourceId}
                     setNumber={view.setNumber}
-                    onBackToHub={() => navigateTo({ type: 'practice_hub', sourceId: view.sourceId, setNumber: view.setNumber })}
+                    setLabel={formatSetLabel(view.setNumber, view.fav)}
+                    isFavouritesSet={Boolean(view.fav)}
+                    favourites={favourites}
+                    onBackToHub={() =>
+                      navigateTo({
+                        type: 'practice_hub',
+                        sourceId: view.sourceId,
+                        setNumber: view.setNumber,
+                        fav: view.fav
+                      })
+                    }
                   />
                 )}
                 {view.mode === 'single_antonym' && (
                   <SingleAntonymMode
+                    key={`drill_${view.fav ? 'fav_' : ''}${view.sourceId}_${view.setNumber}_${view.mode}`}
                     sourceId={view.sourceId}
                     setNumber={view.setNumber}
-                    onBackToHub={() => navigateTo({ type: 'practice_hub', sourceId: view.sourceId, setNumber: view.setNumber })}
+                    setLabel={formatSetLabel(view.setNumber, view.fav)}
+                    isFavouritesSet={Boolean(view.fav)}
+                    favourites={favourites}
+                    onBackToHub={() =>
+                      navigateTo({
+                        type: 'practice_hub',
+                        sourceId: view.sourceId,
+                        setNumber: view.setNumber,
+                        fav: view.fav
+                      })
+                    }
                   />
                 )}
               </>

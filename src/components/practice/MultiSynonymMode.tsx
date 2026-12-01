@@ -2,12 +2,17 @@ import React, { useState, useMemo } from 'react';
 import { VocabWord, VocabSourceId } from '../../data/vocabSchema';
 import { getMultiSynonymOptions } from '../../data/index';
 import { useSetWords } from '../../hooks/useSetWords';
+import type { FavouritesApi } from '../../hooks/useFavourites';
 import { DataLoadState } from '../DataLoadState';
+import { MissedWordsPanel } from './MissedWordsPanel';
 import { ArrowLeft, ArrowRight, RotateCcw, Check, X, AlertCircle } from 'lucide-react';
 
 interface MultiSynonymModeProps {
   sourceId: VocabSourceId;
   setNumber: number;
+  setLabel: string;
+  favourites: FavouritesApi;
+  isFavouritesSet?: boolean;
   onBackToHub: () => void;
 }
 
@@ -20,9 +25,18 @@ interface QuestionState {
 export const MultiSynonymMode: React.FC<MultiSynonymModeProps> = ({
   sourceId,
   setNumber,
+  setLabel,
+  favourites,
+  isFavouritesSet = false,
   onBackToHub
 }) => {
-  const { words, loading, error, retry } = useSetWords(sourceId, setNumber);
+  const { words, loading, error, retry } = useSetWords(
+    sourceId,
+    setNumber,
+    isFavouritesSet
+      ? { favouriteIds: favourites.getSourceFavouriteIds(sourceId), freezeFavourites: true }
+      : undefined
+  );
 
   if (loading || error) {
     return (
@@ -36,14 +50,33 @@ export const MultiSynonymMode: React.FC<MultiSynonymModeProps> = ({
     );
   }
 
-  return <MultiSynonymContent setNumber={setNumber} onBackToHub={onBackToHub} words={words} />;
+  if (words.length === 0) {
+    return (
+      <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
+        <p style={{ color: 'var(--text-secondary)', marginBottom: '12px' }}>No words in this set.</p>
+        <button onClick={onBackToHub} className="pill-button">Back to Practice Modes</button>
+      </div>
+    );
+  }
+
+  return (
+    <MultiSynonymContent
+      setLabel={setLabel}
+      favourites={favourites}
+      isFavouritesSet={isFavouritesSet}
+      onBackToHub={onBackToHub}
+      words={words}
+    />
+  );
 };
 
 const MultiSynonymContent: React.FC<{
-  setNumber: number;
+  setLabel: string;
+  favourites: FavouritesApi;
+  isFavouritesSet: boolean;
   onBackToHub: () => void;
   words: VocabWord[];
-}> = ({ setNumber, onBackToHub, words }) => {
+}> = ({ setLabel, favourites, isFavouritesSet, onBackToHub, words }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, QuestionState>>({});
 
@@ -124,6 +157,9 @@ const MultiSynonymContent: React.FC<{
 
   if (isComplete) {
     const scorePct = Math.round((totalCorrect / questions.length) * 100);
+    const missedWords = questions
+      .filter((_, i) => answers[i]?.isSubmitted && !answers[i].isPerfect)
+      .map(q => q.targetWord);
     return (
       <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
         <div style={{
@@ -153,7 +189,7 @@ const MultiSynonymContent: React.FC<{
           </div>
 
           <h2 style={{ fontSize: '1.5rem', fontWeight: 700, color: 'var(--text-primary)' }}>
-            Set {setNumber}: Synonyms Finding Complete!
+            {setLabel}: Synonyms Finding Complete!
           </h2>
 
           <p style={{ fontSize: '1rem', color: 'var(--text-secondary)' }}>
@@ -177,6 +213,8 @@ const MultiSynonymContent: React.FC<{
               Back to Practice Modes
             </button>
           </div>
+
+          {!isFavouritesSet && <MissedWordsPanel missedWords={missedWords} favourites={favourites} />}
         </div>
       </div>
     );
@@ -196,7 +234,7 @@ const MultiSynonymContent: React.FC<{
         </button>
 
         <div className="practice-top-title">
-          Set {setNumber}: Synonyms Finding (Multiple)
+          {setLabel}: Synonyms Finding (Multiple)
         </div>
 
         <div className="practice-top-score">

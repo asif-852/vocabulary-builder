@@ -2,12 +2,17 @@ import React, { useState, useMemo } from 'react';
 import { VocabWord, VocabSourceId } from '../../data/vocabSchema';
 import { getMeaningDistractors, deterministicShuffle, hashString } from '../../data/index';
 import { useSetWords } from '../../hooks/useSetWords';
+import type { FavouritesApi } from '../../hooks/useFavourites';
 import { DataLoadState } from '../DataLoadState';
+import { MissedWordsPanel } from './MissedWordsPanel';
 import { ArrowLeft, ArrowRight, RotateCcw, Check, X } from 'lucide-react';
 
 interface FindMeaningModeProps {
   sourceId: VocabSourceId;
   setNumber: number;
+  setLabel: string;
+  favourites: FavouritesApi;
+  isFavouritesSet?: boolean;
   onBackToHub: () => void;
 }
 
@@ -20,10 +25,16 @@ interface QuestionState {
 export const FindMeaningMode: React.FC<FindMeaningModeProps> = ({
   sourceId,
   setNumber,
+  setLabel,
+  favourites,
+  isFavouritesSet = false,
   onBackToHub
 }) => {
   const { words, loading, error, retry } = useSetWords(sourceId, setNumber, {
-    ensureMeaningCrossCorpus: true
+    ensureMeaningCrossCorpus: true,
+    ...(isFavouritesSet
+      ? { favouriteIds: favourites.getSourceFavouriteIds(sourceId), freezeFavourites: true }
+      : {})
   });
 
   if (loading || error) {
@@ -38,14 +49,33 @@ export const FindMeaningMode: React.FC<FindMeaningModeProps> = ({
     );
   }
 
-  return <FindMeaningContent setNumber={setNumber} onBackToHub={onBackToHub} words={words} />;
+  if (words.length === 0) {
+    return (
+      <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
+        <p style={{ color: 'var(--text-secondary)', marginBottom: '12px' }}>No words in this set.</p>
+        <button onClick={onBackToHub} className="pill-button">Back to Practice Modes</button>
+      </div>
+    );
+  }
+
+  return (
+    <FindMeaningContent
+      setLabel={setLabel}
+      favourites={favourites}
+      isFavouritesSet={isFavouritesSet}
+      onBackToHub={onBackToHub}
+      words={words}
+    />
+  );
 };
 
 const FindMeaningContent: React.FC<{
-  setNumber: number;
+  setLabel: string;
+  favourites: FavouritesApi;
+  isFavouritesSet: boolean;
   onBackToHub: () => void;
   words: VocabWord[];
-}> = ({ setNumber, onBackToHub, words }) => {
+}> = ({ setLabel, favourites, isFavouritesSet, onBackToHub, words }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, QuestionState>>({});
 
@@ -114,6 +144,9 @@ const FindMeaningContent: React.FC<{
   // Completion View
   if (isComplete) {
     const scorePct = Math.round((totalCorrect / questions.length) * 100);
+    const missedWords = questions
+      .filter((_, i) => answers[i]?.isAnswered && !answers[i].isCorrect)
+      .map(q => q.targetWord);
     return (
       <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
         <div style={{
@@ -143,7 +176,7 @@ const FindMeaningContent: React.FC<{
           </div>
 
           <h2 style={{ fontSize: '1.5rem', fontWeight: 700, color: 'var(--text-primary)' }}>
-            Set {setNumber}: Find the Meaning Complete!
+            {setLabel}: Find the Meaning Complete!
           </h2>
 
           <p style={{ fontSize: '1rem', color: 'var(--text-secondary)' }}>
@@ -167,6 +200,8 @@ const FindMeaningContent: React.FC<{
               Back to Practice Modes
             </button>
           </div>
+
+          {!isFavouritesSet && <MissedWordsPanel missedWords={missedWords} favourites={favourites} />}
         </div>
       </div>
     );
@@ -188,7 +223,7 @@ const FindMeaningContent: React.FC<{
         </button>
 
         <div className="practice-top-title">
-          Set {setNumber}: Find the Meaning
+          {setLabel}: Find the Meaning
         </div>
 
         <div className="practice-top-score">

@@ -9,6 +9,8 @@ export type PracticeModeId = 'meaning' | 'sentence' | 'multi_synonym' | 'single_
 interface PracticeHubProps {
   sourceId: VocabSourceId;
   setNumber: number;
+  setLabel: string;
+  favouriteWordCount?: number;
   onBackToSet: () => void;
   onSelectMode: (mode: PracticeModeId) => void;
 }
@@ -16,11 +18,14 @@ interface PracticeHubProps {
 export const PracticeHub: React.FC<PracticeHubProps> = ({
   sourceId,
   setNumber,
+  setLabel,
+  favouriteWordCount,
   onBackToSet,
   onSelectMode
 }) => {
   const sourceInfo = SOURCES_INFO[sourceId];
   const { startWordIndex: startIdx, endWordIndex: endIdx, wordCount } = getSetWordRange(sourceId, setNumber);
+  const isFav = favouriteWordCount !== undefined;
 
   useEffect(() => {
     prefetchSourceWords(sourceId);
@@ -71,6 +76,34 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
     }
   ];
 
+  if (isFav && favouriteWordCount === 0) {
+    return (
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
+        <div>
+          <button
+            onClick={onBackToSet}
+            className="pill-button"
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+          >
+            <ArrowLeft size={16} />
+            <span>Back to Set</span>
+          </button>
+        </div>
+        <div style={{
+          backgroundColor: '#ffffff',
+          border: '1px solid var(--border-color)',
+          borderRadius: 'var(--radius-lg)',
+          padding: '28px 24px',
+          textAlign: 'center',
+          color: 'var(--text-secondary)',
+          boxShadow: 'var(--shadow-sm)'
+        }}>
+          This favourites set is empty now.
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
       <div>
@@ -99,10 +132,12 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
             {sourceInfo.title}
           </div>
           <h2 style={{ fontSize: '1.6rem', fontWeight: 700, color: 'var(--text-primary)', marginTop: '4px' }}>
-            Set {setNumber}: Practice Modes
+            {setLabel}: Practice Modes
           </h2>
           <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
-            Words {startIdx}-{endIdx} ({wordCount} questions per mode) · Test your mastery with interactive practice drills
+            {isFav
+              ? `${favouriteWordCount} favourite word${favouriteWordCount === 1 ? '' : 's'} (${favouriteWordCount} question${favouriteWordCount === 1 ? '' : 's'} per mode) · Test your mastery with interactive practice drills`
+              : `Words ${startIdx}-${endIdx} (${wordCount} questions per mode) · Test your mastery with interactive practice drills`}
           </p>
         </div>
 
