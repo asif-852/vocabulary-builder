@@ -1,7 +1,7 @@
 import React, { useEffect, useRef } from 'react';
 import { VocabSourceId } from '../data/vocabSchema';
 import {
-  SIDEBAR_SOURCES,
+  SIDEBAR_SECTIONS,
   SOURCES_INFO,
   getIdiomLetterWordIds,
   getSourceSetsMeta,
@@ -9,8 +9,7 @@ import {
 } from '../data/catalog';
 import {
   FOREIGN_SETS_META,
-  IDIOMS_LETTERS_META,
-  IDIOMS_TOTAL_CATALOG_WORDS
+  IDIOMS_LETTERS_META
 } from '../data/idiomsMeta';
 import { prefetchSourceWords } from '../data/index';
 import { getFavouriteSetCount } from '../data/favourites';
@@ -184,34 +183,43 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </button>
         </div>
 
-        <div className="sidebar-section-label">Word Libraries</div>
+        {SIDEBAR_SECTIONS.map((section, idx) => (
+          <React.Fragment key={section.label}>
+            <div
+              className="sidebar-section-label"
+              style={idx > 0 ? { marginTop: '8px' } : undefined}
+            >
+              {section.label}
+            </div>
 
-        <nav className="sidebar-source-list" aria-label="Select vocabulary library">
-          {SIDEBAR_SOURCES.map(src => {
-            const srcInfo = SOURCES_INFO[src];
-            const isSelected = activeTab === src;
-            const srcProg = src === 'idioms' ? combinedPhraseProg : progress.getSourceProgress(src);
-            const totalDisplay = src === 'idioms' ? combinedPhraseProg.totalCount : srcInfo.totalWords;
+            <nav className="sidebar-source-list" aria-label={section.label}>
+              {section.sources.map(src => {
+                const srcInfo = SOURCES_INFO[src];
+                const isSelected = activeTab === src;
+                const srcProg = src === 'idioms' ? combinedPhraseProg : progress.getSourceProgress(src);
+                const totalDisplay = src === 'idioms' ? combinedPhraseProg.totalCount : srcInfo.totalWords;
 
-            return (
-              <button
-                key={src}
-                type="button"
-                className={`sidebar-source-btn ${isSelected ? 'active' : ''}`}
-                aria-current={isSelected ? 'page' : undefined}
-                onClick={() => {
-                  onSelectSource(src);
-                  onCloseDrawer();
-                }}
-              >
-                <span className="sidebar-source-name">{srcInfo.shortTitle}</span>
-                <span className="sidebar-source-count">
-                  {srcProg.studiedCount}/{totalDisplay}
-                </span>
-              </button>
-            );
-          })}
-        </nav>
+                return (
+                  <button
+                    key={src}
+                    type="button"
+                    className={`sidebar-source-btn ${isSelected ? 'active' : ''}`}
+                    aria-current={isSelected ? 'page' : undefined}
+                    onClick={() => {
+                      onSelectSource(src);
+                      onCloseDrawer();
+                    }}
+                  >
+                    <span className="sidebar-source-name">{srcInfo.shortTitle}</span>
+                    <span className="sidebar-source-count">
+                      {srcProg.studiedCount}/{totalDisplay}
+                    </span>
+                  </button>
+                );
+              })}
+            </nav>
+          </React.Fragment>
+        ))}
 
         {/* Local Storage Info Card */}
         <div className="storage-info-card">
@@ -330,9 +338,6 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: 'var(--text-primary)' }}>
                     Idioms &amp; Phrases (A–Z)
                   </h3>
-                  <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-                    {IDIOMS_LETTERS_META.length} letter sections · {IDIOMS_TOTAL_CATALOG_WORDS} total phrases organized by importance tiers
-                  </p>
                 </div>
                 <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-secondary)' }}>
                   {idiomsOnlyProg.studiedCount} / {idiomsOnlyProg.totalCount} studied
@@ -343,10 +348,6 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 {IDIOMS_LETTERS_META.map(letterMeta => {
                   const letterWordIds = getIdiomLetterWordIds(letterMeta.letter);
                   const letterProg = progress.getIdsProgress(letterWordIds);
-                  const tierInfo =
-                    letterMeta.totalTiers === 1
-                      ? `${letterMeta.totalSets} set`
-                      : `${letterMeta.totalTiers} tiers · ${letterMeta.totalSets} sets`;
 
                   if (!letterMeta.ready) {
                     return (
@@ -370,7 +371,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                           </span>
                         </div>
                         <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
-                          {letterMeta.totalWords} phrase{letterMeta.totalWords === 1 ? '' : 's'} · {tierInfo}
+                          {letterMeta.totalWords} phrase{letterMeta.totalWords === 1 ? '' : 's'}
                         </div>
                         <div>
                           <span className="status-badge not-started">
@@ -420,7 +421,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                       </div>
 
                       <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
-                        {letterMeta.totalWords} phrase{letterMeta.totalWords === 1 ? '' : 's'} · {tierInfo}
+                        {letterMeta.totalWords} phrase{letterMeta.totalWords === 1 ? '' : 's'}
                       </div>
 
                       <div>
@@ -511,7 +512,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     Foreign Phrases
                   </h3>
                   <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-                    Essential Latin, French, Greek, Italian &amp; Spanish expressions
+                    Essential Latin, French, Greek etc. expressions
                   </p>
                 </div>
                 <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-secondary)' }}>
@@ -561,17 +562,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
                         )}
                       </div>
 
-                      <div
-                        style={{
-                          fontSize: '0.78rem',
-                          color: 'var(--text-muted)',
-                          whiteSpace: 'nowrap',
-                          overflow: 'hidden',
-                          textOverflow: 'ellipsis'
-                        }}
-                        title={s.rangeLabel}
-                      >
-                        {s.rangeLabel}
+                      <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                        {s.wordCount} phrase{s.wordCount === 1 ? '' : 's'}
                       </div>
 
                       <div>

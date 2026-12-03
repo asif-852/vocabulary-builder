@@ -229,6 +229,35 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
   const isStudied = progress.isWordStudied(currentWord.id);
   const isFav = favourites.isFavourite(currentWord.id);
 
+  const renderAudioButton = (id: 'word' | number, text: string, label: string, marginTop = false) => {
+    const isPlaying = activeAudioId === id;
+    return (
+      <button
+        type="button"
+        onClick={() => handleToggleAudio(id, text)}
+        title={isPlaying ? 'Stop audio' : label}
+        aria-label={isPlaying ? 'Stop audio' : label}
+        style={{
+          display: 'inline-flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          width: '22px',
+          height: '22px',
+          borderRadius: '50%',
+          backgroundColor: isPlaying ? '#dbeafe' : '#f1f5f9',
+          color: isPlaying ? '#2563eb' : '#64748b',
+          border: isPlaying ? '1px solid #93c5fd' : '1px solid #e2e8f0',
+          cursor: 'pointer',
+          flexShrink: 0,
+          marginTop: marginTop ? '2px' : undefined,
+          transition: 'background-color 0.15s, color 0.15s, border-color 0.15s'
+        }}
+      >
+        <Volume2 size={13} strokeWidth={isPlaying ? 2.5 : 2} />
+      </button>
+    );
+  };
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '760px', margin: '0 auto', width: '100%' }}>
       {/* 5.1 Top Control Bar */}
@@ -320,32 +349,6 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             {currentWord.word}
           </h2>
 
-          {isPhrase && (
-            <button
-              type="button"
-              onClick={() => handleToggleAudio('word', currentWord.word)}
-              title={activeAudioId === 'word' ? "Stop audio" : `Listen to "${currentWord.word}"`}
-              aria-label={activeAudioId === 'word' ? "Stop audio" : `Listen to "${currentWord.word}"`}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                width: '24px',
-                height: '24px',
-                borderRadius: '50%',
-                backgroundColor: activeAudioId === 'word' ? '#dbeafe' : '#f1f5f9',
-                color: activeAudioId === 'word' ? '#2563eb' : '#64748b',
-                border: activeAudioId === 'word' ? '1px solid #93c5fd' : '1px solid #e2e8f0',
-                cursor: 'pointer',
-                flexShrink: 0,
-                alignSelf: 'center',
-                transition: 'background-color 0.15s, color 0.15s, border-color 0.15s'
-              }}
-            >
-              <Volume2 size={13} strokeWidth={activeAudioId === 'word' ? 2.5 : 2} />
-            </button>
-          )}
-
           {/* Inline Bangla meaning: only visible when explanation is ON */}
           {explanationOn && currentWord.meaningBn && (
             <span
@@ -367,7 +370,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             toggling it on/off does not alter the (X, Y) top-left coordinates of currentWord.word! */}
         {explanationOn ? (
           <div style={{ marginTop: '8px', display: 'flex', flexDirection: 'column', gap: '14px' }}>
-            {/* Metadata Sub-header (POS + pronunciation for vocab books; subtle origin badge for foreign phrases) */}
+            {/* Metadata Sub-header (POS + pronunciation for vocab books; origin | TTS for foreign phrases) */}
             {!isPhrase ? (
               <div style={{
                 fontSize: '0.85rem',
@@ -380,42 +383,20 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
                 <span>{currentWord.partOfSpeech}</span>
                 <span>|</span>
                 <span style={{ fontFamily: 'monospace', fontSize: '0.9rem' }}>{currentWord.pronunciationEn}</span>
-                <button
-                  type="button"
-                  onClick={() => handleToggleAudio('word', currentWord.word)}
-                  title={activeAudioId === 'word' ? "Stop audio" : `Listen to "${currentWord.word}"`}
-                  aria-label={activeAudioId === 'word' ? "Stop audio" : `Listen to "${currentWord.word}"`}
-                  style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    width: '22px',
-                    height: '22px',
-                    borderRadius: '50%',
-                    backgroundColor: activeAudioId === 'word' ? '#dbeafe' : '#f1f5f9',
-                    color: activeAudioId === 'word' ? '#2563eb' : '#64748b',
-                    border: activeAudioId === 'word' ? '1px solid #93c5fd' : '1px solid #e2e8f0',
-                    cursor: 'pointer',
-                    flexShrink: 0,
-                    transition: 'background-color 0.15s, color 0.15s, border-color 0.15s'
-                  }}
-                >
-                  <Volume2 size={13} strokeWidth={activeAudioId === 'word' ? 2.5 : 2} />
-                </button>
+                {renderAudioButton('word', currentWord.word, `Listen to "${currentWord.word}"`)}
               </div>
             ) : currentWord.origin ? (
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <span style={{
-                  fontSize: '0.78rem',
-                  fontWeight: 600,
-                  color: 'var(--text-muted)',
-                  backgroundColor: '#f1f5f9',
-                  border: '1px solid #e2e8f0',
-                  padding: '2px 8px',
-                  borderRadius: '4px'
-                }}>
-                  {currentWord.origin}
-                </span>
+              <div style={{
+                fontSize: '0.85rem',
+                color: 'var(--text-muted)',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '8px',
+                fontWeight: 400
+              }}>
+                <span>{currentWord.origin}</span>
+                <span>|</span>
+                {renderAudioButton('word', currentWord.word, `Listen to "${currentWord.word}"`)}
               </div>
             ) : null}
 
@@ -456,33 +437,9 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
               flexDirection: 'column',
               gap: '10px'
             }}>
-              {currentWord.examples.map((ex, exIdx) => {
-                const isPlaying = activeAudioId === exIdx;
-                return (
+              {currentWord.examples.map((ex, exIdx) => (
                   <div key={exIdx} style={{ fontSize: '0.95rem', lineHeight: 1.55, display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
-                    <button
-                      type="button"
-                      onClick={() => handleToggleAudio(exIdx, ex.en)}
-                      title={isPlaying ? "Stop audio" : "Listen to sentence"}
-                      aria-label={isPlaying ? "Stop audio" : "Listen to sentence"}
-                      style={{
-                        display: 'inline-flex',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        width: '22px',
-                        height: '22px',
-                        borderRadius: '50%',
-                        backgroundColor: isPlaying ? '#dbeafe' : '#f1f5f9',
-                        color: isPlaying ? '#2563eb' : '#64748b',
-                        border: isPlaying ? '1px solid #93c5fd' : '1px solid #e2e8f0',
-                        cursor: 'pointer',
-                        flexShrink: 0,
-                        marginTop: '2px',
-                        transition: 'background-color 0.15s, color 0.15s, border-color 0.15s'
-                      }}
-                    >
-                      <Volume2 size={13} strokeWidth={isPlaying ? 2.5 : 2} />
-                    </button>
+                    {renderAudioButton(exIdx, ex.en, 'Listen to sentence', true)}
                     <div>
                       <span style={{ color: '#0f172a' }}>{ex.en} </span>
                       {ex.bn && (
@@ -492,8 +449,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
                       )}
                     </div>
                   </div>
-                );
-              })}
+                ))}
             </div>
           </div>
         ) : (

@@ -29,7 +29,12 @@ export interface VocabSetMeta {
   endWordIndex: number;
 }
 
-export const SIDEBAR_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2', 'idioms'];
+export const SIDEBAR_SECTIONS: { label: string; sources: VocabSourceId[] }[] = [
+  { label: 'Word Libraries', sources: ['gre333', 'wordsmart1', 'wordsmart2'] },
+  { label: 'Expressions & Usage', sources: ['idioms'] }
+];
+
+export const SIDEBAR_SOURCES: VocabSourceId[] = SIDEBAR_SECTIONS.flatMap(s => s.sources);
 
 export function isPhraseSource(sourceId: VocabSourceId): boolean {
   return sourceId === 'idioms' || sourceId === 'foreign';

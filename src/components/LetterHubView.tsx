@@ -2,8 +2,7 @@ import React from 'react';
 import { ArrowLeft, CheckCircle2 } from 'lucide-react';
 import {
   getIdiomLetterMeta,
-  getIdiomLetterWordIds,
-  getIdiomTierWordIds
+  getIdiomLetterWordIds
 } from '../data/catalog';
 import { prefetchSourceWords } from '../data/index';
 import { useStudyProgress } from '../hooks/useStudyProgress';
@@ -120,32 +119,17 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
 
       {/* Tiers & Sets */}
       {meta.tiers.map(t => {
-        const tierWordIds = getIdiomTierWordIds(meta.letter, t.tier);
-        const tierProg = progress.getIdsProgress(tierWordIds);
-
         return (
           <section key={t.tier} style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
             {meta.totalTiers > 1 && (
-              <div style={{
-                display: 'flex',
-                justifyContent: 'space-between',
-                alignItems: 'baseline',
-                flexWrap: 'wrap',
-                gap: '8px',
+              <h3 style={{
+                fontSize: '0.8rem',
+                fontWeight: 600,
+                color: 'var(--text-secondary)',
                 padding: '0 2px'
               }}>
-                <div>
-                  <h3 style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--text-primary)' }}>
-                    Tier {t.tier} · {t.label}
-                  </h3>
-                  <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-                    {t.description}
-                  </p>
-                </div>
-                <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-secondary)' }}>
-                  {tierProg.studiedCount} / {t.totalWords} studied
-                </span>
-              </div>
+                Tier {t.tier} · {t.description}
+              </h3>
             )}
 
             <div className="home-set-grid">
