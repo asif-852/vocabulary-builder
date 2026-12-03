@@ -9,7 +9,8 @@ import {
 } from '../data/catalog';
 import {
   FOREIGN_SETS_META,
-  IDIOMS_LETTERS_META
+  IDIOMS_LETTERS_META,
+  IDIOMS_TOTAL_CATALOG_WORDS
 } from '../data/idiomsMeta';
 import { prefetchSourceWords } from '../data/index';
 import { getFavouriteSetCount } from '../data/favourites';
@@ -338,6 +339,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: 'var(--text-primary)' }}>
                     Idioms &amp; Phrases (A–Z)
                   </h3>
+                  <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+                    {IDIOMS_TOTAL_CATALOG_WORDS} total phrases organized by importance tiers
+                  </p>
                 </div>
                 <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-secondary)' }}>
                   {idiomsOnlyProg.studiedCount} / {idiomsOnlyProg.totalCount} studied
