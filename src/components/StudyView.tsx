@@ -394,7 +394,17 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
                 gap: '8px',
                 fontWeight: 400
               }}>
-                <span>{currentWord.origin}</span>
+                <span style={{
+                  fontSize: '0.78rem',
+                  fontWeight: 600,
+                  color: 'var(--text-muted)',
+                  backgroundColor: '#f1f5f9',
+                  border: '1px solid #e2e8f0',
+                  padding: '2px 8px',
+                  borderRadius: '4px'
+                }}>
+                  {currentWord.origin}
+                </span>
                 <span>|</span>
                 {renderAudioButton('word', currentWord.word, `Listen to "${currentWord.word}"`)}
               </div>
