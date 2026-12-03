@@ -1,0 +1,1646 @@
+[
+  {
+    "letter": "P",
+    "pattern": "Panacea {{for}} (diseases/sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "সকল রোগ বা সমস্যা সমাধানের মহৌষধ",
+    "meaningEn": "A universal remedy believed to cure all diseases or solve every problem.",
+    "synonyms": ["cure-all for", "remedy for"],
+    "examples": [
+      {
+        "en": "Many people wrongly treat honey as a panacea for all ailments.",
+        "bn": "অনেকে ভুলবশত মধুকে সর্বরোগের মহৌষধ মনে করেন।"
+      },
+      {
+        "en": "Higher technology alone is no panacea for social inequality.",
+        "bn": "শুধু উন্নত প্রযুক্তিই সামাজিক বৈষম্যের একমাত্র সমাধান নয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "No single policy can serve as a panacea _____ all economic ills.",
+      "options": ["to", "for", "against", "upon"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Part {{from}} (person)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো প্রিয়জন বা ব্যক্তির কাছ থেকে বিচ্ছিন্ন হওয়া বা বিদায় নেওয়া",
+    "meaningEn": "To separate or say goodbye to someone.",
+    "synonyms": ["separate from", "take leave of"],
+    "relatedForms": ["Compare: Part with (sth)"],
+    "examples": [
+      {
+        "en": "When she parted from her parents at the terminal, her eyes filled with tears.",
+        "bn": "টার্মিনালে মা-বাবার কাছ থেকে বিদায় নেওয়ার সময় তাঁর চোখে জল এসে গিয়েছিল।"
+      },
+      {
+        "en": "He parted reluctantly from his childhood friends after graduation.",
+        "bn": "স্নাতক শেষ করে তিনি অনিচ্ছা সত্ত্বেও শৈশবের বন্ধুদের কাছ থেকে বিদায় নিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She parted _____ her classmates in tears on the final day.",
+      "options": ["with", "from", "against", "beside"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Part {{with}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো বস্তু বা বিশ্বাস অনিচ্ছা সত্ত্বেও ছেড়ে দেওয়া বা ত্যাগ করা",
+    "meaningEn": "To give up, sell, or surrender a possession or belief reluctantly.",
+    "synonyms": ["give up", "relinquish"],
+    "relatedForms": ["Compare: Part from (person)"],
+    "examples": [
+      {
+        "en": "I cannot bear to part with my grandfather's annotated dictionary.",
+        "bn": "আমার দাদার টীকা লেখা অভিধানটি হাতছাড়া করতে আমি মোটেই পারি না।"
+      },
+      {
+        "en": "It is difficult to part with a long-held conviction.",
+        "bn": "দীর্ঘদিনের লালিত বিশ্বাস ত্যাগ করা সহজ নয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The collector refused to part _____ the rare first-edition novel.",
+      "options": ["with", "from", "against", "beside"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Partake {{of/in}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো খাবার, গুণ বা অনুষ্ঠানে অংশ নেওয়া বা ভাগ নেওয়া",
+    "meaningEn": "To share in, eat/drink, or exhibit a quality of something.",
+    "synonyms": ["share in", "participate in"],
+    "examples": [
+      {
+        "en": "His essays partake of the crisp prose style of classical masters.",
+        "bn": "তাঁর প্রবন্ধগুলোতে ধ্রুপদি লেখকদের ঝরঝরে গদ্যশৈলীর ছাপ রয়েছে।"
+      },
+      {
+        "en": "Guests warmly partook of the simple village feast.",
+        "bn": "অতিথিরা সাদাসিধে গ্রামীণ ভোজে সানন্দে অংশ নিয়েছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "His writing partakes _____ the quiet humor of nineteenth-century satire.",
+      "options": ["for", "of", "at", "up"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Partial {{to}} (sb/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও প্রতি পক্ষপাতদুষ্ট বা কোনো কিছুর প্রতি অতিরিক্ত আসক্ত",
+    "meaningEn": "Unfairly favoring someone, or having a marked liking for something.",
+    "synonyms": ["biased towards"],
+    "relatedForms": ["Compare: Partiality for (sth/sb) (n.)"],
+    "examples": [
+      {
+        "en": "An impartial referee must never be partial to the home team.",
+        "bn": "একজন নিরপেক্ষ রেফারির কখনোই স্বাগতিক দলের প্রতি পক্ষপাতদুষ্ট হওয়া উচিত নয়।"
+      },
+      {
+        "en": "Critics suspected the judge was partial to his former student.",
+        "bn": "সমালোচকদের সন্দেহ ছিল বিচারক তাঁর প্রাক্তন ছাত্রের প্রতি পক্ষপাতিত্ব করেছেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A fair teacher is never partial _____ any particular student.",
+      "options": ["about", "with", "for", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Partiality {{for}} (sth/sb)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কারও বা কোনো কিছুর প্রতি পক্ষপাতিত্ব বা বিশেষ অনুরাগ",
+    "meaningEn": "A strong liking for something or unfair favoritism toward someone.",
+    "synonyms": ["bias towards", "fondness for"],
+    "relatedForms": ["Compare: Partial to (sb/sth) (adj.)"],
+    "examples": [
+      {
+        "en": "He has an unmistakable partiality for strong black coffee.",
+        "bn": "কড়া কালো কফির প্রতি তাঁর স্পষ্ট পক্ষপাত রয়েছে।"
+      },
+      {
+        "en": "Showing partiality for relatives undermines workplace morale.",
+        "bn": "আত্মীয়দের প্রতি পক্ষপাতিত্ব দেখালে কর্মক্ষেত্রের মনোবল নষ্ট হয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She has always shown a marked partiality _____ acoustic folk music.",
+      "options": ["to", "for", "with", "at"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Participate {{in}} (event/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো অনুষ্ঠান, খেলা বা কর্মকাণ্ডে অংশগ্রহণ করা",
+    "meaningEn": "To take part actively in an event, activity, or discussion.",
+    "synonyms": ["take part in"],
+    "examples": [
+      {
+        "en": "Five university teams will participate in the debate tournament.",
+        "bn": "পাঁচটি বিশ্ববিদ্যালয়ের দল বিতর্ক প্রতিযোগিতায় অংশগ্রহণ করবে।"
+      },
+      {
+        "en": "Every student is encouraged to participate in community cleanups.",
+        "bn": "প্রত্যেক শিক্ষার্থীকে এলাকার পরিচ্ছন্নতা অভিযানে অংশ নিতে উৎসাহিত করা হয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Over twenty schools will participate _____ the regional science fair.",
+      "options": ["with", "in", "on", "under"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Pass {{by}} (sb/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "পাশ কাটিয়ে চলে যাওয়া বা উপেক্ষা করে এগিয়ে যাওয়া",
+    "meaningEn": "To go past someone without stopping, or to overlook something.",
+    "synonyms": ["go past"],
+    "examples": [
+      {
+        "en": "He passed by quickly in the crowd and did not notice me.",
+        "bn": "ভিড়ের মধ্যে সে পাশ কাটিয়ে চলে গেল এবং আমাকে লক্ষ্যই করেনি।"
+      },
+      {
+        "en": "Do not pass by an opportunity to help a struggling neighbor.",
+        "bn": "অসহায় প্রতিবেশীকে সাহায্য করার সুযোগ পাশ কাটিয়ে চলে যেও না।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He passed _____ without saying a word because he was in a rush.",
+      "options": ["out", "on", "by", "at"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Passion {{for}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছুর প্রতি গভীর অনুরাগ, আবেগ বা আসক্তি",
+    "meaningEn": "An intense enthusiasm, love, or strong feeling for something.",
+    "synonyms": ["liking for", "zest for", "enthusiasm for"],
+    "examples": [
+      {
+        "en": "Priya has a lifelong passion for classical instrumental music.",
+        "bn": "প্রিয়ার ধ্রুপদি যন্ত্রসংগীতের প্রতি আজীবনের গভীর অনুরাগ রয়েছে।"
+      },
+      {
+        "en": "His passion for outdoor photography took him across the hills.",
+        "bn": "বহিঃস্থ আলোকচিত্রের প্রতি তাঁর আবেগ তাঁকে পাহাড়ে নিয়ে গিয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I have had a strong passion _____ chess since childhood.",
+      "options": ["to", "for", "about", "with"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Pay attention {{to}} (sth/sb)",
+    "partOfSpeech": "phrase",
+    "meaningBn": "কোনো কথা বা বিষয়ে মনোযোগ দেওয়া",
+    "meaningEn": "To watch, listen, or think carefully about someone or something.",
+    "synonyms": ["attend to", "heed"],
+    "examples": [
+      {
+        "en": "Pay close attention to the safety briefing before boarding.",
+        "bn": "ওঠার আগে নিরাপত্তা নির্দেশনার প্রতি গভীর মনোযোগ দিন।"
+      },
+      {
+        "en": "Successful learners pay steady attention to their daily studies.",
+        "bn": "সফল শিক্ষার্থীরা প্রতিদিনের পড়াশোনায় নিয়মিত মনোযোগ দেয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Please pay careful attention _____ what the instructor is explaining.",
+      "options": ["at", "in", "to", "on"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Pen {{through}} (word/line)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কলম দিয়ে অপ্রয়োজনীয় শব্দ বা লাইন কেটে দেওয়া",
+    "meaningEn": "To cross out or delete a written word or line with a pen.",
+    "synonyms": ["cross out", "strike through"],
+    "examples": [
+      {
+        "en": "Please pen through the first redundant sentence on the draft.",
+        "bn": "অনুগ্রহ করে খসড়ার প্রথম অপ্রয়োজনীয় বাক্যটি কেটে দিন।"
+      },
+      {
+        "en": "The copyeditor penned through three misspelled names.",
+        "bn": "কপি-সম্পাদক তিনটি ভুল বানানের নাম কেটে দিয়েছেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Pen _____ the incorrect figure and write the verified total beside it.",
+      "options": ["across", "at", "to", "through"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Persist {{in}} (doing sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো আচরণ বা কাজে অটলভাবে বা জেদ ধরে চালিয়ে যাওয়া",
+    "meaningEn": "To continue firmly in a course of action or belief despite difficulty.",
+    "synonyms": ["persevere in", "insist on"],
+    "examples": [
+      {
+        "en": "Traditionalists often persist in following outdated methods.",
+        "bn": "রক্ষণশীলেরা প্রায়ই সেকেলে পদ্ধতি অনুসরণ করতে অনড় থাকেন।"
+      },
+      {
+        "en": "If he persists in making noise during class, he will lose marks.",
+        "bn": "ক্লাসে গোলমাল চালিয়ে গেলে তাঁর নম্বর কাটা যাবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He persisted _____ misunderstanding my plain explanation.",
+      "options": ["at", "on", "in", "about"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Pertinent {{to}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো বিষয়ের সাথে সরাসরি প্রাসঙ্গিক ও সংগতিপূর্ণ",
+    "meaningEn": "Directly related, relevant, or applicable to the matter at hand.",
+    "synonyms": ["relevant to", "germane to"],
+    "examples": [
+      {
+        "en": "Please give an example pertinent to the legal case we are reviewing.",
+        "bn": "আমরা যে মামলাটি পর্যালোচনা করছি তার সাথে প্রাসঙ্গিক একটি উদাহরণ দিন।"
+      },
+      {
+        "en": "He failed the viva because his answers were not pertinent to the questions.",
+        "bn": "তাঁর উত্তরগুলো প্রশ্নের সাথে প্রাসঙ্গিক না হওয়ায় তিনি পরীক্ষায় অকৃতকার্য হয়েছেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Your closing remark was not pertinent _____ the topic under debate.",
+      "options": ["as", "for", "in", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Pick {{off}} (sb/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "লক্ষ্য স্থির করে একে একে গুলি করা বা তুলে নেওয়া",
+    "meaningEn": "To shoot or remove targets one by one with precision.",
+    "synonyms": ["shoot down", "snipe"],
+    "examples": [
+      {
+        "en": "Security marksmen quickly picked off the escaping armed robber.",
+        "bn": "নিরাপত্তা বাহিনীর নিশানাবাজ দ্রুত পালিয়ে যাওয়া সশস্ত্র ডাকাতকে লক্ষ্য করে গুলি করলেন।"
+      },
+      {
+        "en": "The gardener picked off withered leaves from the rose bushes.",
+        "bn": "মালি গোলাপ গাছ থেকে শুকিয়ে যাওয়া পাতাগুলো বেছে সরিয়ে দিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Alert guards managed to pick _____ the fleeing intruder from the ridge.",
+      "options": ["of", "off", "out", "in"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Plead {{for}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "ন্যায়বিচার, ক্ষমা বা সাহায্যের জন্য আকুল আবেদন করা",
+    "meaningEn": "To make an emotional or earnest appeal for something.",
+    "synonyms": ["appeal for", "beg for"],
+    "examples": [
+      {
+        "en": "He pleaded earnestly with the magistrate for justice.",
+        "bn": "ন্যায়বিচারের জন্য তিনি ম্যাজিস্ট্রেটের কাছে আকুল মিনতি করলেন।"
+      },
+      {
+        "en": "Community leaders pleaded for extra flood shelters before monsoon.",
+        "bn": "বর্ষার আগে সমাজনেতারা অতিরিক্ত আশ্রয়কেন্দ্রের জন্য আবেদন জানালেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The defense counsel pleaded passionately _____ clemency.",
+      "options": ["on", "in", "for", "from"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Pleased {{at}} (news/event)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো সংবাদ, ঘটনা বা অর্জনে আনন্দিত হওয়া",
+    "meaningEn": "Happy or delighted by news, a situation, or an occurrence.",
+    "synonyms": ["delighted at", "glad at"],
+    "relatedForms": ["Compare: Pleased with (sb/sth)"],
+    "examples": [
+      {
+        "en": "Everyone was pleased at the news of her safe return.",
+        "bn": "তাঁর নিরাপদে ফিরে আসার খবরে সবাই আনন্দিত হয়েছিলেন।"
+      },
+      {
+        "en": "The villagers were pleased at the rapid completion of the footbridge.",
+        "bn": "পদচারী সেতুটির দ্রুত নির্মাণে গ্রামবাসীরা খুশি হয়েছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We were genuinely pleased _____ the encouraging news.",
+      "options": ["at", "under", "on", "of"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Pleased {{with}} (sb/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও কাজ, ব্যবহার বা কোনো বস্তুতে খুশি ও সন্তুষ্ট",
+    "meaningEn": "Satisfied or happy with someone or something concrete.",
+    "synonyms": ["satisfied with", "happy with"],
+    "relatedForms": ["Compare: Pleased at (news/event)"],
+    "examples": [
+      {
+        "en": "The supervisor said he was very pleased with my fieldwork.",
+        "bn": "তত্ত্বাবধায়ক বললেন যে তিনি আমার মাঠ পর্যায়ের কাজে খুবই সন্তুষ্ট।"
+      },
+      {
+        "en": "Are you pleased with the layout of the new handbook?",
+        "bn": "নতুন হ্যান্ডবুকটির বিন্যাসে আপনি কি সন্তুষ্ট?"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The client was thoroughly pleased _____ our team's workmanship.",
+      "options": ["for", "under", "on", "with"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Point {{out}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "ভুল, তথ্য বা স্থান নির্দেশ করা বা চিহ্নিত করে দেখানো",
+    "meaningEn": "To direct attention to or identify a mistake, fact, or location.",
+    "synonyms": ["indicate", "highlight"],
+    "examples": [
+      {
+        "en": "Calculational mistakes should be pointed out clearly in student work.",
+        "bn": "শিক্ষার্থীদের খাতায় হিসাবের ভুলগুলো স্পষ্টভাবে চিহ্নিত করে দেওয়া উচিত।"
+      },
+      {
+        "en": "The guide pointed out the historic observatory on the hill.",
+        "bn": "পথপ্রদর্শক পাহাড়ের ওপরের ঐতিহাসিক মানমন্দিরটি দেখিয়ে দিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The suspect's hiding place was pointed _____ to the detective.",
+      "options": ["in", "up", "out", "on"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Popular {{with}} (sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো শ্রেণির মানুষ বা পাঠকের কাছে জনপ্রিয়",
+    "meaningEn": "Liked, admired, or enjoyed by a particular group of people.",
+    "synonyms": ["well-liked by", "favored by"],
+    "examples": [
+      {
+        "en": "The novelist was immensely popular with young university readers.",
+        "bn": "ঔপন্যাসিকটি তরুণ বিশ্ববিদ্যালয় পাঠকদের কাছে অত্যন্ত জনপ্রিয় ছিলেন।"
+      },
+      {
+        "en": "He is popular with all his neighbors for his helpfulness.",
+        "bn": "সাহায্যপরায়ণ স্বভাবের জন্য তিনি সব প্রতিবেশীর কাছে জনপ্রিয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The approachable teacher is very popular _____ his students.",
+      "options": ["at", "upon", "with", "to"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Pore {{over}} (books/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "গভীর মনোযোগ সহকারে বই পড়া বা নথিপত্র পরীক্ষা করা",
+    "meaningEn": "To read or examine books, maps, or documents with intense focus.",
+    "synonyms": ["study closely", "peruse"],
+    "examples": [
+      {
+        "en": "On the night before finals, she was seen poring over her lecture notes.",
+        "bn": "ফাইনাল পরীক্ষার আগের রাতে তাঁকে গভীর মনোযোগে লেকচার নোট পড়তে দেখা গিয়েছিল।"
+      },
+      {
+        "en": "Architects pored over the blueprints for hours to verify every measurement.",
+        "bn": "প্রতিটি মাপ যাচাই করতে স্থপতিরা ঘণ্টার পর ঘণ্টা নীলনকশা পরীক্ষা করলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The researcher spent all evening poring _____ medieval maps.",
+      "options": ["into", "through", "over", "at"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Pour (sth) {{into}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "পাত্র বা কাপের মধ্যে কোনো তরল ঢালা",
+    "meaningEn": "To cause a liquid or substance to flow steadily into a container.",
+    "synonyms": ["decant into"],
+    "examples": [
+      {
+        "en": "He carefully poured hot tea from the kettle into the ceramic mug.",
+        "bn": "তিনি কেতলি থেকে সাবধানে সিরামিকের মগে গরম চা ঢাললেন।"
+      },
+      {
+        "en": "Pour the chilled milk slowly into the mixing bowl.",
+        "bn": "ঠান্ডা দুধ ধীরে ধীরে মিক্সিং বাটিতে ঢেলে দিন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She poured steaming cardamom tea _____ the clay cup.",
+      "options": ["into", "on", "to", "at"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Prefer (sth) {{to}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "একটির চেয়ে অন্যটিকে অধিকতর পছন্দ করা",
+    "meaningEn": "To like or choose one thing more than another.",
+    "synonyms": ["favor over"],
+    "relatedForms": ["Compare: Preferable to (sth) (adj.)"],
+    "examples": [
+      {
+        "en": "She prefers quiet morning reading to late-night television.",
+        "bn": "রাতের টেলিভিশন দেখার চেয়ে সে সকালের শান্ত পরিবেশে পড়াশোনা বেশি পছন্দ করে।"
+      },
+      {
+        "en": "Many donors prefer funding rural clinics to organizing galas.",
+        "bn": "অনেক দাতা আনুষ্ঠানিক ভোজের চেয়ে গ্রামীণ ক্লিনিকে অর্থায়ন করা বেশি পছন্দ করেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She prefers short stories _____ lengthy novels.",
+      "options": ["than", "of", "for", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Preferable {{to}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "অন্য কিছুর তুলনায় অধিকতর পছন্দযোগ্য বা শ্রেয়",
+    "meaningEn": "More desirable, suitable, or worthy of choice than another.",
+    "synonyms": ["better than", "superior to"],
+    "relatedForms": ["Compare: Prefer (sth) to (sth) (v.)"],
+    "examples": [
+      {
+        "en": "Honest failure is far preferable to dishonorable triumph.",
+        "bn": "অসম্মানজনক জয়ের চেয়ে সৎ ব্যর্থতা অনেক বেশি শ্রেয়।"
+      },
+      {
+        "en": "Freshly brewed tea is preferable to sugary bottled drinks.",
+        "bn": "চিনিযুক্ত বোতলজাত পানীয়ের চেয়ে সদ্য বানানো চা অধিকতর পছন্দযোগ্য।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Honorable poverty is preferable _____ ill-gotten luxury.",
+      "options": ["for", "to", "after", "than"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Prejudice {{against}} (sb/sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কারও বা কোনো বিষয়ের বিরুদ্ধে বিরূপ মনোভাব বা কুসংস্কার",
+    "meaningEn": "An unfair, preconceived dislike or bias against someone or something.",
+    "synonyms": ["bias against"],
+    "relatedForms": ["Also: Prejudiced against (adj.)"],
+    "examples": [
+      {
+        "en": "An ignorant mind often holds prejudice against unfamiliar ideas.",
+        "bn": "অজ্ঞ মন প্রায়ই অপরিচিত ধারণার বিরুদ্ধে বিরূপ মনোভাব পোষণ করে।"
+      },
+      {
+        "en": "Education helps free society from prejudice against minority groups.",
+        "bn": "শিক্ষা সমাজকে সংখ্যালঘু গোষ্ঠীর প্রতি কুসংস্কার থেকে মুক্ত করতে সাহায্য করে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Progressive thinkers harbor no prejudice _____ female education.",
+      "options": ["over", "on", "against", "for"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Present (sb) {{with}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে কোনো পুরস্কার বা উপহার প্রদান করা",
+    "meaningEn": "To give a gift, prize, or formal award to someone.",
+    "synonyms": ["award with", "gift with"],
+    "examples": [
+      {
+        "en": "I presented her with an illustrated edition of Bengali poems.",
+        "bn": "আমি তাঁকে বাংলা কবিতার একটি সচিত্র সংস্করণ উপহার দিলাম।"
+      },
+      {
+        "en": "The dean presented the top graduate with a gold medal.",
+        "bn": "ডিন শীর্ষ স্নাতককে একটি স্বর্ণপদক প্রদান করেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The principal presented the retiring teacher _____ a silver plaque.",
+      "options": ["with", "by", "for", "in"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Preside {{over}} (meeting/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো সভা বা অনুষ্ঠানে সভাপতিত্ব করা বা দায়িত্ব নেওয়া",
+    "meaningEn": "To act as chairperson or be in charge of a meeting or ceremony.",
+    "synonyms": ["chair", "head"],
+    "examples": [
+      {
+        "en": "The Vice-Chancellor presided over the annual convocation ceremony.",
+        "bn": "উপাচার্য বার্ষিক সমাবর্তন অনুষ্ঠানে সভাপতিত্ব করেন।"
+      },
+      {
+        "en": "Who will preside over tomorrow's budget review session?",
+        "bn": "আগামীকালের বাজেট পর্যালোচনা সভায় কে সভাপতিত্ব করবেন?"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The senior chairperson presided _____ the afternoon Senate session.",
+      "options": ["at", "over", "of", "in"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Prevail {{over/against}} (sb/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "অন্যায় বা প্রতিপক্ষকে পরাজিত করে জয়ী হওয়া",
+    "meaningEn": "To triumph, win, or prove stronger against opposition or difficulty.",
+    "synonyms": ["triumph over", "overcome"],
+    "relatedForms": ["Compare: Prevail upon/on (sb)"],
+    "examples": [
+      {
+        "en": "Truth and perseverance will ultimately prevail over falsehood.",
+        "bn": "সত্য ও অধ্যবসায় শেষ পর্যন্ত মিথ্যার উপর জয়ী হবে।"
+      },
+      {
+        "en": "Calm diplomacy prevailed against rising regional tensions.",
+        "bn": "ক্রমবর্ধমান আঞ্চলিক উত্তেজনার বিপরীতে শান্ত কূটনীতি জয়ী হয়েছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Justice and virtue will surely prevail _____ malice in the end.",
+      "options": ["over", "on", "with", "to"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Prevail {{upon/on}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে বুঝিয়ে-শুনিয়ে কোনো কিছু করতে রাজি করানো",
+    "meaningEn": "To persuade someone to agree or do something.",
+    "synonyms": ["persuade", "convince"],
+    "relatedForms": ["Compare: Prevail over/against (sb/sth)"],
+    "examples": [
+      {
+        "en": "I prevailed upon my friend to join the morning walk.",
+        "bn": "সকালের হাঁটায় যোগ দিতে আমি বন্ধুকে বুঝিয়ে রাজি করালাম।"
+      },
+      {
+        "en": "Even after hours of talking, we could not prevail on him to stay.",
+        "bn": "ঘণ্টার পর ঘণ্টা কথা বলেও আমরা তাঁকে থাকার জন্য রাজি করাতে পারিনি।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We finally prevailed _____ the reluctant speaker to attend.",
+      "options": ["over", "with", "upon", "against"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Pride {{in}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো অর্জন বা গুণের জন্য গর্ববোধ বা গৌরব",
+    "meaningEn": "A feeling of deep pleasure or satisfaction derived from achievements or qualities.",
+    "synonyms": [],
+    "relatedForms": ["Compare: Pride (oneself) upon/on (sth)"],
+    "examples": [
+      {
+        "en": "Karim takes quiet pride in his handmade wooden furniture.",
+        "bn": "করিম তাঁর হাতে তৈরি কাঠের আসবাবপত্র নিয়ে নীরব গর্ববোধ করেন।"
+      },
+      {
+        "en": "Mukti took great pride in her team's clean victory.",
+        "bn": "মুক্তি তার দলের পরিচ্ছন্ন জয়ে অত্যন্ত গর্ববোধ করেছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Every craftsman takes genuine pride _____ careful workmanship.",
+      "options": ["in", "for", "on", "at"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Pride (oneself) {{upon/on}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো গুণ, সৌন্দর্য বা দক্ষতার জন্য নিজেকে নিয়ে গর্ব করা",
+    "meaningEn": "To feel or show special pride in one's own ability or trait.",
+    "synonyms": ["boast of"],
+    "relatedForms": ["Compare: Pride in (sth) (n.)"],
+    "examples": [
+      {
+        "en": "He prides himself on remaining calm during an emergency.",
+        "bn": "জরুরি অবস্থাতেও শান্ত থাকার ক্ষমতার জন্য তিনি গর্ববোধ করেন।"
+      },
+      {
+        "en": "The host prided himself upon his punctual hospitality.",
+        "bn": "আয়োজক তাঁর সময়নিষ্ঠ আতিথেয়তা নিয়ে গর্ব করতেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She prides herself _____ her fluent translation skills.",
+      "options": ["in", "of", "for", "on"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Prior {{to}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো নির্দিষ্ট সময় বা ঘটনার পূর্বে বা আগে",
+    "meaningEn": "Existing or happening before a particular time or event.",
+    "synonyms": ["previous to", "before"],
+    "examples": [
+      {
+        "en": "All forms must be submitted prior to the commencement of classes.",
+        "bn": "ক্লাস শুরুর পূর্বেই সমস্ত ফরম জমা দিতে হবে।"
+      },
+      {
+        "en": "Passengers should arrive an hour prior to departure.",
+        "bn": "যাত্রা শুরুর এক ঘণ্টা আগেই যাত্রীদের পৌঁছানো উচিত।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Applications must reach the office prior _____ the final deadline.",
+      "options": ["for", "against", "to", "by"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Profit {{by/from}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "অভিজ্ঞতা বা সুযোগ থেকে শিক্ষা বা সুবিধা লাভ করা",
+    "meaningEn": "To gain an advantage, lesson, or benefit from something.",
+    "synonyms": ["benefit from", "gain from"],
+    "examples": [
+      {
+        "en": "He did not profit by his earlier experience in the workshop.",
+        "bn": "কর্মশালার পূর্বের অভিজ্ঞতা থেকে সে কোনো শিক্ষা নিতে পারেনি।"
+      },
+      {
+        "en": "Young readers can profit greatly from classic biographies.",
+        "bn": "তরুণ পাঠকেরা ধ্রুপদি জীবনীগ্রন্থ থেকে প্রচুর উপকৃত হতে পারে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Wise students always profit _____ constructive feedback.",
+      "options": ["in", "with", "from", "at"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Prone {{to}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছুর প্রতি প্রবণ, আসক্ত বা সহজেই আক্রান্ত হয় এমন",
+    "meaningEn": "Likely to suffer from, experience, or do something undesirable.",
+    "synonyms": ["inclined to", "liable to", "susceptible to"],
+    "examples": [
+      {
+        "en": "People who avoid exercise are often prone to lethargy.",
+        "bn": "যারা ব্যায়াম এড়িয়ে চলে, তারা প্রায়ই অলসতাপ্রবণ হয়।"
+      },
+      {
+        "en": "Low-lying coastal roads are prone to monsoon flooding.",
+        "bn": "নিচু উপকূলীয় সড়কগুলো বর্ষার বন্যায় তলিয়ে যাওয়ার ঝুঁকিতে থাকে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Careless drivers are far more prone _____ winter accidents.",
+      "options": ["for", "to", "with", "at"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Proud {{of}} (sb/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও বা কোনো অর্জনের জন্য গর্বিত",
+    "meaningEn": "Feeling deep pleasure or satisfaction over an achievement or person.",
+    "synonyms": ["vain of", "boastful of"],
+    "examples": [
+      {
+        "en": "We are justly proud of our Nobel laureate scholars and writers.",
+        "bn": "আমাদের নোবেলজয়ী গবেষক ও লেখকদের নিয়ে আমরা যথার্থই গর্বিত।"
+      },
+      {
+        "en": "He was rightly proud of earning the scholarship through hard work.",
+        "bn": "কঠোর পরিশ্রমের মাধ্যমে বৃত্তি অর্জন করে তিনি যথার্থই গর্বিত ছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Her parents are immensely proud _____ her steady perseverance.",
+      "options": ["of", "for", "at", "in"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "P",
+    "pattern": "Provide (sb) {{with}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে প্রয়োজনীয় জিনিস প্রদান বা সরবরাহ করা",
+    "meaningEn": "To supply or equip someone with something needed.",
+    "synonyms": ["supply with", "equip with"],
+    "examples": [
+      {
+        "en": "A dedicated bodyguard provides the diplomat with protection.",
+        "bn": "একজন নিবেদিত দেহরক্ষী কূটনীতিককে নিরাপত্তা প্রদান করেন।"
+      },
+      {
+        "en": "The library provides students with quiet study rooms.",
+        "bn": "গ্রন্থাগারটি শিক্ষার্থীদের নীরব অধ্যয়ন কক্ষ সরবরাহ করে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The relief agency provided flood victims _____ clean water.",
+      "options": ["with", "on", "at", "to"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "Q",
+    "pattern": "Quick {{at}} (figures/maths)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "অংক বা ব্যবহারিক কাজে চটপটে ও দ্রুত",
+    "meaningEn": "Clever, fast, and accurate at calculating or doing something practical.",
+    "synonyms": ["fast at", "adept at"],
+    "relatedForms": ["Compare: Quick of (understanding)"],
+    "examples": [
+      {
+        "en": "Roman is remarkably quick at mental mathematics and figures.",
+        "bn": "রোমান মানসিক গণিত ও হিসাব-নিকাশে অসাধারণ চটপটে।"
+      },
+      {
+        "en": "She is quick at spotting inconsistencies in financial tables.",
+        "bn": "আর্থিক সারণির অসংগতি ধরতে তিনি অত্যন্ত তৎপর।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The young accountant is remarkably quick _____ figures.",
+      "options": ["for", "at", "of", "over"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "Q",
+    "pattern": "Quick {{of}} (understanding)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছু দ্রুত বুঝতে বা উপলব্ধি করতে সক্ষম",
+    "meaningEn": "Mentally sharp and able to grasp new ideas rapidly.",
+    "synonyms": ["sharp of"],
+    "relatedForms": ["Compare: Quick at (figures/maths)"],
+    "examples": [
+      {
+        "en": "Sheela is quick of understanding and rarely needs a hint twice.",
+        "bn": "শীলা খুব দ্রুত বুঝতে পারে এবং খুব কমই দুবার ইঙ্গিতের প্রয়োজন হয়।"
+      },
+      {
+        "en": "Children who read widely grow quick of comprehension.",
+        "bn": "যে শিশুরা ব্যাপকভাবে পড়াশোনা করে তারা দ্রুত অনুধাবনে দক্ষ হয়ে ওঠে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "My younger cousin is notably quick _____ understanding complex rules.",
+      "options": ["at", "in", "for", "of"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "React {{against}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো অন্যায় বা অবস্থার বিরুদ্ধে প্রতিক্রিয়া ব্যক্ত করা",
+    "meaningEn": "To respond with opposition or resistance to something.",
+    "synonyms": ["rebel against", "oppose"],
+    "examples": [
+      {
+        "en": "Citizens quickly reacted against the unfair hike in bridge tolls.",
+        "bn": "সেতু টোলের অন্যায় বৃদ্ধির বিরুদ্ধে নাগরিকেরা দ্রুত প্রতিক্রিয়া দেখিয়েছেন।"
+      },
+      {
+        "en": "His remarks provoked the students to react against the rule.",
+        "bn": "তাঁর মন্তব্য শিক্ষার্থীদের নিয়মটির বিরুদ্ধে প্রতিক্রিয়া জানাতে প্ররোচিত করেছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Workers strongly reacted _____ the sudden cut in safety breaks.",
+      "options": ["for", "against", "at", "with"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Recline {{on}} (a couch/sofa)",
+    "partOfSpeech": "verb",
+    "meaningBn": "সোফা বা আসনে আরাম করে হেলান দেওয়া",
+    "meaningEn": "To lean or lie back comfortably on a seat, sofa, or cushion.",
+    "synonyms": ["lean on", "lounge on"],
+    "examples": [
+      {
+        "en": "After returning from the garden, he reclined on the cane sofa.",
+        "bn": "বাগান থেকে ফিরে তিনি বেতের সোফায় হেলান দিলেন।"
+      },
+      {
+        "en": "She reclined on the cushioned bench with a cup of tea.",
+        "bn": "চায়ের কাপ হাতে তিনি গদিওয়ালা বেঞ্চে আরাম করে হেলান দিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The tired traveler reclined _____ the cushioned sofa.",
+      "options": ["in", "on", "to", "by"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Recommend {{for}} (post/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো পদ বা পুরস্কারের জন্য কারও নাম সুপারিশ করা",
+    "meaningEn": "To endorse someone as suitable for a job, post, or honor.",
+    "synonyms": ["endorse for", "nominate for"],
+    "relatedForms": ["Compare: Recommend (sth) to (sb)"],
+    "examples": [
+      {
+        "en": "The professor warmly recommended her for the research fellowship.",
+        "bn": "অধ্যাপক গবেষণা ফেলোশিপের জন্য তাঁর নাম সাদরে সুপারিশ করলেন।"
+      },
+      {
+        "en": "Our department recommended two seniors for the teaching award.",
+        "bn": "আমাদের বিভাগ শিক্ষকতা পুরস্কারের জন্য দুজন জ্যেষ্ঠের নাম সুপারিশ করেছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "His supervisor recommended him _____ the senior analyst vacancy.",
+      "options": ["to", "for", "with", "at"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Recommend (sth) {{to}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও নিকট কোনো প্রস্তাব বা ব্যবস্থা সুপারিশ করা",
+    "meaningEn": "To suggest or advise someone to accept a plan, book, or person.",
+    "synonyms": ["suggest to", "advise to"],
+    "relatedForms": ["Compare: Recommend for (post/sth)"],
+    "examples": [
+      {
+        "en": "He recommended the draft constitution to the review committee.",
+        "bn": "তিনি পর্যালোচনা কমিটির কাছে খসড়া সংবিধানটি সুপারিশ করেছিলেন।"
+      },
+      {
+        "en": "Which introductory grammar book would you recommend to beginners?",
+        "bn": "নতুন শিক্ষার্থীদের জন্য আপনি কোন প্রাথমিক ব্যাকরণ বইটি সুপারিশ করবেন?"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The panel recommended the revised charter _____ the board.",
+      "options": ["of", "in", "to", "for"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Reduce {{to}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো খারাপ বা ক্ষুদ্র অবস্থায় রূপান্তরিত বা পরিণত করা",
+    "meaningEn": "To bring someone or something down to a simpler or worse condition.",
+    "synonyms": ["bring down to", "convert to"],
+    "examples": [
+      {
+        "en": "Protracted illness had reduced the athlete to a mere shadow.",
+        "bn": "দীর্ঘ অসুস্থতা ক্রীড়াবিদটিকে কেবল ছায়ায় পরিণত করেছিল।"
+      },
+      {
+        "en": "The wildfire reduced the dry timber cabin to ashes within minutes.",
+        "bn": "দাবানল কয়েক মিনিটের মধ্যেই শুকনো কাঠের কুটিরটিকে ছাইয়ে পরিণত করল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Years of neglect reduced the historic mansion _____ ruins.",
+      "options": ["into", "in", "to", "from"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Rejoice {{at}} (success/news)",
+    "partOfSpeech": "verb",
+    "meaningBn": "সাফল্য বা সুখবরে উল্লসিত হওয়া ও আনন্দ করা",
+    "meaningEn": "To feel or show great joy because of a happy event or success.",
+    "synonyms": ["delight in", "celebrate"],
+    "examples": [
+      {
+        "en": "We all rejoiced at her hard-won success in the national exam.",
+        "bn": "জাতীয় পরীক্ষায় তাঁর কষ্টার্জিত সাফল্যে আমরা সবাই উল্লসিত হয়েছিলাম।"
+      },
+      {
+        "en": "The town rejoiced at the reopening of the repaired railway bridge.",
+        "bn": "মেরামত করা রেলসেতুটি পুনরায় চালু হওয়ায় শহরবাসী আনন্দ প্রকাশ করেছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Everyone rejoiced _____ the news of his full recovery.",
+      "options": ["for", "to", "with", "at"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Related {{to}} (sb/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও সাথে আত্মীয়তা সূত্রে বা বিষয়ের সাথে সম্পর্কিত",
+    "meaningEn": "Connected by family, marriage, or logical association.",
+    "synonyms": ["connected to", "kin to"],
+    "examples": [
+      {
+        "en": "We are closely related to each other by marriage.",
+        "bn": "বৈবাহিক সূত্রে আমরা পরস্পরের সাথে ঘনিষ্ঠভাবে সম্পর্কিত।"
+      },
+      {
+        "en": "These two historical chapters are closely related to one another.",
+        "bn": "এই দুটি ঐতিহাসিক অধ্যায় পরস্পরের সাথে নিবিড়ভাবে সম্পর্কিত।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Are you related _____ the visiting historian?",
+      "options": ["by", "with", "to", "for"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Relevant {{to}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "আলোচ্য বিষয়ের সাথে প্রাসঙ্গিক ও যুক্তিসংগত",
+    "meaningEn": "Closely connected or appropriate to the matter being discussed.",
+    "synonyms": ["pertinent to", "germane to"],
+    "examples": [
+      {
+        "en": "Your answer must be strictly relevant to the question asked.",
+        "bn": "আপনার উত্তর অবশ্যই জিজ্ঞাসিত প্রশ্নের সাথে প্রাসঙ্গিক হতে হবে।"
+      },
+      {
+        "en": "Keep all supporting evidence relevant to the audit inquiry.",
+        "bn": "নিরীক্ষা তদন্তের সাথে প্রাসঙ্গিক সমস্ত প্রমাণপত্র সংরক্ষণ করুন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Your long digression was not relevant _____ the point at issue.",
+      "options": ["through", "with", "by", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Relieve (sb) {{of}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে বোঝা, চাপ, ব্যথা বা দায়িত্ব থেকে মুক্ত করা",
+    "meaningEn": "To free someone from pain, anxiety, a burden, or a duty.",
+    "synonyms": ["free from", "ease of"],
+    "examples": [
+      {
+        "en": "The extra volunteer relieved the nurse of her night-shift duties.",
+        "bn": "অতিরিক্ত স্বেচ্ছাসেবক সেবিকাকে রাতের পালা সামলানোর ভার থেকে মুক্ত করলেন।"
+      },
+      {
+        "en": "Warm tea helped relieve the hiker of his lingering chill.",
+        "bn": "গরম চা পর্বতারোহীর দীর্ঘস্থায়ী শীতভাব দূর করতে সাহায্য করল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Sharing the workload relieved her _____ constant stress.",
+      "options": ["from", "of", "with", "by"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Remind (sb) {{of}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে কোনো প্রতিশ্রুতি, কথা বা ঘটনা মনে করিয়ে দেওয়া",
+    "meaningEn": "To cause someone to remember a promise, appointment, or past event.",
+    "synonyms": ["jog memory of"],
+    "examples": [
+      {
+        "en": "I reminded him of his earlier promise to return the notes.",
+        "bn": "নোটগুলো ফেরত দেওয়ার বিষয়ে তাঁর আগের প্রতিশ্রুতির কথা আমি তাঁকে মনে করিয়ে দিলাম।"
+      },
+      {
+        "en": "My wife kindly reminds me of every medical appointment.",
+        "bn": "আমার স্ত্রী সদয়ভাবে আমাকে প্রতিটি ডাক্তারি সাক্ষাতের কথা মনে করিয়ে দেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Apara reminded him _____ their afternoon rendezvous.",
+      "options": ["of", "to", "for", "by"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Render (sth) {{into}} (language)",
+    "partOfSpeech": "verb",
+    "meaningBn": "এক ভাষা থেকে অন্য ভাষায় অনুবাদ বা ভাষান্তর করা",
+    "meaningEn": "To translate written or spoken text from one language into another.",
+    "synonyms": ["translate into"],
+    "examples": [
+      {
+        "en": "Please render this classical passage into idiomatic Bengali.",
+        "bn": "অনুগ্রহ করে এই ধ্রুপদি অনুচ্ছেদটি সাবলীল বাংলায় অনুবাদ করুন।"
+      },
+      {
+        "en": "The poet rendered several folk ballads into clear English verse.",
+        "bn": "কবি বেশ কয়েকটি লোকগাথা সহজ ইংরেজি পদ্যে অনুবাদ করেছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Render the short passage _____ clear Bengali.",
+      "options": ["to", "into", "on", "in"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Renowned {{for}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো গুণ বা অর্জনের জন্য বিখ্যাত ও প্রসিদ্ধ",
+    "meaningEn": "Famous and widely admired for a special quality or achievement.",
+    "synonyms": ["famous for", "noted for", "celebrated for"],
+    "examples": [
+      {
+        "en": "Tina is renowned across the campus for her clear oratory.",
+        "bn": "টিনা পুরো ক্যাম্পাসে তাঁর স্পষ্ট বাগ্মিতার জন্য সুপরিচিত।"
+      },
+      {
+        "en": "Sylhet is renowned for its lush green tea gardens.",
+        "bn": "সিলেট তার সবুজ চা-বাগানের জন্য বিখ্যাত।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The coastal town is renowned _____ its traditional handloom textiles.",
+      "options": ["with", "of", "in", "for"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Repent {{of}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কৃতকর্ম বা ভুলের জন্য অনুতাপ ও অনুশোচনা করা",
+    "meaningEn": "To feel or express sincere remorse or regret for a past wrong.",
+    "synonyms": ["regret", "atone for"],
+    "relatedForms": ["Also: Repentant of (adj.)"],
+    "examples": [
+      {
+        "en": "You should sincerely repent of your thoughtless misdeeds.",
+        "bn": "তোমার অবিবেচনাপ্রসূত অন্যায়ের জন্য আন্তরিকভাবে অনুতপ্ত হওয়া উচিত।"
+      },
+      {
+        "en": "He had to repent of speaking so harshly to his junior.",
+        "bn": "কনিষ্ঠের সাথে এত কঠোরভাবে কথা বলার জন্য তাঁকে অনুশোচনা করতে হয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Everyone should sincerely repent _____ what they have done wrong.",
+      "options": ["at", "of", "for", "from"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Rescue (sb) {{from}} (danger/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "বিপদ বা বন্দিদশা থেকে কাউকে উদ্ধার করা",
+    "meaningEn": "To save someone from a dangerous, harmful, or difficult situation.",
+    "synonyms": ["save from", "deliver from"],
+    "examples": [
+      {
+        "en": "The alert firefighter rescued the child from the smoky room.",
+        "bn": "সতর্ক অগ্নিনির্বাপক কর্মী ধোঁয়ায় ভরা ঘর থেকে শিশুটিকে উদ্ধার করেছেন।"
+      },
+      {
+        "en": "Coast guards rescued six fishermen from the drifting boat.",
+        "bn": "কোস্টগার্ড ভাসমান নৌকা থেকে ছয় জেলেকে উদ্ধার করেছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Quick-thinking bystanders rescued the toddler _____ danger.",
+      "options": ["of", "from", "on", "at"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Resolved {{upon}} (doing sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছু করতে দৃঢ়সংকল্পবদ্ধ বা মনস্থিরকৃত",
+    "meaningEn": "Firmly determined to carry out a plan or course of action.",
+    "synonyms": ["bent upon", "determined on", "intent on"],
+    "examples": [
+      {
+        "en": "He is resolved upon completing his thesis before winter.",
+        "bn": "শীতের আগেই তাঁর অভিসন্দর্ভ শেষ করতে তিনি দৃঢ়সংকল্পবদ্ধ।"
+      },
+      {
+        "en": "The committee was resolved upon reforming the admission test.",
+        "bn": "কমিটি ভর্তি পরীক্ষা সংস্কারে দৃঢ়প্রতিজ্ঞ ছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She was firmly resolved _____ going ahead with the field study.",
+      "options": ["to", "upon", "at", "for"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Responsible {{for}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কাজ বা ফলাফলের জন্য দায়ী",
+    "meaningEn": "Having the duty or blame for causing or managing something.",
+    "synonyms": ["accountable for", "answerable for"],
+    "relatedForms": ["Compare: Responsible to (sb)"],
+    "examples": [
+      {
+        "en": "Every driver must be held responsible for his own actions on the road.",
+        "bn": "সড়কে প্রতিটি চালককেই তাঁর নিজ নিজ কাজের জন্য দায়ী হতে হবে।"
+      },
+      {
+        "en": "The facility manager is responsible for fire drill readiness.",
+        "bn": "অগ্নিনির্বাপণ মহড়ার প্রস্তুতির জন্য ফ্যাসিলিটি ম্যানেজার দায়ী।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Each committee member is responsible _____ checking their own section.",
+      "options": ["for", "to", "of", "at"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Responsible {{to}} (sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো ব্যক্তি বা কর্তৃপক্ষের নিকট জবাবদিহি করতে বাধ্য",
+    "meaningEn": "Required to report to or answer to a superior or authority.",
+    "synonyms": ["accountable to", "answerable to"],
+    "relatedForms": ["Compare: Responsible for (sth)"],
+    "examples": [
+      {
+        "en": "You are directly responsible to your immediate supervisor.",
+        "bn": "আপনি সরাসরি আপনার নিকটতম তত্ত্বাবধায়কের কাছে জবাবদিহি করতে বাধ্য।"
+      },
+      {
+        "en": "The treasurer is responsible to the elected board of trustees.",
+        "bn": "কোষাধ্যক্ষ নির্বাচিত ট্রাস্টি বোর্ডের কাছে দায়বদ্ধ।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Junior analysts are responsible _____ the division director.",
+      "options": ["of", "to", "for", "into"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Rest {{upon}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো ভিত্তি বা শর্তের উপর নির্ভর করা",
+    "meaningEn": "To depend on or be based upon a condition, promise, or fact.",
+    "synonyms": ["depend upon", "rely upon"],
+    "relatedForms": ["Compare: Rest with (sb)"],
+    "examples": [
+      {
+        "en": "I rest upon your solemn promise to arrive on schedule.",
+        "bn": "সময়মতো পৌঁছানোর বিষয়ে আপনার দৃঢ় প্রতিশ্রুতির উপর আমি নির্ভর করছি।"
+      },
+      {
+        "en": "The entire legal argument rests upon two verified documents.",
+        "bn": "পুরো আইনি যুক্তিটি দুটি যাচাইকৃত নথির উপর নির্ভর করে আছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Their scientific claim rests _____ solid experimental data.",
+      "options": ["with", "in", "upon", "for"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Rest {{with}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "চূড়ান্ত সিদ্ধান্ত বা দায়িত্ব কারও হাতে নির্ভর করা",
+    "meaningEn": "To be someone's responsibility or within someone's power to decide.",
+    "synonyms": ["lie with"],
+    "relatedForms": ["Compare: Rest upon (sth)"],
+    "examples": [
+      {
+        "en": "The final decision rests solely with the admissions board.",
+        "bn": "চূড়ান্ত সিদ্ধান্ত সম্পূর্ণভাবে ভর্তি বোর্ডের উপর নির্ভর করছে।"
+      },
+      {
+        "en": "Whether to postpone the field trip rests with the dean.",
+        "bn": "শিক্ষা সফর স্থগিত করা হবে কি না, সে সিদ্ধান্ত ডিনের হাতে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The final choice rests entirely _____ you.",
+      "options": ["on", "in", "with", "at"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Result {{from}} (cause)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কারণ থেকে ফলাফল সৃষ্টি হওয়া বা উৎপন্ন হওয়া",
+    "meaningEn": "To happen as an effect or consequence of a prior cause.",
+    "synonyms": ["arise from", "stem from"],
+    "relatedForms": ["Compare: Result in (outcome)"],
+    "examples": [
+      {
+        "en": "Lasting success naturally results from steady, patient hard work.",
+        "bn": "নিরলস ও ধৈর্যশীল পরিশ্রম থেকেই স্থায়ী সাফল্য সৃষ্টি হয়।"
+      },
+      {
+        "en": "Tissue damage can result from prolonged exposure to X-rays.",
+        "bn": "দীর্ঘক্ষণ এক্স-রের সংস্পর্শে থাকলে টিস্যুর ক্ষতি হতে পারে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Many urban traffic jams result _____ poor signal timing.",
+      "options": ["in", "from", "of", "on"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Result {{in}} (outcome)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো পরিণতি বা ফলাফল ডেকে আনা",
+    "meaningEn": "To lead to or produce a particular final outcome.",
+    "synonyms": ["lead to", "culminate in"],
+    "relatedForms": ["Compare: Result from (cause)"],
+    "examples": [
+      {
+        "en": "Persistent frustration often results in avoidable conflict.",
+        "bn": "দীর্ঘস্থায়ী হতাশা প্রায়ই অনাকাঙ্ক্ষিত সংঘাতের জন্ম দেয়।"
+      },
+      {
+        "en": "Today's careless spending may result in severe hardship tomorrow.",
+        "bn": "আজকের অসতর্ক ব্যয় আগামীকাল তীব্র দুর্ভোগ ডেকে আনতে পারে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Careful preparation usually results _____ higher confidence.",
+      "options": ["at", "in", "of", "with"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Retire {{from}} (business/office)",
+    "partOfSpeech": "verb",
+    "meaningBn": "চাকরি বা ব্যবসা থেকে অবসর গ্রহণ করা",
+    "meaningEn": "To leave one's regular job, trade, or public office permanently.",
+    "synonyms": ["step down from"],
+    "relatedForms": ["Compare: Retire on (pension)", "Retire into (loneliness)", "Retire to (bed/place)"],
+    "examples": [
+      {
+        "en": "He retired from active business and moved to a quiet village.",
+        "bn": "তিনি সক্রিয় ব্যবসা থেকে অবসর নিয়ে একটি শান্ত গ্রামে চলে গেছেন।"
+      },
+      {
+        "en": "The veteran judge will retire from the bench next month.",
+        "bn": "প্রবীণ বিচারক আগামী মাসে বিচারাসন থেকে অবসর নেবেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "My uncle retired _____ civil service after thirty years.",
+      "options": ["from", "for", "of", "to"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Retire {{into}} (loneliness)",
+    "partOfSpeech": "verb",
+    "meaningBn": "জনসমাগম ছেড়ে নির্জনতা বা একাকিত্বে চলে যাওয়া",
+    "meaningEn": "To withdraw from public life into solitude or quiet reflection.",
+    "synonyms": ["withdraw into"],
+    "relatedForms": ["Compare: Retire from (business/office)", "Retire to (bed/place)"],
+    "examples": [
+      {
+        "en": "In his later years, the poet retired into peaceful loneliness.",
+        "bn": "জীবনের শেষভাগে কবি শান্ত নির্জনতায় চলে গিয়েছিলেন।"
+      },
+      {
+        "en": "After the hectic festival, she retired into quiet contemplation.",
+        "bn": "ব্যস্ত উৎসবের পর তিনি নীরব ধ্যানে মগ্ন হলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "In old age, the hermit retired _____ deep solitude.",
+      "options": ["on", "from", "into", "for"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Retire {{on}} (pension)",
+    "partOfSpeech": "verb",
+    "meaningBn": "পেনশন বা অবসর ভাতাসহ অবসর গ্রহণ করা",
+    "meaningEn": "To stop working and live on a retirement pension.",
+    "synonyms": [],
+    "relatedForms": ["Compare: Retire from (business/office)"],
+    "examples": [
+      {
+        "en": "After thirty-five years of teaching, she retired on a full pension.",
+        "bn": "পঁয়ত্রিশ বছর শিক্ষকতার পর তিনি পূর্ণ পেনশনে অবসর নিয়েছেন।"
+      },
+      {
+        "en": "The veteran clerk was glad to retire on a modest pension.",
+        "bn": "প্রবীণ কেরানিটি সামান্য পেনশন নিয়ে অবসর নিতে পেরে খুশি ছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He retired _____ a comfortable pension after decades of service.",
+      "options": ["from", "into", "to", "on"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Retire {{to}} (bed/place)",
+    "partOfSpeech": "verb",
+    "meaningBn": "বিশ্রামের জন্য শয্যাগ্রহণ করা বা শান্ত স্থানে চলে যাওয়া",
+    "meaningEn": "To go to bed for sleep or move to a quiet retreat.",
+    "synonyms": ["go to"],
+    "relatedForms": ["Compare: Retire from (business/office)", "Retire into (loneliness)"],
+    "examples": [
+      {
+        "en": "Feeling drowsy after midnight, he finally retired to bed.",
+        "bn": "মধ্যরাতের পর ঘুম ঘুম ভাব আসায় তিনি অবশেষে শুতে গেলেন।"
+      },
+      {
+        "en": "Her dream is to retire to a quiet cottage near the hills.",
+        "bn": "পাহাড়ের কাছে একটি শান্ত কুঁড়েঘরে অবসর কাটানো তাঁর স্বপ্ন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Exhausted from the journey, the guests retired early _____ bed.",
+      "options": ["in", "into", "to", "at"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Return {{from}} (place)",
+    "partOfSpeech": "verb",
+    "disambiguator": "come back out of a place",
+    "meaningBn": "কোনো স্থান বা ভ্রমণ থেকে ফিরে আসা",
+    "meaningEn": "To come back from a journey or a place visited.",
+    "synonyms": ["come back from"],
+    "relatedForms": ["Compare: Return to (place)"],
+    "examples": [
+      {
+        "en": "He has just returned from Brazil after two years of fieldwork.",
+        "bn": "দুই বছরের মাঠ পর্যায়ের কাজ শেষে তিনি সবেমাত্র ব্রাজিল থেকে ফিরেছেন।"
+      },
+      {
+        "en": "Kajal returned to Dhaka by plane from London.",
+        "bn": "কাজল লন্ডন থেকে বিমানে করে ঢাকায় ফিরেছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The researchers returned _____ the island before the storm hit.",
+      "options": ["to", "at", "from", "in"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Return {{to}} (place)",
+    "partOfSpeech": "verb",
+    "disambiguator": "go back toward a place",
+    "meaningBn": "পূর্ববর্তী স্থানে বা নিজের দেশে ফিরে আসা",
+    "meaningEn": "To go or come back to a place where one was before.",
+    "synonyms": ["go back to"],
+    "relatedForms": ["Compare: Return from (place)"],
+    "examples": [
+      {
+        "en": "Marcel has just returned to France after teaching abroad.",
+        "bn": "বিদেশে শিক্ষকতা শেষে মার্সেল সবেমাত্র ফ্রান্সে ফিরেছেন।"
+      },
+      {
+        "en": "Migratory birds return to the wetlands every winter.",
+        "bn": "অতিথি পাখিরা প্রতি শীতে জলাভূমিতে ফিরে আসে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After five years overseas, she returned _____ her hometown.",
+      "options": ["from", "at", "to", "by"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Rich {{in}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "প্রাকৃতিক সম্পদ বা পুষ্টিগুণে সমৃদ্ধ",
+    "meaningEn": "Containing large, abundant quantities of a valuable resource or nutrient.",
+    "synonyms": ["abounding in"],
+    "examples": [
+      {
+        "en": "Bangladesh is rich in fertile alluvial soil and natural gas.",
+        "bn": "বাংলাদেশ উর্বর পলিমাটি ও প্রাকৃতিক গ্যাসে সমৃদ্ধ।"
+      },
+      {
+        "en": "Oranges and guavas are naturally rich in vitamin C.",
+        "bn": "কমলা ও পেয়ারা প্রাকৃতিকভাবেই ভিটামিন সি-তে সমৃদ্ধ।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Fresh leafy greens are rich _____ iron and essential vitamins.",
+      "options": ["in", "upon", "on", "over"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "(Be) rolling {{in}} (wealth/luxury)",
+    "partOfSpeech": "phrase",
+    "meaningBn": "অঢেল টাকা-পয়সা বা বিলাসিতায় গা ভাসিয়ে দেওয়া",
+    "meaningEn": "Having an enormous abundance of money, luxury, or wealth.",
+    "synonyms": ["swimming in"],
+    "examples": [
+      {
+        "en": "Despite his modest lifestyle, people thought he was rolling in wealth.",
+        "bn": "তাঁর সাধারণ জীবনযাত্রা সত্ত্বেও লোকে ভাবত তিনি অঢেল সম্পদে গড়াগড়ি খাচ্ছেন।"
+      },
+      {
+        "en": "Winning the contract left the small firm rolling in money.",
+        "bn": "চুক্তিটি জেতার পর ছোট প্রতিষ্ঠানটি প্রচুর অর্থে ভরে উঠল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He suffered business losses years ago, yet now he is rolling _____ wealth.",
+      "options": ["for", "with", "from", "in"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Royal road {{to}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছু অর্জনের সহজ পথ বা সংক্ষিপ্ত উপায়",
+    "meaningEn": "An effortless or guaranteed easy path to achieving something.",
+    "synonyms": ["short cut to", "easy way to"],
+    "examples": [
+      {
+        "en": "There is no royal road to genuine learning and mastery.",
+        "bn": "প্রকৃত জ্ঞানার্জন ও দক্ষতার কোনো সহজ সংক্ষিপ্ত পথ নেই।"
+      },
+      {
+        "en": "Remember that there is no royal road to lasting success.",
+        "bn": "মনে রেখো, স্থায়ী সাফল্যের কোনো জাদুকরী সহজ পথ নেই।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "As the proverb says, there is no royal road _____ learning.",
+      "options": ["for", "to", "by", "from"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Rude {{to}} (sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "বড়দের বা কারও প্রতি অভদ্র, রূঢ় বা অমার্জিত",
+    "meaningEn": "Impolite, disrespectful, or ill-mannered toward someone.",
+    "synonyms": ["impolite to", "insolent to"],
+    "examples": [
+      {
+        "en": "Teenagers should never be rude to their elders or teachers.",
+        "bn": "কিশোর-কিশোরীদের কখনোই গুরুজন বা শিক্ষকদের প্রতি অভদ্র হওয়া উচিত নয়।"
+      },
+      {
+        "en": "The clerk apologized for being rude to the waiting visitor.",
+        "bn": "অপেক্ষমাণ দর্শনার্থীর সাথে রূঢ় আচরণের জন্য কেরানিটি ক্ষমা চাইলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "It is unacceptable to be rude _____ elderly passengers.",
+      "options": ["with", "at", "to", "about"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Run {{after}} (sb/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে বা কোনো কিছুর পেছনে তাড়া করা বা ছোটা",
+    "meaningEn": "To chase or pursue someone or something eagerly.",
+    "synonyms": ["chase", "hanker after"],
+    "relatedForms": ["Compare: Run into (sth)"],
+    "examples": [
+      {
+        "en": "Do not run after illusions when real work waits ahead.",
+        "bn": "সামনে যখন বাস্তব কাজ অপেক্ষা করছে, তখন মরীচিকার পেছনে ছুটো না।"
+      },
+      {
+        "en": "The children ran laughing after the rolling football.",
+        "bn": "শিশুরা হাসতে হাসতে গড়িয়ে যাওয়া ফুটবলটির পেছনে ছুটল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Don't run _____ empty shadows at the cost of your studies.",
+      "options": ["after", "beside", "against", "at"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "R",
+    "pattern": "Run {{into}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "যানবাহনের ধাক্কা লাগা বা হঠাৎ সমস্যার মুখে পড়া",
+    "meaningEn": "To collide with an obstacle or unexpectedly encounter a problem.",
+    "synonyms": ["crash into", "go into"],
+    "relatedForms": ["Compare: Run after (sb/sth)"],
+    "examples": [
+      {
+        "en": "The brake failed and the bus ran into a roadside brick wall.",
+        "bn": "ব্রেক বিকল হয়ে বাসটি রাস্তার পাশের ইটের দেয়ালে ধাক্কা খেল।"
+      },
+      {
+        "en": "Without careful budgeting, the project may run into debt.",
+        "bn": "সতর্ক বাজেট না থাকলে প্রকল্পটি ঋণের মুখে পড়তে পারে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The skidding van ran _____ the iron gate of the compound.",
+      "options": ["in", "into", "up", "at"],
+      "correctIndex": 1
+    }
+  }
+]

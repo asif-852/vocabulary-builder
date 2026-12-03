@@ -1,4 +1,4 @@
-import { IdiomTier, VocabSourceId } from './vocabSchema';
+import { IdiomTier, PracticeModeId, VocabSourceId } from './vocabSchema';
 import {
   FOREIGN_SETS_META,
   FOREIGN_TOTAL_WORDS,
@@ -9,6 +9,13 @@ import {
   IdiomLetterMeta,
   IdiomSetMeta
 } from './idiomsMeta';
+import {
+  PREPOSITIONS_LETTERS_META,
+  PREPOSITIONS_SETS_META,
+  PREPOSITIONS_TOTAL_WORDS,
+  PrepositionLetterMeta,
+  PrepositionSetMeta
+} from './prepositionsMeta';
 
 export interface SourceInfo {
   id: VocabSourceId;
@@ -31,13 +38,23 @@ export interface VocabSetMeta {
 
 export const SIDEBAR_SECTIONS: { label: string; sources: VocabSourceId[] }[] = [
   { label: 'Word Libraries', sources: ['gre333', 'wordsmart1', 'wordsmart2'] },
-  { label: 'Expressions & Usage', sources: ['idioms'] }
+  { label: 'Expressions & Usage', sources: ['idioms', 'prepositions'] }
 ];
 
 export const SIDEBAR_SOURCES: VocabSourceId[] = SIDEBAR_SECTIONS.flatMap(s => s.sources);
 
 export function isPhraseSource(sourceId: VocabSourceId): boolean {
   return sourceId === 'idioms' || sourceId === 'foreign';
+}
+
+export function isPrepositionSource(sourceId: VocabSourceId): boolean {
+  return sourceId === 'prepositions';
+}
+
+export function getSourcePracticeModes(sourceId: VocabSourceId): PracticeModeId[] {
+  if (isPhraseSource(sourceId)) return ['meaning'];
+  if (isPrepositionSource(sourceId)) return ['sentence'];
+  return ['meaning', 'sentence', 'multi_synonym', 'single_synonym', 'single_antonym'];
 }
 
 export const SOURCES_INFO: Record<VocabSourceId, SourceInfo> = {
@@ -90,11 +107,21 @@ export const SOURCES_INFO: Record<VocabSourceId, SourceInfo> = {
     wordsPerSet: 25,
     lastSetWords: FOREIGN_SETS_META[FOREIGN_SETS_META.length - 1]?.wordCount ?? 0,
     description: 'Essential Latin, French, Greek, Italian & Spanish phrases'
+  },
+  prepositions: {
+    id: 'prepositions',
+    title: 'Appropriate Preposition',
+    shortTitle: 'Appropriate Preposition',
+    totalWords: PREPOSITIONS_TOTAL_WORDS,
+    totalSets: PREPOSITIONS_SETS_META.length,
+    wordsPerSet: 25,
+    lastSetWords: PREPOSITIONS_SETS_META[PREPOSITIONS_SETS_META.length - 1]?.wordCount ?? 0,
+    description: 'Essential A–Z appropriate prepositions with usage patterns (sb/sth) & practice'
   }
 };
 
 function formatWordId(sourceId: VocabSourceId, indexInSource: number): string {
-  const padWidth = sourceId === 'idioms' ? 4 : 3;
+  const padWidth = sourceId === 'idioms' || sourceId === 'prepositions' ? 4 : 3;
   return `${sourceId}-${String(indexInSource).padStart(padWidth, '0')}`;
 }
 
@@ -108,6 +135,20 @@ export function getIdiomSetMeta(setNumber: number): IdiomSetMeta | undefined {
 
 export function getForeignSetMeta(setNumber: number): ForeignSetMeta | undefined {
   return FOREIGN_SETS_META.find(s => s.setNumber === setNumber);
+}
+
+export function getPrepositionLetterMeta(letter: string): PrepositionLetterMeta | undefined {
+  return PREPOSITIONS_LETTERS_META.find(l => l.letter.toUpperCase() === letter.toUpperCase());
+}
+
+export function getPrepositionSetMeta(setNumber: number): PrepositionSetMeta | undefined {
+  return PREPOSITIONS_SETS_META.find(s => s.setNumber === setNumber);
+}
+
+export function getPrepositionLetterWordIds(letter: string): string[] {
+  const meta = getPrepositionLetterMeta(letter);
+  if (!meta) return [];
+  return meta.sets.flatMap(s => s.wordIds);
 }
 
 export function getIdiomLetterWordIds(letter: string): string[] {
@@ -137,6 +178,16 @@ export function formatSourceSetLabel(sourceId: VocabSourceId, setNumber: number,
     }
     return `Letter ${setMeta.letter} · Tier ${setMeta.tier} · Set ${setMeta.tierSetNumber}`;
   }
+  if (sourceId === 'prepositions') {
+    const setMeta = getPrepositionSetMeta(setNumber);
+    if (!setMeta) return `Set ${setNumber}`;
+    const letterMeta = getPrepositionLetterMeta(setMeta.letter);
+    if (!letterMeta) return `Set ${setNumber}`;
+    if (letterMeta.totalSets === 1) {
+      return letterMeta.displayLabel;
+    }
+    return `${letterMeta.displayLabel} · Set ${setMeta.letterSetNumber}`;
+  }
   return `Set ${setNumber}`;
 }
 
@@ -154,6 +205,17 @@ export function getSetWordRange(sourceId: VocabSourceId, setNumber: number): Voc
   }
   if (sourceId === 'foreign') {
     const meta = getForeignSetMeta(setNumber);
+    if (!meta) return { sourceId, setNumber, wordCount: 0, startWordIndex: 0, endWordIndex: 0 };
+    return {
+      sourceId,
+      setNumber,
+      wordCount: meta.wordCount,
+      startWordIndex: meta.startWordIndex,
+      endWordIndex: meta.endWordIndex
+    };
+  }
+  if (sourceId === 'prepositions') {
+    const meta = getPrepositionSetMeta(setNumber);
     if (!meta) return { sourceId, setNumber, wordCount: 0, startWordIndex: 0, endWordIndex: 0 };
     return {
       sourceId,
@@ -193,6 +255,15 @@ export function getSourceSetsMeta(sourceId: VocabSourceId): VocabSetMeta[] {
       endWordIndex: m.endWordIndex
     }));
   }
+  if (sourceId === 'prepositions') {
+    return PREPOSITIONS_SETS_META.map(m => ({
+      sourceId,
+      setNumber: m.setNumber,
+      wordCount: m.wordCount,
+      startWordIndex: m.startWordIndex,
+      endWordIndex: m.endWordIndex
+    }));
+  }
 
   const info = SOURCES_INFO[sourceId];
   const sets: VocabSetMeta[] = [];
@@ -208,6 +279,9 @@ export function getSetWordIds(sourceId: VocabSourceId, setNumber: number): strin
   }
   if (sourceId === 'foreign') {
     return getForeignSetMeta(setNumber)?.wordIds ?? [];
+  }
+  if (sourceId === 'prepositions') {
+    return getPrepositionSetMeta(setNumber)?.wordIds ?? [];
   }
 
   const { startWordIndex, endWordIndex, wordCount } = getSetWordRange(sourceId, setNumber);
@@ -225,6 +299,9 @@ export function getSourceWordIds(sourceId: VocabSourceId): string[] {
   }
   if (sourceId === 'foreign') {
     return FOREIGN_SETS_META.flatMap(s => s.wordIds);
+  }
+  if (sourceId === 'prepositions') {
+    return PREPOSITIONS_SETS_META.flatMap(s => s.wordIds);
   }
 
   const { totalWords } = SOURCES_INFO[sourceId];

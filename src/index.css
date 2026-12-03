@@ -114,7 +114,7 @@ button {
 }
 
 .app-container.has-sidebar .app-footer {
-  margin-left: 268px;
+  margin-left: 284px;
 }
 
 /* Centered reading width for inner hub views (SetHub, PracticeHub) */
@@ -152,20 +152,20 @@ button {
 /* Home two-column fixed-sidebar layout */
 .home-layout {
   display: grid;
-  grid-template-columns: 240px 1fr;
+  grid-template-columns: 256px 1fr;
   gap: 28px;
   align-items: start;
 }
 
 .home-sidebar-slot {
-  width: 240px;
+  width: 256px;
 }
 
 .home-sidebar {
   position: fixed;
   top: 114px;
   bottom: 24px;
-  width: 240px;
+  width: 256px;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -190,13 +190,13 @@ button {
 .sidebar-source-btn {
   width: 100%;
   text-align: left;
-  padding: 9px 12px;
+  padding: 9px 10px;
   border-radius: var(--radius-sm);
   border: 1px solid transparent;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  gap: 6px;
   transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
@@ -211,7 +211,7 @@ button {
 
 .sidebar-source-name {
   font-weight: 600;
-  font-size: 0.9rem;
+  font-size: 0.85rem;
   color: var(--text-primary);
   white-space: nowrap;
   overflow: hidden;
@@ -223,9 +223,9 @@ button {
 }
 
 .sidebar-source-count {
-  font-size: 0.75rem;
+  font-size: 0.72rem;
   font-weight: 600;
-  padding: 2px 8px;
+  padding: 2px 7px;
   border-radius: var(--radius-full);
   background-color: #e2e8f0;
   color: var(--text-secondary);
@@ -678,6 +678,111 @@ button {
     justify-content: center;
     align-items: center;
     gap: 12px;
+  }
+}
+
+/* ==========================================================
+   Appropriate Preposition Study Card Tokens (Desktop + Mobile)
+   ========================================================== */
+.prep-expression-heading {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  font-size: 1.85rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.prep-blank {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 58px;
+  height: 1.35em;
+  padding: 0 10px;
+  border-radius: var(--radius-sm);
+  border: 1.5px dashed #94a3b8;
+  background-color: #f8fafc;
+  vertical-align: middle;
+  user-select: none;
+}
+
+.prep-revealed-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 10px;
+  border-radius: var(--radius-sm);
+  background-color: var(--accent-light);
+  border: 1px solid #bfdbfe;
+  color: var(--accent-primary-hover);
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.prep-slot-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  background-color: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+
+.prep-bangla-inline {
+  font-size: 1.25rem;
+  color: #334155;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.prep-disambiguator {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.prep-legend {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 640px) {
+  .prep-expression-heading {
+    font-size: 1.38rem;
+    line-height: 1.4;
+    gap: 5px 6px;
+  }
+
+  .prep-blank {
+    min-width: 44px;
+    height: 1.4em;
+    padding: 0 8px;
+  }
+
+  .prep-revealed-pill {
+    font-size: 1.2rem;
+    padding: 1px 8px;
+  }
+
+  .prep-slot-chip {
+    font-size: 0.76rem;
+    padding: 1px 6px;
+  }
+
+  .prep-bangla-inline {
+    font-size: 1.05rem;
   }
 }
 

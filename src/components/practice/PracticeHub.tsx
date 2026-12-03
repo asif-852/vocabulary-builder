@@ -1,6 +1,13 @@
 import React, { useEffect } from 'react';
-import { VocabSourceId } from '../../data/vocabSchema';
-import { SOURCES_INFO, getForeignSetMeta, getSetWordRange, isPhraseSource } from '../../data/catalog';
+import { PracticeModeId, VocabSourceId } from '../../data/vocabSchema';
+import {
+  SOURCES_INFO,
+  getForeignSetMeta,
+  getSetWordRange,
+  getSourcePracticeModes,
+  isPhraseSource,
+  isPrepositionSource
+} from '../../data/catalog';
 import {
   loadSourceWords,
   loadAllCorpusWords,
@@ -9,7 +16,7 @@ import {
 } from '../../data/index';
 import { ArrowLeft, BookOpen, FileText, CheckSquare, Sparkles, Split } from 'lucide-react';
 
-export type PracticeModeId = 'meaning' | 'sentence' | 'multi_synonym' | 'single_synonym' | 'single_antonym';
+export type { PracticeModeId };
 
 interface PracticeHubProps {
   sourceId: VocabSourceId;
@@ -30,20 +37,23 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
 }) => {
   const sourceInfo = SOURCES_INFO[sourceId];
   const isPhrase = isPhraseSource(sourceId);
+  const isPrep = isPrepositionSource(sourceId);
   const { startWordIndex: startIdx, endWordIndex: endIdx, wordCount } = getSetWordRange(sourceId, setNumber);
   const isFav = favouriteWordCount !== undefined;
   const foreignMeta = sourceId === 'foreign' ? getForeignSetMeta(setNumber) : undefined;
+  const singularNoun = isPhrase ? 'phrase' : isPrep ? 'entry' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : isPrep ? 'entries' : 'words';
 
   useEffect(() => {
     prefetchBanglaFont();
     loadSourceWords(sourceId)
       .then(() => {
-        if (isFav || setNeedsAllCorporaForMeaning(sourceId, setNumber)) {
+        if (!isPhrase && !isPrep && (isFav || setNeedsAllCorporaForMeaning(sourceId, setNumber))) {
           return loadAllCorpusWords();
         }
       })
       .catch(() => undefined);
-  }, [sourceId, setNumber, isFav]);
+  }, [sourceId, setNumber, isFav, isPhrase, isPrep]);
 
   const allModes: {
     id: PracticeModeId;
@@ -54,7 +64,7 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
   }[] = [
     {
       id: 'meaning',
-      title: '1. Find the Meaning',
+      title: 'Find the Meaning',
       description: isPhrase
         ? 'Choose the correct meaning among 4 plausible options.'
         : 'Choose the correct dictionary definition among 4 plausible options.',
@@ -63,35 +73,43 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
     },
     {
       id: 'sentence',
-      title: '2. Sentence Completion',
-      description: 'Exam-style sentences with blanks and 5 plausible options. Includes full Bangla option breakdowns.',
+      title: 'Sentence Completion',
+      description: isPrep
+        ? 'Fill in the blank with the appropriate preposition among 4 options.'
+        : 'Exam-style sentences with blanks and 5 plausible options. Includes full Bangla option breakdowns.',
       icon: <FileText size={20} color="#059669" />,
-      badge: '5 Options'
+      badge: isPrep ? '4 Options' : '5 Options'
     },
     {
       id: 'multi_synonym',
-      title: '3. Synonyms Finding (Multiple Options)',
+      title: 'Synonyms Finding (Multiple Options)',
       description: 'Select all correct synonyms among the checkboxes. Comprehensive test of lexical range.',
       icon: <CheckSquare size={20} color="#d97706" />,
       badge: '6-7 Checkboxes'
     },
     {
       id: 'single_synonym',
-      title: '4. Synonym Finding (One Option)',
+      title: 'Synonym Finding (One Option)',
       description: 'Single-choice synonym drill: pick the closest synonym among 4 options with trap distractors.',
       icon: <Sparkles size={20} color="#6a4fb3" />,
       badge: '4 Options'
     },
     {
       id: 'single_antonym',
-      title: '5. Antonym Finding (One Option)',
+      title: 'Antonym Finding (One Option)',
       description: 'Pick the word most nearly opposite in meaning among 4 options, including synonym trap distractors.',
       icon: <Split size={20} color="#dc2626" />,
       badge: '4 Options (Opposite Meaning)'
     }
   ];
 
-  const modes = isPhrase ? allModes.filter(m => m.id === 'meaning') : allModes;
+  const allowedModes = new Set(getSourcePracticeModes(sourceId));
+  const modes = allModes
+    .filter(m => allowedModes.has(m.id))
+    .map((m, idx) => ({
+      ...m,
+      title: `${idx + 1}. ${m.title}`
+    }));
 
   if (isFav && favouriteWordCount === 0) {
     return (
@@ -153,9 +171,11 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
           </h2>
           <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
             {isFav
-              ? `${favouriteWordCount} favourite ${isPhrase ? 'phrase' : 'word'}${favouriteWordCount === 1 ? '' : 's'} (${favouriteWordCount} question${favouriteWordCount === 1 ? '' : 's'}) · Test your mastery with interactive practice drills`
+              ? `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} (${favouriteWordCount} question${favouriteWordCount === 1 ? '' : 's'}) · Test your mastery with interactive practice drills`
               : isPhrase
               ? `${sourceId === 'foreign' && foreignMeta ? `${foreignMeta.rangeLabel} · ` : ''}${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with Find the Meaning`
+              : isPrep
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with Sentence Completion`
               : `Words ${startIdx}-${endIdx} (${wordCount} questions per mode) · Test your mastery with interactive practice drills`}
           </p>
         </div>

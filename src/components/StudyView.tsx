@@ -1,6 +1,11 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { VocabWord, VocabSourceId } from '../data/vocabSchema';
-import { isPhraseSource } from '../data/catalog';
+import { isPhraseSource, isPrepositionSource } from '../data/catalog';
+import {
+  formatPrepositionDisplay,
+  getSlotTooltip,
+  parsePrepositionPattern
+} from '../utils/prepositionPattern';
 import { useSetWords } from '../hooks/useSetWords';
 import { useStudyProgress } from '../hooks/useStudyProgress';
 import type { FavouritesApi } from '../hooks/useFavourites';
@@ -226,8 +231,10 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
   }
 
   const isPhrase = isPhraseSource(sourceId);
+  const isPrep = isPrepositionSource(sourceId);
   const isStudied = progress.isWordStudied(currentWord.id);
   const isFav = favourites.isFavourite(currentWord.id);
+  const prepTokens = isPrep ? parsePrepositionPattern(currentWord.pattern, currentWord.word) : [];
 
   const renderAudioButton = (id: 'word' | number, text: string, label: string, marginTop = false) => {
     const isPlaying = activeAudioId === id;
@@ -272,9 +279,9 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
           <span>Back to Set</span>
         </button>
 
-        {/* Center: Set X · Word/Phrase Y of Z */}
+        {/* Center: Set X · Word/Phrase/Entry Y of Z */}
         <div className="study-top-info">
-          {setLabel} · {isPhrase ? 'Phrase' : 'Word'} {currentIndex + 1} of {words.length}
+          {setLabel} · {isPhrase ? 'Phrase' : isPrep ? 'Entry' : 'Word'} {currentIndex + 1} of {words.length}
         </div>
 
         {/* Right: Explanation Toggle Switch */}
@@ -336,24 +343,54 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             paddingRight: '48px'
           }}
         >
-          <h2
-            style={{
-              fontSize: '2rem',
-              fontWeight: 700,
-              color: 'var(--text-primary)',
-              letterSpacing: '-0.02em',
-              margin: 0,
-              padding: 0
-            }}
-          >
-            {currentWord.word}
-          </h2>
+          {isPrep ? (
+            <h2 className="prep-expression-heading">
+              {prepTokens.map((tok, idx) => {
+                if (tok.type === 'prep') {
+                  return explanationOn ? (
+                    <span key={idx} className="prep-revealed-pill">
+                      {formatPrepositionDisplay(tok.value)}
+                    </span>
+                  ) : (
+                    <span key={idx} className="prep-blank" aria-label="hidden preposition">
+                      &nbsp;
+                    </span>
+                  );
+                }
+                if (tok.type === 'slot') {
+                  return (
+                    <span
+                      key={idx}
+                      className="prep-slot-chip"
+                      title={getSlotTooltip(tok.value)}
+                    >
+                      {tok.value}
+                    </span>
+                  );
+                }
+                return <span key={idx}>{tok.value}</span>;
+              })}
+            </h2>
+          ) : (
+            <h2
+              style={{
+                fontSize: '2rem',
+                fontWeight: 700,
+                color: 'var(--text-primary)',
+                letterSpacing: '-0.02em',
+                margin: 0,
+                padding: 0
+              }}
+            >
+              {currentWord.word}
+            </h2>
+          )}
 
           {/* Inline Bangla meaning: only visible when explanation is ON */}
           {explanationOn && currentWord.meaningBn && (
             <span
-              className="bangla-text"
-              style={{
+              className={isPrep ? 'bangla-text prep-bangla-inline' : 'bangla-text'}
+              style={isPrep ? undefined : {
                 fontSize: '1.25rem',
                 color: '#334155',
                 fontWeight: 500
@@ -369,9 +406,9 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             Because it is placed strictly BELOW the Word Header Row,
             toggling it on/off does not alter the (X, Y) top-left coordinates of currentWord.word! */}
         {explanationOn ? (
-          <div style={{ marginTop: '8px', display: 'flex', flexDirection: 'column', gap: '14px' }}>
-            {/* Metadata Sub-header (POS + pronunciation for vocab books; origin | TTS for foreign phrases) */}
-            {!isPhrase ? (
+          <div style={{ marginTop: isPrep ? '10px' : '8px', display: 'flex', flexDirection: 'column', gap: '14px' }}>
+            {/* Metadata Sub-header (POS + pronunciation for vocab books; POS pill only for prepositions; origin | TTS for foreign phrases) */}
+            {!isPhrase && !isPrep ? (
               <div style={{
                 fontSize: '0.85rem',
                 color: 'var(--text-muted)',
@@ -384,6 +421,20 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
                 <span>|</span>
                 <span style={{ fontFamily: 'monospace', fontSize: '0.9rem' }}>{currentWord.pronunciationEn}</span>
                 {renderAudioButton('word', currentWord.word, `Listen to "${currentWord.word}"`)}
+              </div>
+            ) : isPrep && currentWord.partOfSpeech ? (
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <span style={{
+                  fontSize: '0.78rem',
+                  fontWeight: 600,
+                  color: 'var(--text-muted)',
+                  backgroundColor: '#f1f5f9',
+                  border: '1px solid #e2e8f0',
+                  padding: '2px 8px',
+                  borderRadius: '4px'
+                }}>
+                  {currentWord.partOfSpeech}
+                </span>
               </div>
             ) : currentWord.origin ? (
               <div style={{
@@ -417,17 +468,19 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             </div>
 
             {/* Synonyms & Antonyms Block */}
-            {(currentWord.synonyms.length > 0 || (!isPhrase && (currentWord.antonyms?.length ?? 0) > 0)) && (
+            {(currentWord.synonyms.length > 0 || (!isPhrase && !isPrep && (currentWord.antonyms?.length ?? 0) > 0)) && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', fontSize: '0.95rem' }}>
                 {currentWord.synonyms.length > 0 && (
                   <div>
-                    <strong style={{ color: '#166534' }}>Synonyms: </strong>
+                    <strong style={{ color: '#166534' }}>
+                      {isPrep ? 'Synonymous Phrases: ' : 'Synonyms: '}
+                    </strong>
                     <span style={{ color: '#1f2937' }}>
                       {currentWord.synonyms.join(', ')}
                     </span>
                   </div>
                 )}
-                {!isPhrase && (currentWord.antonyms?.length ?? 0) > 0 && (
+                {!isPhrase && !isPrep && (currentWord.antonyms?.length ?? 0) > 0 && (
                   <div>
                     <strong style={{ color: '#991b1b' }}>Antonyms: </strong>
                     <span style={{ color: '#1f2937' }}>
@@ -435,6 +488,13 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
                     </span>
                   </div>
                 )}
+              </div>
+            )}
+
+            {/* Related / Compare Forms (Appropriate Preposition) */}
+            {isPrep && currentWord.relatedForms && currentWord.relatedForms.length > 0 && (
+              <div style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', lineHeight: 1.45 }}>
+                {currentWord.relatedForms.join(' · ')}
               </div>
             )}
 
@@ -463,15 +523,22 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             </div>
           </div>
         ) : (
-          /* When explanation is OFF, show an empty placeholder or subtle prompt that keeps layout clean */
-          <div style={{
-            marginTop: '24px',
-            color: 'var(--text-light)',
-            fontSize: '0.85rem',
-            userSelect: 'none'
-          }}>
-            <span>(Explanation is off · Press Space or E or toggle button to reveal meaning)</span>
-          </div>
+          /* When explanation is OFF, show optional disambiguator + subtle prompt */
+          <>
+            {isPrep && currentWord.disambiguator && (
+              <div className="prep-disambiguator">
+                Sense: {currentWord.disambiguator}
+              </div>
+            )}
+            <div style={{
+              marginTop: isPrep && currentWord.disambiguator ? '14px' : '24px',
+              color: 'var(--text-light)',
+              fontSize: '0.85rem',
+              userSelect: 'none'
+            }}>
+              <span>(Explanation is off · Press Space or E or toggle button to reveal meaning)</span>
+            </div>
+          </>
         )}
       </div>
 

@@ -7,16 +7,19 @@ interface MissedWordsPanelProps {
   missedWords: VocabWord[];
   favourites: FavouritesApi;
   isPhrase?: boolean;
+  pluralLabel?: string;
 }
 
 export const MissedWordsPanel: React.FC<MissedWordsPanelProps> = ({
   missedWords,
   favourites,
-  isPhrase = false
+  isPhrase = false,
+  pluralLabel
 }) => {
   if (missedWords.length === 0) return null;
 
   const allFav = missedWords.every(w => favourites.isFavourite(w.id));
+  const headingNoun = pluralLabel ?? (isPhrase ? 'Phrases' : 'Words');
 
   return (
     <div
@@ -34,7 +37,7 @@ export const MissedWordsPanel: React.FC<MissedWordsPanelProps> = ({
     >
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
         <strong style={{ color: '#92400e', fontSize: '0.95rem' }}>
-          {isPhrase ? 'Phrases' : 'Words'} you missed ({missedWords.length})
+          {headingNoun} you missed ({missedWords.length})
         </strong>
         <button
           type="button"

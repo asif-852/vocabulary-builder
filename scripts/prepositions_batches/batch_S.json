@@ -1,0 +1,814 @@
+[
+  {
+    "letter": "S",
+    "pattern": "Sacred {{to}} (sb/deity)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও নিকট পবিত্র, পূজনীয় বা দেবতার নামে উৎসর্গীকৃত",
+    "meaningEn": "Dedicated to a deity or deeply revered and holy to someone.",
+    "synonyms": ["dedicated to", "holy to"],
+    "examples": [
+      {
+        "en": "This ancient stone temple is sacred to devotees across the valley.",
+        "bn": "এই প্রাচীন পাথরের মন্দিরটি উপত্যকার ভক্তদের কাছে অত্যন্ত পবিত্র।"
+      },
+      {
+        "en": "The quiet riverside memorial remains sacred to every citizen.",
+        "bn": "নদীর তীরের শান্ত স্মৃতিসৌধটি প্রতিটি নাগরিকের কাছে শ্রদ্ধেয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "That hilltop shrine is sacred _____ the local community.",
+      "options": ["for", "with", "of", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Sacrifice (sth) {{for}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "মহৎ কিছুর জন্য অন্য কিছু ত্যাগ বা উৎসর্গ করা",
+    "meaningEn": "To give up something valuable for the sake of a higher goal.",
+    "synonyms": ["give up for"],
+    "examples": [
+      {
+        "en": "Short-sighted manufacturers often sacrifice product quality for quick profit.",
+        "bn": "অদূরদর্শী নির্মাতারা প্রায়ই দ্রুত মুনাফার জন্য পণ্যের মান বিসর্জন দেয়।"
+      },
+      {
+        "en": "Parents willingly sacrifice personal comfort for their children's education.",
+        "bn": "মা-বাবা সন্তানের শিক্ষার জন্য সানন্দে ব্যক্তিগত আরাম ত্যাগ করেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Never sacrifice long-term integrity _____ a temporary advantage.",
+      "options": ["for", "to", "with", "at"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Satisfied {{with}} (sb/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো ফলাফল, কাজ বা ব্যক্তির প্রতি সন্তুষ্ট",
+    "meaningEn": "Content or pleased with what has been achieved or provided.",
+    "synonyms": ["pleased with", "content with"],
+    "examples": [
+      {
+        "en": "I remain satisfied with whatever I earn through honest labor.",
+        "bn": "সৎ শ্রমে আমি যা উপার্জন করি তাতেই আমি সন্তুষ্ট থাকি।"
+      },
+      {
+        "en": "The examiner seemed satisfied with the candidate's clear answers.",
+        "bn": "পরীক্ষার্থীর স্পষ্ট উত্তরে পরীক্ষক সন্তুষ্ট মনে হলো।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Are you satisfied _____ the progress made by the committee?",
+      "options": ["of", "by", "with", "for"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Sensitive {{to}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো পরিবর্তন বা পরিবেশের প্রতি সংবেদনশীল",
+    "meaningEn": "Quickly affected or reacting strongly to changes, weather, or criticism.",
+    "synonyms": ["susceptible to", "responsive to"],
+    "examples": [
+      {
+        "en": "Mita is particularly sensitive to sudden weather changes.",
+        "bn": "আবহাওয়ার হঠাৎ পরিবর্তনের ব্যাপারে মিতা বিশেষভাবে সংবেদনশীল।"
+      },
+      {
+        "en": "Delicate photographic film is highly sensitive to bright light.",
+        "bn": "সূক্ষ্ম ফটোগ্রাফিক ফিল্ম উজ্জ্বল আলোর প্রতি অত্যন্ত সংবেদনশীল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Pamela's skin is very sensitive _____ both extreme heat and cold.",
+      "options": ["for", "at", "about", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Sequel {{to/of}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো ঘটনার অনুফল বা গ্রন্থ ও চলচ্চিত্রের পরবর্তী অংশ",
+    "meaningEn": "A consequence, follow-up event, or continuation of an earlier work.",
+    "synonyms": ["follow-up to", "outcome of"],
+    "examples": [
+      {
+        "en": "The peaceful division of assets was a sequel to the accord.",
+        "bn": "সম্পদের শান্তিপূর্ণ বণ্টন ছিল ওই চুক্তিরই অনুবর্তী ফল।"
+      },
+      {
+        "en": "Readers eagerly awaited the sequel to her prize-winning novel.",
+        "bn": "পাঠকেরা তাঁর পুরস্কারপ্রাপ্ত উপন্যাসের পরবর্তী খণ্ডের জন্য অধীর অপেক্ষায় ছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The new trade pact was a direct sequel _____ last year's summit.",
+      "options": ["at", "to", "for", "in"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Settle (oneself) {{on}} (chair/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "আরাম করে বসা বা কোনো বিষয়ে স্থির হওয়া",
+    "meaningEn": "To sit or rest comfortably on a chair or surface, or decide on something.",
+    "synonyms": ["sit comfortably on"],
+    "examples": [
+      {
+        "en": "After tea, the grandfather settled himself on his favorite cane armchair.",
+        "bn": "চা পান করার পর দাদা তাঁর প্রিয় বেতের হাতলওয়ালা চেয়ারে আরাম করে বসলেন।"
+      },
+      {
+        "en": "The flock of sparrows settled quietly on the courtyard banyan branch.",
+        "bn": "চড়ুই পাখির ঝাঁক উঠানের বটগাছের ডালে শান্তভাবে বসে পড়ল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After returning home, he settled himself _____ his wooden armchair.",
+      "options": ["on", "into", "over", "at"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "(Feel) Shame {{at}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কারও আচরণ বা ঘটনায় লজ্জা পাওয়া বা লজ্জাবোধ করা",
+    "meaningEn": "A painful feeling of humiliation or embarrassment caused by conduct.",
+    "synonyms": ["embarrassment at"],
+    "examples": [
+      {
+        "en": "I felt deep shame at his thoughtless conduct during the assembly.",
+        "bn": "সমাবেশে তাঁর অবিবেচনাপ্রসূত আচরণে আমি ভীষণ লজ্জাবোধ করলাম।"
+      },
+      {
+        "en": "Everyone felt shame at the needless waste of clean food.",
+        "bn": "খাবারের অহেতুক অপচয় দেখে সবাই লজ্জা অনুভব করেছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He felt sincere shame _____ his brother's arrogant outburst.",
+      "options": ["on", "for", "in", "at"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Shout {{at}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে চিৎকার করে ডাকা বা রাগতস্বরে চেঁচানো",
+    "meaningEn": "To call out loudly or speak angrily in a raised voice at someone.",
+    "synonyms": ["yell at"],
+    "examples": [
+      {
+        "en": "If passengers cannot hear from afar, do you shout at them?",
+        "bn": "দূর থেকে যাত্রীরা শুনতে না পেলে তুমি কি তাদের উদ্দেশ্যে চিৎকার করো?"
+      },
+      {
+        "en": "A calm supervisor never shouts at junior trainees.",
+        "bn": "একজন শান্ত তত্ত্বাবধায়ক কখনোই নবীন প্রশিক্ষণার্থীদের ওপর চিৎকার করেন না।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "It is rude to shout _____ service staff over minor delays.",
+      "options": ["at", "to", "for", "down"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Sick {{of}} (sb/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো আচরণ বা অবস্থায় বিরক্ত ও বীতশ্রদ্ধ",
+    "meaningEn": "Thoroughly tired, annoyed, or disgusted by something repeated.",
+    "synonyms": ["tired of", "fed up with"],
+    "examples": [
+      {
+        "en": "I am really sick of this kind of petty dishonesty.",
+        "bn": "এই ধরনের ক্ষুদ্র অসততায় আমি সত্যিই বিরক্ত হয়ে গেছি।"
+      },
+      {
+        "en": "Commuters are sick of waiting in endless morning gridlock.",
+        "bn": "সকালের অন্তহীন যানজটে অপেক্ষা করতে করতে যাত্রীরা অতিষ্ঠ।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Most residents are sick _____ empty promises before elections.",
+      "options": ["for", "to", "about", "of"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Similar {{to}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "অন্য কিছুর অনুরূপ বা সাদৃশ্যপূর্ণ",
+    "meaningEn": "Resembling or having shared qualities with something else.",
+    "synonyms": ["akin to", "analogous to"],
+    "examples": [
+      {
+        "en": "Their brick courtyard house is quite similar to ours.",
+        "bn": "তাঁদের ইটের উঠানওয়ালা বাড়িটি দেখতে অনেকটা আমাদের বাড়িরই মতো।"
+      },
+      {
+        "en": "This coastal proverb is remarkably similar to an old Bengali saying.",
+        "bn": "এই উপকূলীয় প্রবাদটি একটি প্রাচীন বাংলা প্রবাদের সাথে আশ্চর্যজনকভাবে সাদৃশ্যপূর্ণ।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Your analytical approach is quite similar _____ mine.",
+      "options": ["of", "on", "for", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Skim {{through}} (paper/book)",
+    "partOfSpeech": "verb",
+    "meaningBn": "বিস্তারিত না পড়ে মূল বিষয়গুলোতে দ্রুত চোখ বুলিয়ে নেওয়া",
+    "meaningEn": "To read quickly through a text to catch the main points.",
+    "synonyms": ["glance through", "scan"],
+    "examples": [
+      {
+        "en": "He likes to skim through two morning newspapers over breakfast.",
+        "bn": "সকালের নাশতার সময় তিনি দুটি দৈনিক পত্রিকায় দ্রুত চোখ বুলিয়ে নিতে পছন্দ করেন।"
+      },
+      {
+        "en": "Before the viva, she skimmed through her summary flashcards.",
+        "bn": "মৌখিক পরীক্ষার আগে সে তার সংক্ষিপ্ত ফ্ল্যাশকার্ডগুলোতে চোখ বুলিয়ে নিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I only had five minutes to skim _____ the thirty-page report.",
+      "options": ["through", "on", "at", "of"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Smile {{on/upon}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "ভাগ্য বা কারও প্রতি প্রসন্ন ও অনুকূল হওয়া",
+    "meaningEn": "To favor, bless, or bring good fortune to someone.",
+    "synonyms": ["favor"],
+    "examples": [
+      {
+        "en": "Fortune rarely smiles on those who refuse to make an effort.",
+        "bn": "যারা চেষ্টা করতে চায় না, ভাগ্য খুব কমই তাদের প্রতি প্রসন্ন হয়।"
+      },
+      {
+        "en": "After years of quiet perseverance, luck finally smiled upon him.",
+        "bn": "বছরের পর বছর নীরব অধ্যবসায়ের পর অবশেষে ভাগ্য তাঁর প্রতি প্রসন্ন হলো।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Fate smiled _____ the determined young inventor.",
+      "options": ["on", "over", "with", "round"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Solution {{to}} (problem)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো সমস্যা বা ধাঁধার সমাধান",
+    "meaningEn": "A means of solving a difficult problem or answering a puzzle.",
+    "synonyms": ["answer to", "key to"],
+    "examples": [
+      {
+        "en": "Does anybody know a lasting solution to urban waterlogging?",
+        "bn": "শহরের জলাবদ্ধতার স্থায়ী কোনো সমাধান কি কারও জানা আছে?"
+      },
+      {
+        "en": "Extra buses alone are not the complete solution to traffic congestion.",
+        "bn": "শুধু অতিরিক্ত বাসই যানজট সমস্যার সম্পূর্ণ সমাধান নয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "It took engineers months to find a reliable solution _____ the drainage problem.",
+      "options": ["of", "for", "to", "in"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Sorry {{for}} (sb/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও কষ্টে সমব্যথী বা নিজের ভুলের জন্য দুঃখিত",
+    "meaningEn": "Feeling sympathy for someone or regret for an error.",
+    "synonyms": ["regretful about", "sympathetic toward"],
+    "examples": [
+      {
+        "en": "I felt genuinely sorry for the stranded travelers at the ferry pier.",
+        "bn": "ফেরিঘাটে আটকে পড়া যাত্রীদের জন্য আমার সত্যিই খুব কষ্ট হচ্ছিল।"
+      },
+      {
+        "en": "She was deeply sorry for missing her friend's graduation recital.",
+        "bn": "বন্ধুর সমাবর্তন অনুষ্ঠানে উপস্থিত থাকতে না পেরে সে গভীরভাবে দুঃখিত ছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We felt truly sorry _____ the family after the storm damaged their roof.",
+      "options": ["for", "at", "upon", "to"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Specialize {{in}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো নির্দিষ্ট বিষয়ে বিশেষজ্ঞ হওয়া বা উচ্চতর পড়াশোনা করা",
+    "meaningEn": "To concentrate one's study or work on a specific field or skill.",
+    "synonyms": ["focus on"],
+    "examples": [
+      {
+        "en": "My elder brother specializes in developmental economics.",
+        "bn": "আমার বড় ভাই উন্নয়ন অর্থনীতিতে বিশেষজ্ঞ।"
+      },
+      {
+        "en": "This regional clinic specializes in pediatric respiratory care.",
+        "bn": "এই আঞ্চলিক ক্লিনিকটি শিশুদের শ্বাসযন্ত্রের চিকিৎসায় বিশেষায়িত।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Her laboratory specializes _____ coastal soil microbiology.",
+      "options": ["in", "at", "with", "on"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Spend (sth) {{on}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কিছুর পেছনে অর্থ বা সময় ব্যয় করা",
+    "meaningEn": "To pay money or devote time for a particular item or purpose.",
+    "synonyms": ["expend on", "waste on"],
+    "examples": [
+      {
+        "en": "Our students prefer to spend pocket money on good books.",
+        "bn": "আমাদের শিক্ষার্থীরা হাতখরচের টাকা ভালো বই কেনায় ব্যয় করতে পছন্দ করে।"
+      },
+      {
+        "en": "He spent far too much time on trivial formatting details.",
+        "bn": "তুচ্ছ বিন্যাস ঠিক করতে তিনি প্রয়োজনের চেয়ে অনেক বেশি সময় ব্যয় করেছেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Libraries should spend more of their annual grant _____ digital archives.",
+      "options": ["for", "on", "in", "by"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Spread {{over}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কিছুর উপর ছড়িয়ে পড়া বা বিস্তৃত হওয়া",
+    "meaningEn": "To cover, extend across, or gradually appear over a surface or period.",
+    "synonyms": ["extend across"],
+    "examples": [
+      {
+        "en": "A warm, happy smile spread over her face upon hearing the news.",
+        "bn": "খবরটি শুনে তাঁর মুখজুড়ে একটি উষ্ণ ও আনন্দের হাসি ছড়িয়ে পড়ল।"
+      },
+      {
+        "en": "The training workshops are spread over six consecutive Saturdays.",
+        "bn": "প্রশিক্ষণ কর্মশালাগুলো টানা ছয়টি শনিবার জুড়ে অনুষ্ঠিত হবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A gentle blush spread _____ his cheeks when his name was announced.",
+      "options": ["at", "over", "on", "in"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Sprinkle (sth) {{on}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "খাবার বা কোনো কিছুর উপর মসলা বা জল ছিটিয়ে দেওয়া",
+    "meaningEn": "To scatter small drops or particles lightly onto a surface.",
+    "synonyms": ["scatter over"],
+    "examples": [
+      {
+        "en": "We sprinkled chopped coriander on the roasted tomatoes.",
+        "bn": "ভাজা টমেটোগুলোর উপর আমরা কুচানো ধনেপাতা ছিটিয়ে দিলাম।"
+      },
+      {
+        "en": "Sprinkle a pinch of sea salt lightly on the fresh fruit.",
+        "bn": "তাজা ফলের উপর সামান্য সামুদ্রিক লবণ ছিটিয়ে দিন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The chef sprinkled freshly ground pepper _____ the soup.",
+      "options": ["at", "in", "on", "of"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Stare {{at}} (a person/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও বা কোনো কিছুর দিকে এক দৃষ্টিতে তাকিয়ে থাকা",
+    "meaningEn": "To look fixedly and steadily at someone or something with wide eyes.",
+    "synonyms": ["gaze at"],
+    "relatedForms": ["Compare: Stare (sb) in (the face)"],
+    "examples": [
+      {
+        "en": "He stared at me in utter disbelief when I explained the shortcut.",
+        "bn": "সহজ উপায়টি ব্যাখ্যা করলে তিনি অবিশ্বাস ভরা চোখে আমার দিকে তাকিয়ে রইলেন।"
+      },
+      {
+        "en": "It is impolite to stare at strangers in public transit.",
+        "bn": "গণপরিবহনে অপরিচিতদের দিকে একদৃষ্টে তাকিয়ে থাকা অভদ্রতা।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The jeweler stared _____ the rare uncut diamond in amazement.",
+      "options": ["in", "on", "with", "at"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Stare (sb) {{in}} (the face)",
+    "partOfSpeech": "verb",
+    "meaningBn": "সরাসরি চোখে-মুখে তাকানো বা বিপদ একদম সামনে এসে দাঁড়ানো",
+    "meaningEn": "To look directly into someone's face, or (of danger) be unmistakably imminent.",
+    "synonyms": ["look in the face"],
+    "relatedForms": ["Compare: Stare at (a person/sth)"],
+    "examples": [
+      {
+        "en": "Severe starvation stared the drought-hit villagers in the face.",
+        "bn": "খরা-কবলিত গ্রামবাসীর সামনে তীব্র দুর্ভিক্ষ মুখোমুখি এসে দাঁড়িয়েছিল।"
+      },
+      {
+        "en": "Do not stare anyone rudely in the face.",
+        "bn": "কারও মুখের দিকে অভদ্রভাবে একদৃষ্টে তাকিয়ো না।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Economic ruin stared the reckless speculator _____ the face.",
+      "options": ["at", "on", "in", "to"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Step {{up}} (measures/efforts)",
+    "partOfSpeech": "verb",
+    "meaningBn": "পদক্ষেপ বা প্রচেষ্টা আরও বৃদ্ধি করা বা জোরদার করা",
+    "meaningEn": "To increase the speed, intensity, or scale of efforts or measures.",
+    "synonyms": ["intensify", "increase"],
+    "examples": [
+      {
+        "en": "Health authorities stepped up preventive measures before the monsoon.",
+        "bn": "বর্ষার আগে স্বাস্থ্য কর্তৃপক্ষ প্রতিরোধমূলক ব্যবস্থা জোরদার করেছে।"
+      },
+      {
+        "en": "We need to step up our daily revision schedule this month.",
+        "bn": "এই মাসে আমাদের দৈনিক পুনরালোচনার গতি আরও বাড়াতে হবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The municipality has stepped _____ inspection of drainage canals.",
+      "options": ["on", "in", "out", "up"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Struggle {{for}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো অধিকার বা উন্নত অবস্থার জন্য সংগ্রাম করা",
+    "meaningEn": "To strive or fight hard to achieve a goal, right, or better conditions.",
+    "synonyms": ["strive for", "fight for"],
+    "examples": [
+      {
+        "en": "Rural cooperatives struggled for fairer market access.",
+        "bn": "গ্রামীণ সমবায়গুলো ন্যায্য বাজার সুবিধার জন্য সংগ্রাম করেছিল।"
+      },
+      {
+        "en": "Generations struggled for universal access to clean schooling.",
+        "bn": "সর্বজনীন মানসম্মত শিক্ষার অধিকারের জন্য প্রজন্মের পর প্রজন্ম সংগ্রাম করেছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The coastal farmers struggled tirelessly _____ better irrigation.",
+      "options": ["for", "of", "on", "by"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Studded {{with}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো মূল্যবান পাথর বা নকশা দ্বারা খচিত বা সজ্জিত",
+    "meaningEn": "Decorated or closely set with small ornaments, gems, or stars.",
+    "synonyms": ["adorned with", "set with"],
+    "examples": [
+      {
+        "en": "The antique silver locket was studded with tiny turquoise stones.",
+        "bn": "প্রাচীন রুপার লকেটটি ছোট ছোট ফিরোজা পাথর দিয়ে খচিত ছিল।"
+      },
+      {
+        "en": "On clear winter nights, the desert sky is studded with bright stars.",
+        "bn": "শীতের পরিষ্কার রাতে মরুভূমির আকাশ উজ্জ্বল তারায় ভরে থাকে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The ceremonial crown was studded _____ uncut rubies.",
+      "options": ["in", "with", "on", "by"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Subject {{to}} (rule/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো নিয়ম বা শর্তের অধীন, বাধ্য বা অনুবর্তী",
+    "meaningEn": "Governed by, dependent upon, or likely to experience a rule or restriction.",
+    "synonyms": ["bound by", "governed by"],
+    "examples": [
+      {
+        "en": "All visiting researchers are subject to the same safety restrictions.",
+        "bn": "আগত সকল গবেষকই একই নিরাপত্তা বিধিনিষেধের আওতাভুক্ত।"
+      },
+      {
+        "en": "Outdoor ferry schedules are always subject to river weather.",
+        "bn": "নৌপথে ফেরির সময়সূচি সর্বদা নদীর আবহাওয়ার উপর নির্ভরশীল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Every member is subject _____ the association's bylaws.",
+      "options": ["to", "for", "at", "of"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Succeed {{in}} (doing sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কাজে বা পরীক্ষায় সফল ও কৃতকার্য হওয়া",
+    "meaningEn": "To achieve the desired aim or pass an examination.",
+    "synonyms": ["triumph in"],
+    "examples": [
+      {
+        "en": "She succeeded in passing the competitive bar examination.",
+        "bn": "তিনি প্রতিযোগিতামূলক বার পরীক্ষায় উত্তীর্ণ হতে সফল হয়েছেন।"
+      },
+      {
+        "en": "With teamwork, the volunteers succeeded in restoring the old library.",
+        "bn": "সম্মিলিত প্রচেষ্টায় স্বেচ্ছাসেবকেরা পুরোনো গ্রন্থাগারটি পুনরুদ্ধার করতে সফল হয়েছেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He finally succeeded _____ convincing the skeptical committee.",
+      "options": ["to", "in", "by", "on"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Suffer {{from}} (disease/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "রোগ, জ্বর বা মানসিক কষ্টে ভোগা বা সহ্য করা",
+    "meaningEn": "To experience physical pain, illness, or distress.",
+    "synonyms": ["be afflicted with"],
+    "examples": [
+      {
+        "en": "He has been suffering from a mild seasonal fever since Tuesday.",
+        "bn": "মঙ্গলবার থেকে তিনি মৃদু মৌসুমি জ্বরে ভুগছেন।"
+      },
+      {
+        "en": "Many urban dwellers suffer from chronic sleep deprivation.",
+        "bn": "অনেক শহরবাসী দীর্ঘস্থায়ী ঘুমের ঘাটতিতে ভোগেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Elderly patients frequently suffer _____ seasonal joint pain.",
+      "options": ["about", "in", "from", "on"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Sure {{of}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো বিষয় বা সাফল্য সম্পর্কে সম্পূর্ণ নিশ্চিত",
+    "meaningEn": "Completely certain or confident about a fact or outcome.",
+    "synonyms": ["certain of", "confident of"],
+    "examples": [
+      {
+        "en": "I am sure of my steady preparation before tomorrow's test.",
+        "bn": "আগামীকালের পরীক্ষার আগে আমার নিয়মিত প্রস্তুতি সম্পর্কে আমি নিশ্চিত।"
+      },
+      {
+        "en": "Double-check the figures before saying you are sure of the total.",
+        "bn": "মোট হিসাব নিয়ে নিশ্চিত বলার আগে সংখ্যাগুলো আবার যাচাই করে নিন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After months of practice, I am sure _____ our team's readiness.",
+      "options": ["from", "with", "of", "in"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Surprised {{at}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো সংবাদ, ঘটনা বা আচরণে বিস্মিত ও অবাক",
+    "meaningEn": "Feeling sudden wonder or astonishment at an event or behavior.",
+    "synonyms": ["astonished at", "amazed at"],
+    "examples": [
+      {
+        "en": "We were pleasantly surprised at her rapid mastery of Bangla.",
+        "bn": "তাঁর বাংলা ভাষায় দ্রুত দক্ষতা অর্জনে আমরা আনন্দিত ও বিস্মিত হয়েছিলাম।"
+      },
+      {
+        "en": "He was surprised at the unexpected news of an early holiday.",
+        "bn": "আগাম ছুটির অপ্রত্যাশিত খবরে তিনি অবাক হয়েছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I was surprised _____ your unusual absent-mindedness today.",
+      "options": ["on", "in", "by", "at"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Surrounded {{by/with}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "চারদিকে কোনো কিছু দ্বারা পরিবেষ্টিত",
+    "meaningEn": "Enclosed or encircled on all sides by something.",
+    "synonyms": ["encircled by", "beset with"],
+    "examples": [
+      {
+        "en": "The Taj Mahal is surrounded by a symmetrically laid-out garden.",
+        "bn": "তাজমহলটি একটি সুষমভাবে সাজানো বাগান দ্বারা পরিবেষ্টিত।"
+      },
+      {
+        "en": "The hillside cottage was surrounded with tall pine trees.",
+        "bn": "পাহাড়ি কুটিরটি উঁচু পাইন গাছে ঘেরা ছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The quiet campus lake is surrounded _____ shady rain trees.",
+      "options": ["by", "to", "beside", "from"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Suspect (sb) {{of}} (sth/doing sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে কোনো অন্যায় বা অপরাধের জন্য সন্দেহ করা",
+    "meaningEn": "To believe someone may be guilty of an offense or dishonesty.",
+    "synonyms": ["distrust for"],
+    "examples": [
+      {
+        "en": "We suspected the night guard of leaving the back gate unlocked.",
+        "bn": "পিছনের ফটক খোলা রাখার জন্য আমরা রাতের প্রহরীকে সন্দেহ করেছিলাম।"
+      },
+      {
+        "en": "He was suspected of receiving undocumented shipments.",
+        "bn": "তাঁকে নথিপত্রহীন চালান গ্রহণের জন্য সন্দেহ করা হয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The auditor suspected the cashier _____ altering the receipt.",
+      "options": ["of", "for", "about", "with"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Susceptible {{of}} (proof/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছু সম্ভবপর বা গ্রহণযোগ্য হওয়া (যেমন প্রমাণযোগ্য)",
+    "meaningEn": "Capable of admitting, undergoing, or allowing a process such as proof.",
+    "synonyms": ["capable of"],
+    "relatedForms": ["Compare: Susceptible to (flattery/cold)"],
+    "examples": [
+      {
+        "en": "Every mathematical theorem in this chapter is susceptible of proof.",
+        "bn": "এই অধ্যায়ের প্রতিটি গাণিতিক উপপাদ্যই প্রমাণযোগ্য।"
+      },
+      {
+        "en": "The ambiguous treaty clause is susceptible of two interpretations.",
+        "bn": "অস্পষ্ট চুক্তি-ধারাটির দুটি ভিন্ন ব্যাখ্যা সম্ভব।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "His clear historical hypothesis is susceptible _____ direct verification.",
+      "options": ["to", "of", "for", "with"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Susceptible {{to}} (flattery/cold)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "সহজে প্রভাবিত বা রোগে আক্রান্ত হয় এমন",
+    "meaningEn": "Easily influenced, harmed, or affected by something.",
+    "synonyms": ["sensitive to", "prone to", "vulnerable to"],
+    "relatedForms": ["Compare: Susceptible of (proof/sth)"],
+    "examples": [
+      {
+        "en": "Vanity makes a careless official susceptible to hollow flattery.",
+        "bn": "অহমিকা একজন অসতর্ক কর্মকর্তাকে ফাঁকা তোষামোদের প্রতি দুর্বল করে তোলে।"
+      },
+      {
+        "en": "Newborn infants are especially susceptible to sudden winter chills.",
+        "bn": "নবজাতক শিশুরা হঠাৎ শীতের ঠান্ডায় বিশেষভাবে সংবেদনশীল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "People under high stress are more susceptible _____ seasonal colds.",
+      "options": ["for", "of", "to", "into"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Sympathize {{in}} (misery/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও দুঃখ বা দুর্দশায় সমবেদনা ও সহানুভূতি প্রকাশ করা",
+    "meaningEn": "To share feelings of sorrow or compassion regarding someone's trouble.",
+    "synonyms": ["condole on"],
+    "relatedForms": ["Compare: Sympathize with (sb)", "Sympathy for (sb)"],
+    "examples": [
+      {
+        "en": "Neighbors sympathized with the farmer in his sudden crop loss.",
+        "bn": "হঠাৎ ফসলের ক্ষতিতে প্রতিবেশীরা কৃষকের প্রতি সমবেদনা প্রকাশ করলেন।"
+      },
+      {
+        "en": "We truly sympathize in your family's difficult ordeal.",
+        "bn": "আপনার পরিবারের এই কঠিন দুর্ভোগে আমরা আন্তরিক সমবেদনা জানাই।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I deeply sympathize with you _____ your unexpected bereavement.",
+      "options": ["for", "in", "at", "to"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Sympathize {{with}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো ব্যক্তির প্রতি সমবেদনা বা সহমর্মিতা প্রকাশ করা",
+    "meaningEn": "To feel or express pity and understanding for another person.",
+    "synonyms": ["condole with", "feel for"],
+    "relatedForms": ["Compare: Sympathize in (misery/sth)", "Sympathy for (sb)"],
+    "examples": [
+      {
+        "en": "It is natural to sympathize with an honest person facing hardship.",
+        "bn": "কষ্টের মুখোমুখি একজন সৎ মানুষের প্রতি সহানুভূতিশীল হওয়া স্বাভাবিক।"
+      },
+      {
+        "en": "She listened patiently and sympathized with the anxious student.",
+        "bn": "তিনি ধৈর্য ধরে শুনলেন এবং উদ্বিগ্ন শিক্ষার্থীটির প্রতি সমবেদনা জানালেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Everyone sympathized _____ the elderly man after the flood.",
+      "options": ["to", "at", "with", "of"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "S",
+    "pattern": "Sympathy {{for}} (sb)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কারও প্রতি সহানুভূতি বা দরদ",
+    "meaningEn": "Feelings of pity, care, and sorrow for someone else's misfortune.",
+    "synonyms": ["compassion for", "pity for"],
+    "relatedForms": ["Compare: Sympathize with (sb)", "Sympathize in (misery/sth)"],
+    "examples": [
+      {
+        "en": "His lifelong sympathy for the poor earned everyone's respect.",
+        "bn": "দরিদ্রদের প্রতি তাঁর আজীবনের সহানুভূতি সবার শ্রদ্ধা অর্জন করেছিল।"
+      },
+      {
+        "en": "Good citizens feel deep sympathy for flood-displaced families.",
+        "bn": "সুনাগরিকেরা বন্যায় বাস্তুচ্যুত পরিবারগুলোর জন্য গভীর সহানুভূতি অনুভব করেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We have genuine sympathy _____ families affected by the landslide.",
+      "options": ["for", "with", "at", "to"],
+      "correctIndex": 0
+    }
+  }
+]

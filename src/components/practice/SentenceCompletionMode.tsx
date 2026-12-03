@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { VocabWord, VocabSourceId } from '../../data/vocabSchema';
+import { isPrepositionSource } from '../../data/catalog';
 import { useSetWords } from '../../hooks/useSetWords';
 import type { FavouritesApi } from '../../hooks/useFavourites';
 import { DataLoadState } from '../DataLoadState';
@@ -60,6 +61,7 @@ export const SentenceCompletionMode: React.FC<SentenceCompletionModeProps> = ({
 
   return (
     <SentenceCompletionContent
+      sourceId={sourceId}
       setLabel={setLabel}
       favourites={favourites}
       isFavouritesSet={isFavouritesSet}
@@ -70,12 +72,14 @@ export const SentenceCompletionMode: React.FC<SentenceCompletionModeProps> = ({
 };
 
 const SentenceCompletionContent: React.FC<{
+  sourceId: VocabSourceId;
   setLabel: string;
   favourites: FavouritesApi;
   isFavouritesSet: boolean;
   onBackToHub: () => void;
   words: VocabWord[];
-}> = ({ setLabel, favourites, isFavouritesSet, onBackToHub, words }) => {
+}> = ({ sourceId, setLabel, favourites, isFavouritesSet, onBackToHub, words }) => {
+  const isPrep = isPrepositionSource(sourceId);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, QuestionState>>({});
 
@@ -177,7 +181,13 @@ const SentenceCompletionContent: React.FC<{
             </button>
           </div>
 
-          {!isFavouritesSet && <MissedWordsPanel missedWords={missedWords} favourites={favourites} />}
+          {!isFavouritesSet && (
+            <MissedWordsPanel
+              missedWords={missedWords}
+              favourites={favourites}
+              pluralLabel={isPrep ? 'Prepositions' : undefined}
+            />
+          )}
         </div>
       </div>
     );
@@ -232,7 +242,9 @@ const SentenceCompletionContent: React.FC<{
         {/* Sentence Prompt */}
         <div>
           <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', textTransform: 'uppercase', fontWeight: 600 }}>
-            Fill in the blank with the most appropriate word:
+            {isPrep
+              ? 'Fill in the blank with the most appropriate preposition:'
+              : 'Fill in the blank with the most appropriate word:'}
           </div>
           <div style={{
             fontSize: '1.15rem',
@@ -281,6 +293,7 @@ const SentenceCompletionContent: React.FC<{
                   border: `1.5px solid ${borderColor}`,
                   borderRadius: 'var(--radius-md)',
                   padding: '12px 16px',
+                  minHeight: '46px',
                   cursor: currentState.isAnswered ? 'default' : 'pointer',
                   display: 'flex',
                   alignItems: 'center',
@@ -314,8 +327,8 @@ const SentenceCompletionContent: React.FC<{
                   {opt}
                 </div>
 
-                {/* Inline Bangla meaning hint if answered */}
-                {currentState.isAnswered && sc.optionMeaningsBn[optIdx] && (
+                {/* Inline Bangla meaning hint if answered (vocab books only) */}
+                {!isPrep && currentState.isAnswered && sc.optionMeaningsBn?.[optIdx] && (
                   <span className="bangla-text" style={{ fontSize: '0.85rem', color: '#64748b' }}>
                     ({sc.optionMeaningsBn[optIdx]})
                   </span>
@@ -351,18 +364,40 @@ const SentenceCompletionContent: React.FC<{
               )}
             </div>
 
-            {/* English Explanation */}
-            <div style={{ fontSize: '0.9rem', color: '#1e293b' }}>
-              <strong>Explanation: </strong>
-              <span>{sc.explanationEn}</span>
-            </div>
-
-            {/* 3. Bangla Sentence Translation */}
-            {sc.sentenceTranslationBn && (
-              <div className="bangla-text" style={{ fontSize: '0.925rem', color: '#475569', borderTop: '1px solid #e2e8f0', paddingTop: '8px' }}>
-                <strong>বঙ্গানুবাদ: </strong>
-                <span>{sc.sentenceTranslationBn}</span>
+            {isPrep ? (
+              <div style={{
+                fontSize: '0.95rem',
+                color: '#0f172a',
+                display: 'flex',
+                flexWrap: 'wrap',
+                gap: '6px',
+                alignItems: 'baseline'
+              }}>
+                <strong>{currentWord.word}</strong>
+                {currentWord.meaningBn && (
+                  <span className="bangla-text" style={{ color: '#475569' }}>
+                    ({currentWord.meaningBn})
+                  </span>
+                )}
               </div>
+            ) : (
+              <>
+                {/* English Explanation */}
+                {sc.explanationEn && (
+                  <div style={{ fontSize: '0.9rem', color: '#1e293b' }}>
+                    <strong>Explanation: </strong>
+                    <span>{sc.explanationEn}</span>
+                  </div>
+                )}
+
+                {/* 3. Bangla Sentence Translation */}
+                {sc.sentenceTranslationBn && (
+                  <div className="bangla-text" style={{ fontSize: '0.925rem', color: '#475569', borderTop: '1px solid #e2e8f0', paddingTop: '8px' }}>
+                    <strong>বঙ্গানুবাদ: </strong>
+                    <span>{sc.sentenceTranslationBn}</span>
+                  </div>
+                )}
+              </>
             )}
           </div>
         )}

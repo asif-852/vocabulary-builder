@@ -1,0 +1,2460 @@
+[
+  {
+    "letter": "A",
+    "pattern": "Abhorrence {{of}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছুর প্রতি তীব্র ঘৃণা",
+    "meaningEn": "A feeling of intense hatred or disgust toward something.",
+    "synonyms": ["hatred of", "loathing of", "aversion to"],
+    "relatedForms": ["Compare: Abhorrent to (sb) (adj.)"],
+    "examples": [
+      {
+        "en": "He felt a deep abhorrence of violence in all its forms.",
+        "bn": "সকল ধরনের সহিংসতার প্রতি তিনি তীব্র ঘৃণা অনুভব করতেন।"
+      },
+      {
+        "en": "Her abhorrence of dishonesty shaped every decision she made.",
+        "bn": "অসততার প্রতি তাঁর তীব্র ঘৃণা তাঁর প্রতিটি সিদ্ধান্তকে প্রভাবিত করেছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He has an utter abhorrence _____ war and bloodshed.",
+      "options": ["of", "to", "for", "in"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Abhorrent {{to}} (sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও নিকট অত্যন্ত ঘৃণ্য বা অসহ্য",
+    "meaningEn": "Causing intense disgust or repugnance to someone.",
+    "synonyms": ["repugnant to", "odious to", "detestable to"],
+    "relatedForms": ["Compare: Abhorrence of (sth) (n.)"],
+    "examples": [
+      {
+        "en": "Cruelty toward animals is abhorrent to compassionate people.",
+        "bn": "প্রাণীদের প্রতি নিষ্ঠুরতা সহানুভূতিশীল মানুষের কাছে অত্যন্ত ঘৃণ্য।"
+      },
+      {
+        "en": "Bribery in public office ought to be abhorrent to every citizen.",
+        "bn": "সরকারি দপ্তরে ঘুষ প্রতিটি নাগরিকের কাছে ঘৃণ্য হওয়া উচিত।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Corruption is abhorrent _____ the honest.",
+      "options": ["for", "by", "with", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Abide {{by}} (rule)",
+    "partOfSpeech": "verb",
+    "meaningBn": "আইন, সিদ্ধান্ত বা নিয়ম মেনে চলা",
+    "meaningEn": "To accept and act in accordance with a rule, decision, or agreement.",
+    "synonyms": ["comply with", "adhere to", "obey"],
+    "relatedForms": ["Compare: Abide with (sb)", "Abide in/at (place)"],
+    "examples": [
+      {
+        "en": "Every sensible citizen abides by the law of the country.",
+        "bn": "প্রত্যেক সচেতন নাগরিক দেশের আইন মেনে চলেন।"
+      },
+      {
+        "en": "Both teams agreed to abide by the referee's final decision.",
+        "bn": "উভয় দলই রেফারির চূড়ান্ত সিদ্ধান্ত মেনে নিতে সম্মত হয়েছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We must all abide _____ the rules of the institution.",
+      "options": ["with", "by", "to", "on"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Abide {{in/at}} (place)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো স্থানে বসবাস করা বা থাকা",
+    "meaningEn": "To dwell, reside, or live in a particular place.",
+    "synonyms": ["dwell in", "reside in/at"],
+    "relatedForms": ["Compare: Abide with (sb)", "Abide by (rule)"],
+    "examples": [
+      {
+        "en": "His ancestors used to abide in a quiet riverside village.",
+        "bn": "তাঁর পূর্বপুরুষেরা নদীর তীরের একটি শান্ত গ্রামে বসবাস করতেন।"
+      },
+      {
+        "en": "The scholar chose to abide at a small retreat near the hills.",
+        "bn": "পণ্ডিত ব্যক্তিটি পাহাড়ের কাছাকাছি একটি ছোট আবাসে বসবাস করতে বেছে নিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Peace seems to abide _____ that serene mountain valley.",
+      "options": ["in", "by", "with", "from"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Abide {{with}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও সাথে থাকা বা বসবাস করা",
+    "meaningEn": "To live or stay together with someone.",
+    "synonyms": ["stay with", "live with"],
+    "relatedForms": ["Compare: Abide by (rule)", "Abide in/at (place)"],
+    "examples": [
+      {
+        "en": "She abides with her elderly grandparents in Rajshahi.",
+        "bn": "সে রাজশাহীতে তার বৃদ্ধ দাদা-দাদির সাথে থাকে।"
+      },
+      {
+        "en": "He promised to abide with his family during the difficult months.",
+        "bn": "কঠিন মাসগুলোতে পরিবারের সাথে থাকার প্রতিশ্রুতি সে দিয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He abides _____ his parents in their ancestral home.",
+      "options": ["in", "by", "with", "on"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Abound {{in}} (place)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো স্থানে প্রচুর পরিমাণে থাকা",
+    "meaningEn": "To exist in large numbers or quantities in a place.",
+    "synonyms": ["teem with", "be plentiful in"],
+    "relatedForms": ["Compare: Abound with (sth)"],
+    "examples": [
+      {
+        "en": "Hilsa fish abound in the Padma River during the monsoon.",
+        "bn": "বর্ষাকালে পদ্মা নদীতে প্রচুর ইলিশ মাছ পাওয়া যায়।"
+      },
+      {
+        "en": "Tropical rainforests abound in rare medicinal plants.",
+        "bn": "ক্রান্তীয় চিরহরিৎ অরণ্যে দুর্লভ ভেষজ উদ্ভিদ প্রচুর পরিমাণে থাকে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Natural minerals abound _____ the northern hills of the region.",
+      "options": ["with", "in", "by", "on"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Abound {{with}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কিছুতে পরিপূর্ণ থাকা",
+    "meaningEn": "To be filled or richly supplied with something.",
+    "synonyms": ["teem with", "brim with"],
+    "relatedForms": ["Compare: Abound in (place)"],
+    "examples": [
+      {
+        "en": "Bangladesh abounds with navigable rivers and fertile plains.",
+        "bn": "বাংলাদেশ অসংখ্য নদ-নদী ও উর্বর সমভূমিতে পরিপূর্ণ।"
+      },
+      {
+        "en": "The old library abounds with rare historical manuscripts.",
+        "bn": "পুরোনো গ্রন্থাগারটি দুর্লভ ঐতিহাসিক পাণ্ডুলিপিতে পরিপূর্ণ।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The Padma abounds _____ hilsa fish during the rainy season.",
+      "options": ["with", "in", "of", "on"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Absent {{from}} (place/event)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "অনুপস্থিত বা গরহাজির থাকা",
+    "meaningEn": "Not present at a particular place, class, or event.",
+    "synonyms": ["away from", "missing from"],
+    "examples": [
+      {
+        "en": "He was absent from the class for three consecutive days.",
+        "bn": "তিনি টানা তিন দিন ক্লাসে অনুপস্থিত ছিলেন।"
+      },
+      {
+        "en": "Two key members were absent from yesterday's committee meeting.",
+        "bn": "গতকালের কমিটির সভায় দুজন গুরুত্বপূর্ণ সদস্য অনুপস্থিত ছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He was absent _____ the meeting due to sudden illness.",
+      "options": ["in", "for", "from", "into"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Absolve (sb) {{from}} (blame/promise)",
+    "partOfSpeech": "verb",
+    "meaningBn": "দোষ, দায় বা প্রতিশ্রুতি থেকে মুক্ত করা",
+    "meaningEn": "To declare someone free from guilt, blame, or an obligation.",
+    "synonyms": ["acquit of", "exonerate from"],
+    "examples": [
+      {
+        "en": "Nothing can absolve you from the promise you have made.",
+        "bn": "তুমি যে প্রতিশ্রুতি দিয়েছ, তা থেকে কোনো কিছুই তোমাকে মুক্ত করতে পারে না।"
+      },
+      {
+        "en": "The inquiry report absolved the manager from all blame.",
+        "bn": "তদন্ত প্রতিবেদন ব্যবস্থাপককে সকল দোষ থেকে মুক্ত করেছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I will absolve you _____ blame once the full facts are clear.",
+      "options": ["from", "in", "for", "with"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Acceptable {{to}} (sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও কাছে গ্রহণযোগ্য বা সন্তোষজনক",
+    "meaningEn": "Satisfactory or agreeable to someone.",
+    "synonyms": ["agreeable to", "welcome to"],
+    "examples": [
+      {
+        "en": "Your revised proposal is acceptable to the board.",
+        "bn": "আপনার সংশোধিত প্রস্তাবটি বোর্ডের কাছে গ্রহণযোগ্য।"
+      },
+      {
+        "en": "Make sure the terms of the contract are acceptable to both sides.",
+        "bn": "নিশ্চিত করুন যে চুক্তির শর্তগুলো উভয় পক্ষের কাছেই গ্রহণযোগ্য।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Your offer is acceptable _____ me.",
+      "options": ["by", "on", "for", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Access {{to}} (sth/place)",
+    "partOfSpeech": "noun",
+    "meaningBn": "প্রবেশাধিকার বা ব্যবহারের সুযোগ",
+    "meaningEn": "The right or opportunity to enter a place or use something.",
+    "synonyms": ["entry to", "admission to"],
+    "relatedForms": ["Also: Accessible to (adj.)"],
+    "examples": [
+      {
+        "en": "Every citizen should have free access to reliable information.",
+        "bn": "প্রত্যেক নাগরিকের নির্ভরযোগ্য তথ্যে অবাধ প্রবেশাধিকার থাকা উচিত।"
+      },
+      {
+        "en": "Only authorized staff have access to the archive room.",
+        "bn": "শুধুমাত্র অনুমোদিত কর্মীদেরই সংরক্ষণাগার কক্ষে প্রবেশাধিকার রয়েছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "There is no free access _____ the secretary's private office.",
+      "options": ["in", "with", "for", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Accommodate (sb) {{with}} (loan/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে কোনো কিছু দিয়ে সাহায্য বা সংস্থান করা",
+    "meaningEn": "To help someone by providing them with something needed, such as a loan.",
+    "synonyms": ["supply with", "provide with"],
+    "disambiguator": "supply or help with",
+    "relatedForms": ["Compare: Accommodate (oneself) to (new situation)"],
+    "examples": [
+      {
+        "en": "The bank kindly accommodated him with an emergency loan.",
+        "bn": "ব্যাংকটি সদয় হয়ে তাঁকে জরুরি ঋণ দিয়ে সাহায্য করেছিল।"
+      },
+      {
+        "en": "Can you accommodate me with temporary lodging for the night?",
+        "bn": "এক রাতের জন্য আপনি কি আমাকে অস্থায়ী থাকার ব্যবস্থা করে সাহায্য করতে পারবেন?"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He accommodated me _____ a short-term loan when I needed it.",
+      "options": ["in", "of", "with", "on"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Accommodate (oneself) {{to}} (new situation)",
+    "partOfSpeech": "verb",
+    "meaningBn": "নতুন পরিস্থিতির সাথে খাপ খাওয়ানো বা মানিয়ে নেওয়া",
+    "meaningEn": "To adjust or adapt oneself to new conditions or circumstances.",
+    "synonyms": ["adapt to", "adjust to"],
+    "relatedForms": ["Compare: Accommodate (sb) with (loan/sth)"],
+    "examples": [
+      {
+        "en": "Newcomers quickly accommodate themselves to the coastal climate.",
+        "bn": "নতুন আসা মানুষেরা দ্রুত উপকূলীয় আবহাওয়ার সাথে খাপ খাইয়ে নেয়।"
+      },
+      {
+        "en": "We must learn to accommodate ourselves to changing technology.",
+        "bn": "পরিবর্তনশীল প্রযুক্তির সাথে নিজেদের মানিয়ে নিতে আমাদের শিখতে হবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Students soon accommodate themselves _____ the strict hostel routine.",
+      "options": ["to", "with", "by", "from"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Accord (sth) {{to}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে সম্মান, অধিকার বা সুবিধা প্রদান করা",
+    "meaningEn": "To grant or give honor, status, or recognition to someone.",
+    "synonyms": ["grant to", "bestow upon"],
+    "relatedForms": ["Compare: Accord with (sth)"],
+    "examples": [
+      {
+        "en": "The university accorded a warm welcome to the visiting scholars.",
+        "bn": "বিশ্ববিদ্যালয় আগত গবেষকদের উষ্ণ অভ্যর্থনা প্রদান করেছে।"
+      },
+      {
+        "en": "Equal respect should be accorded to every profession.",
+        "bn": "প্রতিটি পেশাকে সমান মর্যাদা প্রদান করা উচিত।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Special privileges were accorded _____ the diplomatic guests.",
+      "options": ["with", "to", "for", "at"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Accord {{with}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কিছুর সাথে মিল থাকা বা সংগতিপূর্ণ হওয়া",
+    "meaningEn": "To be consistent or in agreement with something.",
+    "synonyms": ["conform to", "coincide with"],
+    "relatedForms": ["Compare: Accord (sth) to (sb)"],
+    "examples": [
+      {
+        "en": "His recent actions do not accord with his earlier promises.",
+        "bn": "তাঁর সাম্প্রতিক কাজগুলো তাঁর আগের প্রতিশ্রুতির সাথে মেলে না।"
+      },
+      {
+        "en": "The witness's account accords with the official evidence.",
+        "bn": "সাক্ষীর বিবরণ সরকারি প্রমাণের সাথে সংগতিপূর্ণ।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The behaviour of those leaders does not accord _____ their stated principles.",
+      "options": ["with", "for", "to", "into"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Account {{at/with}} (a bank)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো ব্যাংকে হিসাবপত্র বা অ্যাকাউন্ট",
+    "meaningEn": "A financial arrangement or bank account held at a bank.",
+    "synonyms": [],
+    "relatedForms": ["Compare: Account to (sb)", "Account for (sth)"],
+    "examples": [
+      {
+        "en": "She opened a savings account with a reputable commercial bank.",
+        "bn": "তিনি একটি স্বনামধন্য বাণিজ্যিক ব্যাংকে সঞ্চয়ী হিসাব খুলেছেন।"
+      },
+      {
+        "en": "He has maintained a business account at this branch for ten years.",
+        "bn": "তিনি দশ বছর ধরে এই শাখায় একটি ব্যবসায়িক হিসাব পরিচালনা করছেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I have a savings account _____ Standard Chartered Bank.",
+      "options": ["in", "with", "for", "into"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Account {{for}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কিছুর জন্য জবাবদিহি করা বা কারণ ব্যাখ্যা করা",
+    "meaningEn": "To explain the reason for something or answer for it.",
+    "synonyms": ["explain", "answer for"],
+    "relatedForms": ["Compare: Account to (sb)", "Accountable for (sth)"],
+    "examples": [
+      {
+        "en": "The treasurer had to account for every taka spent during the event.",
+        "bn": "অনুষ্ঠানে ব্যয় করা প্রতিটি টাকার হিসাব কোষাধ্যক্ষকে দিতে হয়েছিল।"
+      },
+      {
+        "en": "How do you account for this unexpected delay in delivery?",
+        "bn": "সরবরাহে এই অপ্রত্যাশিত বিলম্বের ব্যাখ্যা আপনি কীভাবে দেবেন?"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Who will account _____ the financial loss suffered by the company?",
+      "options": ["at", "of", "for", "about"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Account {{to}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও কাছে জবাবদিহি করা",
+    "meaningEn": "To report or give an explanation of one's conduct to someone.",
+    "synonyms": ["answer to", "report to"],
+    "relatedForms": ["Compare: Account for (sth)", "Accountable to (sb)"],
+    "examples": [
+      {
+        "en": "Department heads must account to the chief executive every quarter.",
+        "bn": "বিভাগীয় প্রধানদের প্রতি তিন মাসে প্রধান নির্বাহীর কাছে জবাবদিহি করতে হয়।"
+      },
+      {
+        "en": "Everyone must ultimately account to their own conscience.",
+        "bn": "শেষ পর্যন্ত প্রত্যেককেই নিজ বিবেকের কাছে জবাবদিহি করতে হয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Project officers must account _____ the director for all expenses.",
+      "options": ["with", "to", "at", "about"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Accountable {{for}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কাজের জন্য দায়ী বা জবাবদিহিতামূলক",
+    "meaningEn": "Responsible for explaining or justifying one's actions.",
+    "synonyms": ["responsible for", "answerable for"],
+    "relatedForms": ["Compare: Accountable to (sb)"],
+    "examples": [
+      {
+        "en": "Everyone in this universe is accountable for his actions.",
+        "bn": "এই বিশ্বজগতে প্রত্যেকেই নিজ নিজ কাজের জন্য দায়ী।"
+      },
+      {
+        "en": "The contractor is accountable for ensuring workplace safety.",
+        "bn": "কর্মক্ষেত্রের নিরাপত্তা নিশ্চিত করার জন্য ঠিকাদার দায়ী।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Everyone is accountable _____ his own actions.",
+      "options": ["about", "for", "of", "against"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Accountable {{to}} (sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও নিকট দায়ী বা জবাবদিহি করতে বাধ্য",
+    "meaningEn": "Required to explain one's actions or decisions to someone.",
+    "synonyms": ["responsible to", "answerable to"],
+    "relatedForms": ["Compare: Accountable for (sth)"],
+    "examples": [
+      {
+        "en": "Public servants are accountable to the citizens they serve.",
+        "bn": "সরকারি কর্মচারীরা তাঁদের সেবাপ্রাপ্ত নাগরিকদের কাছে জবাবদিহি করতে বাধ্য।"
+      },
+      {
+        "en": "The committee remains accountable to the parliamentary board.",
+        "bn": "কমিটি সংসদীয় বোর্ডের কাছে জবাবদিহি করতে বাধ্য থাকে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We are accountable _____ the authorities for our actions.",
+      "options": ["with", "on", "in", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Accuse (sb) {{of}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে কোনো অপরাধ বা দোষে অভিযুক্ত করা",
+    "meaningEn": "To claim that someone has committed a crime, fault, or wrongdoing.",
+    "synonyms": ["charge with", "indict for"],
+    "relatedForms": ["Also: Accused of (adj.)"],
+    "examples": [
+      {
+        "en": "They accused him of stealing confidential documents from the lab.",
+        "bn": "তারা তাকে গবেষণাগার থেকে গোপন নথিপত্র চুরির দায়ে অভিযুক্ত করেছিল।"
+      },
+      {
+        "en": "She was falsely accused of neglecting her official duties.",
+        "bn": "তাঁর বিরুদ্ধে দাপ্তরিক দায়িত্ব অবহেলার মিথ্যা অভিযোগ আনা হয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He was accused _____ a crime which he did not commit.",
+      "options": ["for", "with", "of", "on"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Accustomed {{to}} (sth/doing sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছুতে অভ্যস্ত",
+    "meaningEn": "Familiar with something and accepting it as normal or usual.",
+    "synonyms": ["used to", "inured to"],
+    "examples": [
+      {
+        "en": "We are accustomed to hot and humid summer weather.",
+        "bn": "আমরা গরম ও আর্দ্র গ্রীষ্মকালীন আবহাওয়ায় অভ্যস্ত।"
+      },
+      {
+        "en": "She is accustomed to working efficiently under tight deadlines.",
+        "bn": "তিনি কঠোর সময়সীমার মধ্যেও দক্ষতার সাথে কাজ করতে অভ্যস্ত।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Kavita is not accustomed _____ doing work under such harsh conditions.",
+      "options": ["at", "with", "to", "in"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Acquainted {{with}} (sb/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও বা কোনো কিছুর সাথে পরিচিত",
+    "meaningEn": "Having personal knowledge of or familiarity with someone or something.",
+    "synonyms": ["familiar with", "conversant with"],
+    "examples": [
+      {
+        "en": "Are you acquainted with the new librarian at the faculty?",
+        "bn": "আপনি কি অনুষদের নতুন গ্রন্থাগারিকের সাথে পরিচিত?"
+      },
+      {
+        "en": "New recruits must become acquainted with safety regulations.",
+        "bn": "নতুন নিয়োগপ্রাপ্তদের নিরাপত্তা বিধিমালার সাথে পরিচিত হতে হবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I am not acquainted _____ this neighbourhood at all.",
+      "options": ["by", "to", "in", "with"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Acquiesce {{in}} (proposal/compromise)",
+    "partOfSpeech": "verb",
+    "meaningBn": "ব্যবস্থা বা সিদ্ধান্ত নীরবে মেনে নেওয়া",
+    "meaningEn": "To accept or agree to something reluctantly but without protest.",
+    "synonyms": ["comply with", "consent to", "accede to"],
+    "examples": [
+      {
+        "en": "The director refused to acquiesce in such an unfair compromise.",
+        "bn": "পরিচালক এমন অন্যায্য আপোস মেনে নিতে অস্বীকৃতি জানিয়েছিলেন।"
+      },
+      {
+        "en": "Employees should not quietly acquiesce in unsafe working practices.",
+        "bn": "কর্মীদের অনিরাপদ কর্মপরিবেশ নীরবে মেনে নেওয়া উচিত নয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The director could not acquiesce _____ such an unjust compromise.",
+      "options": ["at", "to", "in", "of"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Acquit (sb) {{of}} (blame/charge)",
+    "partOfSpeech": "verb",
+    "meaningBn": "অভিযোগ বা দায় থেকে খালাস বা অব্যাহতি দেওয়া",
+    "meaningEn": "To free someone from a criminal charge or blame by verdict.",
+    "synonyms": ["absolve from", "exonerate from"],
+    "examples": [
+      {
+        "en": "The court acquitted the defendant of all theft charges.",
+        "bn": "আদালত আসামিকে চুরির সকল অভিযোগ থেকে খালাস দিয়েছেন।"
+      },
+      {
+        "en": "Strong alibi evidence helped acquit him of wrongdoing.",
+        "bn": "দৃঢ় প্রমাণ তাঁকে অন্যায়ের অভিযোগ থেকে অব্যাহতি পেতে সাহায্য করেছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The judge acquitted him _____ the charge of fraud.",
+      "options": ["of", "from", "on", "about"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Adapt (oneself) {{to}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "নতুন পরিবেশ বা পরিস্থিতির সাথে মানিয়ে নেওয়া",
+    "meaningEn": "To change behavior or attitude to suit new circumstances.",
+    "synonyms": ["adjust to", "accommodate to"],
+    "examples": [
+      {
+        "en": "We must adapt ourselves to rapidly shifting market needs.",
+        "bn": "দ্রুত পরিবর্তনশীল বাজারের চাহিদার সাথে আমাদের নিজেদের মানিয়ে নিতে হবে।"
+      },
+      {
+        "en": "Desert plants adapt well to extremely dry environments.",
+        "bn": "মরুভূমির উদ্ভিদ অত্যন্ত শুষ্ক পরিবেশের সাথে ভালোভাবে খাপ খাইয়ে নেয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Maya cannot easily adapt _____ unfamiliar situations.",
+      "options": ["in", "to", "about", "for"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Add (sth) {{to}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "যোগ করা, সংযুক্ত করা বা বৃদ্ধি করা",
+    "meaningEn": "To join, combine, or increase one thing with another.",
+    "synonyms": ["append to", "affix to", "attach to"],
+    "examples": [
+      {
+        "en": "A tag question is a short question added to the end of a statement.",
+        "bn": "ট্যাগ কোয়েশ্চেন হলো বিবৃতির শেষে যোগ করা একটি সংক্ষিপ্ত প্রশ্ন।"
+      },
+      {
+        "en": "A kitchen garden adds to the prosperity of a household.",
+        "bn": "একটি সবজি বাগান পরিবারের সমৃদ্ধি বৃদ্ধি করে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The sudden bad news only added _____ my sorrow.",
+      "options": ["up", "by", "to", "into"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Addiction {{to}} (drug/sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো ক্ষতিকর কিছুতে তীব্র আসক্তি",
+    "meaningEn": "A strong, harmful dependence on a substance or habit.",
+    "synonyms": ["obsession with"],
+    "relatedForms": ["Also: Addicted to (adj.)"],
+    "examples": [
+      {
+        "en": "Addiction to narcotics destroys both physical health and future prospects.",
+        "bn": "মাদকে আসক্তি শারীরিক স্বাস্থ্য এবং ভবিষ্যৎ সম্ভাবনা উভয়ই ধ্বংস করে।"
+      },
+      {
+        "en": "Excessive addiction to screen time reduces sleep quality.",
+        "bn": "স্ক্রিনের প্রতি অতিরিক্ত আসক্তি ঘুমের মান কমিয়ে দেয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Addiction _____ dangerous drugs ruins young lives.",
+      "options": ["at", "to", "of", "for"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Adequate {{to}} (needs/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছুর জন্য পর্যাপ্ত বা যথেষ্ট",
+    "meaningEn": "Sufficient or enough for a specific purpose or need.",
+    "synonyms": ["sufficient for"],
+    "examples": [
+      {
+        "en": "Make sure the emergency fund is adequate to the project's scale.",
+        "bn": "নিশ্চিত করুন যে জরুরি তহবিলটি প্রকল্পের পরিধির জন্য পর্যাপ্ত।"
+      },
+      {
+        "en": "The training provided was not adequate to the complex tasks ahead.",
+        "bn": "প্রদত্ত প্রশিক্ষণটি সামনের জটিল কাজগুলোর জন্য পর্যাপ্ত ছিল না।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Will this small office be adequate _____ your growing team's needs?",
+      "options": ["with", "of", "to", "for"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Adhere {{to}} (principle/rule)",
+    "partOfSpeech": "verb",
+    "meaningBn": "নীতি, নিয়ম বা পরিকল্পনায় অটল থাকা",
+    "meaningEn": "To stick firmly to a rule, belief, or agreement.",
+    "synonyms": ["stick to", "cling to", "stand to"],
+    "examples": [
+      {
+        "en": "Both parties must adhere strictly to the terms of the contract.",
+        "bn": "উভয় পক্ষকেই চুক্তির শর্তাবলি কঠোরভাবে মেনে চলতে হবে।"
+      },
+      {
+        "en": "Come what may, I shall adhere to my principles.",
+        "bn": "যা-ই ঘটুক না কেন, আমি আমার নীতিতে অটল থাকব।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "An ethical journalist must adhere _____ the truth.",
+      "options": ["in", "to", "by", "at"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Adjacent {{to}} (place/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "সংলগ্ন বা একেবারে নিকটবর্তী",
+    "meaningEn": "Next to or adjoining something else.",
+    "synonyms": ["close to", "adjoining", "contiguous to"],
+    "examples": [
+      {
+        "en": "My house is adjacent to the central mosque.",
+        "bn": "আমার বাড়িটি কেন্দ্রীয় মসজিদের ঠিক পাশেই অবস্থিত।"
+      },
+      {
+        "en": "They built a medical clinic adjacent to the primary school.",
+        "bn": "তাঁরা প্রাথমিক বিদ্যালয়ের সংলগ্ন একটি চিকিৎসাকেন্দ্র নির্মাণ করেছেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "His office building is adjacent _____ mine.",
+      "options": ["into", "to", "onto", "with"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Admit (sb) {{to}} (institution/place)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো প্রতিষ্ঠানে ভর্তি করা বা প্রবেশাধিকার দেওয়া",
+    "meaningEn": "To allow someone to enter a place or join an institution or course.",
+    "synonyms": [],
+    "relatedForms": ["Compare: Admit of (excuse/sth)"],
+    "examples": [
+      {
+        "en": "She was admitted to the medical college on merit.",
+        "bn": "তিনি মেধার ভিত্তিতে মেডিকেল কলেজে ভর্তি হয়েছিলেন।"
+      },
+      {
+        "en": "Visitors are not admitted to the laboratory without protective gear.",
+        "bn": "সুরক্ষামূলক পোশাক ছাড়া দর্শনার্থীদের গবেষণাগারে প্রবেশ করতে দেওয়া হয় না।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rowshan was admitted _____ the first-year MBBS course.",
+      "options": ["in", "to", "of", "into"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Admit {{of}} (excuse/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "স্বীকৃতি পাওয়া, অবকাশ থাকা বা সুযোগ দেওয়া",
+    "meaningEn": "To allow the possibility of; to leave room for (with an impersonal subject).",
+    "synonyms": ["allow of", "leave room for"],
+    "relatedForms": ["Compare: Admit (sb) to (institution/place)"],
+    "examples": [
+      {
+        "en": "Your careless conduct admits of no excuse.",
+        "bn": "তোমার অসতর্ক আচরণে কোনো অজুহাতের সুযোগ নেই।"
+      },
+      {
+        "en": "The phrasing of the clause admits of only one interpretation.",
+        "bn": "ধারাটির শব্দচয়ন কেবল একটি ব্যাখ্যারই অবকাশ রাখে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Your conduct admits _____ no excuse.",
+      "options": ["to", "for", "of", "at"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Advantage {{of}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছুর সুবিধা বা সুযোগ নেওয়া",
+    "meaningEn": "A favorable condition or benefit gained from something.",
+    "synonyms": ["benefit of"],
+    "relatedForms": ["Compare: Advantageous to (sb) (adj.)"],
+    "examples": [
+      {
+        "en": "Habib took full advantage of my absence from the office.",
+        "bn": "অফিসে আমার অনুপস্থিতির পূর্ণ সুযোগ হাবিব নিয়েছিল।"
+      },
+      {
+        "en": "Good communication skills give candidates an advantage of confidence.",
+        "bn": "ভালো যোগাযোগ দক্ষতা প্রার্থীদের আত্মবিশ্বাসের সুবিধা এনে দেয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He took unfair advantage _____ his colleague's absence.",
+      "options": ["with", "of", "at", "in"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Advantageous {{to}} (sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও জন্য সুবিধাজনক বা লাভজনক",
+    "meaningEn": "Providing an advantage or favorable outcome to someone.",
+    "synonyms": ["beneficial to", "helpful to"],
+    "relatedForms": ["Compare: Advantage of (sth) (n.)"],
+    "examples": [
+      {
+        "en": "The revised trade agreement is advantageous to local farmers.",
+        "bn": "সংশোধিত বাণিজ্য চুক্তিটি স্থানীয় কৃষকদের জন্য সুবিধাজনক।"
+      },
+      {
+        "en": "Early preparation proved advantageous to the entire team.",
+        "bn": "আগাম প্রস্তুতি পুরো দলের জন্য লাভজনক প্রমাণিত হয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The new tax rule is advantageous _____ small business owners.",
+      "options": ["for", "of", "to", "with"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Affectionate {{to}} (sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও প্রতি স্নেহশীল বা স্নেহপরায়ণ",
+    "meaningEn": "Showing fondness, warmth, or tenderness toward someone.",
+    "synonyms": ["loving toward", "kind to"],
+    "examples": [
+      {
+        "en": "A mother is always affectionate to her children.",
+        "bn": "একজন মা সর্বদাই তাঁর সন্তানদের প্রতি স্নেহশীল।"
+      },
+      {
+        "en": "Our grandfather was deeply affectionate to every grandchild.",
+        "bn": "আমাদের দাদা প্রতিটি নাতি-নাতনির প্রতি অত্যন্ত স্নেহপরায়ণ ছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She has always been deeply affectionate _____ her younger siblings.",
+      "options": ["of", "to", "over", "at"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Affiliated {{with}} (institution)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো প্রতিষ্ঠানের শাখারূপে বা অধিভুক্ত",
+    "meaningEn": "Officially attached to or connected with a larger organization.",
+    "synonyms": ["associated with", "connected with"],
+    "examples": [
+      {
+        "en": "A large number of colleges are affiliated with the National University.",
+        "bn": "বিপুল সংখ্যক কলেজ জাতীয় বিশ্ববিদ্যালয়ের অধিভুক্ত।"
+      },
+      {
+        "en": "This research center is affiliated with an international institute.",
+        "bn": "এই গবেষণা কেন্দ্রটি একটি আন্তর্জাতিক প্রতিষ্ঠানের সাথে যুক্ত।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Many regional colleges are affiliated _____ the National University.",
+      "options": ["to", "from", "with", "into"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Affinity {{for}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছুর প্রতি স্বাভাবিক অনুরাগ বা তীব্র আকর্ষণ",
+    "meaningEn": "A natural liking for or attraction toward something.",
+    "synonyms": ["fondness for", "liking for", "inclination toward"],
+    "examples": [
+      {
+        "en": "Rima has a strong affinity for classical literature and music.",
+        "bn": "ধ্রুপদি সাহিত্য ও সংগীতের প্রতি রিমার গভীর অনুরাগ রয়েছে।"
+      },
+      {
+        "en": "Even as a child, he showed an affinity for solving puzzles.",
+        "bn": "শৈশবেও ধাঁধা সমাধানের প্রতি তাঁর স্বাভাবিক আকর্ষণ দেখা গিয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rima has a great affinity _____ her teaching profession.",
+      "options": ["for", "towards", "to", "with"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Afflicted {{at}} (loss/death)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও মৃত্যু বা ক্ষতিতে মর্মাহত বা শোকাহত",
+    "meaningEn": "Deeply distressed or grieved by someone's death or misfortune.",
+    "synonyms": ["grieved at", "shocked at"],
+    "relatedForms": ["Compare: Afflicted with (disease)"],
+    "examples": [
+      {
+        "en": "The family was deeply afflicted at his sudden death.",
+        "bn": "তাঁর আকস্মিক মৃত্যুতে পরিবারটি গভীরভাবে মর্মাহত হয়েছিল।"
+      },
+      {
+        "en": "Everyone felt afflicted at the tragic news of the accident.",
+        "bn": "দুর্ঘটনার মর্মান্তিক সংবাদে সবাই মর্মাহত হয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The whole community was afflicted _____ the veteran teacher's death.",
+      "options": ["with", "at", "from", "by"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Afflicted {{with}} (disease)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "রোগ বা ব্যথায় ক্লিষ্ট বা আক্রান্ত",
+    "meaningEn": "Suffering severely from an illness, pain, or trouble.",
+    "synonyms": ["suffering from", "troubled with"],
+    "relatedForms": ["Compare: Afflicted at (loss/death)"],
+    "examples": [
+      {
+        "en": "My uncle was afflicted with a serious illness last winter.",
+        "bn": "গত শীতকালে আমার চাচা একটি গুরুতর অসুস্থতায় আক্রান্ত হয়েছিলেন।"
+      },
+      {
+        "en": "Many elderly patients are afflicted with chronic arthritis.",
+        "bn": "অনেক প্রবীণ রোগী দীর্ঘস্থায়ী বাতরোগে আক্রান্ত।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He has been afflicted _____ gout for several years.",
+      "options": ["by", "since", "with", "of"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Afraid {{of}} (sth/sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছু বা কাউকে নিয়ে ভীত হওয়া",
+    "meaningEn": "Feeling fear or anxiety about someone or something.",
+    "synonyms": ["fearful of", "apprehensive of"],
+    "examples": [
+      {
+        "en": "Nateesa is afraid of spiders and dark basements.",
+        "bn": "নাতিশা মাকড়সা এবং অন্ধকার বেসমেন্টকে ভয় পায়।"
+      },
+      {
+        "en": "Do not be afraid of making mistakes while learning a language.",
+        "bn": "নতুন ভাষা শেখার সময় ভুল করতে ভয় পেয়ো না।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "My younger sister is afraid _____ dogs.",
+      "options": ["from", "in", "about", "of"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Agree {{on}} (a point)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো নির্দিষ্ট বিষয়ে বা শর্তে একমত হওয়া",
+    "meaningEn": "To share the same opinion or reach a decision on a specific point.",
+    "synonyms": ["concur on"],
+    "relatedForms": ["Compare: Agree with (sb)", "Agree to (a proposal)"],
+    "examples": [
+      {
+        "en": "We finally agreed on a convenient time and place to meet.",
+        "bn": "আমরা অবশেষে দেখা করার জন্য একটি সুবিধাজনক সময় ও স্থানের বিষয়ে একমত হলাম।"
+      },
+      {
+        "en": "Both sides agreed on three basic principles for cooperation.",
+        "bn": "উভয় পক্ষ সহযোগিতার তিনটি মৌলিক নীতিতে একমত হয়েছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I agree with you _____ this point.",
+      "options": ["in", "of", "on", "at"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Agree {{to}} (a proposal)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও প্রস্তাবে বা পরিকল্পনায় রাজি হওয়া",
+    "meaningEn": "To give consent or accept a plan, suggestion, or proposal.",
+    "synonyms": ["accede to", "consent to"],
+    "relatedForms": ["Compare: Agree with (sb)", "Agree on (a point)"],
+    "examples": [
+      {
+        "en": "He at once agreed to my reasonable proposal.",
+        "bn": "তিনি দেরি না করেই আমার যুক্তিসংগত প্রস্তাবে রাজি হলেন।"
+      },
+      {
+        "en": "The committee refused to agree to any further delay.",
+        "bn": "কমিটি আর কোনো বিলম্বে রাজি হতে অস্বীকৃতি জানিয়েছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "They did not agree _____ the manager's new proposal.",
+      "options": ["for", "with", "upon", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Agree {{with}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও সাথে একমত হওয়া বা স্বাস্থ্যের অনুকূল হওয়া",
+    "meaningEn": "To hold the same view as someone, or (of food/climate) to suit someone.",
+    "synonyms": ["concur with", "be at one with"],
+    "relatedForms": ["Compare: Agree to (a proposal)", "Agree on (a point)"],
+    "examples": [
+      {
+        "en": "I agree with you that honesty builds lasting trust.",
+        "bn": "আমি তোমার সাথে একমত যে সততা স্থায়ী আস্থা গড়ে তোলে।"
+      },
+      {
+        "en": "Spicy seafood does not always agree with my stomach.",
+        "bn": "ঝাল সামুদ্রিক খাবার সব সময় আমার পেটের সাথে মানিয়ে যায় না।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He ate some rich food that did not agree _____ him.",
+      "options": ["on", "to", "with", "about"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Agreement {{with}} (sb)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কারও সাথে সম্মতি, চুক্তি বা মতৈক্য",
+    "meaningEn": "A mutual arrangement or shared understanding with someone.",
+    "synonyms": ["accord with", "pact with"],
+    "examples": [
+      {
+        "en": "The employer failed to reach an agreement with the workers.",
+        "bn": "নিয়োগকর্তা শ্রমিকদের সাথে কোনো সমঝোতায় পৌঁছাতে ব্যর্থ হন।"
+      },
+      {
+        "en": "We are in complete agreement with our partners on the budget.",
+        "bn": "বাজেটের বিষয়ে আমরা আমাদের অংশীদারদের সাথে সম্পূর্ণ একমত।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The company signed a long-term agreement _____ its suppliers.",
+      "options": ["to", "by", "with", "over"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Aim (sth) {{at}} (sb/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো ব্যক্তি বা লক্ষ্যবস্তুকে উদ্দেশ্য করে তাক করা বা তৈরি করা",
+    "meaningEn": "To direct a remark, effort, product, or weapon toward someone or something.",
+    "synonyms": ["direct at", "target at"],
+    "examples": [
+      {
+        "en": "This introductory textbook is aimed at undergraduate students.",
+        "bn": "এই প্রাথমিক পাঠ্যবইটি স্নাতক পর্যায়ের শিক্ষার্থীদের উদ্দেশ্য করে লেখা হয়েছে।"
+      },
+      {
+        "en": "The archer aimed the arrow steadily at the center of the target.",
+        "bn": "তীরন্দাজ স্থিরভাবে লক্ষ্যবস্তুর কেন্দ্রের দিকে তীর তাক করলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "This handbook is aimed _____ the general reader.",
+      "options": ["for", "by", "to", "at"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Alarmed {{at/by}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছুতে শঙ্কিত, ভীত বা উদ্বিগ্ন",
+    "meaningEn": "Frightened, anxious, or disturbed by sudden bad news or danger.",
+    "synonyms": ["frightened by", "startled at"],
+    "examples": [
+      {
+        "en": "We were alarmed at the news of his sudden illness.",
+        "bn": "তাঁর হঠাৎ অসুস্থতার খবরে আমরা শঙ্কিত হয়েছিলাম।"
+      },
+      {
+        "en": "Residents were alarmed by the rapid rise in floodwater.",
+        "bn": "বন্যার পানি দ্রুত বেড়ে যাওয়ায় বাসিন্দারা উদ্বিগ্ন হয়ে পড়েছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I was alarmed _____ the news of my brother's accident.",
+      "options": ["in", "at", "on", "of"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Alive {{to}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো বিপদ বা বাস্তবতা সম্পর্কে পূর্ণ সচেতন",
+    "meaningEn": "Fully aware of and attentive to something.",
+    "synonyms": ["aware of", "conscious of", "mindful of"],
+    "examples": [
+      {
+        "en": "We should all be alive to the pressing environmental problems.",
+        "bn": "আমাদের সবারই জরুরি পরিবেশগত সমস্যাগুলো সম্পর্কে সচেতন থাকা উচিত।"
+      },
+      {
+        "en": "A responsible driver stays alive to sudden road hazards.",
+        "bn": "একজন দায়িত্বশীল চালক রাস্তার আকস্মিক ঝুঁকি সম্পর্কে সচেতন থাকেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I am fully alive _____ the danger facing our team.",
+      "options": ["on", "upon", "with", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Allergic {{to}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো খাবারে বা বিষয়ে অ্যালার্জিযুক্ত বা বিরাগভাজন",
+    "meaningEn": "Having a medical allergy or strong dislike toward something.",
+    "synonyms": ["sensitive to", "averse to"],
+    "examples": [
+      {
+        "en": "Many people are allergic to prawns and shellfish.",
+        "bn": "অনেক মানুষের চিংড়ি ও খোলসযুক্ত মাছে অ্যালার্জি থাকে।"
+      },
+      {
+        "en": "He seems allergic to any constructive criticism of his work.",
+        "bn": "তাঁর কাজের যেকোনো গঠনমূলক সমালোচনার প্রতিই তাঁর বিরাগ রয়েছে বলে মনে হয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Lots of people are allergic _____ dust and pollen.",
+      "options": ["from", "with", "in", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Allotted {{to}} (sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কাউকে নির্দিষ্ট অংশ হিসেবে বরাদ্দকৃত",
+    "meaningEn": "Assigned or distributed as a share to someone.",
+    "synonyms": ["assigned to", "allocated to"],
+    "examples": [
+      {
+        "en": "Fifty shares of the company were allotted to me.",
+        "bn": "কোম্পানির পঞ্চাশটি শেয়ার আমাকে বরাদ্দ দেওয়া হয়েছিল।"
+      },
+      {
+        "en": "Each speaker must finish within the time allotted to them.",
+        "bn": "প্রত্যেক বক্তাকে তাঁদের জন্য বরাদ্দকৃত সময়ের মধ্যেই বক্তব্য শেষ করতে হবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Three plots of land were allotted _____ the displaced families.",
+      "options": ["by", "to", "with", "in"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Alternative {{to}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছুর বিকল্প",
+    "meaningEn": "A choice or substitute available in place of something else.",
+    "synonyms": ["substitute for"],
+    "examples": [
+      {
+        "en": "There is no practical alternative to systematic training.",
+        "bn": "সুশৃঙ্খল প্রশিক্ষণের কোনো বাস্তবসম্মত বিকল্প নেই।"
+      },
+      {
+        "en": "Solar power offers a clean alternative to fossil fuels.",
+        "bn": "সৌরশক্তি জীবাশ্ম জ্বালানির একটি পরিচ্ছন্ন বিকল্প প্রদান করে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Can you suggest a workable alternative _____ this proposal?",
+      "options": ["to", "for", "than", "of"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Amateur {{at/in}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কাজে অপটু বা অপেশাদার",
+    "meaningEn": "Someone who engages in an activity without professional skill or pay.",
+    "synonyms": ["novice at", "beginner in"],
+    "examples": [
+      {
+        "en": "He is still an amateur in stenography and fast transcription.",
+        "bn": "সাঁটলিপি ও দ্রুত প্রতিলিখন কাজে তিনি এখনো অপেশাদার।"
+      },
+      {
+        "en": "Though an amateur at photography, she captures expressive portraits.",
+        "bn": "আলোকচিত্রে অপেশাদার হলেও তিনি চমৎকার ভাবগম্ভীর ছবি তোলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He is still an amateur _____ calligraphy.",
+      "options": ["for", "in", "to", "of"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Ambition {{for}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছুর জন্য উচ্চাকাঙ্ক্ষা",
+    "meaningEn": "A strong desire or drive to achieve something.",
+    "synonyms": ["aspiration for", "desire for"],
+    "relatedForms": ["Compare: Ambitious of (sth) (adj.)"],
+    "examples": [
+      {
+        "en": "He has no selfish ambition for empty fame and wealth.",
+        "bn": "খ্যাতি ও সম্পদের প্রতি তাঁর কোনো স্বার্থপর উচ্চাকাঙ্ক্ষা নেই।"
+      },
+      {
+        "en": "Her ambition for academic excellence kept her motivated.",
+        "bn": "একাডেমিক উৎকর্ষ অর্জনের উচ্চাকাঙ্ক্ষা তাঁকে অনুপ্রাণিত রেখেছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He has no ambition _____ name and fame.",
+      "options": ["for", "after", "on", "in"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Ambitious {{of}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছুর জন্য উচ্চাকাঙ্ক্ষী",
+    "meaningEn": "Having a strong desire for success, power, or achievement.",
+    "synonyms": ["eager for", "aspiring to"],
+    "relatedForms": ["Compare: Ambition for (sth) (n.)"],
+    "examples": [
+      {
+        "en": "Young scholars should be ambitious of genuine knowledge.",
+        "bn": "তরুণ গবেষকদের প্রকৃত জ্ঞানের জন্য উচ্চাকাঙ্ক্ষী হওয়া উচিত।"
+      },
+      {
+        "en": "He was ambitious of winning lasting recognition in science.",
+        "bn": "বিজ্ঞানে স্থায়ী স্বীকৃতি অর্জনের জন্য তিনি উচ্চাকাঙ্ক্ষী ছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Students should always be ambitious _____ honorable success.",
+      "options": ["for", "with", "of", "to"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Amenable {{to}} (reason/rule)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "যুক্তি বা নিয়ম মেনে নিতে বাধ্য বা নমনীয়",
+    "meaningEn": "Willing to accept, obey, or be persuaded by reason or authority.",
+    "synonyms": ["responsive to", "obedient to"],
+    "examples": [
+      {
+        "en": "The stubborn boy is not amenable to sound reason.",
+        "bn": "একগুঁয়ে ছেলেটি যুক্তির কথা মানতে চায় না।"
+      },
+      {
+        "en": "All licensed banks are amenable to central bank regulations.",
+        "bn": "সকল লাইসেন্সপ্রাপ্ত ব্যাংক কেন্দ্রীয় ব্যাংকের নীতিমালা মানতে বাধ্য।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "You must be amenable _____ reason if we are to resolve this.",
+      "options": ["from", "of", "into", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Angry {{about}} (cause/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কারণে বা বিষয়ে রাগান্বিত",
+    "meaningEn": "Feeling anger because of a situation, issue, or reason.",
+    "synonyms": ["upset about", "furious about"],
+    "relatedForms": ["Compare: Angry with (sb)", "Angry at (conduct/sth)"],
+    "examples": [
+      {
+        "en": "Commuters were angry about the repeated train delays.",
+        "bn": "ট্রেনের বারবার বিলম্বের কারণে যাত্রীরা রাগান্বিত ছিলেন।"
+      },
+      {
+        "en": "What are you so angry about this morning?",
+        "bn": "আজ সকালে তুমি কী নিয়ে এত রেগে আছ?"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Citizens were angry _____ the sudden rise in utility bills.",
+      "options": ["about", "by", "with", "for"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Angry {{at}} (conduct/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও আচরণ, কর্ম বা ফলাফলের উপরে রাগান্বিত",
+    "meaningEn": "Feeling anger directed at someone's behavior, remark, or an outcome.",
+    "synonyms": ["annoyed at", "indignant at"],
+    "relatedForms": ["Compare: Angry with (sb)", "Angry about (cause/sth)"],
+    "examples": [
+      {
+        "en": "He was very angry at my careless conduct during the ceremony.",
+        "bn": "অনুষ্ঠানে আমার অসতর্ক আচরণে তিনি খুব রেগে গিয়েছিলেন।"
+      },
+      {
+        "en": "The coach was angry at the disappointing match results.",
+        "bn": "ম্যাচের হতাশাজনক ফলাফলে কোচ ক্ষুব্ধ হয়েছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The supervisor was very angry _____ my careless conduct.",
+      "options": ["with", "at", "of", "by"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Angry {{with}} (sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও উপর রাগান্বিত",
+    "meaningEn": "Feeling or showing anger toward a person.",
+    "synonyms": ["annoyed with", "vexed with"],
+    "relatedForms": ["Compare: Angry at (conduct/sth)", "Angry about (cause/sth)"],
+    "examples": [
+      {
+        "en": "My father was angry with me for losing the library book.",
+        "bn": "লাইব্রেরির বইটি হারিয়ে ফেলায় আমার বাবা আমার উপর রেগে গিয়েছিলেন।"
+      },
+      {
+        "en": "I hope you are not still angry with her over that misunderstanding.",
+        "bn": "আশা করি ওই ভুল বোঝাবুঝির কারণে তুমি এখনো তার উপর রেগে নেই।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He was unreasonably angry _____ me yesterday.",
+      "options": ["with", "upon", "at", "for"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Answer {{for}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "নিজের আচরণ বা কাজের জন্য দায়ী হওয়া বা জবাবদিহি করা",
+    "meaningEn": "To take responsibility and explain or suffer for one's behavior.",
+    "synonyms": ["account for"],
+    "examples": [
+      {
+        "en": "You will have to answer for your reckless behaviour.",
+        "bn": "তোমার বেপরোয়া আচরণের জন্য তোমাকে জবাবদিহি করতে হবে।"
+      },
+      {
+        "en": "Officials must answer for any misuse of public funds.",
+        "bn": "সরকারি অর্থের যেকোনো অপব্যবহারের জন্য কর্মকর্তাদের জবাবদিহি করতে হবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "You have to answer _____ your rude behaviour before the principal.",
+      "options": ["for", "to", "of", "about"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Antipathy {{against}} (sb)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো ব্যক্তির প্রতি তীব্র বিতৃষ্ণা বা বিদ্বেষ",
+    "meaningEn": "A deep-seated feeling of dislike or hostility toward a person.",
+    "synonyms": ["hostility toward", "animosity against"],
+    "relatedForms": ["Compare: Antipathy to (sth)"],
+    "examples": [
+      {
+        "en": "He harbored a quiet antipathy against his former rival.",
+        "bn": "তাঁর প্রাক্তন প্রতিদ্বন্দ্বীর প্রতি তিনি মনে মনে বিতৃষ্ণা পোষণ করতেন।"
+      },
+      {
+        "en": "Why do you carry such strong antipathy against him?",
+        "bn": "তাঁর প্রতি তোমার এত তীব্র বিতৃষ্ণা কেন?"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I have no personal antipathy _____ him whatsoever.",
+      "options": ["against", "for", "to", "of"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Antipathy {{to}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছুর প্রতি তীব্র বিতৃষ্ণা বা অনীহা",
+    "meaningEn": "A strong feeling of dislike or aversion toward something.",
+    "synonyms": ["aversion to", "dislike of"],
+    "relatedForms": ["Compare: Antipathy against (sb)"],
+    "examples": [
+      {
+        "en": "He has a strong antipathy to smoking in enclosed spaces.",
+        "bn": "বদ্ধ জায়গায় ধূমপানের প্রতি তাঁর তীব্র বিতৃষ্ণা রয়েছে।"
+      },
+      {
+        "en": "Her antipathy to loud crowded places is well known.",
+        "bn": "কোলাহলপূর্ণ জনাকীর্ণ জায়গার প্রতি তাঁর বিতৃষ্ণা সবারই জানা।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He has a deep antipathy _____ smoking.",
+      "options": ["for", "with", "to", "in"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Anxious {{about}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো বিষয় নিয়ে উদ্বিগ্ন বা দুশ্চিন্তাগ্রস্ত",
+    "meaningEn": "Worried, uneasy, or nervous about an uncertain situation.",
+    "synonyms": ["worried about", "concerned about"],
+    "relatedForms": ["Compare: Anxious to (do sth)"],
+    "examples": [
+      {
+        "en": "The mother was anxious about the safety of her son.",
+        "bn": "মা তাঁর ছেলের নিরাপত্তার ব্যাপারে উদ্বিগ্ন ছিলেন।"
+      },
+      {
+        "en": "Students are naturally anxious about their final examination results.",
+        "bn": "চূড়ান্ত পরীক্ষার ফলাফল নিয়ে শিক্ষার্থীরা স্বাভাবিকভাবেই উদ্বিগ্ন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The parents were anxious _____ their daughter's health.",
+      "options": ["about", "at", "with", "upon"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Anxious {{to}} (do sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছু করতে আগ্রহী বা প্রত্যাশী",
+    "meaningEn": "Eager or strongly wishing to do or achieve something.",
+    "synonyms": ["eager to", "keen to"],
+    "relatedForms": ["Compare: Anxious about (sth)"],
+    "examples": [
+      {
+        "en": "The young graduate is anxious to start her first research project.",
+        "bn": "তরুণ স্নাতকটি তাঁর প্রথম গবেষণা প্রকল্প শুরু করতে অত্যন্ত আগ্রহী।"
+      },
+      {
+        "en": "We are anxious to hear the committee's decision as soon as possible.",
+        "bn": "যত দ্রুত সম্ভব কমিটির সিদ্ধান্ত শুনতে আমরা অত্যন্ত আগ্রহী।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The new volunteers are anxious _____ begin relief work immediately.",
+      "options": ["for", "about", "to", "with"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Apart {{from}} (sth)",
+    "partOfSpeech": "preposition",
+    "meaningBn": "বাদে, ছাড়া বা ব্যতিরেকে",
+    "meaningEn": "Except for; aside from; in addition to or separate from.",
+    "synonyms": ["except for", "aside from"],
+    "examples": [
+      {
+        "en": "Apart from cricket, he rarely watches any sport on television.",
+        "bn": "ক্রিকেট ছাড়া সে টেলিভিশনে খুব কমই অন্য কোনো খেলা দেখে।"
+      },
+      {
+        "en": "Apart from a minor spelling error, your essay is well written.",
+        "bn": "একটি সামান্য বানান ভুল বাদে তোমার রচনাটি খুব সুন্দর হয়েছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Apart _____ a few minor delays, the journey went smoothly.",
+      "options": ["of", "to", "on", "from"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Apathy {{towards}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছুর প্রতি অনীহা বা উদাসীনতা",
+    "meaningEn": "Lack of interest, enthusiasm, or concern toward something.",
+    "synonyms": ["indifference to"],
+    "examples": [
+      {
+        "en": "Lamia showed noticeable apathy towards her routine coursework.",
+        "bn": "লামিয়া তাঁর নিয়মিত পড়াশোনার প্রতি লক্ষণীয় অনীহা দেখিয়েছিল।"
+      },
+      {
+        "en": "Public apathy towards civic cleanliness makes urban problems worse.",
+        "bn": "নাগরিক পরিচ্ছন্নতার প্রতি জনগণের উদাসীনতা শহরের সমস্যাকে আরও বাড়িয়ে তোলে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He has a growing apathy _____ his studies.",
+      "options": ["with", "towards", "by", "from"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Apologise {{for}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো ভুল বা আচরণের জন্য দুঃখ প্রকাশ করা",
+    "meaningEn": "To express regret for a mistake, fault, or inconvenience.",
+    "synonyms": ["express regret for"],
+    "relatedForms": ["Compare: Apologise to (sb)"],
+    "examples": [
+      {
+        "en": "Akram apologised for arriving late to the meeting.",
+        "bn": "সভায় দেরিতে আসার জন্য আকরাম দুঃখ প্রকাশ করল।"
+      },
+      {
+        "en": "The man must apologise for what he has done.",
+        "bn": "লোকটিকে তার কৃতকর্মের জন্য অবশ্যই ক্ষমা চাইতে হবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "You must apologise _____ your rude remark.",
+      "options": ["to", "for", "at", "by"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Apologise {{to}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও কাছে দুঃখ প্রকাশ করা বা ক্ষমা চাওয়া",
+    "meaningEn": "To say sorry to someone for a wrong or offense.",
+    "synonyms": ["say sorry to"],
+    "relatedForms": ["Compare: Apologise for (sth)"],
+    "examples": [
+      {
+        "en": "You must apologise to him for your careless remark.",
+        "bn": "তোমার অসতর্ক মন্তব্যের জন্য তোমাকে অবশ্যই তাঁর কাছে ক্ষমা চাইতে হবে।"
+      },
+      {
+        "en": "She wrote a note to apologise to her teacher for missing the test.",
+        "bn": "পরীক্ষায় অনুপস্থিত থাকার জন্য সে শিক্ষকের কাছে ক্ষমা চেয়ে একটি চিঠি লিখল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He immediately apologised _____ his colleague for the misunderstanding.",
+      "options": ["to", "at", "for", "upon"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Appeal {{against}} (verdict/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো রায় বা সিদ্ধান্তের বিরুদ্ধে আপিল করা",
+    "meaningEn": "To formally challenge or request a review of an unfavorable ruling.",
+    "synonyms": ["protest against"],
+    "relatedForms": ["Compare: Appeal to (sb/authority)", "Appeal for (mercy/help)"],
+    "examples": [
+      {
+        "en": "He appealed to the High Court against the judgment of the lower court.",
+        "bn": "তিনি নিম্ন আদালতের রায়ের বিরুদ্ধে হাইকোর্টে আপিল করেছিলেন।"
+      },
+      {
+        "en": "The union plans to appeal against the unfair suspension order.",
+        "bn": "সংগঠনটি অন্যায্য সাময়িক বরখাস্তের আদেশের বিরুদ্ধে আপিল করার পরিকল্পনা করছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "They decided to appeal _____ the decision of the tribunal.",
+      "options": ["to", "for", "against", "about"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Appeal {{for}} (mercy/help)",
+    "partOfSpeech": "verb",
+    "meaningBn": "সাহায্য বা ক্ষমার জন্য আবেদন বা মিনতি করা",
+    "meaningEn": "To make an urgent request for help, mercy, or support.",
+    "synonyms": ["plead for", "request"],
+    "relatedForms": ["Compare: Appeal to (sb/authority)", "Appeal against (verdict/sth)"],
+    "examples": [
+      {
+        "en": "The flood-affected villagers appealed for emergency food and medicine.",
+        "bn": "বন্যাকবলিত গ্রামবাসীরা জরুরি খাদ্য ও ওষুধের জন্য আবেদন জানালেন।"
+      },
+      {
+        "en": "His appeal for mercy was carefully reviewed by the panel.",
+        "bn": "ক্ষমার জন্য তাঁর আবেদনটি প্যানেল কর্তৃক সতর্কতার সাথে পর্যালোচিত হয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I appeal to you _____ mercy.",
+      "options": ["about", "for", "against", "by"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Appeal {{to}} (sb/authority)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও বা কোনো কর্তৃপক্ষের নিকট আবেদন করা",
+    "meaningEn": "To apply to a person or higher authority for assistance or a decision.",
+    "synonyms": ["apply to", "petition"],
+    "relatedForms": ["Compare: Appeal for (mercy/help)", "Appeal against (verdict/sth)"],
+    "examples": [
+      {
+        "en": "I appealed to the principal for a partial fee waiver.",
+        "bn": "আংশিক বেতন মওকুফের জন্য আমি অধ্যক্ষের কাছে আবেদন করেছিলাম।"
+      },
+      {
+        "en": "Citizens may appeal to the higher court when justice is denied.",
+        "bn": "ন্যায়বিচার বঞ্চিত হলে নাগরিকেরা উচ্চ আদালতে আপিল করতে পারেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We will appeal _____ the Supreme Court against this unjust order.",
+      "options": ["at", "to", "for", "on"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Appear {{at}} (exam)",
+    "partOfSpeech": "verb",
+    "meaningBn": "পরীক্ষায় অংশগ্রহণ করা বা পরীক্ষা দেওয়া",
+    "meaningEn": "To sit for or take part in an examination.",
+    "synonyms": ["sit for", "go in for"],
+    "relatedForms": ["Compare: Appear before (board/magistrate)", "Appear in (court)"],
+    "examples": [
+      {
+        "en": "She appeared at the SSC examination last year with great confidence.",
+        "bn": "তিনি গত বছর অত্যন্ত আত্মবিশ্বাসের সাথে এসএসসি পরীক্ষায় অংশ নিয়েছিলেন।"
+      },
+      {
+        "en": "Over five thousand candidates will appear at the admission test.",
+        "bn": "পাঁচ হাজারের বেশি পরীক্ষার্থী ভর্তি পরীক্ষায় অংশগ্রহণ করবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I appeared _____ the final board examination last spring.",
+      "options": ["in", "for", "at", "on"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Appear {{before}} (magistrate/board)",
+    "partOfSpeech": "verb",
+    "meaningBn": "বিচারক বা বোর্ডের সামনে হাজির হওয়া",
+    "meaningEn": "To present oneself formally before a magistrate, board, or committee.",
+    "synonyms": ["come before"],
+    "relatedForms": ["Compare: Appear in (court)", "Appear at (exam)"],
+    "examples": [
+      {
+        "en": "I asked the candidate to appear before the viva-voce board on time.",
+        "bn": "আমি প্রার্থীকে সময়মতো মৌখিক পরীক্ষার বোর্ডের সামনে হাজির হতে বলেছিলাম।"
+      },
+      {
+        "en": "The suspect must appear before the magistrate tomorrow morning.",
+        "bn": "সন্দেহভাজনকে আগামীকাল সকালে ম্যাজিস্ট্রেটের সামনে হাজির হতে হবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The witness was summoned to appear _____ the inquiry board.",
+      "options": ["at", "on", "to", "before"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Appear {{in}} (court)",
+    "partOfSpeech": "verb",
+    "meaningBn": "আদালতে হাজির হওয়া",
+    "meaningEn": "To attend a court session formally as a witness, lawyer, or party.",
+    "synonyms": [],
+    "relatedForms": ["Compare: Appear before (magistrate/board)", "Appear at (exam)"],
+    "examples": [
+      {
+        "en": "The defense counsel will appear in court on Monday.",
+        "bn": "আসামিপক্ষের আইনজীবী সোমবার আদালতে হাজির হবেন।"
+      },
+      {
+        "en": "Both parties were ordered to appear in court for the hearing.",
+        "bn": "শুনানির জন্য উভয় পক্ষকে আদালতে হাজির হওয়ার নির্দেশ দেওয়া হয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The accused is required to appear _____ court next week.",
+      "options": ["in", "at", "by", "from"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Appetite {{for}} (food/sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "খাবারের প্রতি ক্ষুধা বা কোনো কিছুর প্রতি তীব্র রুচি",
+    "meaningEn": "A natural desire for food or a strong craving for something.",
+    "synonyms": ["hunger for", "craving for"],
+    "examples": [
+      {
+        "en": "After a long walk in the fresh air, he had a keen appetite for food.",
+        "bn": "খোলা বাতাসে দীর্ঘক্ষণ হাঁটার পর তাঁর খাবারের প্রতি বেশ ক্ষুধা জেগেছিল।"
+      },
+      {
+        "en": "She has an insatiable appetite for historical biographies.",
+        "bn": "ঐতিহাসিক জীবনী পড়ার প্রতি তাঁর অদম্য আগ্রহ রয়েছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "My brother has no appetite _____ heavy food when he is tired.",
+      "options": ["at", "for", "to", "in"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Apply {{for}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "চাকরি, ছুটি বা কোনো কিছুর জন্য আবেদন করা",
+    "meaningEn": "To make a formal request for a job, admission, grant, or permission.",
+    "synonyms": ["ask for", "seek"],
+    "relatedForms": ["Compare: Apply to (sb)"],
+    "examples": [
+      {
+        "en": "I intend to apply for a position in the Accounts Department.",
+        "bn": "আমি হিসাব বিভাগে একটি পদের জন্য আবেদন করতে চাই।"
+      },
+      {
+        "en": "You must apply for a passport at least two months before traveling.",
+        "bn": "ভ্রমণের অন্তত দুই মাস আগে পাসপোর্টের জন্য আবেদন করতে হবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She plans to apply _____ the research fellowship this month.",
+      "options": ["from", "for", "with", "to"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Apply {{to}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও নিকট আবেদন করা",
+    "meaningEn": "To address a formal application or request to a person or authority.",
+    "synonyms": ["appeal to"],
+    "relatedForms": ["Compare: Apply for (sth)"],
+    "examples": [
+      {
+        "en": "You should apply to the headmaster for a character certificate.",
+        "bn": "চারিত্রিক সনদের জন্য তোমার প্রধান শিক্ষকের কাছে আবেদন করা উচিত।"
+      },
+      {
+        "en": "Applicants must apply to the registrar before the deadline.",
+        "bn": "আবেদনকারীদের নির্ধারিত সময়ের আগেই নিবন্ধকের কাছে আবেদন করতে হবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Please apply _____ the manager in writing for three days' leave.",
+      "options": ["to", "at", "with", "on"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Appoint (sb) {{to}} (post)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে কোনো পদে নিযুক্ত বা নিয়োগ করা",
+    "meaningEn": "To assign someone officially to a job, office, or position.",
+    "synonyms": ["assign to", "nominate to"],
+    "examples": [
+      {
+        "en": "My father has been appointed to the post of director in the company.",
+        "bn": "আমার বাবা কোম্পানির পরিচালক পদে নিযুক্ত হয়েছেন।"
+      },
+      {
+        "en": "The board appointed her to the newly created advisory role.",
+        "bn": "বোর্ড তাঁকে নতুন সৃষ্ট উপদেষ্টা পদে নিয়োগ দিয়েছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He was appointed _____ the post of senior engineer last year.",
+      "options": ["in", "to", "on", "of"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Appointment {{with}} (sb)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কারও সাথে নির্ধারিত সময় ও স্থানে সাক্ষাৎ",
+    "meaningEn": "A pre-arranged meeting at a fixed time with someone.",
+    "synonyms": ["meeting with"],
+    "examples": [
+      {
+        "en": "How did you manage to get an appointment with Dr. Howard?",
+        "bn": "আপনি কীভাবে ড. হাওয়ার্ডের সাথে সাক্ষাতের সময় পেলেন?"
+      },
+      {
+        "en": "Please call the clinic to confirm your appointment with the dentist.",
+        "bn": "দাঁতের ডাক্তারের সাথে আপনার সাক্ষাৎ নিশ্চিত করতে অনুগ্রহ করে ক্লিনিকে ফোন করুন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I have an afternoon appointment _____ the bank manager.",
+      "options": ["by", "at", "with", "to"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Approve {{of}} (sb/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কিছু অনুমোদন বা সমর্থন করা",
+    "meaningEn": "To consider someone or something good, suitable, or acceptable.",
+    "synonyms": ["endorse", "sanction"],
+    "examples": [
+      {
+        "en": "Our managing director has approved of the revised proposal.",
+        "bn": "আমাদের ব্যবস্থাপনা পরিচালক সংশোধিত প্রস্তাবটি অনুমোদন করেছেন।"
+      },
+      {
+        "en": "No sensible citizen can approve of lawlessness.",
+        "bn": "কোনো বিবেকবান নাগরিক অরাজকতাকে সমর্থন করতে পারেন না।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I cannot approve _____ her careless conduct.",
+      "options": ["of", "on", "in", "to"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Aptitude {{for}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো বিষয়ে স্বাভাবিক দক্ষতা বা ঝোঁক",
+    "meaningEn": "A natural ability or talent for learning or doing something.",
+    "synonyms": ["talent for", "flair for"],
+    "examples": [
+      {
+        "en": "She showed a remarkable aptitude for mathematics at an early age.",
+        "bn": "অল্প বয়সেই তিনি গণিতে অসাধারণ স্বাভাবিক দক্ষতা দেখিয়েছিলেন।"
+      },
+      {
+        "en": "I have no real aptitude for instrumental music.",
+        "bn": "যন্ত্রসংগীতে আমার তেমন কোনো স্বাভাবিক দক্ষতা নেই।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The child has a natural aptitude _____ music.",
+      "options": ["to", "for", "of", "against"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Argue {{about/over}} (sth)",
+    "partOfSpeech": "verb",
+    "disambiguator": "debate or discuss a topic",
+    "meaningBn": "কোনো বিষয়ে বা সমস্যা নিয়ে তর্ক করা",
+    "meaningEn": "To disagree and exchange opposing views on a topic or issue.",
+    "synonyms": ["dispute about", "debate over"],
+    "relatedForms": ["Compare: Argue with (sb)", "Argue for (sth)"],
+    "examples": [
+      {
+        "en": "Do not argue about minor details when time is short.",
+        "bn": "সময় কম থাকলে ছোটখাটো বিষয় নিয়ে তর্ক কোরো না।"
+      },
+      {
+        "en": "The brothers argued over how to divide the family garden.",
+        "bn": "পারিবারিক বাগান কীভাবে ভাগ করা হবে তা নিয়ে ভাইয়েরা তর্ক করেছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "There is no point arguing _____ that settled question.",
+      "options": ["about", "with", "for", "to"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Argue {{for}} (sth)",
+    "partOfSpeech": "verb",
+    "disambiguator": "support or argue in favour",
+    "meaningBn": "কোনো কিছুর পক্ষে যুক্তি দেখানো বা তর্ক করা",
+    "meaningEn": "To give reasons in support of a proposal, right, or course of action.",
+    "synonyms": ["advocate", "contend for"],
+    "relatedForms": ["Compare: Argue with (sb)", "Argue about/over (sth)"],
+    "examples": [
+      {
+        "en": "They argued strongly for the workers' right to safer conditions.",
+        "bn": "নিরাপদ কর্মপরিবেশের অধিকারের পক্ষে তাঁরা জোরালো যুক্তি দেখিয়েছিলেন।"
+      },
+      {
+        "en": "The lawyer argued for a fair retrial in the appellate court.",
+        "bn": "আইনজীবী আপিল আদালতে ন্যায়সংগত পুনর্বিচারের পক্ষে যুক্তি তুলে ধরলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Many economists argued _____ stronger investment in rural schools.",
+      "options": ["with", "for", "from", "against"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Argue {{with}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও সাথে তর্ক করা",
+    "meaningEn": "To speak angrily or disagreeably with another person.",
+    "synonyms": ["quarrel with", "wrangle with"],
+    "relatedForms": ["Compare: Argue about/over (sth)", "Argue for (sth)"],
+    "examples": [
+      {
+        "en": "She argued with her cousin about the travel itinerary.",
+        "bn": "ভ্রমণের সময়সূচি নিয়ে সে তার চাচাতো বোনের সাথে তর্ক করেছিল।"
+      },
+      {
+        "en": "It is unwise to argue with an angry customer in public.",
+        "bn": "সবার সামনে একজন ক্ষুব্ধ ক্রেতার সাথে তর্ক করা বুদ্ধিমানের কাজ নয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Mithila argued _____ me about the seating arrangement.",
+      "options": ["with", "for", "to", "from"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Arrive {{at}} (small place/decision)",
+    "partOfSpeech": "verb",
+    "meaningBn": "ছোট স্থান বা কোনো সিদ্ধান্তে পৌঁছানো/উপনীত হওয়া",
+    "meaningEn": "To reach a small place, station, or a conclusion/decision.",
+    "synonyms": ["reach"],
+    "relatedForms": ["Compare: Arrive in (country/city)"],
+    "examples": [
+      {
+        "en": "The committee arrived at a unanimous decision after long debate.",
+        "bn": "দীর্ঘ আলোচনার পর কমিটি একটি সর্বসম্মত সিদ্ধান্তে পৌঁছেছে।"
+      },
+      {
+        "en": "Our train arrived at the small station just before dawn.",
+        "bn": "ভোর হওয়ার ঠিক আগে আমাদের ট্রেনটি ছোট স্টেশনে পৌঁছাল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The ministers arrived _____ a decision late last night.",
+      "options": ["to", "at", "on", "by"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Arrive {{in}} (country/city)",
+    "partOfSpeech": "verb",
+    "meaningBn": "বড় শহর বা দেশে পৌঁছানো",
+    "meaningEn": "To reach a city, large region, or country.",
+    "synonyms": ["reach"],
+    "relatedForms": ["Compare: Arrive at (small place/decision)"],
+    "examples": [
+      {
+        "en": "The Prime Minister arrived in London early Tuesday morning.",
+        "bn": "প্রধানমন্ত্রী মঙ্গলবার ভোরে লন্ডনে পৌঁছেছেন।"
+      },
+      {
+        "en": "When did the visiting delegation arrive in Bangladesh?",
+        "bn": "সফররত প্রতিনিধিদলটি কবে বাংলাদেশে পৌঁছেছিল?"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The envoy has just arrived _____ Dhaka for the summit.",
+      "options": ["at", "to", "in", "from"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Ashamed {{for}} (another person)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "অন্য ব্যক্তির আচরণের কারণে লজ্জিত হওয়া",
+    "meaningEn": "Feeling embarrassment on behalf of another person.",
+    "synonyms": ["embarrassed for"],
+    "relatedForms": ["Compare: Ashamed of (one's conduct)"],
+    "examples": [
+      {
+        "en": "I felt deeply ashamed for my friend when he interrupted the speaker.",
+        "bn": "আমার বন্ধু বক্তাকে থামিয়ে দেওয়ায় আমি তার হয়ে গভীরভাবে লজ্জিত হয়েছিলাম।"
+      },
+      {
+        "en": "She was ashamed for her brother after his outburst at the meeting.",
+        "bn": "সভায় ভাইয়ের উগ্র আচরণের পর তিনি ভাইয়ের জন্য লজ্জিত বোধ করেছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He felt ashamed _____ his cousin's impolite remarks.",
+      "options": ["of", "for", "at", "with"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Ashamed {{of}} (one's conduct)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "নিজ আচরণ বা কর্মের জন্য লজ্জিত হওয়া",
+    "meaningEn": "Feeling guilt or embarrassment because of one's own actions or faults.",
+    "synonyms": ["embarrassed about"],
+    "relatedForms": ["Compare: Ashamed for (another person)"],
+    "examples": [
+      {
+        "en": "One should be ashamed of telling a deliberate lie.",
+        "bn": "ইচ্ছাকৃতভাবে মিথ্যা বলার জন্য মানুষের লজ্জিত হওয়া উচিত।"
+      },
+      {
+        "en": "I am ashamed of my past mistakes and eager to make amends.",
+        "bn": "আমি আমার অতীতের ভুলগুলোর জন্য লজ্জিত এবং তা সংশোধন করতে আগ্রহী।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He is not ashamed _____ his repeated mistakes.",
+      "options": ["of", "on", "for", "in"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Ask {{for}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কিছু চাওয়া বা দাবি করা",
+    "meaningEn": "To request or demand something from someone.",
+    "synonyms": ["call for", "demand"],
+    "relatedForms": ["Compare: Ask (sb) in"],
+    "examples": [
+      {
+        "en": "He came to my room and asked for my history textbook.",
+        "bn": "সে আমার কক্ষে এসে আমার ইতিহাসের পাঠ্যবই চাইল।"
+      },
+      {
+        "en": "Jalal asked for a small loan to repair his shop.",
+        "bn": "দোকান মেরামতের জন্য জালাল সামান্য ঋণ চাইল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The financial aid we asked _____ was approved promptly.",
+      "options": ["for", "after", "about", "around"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Ask (sb) {{in}}",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে ভিতরে আসার জন্য আমন্ত্রণ জানানো বা ডাকা",
+    "meaningEn": "To invite someone to enter one's home or room.",
+    "synonyms": ["invite in"],
+    "relatedForms": ["Compare: Ask for (sth)"],
+    "examples": [
+      {
+        "en": "He didn't ask me in; instead he kept me standing at the door.",
+        "bn": "তিনি আমাকে ভিতরে ডাকলেন না; বরং দরজাতেই দাঁড় করিয়ে রাখলেন।"
+      },
+      {
+        "en": "Please ask the guests in before it starts raining.",
+        "bn": "বৃষ্টি শুরু হওয়ার আগেই অতিথিদের ভিতরে আসতে বলুন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "It was rude not to ask the visitor _____; he waited outside in the cold.",
+      "options": ["for", "out", "after", "in"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Aspire {{to/after}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কিছু অর্জনের তীব্র আকাঙ্ক্ষা করা",
+    "meaningEn": "To direct one's hopes or ambitions toward achieving something great.",
+    "synonyms": ["hanker after", "crave for"],
+    "examples": [
+      {
+        "en": "She aspires to a distinguished career in biomedical science.",
+        "bn": "তিনি জৈবচিকিৎসা বিজ্ঞানে একটি উজ্জ্বল কর্মজীবনের আকাঙ্ক্ষা করেন।"
+      },
+      {
+        "en": "Wise people seldom aspire after fleeting material wealth.",
+        "bn": "জ্ঞানী মানুষেরা ক্ষণস্থায়ী পার্থিব সম্পদের পেছনে খুব কমই লালসা করেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She aspires _____ a scientific research career.",
+      "options": ["for", "by", "to", "from"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Assist (sb) {{in}} (doing sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে কোনো কাজে সাহায্য করা",
+    "meaningEn": "To help someone carry out a task or action.",
+    "synonyms": ["aid in", "help with"],
+    "examples": [
+      {
+        "en": "He kindly assisted me in answering the complex question.",
+        "bn": "জটিল প্রশ্নটির উত্তর দিতে তিনি আমাকে সদয় হয়ে সাহায্য করেছিলেন।"
+      },
+      {
+        "en": "Senior students assisted the freshmen in registering for courses.",
+        "bn": "জ্যেষ্ঠ শিক্ষার্থীরা নবীনদের কোর্স নিবন্ধনে সাহায্য করেছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The mentor assisted the interns _____ preparing the annual report.",
+      "options": ["by", "with", "in", "through"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Associate {{with}} (sb/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও সাথে মেলামেশা করা বা কোনো কিছুর সাথে যুক্ত থাকা",
+    "meaningEn": "To spend time with someone or connect one idea with another.",
+    "synonyms": ["mingle with", "connect with"],
+    "examples": [
+      {
+        "en": "Parents advise children not to associate with bad company.",
+        "bn": "মা-বাবা সন্তানদের অসৎ সঙ্গের সাথে না মেশার পরামর্শ দেন।"
+      },
+      {
+        "en": "Spring in Bengal is closely associated with colorful festivals.",
+        "bn": "বাংলায় বসন্তকাল রঙিন উৎসবের সাথে নিবিড়ভাবে যুক্ত।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "That brand has long been associated _____ reliable craftsmanship.",
+      "options": ["to", "with", "by", "from"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Assurance {{of}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছুর নিশ্চয়তা বা আশ্বাস",
+    "meaningEn": "A positive declaration or promise giving confidence.",
+    "synonyms": ["guarantee of", "pledge of"],
+    "relatedForms": ["Compare: Assure (sb) of (sth) (v.)"],
+    "examples": [
+      {
+        "en": "I cannot give you any definite assurance of immediate help.",
+        "bn": "তাৎক্ষণিক সাহায্যের কোনো সুনির্দিষ্ট আশ্বাস আমি আপনাকে দিতে পারছি না।"
+      },
+      {
+        "en": "Her calm assurance of support comforted the anxious team.",
+        "bn": "সহায়তার বিষয়ে তাঁর শান্ত আশ্বাস উদ্বিগ্ন দলটিকে স্বস্তি দিয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I can give you no assurance _____ timely help under these rules.",
+      "options": ["for", "of", "about", "to"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Assure (sb) {{of}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে কোনো বিষয়ে আশ্বাস বা নিশ্চয়তা দেওয়া",
+    "meaningEn": "To tell someone positively to remove any doubt.",
+    "synonyms": ["ensure of", "convince of"],
+    "relatedForms": ["Compare: Assurance of (sth) (n.)"],
+    "examples": [
+      {
+        "en": "The engineer assured us of the bridge's structural safety.",
+        "bn": "প্রকৌশলী আমাদের সেতুটির কাঠামোগত নিরাপত্তার নিশ্চয়তা দিয়েছিলেন।"
+      },
+      {
+        "en": "I assure you of our full cooperation throughout the audit.",
+        "bn": "পুরো নিরীক্ষা চলাকালে আমাদের পূর্ণ সহযোগিতার আশ্বাস আমি আপনাকে দিচ্ছি।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He has assured me _____ my personal safety.",
+      "options": ["of", "for", "with", "at"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Astonished {{at}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও আচরণ, কর্ম বা খবরে বিস্মিত বা অবাক",
+    "meaningEn": "Greatly surprised or amazed by something.",
+    "synonyms": ["amazed at", "surprised at", "startled at"],
+    "examples": [
+      {
+        "en": "I was astonished at his strange appearance at the gate.",
+        "bn": "ফটকে তাঁর অদ্ভুত চেহারা দেখে আমি বিস্মিত হয়েছিলাম।"
+      },
+      {
+        "en": "Everyone was astonished at the young swimmer's courage.",
+        "bn": "তরুণ সাঁতারুর সাহস দেখে সবাই অবাক হয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We were astonished _____ his remarkable presence of mind.",
+      "options": ["in", "into", "at", "for"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "(Be) at one {{with}} (sb)",
+    "partOfSpeech": "phrase",
+    "meaningBn": "কারও সাথে সম্পূর্ণ একমত হওয়া",
+    "meaningEn": "To be in complete agreement or harmony with someone.",
+    "synonyms": ["agree with", "concur with"],
+    "examples": [
+      {
+        "en": "I am not at one with you on this budget proposal.",
+        "bn": "এই বাজেট প্রস্তাবের বিষয়ে আমি তোমার সাথে একমত নই।"
+      },
+      {
+        "en": "The entire jury was at one with the chairperson's assessment.",
+        "bn": "সমগ্র বিচারকমণ্ডলী সভাপতির মূল্যায়নের সাথে একমত ছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I am at one _____ you regarding the need for reform.",
+      "options": ["to", "by", "with", "for"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Atone {{for}} (sin/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "পাপ বা অন্যায়ের প্রায়শ্চিত্ত বা প্রতিকার করা",
+    "meaningEn": "To make amends or reparation for a wrong or mistake.",
+    "synonyms": ["make amends for", "compensate for"],
+    "examples": [
+      {
+        "en": "You must atone for your past wrongs through honest service.",
+        "bn": "সৎ সেবার মাধ্যমে তোমাকে অতীতের অন্যায়ের প্রায়শ্চিত্ত করতে হবে।"
+      },
+      {
+        "en": "He worked tirelessly to atone for his earlier negligence.",
+        "bn": "তাঁর আগের অবহেলার প্রতিকার করতে তিনি অক্লান্ত পরিশ্রম করেছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "You must atone _____ your sin through sincere repentance.",
+      "options": ["at", "to", "in", "for"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Attend {{at}} (a place)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো নির্দিষ্ট স্থানে উপস্থিত হওয়া",
+    "meaningEn": "To be present regularly or on time at a place.",
+    "synonyms": ["be present at"],
+    "relatedForms": ["Compare: Attend to (lesson/work)", "Attend upon/on (a patient)"],
+    "examples": [
+      {
+        "en": "He does not attend at his office punctually.",
+        "bn": "তিনি সময়মতো তাঁর অফিসে উপস্থিত হন না।"
+      },
+      {
+        "en": "Several delegates attended at the airport to greet the guests.",
+        "bn": "অতিথিদের স্বাগত জানাতে বেশ কয়েকজন প্রতিনিধি বিমানবন্দরে উপস্থিত ছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I always attend _____ office on time.",
+      "options": ["to", "in", "at", "on"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Attend {{to}} (lesson/work)",
+    "partOfSpeech": "verb",
+    "meaningBn": "মনোযোগ দেওয়া বা পরিচর্যা/দেখাশোনা করা",
+    "meaningEn": "To pay close attention to or take care of a task or duty.",
+    "synonyms": ["pay attention to", "look after"],
+    "relatedForms": ["Compare: Attend at (a place)", "Attend upon/on (a patient)"],
+    "examples": [
+      {
+        "en": "You should attend to your lessons before exams draw near.",
+        "bn": "পরীক্ষা ঘনিয়ে আসার আগেই তোমার পড়াশোনায় মনোযোগ দেওয়া উচিত।"
+      },
+      {
+        "en": "He doesn't have much time to attend to his garden these days.",
+        "bn": "আজকাল বাগানের দেখাশোনা করার মতো সময় তাঁর তেমন হয় না।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Please attend _____ your studies carefully.",
+      "options": ["in", "on", "to", "at"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Attend {{upon/on}} (a patient)",
+    "partOfSpeech": "verb",
+    "meaningBn": "রোগী বা কারও সেবা করা বা পরিচর্যা করা",
+    "meaningEn": "To serve, nurse, or look after someone such as a patient.",
+    "synonyms": ["wait upon/on", "nurse"],
+    "relatedForms": ["Compare: Attend to (lesson/work)", "Attend at (a place)"],
+    "examples": [
+      {
+        "en": "The dedicated nurse attended upon the recovering patient all night.",
+        "bn": "নিবেদিতপ্রাণ সেবিকাটি সারা রাত সুস্থ হতে থাকা রোগীটির সেবা করেছিলেন।"
+      },
+      {
+        "en": "Medical interns attend on patients in the emergency ward.",
+        "bn": "মেডিকেল ইন্টার্নরা জরুরি বিভাগে রোগীদের সেবা করেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The nurse carefully attended _____ the elderly patient.",
+      "options": ["in", "to", "upon", "at"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Attribute (sth) {{to}} (sb/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কিছু কারও উপর আরোপ করা বা কোনো কিছুর ফল বলে গণ্য করা",
+    "meaningEn": "To regard something as being caused by or belonging to someone or something.",
+    "synonyms": ["ascribe to", "impute to"],
+    "examples": [
+      {
+        "en": "The quotation was erroneously attributed to a nineteenth-century poet.",
+        "bn": "উদ্ধৃতিটি ভুলবশত উনিশ শতকের একজন কবির নামে আরোপ করা হয়েছিল।"
+      },
+      {
+        "en": "Doctors attribute her swift recovery to early diagnosis.",
+        "bn": "চিকিৎসকেরা তাঁর দ্রুত আরোগ্য লাভের কৃতিত্ব দ্রুত রোগ নির্ণয়কে দেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He unfairly attributed the financial loss _____ me.",
+      "options": ["from", "by", "to", "of"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Averse {{to/from}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছুর প্রতি বিমুখ, বিরোধী বা অনিচ্ছুক",
+    "meaningEn": "Having a strong dislike of or opposition to something.",
+    "synonyms": ["opposed to", "reluctant to"],
+    "relatedForms": ["Compare: Aversion to (sth) (n.)"],
+    "examples": [
+      {
+        "en": "People who are averse to hard work rarely achieve lasting success.",
+        "bn": "যারা কঠোর পরিশ্রমে বিমুখ, তারা খুব কমই স্থায়ী সাফল্য অর্জন করে।"
+      },
+      {
+        "en": "He is not averse to constructive feedback from colleagues.",
+        "bn": "সহকর্মীদের গঠনমূলক মতামতের প্রতি তিনি বিরূপ নন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "People who are averse _____ hard work generally fail to progress.",
+      "options": ["to", "by", "in", "of"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Aversion {{to}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছুর প্রতি অনীহা, অরুচি বা বিরক্তি",
+    "meaningEn": "A strong feeling of dislike or disinclination toward something.",
+    "synonyms": ["antipathy to", "distaste for"],
+    "relatedForms": ["Compare: Averse to/from (sth) (adj.)"],
+    "examples": [
+      {
+        "en": "He has a serious aversion to smoking in public places.",
+        "bn": "প্রকাশ্য স্থানে ধূমপানের প্রতি তাঁর প্রবল অনীহা রয়েছে।"
+      },
+      {
+        "en": "Many consumers feel an aversion to overly aggressive advertisements.",
+        "bn": "অনেক ক্রেতাই অতিরিক্ত আক্রমণাত্মক বিজ্ঞাপনের প্রতি বিরক্তি অনুভব করেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She has a strong aversion _____ loud, crowded parties.",
+      "options": ["with", "to", "by", "on"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "A",
+    "pattern": "Aware {{of}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো বিষয় সম্পর্কে সচেতন, সাবধান বা অবগত",
+    "meaningEn": "Having knowledge or perception of a situation or fact.",
+    "synonyms": ["conscious of", "mindful of", "cognizant of"],
+    "examples": [
+      {
+        "en": "Are you aware of the latest changes in the examination schedule?",
+        "bn": "পরীক্ষার সময়সূচির সাম্প্রতিক পরিবর্তন সম্পর্কে আপনি কি অবগত?"
+      },
+      {
+        "en": "Drivers must remain aware of pedestrians near school zones.",
+        "bn": "বিদ্যালয় এলাকার কাছে চালকদের পথচারীদের বিষয়ে সতর্ক থাকতে হবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Are you aware _____ the rapidly changing situation?",
+      "options": ["about", "in", "on", "of"],
+      "correctIndex": 3
+    }
+  }
+]

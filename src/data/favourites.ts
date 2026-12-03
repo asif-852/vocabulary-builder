@@ -4,7 +4,7 @@ import type { VocabWord } from './vocabSchema';
 export const FAV_SET_SIZE = 25;
 
 export const isValidWordId = (id: unknown): id is string =>
-  typeof id === 'string' && /^(gre333|wordsmart1|wordsmart2|foreign)-\d{3}$|^idioms-\d{4}$/.test(id);
+  typeof id === 'string' && /^(gre333|wordsmart1|wordsmart2|foreign)-\d{3}$|^(idioms|prepositions)-\d{4}$/.test(id);
 
 export function getFavouriteSetCount(total: number): number {
   return Math.ceil(total / FAV_SET_SIZE);

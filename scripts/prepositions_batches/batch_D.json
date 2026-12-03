@@ -1,0 +1,845 @@
+[
+  {
+    "letter": "D",
+    "pattern": "Damage {{to}} (sb/sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছুর ক্ষতি, হানি বা লোকসান",
+    "meaningEn": "Physical harm, injury, or loss caused to someone or something.",
+    "synonyms": ["harm to", "injury to"],
+    "examples": [
+      {
+        "en": "The cyclone caused extensive damage to coastal crops.",
+        "bn": "ঘূর্ণিঝড় উপকূলীয় ফসলের ব্যাপক ক্ষতি করেছে।"
+      },
+      {
+        "en": "Because the accident was my fault, I paid for the damage to the other car.",
+        "bn": "দুর্ঘটনাটি আমার ভুলে হওয়ায় অন্য গাড়িটির ক্ষতির মূল্য আমাকে দিতে হয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The heavy flood caused severe damage _____ the standing crops.",
+      "options": ["on", "of", "for", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Deaf {{of/in}} (ear)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কানে খাটো বা বধির",
+    "meaningEn": "Partially or completely unable to hear in one or both ears.",
+    "synonyms": ["hard of hearing"],
+    "relatedForms": ["Compare: Deaf to (request)"],
+    "examples": [
+      {
+        "en": "The retired carpenter is slightly deaf in his right ear.",
+        "bn": "অবসরপ্রাপ্ত কাঠমিস্ত্রি ডান কানে কিছুটা কম শোনেন।"
+      },
+      {
+        "en": "The elderly storyteller was deaf of one ear after an infection.",
+        "bn": "সংক্রমণের পর প্রবীণ গল্পকার এক কানে বধির হয়ে পড়েছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "My grandfather is deaf _____ his left ear.",
+      "options": ["in", "to", "for", "at"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Deaf {{to}} (request)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "অনুরোধ বা সতর্কবাণী শুনতে ও মানতে অনিচ্ছুক",
+    "meaningEn": "Unwilling to listen to or heed a plea, request, or warning.",
+    "synonyms": ["indifferent to", "callous to"],
+    "relatedForms": ["Compare: Deaf of/in (ear)"],
+    "examples": [
+      {
+        "en": "He remained deaf to all our repeated requests for help.",
+        "bn": "সাহায্যের জন্য আমাদের বারবার অনুরোধেও সে কর্ণপাত করেনি।"
+      },
+      {
+        "en": "Do not turn deaf to constructive advice from experienced mentors.",
+        "bn": "অভিজ্ঞ পরামর্শদাতাদের গঠনমূলক উপদেশের প্রতি উদাসীন থেকো না।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He was deaf _____ every earnest plea from his neighbors.",
+      "options": ["of", "on", "to", "from"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Deal {{in}} (goods/trade)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো পণ্যের ব্যবসা বা কারবার করা",
+    "meaningEn": "To buy and sell a particular type of goods as a business.",
+    "synonyms": ["trade in", "do business in"],
+    "relatedForms": ["Compare: Deal with (sb/problem)"],
+    "examples": [
+      {
+        "en": "His family has dealt in wholesale rice and grains for decades.",
+        "bn": "তাঁর পরিবার কয়েক দশক ধরে পাইকারি চাল ও শস্যের ব্যবসা করছে।"
+      },
+      {
+        "en": "The new technology firm deals in cloud accounting software.",
+        "bn": "নতুন প্রযুক্তি প্রতিষ্ঠানটি ক্লাউড অ্যাকাউন্টিং সফটওয়্যারের ব্যবসা করে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "That reputable merchant deals _____ stationery goods.",
+      "options": ["with", "in", "of", "on"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Deal {{with}} (sb/problem)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও সাথে আচরণ করা বা কোনো সমস্যা সমাধান/সামলানো",
+    "meaningEn": "To interact with someone or take action to solve a problem.",
+    "synonyms": ["cope with", "handle"],
+    "relatedForms": ["Compare: Deal in (goods/trade)"],
+    "examples": [
+      {
+        "en": "We have to deal with our urban traffic problems systematically.",
+        "bn": "আমাদের শহরের যানজট সমস্যার সমাধান সুশৃঙ্খলভাবে করতে হবে।"
+      },
+      {
+        "en": "A good manager knows how to deal with customers politely.",
+        "bn": "একজন ভালো ব্যবস্থাপক জানেন কীভাবে গ্রাহকদের সাথে ভদ্রভাবে আচরণ করতে হয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She dealt _____ the complicated issue calmly and wisely.",
+      "options": ["to", "in", "with", "on"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Dedicate (sth) {{to}} (sth/sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "ভালো কাজে নিজেকে বা কোনো কিছু উৎসর্গ করা",
+    "meaningEn": "To devote time, effort, or a work to a noble cause or person.",
+    "synonyms": ["devote to", "commit to"],
+    "examples": [
+      {
+        "en": "The physician dedicated her career to rural maternal healthcare.",
+        "bn": "চিকিৎসক তাঁর কর্মজীবন গ্রামীণ মাতৃস্বাস্থ্য সেবায় উৎসর্গ করেছিলেন।"
+      },
+      {
+        "en": "The author dedicated his first novel to his supportive parents.",
+        "bn": "লেখক তাঁর প্রথম উপন্যাসটি তাঁর সহায়ক মা-বাবাকে উৎসর্গ করেছেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He is completely dedicated _____ his teaching profession.",
+      "options": ["at", "to", "for", "with"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Demonstration {{of}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছুর প্রদর্শন বা স্পষ্ট প্রকাশ",
+    "meaningEn": "A clear showing, proof, or exhibition of a quality or skill.",
+    "synonyms": ["display of", "exhibition of"],
+    "examples": [
+      {
+        "en": "Obsessive selfie culture is sometimes a demonstration of vanity.",
+        "bn": "অতিরিক্ত সেলফি সংস্কৃতি কখনো কখনো অসারতার প্রদর্শন মাত্র।"
+      },
+      {
+        "en": "The lab instructor gave a live demonstration of safe wiring.",
+        "bn": "ল্যাব প্রশিক্ষক নিরাপদ তার সংযোগের একটি সরাসরি প্রদর্শনী দেখিয়েছেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Their calm response was an impressive demonstration _____ maturity.",
+      "options": ["for", "in", "of", "by"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Depart {{from}} (place/truth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো স্থান থেকে প্রস্থান করা বা সত্য/নীতি থেকে বিচ্যুত হওয়া",
+    "meaningEn": "To leave a place or turn away from an established truth or standard.",
+    "synonyms": ["deviate from", "stray from"],
+    "relatedForms": ["Compare: Departure from (norm/place) (n.)"],
+    "examples": [
+      {
+        "en": "The express train to Rajshahi departed from platform four on time.",
+        "bn": "রাজশাহীগামী এক্সপ্রেস ট্রেনটি সময়মতো চার নম্বর প্ল্যাটফর্ম থেকে ছেড়ে গেল।"
+      },
+      {
+        "en": "An honest witness will never depart from the truth.",
+        "bn": "একজন সৎ সাক্ষী কখনোই সত্য থেকে বিচ্যুত হবেন না।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The morning train departed _____ platform twelve right on schedule.",
+      "options": ["to", "with", "of", "from"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Departure {{from}} (norm/place)",
+    "partOfSpeech": "noun",
+    "meaningBn": "প্রতিষ্ঠিত নিয়ম থেকে বিচ্যুতি বা স্থান থেকে প্রস্থান",
+    "meaningEn": "A deviation from an accepted rule, or the act of leaving.",
+    "synonyms": ["deviation from"],
+    "relatedForms": ["Compare: Depart from (place/truth) (v.)"],
+    "examples": [
+      {
+        "en": "This decision represents a clear departure from established policy.",
+        "bn": "এই সিদ্ধান্তটি প্রতিষ্ঠিত নীতি থেকে একটি স্পষ্ট বিচ্যুতি নির্দেশ করে।"
+      },
+      {
+        "en": "Her sudden departure from the committee surprised everyone.",
+        "bn": "কমিটি থেকে তাঁর হঠাৎ প্রস্থান সবাইকে অবাক করেছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "This ruling is a plain departure _____ the established norm.",
+      "options": ["from", "at", "on", "after"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Deprived {{of}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "অধিকার বা প্রয়োজনীয় সুবিধা থেকে বঞ্চিত",
+    "meaningEn": "Lacking or denied something essential or rightful.",
+    "synonyms": ["bereft of", "robbed of"],
+    "examples": [
+      {
+        "en": "No child should be deprived of basic primary education.",
+        "bn": "কোনো শিশুরই মৌলিক প্রাথমিক শিক্ষা থেকে বঞ্চিত হওয়া উচিত নয়।"
+      },
+      {
+        "en": "He was unfairly deprived of his rightful share of the property.",
+        "bn": "তাঁকে সম্পত্তির ন্যায্য অংশ থেকে অন্যায়ভাবে বঞ্চিত করা হয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The poor must not be deprived _____ their fundamental rights.",
+      "options": ["of", "to", "for", "in"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Derogatory {{to}} (reputation/sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "অবমাননাকর বা সম্ভ্রমহানিকর",
+    "meaningEn": "Disrespectful, insulting, or damaging to someone's reputation.",
+    "synonyms": ["insulting to", "damaging to"],
+    "examples": [
+      {
+        "en": "Such careless remarks are derogatory to your hard-earned reputation.",
+        "bn": "এমন অসতর্ক মন্তব্য আপনার কষ্টার্জিত সুনামের জন্য অবমাননাকর।"
+      },
+      {
+        "en": "Spreading unverified gossip is derogatory to professional ethics.",
+        "bn": "যাচাইহীন গুজব ছড়ানো পেশাগত নৈতিকতার জন্য হানিকর।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Those unfair accusations are derogatory _____ his good name.",
+      "options": ["at", "with", "to", "of"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Descend {{on}} (sb/place)",
+    "partOfSpeech": "verb",
+    "meaningBn": "হঠাৎ আক্রমণ করা বা চড়াও হওয়া",
+    "meaningEn": "To attack suddenly or arrive unexpectedly in large numbers.",
+    "synonyms": ["fall on", "set upon"],
+    "examples": [
+      {
+        "en": "Armed bandits descended on the lonely caravan before midnight.",
+        "bn": "মধ্যরাতের আগে সশস্ত্র ডাকাতেরা নিঃসঙ্গ কাফেলার উপর আক্রমণ চালাল।"
+      },
+      {
+        "en": "Swarms of locusts descended on the green fields within hours.",
+        "bn": "কয়েক ঘণ্টার মধ্যেই পঙ্গপালের ঝাঁক সবুজ ক্ষেতের উপর ঝাঁপিয়ে পড়ল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Armed robbers descended _____ the helpless travelers at dusk.",
+      "options": ["on", "in", "at", "into"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Describe (sth) {{to}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও কাছে কোনো কিছু বর্ণনা করা",
+    "meaningEn": "To give an account in words of something to another person.",
+    "synonyms": ["explain to", "recount to"],
+    "examples": [
+      {
+        "en": "The excitement is difficult to describe to people who were absent.",
+        "bn": "যারা অনুপস্থিত ছিল, তাদের কাছে সেই উত্তেজনা বর্ণনা করা কঠিন।"
+      },
+      {
+        "en": "Please describe the missing suitcase clearly to the station clerk.",
+        "bn": "অনুগ্রহ করে স্টেশনের কেরানির কাছে হারিয়ে যাওয়া সুটকেসটির স্পষ্ট বর্ণনা দিন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Can you describe the incident _____ the investigating officer?",
+      "options": ["into", "to", "for", "about"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Despaired {{of}} (success/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "সাফল্য বা কোনো কিছুর ব্যাপারে আশা হারিয়ে হতাশ হওয়া",
+    "meaningEn": "Lost all hope or confidence regarding a desired outcome.",
+    "synonyms": ["hopeless of"],
+    "examples": [
+      {
+        "en": "Even after repeated setbacks, he never despaired of ultimate success.",
+        "bn": "বারবার বাধার মুখে পড়েও তিনি কখনো চূড়ান্ত সাফল্যের আশা ছাড়েননি।"
+      },
+      {
+        "en": "The stranded sailors almost despaired of being rescued before dawn.",
+        "bn": "আটকে পড়া নাবিকেরা ভোরের আগে উদ্ধার পাওয়ার আশা প্রায় ছেড়েই দিয়েছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Never despair _____ success as long as you keep trying.",
+      "options": ["in", "of", "with", "at"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Detached {{from}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছু থেকে বিচ্ছিন্ন, পৃথক বা অনাসক্ত",
+    "meaningEn": "Separated or disconnected from something, or emotionally aloof.",
+    "synonyms": ["separated from", "apart from"],
+    "examples": [
+      {
+        "en": "During the strike, many students became detached from library work.",
+        "bn": "ধর্মঘটের সময় অনেক শিক্ষার্থী গ্রন্থাগারের কাজ থেকে বিচ্ছিন্ন হয়ে পড়েছিল।"
+      },
+      {
+        "en": "The outer railing became detached from the balcony after the storm.",
+        "bn": "ঝড়ের পর বাইরের রেলিংটি বারান্দা থেকে বিচ্ছিন্ন হয়ে গিয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Over time, he grew detached _____ his former daily routine.",
+      "options": ["in", "from", "with", "at"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Deviate {{from}} (truth/path)",
+    "partOfSpeech": "verb",
+    "meaningBn": "সত্য, নিয়ম বা নির্ধারিত পথ থেকে বিচ্যুত হওয়া",
+    "meaningEn": "To depart or stray from an established path, rule, or truth.",
+    "synonyms": ["depart from", "stray from", "divert from"],
+    "relatedForms": ["Compare: Deviation from (norm/rule) (n.)"],
+    "examples": [
+      {
+        "en": "A principled judge will never deviate from fairness.",
+        "bn": "একজন নীতিবান বিচারক কখনোই ন্যায়পরায়ণতা থেকে বিচ্যুত হবেন না।"
+      },
+      {
+        "en": "Because of fog, the pilot had to deviate from the usual flight path.",
+        "bn": "কুয়াশার কারণে পাইলটকে স্বাভাবিক উড্ডয়ন পথ থেকে সরে আসতে হয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I cannot deviate _____ the plain truth.",
+      "options": ["for", "from", "on", "to"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Deviation {{from}} (norm/rule)",
+    "partOfSpeech": "noun",
+    "meaningBn": "নীতি বা আচরণবিধি থেকে বিচ্যুতি",
+    "meaningEn": "A departure from an accepted standard, policy, or rule.",
+    "synonyms": ["departure from"],
+    "relatedForms": ["Compare: Deviate from (truth/path) (v.)"],
+    "examples": [
+      {
+        "en": "Any deliberate deviation from the code of conduct will be penalized.",
+        "bn": "আচরণবিধি থেকে যেকোনো ইচ্ছাকৃত বিচ্যুতির জন্য শাস্তি দেওয়া হবে।"
+      },
+      {
+        "en": "Slight deviation from the recipe can change the texture of the bread.",
+        "bn": "রেসিপি থেকে সামান্য বিচ্যুতি পাউরুটির গঠন বদলে দিতে পারে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Any serious deviation _____ safety rules is strictly prohibited.",
+      "options": ["by", "of", "from", "with"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Devoid {{of}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছু থেকে সম্পূর্ণ শূন্য, বর্জিত বা খালি",
+    "meaningEn": "Completely lacking or free from a particular quality or thing.",
+    "synonyms": ["empty of", "bereft of", "destitute of"],
+    "examples": [
+      {
+        "en": "He led an honorable life devoid of blame or scandal.",
+        "bn": "তিনি কলঙ্ক ও নিন্দামুক্ত একটি সম্মানজনক জীবন যাপন করেছিলেন।"
+      },
+      {
+        "en": "Karim's exaggerated story was completely devoid of truth.",
+        "bn": "করিমের অতিরঞ্জিত গল্পটি ছিল সম্পূর্ণ সত্যবর্জিত।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "His speech was entirely devoid _____ any logical argument.",
+      "options": ["from", "in", "of", "at"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Devote (oneself/sth) {{to}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "নিজেকে, সময় বা শক্তিকে কোনো কাজে নিয়োজিত করা",
+    "meaningEn": "To give all or most of one's time, energy, or attention to something.",
+    "synonyms": ["dedicate to"],
+    "examples": [
+      {
+        "en": "He devotes much of his evening time to reading history.",
+        "bn": "তিনি তাঁর সন্ধ্যার বেশিরভাগ সময় ইতিহাস পড়ায় ব্যয় করেন।"
+      },
+      {
+        "en": "She devoted her energy to mentoring first-generation students.",
+        "bn": "প্রথম প্রজন্মের শিক্ষার্থীদের দিকনির্দেশনায় তিনি তাঁর শক্তি নিয়োজিত করেছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She devotes two hours every morning _____ practicing violin.",
+      "options": ["in", "of", "about", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Differ {{from}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "আকার, গুণ বা প্রকৃতিতে ভিন্নরূপ হওয়া",
+    "meaningEn": "To be unlike or distinct from another thing in quality or appearance.",
+    "synonyms": ["vary from"],
+    "relatedForms": ["Compare: Differ with (sb)", "Differ in (opinion)"],
+    "examples": [
+      {
+        "en": "A dolphin differs from a porpoise in having a longer snout.",
+        "bn": "দীর্ঘতর নাকের কারণে একটি ডলফিন পর্পয়েজ থেকে আলাদা।"
+      },
+      {
+        "en": "His thoughtful analysis differs sharply from yesterday's report.",
+        "bn": "তাঁর সুচিন্তিত বিশ্লেষণ গতকালের প্রতিবেদন থেকে স্পষ্টভাবে ভিন্ন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "This regional dialect differs considerably _____ standard prose.",
+      "options": ["with", "from", "by", "to"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Differ {{in}} (opinion)",
+    "partOfSpeech": "verb",
+    "meaningBn": "মতামত বা দৃষ্টিভঙ্গির ক্ষেত্রে ভিন্ন হওয়া",
+    "meaningEn": "To vary or hold contrasting views in respect of opinion or taste.",
+    "synonyms": ["vary in"],
+    "relatedForms": ["Compare: Differ with (sb)", "Differ from (sth)"],
+    "examples": [
+      {
+        "en": "Scholars naturally differ in opinion on how to interpret the poem.",
+        "bn": "কবিতাটির ব্যাখ্যা নিয়ে পণ্ডিতদের মতামতে স্বাভাবিকভাবেই ভিন্নতা থাকে।"
+      },
+      {
+        "en": "Citizens often differ in their priorities for local development.",
+        "bn": "স্থানীয় উন্নয়নের অগ্রাধিকার নিয়ে নাগরিকদের মধ্যে প্রায়ই মতভেদ দেখা যায়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Even close friends often differ _____ opinion on politics.",
+      "options": ["on", "with", "in", "to"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Differ {{with}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও সাথে ভিন্ন মত পোষণ করা",
+    "meaningEn": "To disagree with another person on a point or issue.",
+    "synonyms": ["disagree with"],
+    "relatedForms": ["Compare: Differ from (sth)", "Differ in (opinion)"],
+    "examples": [
+      {
+        "en": "I respectfully differ with you on this economic policy.",
+        "bn": "এই অর্থনৈতিক নীতির বিষয়ে আমি সসম্মানে আপনার সাথে দ্বিমত পোষণ করি।"
+      },
+      {
+        "en": "She dared to differ with the senior editor over the headline.",
+        "bn": "শিরোনাম নিয়ে তিনি জ্যেষ্ঠ সম্পাদকের সাথে দ্বিমত পোষণ করার সাহস দেখিয়েছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I must differ _____ you on that interpretation of the rule.",
+      "options": ["in", "to", "by", "with"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Different {{from}} (sb/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "পৃথক, আলাদা বা ভিন্ন",
+    "meaningEn": "Not the same as another person or thing.",
+    "synonyms": ["distinct from", "unlike"],
+    "examples": [
+      {
+        "en": "Public television channels are very different from commercial stations.",
+        "bn": "সরকারি টেলিভিশন চ্যানেলগুলো বাণিজ্যিক চ্যানেল থেকে সম্পূর্ণ ভিন্ন।"
+      },
+      {
+        "en": "His calm temperament is quite different from his brother's.",
+        "bn": "তাঁর শান্ত স্বভাব তাঁর ভাইয়ের স্বভাবের চেয়ে বেশ আলাদা।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Her hobby is completely different _____ mine.",
+      "options": ["from", "than", "in", "on"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Difficult {{to}} (do)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছু করা কঠিন বা জটিল",
+    "meaningEn": "Hard to accomplish, understand, or deal with.",
+    "synonyms": ["hard to"],
+    "relatedForms": ["Compare: Difficulty in (doing sth) (n.)"],
+    "examples": [
+      {
+        "en": "Old habits are notoriously difficult to break overnight.",
+        "bn": "পুরোনো অভ্যাস রাতারাতি ভেঙে ফেলা বেশ কঠিন।"
+      },
+      {
+        "en": "The tiny handwriting at the margin was difficult to decipher.",
+        "bn": "মার্জিনের ক্ষুদ্র হাতের লেখাটি পাঠোদ্ধার করা কঠিন ছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "This ancient script is extremely difficult _____ read without training.",
+      "options": ["for", "in", "to", "at"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Difficulty {{in}} (doing sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছু করতে গিয়ে সমস্যা বা জটিলতা",
+    "meaningEn": "Trouble or a struggle experienced while doing something.",
+    "synonyms": ["trouble in"],
+    "relatedForms": ["Compare: Difficult to (do) (adj.)"],
+    "examples": [
+      {
+        "en": "Did you have any difficulty in obtaining your travel visa?",
+        "bn": "ভ্রমণ ভিসা পেতে তোমার কি কোনো সমস্যা হয়েছিল?"
+      },
+      {
+        "en": "After the sprain, she had difficulty in walking up the stairs.",
+        "bn": "মচকে যাওয়ার পর সিঁড়ি বেয়ে উঠতে তাঁর কষ্ট হচ্ছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I don't think you will have any difficulty _____ passing the driving test.",
+      "options": ["at", "in", "to", "for"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Discourage (sb) {{from}} (doing sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে কোনো কাজ থেকে নিরুৎসাহিত করা বা বিরত রাখা",
+    "meaningEn": "To persuade or prevent someone from doing something.",
+    "synonyms": ["deter from", "dissuade from"],
+    "examples": [
+      {
+        "en": "We must discourage people from throwing litter in public parks.",
+        "bn": "পার্কের মতো জনসমাগমস্থলে আবর্জনা ফেলা থেকে আমাদের মানুষকে নিরুৎসাহিত করতে হবে।"
+      },
+      {
+        "en": "High fees should never discourage talented students from applying.",
+        "bn": "উচ্চ ফি কখনোই মেধাবী শিক্ষার্থীদের আবেদন করা থেকে নিরুৎসাহিত করা উচিত নয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Parents should discourage children _____ wasting time on rumours.",
+      "options": ["for", "from", "to", "into"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Discovery {{of}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো নতুন বস্তু, স্থান বা তথ্যের আবিষ্কার",
+    "meaningEn": "The act of finding or learning something previously unknown.",
+    "synonyms": ["finding of"],
+    "examples": [
+      {
+        "en": "Scientists announced the discovery of a new deep-sea organism.",
+        "bn": "বিজ্ঞানীরা গভীর সমুদ্রের একটি নতুন জীবের আবিষ্কারের ঘোষণা দিয়েছেন।"
+      },
+      {
+        "en": "The discovery of penicillin transformed modern medicine.",
+        "bn": "পেনিসিলিনের আবিষ্কার আধুনিক চিকিৎসাবিজ্ঞানে বিপ্লব ঘটিয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The team published a paper on the discovery _____ a distant exoplanet.",
+      "options": ["about", "around", "of", "for"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Disgrace {{to}} (sb/sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কারও বা কোনো প্রতিষ্ঠানের জন্য কলঙ্ক বা লজ্জার কারণ",
+    "meaningEn": "A cause of shame or loss of respect for someone or something.",
+    "synonyms": ["shame to", "reproach to"],
+    "examples": [
+      {
+        "en": "Neglected slums are a disgrace to careless civic authorities.",
+        "bn": "অবহেলিত বস্তিগুলো উদাসীন নগর কর্তৃপক্ষের জন্য লজ্জার বিষয়।"
+      },
+      {
+        "en": "Cheating in an exam is a disgrace to the entire school.",
+        "bn": "পরীক্ষায় অসদুপায় অবলম্বন পুরো বিদ্যালয়ের জন্য কলঙ্কজনক।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Dishonest officials are a disgrace _____ public service.",
+      "options": ["to", "on", "for", "by"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Dispense {{with}} (sb/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও বা কোনো কিছুর সেবা ছাড়া চলা বা মুক্ত হওয়া",
+    "meaningEn": "To manage without someone or something no longer needed.",
+    "synonyms": ["do without", "get rid of"],
+    "examples": [
+      {
+        "en": "We cannot dispense with his technical expertise during the launch.",
+        "bn": "উদ্বোধনের সময় তাঁর কারিগরি দক্ষতা ছাড়া আমরা চলতে পারব না।"
+      },
+      {
+        "en": "Let us dispense with unnecessary formalities and start the meeting.",
+        "bn": "অপ্রয়োজনীয় আনুষ্ঠানিকতা বাদ দিয়ে চলুন সভা শুরু করি।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The household decided to dispense _____ the services of an extra guard.",
+      "options": ["for", "with", "of", "in"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Dissociate (oneself) {{from}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কিছু থেকে সংশ্লিষ্টতা বা দায় অস্বীকার করে নিজেকে আলাদা করা",
+    "meaningEn": "To disconnect or distance oneself from a group, statement, or action.",
+    "synonyms": ["distance from", "detach from"],
+    "examples": [
+      {
+        "en": "He tried to dissociate himself from the controversial remark he made.",
+        "bn": "তিনি আগে যে বিতর্কিত মন্তব্য করেছিলেন তা থেকে নিজেকে আলাদা করতে চেয়েছিলেন।"
+      },
+      {
+        "en": "The board immediately dissociated itself from the unauthorized flyer.",
+        "bn": "বোর্ড তাৎক্ষণিকভাবে অননুমোদিত প্রচারপত্রটির সাথে নিজেদের সম্পর্ক অস্বীকার করেছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The minister could not dissociate himself _____ the leaked memo.",
+      "options": ["off", "with", "from", "of"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Distaste {{for}} (sb/sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো কিছুর প্রতি অপছন্দ, অরুচি বা বিরাগ",
+    "meaningEn": "A mild feeling of dislike or aversion toward something.",
+    "synonyms": ["dislike of", "aversion to"],
+    "examples": [
+      {
+        "en": "I have a strong distaste for loud, sensational publicity.",
+        "bn": "উচ্চকিত, চটকদার প্রচারণার প্রতি আমার তীব্র অরুচি রয়েছে।"
+      },
+      {
+        "en": "He never hid his distaste for bureaucratic red tape.",
+        "bn": "আমলাতান্ত্রিক লাল ফিতার দৌরাত্ম্যের প্রতি তিনি কখনোই অরুচি লুকাননি।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Many quiet scholars have a distaste _____ empty flattery.",
+      "options": ["for", "about", "against", "at"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Distinguish {{between}} (two things)",
+    "partOfSpeech": "verb",
+    "meaningBn": "দুটি বিষয় বা শ্রেণির মধ্যে পার্থক্য নিরূপণ করা",
+    "meaningEn": "To recognize or point out the difference between two things.",
+    "synonyms": ["differentiate between"],
+    "relatedForms": ["Compare: Distinguish (sth) from (sth)"],
+    "examples": [
+      {
+        "en": "It is vital to distinguish between right and wrong early in life.",
+        "bn": "জীবনের শুরুতেই ন্যায় ও অন্যায়ের মধ্যে পার্থক্য বোঝা অত্যন্ত জরুরি।"
+      },
+      {
+        "en": "Colorblind viewers sometimes cannot distinguish between red and green.",
+        "bn": "বর্ণান্ধ দর্শকেরা কখনো কখনো লাল ও সবুজের মধ্যে পার্থক্য করতে পারেন না।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We must learn to distinguish _____ fact and speculation.",
+      "options": ["from", "by", "for", "between"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Distinguish (sth) {{from}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "একটি বস্তুকে অন্যটি থেকে আলাদা করে চেনা",
+    "meaningEn": "To tell one thing apart from another.",
+    "synonyms": ["tell apart from"],
+    "relatedForms": ["Compare: Distinguish between (two things)"],
+    "examples": [
+      {
+        "en": "Expert jewelers can easily distinguish genuine pearls from imitation ones.",
+        "bn": "দক্ষ জহুরিরা সহজেই আসল মুক্তা ও নকল মুক্তার পার্থক্য করতে পারেন।"
+      },
+      {
+        "en": "Can you distinguish a crocodile from an alligator at a glance?",
+        "bn": "এক নজরে আপনি কি কুমির ও অ্যালিগেটরের পার্থক্য ধরতে পারেন?"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "It takes practice to distinguish real saffron _____ cheap dye.",
+      "options": ["between", "from", "with", "to"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Distrust {{of}} (sb/sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কারও বা কোনো কিছুর প্রতি অবিশ্বাস বা সন্দেহ",
+    "meaningEn": "The feeling that someone or something cannot be relied upon.",
+    "synonyms": ["suspicion of", "mistrust of"],
+    "examples": [
+      {
+        "en": "An honest citizen harbors no needless distrust of others.",
+        "bn": "একজন সৎ মানুষ অন্যদের প্রতি অযথা অবিশ্বাস পোষণ করেন না।"
+      },
+      {
+        "en": "Repeated broken promises bred deep distrust of the contractor.",
+        "bn": "বারবার প্রতিশ্রুতি ভঙ্গের কারণে ঠিকাদারের প্রতি গভীর অবিশ্বাস জন্মেছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A fair leader avoids unwarranted distrust _____ colleagues.",
+      "options": ["on", "with", "for", "of"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Do {{up}} (dress/parcel)",
+    "partOfSpeech": "verb",
+    "meaningBn": "বোতাম বা ফিতা দিয়ে আটকে রাখা বা বেঁধে দেওয়া",
+    "meaningEn": "To fasten, button, zip, or tie up clothing or a parcel.",
+    "synonyms": ["fasten up", "tie up"],
+    "examples": [
+      {
+        "en": "This traditional dress does up neatly at the back.",
+        "bn": "এই ঐতিহ্যবাহী পোশাকটি পেছনের দিকে সুন্দরভাবে বাঁধা থাকে।"
+      },
+      {
+        "en": "Please do up your coat before stepping out into the wind.",
+        "bn": "বাতাসে বের হওয়ার আগে অনুগ্রহ করে কোটের বোতাম আটকে নাও।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The ceremonial gown does _____ neatly at the back.",
+      "options": ["on", "in", "out", "up"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "D",
+    "pattern": "Dream {{of/about}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কিছু নিয়ে স্বপ্ন দেখা বা কল্পনা করা",
+    "meaningEn": "To imagine or hope for something while awake or asleep.",
+    "synonyms": ["fantasize about"],
+    "examples": [
+      {
+        "en": "She dreams of launching an independent bookstore in her hometown.",
+        "bn": "নিজের শহরে একটি স্বাধীন বইয়ের দোকান খোলার স্বপ্ন সে দেখে।"
+      },
+      {
+        "en": "As a child, he often dreamed about sailing across the ocean.",
+        "bn": "শৈশবে সে প্রায়ই সমুদ্র পাড়ি দেওয়ার স্বপ্ন দেখত।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She dreams _____ running her own community clinic.",
+      "options": ["in", "by", "to", "of"],
+      "correctIndex": 3
+    }
+  }
+]

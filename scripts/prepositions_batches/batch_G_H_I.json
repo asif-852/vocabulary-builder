@@ -1,0 +1,1170 @@
+[
+  {
+    "letter": "G",
+    "pattern": "Get {{to}} (a place)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো স্থানে পৌঁছানো বা যাওয়া",
+    "meaningEn": "To reach or arrive at a destination.",
+    "synonyms": ["arrive at", "reach"],
+    "examples": [
+      {
+        "en": "How do I get to the new domestic air terminal from here?",
+        "bn": "এখান থেকে আমি কীভাবে নতুন অভ্যন্তরীণ বিমান টার্মিনালে পৌঁছাব?"
+      },
+      {
+        "en": "Make sure you text me as soon as you get to the station.",
+        "bn": "স্টেশনে পৌঁছানোর সাথে সাথেই আমাকে বার্তা পাঠাতে ভুলো না।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Could you tell me the quickest way to get _____ the museum?",
+      "options": ["in", "to", "on", "at"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "G",
+    "pattern": "Give (sth) {{to}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে কোনো কিছু দেওয়া বা প্রদান করা",
+    "meaningEn": "To hand over or present something to someone.",
+    "synonyms": ["hand to", "present to"],
+    "examples": [
+      {
+        "en": "Who did you give the signed receipts to yesterday?",
+        "bn": "গতকাল আপনি স্বাক্ষরিত রসিদগুলো কাকে দিয়েছিলেন?"
+      },
+      {
+        "en": "Please give this envelope to the reception clerk.",
+        "bn": "অনুগ্রহ করে এই খামটি অভ্যর্থনা কেরানির কাছে দিন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Who did you give the extra laboratory keys _____?",
+      "options": ["from", "to", "by", "with"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "G",
+    "pattern": "Go back {{to}} (work/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "আগের কাজে বা অভ্যাসে ফিরে যাওয়া",
+    "meaningEn": "To return to an activity, place, or task that one paused.",
+    "synonyms": ["return to"],
+    "examples": [
+      {
+        "en": "After a brief tea break, let us go back to preparing the slides.",
+        "bn": "সংক্ষিপ্ত চা বিরতির পর চলুন স্লাইড তৈরির কাজে ফিরে যাই।"
+      },
+      {
+        "en": "Students will go back to regular classes next Sunday.",
+        "bn": "শিক্ষার্থীরা আগামী রবিবার থেকে নিয়মিত ক্লাসে ফিরে যাবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Let's go back _____ finishing the remaining lab exercises.",
+      "options": ["to", "about", "at", "on"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "G",
+    "pattern": "Go {{into}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "যানবাহন কর্তৃক কোনো কিছুর সাথে সজোরে ধাক্কা খাওয়া",
+    "meaningEn": "To collide violently with an object while moving.",
+    "synonyms": ["crash into", "run into"],
+    "examples": [
+      {
+        "en": "The skidding car veered off the wet road and went into a tree.",
+        "bn": "পিছলে যাওয়া গাড়িটি ভেজা রাস্তা থেকে ছিটকে গিয়ে একটি গাছে ধাক্কা খেল।"
+      },
+      {
+        "en": "A delivery truck lost brakes and went into the garden wall.",
+        "bn": "একটি পণ্যবাহী ট্রাক ব্রেক হারিয়ে বাগানের দেয়ালে ধাক্কা মেরেছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The bus skidded on the muddy curve and went _____ a lamppost.",
+      "options": ["into", "at", "against", "to"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "G",
+    "pattern": "Good {{at}} (subject/skill)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো বিষয় বা কাজে দক্ষ ও পারদর্শী",
+    "meaningEn": "Skillful, competent, or capable in an academic subject or activity.",
+    "synonyms": ["adept in", "proficient in", "skilled at"],
+    "relatedForms": ["Compare: Good to (sb)"],
+    "examples": [
+      {
+        "en": "His younger sister is remarkably good at mental arithmetic.",
+        "bn": "তাঁর ছোট বোন মৌখিক পাটিগণিতে অসাধারণ দক্ষ।"
+      },
+      {
+        "en": "Alia is very good at telling engaging folk stories.",
+        "bn": "আলিয়া আকর্ষণীয় লোকগল্প বলায় খুবই পারদর্শী।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The bright student is exceptionally good _____ mathematics.",
+      "options": ["in", "on", "of", "at"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "G",
+    "pattern": "Good {{to}} (sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও প্রতি সদয়, দয়ালু বা সহানুভূতিশীল",
+    "meaningEn": "Kind, generous, or considerate toward someone.",
+    "synonyms": ["kind to", "nice to"],
+    "relatedForms": ["Compare: Good at (subject/skill)"],
+    "examples": [
+      {
+        "en": "Our elderly neighbor has always been good to everyone on the street.",
+        "bn": "আমাদের প্রবীণ প্রতিবেশী পাড়ার সবার প্রতিই সব সময় সদয় ছিলেন।"
+      },
+      {
+        "en": "Be good to animals and protect stray creatures in bad weather.",
+        "bn": "প্রাণীদের প্রতি সদয় হও এবং খারাপ আবহাওয়ায় আশ্রয়হীন প্রাণীদের রক্ষা করো।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Our mentors have always been very good _____ us.",
+      "options": ["with", "at", "on", "to"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "G",
+    "pattern": "Grateful {{for}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো উপকার বা সাহায্যের জন্য কৃতজ্ঞ",
+    "meaningEn": "Thankful because of a favor, gift, or kindness received.",
+    "synonyms": ["thankful for", "indebted for"],
+    "relatedForms": ["Compare: Grateful to (sb)"],
+    "examples": [
+      {
+        "en": "We are deeply grateful for your timely assistance during the flood.",
+        "bn": "বন্যার সময় আপনার সময়োচিত সাহায্যের জন্য আমরা গভীরভাবে কৃতজ্ঞ।"
+      },
+      {
+        "en": "She was grateful for every piece of honest feedback on her draft.",
+        "bn": "তাঁর খসড়ার উপর পাওয়া প্রতিটি সৎ মতামতের জন্য তিনি কৃতজ্ঞ ছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I am sincerely grateful _____ your unwavering kindness.",
+      "options": ["to", "for", "with", "of"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "G",
+    "pattern": "Grateful {{to}} (sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও প্রতি কৃতজ্ঞ",
+    "meaningEn": "Feeling or showing thanks toward a person who helped you.",
+    "synonyms": ["thankful to", "indebted to", "obliged to"],
+    "relatedForms": ["Compare: Grateful for (sth)"],
+    "examples": [
+      {
+        "en": "I remain deeply grateful to my teachers for their patient guidance.",
+        "bn": "ধৈর্যশীল দিকনির্দেশনার জন্য আমি আমার শিক্ষকদের কাছে গভীরভাবে কৃতজ্ঞ।"
+      },
+      {
+        "en": "The rescued hikers were grateful to the local mountain guides.",
+        "bn": "উদ্ধার পাওয়া পর্বতারোহীরা স্থানীয় গাইডদের প্রতি কৃতজ্ঞ ছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We are profoundly grateful _____ all volunteers for their hard work.",
+      "options": ["of", "towards", "to", "from"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "G",
+    "pattern": "Grumble {{at}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো বিষয় নিয়ে অসন্তোষ প্রকাশ করা বা গজগজ করা",
+    "meaningEn": "To complain quietly or mutter discontentedly about something.",
+    "synonyms": ["complain about"],
+    "examples": [
+      {
+        "en": "The disgruntled clerk often grumbled at his modest workload.",
+        "bn": "অসন্তুষ্ট কেরানি প্রায়ই তাঁর সামান্য কাজের চাপ নিয়ে অসন্তোষ প্রকাশ করত।"
+      },
+      {
+        "en": "Instead of grumbling at fate, take practical steps to improve.",
+        "bn": "ভাগ্যের দোষ দিয়ে গজগজ না করে উন্নতির বাস্তব পদক্ষেপ নাও।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The dissatisfied customer grumbled _____ the slow service.",
+      "options": ["on", "to", "at", "against"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "H",
+    "pattern": "Hand {{over}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো দায়িত্ব বা জিনিস অন্যের কাছে হস্তান্তর করা",
+    "meaningEn": "To transfer control, responsibility, or an object to someone else.",
+    "synonyms": ["deliver", "transfer"],
+    "examples": [
+      {
+        "en": "The postman handed over the registered parcel to my father.",
+        "bn": "ডাকপিয়ন নিবন্ধিত পার্সেলটি আমার বাবার হাতে তুলে দিলেন।"
+      },
+      {
+        "en": "Outgoing treasurers must hand over all ledgers before Friday.",
+        "bn": "বিদায়ী কোষাধ্যক্ষদের শুক্রবারের আগেই সব খতিয়ান হস্তান্তর করতে হবে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The retiring director will hand _____ the files to his successor.",
+      "options": ["at", "of", "to", "over"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "H",
+    "pattern": "Hanker {{after/for}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কিছুর জন্য তীব্র আকাঙ্ক্ষা করা বা লালায়িত হওয়া",
+    "meaningEn": "To feel a strong, persistent longing for something.",
+    "synonyms": ["crave for", "aspire after", "long for"],
+    "examples": [
+      {
+        "en": "A noble person does not hanker after unearned riches.",
+        "bn": "একজন মহৎ ব্যক্তি কখনোই অসাধু সম্পদের পেছনে লালায়িত হন না।"
+      },
+      {
+        "en": "I don't like people who endlessly hanker after empty praise.",
+        "bn": "যারা সারাক্ষণ ফাঁকা প্রশংসার পেছনে ছোটে তাদের আমার পছন্দ নয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Wise people seldom hanker _____ fleeting fame.",
+      "options": ["with", "on", "over", "after"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "H",
+    "pattern": "Happy {{with}} (sth/sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "যা আছে তাতেই সন্তুষ্ট, তৃপ্ত বা সুখী",
+    "meaningEn": "Contented, pleased, or satisfied with someone or something.",
+    "synonyms": ["satisfied with", "pleased with"],
+    "examples": [
+      {
+        "en": "Be happy with what you have earned honestly.",
+        "bn": "সৎভাবে যা অর্জন করেছ তা নিয়েই সন্তুষ্ট থাকো।"
+      },
+      {
+        "en": "The editorial team was very happy with the final cover design.",
+        "bn": "চূড়ান্ত প্রচ্ছদ নকশাটি নিয়ে সম্পাদনা দল খুবই সন্তুষ্ট ছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Are you truly happy _____ your current study schedule?",
+      "options": ["within", "off", "by", "with"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "H",
+    "pattern": "Head {{for}} (place)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো গন্তব্যের দিকে যাত্রা করা বা অগ্রসর হওয়া",
+    "meaningEn": "To move or travel directly toward a destination.",
+    "synonyms": ["make for", "set out for", "bound for"],
+    "examples": [
+      {
+        "en": "After refueling at Chattogram, the cargo ship headed for Singapore.",
+        "bn": "চট্টগ্রামে জ্বালানি নেওয়ার পর মালবাহী জাহাজটি সিঙ্গাপুরের উদ্দেশ্যে যাত্রা করল।"
+      },
+      {
+        "en": "Dark clouds gathered, so we headed for shelter immediately.",
+        "bn": "কালো মেঘ জমে ওঠায় আমরা দ্রুত আশ্রয়ের দিকে রওনা দিলাম।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After stopping briefly at Dubai, the flight headed _____ London.",
+      "options": ["to", "into", "over", "for"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "H",
+    "pattern": "Heir {{of}} (sb)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো ব্যক্তির আইনগত বা পারিবারিক উত্তরাধিকারী",
+    "meaningEn": "A person legally entitled to inherit from a specific person.",
+    "synonyms": ["successor of"],
+    "relatedForms": ["Compare: Heir to (property/throne)"],
+    "examples": [
+      {
+        "en": "The young scholar is the sole heir of his late uncle.",
+        "bn": "তরুণ গবেষক তাঁর প্রয়াত চাচার একমাত্র উত্তরাধিকারী।"
+      },
+      {
+        "en": "As the eldest heir of the founder, she preserved the archive.",
+        "bn": "প্রতিষ্ঠাতার জ্যেষ্ঠ উত্তরাধিকারী হিসেবে তিনি সংরক্ষণাগারটি সংরক্ষণ করেছেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He is the sole legal heir _____ his late grandfather.",
+      "options": ["of", "to", "at", "upon"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "H",
+    "pattern": "Heir {{to}} (property/throne)",
+    "partOfSpeech": "noun",
+    "meaningBn": "সম্পত্তি, উপাধি বা সিংহাসনের উত্তরাধিকারী",
+    "meaningEn": "The person entitled to inherit an estate, rank, or throne.",
+    "synonyms": ["successor to"],
+    "relatedForms": ["Compare: Heir of (sb)"],
+    "examples": [
+      {
+        "en": "The prince was proclaimed heir to the throne in a formal ceremony.",
+        "bn": "একটি আনুষ্ঠানিক অনুষ্ঠানে রাজপুত্রকে সিংহাসনের উত্তরাধিকারী ঘোষণা করা হয়।"
+      },
+      {
+        "en": "He became heir to his uncle's coastal estate.",
+        "bn": "তিনি তাঁর চাচার উপকূলীয় সম্পত্তির উত্তরাধিকারী হন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He is an heir _____ the ancestral throne.",
+      "options": ["to", "at", "towards", "upon"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "H",
+    "pattern": "Hit {{upon}} (a plan/idea)",
+    "partOfSpeech": "verb",
+    "meaningBn": "হঠাৎ কোনো ভালো পরিকল্পনা বা ধারণা খুঁজে বের করা",
+    "meaningEn": "To think of or discover a clever plan or solution unexpectedly.",
+    "synonyms": ["think of", "discover"],
+    "examples": [
+      {
+        "en": "Salam hit upon an ingenious idea to reduce packaging waste.",
+        "bn": "প্যাকেজিং বর্জ্য কমানোর একটি চমৎকার পরিকল্পনা সালাম বের করেছে।"
+      },
+      {
+        "en": "While sketching diagrams, she hit upon the missing proof.",
+        "bn": "চিত্র আঁকতে গিয়ে তিনি হঠাৎ হারিয়ে যাওয়া প্রমাণটি খুঁজে পেলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The team finally hit _____ a practical solution to the bottleneck.",
+      "options": ["with", "upon", "by", "in"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "H",
+    "pattern": "Hopeful {{of}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছুর ব্যাপারে আশাবাদী",
+    "meaningEn": "Feeling optimistic or confident about a future outcome.",
+    "synonyms": ["confident of", "sanguine of"],
+    "examples": [
+      {
+        "en": "After steady training, I am hopeful of winning the debate.",
+        "bn": "নিয়মিত অনুশীলনের পর আমি বিতর্কে জেতার ব্যাপারে আশাবাদী।"
+      },
+      {
+        "en": "Physicians are hopeful of a swift and complete recovery.",
+        "bn": "চিকিৎসকেরা দ্রুত ও সম্পূর্ণ আরোগ্য লাভের ব্যাপারে আশাবাদী।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The organizers remain hopeful _____ securing extra funding.",
+      "options": ["on", "of", "for", "in"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "H",
+    "pattern": "Hospitable {{to/towards}} (sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "অতিথিপরায়ণ বা অতিথিদের প্রতি উদার",
+    "meaningEn": "Friendly, generous, and welcoming toward guests or strangers.",
+    "synonyms": ["welcoming to"],
+    "examples": [
+      {
+        "en": "My aunt is warmly hospitable to every guest who visits her home.",
+        "bn": "আমার খালা বাড়িতে আসা প্রতিটি অতিথির প্রতিই অত্যন্ত অতিথিপরায়ণ।"
+      },
+      {
+        "en": "Villagers along the trail were hospitable towards weary travelers.",
+        "bn": "পাহাড়ি পথের গ্রামবাসীরা ক্লান্ত ভ্রমণকারীদের প্রতি খুবই অতিথিপরায়ণ ছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The mountain villagers are wonderfully hospitable _____ travelers.",
+      "options": ["to", "in", "for", "with"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "H",
+    "pattern": "Hostile {{to}} (sb/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "বিরোধী, শত্রুভাবাপন্ন বা বিরুদ্ধভাবাপন্ন",
+    "meaningEn": "Unfriendly, antagonistic, or strongly opposed to someone or something.",
+    "synonyms": ["opposed to", "antagonistic to"],
+    "examples": [
+      {
+        "en": "Harsh desert conditions can be hostile to delicate seedlings.",
+        "bn": "কঠোর মরুভূমির পরিবেশ কোমল চারার জন্য প্রতিকূল হতে পারে।"
+      },
+      {
+        "en": "Some traditionalists were initially hostile to digital classrooms.",
+        "bn": "কিছু রক্ষণশীল ব্যক্তি শুরুতে ডিজিটাল শ্রেণিকক্ষের বিরোধী ছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Severe frost is hostile _____ tender young blossoms.",
+      "options": ["on", "to", "upon", "above"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "H",
+    "pattern": "Hungry {{for}} (success/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "সাফল্য বা কোনো কিছুর জন্য তীব্র আকাঙ্ক্ষী",
+    "meaningEn": "Eagerly desiring achievement, knowledge, or power.",
+    "synonyms": ["eager for", "greedy for"],
+    "examples": [
+      {
+        "en": "Someone hungry only for wealth and status may neglect ethics.",
+        "bn": "যে কেবল অর্থ ও মর্যাদার জন্য লালায়িত, সে নৈতিকতা অবহেলা করতে পারে।"
+      },
+      {
+        "en": "The young athletes were hungry for international victory.",
+        "bn": "তরুণ ক্রীড়াবিদেরা আন্তর্জাতিক জয়ের জন্য দারুণ উদ্গ্রীব ছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The ambitious squad is hungry _____ championship success.",
+      "options": ["upon", "from", "for", "by"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "H",
+    "pattern": "Hunt {{for}} (sth/sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কিছু অন্বেষণ করা, খোঁজা বা তালাশ করা",
+    "meaningEn": "To search persistently and thoroughly for someone or something.",
+    "synonyms": ["search for", "look for", "seek for"],
+    "examples": [
+      {
+        "en": "A curious scholar does not hunt only for easy exam shortcuts.",
+        "bn": "একজন জিজ্ঞাসু শিক্ষার্থী কেবল সহজ পরীক্ষার শর্টকাট খোঁজেন না।"
+      },
+      {
+        "en": "We spent an hour hunting for the misplaced archive folder.",
+        "bn": "হারিয়ে যাওয়া আর্কাইভ ফোল্ডারটি খুঁজতে আমরা এক ঘণ্টা ব্যয় করলাম।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She spent all morning hunting _____ her missing passport.",
+      "options": ["for", "after", "into", "on"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Ignorant {{of}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো বিষয়ে অজ্ঞ বা অনবগত",
+    "meaningEn": "Lacking knowledge or awareness about a particular fact or topic.",
+    "synonyms": ["unaware of", "oblivious of"],
+    "examples": [
+      {
+        "en": "No citizen should remain ignorant of basic civic rights.",
+        "bn": "কোনো নাগরিকেরই মৌলিক নাগরিক অধিকার সম্পর্কে অজ্ঞ থাকা উচিত নয়।"
+      },
+      {
+        "en": "I was completely ignorant of the schedule change until noon.",
+        "bn": "দুপুর পর্যন্ত আমি সময়সূচি পরিবর্তনের ব্যাপারে একেবারেই অনবগত ছিলাম।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He claimed to be completely ignorant _____ the new regulation.",
+      "options": ["in", "of", "about", "on"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Impatient {{of}} (restraint)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "নিয়ম বা বাধা মানতে নারাজ বা অসহিষ্ণু",
+    "meaningEn": "Unwilling to tolerate rules, control, or delay.",
+    "synonyms": ["intolerant of"],
+    "relatedForms": ["Compare: Impatient under (burden/sth)"],
+    "examples": [
+      {
+        "en": "Rebellious youth are sometimes impatient of strict restraint.",
+        "bn": "বিদ্রোহী তরুণেরা কখনো কখনো কঠোর সংযম বা বিধি মানতে নারাজ থাকে।"
+      },
+      {
+        "en": "He grew impatient of endless procedural delays.",
+        "bn": "অন্তহীন পদ্ধতিগত বিলম্বে তিনি অসহিষ্ণু হয়ে উঠেছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Restless youth are often impatient _____ unnecessary restraint.",
+      "options": ["from", "on", "at", "of"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Impatient {{under}} (burden/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো বোঝা বা চাপের নিচে অসহিষ্ণু হয়ে ওঠা",
+    "meaningEn": "Restless or resentful while enduring a heavy burden or hardship.",
+    "synonyms": ["restless under"],
+    "relatedForms": ["Compare: Impatient of (restraint)"],
+    "examples": [
+      {
+        "en": "The townspeople grew impatient under the burden of heavy taxation.",
+        "bn": "ভারী করের বোঝার চাপে নগরবাসী অসহিষ্ণু হয়ে উঠেছিল।"
+      },
+      {
+        "en": "Workers became impatient under harsh, unventilated factory rules.",
+        "bn": "কঠোর ও অস্বস্তিকর কারখানা নিয়মের চাপে শ্রমিকেরা অধৈর্য হয়ে পড়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The citizens grew impatient _____ the heavy economic burden.",
+      "options": ["at", "below", "for", "under"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Impose (sth) {{on}} (sb/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কর, নিয়ম বা দায়িত্ব আরোপ করা বা চাপিয়ে দেওয়া",
+    "meaningEn": "To force an unwelcome rule, tax, or burden onto someone or something.",
+    "synonyms": ["inflict on", "levy on"],
+    "examples": [
+      {
+        "en": "A higher environmental tax was imposed on luxury imports.",
+        "bn": "বিলাসবহুল আমদানি পণ্যের উপর উচ্চতর পরিবেশ কর আরোপ করা হয়েছিল।"
+      },
+      {
+        "en": "Do not impose your personal schedule on busy colleagues.",
+        "bn": "ব্যস্ত সহকর্মীদের উপর নিজের ব্যক্তিগত সময়সূচি চাপিয়ে দিও না।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A new customs duty was imposed _____ imported luxury cars.",
+      "options": ["in", "on", "at", "for"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Impute (sth) {{to}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও উপর কোনো উদ্দেশ্য, দোষ বা গুণ আরোপ করা",
+    "meaningEn": "To attribute a fault, motive, or responsibility to someone.",
+    "synonyms": ["attribute to", "ascribe to"],
+    "examples": [
+      {
+        "en": "Do not unfairly impute selfish motives to his generous offer.",
+        "bn": "তাঁর উদার প্রস্তাবের পেছনে অন্যায়ভাবে স্বার্থপর উদ্দেশ্য আরোপ কোরো না।"
+      },
+      {
+        "en": "The delay was imputed to faulty communication between offices.",
+        "bn": "দপ্তরগুলোর মধ্যে ত্রুটিপূর্ণ যোগাযোগকে বিলম্বের কারণ হিসেবে দায়ী করা হয়েছিল।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Do not impute dishonest motives _____ him without proof.",
+      "options": ["to", "in", "on", "against"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Inclusive {{of}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কিছু অন্তর্ভুক্ত বা সমেত",
+    "meaningEn": "Including the stated items, charges, or services within a total.",
+    "synonyms": ["including"],
+    "examples": [
+      {
+        "en": "The monthly apartment rent is inclusive of water and electricity.",
+        "bn": "মাসিক বাসাভাড়ার মধ্যেই পানি ও বিদ্যুৎ বিল অন্তর্ভুক্ত রয়েছে।"
+      },
+      {
+        "en": "The ticket price is inclusive of all local taxes and fees.",
+        "bn": "টিকিটের মূল্যের মধ্যেই সকল স্থানীয় কর ও ফি অন্তর্ভুক্ত আছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The hostel fee is inclusive _____ meals and laundry.",
+      "options": ["with", "in", "of", "before"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Incompatible {{with}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "অসংগতিপূর্ণ, সামঞ্জস্যহীন বা পরস্পরবিরোধী",
+    "meaningEn": "Unable to work, exist, or fit together harmoniously.",
+    "synonyms": ["inconsistent with", "opposed to"],
+    "examples": [
+      {
+        "en": "Modern software is often incompatible with decades-old hardware.",
+        "bn": "আধুনিক সফটওয়্যার প্রায়ই কয়েক দশকের পুরোনো হার্ডওয়্যারের সাথে অসামঞ্জস্যপূর্ণ।"
+      },
+      {
+        "en": "Secrecy is incompatible with transparent public governance.",
+        "bn": "গোপনীয়তা স্বচ্ছ জনশাসনের সাথে সামঞ্জস্যপূর্ণ নয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Falsehood is utterly incompatible _____ true scholarship.",
+      "options": ["with", "to", "for", "from"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Indebted {{for}} (sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো সাহায্য বা উপকারের জন্য ঋণী বা কৃতজ্ঞ",
+    "meaningEn": "Grateful because of a specific kindness, help, or gift.",
+    "synonyms": ["grateful for", "thankful for"],
+    "relatedForms": ["Compare: Indebted to (sb)"],
+    "examples": [
+      {
+        "en": "I am deeply indebted for your timely advice during the crisis.",
+        "bn": "সংকটের সময় আপনার সময়োচিত পরামর্শের জন্য আমি অত্যন্ত ঋণী।"
+      },
+      {
+        "en": "We remain indebted for every volunteer's quiet generosity.",
+        "bn": "প্রত্যেক স্বেচ্ছাসেবকের নীরব উদারতার জন্য আমরা কৃতজ্ঞ।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I am indebted to you _____ your generous support.",
+      "options": ["for", "on", "with", "in"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Indebted {{to}} (sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও কাছে ঋণী বা কৃতজ্ঞ",
+    "meaningEn": "Owing gratitude or thanks to a particular person.",
+    "synonyms": ["grateful to", "obliged to"],
+    "relatedForms": ["Compare: Indebted for (sth)"],
+    "examples": [
+      {
+        "en": "I am greatly indebted to my father for backing my venture.",
+        "bn": "আমার উদ্যোগে সমর্থন দেওয়ার জন্য আমি আমার বাবার কাছে অত্যন্ত ঋণী।"
+      },
+      {
+        "en": "Modern medicine is indebted to centuries of patient observation.",
+        "bn": "আধুনিক চিকিৎসাবিজ্ঞান শতাব্দীর পর শতাব্দী ধরে ধৈর্যশীল পর্যবেক্ষণের কাছে ঋণী।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She is deeply indebted _____ her mentor for that opportunity.",
+      "options": ["to", "on", "with", "in"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Indifferent {{to}} (sth/sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো বিষয় বা ব্যক্তির প্রতি উদাসীন ও নিরুৎসুক",
+    "meaningEn": "Having no interest, sympathy, or concern for someone or something.",
+    "synonyms": ["callous to", "unconcerned about"],
+    "examples": [
+      {
+        "en": "A conscientious student is never indifferent to his daily duties.",
+        "bn": "একজন সচেতন শিক্ষার্থী কখনোই তাঁর দৈনন্দিন কর্তব্যের প্রতি উদাসীন থাকেন না।"
+      },
+      {
+        "en": "You should not remain indifferent to your aging parents' health.",
+        "bn": "বয়স্ক মা-বাবার স্বাস্থ্যের প্রতি তোমার উদাসীন থাকা উচিত নয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Motin was surprisingly indifferent _____ his own health.",
+      "options": ["of", "about", "to", "for"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Indispensable {{to/for}} (sb/sth)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও বা কোনো কাজের জন্য অত্যাবশ্যক ও অপরিহার্য",
+    "meaningEn": "So important or necessary that it cannot be done without.",
+    "synonyms": ["essential to/for", "vital for"],
+    "examples": [
+      {
+        "en": "Honesty and diligence are indispensable for lasting success.",
+        "bn": "স্থায়ী সাফল্যের জন্য সততা ও অধ্যবসায় অপরিহার্য।"
+      },
+      {
+        "en": "The skilled archivist made himself indispensable to the entire office.",
+        "bn": "দক্ষ সংরক্ষণাগার কর্মকর্তা নিজেকে পুরো অফিসের জন্য অপরিহার্য করে তুলেছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Clean drinking water is indispensable _____ human survival.",
+      "options": ["about", "for", "at", "of"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Indulge {{in}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "অতিরিক্ত আসক্ত হওয়া বা জড়িয়ে পড়া",
+    "meaningEn": "To allow oneself to enjoy or engage freely in something, often harmful.",
+    "synonyms": ["give way to"],
+    "examples": [
+      {
+        "en": "You should never indulge in smoking or unhealthy habits.",
+        "bn": "তোমার কখনোই ধূমপান বা অস্বাস্থ্যকর অভ্যাসে আসক্ত হওয়া উচিত নয়।"
+      },
+      {
+        "en": "The principal urged students not to indulge in campus politics.",
+        "bn": "অধ্যক্ষ শিক্ষার্থীদের ক্যাম্পাস রাজনীতিতে না জড়াতে অনুরোধ করলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Young people should not indulge _____ idle gossip.",
+      "options": ["on", "in", "of", "for"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Infected {{with}} (disease)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "বিশেষত রোগজীবাণু দ্বারা আক্রান্ত বা সংক্রমিত",
+    "meaningEn": "Contaminated or affected by a disease-causing organism.",
+    "synonyms": ["contaminated with"],
+    "relatedForms": ["Compare: Infested with (pests/animals)"],
+    "examples": [
+      {
+        "en": "Luckily, the region is not infected with that seasonal virus.",
+        "bn": "সৌভাগ্যক্রমে অঞ্চলটি ওই মৌসুমি ভাইরাসে সংক্রমিত নয়।"
+      },
+      {
+        "en": "Several patients were infected with a mild respiratory flu.",
+        "bn": "কয়েকজন রোগী মৃদু শ্বাসযন্ত্রের ফ্লুতে আক্রান্ত হয়েছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Ensure the drinking water is not infected _____ harmful bacteria.",
+      "options": ["to", "on", "with", "over"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Infested {{with}} (pests/animals)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "পোকামাকড় বা বন্য প্রাণীর দ্বারা উপদ্রুত ও আক্রান্ত",
+    "meaningEn": "Overrun or filled in troublesome numbers by pests or wild animals.",
+    "synonyms": ["overrun with", "plagued by"],
+    "relatedForms": ["Compare: Infected with (disease)"],
+    "examples": [
+      {
+        "en": "The abandoned warehouse was soon infested with rats and mice.",
+        "bn": "পরিত্যক্ত গুদামঘরটি শীঘ্রই ইঁদুরের উপদ্রবে ভরে গিয়েছিল।"
+      },
+      {
+        "en": "Dense mangrove creeks are naturally infested with crocodiles.",
+        "bn": "ঘন ম্যানগ্রোভ খালগুলো প্রাকৃতিকভাবেই কুমিরে পরিপূর্ণ।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The old granary was heavily infested _____ rats.",
+      "options": ["in", "of", "for", "with"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Inform (sb) {{of/about}} (sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে কোনো ঘটনা বা তথ্য জানানো বা অবগত করা",
+    "meaningEn": "To tell someone officially or clearly about a fact or event.",
+    "synonyms": ["apprise of", "notify of"],
+    "examples": [
+      {
+        "en": "We should immediately inform the police of the burglary.",
+        "bn": "চুরির ঘটনাটি আমাদের অবিলম্বে পুলিশকে জানানো উচিত।"
+      },
+      {
+        "en": "Please inform your advisor about any change in your contact number.",
+        "bn": "আপনার ফোন নম্বর পরিবর্তন হলে অনুগ্রহ করে উপদেষ্টাকে জানাবেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I promptly informed the security office _____ the missing file.",
+      "options": ["for", "of", "to", "at"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Infuse (sth) {{into}} (sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও মনে নতুন উৎসাহ, সাহস বা চেতনা সঞ্চার করা",
+    "meaningEn": "To fill or inspire someone with a quality, spirit, or feeling.",
+    "synonyms": ["instill into", "inspire in"],
+    "examples": [
+      {
+        "en": "The commander infused fresh courage and spirit into the weary soldiers.",
+        "bn": "সেনাপতি ক্লান্ত সৈন্যদের মাঝে নতুন সাহস ও প্রেরণা সঞ্চার করলেন।"
+      },
+      {
+        "en": "A great coach knows how to infuse confidence into young players.",
+        "bn": "একজন ভালো কোচ জানেন কীভাবে তরুণ খেলোয়াড়দের মধ্যে আত্মবিশ্বাস সঞ্চার করতে হয়।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The speaker infused new enthusiasm _____ the tired volunteers.",
+      "options": ["to", "in", "upon", "into"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Inimical {{to}} (sth/sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কারও বা কোনো কিছুর জন্য ক্ষতিকর ও বিরুদ্ধ",
+    "meaningEn": "Tending to obstruct, harm, or be unfriendly toward something.",
+    "synonyms": ["harmful to", "detrimental to", "hostile to"],
+    "examples": [
+      {
+        "en": "Short-sighted policies are inimical to the long-term welfare of society.",
+        "bn": "অদূরদর্শী নীতিমালা সমাজের দীর্ঘমেয়াদি কল্যাণের জন্য ক্ষতিকর।"
+      },
+      {
+        "en": "Excessive screen glare is inimical to restful sleep.",
+        "bn": "অতিরিক্ত স্ক্রিনের আলো প্রশান্ত ঘুমের জন্য ক্ষতিকর।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Such divisive rumours are inimical _____ community harmony.",
+      "options": ["for", "from", "to", "about"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Inquiry {{into}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো ঘটনা বা অভিযোগের আনুষ্ঠানিক তদন্ত",
+    "meaningEn": "An official investigation or examination into a matter.",
+    "synonyms": ["investigation into", "probe into"],
+    "examples": [
+      {
+        "en": "We must launch a transparent inquiry into the cause of the accident.",
+        "bn": "দুর্ঘটনার কারণ অনুসন্ধানে আমাদের একটি স্বচ্ছ তদন্ত শুরু করতে হবে।"
+      },
+      {
+        "en": "The principal ordered an immediate enquiry into the missing funds.",
+        "bn": "অধ্যক্ষ হারানো তহবিলের বিষয়ে অবিলম্বে তদন্তের নির্দেশ দিয়েছেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The ministry ordered an independent inquiry _____ the bridge collapse.",
+      "options": ["in", "into", "on", "at"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Insist {{on/upon}} (doing sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কোনো কিছুর জন্য জেদ করা বা পীড়াপীড়ি করা",
+    "meaningEn": "To demand forcefully and persistently that something happen.",
+    "synonyms": ["persist in"],
+    "examples": [
+      {
+        "en": "My parents insisted on my studying medicine after college.",
+        "bn": "কলেজের পর আমার চিকিৎসাবিজ্ঞান পড়ার ব্যাপারে মা-বাবা জোর দিয়েছিলেন।"
+      },
+      {
+        "en": "She insisted upon paying her own share of the travel expenses.",
+        "bn": "ভ্রমণ খরচের নিজের অংশটি নিজেই দেয়ার জন্য তিনি পীড়াপীড়ি করেছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He insisted _____ seeing the original receipt before signing.",
+      "options": ["on", "in", "to", "with"],
+      "correctIndex": 0
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Intent {{on}} (doing sth/sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো কাজে দৃঢ়সংকল্পবদ্ধ অথবা কারও প্রতি একনিষ্ঠভাবে মনোযোগী",
+    "meaningEn": "Determined to do something, or giving concentrated attention to someone.",
+    "synonyms": ["bent on", "determined on", "absorbed in"],
+    "examples": [
+      {
+        "en": "He is intent on earning a top grade in organic chemistry.",
+        "bn": "জৈব রসায়নে সর্বোচ্চ গ্রেড অর্জনের জন্য সে দৃঢ়সংকল্পবদ্ধ।"
+      },
+      {
+        "en": "She was so intent on the speaker that she did not hear the bell.",
+        "bn": "বক্তার কথায় তিনি এতই মনোযোগী ছিলেন যে ঘণ্টাধ্বনি শুনতেই পাননি।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She is intent _____ completing her doctoral thesis this year.",
+      "options": ["to", "for", "on", "from"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Interest {{in}} (sth)",
+    "partOfSpeech": "noun",
+    "meaningBn": "কোনো বিষয় বা কর্মকাণ্ডে আগ্রহ ও কৌতূহল",
+    "meaningEn": "Curiosity, attention, or concern about a subject or activity.",
+    "synonyms": ["concern in"],
+    "relatedForms": ["Also: Interested in (adj.)"],
+    "examples": [
+      {
+        "en": "My brother has a lifelong interest in classical music and history.",
+        "bn": "ধ্রুপদি সংগীত ও ইতিহাসে আমার ভাইয়ের আজীবন আগ্রহ রয়েছে।"
+      },
+      {
+        "en": "He takes a keen interest in local agricultural development.",
+        "bn": "স্থানীয় কৃষি উন্নয়নে তাঁর ব্যাপক আগ্রহ আছে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She is deeply interested _____ environmental science.",
+      "options": ["about", "of", "in", "on"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Introduce (one) {{to}} (sb/sth)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে কারও বা কোনো নতুন বিষয়ের সাথে পরিচয় করিয়ে দেওয়া",
+    "meaningEn": "To make someone known by name or experience to another person or topic.",
+    "synonyms": ["acquaint with"],
+    "examples": [
+      {
+        "en": "I shall introduce you to Dr. Hakim after the lecture.",
+        "bn": "বক্তৃতার পর আমি তোমাকে ড. হাকিমের সাথে পরিচয় করিয়ে দেব।"
+      },
+      {
+        "en": "Wordsworth introduced readers to a fresh style of lyric poetry.",
+        "bn": "ওয়ার্ডসওয়ার্থ পাঠকদের গীতিকবিতার এক নতুন ধারার সাথে পরিচয় করিয়ে দিয়েছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Allow me to introduce you _____ our new department head.",
+      "options": ["with", "at", "to", "by"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Intrude {{into}} (a place)",
+    "partOfSpeech": "verb",
+    "meaningBn": "অনাহূতভাবে বা জোর করে কোনো স্থানে প্রবেশ করা",
+    "meaningEn": "To enter a place uninvited or by force.",
+    "synonyms": ["trespass into", "break into"],
+    "relatedForms": ["Compare: Intrude on/upon (a person/affairs)"],
+    "examples": [
+      {
+        "en": "Why did you intrude into the laboratory during an experiment?",
+        "bn": "পরীক্ষা চলাকালে তুমি কেন জোর করে গবেষণাগারে ঢুকে পড়েছিলে?"
+      },
+      {
+        "en": "It is dangerous to intrude into restricted wildlife sanctuaries.",
+        "bn": "সংরক্ষিত বন্যপ্রাণী অভয়ারণ্যে অনধিকার প্রবেশ করা বিপজ্জনক।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Strangers are forbidden to intrude _____ the private courtyard.",
+      "options": ["upon", "to", "into", "for"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Intrude {{on/upon}} (a person/affairs)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও ব্যক্তিগত বিষয় বা সময়ে অনাহূতভাবে হস্তক্ষেপ করা",
+    "meaningEn": "To disturb someone's privacy or interfere in their personal affairs.",
+    "synonyms": ["meddle with", "interfere with"],
+    "relatedForms": ["Compare: Intrude into (a place)"],
+    "examples": [
+      {
+        "en": "Please do not intrude on my personal family affairs.",
+        "bn": "অনুগ্রহ করে আমার ব্যক্তিগত পারিবারিক বিষয়ে নাক গলাবেন না।"
+      },
+      {
+        "en": "I hesitated to intrude upon the professor during his lunch break.",
+        "bn": "দুপুরের খাবারের বিরতিতে অধ্যাপককে বিরক্ত করতে আমি ইতস্তত করছিলাম।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Nobody has the right to intrude _____ a citizen's private life.",
+      "options": ["about", "in", "of", "on"],
+      "correctIndex": 3
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Inveigh {{against}} (sth/sb)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কারও বা কোনো কিছুর বিরুদ্ধে তীব্র সমালোচনা বা নিন্দা করা",
+    "meaningEn": "To speak or write angrily and bitterly against something or someone.",
+    "synonyms": ["rail against", "denounce"],
+    "examples": [
+      {
+        "en": "Opposition lawmakers often inveigh against wasteful public spending.",
+        "bn": "বিরোধী আইনপ্রণেতারা প্রায়ই অপচয়মূলক সরকারি ব্যয়ের তীব্র সমালোচনা করেন।"
+      },
+      {
+        "en": "Editorial writers inveighed against the sudden hike in ferry fares.",
+        "bn": "সম্পাদকীয় লেখকেরা ফেরিভাড়া হঠাৎ বৃদ্ধির বিরুদ্ধে তীব্র প্রতিবাদ জানিয়েছেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Civic activists regularly inveigh _____ reckless river pollution.",
+      "options": ["with", "against", "for", "in"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Invest {{in}} (shares/business)",
+    "partOfSpeech": "verb",
+    "meaningBn": "ব্যবসা, শেয়ার বা প্রকল্পে অর্থ বিনিয়োগ করা",
+    "meaningEn": "To put money, time, or effort into something expecting future return.",
+    "synonyms": [],
+    "relatedForms": ["Compare: Invest (sb) with (authority)"],
+    "examples": [
+      {
+        "en": "He invested all his savings in government treasury bonds.",
+        "bn": "তিনি তাঁর সমস্ত সঞ্চয় সরকারি ট্রেজারি বন্ডে বিনিয়োগ করেছেন।"
+      },
+      {
+        "en": "Communities thrive when they invest in early childhood schools.",
+        "bn": "শিশুশিক্ষায় বিনিয়োগ করলে সমাজের সমৃদ্ধি ঘটে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She decided to invest her bonus _____ renewable energy shares.",
+      "options": ["with", "in", "on", "for"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Invest (sb) {{with}} (authority)",
+    "partOfSpeech": "verb",
+    "meaningBn": "কাউকে আনুষ্ঠানিক কর্তৃত্ব, ক্ষমতা বা দায়িত্ব প্রদান করা",
+    "meaningEn": "To endow or formally grant someone a power, right, or office.",
+    "synonyms": ["endow with", "entrust with"],
+    "relatedForms": ["Compare: Invest in (shares/business)"],
+    "examples": [
+      {
+        "en": "Parliament invested the new commission with full oversight power.",
+        "bn": "সংসদ নতুন কমিশনকে পূর্ণ তদারকির ক্ষমতা প্রদান করেছে।"
+      },
+      {
+        "en": "The charter invests the dean with authority over academic grants.",
+        "bn": "সনদটি ডিনকে একাডেমিক অনুদানের উপর কর্তৃত্ব প্রদান করে।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The new statute invested the tribunal _____ judicial authority.",
+      "options": ["by", "with", "from", "through"],
+      "correctIndex": 1
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Invited {{to}} (event/party)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো অনুষ্ঠান বা আয়োজনে আমন্ত্রিত",
+    "meaningEn": "Formally asked to attend an event, gathering, or ceremony.",
+    "synonyms": ["asked to"],
+    "relatedForms": ["Also: Invitation to (n.)"],
+    "examples": [
+      {
+        "en": "All graduating seniors were invited to the farewell dinner.",
+        "bn": "স্নাতক সম্পন্নকারী সকল জ্যেষ্ঠ শিক্ষার্থীকে বিদায় নৈশভোজে আমন্ত্রণ জানানো হয়েছিল।"
+      },
+      {
+        "en": "Did you receive an invitation to the annual science exhibition?",
+        "bn": "বার্ষিক বিজ্ঞান প্রদর্শনীর আমন্ত্রণপত্র কি আপনি পেয়েছেন?"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He was warmly invited _____ the annual alumni gathering.",
+      "options": ["of", "on", "to", "with"],
+      "correctIndex": 2
+    }
+  },
+  {
+    "letter": "I",
+    "pattern": "Irritated {{at/by/with}} (sth/sb)",
+    "partOfSpeech": "adjective",
+    "meaningBn": "কোনো আচরণে বা ব্যক্তির প্রতি বিরক্ত ও রুষ্ট",
+    "meaningEn": "Annoyed, impatient, or angered by someone or something.",
+    "synonyms": ["annoyed at/with", "vexed at"],
+    "examples": [
+      {
+        "en": "She was noticeably irritated at his dismissive remark.",
+        "bn": "তাঁর অবজ্ঞাপূর্ণ মন্তব্যে সে লক্ষণীয়ভাবে বিরক্ত হয়েছিল।"
+      },
+      {
+        "en": "The conductor grew irritated with passengers blocking the doorway.",
+        "bn": "দরজা আটকে রাখা যাত্রীদের প্রতি কন্ডাক্টর বিরক্ত হয়ে উঠেছিলেন।"
+      }
+    ],
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The teacher was irritated _____ the student's repeated interruptions.",
+      "options": ["for", "at", "on", "into"],
+      "correctIndex": 1
+    }
+  }
+]

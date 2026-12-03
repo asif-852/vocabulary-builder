@@ -1,6 +1,12 @@
 import React, { useState, useEffect, useLayoutEffect, useRef } from 'react';
-import { VocabSourceId } from './data/vocabSchema';
-import { formatSourceSetLabel, getIdiomLetterMeta, getIdiomSetMeta } from './data/catalog';
+import { PracticeModeId, VocabSourceId } from './data/vocabSchema';
+import {
+  formatSourceSetLabel,
+  getIdiomLetterMeta,
+  getIdiomSetMeta,
+  getPrepositionLetterMeta,
+  getPrepositionSetMeta
+} from './data/catalog';
 import { getFavouriteSetSize } from './data/favourites';
 import { useStudyProgress } from './hooks/useStudyProgress';
 import { useFavourites } from './hooks/useFavourites';
@@ -10,7 +16,7 @@ import { LetterHubView } from './components/LetterHubView';
 import { FavouritesHubView } from './components/FavouritesHubView';
 import { SetHubView } from './components/SetHubView';
 import { StudyView } from './components/StudyView';
-import { PracticeHub, PracticeModeId } from './components/practice/PracticeHub';
+import { PracticeHub } from './components/practice/PracticeHub';
 import { FindMeaningMode } from './components/practice/FindMeaningMode';
 import { SentenceCompletionMode } from './components/practice/SentenceCompletionMode';
 import { MultiSynonymMode } from './components/practice/MultiSynonymMode';
@@ -20,7 +26,7 @@ import { scheduleBackgroundWarmup, warmSourceNow } from './warmup';
 
 type AppView =
   | { type: 'home' }
-  | { type: 'letter_hub'; letter: string }
+  | { type: 'letter_hub'; sourceId: 'idioms' | 'prepositions'; letter: string }
   | { type: 'fav_hub'; sourceId: VocabSourceId }
   | { type: 'set_hub'; sourceId: VocabSourceId; setNumber: number; fav?: boolean }
   | { type: 'study'; sourceId: VocabSourceId; setNumber: number; fav?: boolean }
@@ -53,7 +59,7 @@ function getViewKey(v: AppView, source: VocabSourceId): string {
     case 'home':
       return `home_${source === 'foreign' ? 'idioms' : source}`;
     case 'letter_hub':
-      return `letter_hub_${v.letter}`;
+      return `letter_hub_${v.sourceId}_${v.letter}`;
     case 'fav_hub':
       return `fav_hub_${v.sourceId}`;
     case 'set_hub':
@@ -73,7 +79,13 @@ export const App: React.FC = () => {
   const [activeSource, setActiveSource] = useState<VocabSourceId>(() => {
     try {
       const saved = localStorage.getItem('vocab_builder_active_source');
-      if (saved === 'gre333' || saved === 'wordsmart1' || saved === 'wordsmart2' || saved === 'idioms') {
+      if (
+        saved === 'gre333' ||
+        saved === 'wordsmart1' ||
+        saved === 'wordsmart2' ||
+        saved === 'idioms' ||
+        saved === 'prepositions'
+      ) {
         return saved as VocabSourceId;
       }
       if (saved === 'foreign') {
@@ -188,14 +200,26 @@ export const App: React.FC = () => {
     navigateTo({ type: 'set_hub', sourceId, setNumber, fav });
   };
 
-  const handleSelectLetter = (letter: string) => {
-    const meta = getIdiomLetterMeta(letter);
-    if (!meta || !meta.ready) return;
-    handleSelectSource('idioms');
-    if (meta.totalSets === 1 && meta.tiers[0]?.sets[0]) {
-      navigateTo({ type: 'set_hub', sourceId: 'idioms', setNumber: meta.tiers[0].sets[0].setNumber });
+  const handleSelectLetter = (sourceId: 'idioms' | 'prepositions', letter: string) => {
+    if (sourceId === 'idioms') {
+      const meta = getIdiomLetterMeta(letter);
+      if (!meta || !meta.ready) return;
+      handleSelectSource('idioms');
+      if (meta.totalSets === 1 && meta.tiers[0]?.sets[0]) {
+        navigateTo({ type: 'set_hub', sourceId: 'idioms', setNumber: meta.tiers[0].sets[0].setNumber });
+      } else {
+        navigateTo({ type: 'letter_hub', sourceId: 'idioms', letter: meta.letter });
+      }
+      return;
+    }
+
+    const meta = getPrepositionLetterMeta(letter);
+    if (!meta || meta.sets.length === 0) return;
+    handleSelectSource('prepositions');
+    if (meta.totalSets === 1 && meta.sets[0]) {
+      navigateTo({ type: 'set_hub', sourceId: 'prepositions', setNumber: meta.sets[0].setNumber });
     } else {
-      navigateTo({ type: 'letter_hub', letter: meta.letter });
+      navigateTo({ type: 'letter_hub', sourceId: 'prepositions', letter: meta.letter });
     }
   };
 
@@ -248,13 +272,14 @@ export const App: React.FC = () => {
             {view.type === 'letter_hub' && (
               <div className="inner-hub-wrap">
                 <LetterHubView
+                  sourceId={view.sourceId}
                   letter={view.letter}
                   progress={progress}
                   onBackToHome={() => {
-                    handleSelectSource('idioms');
+                    handleSelectSource(view.sourceId);
                     handleGoHome();
                   }}
-                  onSelectSet={(setNumber) => handleSelectSet('idioms', setNumber)}
+                  onSelectSet={(setNumber) => handleSelectSet(view.sourceId, setNumber)}
                 />
               </div>
             )}
@@ -277,12 +302,19 @@ export const App: React.FC = () => {
               const idiomSetMeta = view.sourceId === 'idioms' && !view.fav ? getIdiomSetMeta(view.setNumber) : undefined;
               const idiomLetterMeta = idiomSetMeta ? getIdiomLetterMeta(idiomSetMeta.letter) : undefined;
               const isMultiSetIdiomLetter = Boolean(idiomLetterMeta && idiomLetterMeta.totalSets > 1);
+              const prepSetMeta = view.sourceId === 'prepositions' && !view.fav ? getPrepositionSetMeta(view.setNumber) : undefined;
+              const prepLetterMeta = prepSetMeta ? getPrepositionLetterMeta(prepSetMeta.letter) : undefined;
+              const isMultiSetPrepLetter = Boolean(prepLetterMeta && prepLetterMeta.totalSets > 1);
               const setHubBackLabel = view.fav
                 ? 'Back to Favourites'
                 : isMultiSetIdiomLetter && idiomLetterMeta
                 ? `Back to Letter ${idiomLetterMeta.letter}`
+                : isMultiSetPrepLetter && prepLetterMeta
+                ? `Back to ${prepLetterMeta.displayLabel}`
                 : view.sourceId === 'idioms' || view.sourceId === 'foreign'
                 ? 'Back to Idioms & Phrases'
+                : view.sourceId === 'prepositions'
+                ? 'Back to Appropriate Preposition'
                 : 'Back to Set List';
 
               return (
@@ -297,7 +329,9 @@ export const App: React.FC = () => {
                       if (view.fav) {
                         navigateTo({ type: 'fav_hub', sourceId: view.sourceId });
                       } else if (isMultiSetIdiomLetter && idiomLetterMeta) {
-                        navigateTo({ type: 'letter_hub', letter: idiomLetterMeta.letter });
+                        navigateTo({ type: 'letter_hub', sourceId: 'idioms', letter: idiomLetterMeta.letter });
+                      } else if (isMultiSetPrepLetter && prepLetterMeta) {
+                        navigateTo({ type: 'letter_hub', sourceId: 'prepositions', letter: prepLetterMeta.letter });
                       } else {
                         handleSelectSource(view.sourceId === 'foreign' ? 'idioms' : view.sourceId);
                         handleGoHome();
