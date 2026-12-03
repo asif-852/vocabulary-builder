@@ -342,7 +342,9 @@ const SingleAntonymContent: React.FC<{
             <div style={{ fontSize: '0.9rem', color: '#334155' }}>
               <span className="bangla-text"><strong>বাংলা অর্থ:</strong> {currentQ.targetWord.meaningBn} | <strong>বিপরীত শব্দ:</strong> </span>
               <span style={{ color: '#dc2626', fontWeight: 600 }}>
-                {currentQ.targetWord.antonyms.length > 0 ? currentQ.targetWord.antonyms.join(', ') : currentQ.qData.correctAntonym}
+                {(currentQ.targetWord.antonyms?.length ?? 0) > 0
+                  ? currentQ.targetWord.antonyms!.join(', ')
+                  : currentQ.qData.correctAntonym}
               </span>
             </div>
           </div>

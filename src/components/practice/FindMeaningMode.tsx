@@ -1,5 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { VocabWord, VocabSourceId } from '../../data/vocabSchema';
+import { isPhraseSource } from '../../data/catalog';
 import { getMeaningDistractors, deterministicShuffle, hashString } from '../../data/index';
 import { useSetWords } from '../../hooks/useSetWords';
 import type { FavouritesApi } from '../../hooks/useFavourites';
@@ -60,6 +61,7 @@ export const FindMeaningMode: React.FC<FindMeaningModeProps> = ({
 
   return (
     <FindMeaningContent
+      sourceId={sourceId}
       setLabel={setLabel}
       favourites={favourites}
       isFavouritesSet={isFavouritesSet}
@@ -70,12 +72,14 @@ export const FindMeaningMode: React.FC<FindMeaningModeProps> = ({
 };
 
 const FindMeaningContent: React.FC<{
+  sourceId: VocabSourceId;
   setLabel: string;
   favourites: FavouritesApi;
   isFavouritesSet: boolean;
   onBackToHub: () => void;
   words: VocabWord[];
-}> = ({ setLabel, favourites, isFavouritesSet, onBackToHub, words }) => {
+}> = ({ sourceId, setLabel, favourites, isFavouritesSet, onBackToHub, words }) => {
+  const isPhrase = isPhraseSource(sourceId);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, QuestionState>>({});
 
@@ -201,7 +205,9 @@ const FindMeaningContent: React.FC<{
             </button>
           </div>
 
-          {!isFavouritesSet && <MissedWordsPanel missedWords={missedWords} favourites={favourites} />}
+          {!isFavouritesSet && (
+            <MissedWordsPanel missedWords={missedWords} favourites={favourites} isPhrase={isPhrase} />
+          )}
         </div>
       </div>
     );
@@ -251,17 +257,19 @@ const FindMeaningContent: React.FC<{
         {/* Prompt */}
         <div>
           <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', textTransform: 'uppercase', fontWeight: 600 }}>
-            Choose the correct definition:
+            {isPhrase ? 'Choose the correct meaning:' : 'Choose the correct definition:'}
           </div>
           <div style={{ display: 'flex', alignItems: 'baseline', gap: '10px', marginTop: '4px', flexWrap: 'wrap' }}>
-            <h2 style={{ fontSize: '1.8rem', fontWeight: 800, color: 'var(--text-primary)', letterSpacing: '0.02em' }}>
-              {currentQ.targetWord.word.toUpperCase()}
+            <h2 style={{ fontSize: '1.8rem', fontWeight: 800, color: 'var(--text-primary)', letterSpacing: isPhrase ? '-0.01em' : '0.02em' }}>
+              {isPhrase ? currentQ.targetWord.word : currentQ.targetWord.word.toUpperCase()}
             </h2>
             {currentState.isAnswered && (
               <>
-                <span style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
-                  ({currentQ.targetWord.partOfSpeech})
-                </span>
+                {!isPhrase && currentQ.targetWord.partOfSpeech && (
+                  <span style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
+                    ({currentQ.targetWord.partOfSpeech})
+                  </span>
+                )}
                 <span className="bangla-text" style={{ fontSize: '1.1rem', color: '#15803d', fontWeight: 600 }}>
                   ({currentQ.targetWord.meaningBn})
                 </span>

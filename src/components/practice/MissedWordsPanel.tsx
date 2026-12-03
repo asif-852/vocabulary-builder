@@ -6,9 +6,14 @@ import type { FavouritesApi } from '../../hooks/useFavourites';
 interface MissedWordsPanelProps {
   missedWords: VocabWord[];
   favourites: FavouritesApi;
+  isPhrase?: boolean;
 }
 
-export const MissedWordsPanel: React.FC<MissedWordsPanelProps> = ({ missedWords, favourites }) => {
+export const MissedWordsPanel: React.FC<MissedWordsPanelProps> = ({
+  missedWords,
+  favourites,
+  isPhrase = false
+}) => {
   if (missedWords.length === 0) return null;
 
   const allFav = missedWords.every(w => favourites.isFavourite(w.id));
@@ -28,7 +33,9 @@ export const MissedWordsPanel: React.FC<MissedWordsPanelProps> = ({ missedWords,
       }}
     >
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
-        <strong style={{ color: '#92400e', fontSize: '0.95rem' }}>Words you missed ({missedWords.length})</strong>
+        <strong style={{ color: '#92400e', fontSize: '0.95rem' }}>
+          {isPhrase ? 'Phrases' : 'Words'} you missed ({missedWords.length})
+        </strong>
         <button
           type="button"
           className="pill-button"

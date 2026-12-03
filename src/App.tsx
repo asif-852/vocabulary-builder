@@ -1,48 +1,26 @@
-import React, { Suspense, lazy, useState, useEffect, useLayoutEffect, useRef } from 'react';
+import React, { useState, useEffect, useLayoutEffect, useRef } from 'react';
 import { VocabSourceId } from './data/vocabSchema';
+import { formatSourceSetLabel, getIdiomLetterMeta, getIdiomSetMeta } from './data/catalog';
 import { getFavouriteSetSize } from './data/favourites';
 import { useStudyProgress } from './hooks/useStudyProgress';
 import { useFavourites } from './hooks/useFavourites';
 import { Header } from './components/Header';
 import { HomeView } from './components/HomeView';
-import type { PracticeModeId } from './components/practice/PracticeHub';
-
-const FavouritesHubView = lazy(() =>
-  import('./components/FavouritesHubView').then(m => ({ default: m.FavouritesHubView }))
-);
-const SetHubView = lazy(() =>
-  import('./components/SetHubView').then(m => ({ default: m.SetHubView }))
-);
-const StudyView = lazy(() =>
-  import('./components/StudyView').then(m => ({ default: m.StudyView }))
-);
-const PracticeHub = lazy(() =>
-  import('./components/practice/PracticeHub').then(m => ({ default: m.PracticeHub }))
-);
-const FindMeaningMode = lazy(() =>
-  import('./components/practice/FindMeaningMode').then(m => ({ default: m.FindMeaningMode }))
-);
-const SentenceCompletionMode = lazy(() =>
-  import('./components/practice/SentenceCompletionMode').then(m => ({ default: m.SentenceCompletionMode }))
-);
-const MultiSynonymMode = lazy(() =>
-  import('./components/practice/MultiSynonymMode').then(m => ({ default: m.MultiSynonymMode }))
-);
-const SingleSynonymMode = lazy(() =>
-  import('./components/practice/SingleSynonymMode').then(m => ({ default: m.SingleSynonymMode }))
-);
-const SingleAntonymMode = lazy(() =>
-  import('./components/practice/SingleAntonymMode').then(m => ({ default: m.SingleAntonymMode }))
-);
-
-const ViewFallback: React.FC = () => (
-  <div style={{ padding: '32px 16px', textAlign: 'center', color: 'var(--text-muted)', fontSize: '0.9rem' }}>
-    Loading view...
-  </div>
-);
+import { LetterHubView } from './components/LetterHubView';
+import { FavouritesHubView } from './components/FavouritesHubView';
+import { SetHubView } from './components/SetHubView';
+import { StudyView } from './components/StudyView';
+import { PracticeHub, PracticeModeId } from './components/practice/PracticeHub';
+import { FindMeaningMode } from './components/practice/FindMeaningMode';
+import { SentenceCompletionMode } from './components/practice/SentenceCompletionMode';
+import { MultiSynonymMode } from './components/practice/MultiSynonymMode';
+import { SingleSynonymMode } from './components/practice/SingleSynonymMode';
+import { SingleAntonymMode } from './components/practice/SingleAntonymMode';
+import { scheduleBackgroundWarmup, warmSourceNow } from './warmup';
 
 type AppView =
   | { type: 'home' }
+  | { type: 'letter_hub'; letter: string }
   | { type: 'fav_hub'; sourceId: VocabSourceId }
   | { type: 'set_hub'; sourceId: VocabSourceId; setNumber: number; fav?: boolean }
   | { type: 'study'; sourceId: VocabSourceId; setNumber: number; fav?: boolean }
@@ -73,7 +51,9 @@ function saveScrolls(data: Record<string, number>) {
 function getViewKey(v: AppView, source: VocabSourceId): string {
   switch (v.type) {
     case 'home':
-      return `home_${source}`;
+      return `home_${source === 'foreign' ? 'idioms' : source}`;
+    case 'letter_hub':
+      return `letter_hub_${v.letter}`;
     case 'fav_hub':
       return `fav_hub_${v.sourceId}`;
     case 'set_hub':
@@ -87,17 +67,17 @@ function getViewKey(v: AppView, source: VocabSourceId): string {
   }
 }
 
-const formatSetLabel = (setNumber: number, fav?: boolean) =>
-  fav ? `Favourites Set ${setNumber}` : `Set ${setNumber}`;
-
 export const App: React.FC = () => {
   const [view, setView] = useState<AppView>({ type: 'home' });
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
   const [activeSource, setActiveSource] = useState<VocabSourceId>(() => {
     try {
       const saved = localStorage.getItem('vocab_builder_active_source');
-      if (saved === 'gre333' || saved === 'wordsmart1' || saved === 'wordsmart2') {
+      if (saved === 'gre333' || saved === 'wordsmart1' || saved === 'wordsmart2' || saved === 'idioms') {
         return saved as VocabSourceId;
+      }
+      if (saved === 'foreign') {
+        return 'idioms';
       }
     } catch {
       // ignore
@@ -106,6 +86,12 @@ export const App: React.FC = () => {
   });
   const progress = useStudyProgress();
   const favourites = useFavourites();
+  const activeSourceRef = useRef<VocabSourceId>(activeSource);
+  activeSourceRef.current = activeSource;
+
+  useEffect(() => {
+    scheduleBackgroundWarmup(() => activeSourceRef.current);
+  }, []);
 
   const scrollPositions = useRef<Record<string, number>>(loadSavedScrolls());
   const isRestoringRef = useRef<boolean>(false);
@@ -174,6 +160,7 @@ export const App: React.FC = () => {
       saveScrolls(scrollPositions.current);
     }
     setActiveSource(sourceId);
+    warmSourceNow(sourceId);
     try {
       localStorage.setItem('vocab_builder_active_source', sourceId);
     } catch (e) {
@@ -199,6 +186,17 @@ export const App: React.FC = () => {
   const handleSelectSet = (sourceId: VocabSourceId, setNumber: number, fav?: boolean) => {
     handleSelectSource(sourceId);
     navigateTo({ type: 'set_hub', sourceId, setNumber, fav });
+  };
+
+  const handleSelectLetter = (letter: string) => {
+    const meta = getIdiomLetterMeta(letter);
+    if (!meta || !meta.ready) return;
+    handleSelectSource('idioms');
+    if (meta.totalSets === 1 && meta.tiers[0]?.sets[0]) {
+      navigateTo({ type: 'set_hub', sourceId: 'idioms', setNumber: meta.tiers[0].sets[0].setNumber });
+    } else {
+      navigateTo({ type: 'letter_hub', letter: meta.letter });
+    }
   };
 
   const handleStartStudy = (sourceId: VocabSourceId, setNumber: number, fav?: boolean) => {
@@ -236,6 +234,7 @@ export const App: React.FC = () => {
             activeSource={activeSource}
             onSelectSource={handleSelectSource}
             onSelectSet={handleSelectSet}
+            onSelectLetter={handleSelectLetter}
             onOpenFavourites={handleOpenFavourites}
             progress={progress}
             favourites={favourites}
@@ -245,14 +244,28 @@ export const App: React.FC = () => {
         )}
 
         {view.type !== 'home' && (
-          <Suspense fallback={<ViewFallback />}>
+          <>
+            {view.type === 'letter_hub' && (
+              <div className="inner-hub-wrap">
+                <LetterHubView
+                  letter={view.letter}
+                  progress={progress}
+                  onBackToHome={() => {
+                    handleSelectSource('idioms');
+                    handleGoHome();
+                  }}
+                  onSelectSet={(setNumber) => handleSelectSet('idioms', setNumber)}
+                />
+              </div>
+            )}
+
             {view.type === 'fav_hub' && (
               <div className="inner-hub-wrap">
                 <FavouritesHubView
                   sourceId={view.sourceId}
                   favourites={favourites}
                   onBackToHome={() => {
-                    handleSelectSource(view.sourceId);
+                    handleSelectSource(view.sourceId === 'foreign' ? 'idioms' : view.sourceId);
                     handleGoHome();
                   }}
                   onSelectFavSet={(setNumber) => handleSelectSet(view.sourceId, setNumber, true)}
@@ -260,28 +273,44 @@ export const App: React.FC = () => {
               </div>
             )}
 
-            {view.type === 'set_hub' && (
-              <div className="inner-hub-wrap">
-                <SetHubView
-                  sourceId={view.sourceId}
-                  setNumber={view.setNumber}
-                  isFavouritesSet={Boolean(view.fav)}
-                  setLabel={formatSetLabel(view.setNumber, view.fav)}
-                  onBackToHome={() => {
-                    if (view.fav) {
-                      navigateTo({ type: 'fav_hub', sourceId: view.sourceId });
-                    } else {
-                      handleSelectSource(view.sourceId);
-                      handleGoHome();
-                    }
-                  }}
-                  onStartStudy={() => handleStartStudy(view.sourceId, view.setNumber, view.fav)}
-                  onStartPractice={() => handleStartPractice(view.sourceId, view.setNumber, view.fav)}
-                  progress={progress}
-                  favourites={favourites}
-                />
-              </div>
-            )}
+            {view.type === 'set_hub' && (() => {
+              const idiomSetMeta = view.sourceId === 'idioms' && !view.fav ? getIdiomSetMeta(view.setNumber) : undefined;
+              const idiomLetterMeta = idiomSetMeta ? getIdiomLetterMeta(idiomSetMeta.letter) : undefined;
+              const isMultiSetIdiomLetter = Boolean(idiomLetterMeta && idiomLetterMeta.totalSets > 1);
+              const setHubBackLabel = view.fav
+                ? 'Back to Favourites'
+                : isMultiSetIdiomLetter && idiomLetterMeta
+                ? `Back to Letter ${idiomLetterMeta.letter}`
+                : view.sourceId === 'idioms' || view.sourceId === 'foreign'
+                ? 'Back to Idioms & Phrases'
+                : 'Back to Set List';
+
+              return (
+                <div className="inner-hub-wrap">
+                  <SetHubView
+                    sourceId={view.sourceId}
+                    setNumber={view.setNumber}
+                    isFavouritesSet={Boolean(view.fav)}
+                    setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
+                    backLabel={setHubBackLabel}
+                    onBackToHome={() => {
+                      if (view.fav) {
+                        navigateTo({ type: 'fav_hub', sourceId: view.sourceId });
+                      } else if (isMultiSetIdiomLetter && idiomLetterMeta) {
+                        navigateTo({ type: 'letter_hub', letter: idiomLetterMeta.letter });
+                      } else {
+                        handleSelectSource(view.sourceId === 'foreign' ? 'idioms' : view.sourceId);
+                        handleGoHome();
+                      }
+                    }}
+                    onStartStudy={() => handleStartStudy(view.sourceId, view.setNumber, view.fav)}
+                    onStartPractice={() => handleStartPractice(view.sourceId, view.setNumber, view.fav)}
+                    progress={progress}
+                    favourites={favourites}
+                  />
+                </div>
+              );
+            })()}
 
             {view.type === 'study' && (
               <StudyView
@@ -289,7 +318,7 @@ export const App: React.FC = () => {
                 sourceId={view.sourceId}
                 setNumber={view.setNumber}
                 isFavouritesSet={Boolean(view.fav)}
-                setLabel={formatSetLabel(view.setNumber, view.fav)}
+                setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
                 onBackToSet={() =>
                   navigateTo({ type: 'set_hub', sourceId: view.sourceId, setNumber: view.setNumber, fav: view.fav })
                 }
@@ -303,7 +332,7 @@ export const App: React.FC = () => {
                 <PracticeHub
                   sourceId={view.sourceId}
                   setNumber={view.setNumber}
-                  setLabel={formatSetLabel(view.setNumber, view.fav)}
+                  setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
                   favouriteWordCount={
                     view.fav
                       ? getFavouriteSetSize(favourites.getFavouriteCount(view.sourceId), view.setNumber)
@@ -324,7 +353,7 @@ export const App: React.FC = () => {
                     key={`drill_${view.fav ? 'fav_' : ''}${view.sourceId}_${view.setNumber}_${view.mode}`}
                     sourceId={view.sourceId}
                     setNumber={view.setNumber}
-                    setLabel={formatSetLabel(view.setNumber, view.fav)}
+                    setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
                     isFavouritesSet={Boolean(view.fav)}
                     favourites={favourites}
                     onBackToHub={() =>
@@ -342,7 +371,7 @@ export const App: React.FC = () => {
                     key={`drill_${view.fav ? 'fav_' : ''}${view.sourceId}_${view.setNumber}_${view.mode}`}
                     sourceId={view.sourceId}
                     setNumber={view.setNumber}
-                    setLabel={formatSetLabel(view.setNumber, view.fav)}
+                    setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
                     isFavouritesSet={Boolean(view.fav)}
                     favourites={favourites}
                     onBackToHub={() =>
@@ -360,7 +389,7 @@ export const App: React.FC = () => {
                     key={`drill_${view.fav ? 'fav_' : ''}${view.sourceId}_${view.setNumber}_${view.mode}`}
                     sourceId={view.sourceId}
                     setNumber={view.setNumber}
-                    setLabel={formatSetLabel(view.setNumber, view.fav)}
+                    setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
                     isFavouritesSet={Boolean(view.fav)}
                     favourites={favourites}
                     onBackToHub={() =>
@@ -378,7 +407,7 @@ export const App: React.FC = () => {
                     key={`drill_${view.fav ? 'fav_' : ''}${view.sourceId}_${view.setNumber}_${view.mode}`}
                     sourceId={view.sourceId}
                     setNumber={view.setNumber}
-                    setLabel={formatSetLabel(view.setNumber, view.fav)}
+                    setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
                     isFavouritesSet={Boolean(view.fav)}
                     favourites={favourites}
                     onBackToHub={() =>
@@ -396,7 +425,7 @@ export const App: React.FC = () => {
                     key={`drill_${view.fav ? 'fav_' : ''}${view.sourceId}_${view.setNumber}_${view.mode}`}
                     sourceId={view.sourceId}
                     setNumber={view.setNumber}
-                    setLabel={formatSetLabel(view.setNumber, view.fav)}
+                    setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
                     isFavouritesSet={Boolean(view.fav)}
                     favourites={favourites}
                     onBackToHub={() =>
@@ -411,7 +440,7 @@ export const App: React.FC = () => {
                 )}
               </>
             )}
-          </Suspense>
+          </>
         )}
       </main>
 

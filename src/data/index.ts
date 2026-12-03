@@ -1,19 +1,24 @@
 import { VocabWord, VocabSet, VocabSourceId } from './vocabSchema';
-import { SOURCES_INFO } from './catalog';
+import { SOURCES_INFO, isPhraseSource } from './catalog';
 import { FAV_SET_SIZE, sortFavouriteWords } from './favourites';
 import gre333Url from './gre333.json?url';
 import wordsmart1Url from './wordsmart1.json?url';
 import wordsmart2Url from './wordsmart2.json?url';
+import idiomsUrl from './idioms.json?url';
+import foreignUrl from './foreign.json?url';
 
 export { SOURCES_INFO };
 
 const SOURCE_URLS: Record<VocabSourceId, string> = {
   gre333: gre333Url,
   wordsmart1: wordsmart1Url,
-  wordsmart2: wordsmart2Url
+  wordsmart2: wordsmart2Url,
+  idioms: idiomsUrl,
+  foreign: foreignUrl
 };
 
-const ALL_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2'];
+const ALL_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2', 'idioms', 'foreign'];
+const VOCAB_BOOK_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2'];
 
 const sourceCache: Partial<Record<VocabSourceId, VocabWord[]>> = {};
 const inflightLoads: Partial<Record<VocabSourceId, Promise<VocabWord[]>>> = {};
@@ -65,7 +70,7 @@ export async function loadSourceWords(sourceId: VocabSourceId): Promise<VocabWor
  * Loads all three corpora (used only in rare cases where same-POS distractors fall back across sources).
  */
 export async function loadAllCorpusWords(): Promise<VocabWord[]> {
-  await Promise.all(ALL_SOURCES.map(src => loadSourceWords(src)));
+  await Promise.all(VOCAB_BOOK_SOURCES.map(src => loadSourceWords(src)));
   return getAllCorpusWords();
 }
 
@@ -81,7 +86,7 @@ export function isSourceLoaded(sourceId: VocabSourceId): boolean {
 }
 
 export function areAllSourcesLoaded(): boolean {
-  return ALL_SOURCES.every(src => Boolean(sourceCache[src]));
+  return VOCAB_BOOK_SOURCES.every(src => Boolean(sourceCache[src]));
 }
 
 export function getSourceWords(sourceId: VocabSourceId): VocabWord[] {
@@ -120,6 +125,7 @@ export function wordsNeedAllCorporaForMeaning(
   setWords: VocabWord[],
   count = 3
 ): boolean {
+  if (isPhraseSource(sourceId)) return false;
   const corpus = getSourceWords(sourceId);
   if (corpus.length === 0 || setWords.length === 0) return false;
   return setWords.some(targetWord => {
@@ -127,7 +133,7 @@ export function wordsNeedAllCorporaForMeaning(
     const lowerSyns = new Set([
       targetLower,
       ...targetWord.synonyms.map(s => s.toLowerCase()),
-      ...targetWord.antonyms.map(a => a.toLowerCase())
+      ...(targetWord.antonyms ?? []).map(a => a.toLowerCase())
     ]);
     const samePos = corpus.filter(w => {
       if (w.partOfSpeech !== targetWord.partOfSpeech || w.id === targetWord.id) return false;
@@ -250,10 +256,12 @@ export function selectDiverseDistractors<T extends { word: string }>(
 export function getMeaningDistractors(targetWord: VocabWord, count = 3): VocabWord[] {
   const corpus = getSourceWords(targetWord.source);
   const targetLower = targetWord.word.toLowerCase();
+  const targetMeaningEn = targetWord.meaningEn.toLowerCase().trim();
+  const targetMeaningBn = targetWord.meaningBn.toLowerCase().trim();
   const lowerSyns = new Set([
     targetLower,
     ...targetWord.synonyms.map(s => s.toLowerCase()),
-    ...targetWord.antonyms.map(a => a.toLowerCase())
+    ...(targetWord.antonyms ?? []).map(a => a.toLowerCase())
   ]);
 
   const isValidDistractor = (w: VocabWord) => {
@@ -262,10 +270,19 @@ export function getMeaningDistractors(targetWord: VocabWord, count = 3): VocabWo
     if (wLower === targetLower || lowerSyns.has(wLower)) return false;
     // Disallow words whose synonyms overlap with target synonyms
     if (w.synonyms.some(s => lowerSyns.has(s.toLowerCase()))) return false;
+    const wMeaningEn = w.meaningEn.toLowerCase().trim();
+    if (wMeaningEn === targetMeaningEn || w.meaningBn.toLowerCase().trim() === targetMeaningBn) return false;
     // Disallow words whose definition contains the target word
-    if (w.meaningEn.toLowerCase().includes(targetLower)) return false;
+    if (wMeaningEn.includes(targetLower)) return false;
     return true;
   };
+
+  if (isPhraseSource(targetWord.source)) {
+    const pool = corpus.filter(isValidDistractor);
+    const seed = hashString(targetWord.word, targetWord.indexInSource + 47);
+    const targetInitial = targetWord.word.charAt(0).toUpperCase();
+    return selectDiverseDistractors(pool, count, seed, new Set([targetInitial]));
+  }
 
   const samePosCandidates = corpus.filter(
     w => w.partOfSpeech === targetWord.partOfSpeech && isValidDistractor(w)
@@ -314,11 +331,12 @@ export function getSingleSynonymQuestion(targetWord: VocabWord): {
   lowerSyns.add(targetWord.word.toLowerCase());
   lowerSyns.add(correctSynonym.toLowerCase());
 
-  const lowerAnts = new Set(targetWord.antonyms.map(a => a.toLowerCase()));
+  const targetAnts = targetWord.antonyms ?? [];
+  const lowerAnts = new Set(targetAnts.map(a => a.toLowerCase()));
 
   // Trap: 1 antonym if available, with authentic Bengali meaning
-  if (targetWord.antonyms.length > 0) {
-    const trapWord = targetWord.antonyms[0];
+  if (targetAnts.length > 0) {
+    const trapWord = targetAnts[0];
     distractorWords.push({
       word: capitalizeWord(trapWord),
       meaningBn: lookupBn(trapWord, targetWord.meaningBn)
@@ -342,7 +360,7 @@ export function getSingleSynonymQuestion(targetWord: VocabWord): {
       if (w.partOfSpeech !== targetWord.partOfSpeech) return false;
       
       const cSyns = new Set(w.synonyms.map(s => s.toLowerCase()));
-      const cAnts = new Set(w.antonyms.map(a => a.toLowerCase()));
+      const cAnts = new Set((w.antonyms ?? []).map(a => a.toLowerCase()));
       if (cSyns.has(targetWord.word.toLowerCase()) || cAnts.has(targetWord.word.toLowerCase())) return false;
       for (const s of targetWord.synonyms) {
         if (cSyns.has(s.toLowerCase())) return false;
@@ -383,8 +401,9 @@ export function getSingleAntonymQuestion(targetWord: VocabWord): {
   options: { word: string; meaningBn: string; isCorrect: boolean }[];
 } {
   const corpus = getSourceWords(targetWord.source);
-  const correctAntonym = targetWord.antonyms.length > 0
-    ? capitalizeWord(targetWord.antonyms[0])
+  const targetAnts = targetWord.antonyms ?? [];
+  const correctAntonym = targetAnts.length > 0
+    ? capitalizeWord(targetAnts[0])
     : capitalizeWord(targetWord.word);
 
   const lookupBn = (term: string, fallback: string) => {
@@ -393,7 +412,7 @@ export function getSingleAntonymQuestion(targetWord: VocabWord): {
   };
 
   const distractorWords: { word: string; meaningBn: string }[] = [];
-  const lowerAnts = new Set(targetWord.antonyms.map(a => a.toLowerCase()));
+  const lowerAnts = new Set(targetAnts.map(a => a.toLowerCase()));
   lowerAnts.add(targetWord.word.toLowerCase());
   lowerAnts.add(correctAntonym.toLowerCase());
 
@@ -423,10 +442,10 @@ export function getSingleAntonymQuestion(targetWord: VocabWord): {
       if (distractorWords.some(d => d.word.toLowerCase() === cName)) return false;
       if (w.partOfSpeech !== targetWord.partOfSpeech) return false;
       
-      const cAnts = new Set(w.antonyms.map(a => a.toLowerCase()));
+      const cAnts = new Set((w.antonyms ?? []).map(a => a.toLowerCase()));
       const cSyns = new Set(w.synonyms.map(s => s.toLowerCase()));
       if (cAnts.has(targetWord.word.toLowerCase()) || cSyns.has(targetWord.word.toLowerCase())) return false;
-      for (const a of targetWord.antonyms) {
+      for (const a of targetAnts) {
         if (cAnts.has(a.toLowerCase()) || cSyns.has(a.toLowerCase())) return false;
       }
       for (const s of targetWord.synonyms) {
@@ -484,7 +503,7 @@ export function getMultiSynonymOptions(targetWord: VocabWord): {
   const trueSyns = targetWord.synonyms.slice(0, 3);
   const lowerSyns = new Set(targetWord.synonyms.map(s => s.toLowerCase()));
   lowerSyns.add(targetWord.word.toLowerCase());
-  const lowerAnts = new Set(targetWord.antonyms.map(a => a.toLowerCase()));
+  const lowerAnts = new Set((targetWord.antonyms ?? []).map(a => a.toLowerCase()));
 
   // Helper to lookup Bengali meaning from corpus if available
   const lookupBn = (term: string, fallback: string) => {

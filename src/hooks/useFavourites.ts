@@ -31,7 +31,13 @@ export function useFavourites() {
   }, []);
 
   const bySource = useMemo(() => {
-    const groups: Record<VocabSourceId, string[]> = { gre333: [], wordsmart1: [], wordsmart2: [] };
+    const groups: Record<VocabSourceId, string[]> = {
+      gre333: [],
+      wordsmart1: [],
+      wordsmart2: [],
+      idioms: [],
+      foreign: []
+    };
     for (const id of favouriteWordIds) {
       const prefix = id.split('-')[0] as VocabSourceId;
       if (groups[prefix]) groups[prefix].push(id);

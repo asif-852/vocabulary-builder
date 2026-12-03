@@ -1,4 +1,14 @@
-import { VocabSourceId } from './vocabSchema';
+import { IdiomTier, VocabSourceId } from './vocabSchema';
+import {
+  FOREIGN_SETS_META,
+  FOREIGN_TOTAL_WORDS,
+  ForeignSetMeta,
+  IDIOMS_LETTERS_META,
+  IDIOMS_READY_WORDS,
+  IDIOMS_SETS_META,
+  IdiomLetterMeta,
+  IdiomSetMeta
+} from './idiomsMeta';
 
 export interface SourceInfo {
   id: VocabSourceId;
@@ -17,6 +27,12 @@ export interface VocabSetMeta {
   wordCount: number;
   startWordIndex: number;
   endWordIndex: number;
+}
+
+export const SIDEBAR_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2', 'idioms'];
+
+export function isPhraseSource(sourceId: VocabSourceId): boolean {
+  return sourceId === 'idioms' || sourceId === 'foreign';
 }
 
 export const SOURCES_INFO: Record<VocabSourceId, SourceInfo> = {
@@ -49,14 +65,100 @@ export const SOURCES_INFO: Record<VocabSourceId, SourceInfo> = {
     wordsPerSet: 25,
     lastSetWords: 23,
     description: 'The Princeton Review Word Smart II'
+  },
+  idioms: {
+    id: 'idioms',
+    title: 'Idioms and Phrases',
+    shortTitle: 'Idioms and Phrases',
+    totalWords: IDIOMS_READY_WORDS,
+    totalSets: IDIOMS_SETS_META.length,
+    wordsPerSet: 25,
+    lastSetWords: IDIOMS_SETS_META[IDIOMS_SETS_META.length - 1]?.wordCount ?? 0,
+    description: 'Curated English idioms, phrases & foreign expressions'
+  },
+  foreign: {
+    id: 'foreign',
+    title: 'Foreign Phrases',
+    shortTitle: 'Foreign Phrases',
+    totalWords: FOREIGN_TOTAL_WORDS,
+    totalSets: FOREIGN_SETS_META.length,
+    wordsPerSet: 25,
+    lastSetWords: FOREIGN_SETS_META[FOREIGN_SETS_META.length - 1]?.wordCount ?? 0,
+    description: 'Essential Latin, French, Greek, Italian & Spanish phrases'
   }
 };
 
 function formatWordId(sourceId: VocabSourceId, indexInSource: number): string {
-  return `${sourceId}-${String(indexInSource).padStart(3, '0')}`;
+  const padWidth = sourceId === 'idioms' ? 4 : 3;
+  return `${sourceId}-${String(indexInSource).padStart(padWidth, '0')}`;
+}
+
+export function getIdiomLetterMeta(letter: string): IdiomLetterMeta | undefined {
+  return IDIOMS_LETTERS_META.find(l => l.letter === letter.toUpperCase());
+}
+
+export function getIdiomSetMeta(setNumber: number): IdiomSetMeta | undefined {
+  return IDIOMS_SETS_META.find(s => s.setNumber === setNumber);
+}
+
+export function getForeignSetMeta(setNumber: number): ForeignSetMeta | undefined {
+  return FOREIGN_SETS_META.find(s => s.setNumber === setNumber);
+}
+
+export function getIdiomLetterWordIds(letter: string): string[] {
+  const meta = getIdiomLetterMeta(letter);
+  if (!meta) return [];
+  return meta.tiers.flatMap(t => t.sets.filter(s => s.ready).flatMap(s => s.wordIds));
+}
+
+export function getIdiomTierWordIds(letter: string, tier: IdiomTier): string[] {
+  const meta = getIdiomLetterMeta(letter);
+  const tMeta = meta?.tiers.find(t => t.tier === tier);
+  if (!tMeta) return [];
+  return tMeta.sets.filter(s => s.ready).flatMap(s => s.wordIds);
+}
+
+export function formatSourceSetLabel(sourceId: VocabSourceId, setNumber: number, fav?: boolean): string {
+  if (fav) return `Favourites Set ${setNumber}`;
+  if (sourceId === 'idioms') {
+    const setMeta = getIdiomSetMeta(setNumber);
+    if (!setMeta) return `Set ${setNumber}`;
+    const letterMeta = getIdiomLetterMeta(setMeta.letter);
+    if (!letterMeta || letterMeta.totalSets === 1) {
+      return `Letter ${setMeta.letter}`;
+    }
+    if (letterMeta.totalTiers === 1) {
+      return `Letter ${setMeta.letter} · Set ${setMeta.tierSetNumber}`;
+    }
+    return `Letter ${setMeta.letter} · Tier ${setMeta.tier} · Set ${setMeta.tierSetNumber}`;
+  }
+  return `Set ${setNumber}`;
 }
 
 export function getSetWordRange(sourceId: VocabSourceId, setNumber: number): VocabSetMeta {
+  if (sourceId === 'idioms') {
+    const meta = getIdiomSetMeta(setNumber);
+    if (!meta) return { sourceId, setNumber, wordCount: 0, startWordIndex: 0, endWordIndex: 0 };
+    return {
+      sourceId,
+      setNumber,
+      wordCount: meta.wordCount,
+      startWordIndex: meta.startWordIndex,
+      endWordIndex: meta.endWordIndex
+    };
+  }
+  if (sourceId === 'foreign') {
+    const meta = getForeignSetMeta(setNumber);
+    if (!meta) return { sourceId, setNumber, wordCount: 0, startWordIndex: 0, endWordIndex: 0 };
+    return {
+      sourceId,
+      setNumber,
+      wordCount: meta.wordCount,
+      startWordIndex: meta.startWordIndex,
+      endWordIndex: meta.endWordIndex
+    };
+  }
+
   const info = SOURCES_INFO[sourceId];
   if (setNumber < 1 || setNumber > info.totalSets) {
     return { sourceId, setNumber, wordCount: 0, startWordIndex: 0, endWordIndex: 0 };
@@ -68,6 +170,25 @@ export function getSetWordRange(sourceId: VocabSourceId, setNumber: number): Voc
 }
 
 export function getSourceSetsMeta(sourceId: VocabSourceId): VocabSetMeta[] {
+  if (sourceId === 'idioms') {
+    return IDIOMS_SETS_META.map(m => ({
+      sourceId,
+      setNumber: m.setNumber,
+      wordCount: m.wordCount,
+      startWordIndex: m.startWordIndex,
+      endWordIndex: m.endWordIndex
+    }));
+  }
+  if (sourceId === 'foreign') {
+    return FOREIGN_SETS_META.map(m => ({
+      sourceId,
+      setNumber: m.setNumber,
+      wordCount: m.wordCount,
+      startWordIndex: m.startWordIndex,
+      endWordIndex: m.endWordIndex
+    }));
+  }
+
   const info = SOURCES_INFO[sourceId];
   const sets: VocabSetMeta[] = [];
   for (let s = 1; s <= info.totalSets; s++) {
@@ -77,6 +198,13 @@ export function getSourceSetsMeta(sourceId: VocabSourceId): VocabSetMeta[] {
 }
 
 export function getSetWordIds(sourceId: VocabSourceId, setNumber: number): string[] {
+  if (sourceId === 'idioms') {
+    return getIdiomSetMeta(setNumber)?.wordIds ?? [];
+  }
+  if (sourceId === 'foreign') {
+    return getForeignSetMeta(setNumber)?.wordIds ?? [];
+  }
+
   const { startWordIndex, endWordIndex, wordCount } = getSetWordRange(sourceId, setNumber);
   if (wordCount === 0) return [];
   const ids: string[] = [];
@@ -87,6 +215,13 @@ export function getSetWordIds(sourceId: VocabSourceId, setNumber: number): strin
 }
 
 export function getSourceWordIds(sourceId: VocabSourceId): string[] {
+  if (sourceId === 'idioms') {
+    return IDIOMS_SETS_META.filter(s => s.ready).flatMap(s => s.wordIds);
+  }
+  if (sourceId === 'foreign') {
+    return FOREIGN_SETS_META.flatMap(s => s.wordIds);
+  }
+
   const { totalWords } = SOURCES_INFO[sourceId];
   const ids: string[] = [];
   for (let i = 1; i <= totalWords; i++) {

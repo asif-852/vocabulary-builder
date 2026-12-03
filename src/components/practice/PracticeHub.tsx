@@ -1,7 +1,12 @@
 import React, { useEffect } from 'react';
 import { VocabSourceId } from '../../data/vocabSchema';
-import { SOURCES_INFO, getSetWordRange } from '../../data/catalog';
-import { prefetchSourceWords, prefetchBanglaFont } from '../../data/index';
+import { SOURCES_INFO, getForeignSetMeta, getSetWordRange, isPhraseSource } from '../../data/catalog';
+import {
+  loadSourceWords,
+  loadAllCorpusWords,
+  setNeedsAllCorporaForMeaning,
+  prefetchBanglaFont
+} from '../../data/index';
 import { ArrowLeft, BookOpen, FileText, CheckSquare, Sparkles, Split } from 'lucide-react';
 
 export type PracticeModeId = 'meaning' | 'sentence' | 'multi_synonym' | 'single_synonym' | 'single_antonym';
@@ -24,15 +29,23 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
   onSelectMode
 }) => {
   const sourceInfo = SOURCES_INFO[sourceId];
+  const isPhrase = isPhraseSource(sourceId);
   const { startWordIndex: startIdx, endWordIndex: endIdx, wordCount } = getSetWordRange(sourceId, setNumber);
   const isFav = favouriteWordCount !== undefined;
+  const foreignMeta = sourceId === 'foreign' ? getForeignSetMeta(setNumber) : undefined;
 
   useEffect(() => {
-    prefetchSourceWords(sourceId);
     prefetchBanglaFont();
-  }, [sourceId]);
+    loadSourceWords(sourceId)
+      .then(() => {
+        if (isFav || setNeedsAllCorporaForMeaning(sourceId, setNumber)) {
+          return loadAllCorpusWords();
+        }
+      })
+      .catch(() => undefined);
+  }, [sourceId, setNumber, isFav]);
 
-  const modes: {
+  const allModes: {
     id: PracticeModeId;
     title: string;
     description: string;
@@ -42,7 +55,9 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
     {
       id: 'meaning',
       title: '1. Find the Meaning',
-      description: 'Choose the correct dictionary definition among 4 plausible options.',
+      description: isPhrase
+        ? 'Choose the correct meaning among 4 plausible options.'
+        : 'Choose the correct dictionary definition among 4 plausible options.',
       icon: <BookOpen size={20} color="#2563eb" />,
       badge: '4 Options'
     },
@@ -75,6 +90,8 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
       badge: '4 Options (Opposite Meaning)'
     }
   ];
+
+  const modes = isPhrase ? allModes.filter(m => m.id === 'meaning') : allModes;
 
   if (isFav && favouriteWordCount === 0) {
     return (
@@ -136,7 +153,9 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
           </h2>
           <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
             {isFav
-              ? `${favouriteWordCount} favourite word${favouriteWordCount === 1 ? '' : 's'} (${favouriteWordCount} question${favouriteWordCount === 1 ? '' : 's'} per mode) · Test your mastery with interactive practice drills`
+              ? `${favouriteWordCount} favourite ${isPhrase ? 'phrase' : 'word'}${favouriteWordCount === 1 ? '' : 's'} (${favouriteWordCount} question${favouriteWordCount === 1 ? '' : 's'}) · Test your mastery with interactive practice drills`
+              : isPhrase
+              ? `${sourceId === 'foreign' && foreignMeta ? `${foreignMeta.rangeLabel} · ` : ''}${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with Find the Meaning`
               : `Words ${startIdx}-${endIdx} (${wordCount} questions per mode) · Test your mastery with interactive practice drills`}
           </p>
         </div>

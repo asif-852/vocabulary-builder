@@ -1,0 +1,3656 @@
+[
+  {
+    "id": "foreign-001",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 1,
+    "word": "À la mode",
+    "origin": "French",
+    "meaningBn": "চলতি ফ্যাশন বা রীতি অনুযায়ী; আধুনিক ও কেতাদুরস্ত",
+    "meaningEn": "In or according to the current fashion; stylish and up to date",
+    "synonyms": [
+      "fashionable",
+      "in vogue",
+      "stylish"
+    ],
+    "examples": [
+      {
+        "en": "She always dresses à la mode, keeping up with every seasonal trend.",
+        "bn": "তিনি প্রতিটি মৌসুমি ধারার সাথে তাল মিলিয়ে সবসময় চলতি ফ্যাশন অনুযায়ী পোশাক পরেন।"
+      },
+      {
+        "en": "The boutique is famous for designing evening gowns that are thoroughly à la mode.",
+        "bn": "বুটিকটি পুরোপুরি চলতি ফ্যাশন অনুযায়ী সান্ধ্য পোশাক নকশা করার জন্য বিখ্যাত।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-002",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 2,
+    "word": "A posteriori",
+    "origin": "Latin",
+    "meaningBn": "কার্য থেকে কারণের দিকে যুক্তি প্রয়োগ করে প্রাপ্ত; পূর্বানুমানের বদলে প্রত্যক্ষ অভিজ্ঞতা বা পর্যবেক্ষণলব্ধ",
+    "meaningEn": "Reasoning from observed facts or effects back to their causes; based on experience or empirical observation rather than prior theory",
+    "synonyms": [
+      "empirical",
+      "inductive"
+    ],
+    "examples": [
+      {
+        "en": "Medicine relies heavily on a posteriori knowledge gained through clinical trials and patient observation.",
+        "bn": "চিকিৎসাবিজ্ঞান ক্লিনিক্যাল পরীক্ষা ও রোগী পর্যবেক্ষণের মাধ্যমে অর্জিত অভিজ্ঞতালব্ধ জ্ঞানের ওপর অনেকাংশে নির্ভরশীল।"
+      },
+      {
+        "en": "By examining the damage at the site, the investigators formed an a posteriori explanation of how the fire started.",
+        "bn": "ঘটনাস্থলের ক্ষয়ক্ষতি পরীক্ষা করে তদন্তকারীরা কার্য থেকে কারণ অনুসন্ধানের মাধ্যমে আগুন লাগার একটি ব্যাখ্যা দাঁড় করান।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-003",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 3,
+    "word": "A priori",
+    "origin": "Latin",
+    "meaningBn": "কারণ থেকে কার্যের দিকে যুক্তি প্রয়োগ করে প্রাপ্ত; প্রত্যক্ষ অভিজ্ঞতা বা প্রমাণের আগেই তত্ত্ব বা অনুমানের ভিত্তিতে গৃহীত",
+    "meaningEn": "Reasoning from general principles or causes to expected effects; known or assumed prior to empirical observation or experience",
+    "synonyms": [
+      "deductive",
+      "presupposed"
+    ],
+    "examples": [
+      {
+        "en": "Mathematical truths such as two plus two equaling four are known a priori, without needing physical experiments.",
+        "bn": "দুই যোগ দুই সমান চার—এ ধরনের গাণিতিক সত্যগুলো কোনো ভৌত পরীক্ষা ছাড়াই পূর্বসিদ্ধ যুক্তির মাধ্যমে জানা যায়।"
+      },
+      {
+        "en": "The committee warned against making a priori judgments before reviewing the actual financial records.",
+        "bn": "কমিটি প্রকৃত আর্থিক নথিপত্র পর্যালোচনা করার আগেই পূর্বানুমানভিত্তিক সিদ্ধান্ত না নেওয়ার বিষয়ে সতর্ক করেছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-004",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 4,
+    "word": "À propos",
+    "origin": "French",
+    "meaningBn": "প্রাসঙ্গিক, যথাযথ ও সুসঙ্গত; কোনো বিষয়ে বা প্রসঙ্গে",
+    "meaningEn": "Relevant, appropriate, and directly to the point; with reference to or concerning",
+    "synonyms": [
+      "pertinent",
+      "relevant",
+      "germane"
+    ],
+    "examples": [
+      {
+        "en": "Her remarks about budget discipline were entirely à propos during the crisis meeting.",
+        "bn": "সংকটকালীন বৈঠকে বাজেট শৃঙ্খলা নিয়ে তাঁর মন্তব্যগুলো ছিল সম্পূর্ণ প্রাসঙ্গিক।"
+      },
+      {
+        "en": "His timely example was quite à propos and helped clarify the complex legal point.",
+        "bn": "তাঁর সময়োপযোগী উদাহরণটি ছিল বেশ প্রাসঙ্গিক এবং এটি জটিল আইনি বিষয়টি স্পষ্ট করতে সাহায্য করেছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-005",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 5,
+    "word": "Ab initio",
+    "origin": "Latin",
+    "meaningBn": "শুরু থেকেই; প্রথম থেকে বা সূচনালগ্ন হতে",
+    "meaningEn": "From the very beginning; in law, from the inception of an agreement or act",
+    "synonyms": [
+      "from the beginning",
+      "from the outset",
+      "from the start"
+    ],
+    "examples": [
+      {
+        "en": "Because the applicant forged the guarantor's signature, the contract was declared void ab initio.",
+        "bn": "আবেদনকারী জামিনদারের স্বাক্ষর জাল করায় চুক্তিটি শুরু থেকেই বাতিল বলে ঘোষিত হয়েছিল।"
+      },
+      {
+        "en": "Rather than patching the flawed system, the engineers decided to rebuild the software ab initio.",
+        "bn": "ত্রুটিপূর্ণ ব্যবস্থাটি জোড়াতালি দিয়ে ঠিক করার বদলে প্রকৌশলীরা সফটওয়্যারটি একেবারে শুরু থেকে নতুন করে গড়ার সিদ্ধান্ত নিলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-006",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 6,
+    "word": "Ab intra",
+    "origin": "Latin",
+    "meaningBn": "ভেতর থেকে; বাইরের বদলে অভ্যন্তরীণ উৎস থেকে সৃষ্ট বা পরিচালিত",
+    "meaningEn": "From within; originating from the inside rather than from an external source",
+    "synonyms": [
+      "from within",
+      "internally"
+    ],
+    "examples": [
+      {
+        "en": "Lasting institutional reform must arise ab intra rather than being forced solely by outside pressure.",
+        "bn": "টেকসই প্রাতিষ্ঠানিক সংস্কার কেবল বাইরের চাপে আরোপিত না হয়ে ভেতর থেকেই গড়ে উঠতে হবে।"
+      },
+      {
+        "en": "The philosopher argued that genuine moral strength develops ab intra through self-reflection.",
+        "bn": "দার্শনিক যুক্তি দিয়েছিলেন যে প্রকৃত নৈতিক শক্তি আত্মচিন্তার মাধ্যমে ভেতর থেকেই বিকশিত হয়।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-007",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 7,
+    "word": "Ab invito",
+    "origin": "Latin",
+    "meaningBn": "অনিচ্ছা সত্ত্বেও; ইচ্ছার বিরুদ্ধে বা অনিচ্ছাকৃতভাবে",
+    "meaningEn": "Unwillingly; reluctantly or against one's will",
+    "synonyms": [
+      "unwillingly",
+      "reluctantly",
+      "against one's will"
+    ],
+    "examples": [
+      {
+        "en": "Unable to afford a prolonged legal battle, the small landowner signed the settlement ab invito.",
+        "bn": "দীর্ঘ আইনি লড়াইয়ের ব্যয় বহন করতে না পেরে ক্ষুদ্র জমির মালিক অনিচ্ছা সত্ত্বেও মীমাংসাপত্রে স্বাক্ষর করেন।"
+      },
+      {
+        "en": "She agreed to testify ab invito only after receiving a formal court order.",
+        "bn": "কেবল আদালতের আনুষ্ঠানিক আদেশ পাওয়ার পরই তিনি অনিচ্ছা সত্ত্বেও সাক্ষ্য দিতে রাজি হয়েছিলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-008",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 8,
+    "word": "Ab origine",
+    "origin": "Latin",
+    "meaningBn": "উৎপত্তি থেকে; একেবারে আদি বা সূচনালগ্ন থেকে",
+    "meaningEn": "From the origin or earliest beginning",
+    "synonyms": [
+      "from the origin",
+      "from the beginning"
+    ],
+    "examples": [
+      {
+        "en": "Historians examined the folk tradition ab origine, starting from its roots in ancient river-valley settlements.",
+        "bn": "ইতিহাসবিদেরা প্রাচীন নদীতীরবর্তী জনপদগুলোর শিকড় ধরে একেবারে আদি উৎস থেকে লোকঐতিহ্যটি পর্যালোচনা করেছেন।"
+      },
+      {
+        "en": "The indigenous community has inhabited these forested hills ab origine.",
+        "bn": "আদিবাসী সম্প্রদায়টি একেবারে আদি থেকেই এই অরণ্যঘেরা পাহাড়ে বসবাস করে আসছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-009",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 9,
+    "word": "Ab ovo",
+    "origin": "Latin",
+    "meaningBn": "একেবারে গোড়া বা শুরু থেকে (অনেক সময় বিরক্তিকরভাবে অতি দূর অতীত থেকে)",
+    "meaningEn": "From the very beginning (literally 'from the egg'); often used of an account or narrative started tediously far back",
+    "synonyms": [
+      "from the very beginning",
+      "from the start",
+      "from the outset"
+    ],
+    "examples": [
+      {
+        "en": "Instead of plunging straight into the main plot, the author began the novel ab ovo, detailing three generations of ancestors.",
+        "bn": "সরাসরি মূল কাহিনিতে না ঢুকে লেখক তিন প্রজন্মের পূর্বপুরুষদের বিবরণ দিয়ে উপন্যাসটি একেবারে গোড়া থেকে শুরু করলেন।"
+      },
+      {
+        "en": "We did not have time to hear the entire dispute ab ovo, so we asked him to focus on recent events.",
+        "bn": "পুরো বিবাদটি একেবারে শুরু থেকে শোনার সময় আমাদের ছিল না, তাই আমরা তাঁকে সাম্প্রতিক ঘটনাগুলোর ওপর আলোকপাত করতে বললাম।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-010",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 10,
+    "word": "Ad hoc",
+    "origin": "Latin",
+    "meaningBn": "কোনো বিশেষ বা তাৎক্ষণিক উদ্দেশ্যে গঠিত বা গৃহীত; তদর্থক (স্থায়ী ব্যবস্থার অংশ নয় এমন)",
+    "meaningEn": "Created, arranged, or done for a particular, immediate purpose only, rather than as part of a permanent plan",
+    "synonyms": [
+      "special-purpose",
+      "improvised"
+    ],
+    "examples": [
+      {
+        "en": "The university formed an ad hoc committee to investigate the recent examination irregularities.",
+        "bn": "সাম্প্রতিক পরীক্ষার অনিয়মগুলো তদন্ত করার জন্য বিশ্ববিদ্যালয় একটি তদর্থক কমিটি গঠন করেছে।"
+      },
+      {
+        "en": "Instead of following a long-term policy, the manager made ad hoc decisions whenever a problem arose.",
+        "bn": "দীর্ঘমেয়াদি নীতিমালা অনুসরণ করার পরিবর্তে ব্যবস্থাপক যখনই কোনো সমস্যা দেখা দিত তখনই তাৎক্ষণিক উদ্দেশ্যে সিদ্ধান্ত নিতেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-011",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 11,
+    "word": "Ad hominem",
+    "origin": "Latin",
+    "meaningBn": "যুক্তির বিষয়বস্তুর বদলে ব্যক্তির চরিত্র, উদ্দেশ্য বা ব্যক্তিগত বৈশিষ্ট্যকে আক্রমণ করে এমন; ব্যক্তিগত বা ব্যক্তিকেন্দ্রিক",
+    "meaningEn": "Directed against a person's character or motives rather than the position or argument they are maintaining; personal",
+    "synonyms": [
+      "personal"
+    ],
+    "examples": [
+      {
+        "en": "Rather than refuting his opponent's economic data, the candidate resorted to ad hominem attacks during the debate.",
+        "bn": "প্রতিপক্ষের অর্থনৈতিক তথ্য খণ্ডন করার বদলে প্রার্থী বিতর্কের সময় ব্যক্তিগত আক্রমণের আশ্রয় নেন।"
+      },
+      {
+        "en": "The judges warned the debaters to avoid ad hominem remarks and focus strictly on the motion.",
+        "bn": "বিচারকেরা বিতার্কিকদের ব্যক্তিকেন্দ্রিক মন্তব্য পরিহার করে কেবল প্রস্তাবটির ওপর মনোযোগ দেওয়ার জন্য সতর্ক করেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-012",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 12,
+    "word": "Ad infinitum",
+    "origin": "Latin",
+    "meaningBn": "সীমাহীনভাবে; অনির্দিষ্টকাল বা অনন্তকাল পর্যন্ত; অবিরামভাবে",
+    "meaningEn": "Again and again in the same way; without end or limit; forever",
+    "synonyms": [
+      "endlessly",
+      "forever",
+      "indefinitely"
+    ],
+    "examples": [
+      {
+        "en": "If we keep postponing the decision, the negotiations will drag on ad infinitum.",
+        "bn": "আমরা যদি সিদ্ধান্তটি পেছাতেই থাকি, তবে আলোচনা অনন্তকাল পর্যন্ত চলতে থাকবে।"
+      },
+      {
+        "en": "A line segment can theoretically be divided into smaller parts ad infinitum.",
+        "bn": "তাত্ত্বিকভাবে একটি রেখাংশকে সীমাহীনভাবে আরও ক্ষুদ্রতর অংশে বিভক্ত করা যায়।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-013",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 13,
+    "word": "Ad interim",
+    "origin": "Latin",
+    "meaningBn": "অন্তর্বর্তীকালীন; মধ্যবর্তী সময়ের জন্য বা আপাতত",
+    "meaningEn": "For the intervening time; in the meantime; temporary or provisional until a permanent arrangement is made",
+    "synonyms": [
+      "meanwhile",
+      "in the meantime",
+      "provisional"
+    ],
+    "examples": [
+      {
+        "en": "A permanent director will be appointed next month; ad interim, the deputy will oversee daily operations.",
+        "bn": "আগামী মাসে একজন স্থায়ী পরিচালক নিয়োগ দেওয়া হবে; মধ্যবর্তী সময়ে উপপরিচালক দৈনন্দিন কার্যক্রম তদারকি করবেন।"
+      },
+      {
+        "en": "The ministry issued an ad interim directive to keep emergency clinics open during the holiday.",
+        "bn": "ছুটির সময়ে জরুরি ক্লিনিকগুলো খোলা রাখার জন্য মন্ত্রণালয় একটি অন্তর্বর্তীকালীন নির্দেশনা জারি করেছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-014",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 14,
+    "word": "Ad libitum (ad lib.)",
+    "origin": "Latin",
+    "meaningBn": "নিজের ইচ্ছামতো, যতটুকু খুশি ততটুকু; তাৎক্ষণিকভাবে বা পূর্বপ্রস্তুতি ছাড়াই স্বতঃস্ফূর্তভাবে",
+    "meaningEn": "At one's pleasure; as much or as often as desired; spoken or performed spontaneously without prior preparation",
+    "synonyms": [
+      "as desired",
+      "at will",
+      "extemporaneously"
+    ],
+    "examples": [
+      {
+        "en": "In the nutrition study, the laboratory mice were given access to food and water ad libitum.",
+        "bn": "পুষ্টি-সংক্রান্ত গবেষণায় পরীক্ষাগারের ইঁদুরগুলোকে ইচ্ছামতো খাবার ও পানি গ্রহণের সুযোগ দেওয়া হয়েছিল।"
+      },
+      {
+        "en": "When the teleprompter failed, the experienced anchor spoke ad lib. for several minutes without losing composure.",
+        "bn": "টেলিপ্রম্পটার বিকল হয়ে গেলে অভিজ্ঞ উপস্থাপক বিচলিত না হয়ে কয়েক মিনিট ধরে পূর্বপ্রস্তুতি ছাড়াই স্বতঃস্ফূর্তভাবে কথা বলে যান।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-015",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 15,
+    "word": "Ad nauseam",
+    "origin": "Latin",
+    "meaningBn": "অসহ্য বা বিরক্তিকর পর্যায় পর্যন্ত; বারবার পুনরাবৃত্তির ফলে বিতৃষ্ণা জন্মানো পর্যন্ত",
+    "meaningEn": "To a sickening, tedious, or excessive degree, especially through constant repetition",
+    "synonyms": [
+      "to excess"
+    ],
+    "examples": [
+      {
+        "en": "The television channel replayed the same political advertisement ad nauseam throughout the election week.",
+        "bn": "নির্বাচনী সপ্তাহজুড়ে টেলিভিশন চ্যানেলটি একই রাজনৈতিক বিজ্ঞাপন বিরক্তিকর পর্যায় পর্যন্ত বারবার প্রচার করেছে।"
+      },
+      {
+        "en": "He boasted about his minor achievement ad nauseam until everyone at the table changed the subject.",
+        "bn": "তিনি তাঁর সামান্য সাফল্য নিয়ে অসহ্য পর্যায় পর্যন্ত বড়াই করতে থাকলেন, যতক্ষণ না টেবিলের সবাই প্রসঙ্গ বদলে ফেলল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-016",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 16,
+    "word": "Ad referendum",
+    "origin": "Latin",
+    "meaningBn": "অধিকতর বিবেচনা বা উচ্চতর কর্তৃপক্ষের চূড়ান্ত অনুমোদনের সাপেক্ষে; পরবর্তী বিবেচনার জন্য",
+    "meaningEn": "For further consideration; accepted or signed provisionally, subject to referral and final approval by a higher authority",
+    "synonyms": [
+      "for further consideration",
+      "subject to approval",
+      "provisionally"
+    ],
+    "examples": [
+      {
+        "en": "The envoy signed the trade draft ad referendum, as the cabinet still had to ratify its terms.",
+        "bn": "মন্ত্রিসভার অনুমোদন বাকি থাকায় দূত বাণিজ্য খসড়াটি পরবর্তী বিবেচনা ও অনুমোদনের সাপেক্ষে স্বাক্ষর করেন।"
+      },
+      {
+        "en": "The delegate accepted the amended clause ad referendum so that her government could examine it further.",
+        "bn": "প্রতিনিধি সংশোধিত ধারাটি পরবর্তী বিবেচনার সাপেক্ষে গ্রহণ করেন, যাতে তাঁর সরকার এটি আরও যাচাই করে দেখতে পারে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-017",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 17,
+    "word": "Ad valorem",
+    "origin": "Latin",
+    "meaningBn": "পণ্যের মূল্য অনুসারে বা মূল্যের অনুপাতে (বিশেষত কর বা শুল্কের ক্ষেত্রে)",
+    "meaningEn": "In proportion to the estimated value of the goods or transaction concerned, especially of a tax or duty",
+    "synonyms": [
+      "according to value",
+      "in proportion to value"
+    ],
+    "examples": [
+      {
+        "en": "The government imposed a ten percent ad valorem tax on imported luxury vehicles.",
+        "bn": "সরকার আমদানিকৃত বিলাসবহুল যানবাহনের ওপর মূল্য অনুপাতে দশ শতাংশ কর আরোপ করেছে।"
+      },
+      {
+        "en": "Unlike a fixed fee per item, an ad valorem duty increases when the market price of goods rises.",
+        "bn": "প্রতিটি পণ্যে নির্দিষ্ট ফির বিপরীতে, পণ্যের বাজারদর বাড়লে মূল্য অনুপাতে আরোপিত শুল্ক বৃদ্ধি পায়।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-018",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 18,
+    "word": "Ad verbum",
+    "origin": "Latin",
+    "meaningBn": "অক্ষরে অক্ষরে; হুবহু বা প্রতিটি শব্দ ঠিক রেখে",
+    "meaningEn": "Word for word; verbatim; reproducing the exact words",
+    "synonyms": [
+      "verbatim",
+      "word for word"
+    ],
+    "examples": [
+      {
+        "en": "The witness could not recall the entire conversation ad verbum, though he remembered the main threat.",
+        "bn": "সাক্ষীর মূল হুমকিটির কথা মনে থাকলেও পুরো কথোপকথনটি তিনি অক্ষরে অক্ষরে মনে করতে পারেননি।"
+      },
+      {
+        "en": "Journalists are expected to reproduce official statements ad verbum when placing them inside quotation marks.",
+        "bn": "উদ্ধৃতিচিহ্নের ভেতরে ব্যবহারের সময় সাংবাদিকেরা দাপ্তরিক বিবৃতি হুবহু বা অক্ষরে অক্ষরে তুলে ধরবেন বলে প্রত্যাশা করা হয়।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-019",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 19,
+    "word": "Adieu",
+    "origin": "French",
+    "meaningBn": "বিদায়; বিদায় সম্ভাষণ ('bid adieu' অর্থে বিদায় জানানো)",
+    "meaningEn": "Goodbye or farewell, used either at parting or as a noun meaning a farewell (as in 'bid adieu')",
+    "synonyms": [
+      "farewell",
+      "goodbye"
+    ],
+    "examples": [
+      {
+        "en": "Before boarding the evening train, she waved from the platform and called out adieu to her friends.",
+        "bn": "সন্ধ্যার ট্রেনে ওঠার আগে তিনি প্ল্যাটফর্ম থেকে হাত নেড়ে বন্ধুদের বিদায় জানালেন।"
+      },
+      {
+        "en": "After thirty years of dedicated teaching, the retiring professor bade a warm adieu to his students.",
+        "bn": "ত্রিশ বছর নিষ্ঠার সাথে শিক্ষকতা করার পর অবসরগ্রহণকারী অধ্যাপক তাঁর শিক্ষার্থীদের আন্তরিক বিদায় জানালেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-020",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 20,
+    "word": "Affidavit",
+    "origin": "Latin",
+    "meaningBn": "হলফনামা বা শপথপত্র; আদালতে প্রমাণ বা আইনি কাজে ব্যবহারের জন্য শপথপূর্বক লিখিত বিবৃতি",
+    "meaningEn": "A written statement confirmed by oath or affirmation, for use as evidence in court or formal legal proceedings",
+    "synonyms": [
+      "sworn statement"
+    ],
+    "examples": [
+      {
+        "en": "All candidates are required to submit a signed affidavit declaring their assets and liabilities.",
+        "bn": "সব প্রার্থীকে তাঁদের সম্পদ ও দায়ের হিসাব ঘোষণা করে একটি স্বাক্ষরিত হলফনামা জমা দিতে হয়।"
+      },
+      {
+        "en": "Because the key eyewitness could not attend the hearing, the lawyer submitted her notarized affidavit to the court.",
+        "bn": "প্রধান প্রত্যক্ষদর্শী শুনানিতে উপস্থিত হতে না পারায় আইনজীবী আদালতে তাঁর নোটারিকৃত হলফনামা জমা দেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-021",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 21,
+    "word": "Alma mater",
+    "origin": "Latin",
+    "meaningBn": "যে স্কুল, কলেজ বা বিশ্ববিদ্যালয়ে কেউ আগে পড়াশোনা করেছে (নিজের প্রাক্তন শিক্ষাপ্রতিষ্ঠান); আক্ষরিক অর্থে ধাত্রীমাতা বা লালনকারী জননী",
+    "meaningEn": "The school, college, or university that one once attended; literally, a nourishing or fostering mother",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "Every autumn, the renowned scientist returns to Dhaka University, his beloved alma mater, to deliver a guest lecture.",
+        "bn": "প্রতি শরতে খ্যাতিমান বিজ্ঞানী অতিথি বক্তৃতা দেওয়ার জন্য তাঁর প্রিয় প্রাক্তন শিক্ষাপ্রতিষ্ঠান ঢাকা বিশ্ববিদ্যালয়ে ফিরে আসেন।"
+      },
+      {
+        "en": "She donated a generous scholarship fund to her alma mater to support underprivileged students.",
+        "bn": "সুবিধাবঞ্চিত শিক্ষার্থীদের সহায়তার জন্য তিনি তাঁর প্রাক্তন শিক্ষাপ্রতিষ্ঠানে বড় অঙ্কের একটি বৃত্তি তহবিল দান করেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-022",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 22,
+    "word": "Alter ego",
+    "origin": "Latin",
+    "meaningBn": "নিজের দ্বিতীয় সত্তা বা বিকল্প ব্যক্তিত্ব; একান্ত অন্তরঙ্গ ও প্রাণের বন্ধু",
+    "meaningEn": "A second self or alternative personality; an intimate and trusted friend who feels like another version of oneself",
+    "synonyms": [
+      "second self",
+      "other self",
+      "intimate friend"
+    ],
+    "examples": [
+      {
+        "en": "In the classic novel, the mild-mannered narrator serves as the author's literary alter ego.",
+        "bn": "ধ্রুপদি উপন্যাসটিতে শান্ত স্বভাবের কথক লেখকের সাহিত্যিক দ্বিতীয় সত্তা হিসেবে কাজ করেন।"
+      },
+      {
+        "en": "Having grown up together, Tariq and Rafiq are so alike in thought that each is the other's alter ego.",
+        "bn": "একসাথে বড় হওয়ায় তারিক ও রফিক চিন্তাধারায় এতটাই একরকম যে একজন যেন আরেকজনের দ্বিতীয় সত্তা বা প্রাণের বন্ধু।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-023",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 23,
+    "word": "Alter idem",
+    "origin": "Latin",
+    "meaningBn": "ঠিক অনুরূপ আরেকটি; হুবহু একই রকম বা অবিকল প্রতিরূপ",
+    "meaningEn": "Another thing or person that is precisely the same; an exact counterpart or duplicate",
+    "synonyms": [
+      "exact counterpart",
+      "duplicate"
+    ],
+    "examples": [
+      {
+        "en": "The newly discovered manuscript turned out to be an alter idem of the lost seventeenth-century treatise.",
+        "bn": "নতুন আবিষ্কৃত পাণ্ডুলিপিটি সপ্তদশ শতাব্দীর হারিয়ে যাওয়া গবেষণাপত্রের ঠিক অনুরূপ আরেকটি প্রতিরূপ হিসেবে প্রমাণিত হলো।"
+      },
+      {
+        "en": "Rather than presenting anything new, the second draft was merely an alter idem of the original plan.",
+        "bn": "নতুন কিছু তুলে ধরার বদলে দ্বিতীয় খসড়াটি ছিল কেবল মূল পরিকল্পনার হুবহু অনুরূপ আরেকটি রূপ।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-024",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 24,
+    "word": "Amicus curiae",
+    "origin": "Latin",
+    "meaningBn": "আদালতের বন্ধু; মামলার পক্ষভুক্ত না থেকেও আদালতকে আইনি মতামত বা তথ্য দিয়ে সহায়তাকারী নিরপেক্ষ পরামর্শদাতা (আইনজ্ঞ, ব্যক্তি বা সংস্থা)",
+    "meaningEn": "An impartial adviser (literally 'friend of the court'), not a party to a case, invited or permitted by a court to assist it with legal expertise or information",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "The Supreme Court invited a distinguished jurist to appear as an amicus curiae in the landmark constitutional case.",
+        "bn": "সুপ্রিম কোর্ট যুগান্তকারী সাংবিধানিক মামলাটিতে একজন বিশিষ্ট আইনজ্ঞকে আদালতের বন্ধু হিসেবে মতামত প্রদানের জন্য আমন্ত্রণ জানান।"
+      },
+      {
+        "en": "A human rights organization submitted an amicus curiae brief highlighting the international legal precedents involved.",
+        "bn": "একটি মানবাধিকার সংস্থা সংশ্লিষ্ট আন্তর্জাতিক আইনি নজিরগুলো তুলে ধরে আদালতের বন্ধু হিসেবে একটি লিখিত বক্তব্য জমা দিয়েছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-025",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 25,
+    "word": "Anno Christi",
+    "origin": "Latin",
+    "meaningBn": "যিশু খ্রিস্টের অব্দে (খ্রিস্টের জন্মবর্ষ থেকে গণিত অব্দ বা খ্রিস্টাব্দে)",
+    "meaningEn": "In the year of Christ (indicating a year reckoned from the birth of Jesus Christ; abbreviated A.C.)",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "The Latin inscription above the cathedral doorway bears the date Anno Christi 1542.",
+        "bn": "ক্যাথেড্রালের প্রবেশদ্বারের ওপরের লাতিন শিলালিপিতে ১৫৪২ খ্রিস্টাব্দ লেখা রয়েছে।"
+      },
+      {
+        "en": "On the title page of the rare seventeenth-century chronicle, the publication year is printed as Anno Christi 1688.",
+        "bn": "সপ্তদশ শতাব্দীর দুর্লভ ইতিহাসগ্রন্থটির নামপত্রে প্রকাশকাল হিসেবে ১৬৮৮ খ্রিস্টাব্দ মুদ্রিত রয়েছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-026",
+    "source": "foreign",
+    "setNumber": 1,
+    "indexInSource": 26,
+    "word": "Anno Domini",
+    "origin": "Latin",
+    "meaningBn": "খ্রিস্টাব্দে; যিশু খ্রিস্টের জন্মবর্ষ থেকে গণিত অব্দে",
+    "meaningEn": "In the year of our Lord; used to indicate a year of the Christian era after the traditional date of the birth of Jesus Christ (commonly abbreviated A.D.)",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "Many historical timelines record the year of the Western Roman Empire's fall as Anno Domini 476.",
+        "bn": "অনেক ঐতিহাসিক কালপঞ্জিতে পশ্চিম রোমান সাম্রাজ্যের পতনের বছর ৪৭৬ খ্রিস্টাব্দ হিসেবে লিপিবদ্ধ আছে।"
+      },
+      {
+        "en": "The silver coin unearthed near the ancient harbor dates back to Anno Domini 1190.",
+        "bn": "প্রাচীন বন্দরের কাছে মাটি খুঁড়ে পাওয়া রৌপ্যমুদ্রাটি ১১৯০ খ্রিস্টাব্দের।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-027",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 27,
+    "word": "Ante meridiem (a.m.)",
+    "origin": "Latin",
+    "meaningBn": "দুপুরের আগে; মধ্যরাত থেকে মধ্যাহ্নের মধ্যবর্তী সময়।",
+    "meaningEn": "Before noon; in the period between midnight and midday.",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "The court session is scheduled to commence at 10:00 ante meridiem.",
+        "bn": "আদালতের অধিবেশন সকাল ১০:০০টায় শুরু হওয়ার কথা রয়েছে।"
+      },
+      {
+        "en": "Applicants must report to the examination center before 9:00 a.m.",
+        "bn": "পরীক্ষার্থীদের সকাল ৯:০০টার আগে পরীক্ষাকেন্দ্রে উপস্থিত হতে হবে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-028",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 28,
+    "word": "Au contraire",
+    "origin": "French",
+    "meaningBn": "বিপরীতপক্ষে; বরং ঠিক এর উল্টো।",
+    "meaningEn": "On the contrary; quite the opposite.",
+    "synonyms": [
+      "on the contrary",
+      "quite the opposite"
+    ],
+    "examples": [
+      {
+        "en": "He did not seem angry at all; au contraire, he greeted us with a warm smile.",
+        "bn": "তাঁকে মোটেও রাগান্বিত মনে হয়নি; বরং এর বিপরীতে তিনি উষ্ণ হাসি দিয়ে আমাদের অভ্যর্থনা জানালেন।"
+      },
+      {
+        "en": "You assume the task is easy; au contraire, it demands months of careful research.",
+        "bn": "আপনি মনে করছেন কাজটি সহজ; বিপরীতপক্ষে, এর জন্য কয়েক মাসের নিবিড় গবেষণা প্রয়োজন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-029",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 29,
+    "word": "Au fait",
+    "origin": "French",
+    "meaningBn": "কোনো বিষয়ে সম্যক অবগত ও ওয়াকিবহাল; নিপুণ বা সুদক্ষ।",
+    "meaningEn": "Well-informed and thoroughly familiar with a subject; skilled or up to date.",
+    "synonyms": [
+      "well-informed",
+      "conversant",
+      "well-versed"
+    ],
+    "examples": [
+      {
+        "en": "Before attending the policy summit, the diplomat made sure she was completely au fait with the new trade regulations.",
+        "bn": "নীতি-সম্মেলনে যোগ দেওয়ার আগে কূটনীতিক নিশ্চিত হয়ে নিলেন যে তিনি নতুন বাণিজ্য বিধিমালা সম্পর্কে পুরোপুরি ওয়াকিবহাল আছেন।"
+      },
+      {
+        "en": "Our new financial analyst is thoroughly au fait with international banking standards.",
+        "bn": "আমাদের নতুন আর্থিক বিশ্লেষক আন্তর্জাতিক ব্যাংকিং মানদণ্ড সম্পর্কে পুরোপুরি ওয়াকিবহাল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-030",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 30,
+    "word": "Au fond",
+    "origin": "French",
+    "meaningBn": "মূলত বা গোড়ায়; অন্তর্নিহিতভাবে বা প্রকৃতপক্ষে।",
+    "meaningEn": "Basically or fundamentally; in essence, at bottom.",
+    "synonyms": [
+      "fundamentally",
+      "essentially",
+      "at bottom"
+    ],
+    "examples": [
+      {
+        "en": "Although his manner seems strict, he is a generous and kind-hearted person au fond.",
+        "bn": "তাঁর আচরণ কঠোর মনে হলেও মূলত তিনি একজন উদার ও দয়ালু মানুষ।"
+      },
+      {
+        "en": "The dispute appears to be about money, yet au fond it is a question of mutual trust.",
+        "bn": "বিবাদটি অর্থ নিয়ে মনে হলেও গোড়ায় এটি পারস্পরিক আস্থার প্রশ্ন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-031",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 31,
+    "word": "Au revoir",
+    "origin": "French",
+    "meaningBn": "আবার সাক্ষাৎ না হওয়া পর্যন্ত বিদায়; আবার দেখা হবে।",
+    "meaningEn": "Goodbye until we meet again.",
+    "synonyms": [
+      "goodbye",
+      "until we meet again"
+    ],
+    "examples": [
+      {
+        "en": "Before boarding her flight to London, she smiled and bade her colleagues au revoir.",
+        "bn": "লন্ডনের ফ্লাইটে ওঠার আগে তিনি হেসে সহকর্মীদের 'আবার দেখা হবে' বলে বিদায় জানালেন।"
+      },
+      {
+        "en": "Rather than saying a final goodbye, the retiring professor preferred a cheerful au revoir.",
+        "bn": "চূড়ান্ত বিদায়ের বদলে অবসরপ্রাপ্ত অধ্যাপক হাসিমুখে পুনরায় দেখা হওয়ার প্রত্যাশায় বিদায় নেওয়াটাই বেছে নিলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-032",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 32,
+    "word": "Bel esprit",
+    "origin": "French",
+    "meaningBn": "প্রতিভাসম্পন্ন, বুদ্ধিদীপ্ত বা রসিক ব্যক্তি; সূক্ষ্ম মননের অধিকারী।",
+    "meaningEn": "A brilliant, witty, or cultured person; a fine mind or genius.",
+    "synonyms": [
+      "genius",
+      "wit",
+      "brilliant mind"
+    ],
+    "examples": [
+      {
+        "en": "During the eighteenth century, every literary salon in Paris hoped to host a celebrated bel esprit.",
+        "bn": "অষ্টাদশ শতাব্দীতে প্যারিসের প্রতিটি সাহিত্য আসর কোনো খ্যাতিমান প্রতিভাসম্পন্ন ব্যক্তিকে আতিথ্য দেওয়ার আশা করত।"
+      },
+      {
+        "en": "Known across the university as a bel esprit, he could turn any dull debate into a lively exchange.",
+        "bn": "বিশ্ববিদ্যালয়জুড়ে একজন বুদ্ধিদীপ্ত প্রতিভা হিসেবে পরিচিত হওয়ায় তিনি যেকোনো নিষ্প্রাণ বিতর্ককে প্রাণবন্ত আলোচনায় পরিণত করতে পারতেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-033",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 33,
+    "word": "Bon ami",
+    "origin": "French",
+    "meaningBn": "ভালো বা সৎ বন্ধু; ঘনিষ্ঠ ও বিশ্বস্ত সুহৃদ।",
+    "meaningEn": "A good or trusted friend; a close companion.",
+    "synonyms": [
+      "good friend",
+      "close friend"
+    ],
+    "examples": [
+      {
+        "en": "Through every hardship in his career, Karim proved himself to be a true bon ami.",
+        "bn": "কর্মজীবনের প্রতিটি কঠিন সময়ে করিম নিজেকে একজন সত্যিকারের ভালো বন্ধু হিসেবে প্রমাণ করেছেন।"
+      },
+      {
+        "en": "She turned to her oldest bon ami for honest advice before accepting the overseas posting.",
+        "bn": "বিদেশে নিয়োগ গ্রহণের আগে তিনি সৎ পরামর্শের জন্য তাঁর সবচেয়ে পুরোনো ভালো বন্ধুর শরণাপন্ন হলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-034",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 34,
+    "word": "Bon mot",
+    "origin": "French",
+    "meaningBn": "চতুর, সরস বা বুদ্ধিদীপ্ত উক্তি।",
+    "meaningEn": "A clever, witty, or apt remark.",
+    "synonyms": [
+      "witticism",
+      "epigram",
+      "quip"
+    ],
+    "examples": [
+      {
+        "en": "The speaker opened her keynote address with a charming bon mot that immediately won over the audience.",
+        "bn": "বক্তা তাঁর মূল বক্তব্যের শুরুতে এমন একটি চমৎকার সরস উক্তি করলেন যা তাৎক্ষণিকভাবে শ্রোতাদের মন জয় করে নিল।"
+      },
+      {
+        "en": "Journalists waited eagerly after every press briefing for the veteran minister's latest bon mot.",
+        "bn": "প্রতিটি সংবাদ ব্রিফিংয়ের পর সাংবাদিকেরা প্রবীণ মন্ত্রীর সর্বশেষ সরস উক্তির জন্য আগ্রহের সঙ্গে অপেক্ষা করতেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-035",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 35,
+    "word": "Bon voyage",
+    "origin": "French",
+    "meaningBn": "শুভ যাত্রার শুভেচ্ছা; যাত্রা শুভ হোক।",
+    "meaningEn": "An expression wishing someone a pleasant and safe journey.",
+    "synonyms": [
+      "safe travels",
+      "godspeed"
+    ],
+    "examples": [
+      {
+        "en": "Friends gathered at the airport departure gate to wish the newlyweds bon voyage.",
+        "bn": "নবদম্পতিকে শুভ যাত্রার শুভেচ্ছা জানাতে বন্ধুরা বিমানবন্দরের প্রস্থান ফটকে সমবেত হয়েছিলেন।"
+      },
+      {
+        "en": "They sent a bouquet of flowers with a small card reading 'Bon voyage!' before the ship set sail.",
+        "bn": "জাহাজ ছাড়ার আগে তাঁরা 'যাত্রা শুভ হোক' লেখা একটি ছোট কার্ডসহ ফুলের তোড়া পাঠিয়েছিলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-036",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 36,
+    "word": "Bona fide",
+    "origin": "Latin",
+    "meaningBn": "সৎ উদ্দেশ্যে ও আন্তরিকতার সঙ্গে; খাঁটি, প্রকৃত বা অকৃত্রিম।",
+    "meaningEn": "In good faith; genuine, authentic, and without intention to deceive.",
+    "synonyms": [
+      "genuine",
+      "authentic",
+      "in good faith"
+    ],
+    "examples": [
+      {
+        "en": "Only bona fide students carrying valid university identity cards are permitted inside the central library.",
+        "bn": "কেবল বিশ্ববিদ্যালয়ের বৈধ পরিচয়পত্রধারী প্রকৃত শিক্ষার্থীদেরই কেন্দ্রীয় গ্রন্থাগারে প্রবেশের অনুমতি দেওয়া হয়।"
+      },
+      {
+        "en": "The company made a bona fide offer to compensate all workers affected by the factory closure.",
+        "bn": "কারখানা বন্ধের ফলে ক্ষতিগ্রস্ত সব শ্রমিককে ক্ষতিপূরণ দেওয়ার জন্য কোম্পানিটি সৎ উদ্দেশ্যে একটি প্রস্তাব দিয়েছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-037",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 37,
+    "word": "Bourgeoisie",
+    "origin": "French",
+    "meaningBn": "মধ্যবিত্ত শ্রেণি; বিশেষত পুঁজি ও সম্পত্তির মালিক বুর্জোয়া শ্রেণি।",
+    "meaningEn": "The middle class, typically associated with conventional values or the ownership of capital and property.",
+    "synonyms": [
+      "middle class",
+      "capitalist class"
+    ],
+    "examples": [
+      {
+        "en": "Nineteenth-century European novels frequently satirized the tastes and anxieties of the rising bourgeoisie.",
+        "bn": "উনিশ শতকের ইউরোপীয় উপন্যাসগুলোতে প্রায়ই উদীয়মান মধ্যবিত্ত শ্রেণির রুচি ও উদ্বেগকে ব্যঙ্গ করা হতো।"
+      },
+      {
+        "en": "In Marxist theory, conflict between the bourgeoisie and the working class drives historical change.",
+        "bn": "মার্ক্সীয় তত্ত্বে বুর্জোয়া শ্রেণি ও শ্রমজীবী শ্রেণির মধ্যকার দ্বন্দ্ব ঐতিহাসিক পরিবর্তনের চালিকাশক্তি।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-038",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 38,
+    "word": "Carpe diem",
+    "origin": "Latin",
+    "meaningBn": "বর্তমান সময়কে কাজে লাগাও বা উপভোগ করো; আজকের দিনটিকে সার্থক করে তোলো।",
+    "meaningEn": "Seize the day; enjoy and make the most of the present moment without worrying overly about the future.",
+    "synonyms": [
+      "seize the day",
+      "live in the moment"
+    ],
+    "examples": [
+      {
+        "en": "After recovering from his illness, he adopted a carpe diem philosophy and began pursuing his lifelong dreams.",
+        "bn": "অসুস্থতা থেকে সেরে ওঠার পর তিনি বর্তমানকে উপভোগ করার জীবনদর্শন গ্রহণ করেন এবং আজীবনের স্বপ্নগুলো পূরণ করতে শুরু করেন।"
+      },
+      {
+        "en": "The graduation speaker urged the students to embrace carpe diem and never postpone meaningful opportunities.",
+        "bn": "সমাবর্তন বক্তা শিক্ষার্থীদের বর্তমান মুহূর্তকে কাজে লাগাতে এবং কোনো অর্থবহ সুযোগ কখনো পিছিয়ে না দিতে আহ্বান জানান।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-039",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 39,
+    "word": "Contra pacem",
+    "origin": "Latin",
+    "meaningBn": "শান্তির বিরুদ্ধে; আইনগত অর্থে জনশান্তি ও শৃঙ্খলার পরিপন্থী।",
+    "meaningEn": "Against the peace; in law, contrary to public peace and order.",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "In historic English indictments, violent offenses were formally charged as acts committed contra pacem.",
+        "bn": "ইংল্যান্ডের ঐতিহাসিক অভিযোগপত্রে সহিংস অপরাধগুলোকে আনুষ্ঠানিকভাবে শান্তির বিরুদ্ধে সংঘটিত কাজ হিসেবে উল্লেখ করে অভিযোগ আনা হতো।"
+      },
+      {
+        "en": "The magistrate warned that inciting a riot in the marketplace was clearly contra pacem and punishable by law.",
+        "bn": "ম্যাজিস্ট্রেট সতর্ক করে দেন যে বাজারে দাঙ্গা উসকে দেওয়া স্পষ্টতই জনশান্তির পরিপন্থী এবং আইনত দণ্ডনীয়।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-040",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 40,
+    "word": "Coup d'état",
+    "origin": "French",
+    "meaningBn": "বলপ্রয়োগ বা অবৈধ উপায়ে হঠাৎ সরকার পরিবর্তন; সামরিক বা রাষ্ট্রীয় অভ্যুত্থান।",
+    "meaningEn": "A sudden, violent, or unlawful overthrow of an existing government by a small group, often the military.",
+    "synonyms": [
+      "coup",
+      "putsch"
+    ],
+    "examples": [
+      {
+        "en": "General elections were suspended indefinitely after a military faction seized power in a bloodless coup d'état.",
+        "bn": "একটি সামরিক গোষ্ঠী রক্তপাতহীন অভ্যুত্থানের মাধ্যমে ক্ষমতা দখল করার পর সাধারণ নির্বাচন অনির্দিষ্টকালের জন্য স্থগিত করা হয়।"
+      },
+      {
+        "en": "The constitutional court declared the attempted coup d'état a direct assault on democratic governance.",
+        "bn": "সাংবিধানিক আদালত রাষ্ট্রীয় অভ্যুত্থানের প্রচেষ্টাকে গণতান্ত্রিক শাসনব্যবস্থার ওপর সরাসরি আঘাত হিসেবে ঘোষণা করেছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-041",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 41,
+    "word": "Cul-de-sac",
+    "origin": "French",
+    "meaningBn": "কানাগলি বা একমুখ বন্ধ রাস্তা; রূপক অর্থে অচলাবস্থা বা ফলহীন পরিস্থিতি।",
+    "meaningEn": "A street or passage closed at one end; figuratively, a situation or course of action that leads nowhere.",
+    "synonyms": [
+      "dead end",
+      "blind alley",
+      "impasse"
+    ],
+    "examples": [
+      {
+        "en": "Because their house sits at the end of a quiet cul-de-sac, very little traffic passes by.",
+        "bn": "তাঁদের বাড়িটি একটি শান্ত কানাগলির শেষে অবস্থিত হওয়ায় সেখানে খুব কম যানবাহন চলাচল করে।"
+      },
+      {
+        "en": "Years of unproductive negotiations eventually led the peace talks into a diplomatic cul-de-sac.",
+        "bn": "বছরের পর বছর ধরে চলা নিষ্ফল আলোচনা শেষ পর্যন্ত শান্তি সংলাপকে একটি কূটনৈতিক অচলাবস্থায় নিয়ে গিয়েছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-042",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 42,
+    "word": "Curriculum vitae",
+    "origin": "Latin",
+    "meaningBn": "চাকরি বা উচ্চশিক্ষার আবেদনের জন্য প্রস্তুত শিক্ষাগত যোগ্যতা, পেশাগত অভিজ্ঞতা ও অর্জনের সংক্ষিপ্ত জীবনবৃত্তান্ত।",
+    "meaningEn": "A brief written account of a person's education, qualifications, and career experience, typically used when applying for a job or academic position.",
+    "synonyms": [
+      "résumé",
+      "CV"
+    ],
+    "examples": [
+      {
+        "en": "Every candidate applying for the bank officer post must upload an updated curriculum vitae before Friday.",
+        "bn": "ব্যাংক অফিসার পদের জন্য আবেদনকারী প্রত্যেক প্রার্থীকে শুক্রবারের আগে একটি হালনাগাদ জীবনবৃত্তান্ত আপলোড করতে হবে।"
+      },
+      {
+        "en": "Her curriculum vitae listed three peer-reviewed publications and five years of university teaching experience.",
+        "bn": "তাঁর জীবনবৃত্তান্তে তিনটি পিয়ার-রিভিউড প্রকাশনা এবং পাঁচ বছরের বিশ্ববিদ্যালয়ে শিক্ষকতার অভিজ্ঞতার উল্লেখ ছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-043",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 43,
+    "word": "De facto",
+    "origin": "Latin",
+    "meaningBn": "বাস্তবিক, কার্যত বা প্রকৃতপক্ষে; আইনগত স্বীকৃতি না থাকলেও বাস্তবে বিদ্যমান।",
+    "meaningEn": "Existing or holding true in fact and practice, even without formal legal recognition; actual.",
+    "synonyms": [
+      "in fact",
+      "in practice",
+      "actual"
+    ],
+    "examples": [
+      {
+        "en": "Although English is not the sole official language, it remains the de facto medium of international business.",
+        "bn": "একমাত্র দাপ্তরিক ভাষা না হলেও ইংরেজি এখনো আন্তর্জাতিক ব্যবসার কার্যত মাধ্যম হিসেবে রয়ে গেছে।"
+      },
+      {
+        "en": "Following the constitutional crisis, the committee chairman became the de facto leader of the administration.",
+        "bn": "সাংবিধানিক সংকটের পর কমিটির সভাপতি প্রশাসনের কার্যত নেতা হয়ে ওঠেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-044",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 44,
+    "word": "De jure",
+    "origin": "Latin",
+    "meaningBn": "আইন অনুসারে; আইনগতভাবে স্বীকৃত বা আইনগত অধিকার বলে।",
+    "meaningEn": "According to law; existing or recognized by legal right, as contrasted with de facto.",
+    "synonyms": [
+      "by law",
+      "legally",
+      "by legal right"
+    ],
+    "examples": [
+      {
+        "en": "Even while living in exile, the deposed monarch remained the de jure head of state under the old constitution.",
+        "bn": "নির্বাসনে থাকা সত্ত্বেও পুরোনো সংবিধান অনুযায়ী ক্ষমতাচ্যুত সম্রাট আইনত রাষ্ট্রপ্রধান হিসেবে বহাল ছিলেন।"
+      },
+      {
+        "en": "The newly signed treaty granted de jure recognition to the border changes agreed upon last year.",
+        "bn": "সদ্য স্বাক্ষরিত চুক্তিটি গত বছর সম্মত হওয়া সীমান্ত পরিবর্তনগুলোকে আইনগত স্বীকৃতি দিয়েছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-045",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 45,
+    "word": "De novo",
+    "origin": "Latin",
+    "meaningBn": "নতুন করে; একেবারে শুরু থেকে পুনরায়।",
+    "meaningEn": "Afresh or anew; starting again from the beginning.",
+    "synonyms": [
+      "afresh",
+      "anew",
+      "from scratch"
+    ],
+    "examples": [
+      {
+        "en": "After discovering flawed data in the initial experiment, the researchers decided to run the entire study de novo.",
+        "bn": "প্রাথমিক পরীক্ষায় ত্রুটিপূর্ণ তথ্য পাওয়ার পর গবেষকেরা পুরো গবেষণাটি নতুন করে করার সিদ্ধান্ত নিলেন।"
+      },
+      {
+        "en": "The appellate court ordered a trial de novo because procedural errors had compromised the first verdict.",
+        "bn": "প্রক্রিয়াগত ত্রুটির কারণে প্রথম রায় প্রশ্নবিদ্ধ হওয়ায় আপিল আদালত নতুন করে বিচারের নির্দেশ দিয়েছেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-046",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 46,
+    "word": "Début",
+    "origin": "French",
+    "meaningBn": "কোনো শিল্পী, খেলোয়াড় বা ব্যক্তির প্রথম প্রকাশ্য আবির্ভাব; অভিষেক বা প্রথম প্রকাশ।",
+    "meaningEn": "A person's first public appearance in a role, sport, or performance; a formal first launch or presentation.",
+    "synonyms": [
+      "first appearance",
+      "launch",
+      "premiere"
+    ],
+    "examples": [
+      {
+        "en": "The young fast bowler made a memorable international début by taking five wickets against a top-ranked team.",
+        "bn": "তরুণ ফাস্ট বোলার শীর্ষস্থানীয় একটি দলের বিপক্ষে পাঁচটি উইকেট নিয়ে স্মরণীয় আন্তর্জাতিক অভিষেক ঘটান।"
+      },
+      {
+        "en": "Her début novel received glowing reviews from literary critics across South Asia.",
+        "bn": "তাঁর প্রথম উপন্যাসটি দক্ষিণ এশিয়াজুড়ে সাহিত্য সমালোচকদের কাছ থেকে উচ্ছ্বসিত প্রশংসা পেয়েছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-047",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 47,
+    "word": "Détenu",
+    "origin": "French",
+    "meaningBn": "আটক বন্দী; বিশেষত রাজনৈতিক কারণে আটক ব্যক্তি বা রাজবন্দী।",
+    "meaningEn": "A person held in official custody or detention, especially a political prisoner.",
+    "synonyms": [
+      "detainee",
+      "prisoner",
+      "internee"
+    ],
+    "examples": [
+      {
+        "en": "During the independence movement, hundreds of writers and activists were held without trial as political détenus.",
+        "bn": "স্বাধীনতা আন্দোলনের সময় শত শত লেখক ও কর্মীকে বিনা বিচারে রাজবন্দী হিসেবে আটক রাখা হয়েছিল।"
+      },
+      {
+        "en": "Human rights observers visited the facility to verify that every détenu was receiving proper medical care.",
+        "bn": "মানবাধিকার পর্যবেক্ষকেরা প্রত্যেক আটক বন্দী যথাযথ চিকিৎসাসেবা পাচ্ছেন কি না তা যাচাই করতে কারাগারটি পরিদর্শন করেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-048",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 48,
+    "word": "Dramatis personae",
+    "origin": "Latin",
+    "meaningBn": "নাটকের চরিত্রসমূহ বা চরিত্রতালিকা; রূপক অর্থে কোনো বাস্তব ঘটনার প্রধান অংশগ্রহণকারীরা।",
+    "meaningEn": "The characters in a drama or play, or the printed list of them; figuratively, the principal participants in a real event.",
+    "synonyms": [
+      "cast of characters",
+      "cast"
+    ],
+    "examples": [
+      {
+        "en": "Before the first act begins, Shakespeare's plays provide a dramatis personae listing each character's rank and relationship.",
+        "bn": "প্রথম অঙ্ক শুরু হওয়ার আগে শেকসপিয়রের নাটকগুলোতে প্রতিটি চরিত্রের পদমর্যাদা ও পারস্পরিক সম্পর্ক উল্লেখ করে একটি চরিত্রতালিকা দেওয়া থাকে।"
+      },
+      {
+        "en": "Historians carefully studied the dramatis personae behind the treaty negotiations to understand each diplomat's motive.",
+        "bn": "প্রত্যেক কূটনীতিকের উদ্দেশ্য বোঝার জন্য ইতিহাসবিদেরা চুক্তি আলোচনার নেপথ্যের প্রধান কুশীলবদের নিবিড়ভাবে বিশ্লেষণ করেছেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-049",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 49,
+    "word": "Édition de luxe",
+    "origin": "French",
+    "meaningBn": "রাজসংস্করণ; কোনো বই বা প্রকাশনার জাঁকালো, উচ্চমানের ও ব্যয়বহুল বিশেষ সংস্করণ।",
+    "meaningEn": "A lavishly produced, high-quality, and expensive special edition of a book or publication.",
+    "synonyms": [
+      "deluxe edition",
+      "collector's edition",
+      "luxury edition"
+    ],
+    "examples": [
+      {
+        "en": "To celebrate the poet's centenary, the publisher released a leather-bound édition de luxe with gilded illustrations.",
+        "bn": "কবির শতবর্ষ উদযাপন উপলক্ষে প্রকাশক সোনালি অলংকরণসহ চামড়ায় বাঁধানো একটি রাজসংস্করণ প্রকাশ করেছেন।"
+      },
+      {
+        "en": "Only three hundred numbered copies of the édition de luxe were printed for dedicated collectors.",
+        "bn": "নিবেদিতপ্রাণ সংগ্রাহকদের জন্য ওই জাঁকালো বিশেষ সংস্করণটির মাত্র তিনশোটি নম্বরযুক্ত কপি ছাপা হয়েছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-050",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 50,
+    "word": "El Dorado",
+    "origin": "Spanish",
+    "meaningBn": "কিংবদন্তির স্বর্ণরাজ্য বা সোনার দেশ; রূপক অর্থে বিপুল সম্পদ বা সমৃদ্ধির প্রভূত সম্ভাবনাময় স্থান।",
+    "meaningEn": "A legendary land or city of fabulous gold and wealth; figuratively, any place or venture offering extraordinary riches or opportunity.",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "For centuries, European explorers braved dense jungles in search of the mythical city of El Dorado.",
+        "bn": "শতাব্দীর পর শতাব্দী ধরে ইউরোপীয় অভিযাত্রীরা কিংবদন্তির শহর এল ডোরাডোর সন্ধানে গহিন জঙ্গল পাড়ি দিয়েছেন।"
+      },
+      {
+        "en": "Many young software engineers view Silicon Valley as a modern El Dorado of innovation and fortune.",
+        "bn": "অনেক তরুণ সফটওয়্যার প্রকৌশলী সিলিকন ভ্যালিকে উদ্ভাবন ও সম্পদের আধুনিক স্বর্ণরাজ্য হিসেবে দেখেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-051",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 51,
+    "word": "Élite",
+    "origin": "French",
+    "meaningBn": "সমাজ বা কোনো ক্ষেত্রের বাছাইকৃত ও সর্বোৎকৃষ্ট অংশ বা অভিজাত শ্রেণি; (বিশেষণ হিসেবে) শ্রেষ্ঠ বা অভিজাত।",
+    "meaningEn": "A select group regarded as the best or most powerful in society or a field; (as an adjective) superior, top-tier, or specially chosen.",
+    "synonyms": [
+      "select",
+      "cream of the crop",
+      "top-tier"
+    ],
+    "examples": [
+      {
+        "en": "Only an élite group of athletes qualified to represent the nation at the Olympic finals.",
+        "bn": "অলিম্পিক ফাইনালে দেশের প্রতিনিধিত্ব করার যোগ্যতা কেবল সেরা ক্রীড়াবিদদের একটি বাছাইকৃত দলই অর্জন করেছে।"
+      },
+      {
+        "en": "The country's political élite attended the state banquet at the presidential palace.",
+        "bn": "দেশের রাজনৈতিক অভিজাত শ্রেণির সদস্যরা রাষ্ট্রপতির প্রাসাদে আয়োজিত রাষ্ট্রীয় ভোজসভায় যোগ দিয়েছিলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-052",
+    "source": "foreign",
+    "setNumber": 2,
+    "indexInSource": 52,
+    "word": "En bloc",
+    "origin": "French",
+    "meaningBn": "একযোগে; সম্মিলিতভাবে বা একটি অখণ্ড একক হিসেবে।",
+    "meaningEn": "As a whole or single unit; all together at the same time.",
+    "synonyms": [
+      "all together",
+      "as a whole",
+      "as a unit"
+    ],
+    "examples": [
+      {
+        "en": "Protesting the controversial policy, the entire editorial board resigned en bloc.",
+        "bn": "বিতর্কিত নীতিটির প্রতিবাদে পুরো সম্পাদকীয় পর্ষদ একযোগে পদত্যাগ করেছে।"
+      },
+      {
+        "en": "Instead of voting on each clause separately, the committee approved the amendments en bloc.",
+        "bn": "প্রতিটি ধারার ওপর আলাদাভাবে ভোট নেওয়ার পরিবর্তে কমিটি সংশোধনীগুলো একযোগে অনুমোদন করেছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-053",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 53,
+    "word": "En brosse",
+    "origin": "French",
+    "meaningBn": "(চুলের ক্ষেত্রে) ব্রাশের মতো খাটো ও খাড়া ছাঁটে কাটা; কদমছাঁট",
+    "meaningEn": "(of hair) cut short and stiff like the bristles of a brush; styled in a crew cut",
+    "synonyms": [
+      "crew-cut"
+    ],
+    "examples": [
+      {
+        "en": "The young recruit wore his dark hair en brosse, giving him a neat, disciplined appearance.",
+        "bn": "নবীন সৈনিকটি তার কালো চুলে কদমছাঁট দিয়েছিল, যা তাকে পরিপাটি ও সুশৃঙ্খল দেখাত।"
+      },
+      {
+        "en": "During the scorching summer months, many athletes prefer to have their hair cut en brosse.",
+        "bn": "তীব্র গরমের মাসগুলোতে অনেক ক্রীড়াবিদই তাদের চুল কদমছাঁটে কাটাতে পছন্দ করেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-054",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 54,
+    "word": "En masse",
+    "origin": "French",
+    "meaningBn": "দলবদ্ধভাবে; দলবেঁধে; একযোগে",
+    "meaningEn": "in a large group or body; all together as a whole",
+    "synonyms": [
+      "all together",
+      "in a body",
+      "collectively"
+    ],
+    "examples": [
+      {
+        "en": "Protesting the sudden fare hike, commuters walked out of the station en masse.",
+        "bn": "হঠাৎ ভাড়া বৃদ্ধির প্রতিবাদে যাত্রীরা দলবেঁধে স্টেশন থেকে বেরিয়ে যান।"
+      },
+      {
+        "en": "The factory workers decided to resign en masse after their demands were ignored.",
+        "bn": "তাদের দাবি উপেক্ষিত হওয়ার পর কারখানার শ্রমিকেরা একযোগে পদত্যাগ করার সিদ্ধান্ত নেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-055",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 55,
+    "word": "En passant",
+    "origin": "French",
+    "meaningBn": "প্রসঙ্গক্রমে; কথা প্রসঙ্গে",
+    "meaningEn": "in passing; incidentally; by the way",
+    "synonyms": [
+      "in passing",
+      "by the way",
+      "incidentally"
+    ],
+    "examples": [
+      {
+        "en": "She mentioned the upcoming policy change en passant during her opening remarks.",
+        "bn": "উদ্বোধনী বক্তব্যের সময় তিনি প্রসঙ্গক্রমে আসন্ন নীতিগত পরিবর্তনের কথা উল্লেখ করেছিলেন।"
+      },
+      {
+        "en": "The author notes en passant that the manuscript was lost for over a century.",
+        "bn": "লেখক প্রসঙ্গক্রমে উল্লেখ করেন যে পাণ্ডুলিপিটি এক শতাব্দীরও বেশি সময় ধরে হারিয়ে গিয়েছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-056",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 56,
+    "word": "En rapport",
+    "origin": "French",
+    "meaningBn": "সম্মতিতে; ঐকমত্যে; সদ্ভাব বা সুসম্পর্কে",
+    "meaningEn": "in harmony, agreement, or sympathetic accord with someone",
+    "synonyms": [
+      "in agreement",
+      "in harmony",
+      "in accord"
+    ],
+    "examples": [
+      {
+        "en": "The mediator worked patiently until the two opposing delegations were finally en rapport.",
+        "bn": "মধ্যস্থতাকারী ধৈর্যের সাথে কাজ করে গিয়েছিলেন, যতক্ষণ না বিরোধী দুটি প্রতিনিধিদল অবশেষে ঐকমত্যে পৌঁছাল।"
+      },
+      {
+        "en": "A great conductor must remain closely en rapport with every musician in the orchestra.",
+        "bn": "একজন অসাধারণ সংগীত পরিচালককে অর্কেস্ট্রার প্রতিটি যন্ত্রশিল্পীর সাথে নিবিড় সদ্ভাব বজায় রাখতে হয়।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-057",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 57,
+    "word": "En route",
+    "origin": "French",
+    "meaningBn": "পথে; পথিমধ্যে; যাওয়ার পথে",
+    "meaningEn": "on the way; during the course of a journey",
+    "synonyms": [
+      "on the way",
+      "in transit"
+    ],
+    "examples": [
+      {
+        "en": "The relief convoy is currently en route to the flood-affected districts.",
+        "bn": "ত্রাণবাহী বহরটি বর্তমানে বন্যাকবলিত জেলাগুলোর উদ্দেশে পথিমধ্যে রয়েছে।"
+      },
+      {
+        "en": "Our flight to London made a brief refuelling stop in Dubai en route.",
+        "bn": "লন্ডনগামী আমাদের ফ্লাইটটি যাওয়ার পথে জ্বালানি নেওয়ার জন্য দুবাইয়ে সংক্ষিপ্ত যাত্রাবিরতি করেছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-058",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 58,
+    "word": "En vérité",
+    "origin": "French",
+    "meaningBn": "প্রকৃতপক্ষে; বাস্তবে; সত্যিকার অর্থে",
+    "meaningEn": "in truth; in reality; truly",
+    "synonyms": [
+      "in truth",
+      "in reality",
+      "truly"
+    ],
+    "examples": [
+      {
+        "en": "He appeared calm before the press, though en vérité he was deeply anxious about the verdict.",
+        "bn": "সংবাদমাধ্যমের সামনে তাঁকে শান্ত দেখালেও প্রকৃতপক্ষে রায় নিয়ে তিনি গভীরভাবে উদ্বিগ্ন ছিলেন।"
+      },
+      {
+        "en": "The proposal looked generous on paper, yet en vérité it offered very few tangible benefits.",
+        "bn": "কাগজে-কলমে প্রস্তাবটি উদার মনে হলেও প্রকৃতপক্ষে এতে বাস্তব সুবিধা ছিল খুবই কম।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-059",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 59,
+    "word": "Ergo",
+    "origin": "Latin",
+    "meaningBn": "অতএব; সুতরাং; সে কারণে; সেজন্য",
+    "meaningEn": "therefore; consequently (used to introduce a logical conclusion)",
+    "synonyms": [
+      "therefore",
+      "consequently",
+      "hence"
+    ],
+    "examples": [
+      {
+        "en": "All mammals are warm-blooded, and whales are mammals; ergo, whales are warm-blooded.",
+        "bn": "সব স্তন্যপায়ী প্রাণীই উষ্ণরক্তবিশিষ্ট, আর তিমি হলো স্তন্যপায়ী; অতএব, তিমি উষ্ণরক্তবিশিষ্ট।"
+      },
+      {
+        "en": "The witness was abroad on the night of the robbery; ergo, he could not have been at the scene.",
+        "bn": "ডাকাতির রাতে সাক্ষী বিদেশে ছিলেন; সুতরাং ঘটনাস্থলে তাঁর উপস্থিত থাকা সম্ভব ছিল না।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-060",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 60,
+    "word": "Et cetera (etc.)",
+    "origin": "Latin",
+    "meaningBn": "ইত্যাদি; প্রভৃতি; এবং অবশিষ্ট",
+    "meaningEn": "and other similar things; and the rest; and so forth",
+    "synonyms": [
+      "and so forth",
+      "and so on",
+      "and the like"
+    ],
+    "examples": [
+      {
+        "en": "Please pack essential stationery—pens, notebooks, highlighters, etc.—before the seminar.",
+        "bn": "সেমিনারের আগে দয়া করে কলম, নোটবুক, হাইলাইটার ইত্যাদি প্রয়োজনীয় স্টেশনারি গুছিয়ে নিন।"
+      },
+      {
+        "en": "The new curriculum covers classical literature, modern history, ethics, et cetera.",
+        "bn": "নতুন পাঠ্যক্রমে ধ্রুপদী সাহিত্য, আধুনিক ইতিহাস, নীতিশাস্ত্র ইত্যাদি বিষয় অন্তর্ভুক্ত রয়েছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-061",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 61,
+    "word": "Ex gratia",
+    "origin": "Latin",
+    "meaningBn": "দাক্ষিণ্য বা অনুগ্রহ হিসেবে (আইনগত বাধ্যবাধকতা ছাড়াই প্রদত্ত); সৌজন্যমূলক",
+    "meaningEn": "(of a payment or benefit) given as a favour or act of grace rather than out of legal obligation",
+    "synonyms": [
+      "as an act of grace",
+      "as a favour"
+    ],
+    "examples": [
+      {
+        "en": "Although the airline was not legally liable for the delay, it offered passengers an ex gratia compensation voucher.",
+        "bn": "বিলম্বের জন্য বিমান সংস্থাটি আইনত দায়ী না হলেও যাত্রীদের সৌজন্যমূলক ক্ষতিপূরণ ভাউচার প্রদান করেছিল।"
+      },
+      {
+        "en": "The board approved an ex gratia bonus for all seasonal staff after the record harvest.",
+        "bn": "রেকর্ড পরিমাণ ফসল উৎপাদনের পর পরিচালনা পর্ষদ সকল মৌসুমি কর্মীর জন্য একটি অনুগ্রহমূলক বোনাস অনুমোদন করেছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-062",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 62,
+    "word": "Ex hypothesi",
+    "origin": "Latin",
+    "meaningBn": "অনুমান হতে; অনুমান অনুসারে; কল্পিত শর্ত অনুযায়ী",
+    "meaningEn": "by hypothesis; following logically from the stated assumption or premise",
+    "synonyms": [
+      "by hypothesis",
+      "hypothetically"
+    ],
+    "examples": [
+      {
+        "en": "Since all other factors are assumed constant, a sharp rise in interest rates will, ex hypothesi, reduce consumer borrowing.",
+        "bn": "অন্যান্য সকল উপাদান স্থির ধরে নেওয়ায়, অনুমান অনুসারে সুদের হার তীব্রভাবে বৃদ্ধি পেলে ভোক্তাদের ঋণ গ্রহণ কমে যাবে।"
+      },
+      {
+        "en": "Since the contract is void ex hypothesi, neither party can claim damages under its clauses.",
+        "bn": "যেহেতু অনুমান অনুযায়ী চুক্তিটি বাতিল বলে গণ্য, তাই এর শর্তাবলির অধীনে কোনো পক্ষই ক্ষতিপূরণ দাবি করতে পারবে না।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-063",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 63,
+    "word": "Ex nihilo",
+    "origin": "Latin",
+    "meaningBn": "শূন্য হতে; কোনো পূর্ব-উপাদান ছাড়াই",
+    "meaningEn": "out of nothing; without any pre-existing material or basis",
+    "synonyms": [
+      "out of nothing",
+      "from nothing"
+    ],
+    "examples": [
+      {
+        "en": "Classical theologians debated the doctrine of creation ex nihilo, which holds that the universe was not shaped from pre-existing matter.",
+        "bn": "ধ্রুপদী ধর্মতাত্ত্বিকেরা শূন্য থেকে সৃষ্টির তত্ত্ব নিয়ে বিতর্ক করেছিলেন, যে মতবাদ অনুসারে মহাবিশ্ব পূর্ববিদ্যমান কোনো পদার্থ থেকে গঠিত হয়নি।"
+      },
+      {
+        "en": "Successful startups rarely emerge ex nihilo; they usually build on years of quiet research.",
+        "bn": "সফল স্টার্টআপগুলো কদাচিৎ শূন্য থেকে গড়ে ওঠে; সাধারণত বছরের পর বছর নীরব গবেষণার ওপর ভিত্তি করেই এগুলো দাঁড়ায়।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-064",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 64,
+    "word": "Ex officio",
+    "origin": "Latin",
+    "meaningBn": "পদাধিকারবলে; পদহেতু; পদের কারণে",
+    "meaningEn": "by virtue of one's official position or status, rather than by separate appointment or election",
+    "synonyms": [
+      "by virtue of office"
+    ],
+    "examples": [
+      {
+        "en": "The Dean serves as an ex officio member of the university's academic council.",
+        "bn": "ডিন পদাধিকারবলে বিশ্ববিদ্যালয়ের একাডেমিক কাউন্সিলের একজন সদস্য হিসেবে দায়িত্ব পালন করেন।"
+      },
+      {
+        "en": "As the district magistrate, she chairs the disaster relief committee ex officio.",
+        "bn": "জেলা ম্যাজিস্ট্রেট হিসেবে তিনি পদাধিকারবলে দুর্যোগ ত্রাণ কমিটির সভাপতিত্ব করেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-065",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 65,
+    "word": "Ex parte",
+    "origin": "Latin",
+    "meaningBn": "একপাক্ষিক; একতরফা; কেবল একপক্ষের বক্তব্য শুনে বা একপক্ষের স্বার্থে গৃহীত",
+    "meaningEn": "with respect to or in the interests of one side only; (in law) conducted for or on the application of one party without the other party present",
+    "synonyms": [
+      "one-sided",
+      "unilateral"
+    ],
+    "examples": [
+      {
+        "en": "The judge granted an ex parte injunction after the plaintiff demonstrated an immediate risk of irreparable harm.",
+        "bn": "বাদী অপূরণীয় ক্ষতির তাৎক্ষণিক ঝুঁকি প্রমাণ করার পর বিচারক একপাক্ষিক নিষেধাজ্ঞা মঞ্জুর করেন।"
+      },
+      {
+        "en": "Because the defendant failed to appear despite repeated summonses, the court decided the matter ex parte.",
+        "bn": "একাধিকবার সমন জারি সত্ত্বেও বিবাদী হাজির না হওয়ায় আদালত একতরফাভাবে বিষয়টি নিষ্পত্তি করেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-066",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 66,
+    "word": "Ex post facto",
+    "origin": "Latin",
+    "meaningBn": "ঘটনার পরে; কাজ শেষ হওয়ার পর; ভূতাপেক্ষ বা অতীতকালীন বিষয়ে প্রযোজ্য",
+    "meaningEn": "after the fact; having retrospective effect or force, especially of a law applying to acts committed before it was enacted",
+    "synonyms": [
+      "retroactive",
+      "retrospective",
+      "after the fact"
+    ],
+    "examples": [
+      {
+        "en": "Most democratic constitutions strictly prohibit ex post facto criminal laws that punish past conduct.",
+        "bn": "অধিকাংশ গণতান্ত্রিক সংবিধানেই অতীতের কোনো কাজের জন্য শাস্তি দেয় এমন ভূতাপেক্ষ ফৌজদারি আইন কঠোরভাবে নিষিদ্ধ।"
+      },
+      {
+        "en": "The committee ratified the emergency expenditure ex post facto at its next general meeting.",
+        "bn": "কমিটি তাদের পরবর্তী সাধারণ সভায় জরুরি ব্যয়টি ভূতাপেক্ষভাবে অনুমোদন করেছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-067",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 67,
+    "word": "Ex tempore",
+    "origin": "Latin",
+    "meaningBn": "তাৎক্ষণিক; পূর্বপ্রস্তুতিহীন; উপস্থিতমতো",
+    "meaningEn": "spoken or done without previous preparation; improvised on the spur of the moment",
+    "synonyms": [
+      "impromptu",
+      "extemporaneous",
+      "unrehearsed"
+    ],
+    "examples": [
+      {
+        "en": "When the keynote speaker's microphone failed, the host delivered a witty speech ex tempore.",
+        "bn": "মূল বক্তার মাইক্রোফোন অকেজো হয়ে পড়লে সঞ্চালক কোনো পূর্বপ্রস্তুতি ছাড়াই একটি সরস বক্তব্য দেন।"
+      },
+      {
+        "en": "Students entering the debate competition must be ready to speak ex tempore on unfamiliar topics.",
+        "bn": "বিতর্ক প্রতিযোগিতায় অংশগ্রহণকারী শিক্ষার্থীদের অপরিচিত বিষয়েও তাৎক্ষণিক বক্তব্য দেওয়ার জন্য প্রস্তুত থাকতে হবে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-068",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 68,
+    "word": "Exempli gratia (e.g.)",
+    "origin": "Latin",
+    "meaningBn": "উদাহরণস্বরূপ; যেমন; দৃষ্টান্তস্বরূপ",
+    "meaningEn": "for example; for instance; by way of illustration",
+    "synonyms": [
+      "for example",
+      "for instance"
+    ],
+    "examples": [
+      {
+        "en": "Citrus fruits, e.g., oranges, lemons, and grapefruits, are rich sources of vitamin C.",
+        "bn": "সাইট্রাস ফল, যেমন—কমলা, লেবু ও জাম্বুরা, ভিটামিন সি-এর সমৃদ্ধ উৎস।"
+      },
+      {
+        "en": "Several Romance languages—exempli gratia, French, Spanish, and Italian—evolved directly from Vulgar Latin.",
+        "bn": "বেশ কিছু রোমান্স ভাষা—উদাহরণস্বরূপ, ফরাসি, স্প্যানিশ ও ইতালীয়—সরাসরি লৌকিক লাতিন থেকে উদ্ভূত হয়েছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-069",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 69,
+    "word": "Exit",
+    "origin": "Latin",
+    "meaningBn": "বহির্গমন পথ (ভবন বা যানবাহন থেকে বের হওয়ার পথ); প্রস্থান",
+    "meaningEn": "a way out of an enclosed space such as a building or vehicle; an act of departing (also a stage direction indicating that an actor leaves the stage)",
+    "synonyms": [
+      "way out",
+      "egress",
+      "departure"
+    ],
+    "examples": [
+      {
+        "en": "In the event of a fire alarm, please proceed calmly to the nearest emergency exit.",
+        "bn": "অগ্নিসংকেত বাজলে দয়া করে শান্তভাবে নিকটতম জরুরি বহির্গমন পথের দিকে এগিয়ে যান।"
+      },
+      {
+        "en": "After twenty years in politics, the veteran minister made a graceful exit from public life.",
+        "bn": "রাজনীতিতে বিশ বছর কাটানোর পর প্রবীণ মন্ত্রী জনজীবন থেকে সম্মানজনক প্রস্থান করলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-070",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 70,
+    "word": "Exordium",
+    "origin": "Latin",
+    "meaningBn": "প্রস্তাবনামূলক অংশ; প্রারম্ভিক অংশ; উপক্রমণিকা",
+    "meaningEn": "the beginning or introductory part of a speech, treatise, or literary work",
+    "synonyms": [
+      "introduction",
+      "preamble",
+      "prologue"
+    ],
+    "examples": [
+      {
+        "en": "In the exordium of his address, the speaker acknowledged the sacrifices of the founding generation.",
+        "bn": "তাঁর বক্তব্যের প্রারম্ভিক অংশে বক্তা প্রতিষ্ঠাতা প্রজন্মের ত্যাগের স্বীকৃতি দেন।"
+      },
+      {
+        "en": "Classical rhetoric teaches that a strong exordium should capture the audience's attention and goodwill.",
+        "bn": "ধ্রুপদী অলংকারশাস্ত্র শেখায় যে একটি জোরালো উপক্রমণিকার মাধ্যমে শ্রোতাদের মনোযোগ ও সদিচ্ছা অর্জন করা উচিত।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-071",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 71,
+    "word": "Fait accompli",
+    "origin": "French",
+    "meaningBn": "নিষ্পন্ন কাজ; চূড়ান্তভাবে সম্পন্ন ও অপরিবর্তনীয় ঘটনা",
+    "meaningEn": "an accomplished fact; something already done and beyond alteration before those affected can oppose or influence it",
+    "synonyms": [
+      "accomplished fact",
+      "done deal"
+    ],
+    "examples": [
+      {
+        "en": "The board presented the merger as a fait accompli, leaving shareholders no room to vote against it.",
+        "bn": "পরিচালনা পর্ষদ একীভূতকরণের সিদ্ধান্তটিকে একটি নিষ্পন্ন বিষয় হিসেবে উপস্থাপন করেছিল, যার ফলে শেয়ারহোল্ডারদের এর বিরুদ্ধে ভোট দেওয়ার কোনো সুযোগই ছিল না।"
+      },
+      {
+        "en": "By signing the agreement overnight, the negotiators confronted the parliament with a fait accompli.",
+        "bn": "রাতারাতি চুক্তিতে স্বাক্ষর করে আলোচকেরা সংসদকে একটি নিষ্পন্ন ঘটনার মুখোমুখি দাঁড় করিয়ে দিলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-072",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 72,
+    "word": "Faux pas",
+    "origin": "French",
+    "meaningBn": "ভুল পদক্ষেপ; সামাজিক অসৌজন্যমূলক বা বিব্রতকর ভুল",
+    "meaningEn": "a tactless or embarrassing social blunder; a mistake or false step in conduct or etiquette",
+    "synonyms": [
+      "blunder",
+      "gaffe"
+    ],
+    "examples": [
+      {
+        "en": "Asking a guest about their salary at a formal dinner is considered a major social faux pas.",
+        "bn": "আনুষ্ঠানিক নৈশভোজে কোনো অতিথিকে তাঁর বেতন সম্পর্কে জিজ্ঞাসা করা বড় ধরনের সামাজিক অসৌজন্যমূলক ভুল হিসেবে গণ্য হয়।"
+      },
+      {
+        "en": "Realising his faux pas, the diplomat quickly apologised for mispronouncing the host country's name.",
+        "bn": "নিজের বিব্রতকর ভুল বুঝতে পেরে কূটনীতিক আয়োজক দেশের নাম ভুল উচ্চারণের জন্য দ্রুত ক্ষমা চেয়ে নেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-073",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 73,
+    "word": "Felo de se",
+    "origin": "Anglo-Latin",
+    "meaningBn": "আত্মহত্যাকারী; সজ্ঞানে আত্মহননকারী ব্যক্তি (প্রাচীন আইনে আত্মহনন বা আত্মহত্যাকারী)",
+    "meaningEn": "a person who intentionally takes their own life; (historically in law) a self-murderer or the act of deliberate suicide",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "In nineteenth-century court records, the tragic death was formally recorded as felo de se.",
+        "bn": "উনিশ শতকের আদালতের নথিতে এই মর্মান্তিক মৃত্যুটিকে আনুষ্ঠানিকভাবে সজ্ঞান আত্মহনন হিসেবে লিপিবদ্ধ করা হয়েছিল।"
+      },
+      {
+        "en": "Legal historians note that the harsh penalties once imposed on a felo de se were abolished in modern jurisprudence.",
+        "bn": "আইনের ইতিহাসবিদেরা উল্লেখ করেন যে একসময় আত্মহত্যাকারীর ওপর আরোপিত কঠোর শাস্তিসমূহ আধুনিক বিচারব্যবস্থায় বিলুপ্ত করা হয়েছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-074",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 74,
+    "word": "Functus officio",
+    "origin": "Latin",
+    "meaningBn": "দায়িত্ব বা মেয়াদ শেষ হওয়ায় আর কোনো ক্ষমতা বা কার্যকারিতা না থাকা (কর্মকর্তা, আদালত বা আইনি দলিলের ক্ষেত্রে)",
+    "meaningEn": "(of an official, court, or legal instrument) having fulfilled its mandate or term of office and therefore having no further legal authority or effect",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "Once the arbitrator issued the final award, the tribunal became functus officio and could not reopen the dispute.",
+        "bn": "সালিসকারী চূড়ান্ত রায় প্রদান করার পর ট্রাইব্যুনালের ক্ষমতা নিঃশেষ হয়ে গিয়েছিল এবং তারা আর বিরোধটি পুনরায় বিবেচনা করতে পারেনি।"
+      },
+      {
+        "en": "At the end of his statutory term, the returning officer was functus officio and could no longer alter the certified result.",
+        "bn": "বিধিবদ্ধ মেয়াদ সমাপ্ত হওয়ায় রিটার্নিং কর্মকর্তার দায়িত্বগত ক্ষমতা নিঃশেষ হয়ে গিয়েছিল এবং তিনি আর প্রত্যয়িত ফলাফল পরিবর্তন করতে পারেননি।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-075",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 75,
+    "word": "Habeas corpus",
+    "origin": "Latin",
+    "meaningBn": "বন্দিপ্রত্যক্ষীকরণ রিট; আটক ব্যক্তিকে সশরীরে আদালতে হাজির করে আটকের বৈধতা যাচাইয়ের মৌলিক আইনি অধিকার",
+    "meaningEn": "a legal writ requiring a person under arrest or detention to be brought before a judge or court to determine whether the detention is lawful (a fundamental safeguard against unlawful imprisonment)",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "The detainee's lawyer filed a writ of habeas corpus in the High Court to challenge the unlawful detention.",
+        "bn": "বেআইনি আটকাদেশকে চ্যালেঞ্জ করে আটক ব্যক্তির আইনজীবী হাইকোর্টে একটি বন্দিপ্রত্যক্ষীকরণ রিট দায়ের করেন।"
+      },
+      {
+        "en": "Constitutional scholars regard habeas corpus as a cornerstone safeguard of individual liberty against arbitrary arrest.",
+        "bn": "সংবিধান বিশেষজ্ঞরা নির্বিচার গ্রেপ্তারের বিরুদ্ধে ব্যক্তিস্বাধীনতা রক্ষার অন্যতম প্রধান রক্ষাকবচ হিসেবে বন্দিপ্রত্যক্ষীকরণ অধিকারকে গণ্য করেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-076",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 76,
+    "word": "Ibidem (ibid.)",
+    "origin": "Latin",
+    "meaningBn": "একই স্থানে; তদেব; পূর্বোল্লিখিত গ্রন্থ বা সূত্রে (পাদটীকা ও তথ্যসূত্রে ঠিক আগের উদ্ধৃত উৎসকে বোঝাতে ব্যবহৃত)",
+    "meaningEn": "in the same place (used in footnotes, citations, and bibliographies to refer to the same book, chapter, or passage cited immediately before)",
+    "synonyms": [
+      "in the same place",
+      "in the same source"
+    ],
+    "examples": [
+      {
+        "en": "Rather than repeating the full citation in footnote 12, the historian simply wrote 'Ibid., p. 204.'",
+        "bn": "১২ নম্বর পাদটীকায় পূর্ণ তথ্যসূত্রের পুনরাবৃত্তি না করে ইতিহাসবিদ কেবল 'তদেব, পৃ. ২০৪' লিখেছিলেন।"
+      },
+      {
+        "en": "When two consecutive endnotes cite the same monograph, you may use ibidem for the second entry instead of repeating the title.",
+        "bn": "পরপর দুটি প্রান্তটীকায় একই গবেষণাগ্রন্থের উল্লেখ থাকলে শিরোনামটির পুনরাবৃত্তি না করে দ্বিতীয় ভুক্তির ক্ষেত্রে 'তদেব' ব্যবহার করতে পারেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-077",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 77,
+    "word": "Id est (i.e.)",
+    "origin": "Latin",
+    "meaningBn": "অর্থাৎ; তা হলো; অন্য কথায়",
+    "meaningEn": "that is; that is to say; in other words (used to clarify or restate something just mentioned)",
+    "synonyms": [
+      "that is",
+      "that is to say",
+      "in other words"
+    ],
+    "examples": [
+      {
+        "en": "Applicants must hold a postgraduate degree, i.e., a master's degree or higher, to qualify for the fellowship.",
+        "bn": "ফেলোশিপের যোগ্যতা অর্জনের জন্য আবেদনকারীদের স্নাতকোত্তর ডিগ্রি, অর্থাৎ মাস্টার্স বা তার চেয়ে উচ্চতর ডিগ্রি থাকতে হবে।"
+      },
+      {
+        "en": "The agreement applies to the original signatories only, id est, the three nations that signed the charter in 1995.",
+        "bn": "চুক্তিটি কেবল মূল স্বাক্ষরকারী দেশগুলোর—অর্থাৎ ১৯৯৫ সালে সনদে স্বাক্ষরকারী তিনটি রাষ্ট্রের—ক্ষেত্রেই প্রযোজ্য।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-078",
+    "source": "foreign",
+    "setNumber": 3,
+    "indexInSource": 78,
+    "word": "Il penseroso",
+    "origin": "Italian",
+    "meaningBn": "চিন্তামগ্ন বা ভাবগম্ভীর ব্যক্তি (জন মিল্টনের বিখ্যাত কবিতার শিরোনাম হিসেবেও পরিচিত)",
+    "meaningEn": "the pensive, contemplative, or melancholy man or person (also famous as the title of John Milton's poem)",
+    "synonyms": [
+      "the pensive man",
+      "the thoughtful man"
+    ],
+    "examples": [
+      {
+        "en": "Sitting alone by the rain-streaked window with a book of verse, he looked the very image of il penseroso.",
+        "bn": "কবিতার বই হাতে বৃষ্টিভেজা জানালার পাশে একা বসে থেকে তাকে ঠিক যেন চিন্তামগ্ন মানুষের প্রতিচ্ছবি মনে হচ্ছিল।"
+      },
+      {
+        "en": "John Milton's 'Il Penseroso' celebrates the serene pleasures of solitude, scholarship, and nocturnal contemplation.",
+        "bn": "জন মিল্টনের 'ইল পেনসেরোসো' কবিতায় নির্জনতা, পাণ্ডিত্য ও নৈশ ধ্যানমগ্নতার প্রশান্ত আনন্দকে উদ্‌যাপন করা হয়েছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-079",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 79,
+    "word": "Impasse",
+    "origin": "French",
+    "meaningBn": "অচলাবস্থা, অসমাধানযোগ্য বা চরম সংকট; কানাগলি বা মুখবন্ধ গলিপথ",
+    "meaningEn": "A situation in which no progress is possible, especially because of disagreement; a deadlock or blind alley.",
+    "synonyms": [
+      "deadlock",
+      "stalemate",
+      "standstill"
+    ],
+    "examples": [
+      {
+        "en": "Negotiations between the union and management reached an impasse over wage increases.",
+        "bn": "বেতন বৃদ্ধির বিষয়ে শ্রমিক ইউনিয়ন ও ব্যবস্থাপনা কর্তৃপক্ষের মধ্যকার আলোচনা অচলাবস্থায় পৌঁছেছে।"
+      },
+      {
+        "en": "Their quiet apartment stood at the end of a narrow cobblestone impasse in the old quarter.",
+        "bn": "শহরের পুরোনো অংশের একটি সরু পাথর-বিছানো কানাগলির শেষ প্রান্তে তাদের শান্ত ফ্ল্যাটটি অবস্থিত ছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-080",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 80,
+    "word": "In absentia",
+    "origin": "Latin",
+    "meaningBn": "অনুপস্থিতিতে, অসাক্ষাতে",
+    "meaningEn": "While not present; in one's absence (especially at a legal trial or formal ceremony).",
+    "synonyms": [
+      "in one's absence"
+    ],
+    "examples": [
+      {
+        "en": "The fugitive was tried and convicted in absentia after fleeing the country.",
+        "bn": "দেশ ছেড়ে পালিয়ে যাওয়ার পর পলাতক আসামির অনুপস্থিতিতেই তার বিচার হয়েছিল এবং তাকে দোষী সাব্যস্ত করা হয়েছিল।"
+      },
+      {
+        "en": "Because she was unable to travel, the academy awarded her the lifetime achievement prize in absentia.",
+        "bn": "ভ্রমণ করতে না পারায় একাডেমি তার অনুপস্থিতিতেই তাকে আজীবন সম্মাননা পুরস্কার প্রদান করে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-081",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 81,
+    "word": "In principio",
+    "origin": "Latin",
+    "meaningBn": "শুরুতে, প্রারম্ভে, সূচনায়",
+    "meaningEn": "In the beginning; at the outset or start.",
+    "synonyms": [
+      "in the beginning",
+      "at the outset",
+      "initially"
+    ],
+    "examples": [
+      {
+        "en": "In principio, the committee intended the fund strictly for emergency relief.",
+        "bn": "শুরুতে কমিটি তহবিলটি কেবল জরুরি ত্রাণ সহায়তার জন্যই ব্যবহার করার পরিকল্পনা করেছিল।"
+      },
+      {
+        "en": "Every enduring tradition, though simple in principio, grows more intricate over generations.",
+        "bn": "যেকোনো চিরায়ত ঐতিহ্য শুরুতে সরল থাকলেও প্রজন্মের পর প্রজন্ম ধরে তা আরও জটিল হয়ে ওঠে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-082",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 82,
+    "word": "In propria persona",
+    "origin": "Latin",
+    "meaningBn": "স্বয়ং, নিজেই, সশরীরে; (আইনশাস্ত্রে) আইনজীবী ছাড়া নিজেই নিজের পক্ষে আদালতে উপস্থিত হয়ে",
+    "meaningEn": "In one's own person; personally, especially representing oneself in court without an attorney.",
+    "synonyms": [
+      "in person",
+      "personally"
+    ],
+    "examples": [
+      {
+        "en": "The defendant chose to appear in propria persona rather than hire a defense attorney.",
+        "bn": "আসামি কোনো আইনজীবী নিয়োগ না করে সশরীরে নিজেই নিজের পক্ষে আদালতে উপস্থিত হওয়ার সিদ্ধান্ত নেন।"
+      },
+      {
+        "en": "Because the matter was sensitive, the minister delivered the apology in propria persona.",
+        "bn": "বিষয়টি সংবেদনশীল হওয়ায় মন্ত্রী নিজে সশরীরে উপস্থিত হয়ে ক্ষমা প্রার্থনা করেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-083",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 83,
+    "word": "In re",
+    "origin": "Latin",
+    "meaningBn": "বিষয়ে, প্রসঙ্গে; (আইন ও দাপ্তরিক নথিতে) সংক্রান্ত বা সম্পর্কিত",
+    "meaningEn": "In the matter of; concerning or regarding (commonly used in legal case titles and formal correspondence).",
+    "synonyms": [
+      "regarding",
+      "concerning",
+      "in the matter of"
+    ],
+    "examples": [
+      {
+        "en": "The legal advisor sent a confidential memo to the directors in re the pending tax audit.",
+        "bn": "আসন্ন কর নিরীক্ষার বিষয়ে আইনি উপদেষ্টা পরিচালকদের কাছে একটি গোপনীয় স্মারকলিপি পাঠিয়েছেন।"
+      },
+      {
+        "en": "In the landmark ruling In re Gault, the court affirmed a juvenile's right to legal counsel.",
+        "bn": "‘ইন রি গল্ট’ শীর্ষক যুগান্তকারী রায়ে আদালত অপ্রাপ্তবয়স্কদের আইনি সহায়তা পাওয়ার অধিকার নিশ্চিত করেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-084",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 84,
+    "word": "In toto",
+    "origin": "Latin",
+    "meaningBn": "সম্পূর্ণরূপে, সামগ্রিকভাবে, সর্বসাকুল্যে",
+    "meaningEn": "As a whole; completely, entirely, or without exception.",
+    "synonyms": [
+      "completely",
+      "entirely",
+      "wholly"
+    ],
+    "examples": [
+      {
+        "en": "The committee rejected the developer's proposal in toto rather than requesting minor revisions.",
+        "bn": "সামান্য সংশোধনের অনুরোধ করার পরিবর্তে কমিটি আবাসন নির্মাতার প্রস্তাবটি সম্পূর্ণরূপে প্রত্যাখ্যান করেছে।"
+      },
+      {
+        "en": "The appellate court adopted the lower tribunal's findings in toto.",
+        "bn": "আপিল আদালত নিম্ন ট্রাইব্যুনালের সিদ্ধান্তসমূহ সম্পূর্ণরূপে গ্রহণ করেছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-085",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 85,
+    "word": "In transitu",
+    "origin": "Latin",
+    "meaningBn": "পথে, যাত্রাপথে, পরিবহনকালে",
+    "meaningEn": "On the way from one place to another; in the course of transit or transport.",
+    "synonyms": [
+      "in transit",
+      "on the way",
+      "en route"
+    ],
+    "examples": [
+      {
+        "en": "Several fragile glass instruments were damaged in transitu before reaching the laboratory.",
+        "bn": "গবেষণাগারে পৌঁছানোর আগেই যাত্রাপথে বেশ কয়েকটি ভঙ্গুর কাচের যন্ত্র ক্ষতিগ্রস্ত হয়েছিল।"
+      },
+      {
+        "en": "Under commercial law, a seller may stop goods in transitu if the buyer becomes insolvent.",
+        "bn": "বাণিজ্যিক আইন অনুযায়ী, ক্রেতা দেউলিয়া হয়ে পড়লে বিক্রেতা পরিবহনকালেই পণ্য সরবরাহ থামিয়ে দিতে পারেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-086",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 86,
+    "word": "Inter alia",
+    "origin": "Latin",
+    "meaningBn": "অন্যান্য বিষয়ের মধ্যে, অন্যান্য কিছুর মধ্যে",
+    "meaningEn": "Among other things; used to indicate that the items mentioned are part of a larger group.",
+    "synonyms": [
+      "among other things"
+    ],
+    "examples": [
+      {
+        "en": "The annual report discussed, inter alia, inflation, agricultural output, and export growth.",
+        "bn": "বার্ষিক প্রতিবেদনে অন্যান্য বিষয়ের মধ্যে মুদ্রাস্ফীতি, কৃষি উৎপাদন এবং রপ্তানি প্রবৃদ্ধি নিয়ে আলোচনা করা হয়েছে।"
+      },
+      {
+        "en": "Her research examines, inter alia, how coastal communities adapt to rising sea levels.",
+        "bn": "তার গবেষণায় অন্যান্য বিষয়ের মধ্যে উপকূলীয় জনগোষ্ঠী কীভাবে সমুদ্রপৃষ্ঠের উচ্চতা বৃদ্ধির সাথে খাপ খাইয়ে নেয়, তা বিশ্লেষণ করা হয়েছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-087",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 87,
+    "word": "Inter se",
+    "origin": "Latin",
+    "meaningBn": "নিজেদের মধ্যে, পরস্পরের মধ্যে",
+    "meaningEn": "Between or among themselves, as distinguished from relations with outside parties.",
+    "synonyms": [
+      "among themselves",
+      "between themselves"
+    ],
+    "examples": [
+      {
+        "en": "The partners signed an agreement governing how profits would be shared inter se.",
+        "bn": "অংশীদারেরা নিজেদের মধ্যে মুনাফা কীভাবে বণ্টন করা হবে, তা নির্ধারণ করে একটি চুক্তিতে স্বাক্ষর করেন।"
+      },
+      {
+        "en": "Although the member states have obligations toward the council, they also settle trade disputes inter se.",
+        "bn": "পরিষদের প্রতি সদস্য রাষ্ট্রগুলোর দায়বদ্ধতা থাকলেও তারা নিজেদের মধ্যে বাণিজ্যিক বিরোধগুলো মীমাংসা করে থাকে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-088",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 88,
+    "word": "Intra vires",
+    "origin": "Latin",
+    "meaningBn": "আইনগত ক্ষমতা বা এখতিয়ারের মধ্যে",
+    "meaningEn": "Within the legal powers or authority granted to a person, corporation, or public body.",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "The High Court ruled that the municipality's zoning bylaw was intra vires under the Local Government Act.",
+        "bn": "হাইকোর্ট রায় দিয়েছেন যে স্থানীয় সরকার আইনের অধীনে পৌরসভার এলাকাভিত্তিক উপ-আইনটি তাদের এখতিয়ারের মধ্যেই ছিল।"
+      },
+      {
+        "en": "Before signing the loan guarantee, the board verified that the transaction was intra vires.",
+        "bn": "ঋণের নিশ্চয়তাপত্রে স্বাক্ষর করার আগে পরিচালনা পর্ষদ যাচাই করে নিয়েছে যে লেনদেনটি তাদের আইনগত ক্ষমতার মধ্যেই ছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-089",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 89,
+    "word": "Ipso facto",
+    "origin": "Latin",
+    "meaningBn": "সেই ঘটনা বা সত্যের বলেই, স্বয়ংক্রিয়ভাবে, ঠিক সে কারণেই",
+    "meaningEn": "By that very fact or act; as an inevitable consequence of the fact itself.",
+    "synonyms": [
+      "by that very fact",
+      "automatically"
+    ],
+    "examples": [
+      {
+        "en": "Under the club's constitution, any member who fails to pay dues for six months is ipso facto suspended.",
+        "bn": "ক্লাবের গঠনতন্ত্র অনুযায়ী, কোনো সদস্য ছয় মাস চাঁদা পরিশোধে ব্যর্থ হলে সেই কারণেই তার সদস্যপদ স্বয়ংক্রিয়ভাবে স্থগিত হয়ে যায়।"
+      },
+      {
+        "en": "Being older does not ipso facto make a person wiser.",
+        "bn": "বয়স বেশি হওয়াটাই কাউকে অনিবার্যভাবে বেশি জ্ঞানী করে তোলে না।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-090",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 90,
+    "word": "Ipso jure",
+    "origin": "Latin",
+    "meaningBn": "আইনবলেই, স্বয়ং আইনের বিধান অনুযায়ী",
+    "meaningEn": "By the law itself; by the mere operation of law without requiring any further legal act.",
+    "synonyms": [
+      "by operation of law"
+    ],
+    "examples": [
+      {
+        "en": "Upon the death of a joint tenant, ownership of the property passes ipso jure to the surviving co-owner.",
+        "bn": "যৌথ মালিকদের একজনের মৃত্যুর পর স্বয়ং আইনের বিধান অনুযায়ী সম্পত্তির মালিকানা জীবিত সহ-মালিকের কাছে হস্তান্তরিত হয়।"
+      },
+      {
+        "en": "A contract entered into for an illegal purpose is void ipso jure and cannot be enforced by any court.",
+        "bn": "অবৈধ উদ্দেশ্যে সম্পাদিত কোনো চুক্তি আইনবলেই বাতিল বলে গণ্য হয় এবং কোনো আদালত তা কার্যকর করতে পারেন না।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-091",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 91,
+    "word": "Jure divino",
+    "origin": "Latin",
+    "meaningBn": "ঐশ্বরিক বিধানে, ঐশ্বরিক অধিকারে",
+    "meaningEn": "By divine law or divine right.",
+    "synonyms": [
+      "by divine right",
+      "by divine law"
+    ],
+    "examples": [
+      {
+        "en": "Medieval European monarchs often claimed that they ruled jure divino and answered only to God.",
+        "bn": "মধ্যযুগীয় ইউরোপীয় শাসকেরা প্রায়ই দাবি করতেন যে তারা ঐশ্বরিক অধিকারে শাসন করেন এবং কেবল ঈশ্বরের কাছেই জবাবদিহি করতে বাধ্য।"
+      },
+      {
+        "en": "Political philosophers of the Enlightenment challenged the doctrine that kings held absolute power jure divino.",
+        "bn": "জ্ঞানদীপ্তির যুগের রাজনৈতিক দার্শনিকেরা এই মতবাদকে প্রশ্নবিদ্ধ করেছিলেন যে রাজারা ঐশ্বরিক বিধানে নিরঙ্কুশ ক্ষমতার অধিকারী।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-092",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 92,
+    "word": "Laissez-faire",
+    "origin": "French",
+    "meaningBn": "হস্তক্ষেপ না করার নীতি, অবাধ বা হস্তক্ষেপহীন নীতি (বিশেষত অর্থনীতিতে সরকারি নিয়ন্ত্রণমুক্ত ব্যবস্থা)",
+    "meaningEn": "A policy or attitude of letting things take their own course without interference, especially an economic doctrine opposing government regulation of markets.",
+    "synonyms": [
+      "non-interference",
+      "non-intervention",
+      "hands-off"
+    ],
+    "examples": [
+      {
+        "en": "Economists have long debated whether a strict laissez-faire approach fosters innovation or widens inequality.",
+        "bn": "কঠোর অবাধ বা হস্তক্ষেপমুক্ত নীতি উদ্ভাবনকে উৎসাহিত করে নাকি বৈষম্য বাড়ায়, তা নিয়ে অর্থনীতিবিদদের মধ্যে দীর্ঘদিন ধরে বিতর্ক চলছে।"
+      },
+      {
+        "en": "The principal's laissez-faire management style gave teachers considerable freedom in designing their lessons.",
+        "bn": "অধ্যক্ষের হস্তক্ষেপহীন ব্যবস্থাপনা শৈলী শিক্ষকদের নিজস্ব পাঠ পরিকল্পনা তৈরিতে যথেষ্ট স্বাধীনতা দিয়েছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-093",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 93,
+    "word": "Lapsus calami",
+    "origin": "Latin",
+    "meaningBn": "লিখতে ভুল, লেখার অসাবধানতাজনিত ভুল",
+    "meaningEn": "A slip of the pen; an accidental mistake made in writing.",
+    "synonyms": [
+      "slip of the pen"
+    ],
+    "examples": [
+      {
+        "en": "Writing 1926 instead of 2026 on the check was an innocent lapsus calami.",
+        "bn": "চেকে ২০২৬-এর পরিবর্তে ১৯২৬ লিখে ফেলা ছিল নেহাতই লিখতে গিয়ে হওয়া একটি অনিচ্ছাকৃত ভুল।"
+      },
+      {
+        "en": "The historian noted that the misspelled name in the medieval manuscript was merely a scribe's lapsus calami.",
+        "bn": "ইতিহাসবিদ উল্লেখ করেন যে মধ্যযুগীয় পাণ্ডুলিপির ভুল বানানের নামটি ছিল কেবলই অনুলিপিকারের লিখতে গিয়ে করা একটি ভুল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-094",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 94,
+    "word": "Lapsus linguae",
+    "origin": "Latin",
+    "meaningBn": "বলতে ভুল, কথার অসাবধানতাজনিত ভুল",
+    "meaningEn": "A slip of the tongue; an unintentional mistake made in speaking.",
+    "synonyms": [
+      "slip of the tongue",
+      "verbal slip"
+    ],
+    "examples": [
+      {
+        "en": "Referring to the guest by her predecessor's name was an embarrassing lapsus linguae.",
+        "bn": "অতিথিকে তার পূর্বসূরির নামে সম্বোধন করাটা ছিল বলতে গিয়ে হওয়া একটি বিব্রতকর ভুল।"
+      },
+      {
+        "en": "During the live broadcast, the anchor quickly corrected his lapsus linguae and apologized to viewers.",
+        "bn": "সরাসরি সম্প্রচারের সময় উপস্থাপক দ্রুত তার কথার ভুলটি সংশোধন করে দর্শকদের কাছে দুঃখ প্রকাশ করেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-095",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 95,
+    "word": "Lex loci",
+    "origin": "Latin",
+    "meaningBn": "কোনো নির্দিষ্ট স্থানের প্রচলিত আইন বা প্রথা",
+    "meaningEn": "The law or legal custom of a particular place, especially the place where an act occurs or a transaction is made.",
+    "synonyms": [
+      "law of the place"
+    ],
+    "examples": [
+      {
+        "en": "Under conflict-of-laws rules, the validity of a marriage is generally governed by the lex loci where it was celebrated.",
+        "bn": "আইনের সংঘাত সংক্রান্ত বিধি অনুযায়ী, একটি বিয়ের বৈধতা সাধারণত বিয়েটি যে স্থানে অনুষ্ঠিত হয়েছে সেই স্থানের প্রচলিত আইন দ্বারা নির্ধারিত হয়।"
+      },
+      {
+        "en": "When traveling abroad, visitors must abide by the lex loci regardless of their home country's laws.",
+        "bn": "বিদেশে ভ্রমণের সময় পর্যটকদের নিজ দেশের আইন যা-ই হোক না কেন, সংশ্লিষ্ট স্থানের প্রচলিত আইন মেনে চলতে হয়।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-096",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 96,
+    "word": "Lex non scripta",
+    "origin": "Latin",
+    "meaningBn": "অলিখিত আইন, প্রথাগত বা বিচারিক নজিরভিত্তিক আইন",
+    "meaningEn": "Unwritten law; law based on custom, usage, and judicial precedent rather than formal legislative enactment, such as common law.",
+    "synonyms": [
+      "unwritten law",
+      "common law",
+      "customary law"
+    ],
+    "examples": [
+      {
+        "en": "In English legal history, traditional common law developed largely as lex non scripta rooted in judicial decisions.",
+        "bn": "ইংরেজ আইনের ইতিহাসে ঐতিহ্যবাহী সাধারণ আইন মূলত বিচারিক সিদ্ধান্তের ওপর ভিত্তি করে অলিখিত আইন হিসেবে গড়ে উঠেছিল।"
+      },
+      {
+        "en": "Even before statutes were codified, merchants relied on lex non scripta to settle commercial disputes.",
+        "bn": "বিধিবদ্ধ আইন সংকলিত হওয়ার আগেও বণিকেরা বাণিজ্যিক বিরোধ নিষ্পত্তির জন্য অলিখিত প্রথাগত আইনের ওপর নির্ভর করতেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-097",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 97,
+    "word": "Lex rex",
+    "origin": "Latin",
+    "meaningBn": "আইনই রাজা; আইনের শাসনের মূলনীতি অর্থাৎ শাসকও আইনের ঊর্ধ্বে নন",
+    "meaningEn": "The law is king; the principle of the rule of law, holding that the law is supreme even over the ruler.",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "Constitutional democracy rests on the principle of lex rex, ensuring that even the highest officials obey the law.",
+        "bn": "সাংবিধানিক গণতন্ত্র ‘আইনই রাজা’ নীতির ওপর প্রতিষ্ঠিত, যা নিশ্চিত করে যে এমনকি সর্বোচ্চ পদাধিকারীরাও আইন মেনে চলেন।"
+      },
+      {
+        "en": "Reversing centuries of royal absolutism, the parliamentary reformers insisted on lex rex rather than the ruler's arbitrary will.",
+        "bn": "বহু শতাব্দীর রাজতান্ত্রিক স্বেচ্ছাচারিতার অবসান ঘটিয়ে সংসদীয় সংস্কারকেরা শাসকের খেয়ালখুশির বদলে ‘আইনই রাজা’ নীতির ওপর জোর দেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-098",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 98,
+    "word": "Lex scripta",
+    "origin": "Latin",
+    "meaningBn": "লিখিত আইন, বিধিবদ্ধ আইন, সংবিধি",
+    "meaningEn": "Written law; law formally enacted by a legislative body, as distinguished from unwritten or customary law.",
+    "synonyms": [
+      "written law",
+      "statute law",
+      "statutory law"
+    ],
+    "examples": [
+      {
+        "en": "Unlike ancient oral customs, a modern constitution is a form of lex scripta binding on all branches of government.",
+        "bn": "প্রাচীন মৌখিক প্রথার বিপরীতে আধুনিক সংবিধান হলো এক ধরনের লিখিত আইন, যা সরকারের সকল শাখার জন্যই বাধ্যতামূলক।"
+      },
+      {
+        "en": "When a statute clearly addresses an issue, courts must apply the lex scripta ahead of older common-law rules.",
+        "bn": "কোনো বিষয়ে বিধিবদ্ধ আইনে সুস্পষ্ট বিধান থাকলে আদালতকে পুরোনো প্রথাগত আইনের আগে লিখিত আইনই প্রয়োগ করতে হয়।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-099",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 99,
+    "word": "Lex terrae",
+    "origin": "Latin",
+    "meaningBn": "দেশের আইন, প্রচলিত রাষ্ট্রীয় আইন",
+    "meaningEn": "The law of the land; the general law in force throughout a country or jurisdiction.",
+    "synonyms": [
+      "law of the land"
+    ],
+    "examples": [
+      {
+        "en": "Magna Carta famously guaranteed that no free person could be imprisoned except by the lex terrae.",
+        "bn": "বিখ্যাত ম্যাগনা কার্টায় এই নিশ্চয়তা দেওয়া হয়েছিল যে দেশের প্রচলিত আইন ব্যতীত কোনো স্বাধীন ব্যক্তিকে কারারুদ্ধ করা যাবে না।"
+      },
+      {
+        "en": "Every resident, citizen and foreigner alike, is entitled to protection under the lex terrae.",
+        "bn": "নাগরিক ও বিদেশি নির্বিশেষে প্রতিটি বাসিন্দাই দেশের প্রচলিত আইনের অধীনে সুরক্ষা পাওয়ার অধিকারী।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-100",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 100,
+    "word": "Lingua franca",
+    "origin": "Italian",
+    "meaningBn": "ভিন্ন ভাষাভাষীদের মধ্যে যোগাযোগের সাধারণ মাধ্যম ভাষা; সর্বসাধারণের ব্যবহারের ভাষা বা মিশ্র সংযোগ ভাষা",
+    "meaningEn": "A common language adopted for communication between speakers whose native languages differ; historically also a mixed trade language.",
+    "synonyms": [
+      "common language",
+      "bridge language"
+    ],
+    "examples": [
+      {
+        "en": "English serves as a global lingua franca in international aviation, diplomacy, and scientific research.",
+        "bn": "আন্তর্জাতিক বিমান চলাচল, কূটনীতি এবং বৈজ্ঞানিক গবেষণায় ইংরেজি বৈশ্বিক মাধ্যম ভাষা হিসেবে ব্যবহৃত হয়।"
+      },
+      {
+        "en": "Historically, Swahili developed into a vital lingua franca for trade across East Africa.",
+        "bn": "ঐতিহাসিকভাবে সোয়াহিলি পূর্ব আফ্রিকাজুড়ে বাণিজ্যের ক্ষেত্রে যোগাযোগের একটি গুরুত্বপূর্ণ সাধারণ ভাষা হিসেবে গড়ে উঠেছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-101",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 101,
+    "word": "Locus standi",
+    "origin": "Latin",
+    "meaningBn": "আদালতে মামলা দায়ের বা বক্তব্য পেশ করার আইনগত অধিকার, হস্তক্ষেপ করার অধিকার; আক্ষরিক অর্থে দাঁড়ানোর স্থান",
+    "meaningEn": "The legal right or capacity to bring an action or be heard in court; more generally, a recognized right to intervene, or literally a place to stand.",
+    "synonyms": [
+      "legal standing",
+      "standing"
+    ],
+    "examples": [
+      {
+        "en": "The High Court dismissed the petition after ruling that the petitioner lacked locus standi to challenge the contract.",
+        "bn": "চুক্তিটিকে চ্যালেঞ্জ করার আইনগত অধিকার আবেদনকারীর নেই—এই মর্মে রায় দিয়ে হাইকোর্ট আবেদনটি খারিজ করে দেন।"
+      },
+      {
+        "en": "Since he is not a member of the committee, he has no locus standi in its internal elections.",
+        "bn": "তিনি কমিটির সদস্য না হওয়ায় এর অভ্যন্তরীণ নির্বাচনে হস্তক্ষেপ করার কোনো অধিকার তার নেই।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-102",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 102,
+    "word": "Magnum opus",
+    "origin": "Latin",
+    "meaningBn": "প্রধান ও সর্বশ্রেষ্ঠ সৃষ্টকর্ম, মহৎ সৃষ্টি (বিশেষত কোনো লেখক বা শিল্পীর)",
+    "meaningEn": "A large and important work of art, music, or literature, especially the greatest achievement of an artist's or writer's career.",
+    "synonyms": [
+      "masterpiece",
+      "masterwork"
+    ],
+    "examples": [
+      {
+        "en": "Many critics regard Leo Tolstoy's War and Peace as his magnum opus.",
+        "bn": "অনেক সমালোচক লিও তলস্তয়ের ‘ওয়ার অ্যান্ড পিস’-কে তার সর্বশ্রেষ্ঠ সৃষ্টকর্ম বলে মনে করেন।"
+      },
+      {
+        "en": "After fifteen years of meticulous research, the historian finally published his three-volume magnum opus.",
+        "bn": "পনেরো বছরের নিবিড় গবেষণার পর ইতিহাসবিদ অবশেষে তার তিন খণ্ডের শ্রেষ্ঠ সৃষ্টকর্মটি প্রকাশ করেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-103",
+    "source": "foreign",
+    "setNumber": 4,
+    "indexInSource": 103,
+    "word": "Mala fide",
+    "origin": "Latin",
+    "meaningBn": "অসদুদ্দেশ্যে, অসৎ অভিপ্রায়ে, বিশ্বাসঘাতকভাবে বা প্রতারণামূলকভাবে",
+    "meaningEn": "In bad faith; with dishonest, fraudulent, or deceptive intent, or treacherously.",
+    "synonyms": [
+      "in bad faith",
+      "deceitfully",
+      "treacherously"
+    ],
+    "examples": [
+      {
+        "en": "The tribunal overturned the dismissal after finding that the official had acted mala fide.",
+        "bn": "সংশ্লিষ্ট কর্মকর্তা অসদুদ্দেশ্যে পদক্ষেপ নিয়েছিলেন বলে প্রমাণিত হওয়ার পর ট্রাইব্যুনাল বরখাস্তের আদেশটি বাতিল করে দেন।"
+      },
+      {
+        "en": "Courts routinely reject mala fide lawsuits filed solely to harass a business rival.",
+        "bn": "কেবল ব্যবসায়িক প্রতিদ্বন্দ্বীকে হয়রানি করার লক্ষ্যে দায়ের করা অসদুদ্দেশ্যপ্রণোদিত মামলাগুলো আদালত নিয়মিতভাবেই খারিজ করে দেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-104",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 104,
+    "word": "Mens legis",
+    "origin": "Latin",
+    "meaningBn": "আইনের মূল উদ্দেশ্য, অন্তর্নিহিত ভাব বা অভিপ্রায়।",
+    "meaningEn": "The mind, underlying purpose, or true spirit and intention of a law (as opposed to its literal wording).",
+    "synonyms": [
+      "spirit of the law",
+      "legislative intent"
+    ],
+    "examples": [
+      {
+        "en": "When the wording of a statute is ambiguous, judges look to the mens legis to reach a just decision.",
+        "bn": "কোনো আইনের ভাষা অস্পষ্ট হলে ন্যায়সংগত সিদ্ধান্তে পৌঁছাতে বিচারকেরা আইনের অন্তর্নিহিত উদ্দেশ্য বিবেচনা করেন।"
+      },
+      {
+        "en": "A strictly literal reading of the clause would defeat the mens legis of the consumer protection law.",
+        "bn": "ধারাটির আক্ষরিক ব্যাখ্যা ভোক্তা সুরক্ষা আইনের মূল উদ্দেশ্যকেই ব্যর্থ করে দেবে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-105",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 105,
+    "word": "Mens rea",
+    "origin": "Latin",
+    "meaningBn": "অপরাধমূলক মানসিকতা বা দোষী মন; অপরাধ সংঘটনের অভিপ্রায়।",
+    "meaningEn": "Criminal intent or a guilty mind; the mental state of knowledge or intention that constitutes an essential element of a crime.",
+    "synonyms": [
+      "criminal intent",
+      "guilty mind"
+    ],
+    "examples": [
+      {
+        "en": "To secure a conviction for theft, the prosecution must prove both the unlawful act and the defendant's mens rea.",
+        "bn": "চুরির দায়ে দোষী সাব্যস্ত করতে হলে রাষ্ট্রপক্ষকে বেআইনি কাজ এবং আসামির অপরাধমূলক মানসিকতা—উভয়ই প্রমাণ করতে হবে।"
+      },
+      {
+        "en": "Because the fire was purely accidental, the court found no mens rea on the part of the homeowner.",
+        "bn": "আগুন সম্পূর্ণ দুর্ঘটনাবশত লাগায় আদালত বাড়ির মালিকের মধ্যে কোনো অপরাধমূলক অভিপ্রায় পাননি।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-106",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 106,
+    "word": "Modus operandi",
+    "origin": "Latin",
+    "meaningBn": "কাজ করার নির্দিষ্ট পদ্ধতি বা ধারা; কার্যপ্রণালি।",
+    "meaningEn": "A particular method or habitual way of working or operating, especially one characteristic of a person, organization, or criminal.",
+    "synonyms": [
+      "method of operation",
+      "mode of working"
+    ],
+    "examples": [
+      {
+        "en": "Detectives recognized the burglar's modus operandi from three similar break-ins across the city.",
+        "bn": "শহরজুড়ে ঘটা তিনটি একই ধরনের চুরির ঘটনা থেকে গোয়েন্দারা চোরের কাজ করার ধরন চিনতে পেরেছিলেন।"
+      },
+      {
+        "en": "Thorough fact-checking before publication has always been this newspaper's modus operandi.",
+        "bn": "প্রকাশের আগে পুঙ্খানুপুঙ্খভাবে তথ্য যাচাই করা সব সময়ই এই সংবাদপত্রের কার্যপ্রণালি হয়ে এসেছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-107",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 107,
+    "word": "Modus vivendi",
+    "origin": "Latin",
+    "meaningBn": "জীবনযাপন পদ্ধতি বা জীবনধারা; বিবদমান পক্ষগুলোর মধ্যে সাময়িক সহাবস্থানের সমঝোতা।",
+    "meaningEn": "A way or mode of living; also, an informal or temporary arrangement enabling conflicting parties to coexist peacefully.",
+    "synonyms": [
+      "way of living",
+      "working compromise"
+    ],
+    "examples": [
+      {
+        "en": "After retiring to the countryside, she adopted a quiet, unhurried modus vivendi.",
+        "bn": "অবসর নিয়ে গ্রামে চলে যাওয়ার পর তিনি এক শান্ত ও ধীরস্থির জীবনযাপন পদ্ধতি বেছে নিয়েছিলেন।"
+      },
+      {
+        "en": "Despite their ideological differences, the two coalition partners reached a practical modus vivendi to keep the government running.",
+        "bn": "মতাদর্শগত পার্থক্য থাকা সত্ত্বেও সরকার সচল রাখতে জোটের দুই শরিক একটি বাস্তবসম্মত সহাবস্থানের সমঝোতায় পৌঁছেছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-108",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 108,
+    "word": "Mon ami",
+    "origin": "French",
+    "meaningBn": "আমার বন্ধু, প্রিয় বন্ধু (বন্ধুত্বপূর্ণ বা ভদ্র সম্বোধন)।",
+    "meaningEn": "My friend (used as a friendly or polite term of address).",
+    "synonyms": [
+      "my friend",
+      "dear friend"
+    ],
+    "examples": [
+      {
+        "en": "\"Sit down and tell me everything that happened, mon ami,\" the old mentor said warmly.",
+        "bn": "\"বসো এবং কী ঘটেছে সব আমাকে খুলে বলো, প্রিয় বন্ধু,\" প্রবীণ পরামর্শদাতা আন্তরিকভাবে বললেন।"
+      },
+      {
+        "en": "You have nothing to worry about, mon ami; we will settle this matter together.",
+        "bn": "তোমার চিন্তার কোনো কারণ নেই, প্রিয় বন্ধু; আমরা একসঙ্গে এই বিষয়টির সমাধান করব।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-109",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 109,
+    "word": "Mon cher",
+    "origin": "French",
+    "meaningBn": "আমার প্রিয় বা প্রিয়তম (স্নেহপূর্ণ বা ভদ্র সম্বোধন; ফরাসিতে ঐতিহ্যগতভাবে পুরুষবাচক)।",
+    "meaningEn": "My dear; an affectionate or polite form of address (traditionally masculine in French).",
+    "synonyms": [
+      "my dear"
+    ],
+    "examples": [
+      {
+        "en": "\"Be patient, mon cher; good things take time,\" his grandfather advised.",
+        "bn": "\"ধৈর্য ধরো, আমার প্রিয়, ভালো কিছু হতে সময় লাগে,\" তাঁর দাদা উপদেশ দিলেন।"
+      },
+      {
+        "en": "\"How wonderful to see you again after all these years, mon cher!\" she exclaimed.",
+        "bn": "\"এত বছর পর তোমাকে আবার দেখে কী যে ভালো লাগছে, আমার প্রিয়!\" তিনি উচ্ছ্বসিত হয়ে বললেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-110",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 110,
+    "word": "Nolens volens",
+    "origin": "Latin",
+    "meaningBn": "ইচ্ছায় হোক বা অনিচ্ছায় হোক; ইচ্ছা-অনিচ্ছা নির্বিশেষে।",
+    "meaningEn": "Whether willing or unwilling; willingly or unwillingly, willy-nilly.",
+    "synonyms": [
+      "willy-nilly",
+      "willingly or unwillingly"
+    ],
+    "examples": [
+      {
+        "en": "Because of the sudden policy change, all employees had to adapt to the new software nolens volens.",
+        "bn": "হঠাৎ নীতি পরিবর্তনের কারণে সব কর্মচারীকে ইচ্ছায় হোক বা অনিচ্ছায় হোক নতুন সফটওয়্যারটির সঙ্গে মানিয়ে নিতে হয়েছিল।"
+      },
+      {
+        "en": "Once the treaty was ratified, the smaller states were drawn into the alliance nolens volens.",
+        "bn": "চুক্তিটি অনুমোদিত হওয়ার পর ছোট রাষ্ট্রগুলো ইচ্ছা-অনিচ্ছা নির্বিশেষে জোটটিতে জড়িয়ে পড়েছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-111",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 111,
+    "word": "Non sequitur",
+    "origin": "Latin",
+    "meaningBn": "অসংগত বা অযৌক্তিক সিদ্ধান্ত; এমন বক্তব্য বা উপসংহার যা পূর্ববর্তী যুক্তি থেকে প্রমাণিত বা অনুসৃত হয় না।",
+    "meaningEn": "A conclusion or statement that does not logically follow from the previous argument or evidence (literally, 'it does not follow').",
+    "synonyms": [
+      "illogical conclusion",
+      "invalid inference"
+    ],
+    "examples": [
+      {
+        "en": "Claiming that a candidate is dishonest simply because he arrived late is a classic non sequitur.",
+        "bn": "একজন প্রার্থী দেরিতে এসেছেন কেবল এই কারণে তিনি অসৎ—এমন দাবি করা একটি স্পষ্ট অযৌক্তিক সিদ্ধান্ত।"
+      },
+      {
+        "en": "The speaker's abrupt remark about the weather was a complete non sequitur during a serious debate on inflation.",
+        "bn": "মুদ্রাস্ফীতি নিয়ে গুরুতর বিতর্কের মাঝখানে আবহাওয়া নিয়ে বক্তার আকস্মিক মন্তব্যটি ছিল সম্পূর্ণ অপ্রাসঙ্গিক ও অসংগত।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-112",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 112,
+    "word": "Nota bene (N.B.)",
+    "origin": "Latin",
+    "meaningBn": "বিশেষ দ্রষ্টব্য; কোনো গুরুত্বপূর্ণ তথ্যের প্রতি দৃষ্টি আকর্ষণের নির্দেশ (ভালোভাবে লক্ষ করুন)।",
+    "meaningEn": "Note well or take special notice; used in writing (often abbreviated as N.B.) to draw attention to an important detail or qualification.",
+    "synonyms": [
+      "note well",
+      "mark well",
+      "take note"
+    ],
+    "examples": [
+      {
+        "en": "N.B.: Applications submitted after the deadline will not be considered under any circumstances.",
+        "bn": "বিশেষ দ্রষ্টব্য: নির্ধারিত সময়সীমার পর জমা দেওয়া আবেদন কোনো অবস্থাতেই বিবেচনা করা হবে না।"
+      },
+      {
+        "en": "The professor added a nota bene at the bottom of the syllabus reminding students to cite primary sources.",
+        "bn": "শিক্ষার্থীদের মূল উৎস উদ্ধৃত করার কথা মনে করিয়ে দিতে অধ্যাপক পাঠ্যসূচির নিচে একটি বিশেষ দ্রষ্টব্য যোগ করেছিলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-113",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 113,
+    "word": "Nouveau riche",
+    "origin": "French",
+    "meaningBn": "নব্য ধনী; সম্প্রতি ধনী হওয়া ব্যক্তি বা শ্রেণি, যারা জাঁকজমক ও বিলাসিতার মাধ্যমে নিজেদের সম্পদ জাহির করে।",
+    "meaningEn": "A person who has recently acquired wealth, or such people collectively, especially when perceived as displaying it ostentatiously or lacking traditional refinement (also used as an adjective).",
+    "synonyms": [
+      "newly rich"
+    ],
+    "examples": [
+      {
+        "en": "The luxury resort mostly attracts the nouveau riche who enjoy flaunting expensive cars and designer watches.",
+        "bn": "বিলাসবহুল রিসোর্টটি মূলত সেইসব নব্য ধনীকে আকর্ষণ করে, যারা দামি গাড়ি ও নামী ব্র্যান্ডের ঘড়ি প্রদর্শন করতে পছন্দ করে।"
+      },
+      {
+        "en": "Critics dismissed the mansion's gilded interior as a display of nouveau riche taste.",
+        "bn": "সমালোচকরা প্রাসাদটির সোনালি কারুকাজ করা অন্দরসজ্জাকে নব্য ধনীদের রুচির প্রদর্শনী বলে উড়িয়ে দিয়েছিলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-114",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 114,
+    "word": "Obiter dictum",
+    "origin": "Latin",
+    "meaningBn": "প্রসঙ্গক্রমে উল্লিখিত বিষয় বা আনুষঙ্গিক মন্তব্য; আইনি ক্ষেত্রে, রায়ের মূল সিদ্ধান্তের জন্য অপরিহার্য নয় এবং বাধ্যতামূলক নজির তৈরি করে না এমন বিচারিক মন্তব্য।",
+    "meaningEn": "An incidental remark or observation made in passing; in law, a judge's passing comment in a ruling that is not essential to the decision and does not set a binding precedent.",
+    "synonyms": [
+      "passing remark",
+      "incidental remark"
+    ],
+    "examples": [
+      {
+        "en": "The lawyer argued that the judge's comment on tax policy was merely an obiter dictum and not binding on future courts.",
+        "bn": "আইনজীবী যুক্তি দেখান যে করনীতি নিয়ে বিচারকের মন্তব্যটি ছিল নিছকই প্রসঙ্গক্রমে করা একটি মন্তব্য এবং তা ভবিষ্যৎ আদালতের জন্য বাধ্যতামূলক নয়।"
+      },
+      {
+        "en": "Buried in the essay as an obiter dictum was a sharp observation about modern journalism.",
+        "bn": "প্রবন্ধটির ভেতরে আধুনিক সাংবাদিকতা সম্পর্কে প্রসঙ্গক্রমে একটি তীক্ষ্ণ পর্যবেক্ষণ উল্লিখিত হয়েছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-115",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 115,
+    "word": "On dit",
+    "origin": "French",
+    "meaningBn": "জনশ্রুতি, লোকমুখে শোনা কথা বা গুজব।",
+    "meaningEn": "A piece of gossip, hearsay, or current rumour; literally, 'people say' or 'it is said.'",
+    "synonyms": [
+      "hearsay",
+      "rumour",
+      "gossip"
+    ],
+    "examples": [
+      {
+        "en": "According to the latest on dit in the corridors of power, the finance minister may resign next week.",
+        "bn": "ক্ষমতার অলিন্দে ছড়িয়ে পড়া সর্বশেষ জনশ্রুতি অনুযায়ী, অর্থমন্ত্রী আগামী সপ্তাহে পদত্যাগ করতে পারেন।"
+      },
+      {
+        "en": "A responsible journalist should never publish an unverified on dit as established fact.",
+        "bn": "একজন দায়িত্বশীল সাংবাদিকের কখনোই যাচাই না করা কোনো গুজবকে প্রতিষ্ঠিত সত্য হিসেবে প্রকাশ করা উচিত নয়।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-116",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 116,
+    "word": "Onus probandi",
+    "origin": "Latin",
+    "meaningBn": "প্রমাণের দায় বা দায়ভার (কোনো অভিযোগ বা দাবি সত্য বলে প্রমাণ করার দায়িত্ব)।",
+    "meaningEn": "The burden or obligation of proving a disputed assertion or charge, especially in legal proceedings.",
+    "synonyms": [
+      "burden of proof"
+    ],
+    "examples": [
+      {
+        "en": "In criminal trials, the onus probandi rests squarely on the prosecution rather than the accused.",
+        "bn": "ফৌজদারি মামলায় প্রমাণের দায় অভিযুক্ত ব্যক্তির ওপর নয়, বরং সম্পূর্ণভাবে রাষ্ট্রপক্ষের ওপরই বর্তায়।"
+      },
+      {
+        "en": "When someone makes an extraordinary claim, the onus probandi lies with them to provide convincing evidence.",
+        "bn": "কেউ যখন কোনো অস্বাভাবিক দাবি করে, তখন বিশ্বাসযোগ্য প্রমাণ উপস্থাপনের দায়ভার তার ওপরই থাকে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-117",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 117,
+    "word": "Par excellence",
+    "origin": "French",
+    "meaningBn": "সর্বোৎকৃষ্টভাবে, শ্রেষ্ঠত্বের বিচারে অনন্য বা অদ্বিতীয়; উৎকৃষ্টতার কারণে সর্বশ্রেষ্ঠ।",
+    "meaningEn": "Better or more than all others of the same kind; pre-eminently, by way of supreme excellence (used postpositively after a noun).",
+    "synonyms": [
+      "pre-eminently",
+      "unsurpassed",
+      "above all others"
+    ],
+    "examples": [
+      {
+        "en": "For generations of readers, Rabindranath Tagore remains the Bengali poet par excellence.",
+        "bn": "প্রজন্মের পর প্রজন্ম ধরে পাঠকদের কাছে রবীন্দ্রনাথ ঠাকুর আজও সর্বশ্রেষ্ঠ ও অনন্য বাঙালি কবি।"
+      },
+      {
+        "en": "Known for his calm judgement during crises, he was widely admired as a diplomat par excellence.",
+        "bn": "সংকটকালে শান্ত ও ধীরস্থির বিচারবুদ্ধির জন্য পরিচিত থাকায় তিনি এক অনন্য কূটনীতিক হিসেবে ব্যাপকভাবে প্রশংসিত ছিলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-118",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 118,
+    "word": "Par exemple",
+    "origin": "French",
+    "meaningBn": "উদাহরণস্বরূপ, দৃষ্টান্তস্বরূপ।",
+    "meaningEn": "For example; by way of illustration.",
+    "synonyms": [
+      "for example",
+      "for instance"
+    ],
+    "examples": [
+      {
+        "en": "Many everyday English words come from French—cuisine, ballet, and résumé, par exemple.",
+        "bn": "ইংরেজিতে দৈনন্দিন ব্যবহৃত অনেক শব্দই ফরাসি ভাষা থেকে এসেছে—উদাহরণস্বরূপ কুইজিন, ব্যালে এবং রেজুমে।"
+      },
+      {
+        "en": "You could save significantly on monthly expenses by cutting small luxuries, par exemple, eating out less often.",
+        "bn": "ছোটখাটো বিলাসিতা কমিয়ে—যেমন, বাইরে খাওয়া কমিয়ে—আপনি মাসিক খরচে উল্লেখযোগ্য সাশ্রয় করতে পারেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-119",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 119,
+    "word": "Pari passu",
+    "origin": "Latin",
+    "meaningBn": "একত্রে, সমতালে বা সমপদক্ষেপে, যুগপৎ; আইন ও অর্থনীতির ক্ষেত্রে সমান মর্যাদায় বা কোনো অগ্রাধিকার ছাড়াই।",
+    "meaningEn": "Side by side and at an equal pace; in law and finance, on an equal footing and without partiality or preference.",
+    "synonyms": [
+      "side by side",
+      "at an equal pace",
+      "on an equal footing"
+    ],
+    "examples": [
+      {
+        "en": "Under the restructuring agreement, all unsecured creditors will be repaid pari passu from the remaining assets.",
+        "bn": "পুনর্গঠন চুক্তির অধীনে অবশিষ্ট সম্পদ থেকে সব জামানতবিহীন পাওনাদারকে সমান হারে অর্থ পরিশোধ করা হবে।"
+      },
+      {
+        "en": "Economic growth and environmental conservation should advance pari passu for sustainable national development.",
+        "bn": "টেকসই জাতীয় উন্নয়নের জন্য অর্থনৈতিক প্রবৃদ্ধি এবং পরিবেশ সংরক্ষণকে যুগপৎ এগিয়ে নিয়ে যাওয়া উচিত।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-120",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 120,
+    "word": "Particeps criminis",
+    "origin": "Latin",
+    "meaningBn": "অপরাধের অংশীদার বা দুষ্কর্মের সহযোগী।",
+    "meaningEn": "A partner or sharer in a crime; an accomplice.",
+    "synonyms": [
+      "accomplice",
+      "partner in crime",
+      "accessory"
+    ],
+    "examples": [
+      {
+        "en": "Even though she did not enter the vault herself, acting as the lookout made her a particeps criminis.",
+        "bn": "তিনি নিজে ভল্টের ভেতরে না ঢুকলেও বাইরে নজরদারির কাজ করায় অপরাধের সহযোগী হিসেবে গণ্য হয়েছিলেন।"
+      },
+      {
+        "en": "The court refused to grant immunity to the witness because the evidence showed he was a particeps criminis in the fraud.",
+        "bn": "সাক্ষী প্রতারণার ঘটনায় অপরাধের সহযোগী ছিলেন বলে প্রমাণ পাওয়ায় আদালত তাঁকে দায়মুক্তি দিতে অস্বীকৃতি জানান।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-121",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 121,
+    "word": "Pater familias",
+    "origin": "Latin",
+    "meaningBn": "পরিবারের কর্তা বা পিতা; কুলপতি বা গৃহকর্তা।",
+    "meaningEn": "The male head or father of a family or household; a patriarch.",
+    "synonyms": [
+      "patriarch",
+      "head of the family"
+    ],
+    "examples": [
+      {
+        "en": "In ancient Roman law, the pater familias held sweeping legal authority over the entire household.",
+        "bn": "প্রাচীন রোমান আইনে পরিবারের পিতা বা গৃহকর্তার হাতে পুরো পরিবারের ওপর ব্যাপক আইনি ক্ষমতা ন্যস্ত থাকত।"
+      },
+      {
+        "en": "Though now in his eighties, my grandfather still presides over every major decision as the undisputed pater familias.",
+        "bn": "বয়স আশির কোঠায় হলেও আমার দাদা এখনো পরিবারের অবিসংবাদিত কর্তা হিসেবে প্রতিটি বড় সিদ্ধান্তে নেতৃত্ব দেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-122",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 122,
+    "word": "Persona non grata",
+    "origin": "Latin",
+    "meaningBn": "অবাঞ্ছিত বা অগ্রহণযোগ্য ব্যক্তি (বিশেষত কোনো স্বাগতিক রাষ্ট্র কর্তৃক অবাঞ্ছিত ঘোষিত বিদেশি কূটনীতিক)।",
+    "meaningEn": "An unacceptable or unwelcome person; especially in diplomacy, a foreign diplomat or representative declared unwelcome by the host country.",
+    "synonyms": [
+      "unwelcome person",
+      "unacceptable person"
+    ],
+    "examples": [
+      {
+        "en": "Following the espionage scandal, the host government declared the foreign envoy persona non grata and ordered him to leave within 48 hours.",
+        "bn": "গুপ্তচরবৃত্তির কেলেঙ্কারির পর স্বাগতিক সরকার বিদেশি দূতকে অবাঞ্ছিত ব্যক্তি ঘোষণা করে ৪৮ ঘণ্টার মধ্যে দেশত্যাগের নির্দেশ দেয়।"
+      },
+      {
+        "en": "After leaking confidential board documents to a rival firm, the former director became persona non grata across the industry.",
+        "bn": "একটি প্রতিদ্বন্দ্বী প্রতিষ্ঠানের কাছে বোর্ডের গোপন নথি ফাঁস করার পর ওই প্রাক্তন পরিচালক পুরো শিল্প খাতেই অগ্রহণযোগ্য ব্যক্তিতে পরিণত হন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-123",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 123,
+    "word": "Post meridiem (p.m.)",
+    "origin": "Latin",
+    "meaningBn": "অপরাহ্ণ; মধ্যাহ্ন বা দুপুর ১২টার পর থেকে মধ্যরাত পর্যন্ত সময়।",
+    "meaningEn": "After midday; the period between noon and midnight (abbreviated as p.m.).",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "The bank closes its customer service counters promptly at 4:00 p.m. on weekdays.",
+        "bn": "সপ্তাহের কর্মদিবসগুলোতে ব্যাংক ঠিক বিকেল ৪টায় গ্রাহক সেবা কাউন্টার বন্ধ করে দেয়।"
+      },
+      {
+        "en": "The official proclamation recorded the exact time of signing as three o'clock post meridiem.",
+        "bn": "সরকারি ঘোষণাপত্রে স্বাক্ষরের সঠিক সময় অপরাহ্ণ তিনটা বলে নথিভুক্ত করা হয়েছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-124",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 124,
+    "word": "Post mortem",
+    "origin": "Latin",
+    "meaningBn": "মৃত্যু-পরবর্তী; মৃত্যুর কারণ নির্ণয়ে শবদেহ পরীক্ষা বা ময়নাতদন্ত; রূপক অর্থে, কোনো ঘটনা শেষ হওয়ার পর তার পর্যালোচনা।",
+    "meaningEn": "Occurring or performed after death; a medical examination of a corpse to determine the cause of death (autopsy); figuratively, an evaluation or analysis of an event after it has ended.",
+    "synonyms": [
+      "autopsy",
+      "retrospective analysis"
+    ],
+    "examples": [
+      {
+        "en": "The police ordered a post mortem to establish the exact cause and time of the victim's death.",
+        "bn": "ভুক্তভোগীর মৃত্যুর সঠিক কারণ ও সময় নির্ধারণের জন্য পুলিশ ময়নাতদন্তের নির্দেশ দেয়।"
+      },
+      {
+        "en": "After losing the championship final, the coach held a thorough post mortem to identify what went wrong.",
+        "bn": "চ্যাম্পিয়নশিপের ফাইনালে হারের পর কোথায় কী ভুল হয়েছিল তা চিহ্নিত করতে কোচ একটি পুঙ্খানুপুঙ্খ পর্যালোচনা করেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-125",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 125,
+    "word": "Posthumous",
+    "origin": "Latin",
+    "meaningBn": "মরণোত্তর বা মৃত্যু-পরবর্তী (ব্যক্তির মৃত্যুর পর প্রকাশিত, প্রদত্ত বা সংঘটিত; পিতার মৃত্যুর পর জন্মগ্রহণকারী)।",
+    "meaningEn": "Occurring, published, or awarded after a person's death; also, born after the death of one's father.",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "The fallen soldier was honoured with a posthumous gallantry award for his extraordinary courage.",
+        "bn": "নিহত সৈনিককে তাঁর অসাধারণ সাহসিকতার জন্য মরণোত্তর বীরত্বসূচক পুরস্কারে ভূষিত করা হয়।"
+      },
+      {
+        "en": "Several of the novelist's finest short stories only appeared in a posthumous collection.",
+        "bn": "ঔপন্যাসিকের সেরা কয়েকটি ছোটগল্প কেবল তাঁর মরণোত্তর এক সংকলনেই প্রকাশিত হয়েছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-126",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 126,
+    "word": "Prima facie",
+    "origin": "Latin",
+    "meaningBn": "আপাতদৃষ্টিতে বা প্রথম দর্শনে; ভিন্ন কিছু প্রমাণিত না হওয়া পর্যন্ত প্রাথমিকভাবে সত্য বা গৃহীত (আইনি ক্ষেত্রে, খণ্ডন না করা পর্যন্ত মামলা প্রতিষ্ঠার জন্য পর্যাপ্ত)।",
+    "meaningEn": "At first sight or on initial impression; accepted as true or valid unless proved otherwise (in law, sufficient to establish a case or presumption unless rebutted).",
+    "synonyms": [
+      "apparently",
+      "at first sight",
+      "on the face of it"
+    ],
+    "examples": [
+      {
+        "en": "The investigator concluded that there was prima facie evidence of financial misconduct in the department.",
+        "bn": "তদন্তকারী কর্মকর্তা সিদ্ধান্তে পৌঁছান যে বিভাগটিতে আর্থিক অনিয়মের প্রাথমিক বা আপাতদৃষ্টিতে গ্রহণযোগ্য প্রমাণ রয়েছে।"
+      },
+      {
+        "en": "Prima facie, the new tax proposal looks beneficial, though its long-term impact needs closer study.",
+        "bn": "আপাতদৃষ্টিতে নতুন কর প্রস্তাবটি লাভজনক মনে হলেও এর দীর্ঘমেয়াদি প্রভাব আরও নিবিড়ভাবে বিশ্লেষণ করা প্রয়োজন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-127",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 127,
+    "word": "Primus inter pares",
+    "origin": "Latin",
+    "meaningBn": "সমকক্ষদের মধ্যে প্রথম বা অগ্রগণ্য; সমমর্যাদাসম্পন্ন ব্যক্তিদের মধ্যে নেতৃত্বের অবস্থানে থাকা ব্যক্তি (যেমন মন্ত্রিসভায় প্রধানমন্ত্রী)।",
+    "meaningEn": "First among equals; a leading figure who holds precedence within a group of peers of equal formal rank (often applied to a prime minister among cabinet members).",
+    "synonyms": [
+      "first among equals"
+    ],
+    "examples": [
+      {
+        "en": "In a parliamentary cabinet system, the prime minister acts as primus inter pares among fellow ministers.",
+        "bn": "সংসদীয় মন্ত্রিসভা ব্যবস্থায় প্রধানমন্ত্রী সহকর্মী মন্ত্রীদের মধ্যে সমকক্ষদের প্রথম হিসেবে দায়িত্ব পালন করেন।"
+      },
+      {
+        "en": "Although all seven justices hold equal voting power, the Chief Justice is regarded as primus inter pares on the bench.",
+        "bn": "সাতজন বিচারপতির সবার ভোটাধিকার সমান হলেও প্রধান বিচারপতি বেঞ্চে সমকক্ষদের মধ্যে প্রথম হিসেবে গণ্য হন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-128",
+    "source": "foreign",
+    "setNumber": 5,
+    "indexInSource": 128,
+    "word": "Prior",
+    "origin": "Latin",
+    "meaningBn": "পূর্ববর্তী বা আগের; কোনো কিছুর আগে সংঘটিত বা অধিকতর অগ্রাধিকারপ্রাপ্ত (প্রায়শ 'prior to' হিসেবে 'পূর্বে' অর্থে ব্যবহৃত)।",
+    "meaningEn": "Existing or occurring before in time or order; taking precedence in importance or claim (often used with 'to' to mean 'before').",
+    "synonyms": [
+      "previous",
+      "earlier",
+      "preceding"
+    ],
+    "examples": [
+      {
+        "en": "No prior experience in banking is required for this entry-level position.",
+        "bn": "প্রবেশ পর্যায়ের এই পদের জন্য ব্যাংকিং খাতে কোনো পূর্ববর্তী অভিজ্ঞতার প্রয়োজন নেই।"
+      },
+      {
+        "en": "Applicants must submit all attested documents at least seven days prior to the interview.",
+        "bn": "আবেদনকারীদের সাক্ষাৎকারের অন্তত সাত দিন পূর্বে সব সত্যায়িত কাগজপত্র জমা দিতে হবে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-129",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 129,
+    "word": "Pro bono publico",
+    "origin": "Latin",
+    "meaningBn": "জনকল্যাণের জন্য, জনসাধারণের হিতার্থে; বিনা পারিশ্রমিকে জনস্বার্থে প্রদত্ত (বিশেষত আইনি বা পেশাগত সেবা)",
+    "meaningEn": "For the public good; done voluntarily and without charge, especially professional legal or medical work undertaken for the public welfare.",
+    "synonyms": [
+      "for the public good",
+      "in the public interest"
+    ],
+    "examples": [
+      {
+        "en": "Many experienced lawyers take on environmental cases pro bono publico to protect community rights.",
+        "bn": "অনেক অভিজ্ঞ আইনজীবী সমাজের অধিকার রক্ষায় জনকল্যাণের জন্য বিনা পারিশ্রমিকে পরিবেশসংক্রান্ত মামলা পরিচালনা করেন।"
+      },
+      {
+        "en": "The doctors operated a weekend clinic pro bono publico to serve rural families.",
+        "bn": "চিকিৎসকেরা গ্রামীণ পরিবারগুলোকে সেবা দেওয়ার জন্য জনসাধারণের হিতার্থে সাপ্তাহিক ছুটির দিনে একটি ক্লিনিক পরিচালনা করেছিলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-130",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 130,
+    "word": "Pro patria",
+    "origin": "Latin",
+    "meaningBn": "স্বদেশের জন্য; দেশমাতৃকার তরে",
+    "meaningEn": "For one's (or our) country; for the fatherland.",
+    "synonyms": [
+      "for one's country",
+      "for the homeland"
+    ],
+    "examples": [
+      {
+        "en": "The memorial inscription honors the freedom fighters who laid down their lives pro patria.",
+        "bn": "স্মৃতিসৌধের শিলালিপিতে সেই মুক্তিযোদ্ধাদের প্রতি সম্মান জানানো হয়েছে, যাঁরা স্বদেশের জন্য প্রাণ উৎসর্গ করেছিলেন।"
+      },
+      {
+        "en": "Throughout the crisis, the soldiers served pro patria with unwavering courage and devotion.",
+        "bn": "সংকটের পুরো সময়জুড়ে সৈন্যরা অটল সাহস ও নিষ্ঠার সঙ্গে স্বদেশের জন্য দায়িত্ব পালন করেছিলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-131",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 131,
+    "word": "Pro rata",
+    "origin": "Latin",
+    "meaningBn": "আনুপাতিক হারে; সেই অনুপাতে, নির্ধারিত অংশ বা হার অনুযায়ী",
+    "meaningEn": "In proportion; calculated or distributed proportionally according to an exact rate, share, or factor.",
+    "synonyms": [
+      "proportionally",
+      "proportionately",
+      "in proportion"
+    ],
+    "examples": [
+      {
+        "en": "Part-time employees receive annual leave benefits calculated on a pro rata basis according to their working hours.",
+        "bn": "খণ্ডকালীন কর্মচারীরা তাঁদের কর্মঘণ্টা অনুযায়ী আনুপাতিক হারে বার্ষিক ছুটির সুবিধা পান।"
+      },
+      {
+        "en": "When the company declared a dividend, profits were distributed pro rata among all shareholders.",
+        "bn": "কোম্পানি যখন লভ্যাংশ ঘোষণা করল, তখন সকল শেয়ারহোল্ডারের মধ্যে আনুপাতিক হারে মুনাফা বণ্টন করা হয়েছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-132",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 132,
+    "word": "Pro tempore",
+    "origin": "Latin",
+    "meaningBn": "আপাতত, সাময়িকভাবে, বর্তমানে (বিশেষত অস্থায়ীভাবে দায়িত্ব পালনকারী পদের ক্ষেত্রে ব্যবহৃত; সংক্ষেপে pro tem.)",
+    "meaningEn": "For the time being; temporarily, often used of an official acting in an interim capacity (commonly abbreviated as pro tem.).",
+    "synonyms": [
+      "for the time being",
+      "temporarily",
+      "interim"
+    ],
+    "examples": [
+      {
+        "en": "In the Speaker's absence, a senior member of parliament was appointed chairman pro tempore.",
+        "bn": "স্পিকারের অনুপস্থিতিতে একজন জ্যেষ্ঠ সংসদ সদস্যকে সাময়িকভাবে চেয়ারম্যান হিসেবে নিয়োগ দেওয়া হয়েছিল।"
+      },
+      {
+        "en": "The committee decided to adopt the draft guidelines pro tempore until permanent regulations are approved.",
+        "bn": "স্থায়ী বিধিমালা অনুমোদিত না হওয়া পর্যন্ত কমিটি আপাতত খসড়া নির্দেশিকাগুলো গ্রহণ করার সিদ্ধান্ত নিয়েছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-133",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 133,
+    "word": "Quorum",
+    "origin": "Latin",
+    "meaningBn": "সভার বৈধ কার্যপরিচালনার জন্য ন্যূনতম প্রয়োজনীয় সদস্যসংখ্যা; কোরাম, গণপূর্তি",
+    "meaningEn": "The minimum number of members of an assembly, board, or organization required to be present for its proceedings or decisions to be legally valid.",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "The parliamentary session was adjourned because the opposition walkout left the house without a quorum.",
+        "bn": "বিরোধী দলের ওয়াকআউটের ফলে সংসদে ন্যূনতম প্রয়োজনীয় সদস্যসংখ্যা না থাকায় অধিবেশন মুলতবি করা হয়েছিল।"
+      },
+      {
+        "en": "According to the club's constitution, at least fifteen members must attend to form a quorum.",
+        "bn": "ক্লাবের গঠনতন্ত্র অনুযায়ী, কোরাম পূর্ণ করতে অন্তত পনেরো জন সদস্যের উপস্থিতি আবশ্যক।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-134",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 134,
+    "word": "Ratio decidendi",
+    "origin": "Latin",
+    "meaningBn": "আদালতের রায় বা সিদ্ধান্তের মূল আইনগত যুক্তি ও ভিত্তি (যা পরবর্তী মামলায় নজির হিসেবে বাধ্যতামূলক হয়)",
+    "meaningEn": "The legal principle or essential reasoning upon which a judicial decision is based, which serves as binding precedent in future cases (literally, 'the reason for deciding').",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "Law students must carefully distinguish the binding ratio decidendi of a judgment from non-binding obiter dicta.",
+        "bn": "আইনের শিক্ষার্থীদের একটি রায়ের বাধ্যতামূলক মূল সিদ্ধান্ত-যুক্তি এবং অ-বাধ্যতামূলক প্রাসঙ্গিক মন্তব্যের মধ্যে সতর্কভাবে পার্থক্য করতে হয়।"
+      },
+      {
+        "en": "In the appellate ruling, the Chief Justice articulated a clear ratio decidendi regarding constitutional due process.",
+        "bn": "আপিলের রায়ে প্রধান বিচারপতি সাংবিধানিক যথাযথ প্রক্রিয়া সম্পর্কে সিদ্ধান্তের একটি সুস্পষ্ট আইনগত ভিত্তি তুলে ধরেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-135",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 135,
+    "word": "Res judicata",
+    "origin": "Latin",
+    "meaningBn": "চূড়ান্তভাবে নিষ্পত্তিকৃত বিষয়; আদালতের দ্বারা ইতোমধ্যে মীমাংসিত কোনো মামলা যা একই পক্ষগুলোর মধ্যে পুনরায় বিচার করা যায় না",
+    "meaningEn": "A matter that has already been finally adjudicated by a competent court and therefore cannot be pursued or litigated again between the same parties (literally, 'a matter judged').",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "The court dismissed the second lawsuit on the grounds of res judicata, as the same dispute had already been settled.",
+        "bn": "ইতোমধ্যে নিষ্পত্তিকৃত বিষয়ের নীতির ভিত্তিতে আদালত দ্বিতীয় মামলাটি খারিজ করে দেয়, কারণ একই বিরোধ আগেই মীমাংসিত হয়েছিল।"
+      },
+      {
+        "en": "Under the doctrine of res judicata, final judgments prevent endless relitigation of identical claims.",
+        "bn": "চূড়ান্তভাবে নিষ্পত্তিকৃত বিষয়ের নীতি অনুযায়ী, চূড়ান্ত রায় একই দাবির ওপর অন্তহীনভাবে পুনরায় মামলা দায়ের রোধ করে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-136",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 136,
+    "word": "Res nullius",
+    "origin": "Latin",
+    "meaningBn": "বেওয়ারিশ সম্পত্তি; মালিকবিহীন দ্রব্য বা বস্তু যার কোনো আইনগত স্বত্বাধিকারী নেই",
+    "meaningEn": "Nobody's property; ownerless goods or things that have no legal owner and may be acquired through possession.",
+    "synonyms": [
+      "ownerless property"
+    ],
+    "examples": [
+      {
+        "en": "In Roman property law, wild animals in their natural state were classified as res nullius until captured.",
+        "bn": "রোমান সম্পত্তি আইনে, প্রাকৃতিক পরিবেশে থাকা বন্য প্রাণীদের ধরা না হওয়া পর্যন্ত মালিকবিহীন সম্পত্তি হিসেবে গণ্য করা হতো।"
+      },
+      {
+        "en": "The legal dispute centered on whether the sunken treasure was res nullius or belonged to the state.",
+        "bn": "ডুবে যাওয়া গুপ্তধনটি বেওয়ারিশ সম্পত্তি নাকি রাষ্ট্রের মালিকানাধীন—সেটিই ছিল আইনি বিরোধটির কেন্দ্রবিন্দু।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-137",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 137,
+    "word": "Sine cura",
+    "origin": "Latin",
+    "meaningBn": "সতর্কতা অবলম্বনের দায়িত্ব বা কাজের ভার ছাড়াই (ইংরেজি 'sinecure' শব্দের লাতিন মূল, যা বিনা পরিশ্রমে বেতন-ভাতা পাওয়া যায় এমন পদকে নির্দেশ করে)",
+    "meaningEn": "Without care, charge, or responsibility; the Latin root of 'sinecure', referring to an office or position carrying a salary or benefit with little or no actual work.",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "In historical church administration, a benefice granted sine cura required no pastoral duties from the holder.",
+        "bn": "ঐতিহাসিক গির্জা প্রশাসনে, দায়দায়িত্ব ছাড়াই প্রদত্ত একটি পদে অধিষ্ঠিত ব্যক্তির ওপর কোনো ধর্মযাজকীয় দায়িত্ব পালনের বাধ্যবাধকতা থাকত না।"
+      },
+      {
+        "en": "Critics complained that the advisory post was effectively an appointment sine cura, offering high pay for minimal work.",
+        "bn": "সমালোচকেরা অভিযোগ করেছিলেন যে উপদেষ্টা পদটি কার্যত কোনো দায়দায়িত্ব ছাড়াই একটি নিয়োগ ছিল, যেখানে নামমাত্র কাজের বিনিময়ে উচ্চ বেতন দেওয়া হতো।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-138",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 138,
+    "word": "Sine die",
+    "origin": "Latin",
+    "meaningBn": "অনির্দিষ্টকালের জন্য; পরবর্তী কোনো তারিখ নির্ধারণ না করেই",
+    "meaningEn": "Without a future date being fixed for resumption or reassembly; indefinitely (literally, 'without a day').",
+    "synonyms": [
+      "indefinitely",
+      "without a fixed date"
+    ],
+    "examples": [
+      {
+        "en": "Following the passage of the national budget, Parliament was adjourned sine die.",
+        "bn": "জাতীয় বাজেট পাসের পর সংসদ অনির্দিষ্টকালের জন্য মুলতবি করা হয়েছিল।"
+      },
+      {
+        "en": "Due to unresolved disagreements among the delegates, the peace talks were postponed sine die.",
+        "bn": "প্রতিনিধিদের মধ্যে অমীমাংসিত মতভেদের কারণে শান্তি আলোচনা অনির্দিষ্টকালের জন্য স্থগিত করা হয়েছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-139",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 139,
+    "word": "Sine dubio",
+    "origin": "Latin",
+    "meaningBn": "নিঃসন্দেহে, সন্দেহ ব্যতীত, নিঃসংশয়ে",
+    "meaningEn": "Without doubt; beyond any question or uncertainty.",
+    "synonyms": [
+      "undoubtedly",
+      "without doubt",
+      "indubitably"
+    ],
+    "examples": [
+      {
+        "en": "She is, sine dubio, the most dedicated researcher in our university department.",
+        "bn": "সন্দেহ ব্যতীত, তিনি আমাদের বিশ্ববিদ্যালয় বিভাগের সবচেয়ে নিবেদিতপ্রাণ গবেষক।"
+      },
+      {
+        "en": "Economic stability is, sine dubio, essential for sustaining long-term national development.",
+        "bn": "দীর্ঘমেয়াদি জাতীয় উন্নয়ন ধরে রাখার জন্য অর্থনৈতিক স্থিতিশীলতা নিঃসন্দেহে অপরিহার্য।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-140",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 140,
+    "word": "Sine mora",
+    "origin": "Latin",
+    "meaningBn": "অবিলম্বে, কোনো বিলম্ব ছাড়াই, তৎক্ষণাৎ",
+    "meaningEn": "Without delay; immediately or promptly.",
+    "synonyms": [
+      "without delay",
+      "immediately",
+      "promptly"
+    ],
+    "examples": [
+      {
+        "en": "Emergency relief supplies must be dispatched sine mora to the flood-affected districts.",
+        "bn": "বন্যাকবলিত জেলাগুলোতে জরুরি ত্রাণসামগ্রী অবিলম্বে পাঠাতে হবে।"
+      },
+      {
+        "en": "The tribunal ordered the authority to implement the safety directives sine mora.",
+        "bn": "ট্রাইব্যুনাল কর্তৃপক্ষকে কোনো বিলম্ব ছাড়াই নিরাপত্তাবিষয়ক নির্দেশনাগুলো বাস্তবায়নের নির্দেশ দিয়েছিল।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-141",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 141,
+    "word": "Sine prole",
+    "origin": "Latin",
+    "meaningBn": "নিঃসন্তান; কোনো সন্তান বা প্রত্যক্ষ উত্তরাধিকারী না রেখে",
+    "meaningEn": "Without issue or children; leaving no offspring or direct descendants (used especially in law and genealogy, often abbreviated s.p.).",
+    "synonyms": [
+      "without issue",
+      "childless"
+    ],
+    "examples": [
+      {
+        "en": "Because the landowner died sine prole, his estate passed to his younger brother under the succession laws.",
+        "bn": "ভূস্বামী নিঃসন্তান অবস্থায় মৃত্যুবরণ করায় উত্তরাধিকার আইন অনুযায়ী তাঁর সম্পত্তি তাঁর ছোট ভাইয়ের নিকট হস্তান্তরিত হয়।"
+      },
+      {
+        "en": "The royal genealogical chart marks several sixteenth-century dukes as having died sine prole.",
+        "bn": "রাজকীয় বংশতালিকায় ষোড়শ শতাব্দীর বেশ কয়েকজন ডিউককে নিঃসন্তান অবস্থায় মৃত্যুবরণকারী হিসেবে চিহ্নিত করা হয়েছে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-142",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 142,
+    "word": "Sine qua non",
+    "origin": "Latin",
+    "meaningBn": "অপরিহার্য শর্ত বা উপাদান; এমন কিছু যা ছাড়া কোনো বিষয় অচল বা অসম্ভব",
+    "meaningEn": "An indispensable condition, element, or prerequisite without which something cannot exist or succeed (literally, 'without which not').",
+    "synonyms": [
+      "prerequisite",
+      "indispensable condition",
+      "essential requirement"
+    ],
+    "examples": [
+      {
+        "en": "An independent judiciary is a sine qua non of a healthy constitutional democracy.",
+        "bn": "স্বাধীন বিচার বিভাগ একটি সুস্থ সাংবিধানিক গণতন্ত্রের অপরিহার্য শর্ত।"
+      },
+      {
+        "en": "Consistent practice is a sine qua non for mastering a foreign language.",
+        "bn": "একটি বিদেশি ভাষায় দক্ষতা অর্জনের জন্য নিয়মিত অনুশীলন অপরিহার্য শর্ত।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-143",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 143,
+    "word": "Stare decisis",
+    "origin": "Latin",
+    "meaningBn": "পূর্ববর্তী বিচারিক রায় বা নজির অনুসরণ ও মেনে চলার আইনি নীতি; পূর্বনির্ধারিত বিষয়ে অটল থাকা",
+    "meaningEn": "The legal doctrine requiring courts to follow and stand by precedents established in previous judicial decisions (literally, 'to stand by things decided').",
+    "synonyms": [
+      "doctrine of precedent"
+    ],
+    "examples": [
+      {
+        "en": "Under the principle of stare decisis, lower courts are bound to follow rulings made by the Supreme Court.",
+        "bn": "পূর্ববর্তী নজির অনুসরণের নীতি অনুযায়ী, নিম্ন আদালতগুলো সুপ্রিম কোর্টের দেওয়া রায় মেনে চলতে বাধ্য।"
+      },
+      {
+        "en": "Respect for stare decisis promotes predictability and consistency across the legal system.",
+        "bn": "পূর্ববর্তী রায়ে অটল থাকার নীতির প্রতি শ্রদ্ধা আইনি ব্যবস্থায় পূর্বানুমানযোগ্যতা ও ধারাবাহিকতা বৃদ্ধি করে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-144",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 144,
+    "word": "Status quo",
+    "origin": "Latin",
+    "meaningBn": "পূর্বাবস্থা বা স্থিতাবস্থা; কোনো পরিবর্তন ছাড়া বিদ্যমান পরিস্থিতি",
+    "meaningEn": "The existing state of affairs or current condition, especially regarding social, political, or legal situations; also used for maintaining the former or unchanged state.",
+    "synonyms": [
+      "existing state",
+      "current state of affairs"
+    ],
+    "examples": [
+      {
+        "en": "The High Court issued an injunction to preserve the status quo until the property dispute is resolved.",
+        "bn": "সম্পত্তি সংক্রান্ত বিরোধ নিষ্পত্তি না হওয়া পর্যন্ত স্থিতাবস্থা বজায় রাখতে হাইকোর্ট নিষেধাজ্ঞা জারি করেছেন।"
+      },
+      {
+        "en": "Reformers argued that clinging to the status quo would only delay necessary economic modernization.",
+        "bn": "সংস্কারবাদীরা যুক্তি দিয়েছিলেন যে স্থিতাবস্থা আঁকড়ে ধরে থাকলে তা কেবল প্রয়োজনীয় অর্থনৈতিক আধুনিকায়নকেই বিলম্বিত করবে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-145",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 145,
+    "word": "Sua sponte",
+    "origin": "Latin",
+    "meaningBn": "স্বতঃপ্রণোদিত হয়ে, স্বেচ্ছায়, নিজের উদ্যোগে বা কোনো পক্ষের আবেদন ছাড়াই",
+    "meaningEn": "Of one's own accord or voluntarily, without prompting or request from another party (commonly used in law when a court takes action on its own initiative).",
+    "synonyms": [
+      "of one's own accord",
+      "on one's own initiative",
+      "voluntarily"
+    ],
+    "examples": [
+      {
+        "en": "After reading the newspaper report on river pollution, the High Court bench issued a rule sua sponte.",
+        "bn": "নদীদূষণ সংক্রান্ত সংবাদপত্রের প্রতিবেদন পড়ার পর হাইকোর্ট বেঞ্চ স্বতঃপ্রণোদিত হয়ে একটি রুল জারি করেন।"
+      },
+      {
+        "en": "A judge may dismiss a case sua sponte if the court clearly lacks jurisdiction over the matter.",
+        "bn": "বিষয়টির ওপর আদালতের এখতিয়ার স্পষ্টত না থাকলে বিচারক স্বতঃপ্রণোদিত হয়ে মামলাটি খারিজ করে দিতে পারেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-146",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 146,
+    "word": "Sub judice",
+    "origin": "Latin",
+    "meaningBn": "বিচারাধীন, আদালতের বিবেচনাধীন; আদালতে বিচারাধীন বিষয়",
+    "meaningEn": "Under a judge or judicial consideration; currently before a court for trial or decision (and, in many legal systems, restricted from public prejudgment).",
+    "synonyms": [
+      "under judicial consideration"
+    ],
+    "examples": [
+      {
+        "en": "The minister declined to comment on the corruption allegations, noting that the matter was sub judice.",
+        "bn": "বিষয়টি বিচারাধীন রয়েছে উল্লেখ করে মন্ত্রী দুর্নীতির অভিযোগগুলোর ব্যাপারে মন্তব্য করতে অস্বীকৃতি জানান।"
+      },
+      {
+        "en": "Media outlets must exercise caution when reporting on cases that remain sub judice.",
+        "bn": "আদালতে বিচারাধীন থাকা মামলাগুলো নিয়ে প্রতিবেদন প্রকাশের ক্ষেত্রে গণমাধ্যমকে সতর্কতা অবলম্বন করতে হয়।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-147",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 147,
+    "word": "Subpoena",
+    "origin": "Latin",
+    "meaningBn": "দণ্ডাধীন; দণ্ডের ভয় দেখিয়ে আদালতে হাজির হওয়া বা প্রমাণ দাখিলের জন্য জারি করা সমন বা পরোয়ানা",
+    "meaningEn": "A formal court writ or summons ordering a person to appear in court or produce evidence under penalty for non-compliance (literally, 'under penalty'); as a verb, to summon by such a writ.",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "The witness received a subpoena requiring him to testify before the tribunal next Monday.",
+        "bn": "আগামী সোমবার ট্রাইব্যুনালে সাক্ষ্য দেওয়ার নির্দেশসংবলিত আদালতের একটি তলবি সমন সাক্ষী পেয়েছেন।"
+      },
+      {
+        "en": "Refusing to hand over the financial records after being served with a subpoena can result in contempt of court charges.",
+        "bn": "আদালতের সমন পাওয়ার পরও আর্থিক নথিপত্র হস্তান্তরে অস্বীকৃতি জানালে আদালত অবমাননার অভিযোগ উঠতে পারে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-148",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 148,
+    "word": "Ultra vires",
+    "origin": "Latin",
+    "meaningBn": "আইনগত ক্ষমতা বা এখতিয়ার-বহির্ভূত; আইন দ্বারা নির্ধারিত সীমা অতিক্রমকারী",
+    "meaningEn": "Beyond one's legal power, authority, or jurisdiction; describing acts by a government body, official, or corporation that exceed the powers granted by law or charter.",
+    "synonyms": [
+      "beyond one's authority",
+      "outside one's jurisdiction"
+    ],
+    "examples": [
+      {
+        "en": "The Supreme Court declared the municipal tax ordinance ultra vires because the council lacked legal authority to impose it.",
+        "bn": "সুপ্রিম কোর্ট পৌর কর অধ্যাদেশটিকে এখতিয়ার-বহির্ভূত ঘোষণা করেন, কারণ এটি আরোপ করার আইনগত ক্ষমতা পরিষদের ছিল না।"
+      },
+      {
+        "en": "Any contract signed by a director that exceeds the authority granted by the company's charter may be ruled ultra vires.",
+        "bn": "কোম্পানির সনদে প্রদত্ত ক্ষমতার সীমা অতিক্রমকারী কোনো চুক্তিতে পরিচালক স্বাক্ষর করলে তা ক্ষমতা-বহির্ভূত বলে ঘোষিত হতে পারে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-149",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 149,
+    "word": "Veto",
+    "origin": "Latin",
+    "meaningBn": "ভেটো; কোনো প্রস্তাব বা আইন পাসে আপত্তি জানিয়ে তা বাতিল বা রদ করার ক্ষমতা, অথবা ক্রিয়া হিসেবে তা নাকচ করা (আক্ষরিক অর্থে 'আমি মানি না' বা 'আমি নিষেধ করি')",
+    "meaningEn": "A formal or constitutional right or power to reject or block a decision, proposal, or legislative bill (from Latin, literally 'I forbid'); as a verb, to refuse to approve or formally prohibit.",
+    "synonyms": [],
+    "examples": [
+      {
+        "en": "The resolution failed to pass after a permanent member exercised its veto in the Security Council.",
+        "bn": "নিরাপত্তা পরিষদে একটি স্থায়ী সদস্য রাষ্ট্র ভেটো ক্ষমতা প্রয়োগ করায় প্রস্তাবটি পাস হতে পারেনি।"
+      },
+      {
+        "en": "The president threatened to veto the spending bill unless the controversial clause was removed.",
+        "bn": "বিতর্কিত ধারাটি বাদ দেওয়া না হলে রাষ্ট্রপতি ব্যয়-সংক্রান্ত বিলটিতে ভেটো দেওয়ার হুমকি দিয়েছিলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-150",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 150,
+    "word": "Vice versa",
+    "origin": "Latin",
+    "meaningBn": "বিপরীতক্রমে; অবস্থান, কথা বা শর্তাবলি উল্টে দিয়ে; উল্টোভাবে",
+    "meaningEn": "With the main terms, order, or positions reversed; the other way around.",
+    "synonyms": [
+      "conversely",
+      "the other way around"
+    ],
+    "examples": [
+      {
+        "en": "Students can learn a great deal from their teachers, and vice versa.",
+        "bn": "শিক্ষার্থীরা তাদের শিক্ষকদের কাছ থেকে অনেক কিছু শিখতে পারে, এবং বিপরীতক্রমে শিক্ষকেরাও শিক্ষার্থীদের কাছ থেকে শিখতে পারেন।"
+      },
+      {
+        "en": "Poor physical health can affect mental well-being, and vice versa.",
+        "bn": "দুর্বল শারীরিক স্বাস্থ্য মানসিক সুস্থতাকে প্রভাবিত করতে পারে, এবং উল্টোভাবেও তা ঘটতে পারে।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-151",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 151,
+    "word": "Videlicet (viz.)",
+    "origin": "Latin",
+    "meaningBn": "যথা, অর্থাৎ (সুনির্দিষ্ট বিবরণ বা তালিকা উল্লেখের আগে ব্যবহৃত; সংক্ষেপে viz.)",
+    "meaningEn": "That is to say; namely, to wit (used to introduce a specific clarification, list, or exact detail; usually written in the abbreviated form 'viz.').",
+    "synonyms": [
+      "namely",
+      "that is to say",
+      "to wit"
+    ],
+    "examples": [
+      {
+        "en": "The exam tests proficiency in three core areas, viz., grammar, comprehension, and analytical writing.",
+        "bn": "পরীক্ষাটিতে তিনটি মূল বিষয়ে দক্ষতা যাচাই করা হয়, যথা: ব্যাকরণ, বোধগম্যতা এবং বিশ্লেষণমূলক লিখন।"
+      },
+      {
+        "en": "The will specifies the heirs entitled to the estate, videlicet, the testator's two surviving daughters.",
+        "bn": "উইলপত্রে সম্পত্তির প্রাপ্য উত্তরাধিকারীদের সুনির্দিষ্টভাবে উল্লেখ করা হয়েছে, যথা: উইলকারীর দুই জীবিত কন্যা।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-152",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 152,
+    "word": "Vis-à-vis",
+    "origin": "French",
+    "meaningBn": "মুখোমুখি, বিপরীতে; সম্পর্কে, তুলনায় বা সাপেক্ষে; সমকক্ষ বা বিপরীত দিকে অবস্থিত ব্যক্তি",
+    "meaningEn": "Face to face with or opposite to; in relation to, concerning, or as compared with; as a noun, a counterpart or person sitting opposite.",
+    "synonyms": [
+      "face to face",
+      "in relation to",
+      "compared with"
+    ],
+    "examples": [
+      {
+        "en": "The central bank reviewed the country's currency stability vis-à-vis major trading partners.",
+        "bn": "কেন্দ্রীয় ব্যাংক প্রধান বাণিজ্য অংশীদারদের সাপেক্ষে দেশের মুদ্রার স্থিতিশীলতা পর্যালোচনা করেছে।"
+      },
+      {
+        "en": "During the negotiation, the two foreign ministers sat vis-à-vis across the conference table.",
+        "bn": "আলোচনার সময় দুই পররাষ্ট্রমন্ত্রী সম্মেলন টেবিলের দুপাশে মুখোমুখি বসেছিলেন।"
+      }
+    ]
+  },
+  {
+    "id": "foreign-153",
+    "source": "foreign",
+    "setNumber": 6,
+    "indexInSource": 153,
+    "word": "Viva voce",
+    "origin": "Latin",
+    "meaningBn": "মৌখিকভাবে, মুখে মুখে, মৌখিক; মৌখিক পরীক্ষা বা সাক্ষাৎকার",
+    "meaningEn": "Orally or by word of mouth rather than in writing (adverb/adjective); an oral examination or interview, especially for an academic degree or competitive selection (noun).",
+    "synonyms": [
+      "orally",
+      "by word of mouth",
+      "oral examination"
+    ],
+    "examples": [
+      {
+        "en": "Candidates who pass the BCS written examination must appear for a viva voce before the selection board.",
+        "bn": "বিসিএস লিখিত পরীক্ষায় উত্তীর্ণ প্রার্থীদের নির্বাচন বোর্ডের সামনে একটি মৌখিক পরীক্ষায় অংশ নিতে হয়।"
+      },
+      {
+        "en": "The doctoral candidate defended her dissertation viva voce in front of three external examiners.",
+        "bn": "ডক্টরাল গবেষক তিনজন বহিঃস্থ পরীক্ষকের সামনে মৌখিকভাবে তাঁর অভিসন্দর্ভের সপক্ষে যুক্তি উপস্থাপন করেন।"
+      }
+    ]
+  }
+]

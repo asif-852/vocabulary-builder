@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, Star, Trash2 } from 'lucide-react';
 import { VocabSourceId, VocabWord } from '../data/vocabSchema';
-import { SOURCES_INFO } from '../data/catalog';
+import { SOURCES_INFO, isPhraseSource } from '../data/catalog';
 import {
   FAV_SET_SIZE,
   getFavouriteSetCount,
@@ -25,6 +25,16 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
   onSelectFavSet
 }) => {
   const sourceInfo = SOURCES_INFO[sourceId];
+  const isPhrase = isPhraseSource(sourceId);
+  const favLabel =
+    sourceId === 'idioms'
+      ? 'Favourite Idioms'
+      : sourceId === 'foreign'
+      ? 'Favourite Foreign Phrases'
+      : 'Favourite Words';
+  const backLabel = isPhrase ? 'Back to Idioms & Phrases' : 'Back to Set List';
+  const singularNoun = isPhrase ? 'phrase' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : 'words';
   const favIds = favourites.getSourceFavouriteIds(sourceId);
   const count = favIds.length;
   const setCount = getFavouriteSetCount(count);
@@ -67,7 +77,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
   const handleClear = () => {
     if (
       window.confirm(
-        `Remove all ${count} favourite words for ${sourceInfo.title}? This cannot be undone.`
+        `Remove all ${count} favourite ${pluralNoun} for ${sourceInfo.title}? This cannot be undone.`
       )
     ) {
       favourites.clearSourceFavourites(sourceId);
@@ -83,7 +93,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
         >
           <ArrowLeft size={16} />
-          <span>Back to Set List</span>
+          <span>{backLabel}</span>
         </button>
       </div>
 
@@ -133,12 +143,12 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
               }}
             >
               <Star size={22} fill="#f59e0b" color="#f59e0b" />
-              <span>Favourite Words</span>
+              <span>{favLabel}</span>
             </h2>
             <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
               {count > 0
-                ? `${count} word${count === 1 ? '' : 's'} · ${setCount} set${setCount === 1 ? '' : 's'} · sorted A–Z`
-                : 'No words yet'}
+                ? `${count} ${count === 1 ? singularNoun : pluralNoun} · ${setCount} set${setCount === 1 ? '' : 's'} · sorted A–Z`
+                : `No ${pluralNoun} yet`}
             </p>
           </div>
 
@@ -162,7 +172,9 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
         </div>
 
         <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', lineHeight: 1.5 }}>
-          Keep tricky or frequently missed words here for focused review. Each set works with Study cards and all 5 practice modes.
+          {isPhrase
+            ? `Keep tricky or frequently missed ${pluralNoun} here for focused review. Each set works with Study cards and Find the Meaning practice mode.`
+            : 'Keep tricky or frequently missed words here for focused review. Each set works with Study cards and all 5 practice modes.'}
         </p>
       </div>
 
@@ -184,7 +196,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
         >
           <Star size={48} color="#fcd34d" />
           <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', maxWidth: '460px', lineHeight: 1.5 }}>
-            Tap the ☆ at the top-right of any study card, or star the words you miss in practice, to collect them here.
+            Tap the ☆ at the top-right of any study card, or star the {pluralNoun} you miss in practice, to collect them here.
           </p>
         </div>
       ) : (
@@ -235,7 +247,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
                 </div>
 
                 <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)', fontWeight: 500 }}>
-                  {size} word{size === 1 ? '' : 's'}
+                  {size} {size === 1 ? singularNoun : pluralNoun}
                 </div>
 
                 {rangeText && (

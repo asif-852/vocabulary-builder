@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { VocabWord, VocabSourceId } from '../data/vocabSchema';
+import { isPhraseSource } from '../data/catalog';
 import { useSetWords } from '../hooks/useSetWords';
 import { useStudyProgress } from '../hooks/useStudyProgress';
 import type { FavouritesApi } from '../hooks/useFavourites';
@@ -224,6 +225,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
     );
   }
 
+  const isPhrase = isPhraseSource(sourceId);
   const isStudied = progress.isWordStudied(currentWord.id);
   const isFav = favourites.isFavourite(currentWord.id);
 
@@ -241,9 +243,9 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
           <span>Back to Set</span>
         </button>
 
-        {/* Center: Set X · Word Y of Z */}
+        {/* Center: Set X · Word/Phrase Y of Z */}
         <div className="study-top-info">
-          {setLabel} · Word {currentIndex + 1} of {words.length}
+          {setLabel} · {isPhrase ? 'Phrase' : 'Word'} {currentIndex + 1} of {words.length}
         </div>
 
         {/* Right: Explanation Toggle Switch */}
@@ -318,6 +320,32 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             {currentWord.word}
           </h2>
 
+          {isPhrase && (
+            <button
+              type="button"
+              onClick={() => handleToggleAudio('word', currentWord.word)}
+              title={activeAudioId === 'word' ? "Stop audio" : `Listen to "${currentWord.word}"`}
+              aria-label={activeAudioId === 'word' ? "Stop audio" : `Listen to "${currentWord.word}"`}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                width: '24px',
+                height: '24px',
+                borderRadius: '50%',
+                backgroundColor: activeAudioId === 'word' ? '#dbeafe' : '#f1f5f9',
+                color: activeAudioId === 'word' ? '#2563eb' : '#64748b',
+                border: activeAudioId === 'word' ? '1px solid #93c5fd' : '1px solid #e2e8f0',
+                cursor: 'pointer',
+                flexShrink: 0,
+                alignSelf: 'center',
+                transition: 'background-color 0.15s, color 0.15s, border-color 0.15s'
+              }}
+            >
+              <Volume2 size={13} strokeWidth={activeAudioId === 'word' ? 2.5 : 2} />
+            </button>
+          )}
+
           {/* Inline Bangla meaning: only visible when explanation is ON */}
           {explanationOn && currentWord.meaningBn && (
             <span
@@ -339,41 +367,57 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             toggling it on/off does not alter the (X, Y) top-left coordinates of currentWord.word! */}
         {explanationOn ? (
           <div style={{ marginTop: '8px', display: 'flex', flexDirection: 'column', gap: '14px' }}>
-            {/* Metadata Sub-header (Small & Muted) */}
-            <div style={{
-              fontSize: '0.85rem',
-              color: 'var(--text-muted)',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '8px',
-              fontWeight: 400
-            }}>
-              <span>{currentWord.partOfSpeech}</span>
-              <span>|</span>
-              <span style={{ fontFamily: 'monospace', fontSize: '0.9rem' }}>{currentWord.pronunciationEn}</span>
-              <button
-                type="button"
-                onClick={() => handleToggleAudio('word', currentWord.word)}
-                title={activeAudioId === 'word' ? "Stop audio" : `Listen to "${currentWord.word}"`}
-                aria-label={activeAudioId === 'word' ? "Stop audio" : `Listen to "${currentWord.word}"`}
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  width: '22px',
-                  height: '22px',
-                  borderRadius: '50%',
-                  backgroundColor: activeAudioId === 'word' ? '#dbeafe' : '#f1f5f9',
-                  color: activeAudioId === 'word' ? '#2563eb' : '#64748b',
-                  border: activeAudioId === 'word' ? '1px solid #93c5fd' : '1px solid #e2e8f0',
-                  cursor: 'pointer',
-                  flexShrink: 0,
-                  transition: 'background-color 0.15s, color 0.15s, border-color 0.15s'
-                }}
-              >
-                <Volume2 size={13} strokeWidth={activeAudioId === 'word' ? 2.5 : 2} />
-              </button>
-            </div>
+            {/* Metadata Sub-header (POS + pronunciation for vocab books; subtle origin badge for foreign phrases) */}
+            {!isPhrase ? (
+              <div style={{
+                fontSize: '0.85rem',
+                color: 'var(--text-muted)',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '8px',
+                fontWeight: 400
+              }}>
+                <span>{currentWord.partOfSpeech}</span>
+                <span>|</span>
+                <span style={{ fontFamily: 'monospace', fontSize: '0.9rem' }}>{currentWord.pronunciationEn}</span>
+                <button
+                  type="button"
+                  onClick={() => handleToggleAudio('word', currentWord.word)}
+                  title={activeAudioId === 'word' ? "Stop audio" : `Listen to "${currentWord.word}"`}
+                  aria-label={activeAudioId === 'word' ? "Stop audio" : `Listen to "${currentWord.word}"`}
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    width: '22px',
+                    height: '22px',
+                    borderRadius: '50%',
+                    backgroundColor: activeAudioId === 'word' ? '#dbeafe' : '#f1f5f9',
+                    color: activeAudioId === 'word' ? '#2563eb' : '#64748b',
+                    border: activeAudioId === 'word' ? '1px solid #93c5fd' : '1px solid #e2e8f0',
+                    cursor: 'pointer',
+                    flexShrink: 0,
+                    transition: 'background-color 0.15s, color 0.15s, border-color 0.15s'
+                  }}
+                >
+                  <Volume2 size={13} strokeWidth={activeAudioId === 'word' ? 2.5 : 2} />
+                </button>
+              </div>
+            ) : currentWord.origin ? (
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <span style={{
+                  fontSize: '0.78rem',
+                  fontWeight: 600,
+                  color: 'var(--text-muted)',
+                  backgroundColor: '#f1f5f9',
+                  border: '1px solid #e2e8f0',
+                  padding: '2px 8px',
+                  borderRadius: '4px'
+                }}>
+                  {currentWord.origin}
+                </span>
+              </div>
+            ) : null}
 
             {/* Concise Meaning */}
             <div style={{ fontSize: '1.05rem', lineHeight: 1.5, color: 'var(--text-primary)' }}>
@@ -382,20 +426,26 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             </div>
 
             {/* Synonyms & Antonyms Block */}
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', fontSize: '0.95rem' }}>
-              <div>
-                <strong style={{ color: '#166534' }}>Synonyms: </strong>
-                <span style={{ color: '#1f2937' }}>
-                  {currentWord.synonyms.join(', ')}
-                </span>
+            {(currentWord.synonyms.length > 0 || (!isPhrase && (currentWord.antonyms?.length ?? 0) > 0)) && (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', fontSize: '0.95rem' }}>
+                {currentWord.synonyms.length > 0 && (
+                  <div>
+                    <strong style={{ color: '#166534' }}>Synonyms: </strong>
+                    <span style={{ color: '#1f2937' }}>
+                      {currentWord.synonyms.join(', ')}
+                    </span>
+                  </div>
+                )}
+                {!isPhrase && (currentWord.antonyms?.length ?? 0) > 0 && (
+                  <div>
+                    <strong style={{ color: '#991b1b' }}>Antonyms: </strong>
+                    <span style={{ color: '#1f2937' }}>
+                      {currentWord.antonyms!.join(', ')}
+                    </span>
+                  </div>
+                )}
               </div>
-              <div>
-                <strong style={{ color: '#991b1b' }}>Antonyms: </strong>
-                <span style={{ color: '#1f2937' }}>
-                  {currentWord.antonyms.join(', ')}
-                </span>
-              </div>
-            </div>
+            )}
 
             {/* Contextual Demo Sentences with Audio */}
             <div style={{

@@ -1,6 +1,7 @@
 import React from 'react';
 import { VocabSourceId } from '../data/vocabSchema';
-import { SOURCES_INFO, getSetWordRange } from '../data/catalog';
+import { SOURCES_INFO, getForeignSetMeta, getSetWordRange, isPhraseSource } from '../data/catalog';
+import { getFavouriteSetSize } from '../data/favourites';
 import { useSetWords } from '../hooks/useSetWords';
 import { useStudyProgress } from '../hooks/useStudyProgress';
 import type { FavouritesApi } from '../hooks/useFavourites';
@@ -12,6 +13,7 @@ interface SetHubViewProps {
   setNumber: number;
   isFavouritesSet?: boolean;
   setLabel: string;
+  backLabel?: string;
   onBackToHome: () => void;
   onStartStudy: () => void;
   onStartPractice: () => void;
@@ -24,6 +26,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
   setNumber,
   isFavouritesSet = false,
   setLabel,
+  backLabel: customBackLabel,
   onBackToHome,
   onStartStudy,
   onStartPractice,
@@ -31,20 +34,28 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
   favourites
 }) => {
   const sourceInfo = SOURCES_INFO[sourceId];
+  const isPhrase = isPhraseSource(sourceId);
   const favIds = isFavouritesSet ? favourites.getSourceFavouriteIds(sourceId) : undefined;
   const { words: setWords, loading, error, retry } = useSetWords(
     sourceId,
     setNumber,
     favIds ? { favouriteIds: favIds } : undefined
   );
-  const { startWordIndex, endWordIndex } = getSetWordRange(sourceId, setNumber);
+  const { startWordIndex, endWordIndex, wordCount } = getSetWordRange(sourceId, setNumber);
+  const expectedWordCount = isFavouritesSet
+    ? getFavouriteSetSize(favIds ? favIds.length : 0, setNumber)
+    : wordCount;
+  const displayedWordCount = loading ? expectedWordCount : setWords.length;
   const setProgress = progress.getSetProgress(sourceId, setNumber);
-  const backLabel = isFavouritesSet ? 'Back to Favourites' : 'Back to Set List';
+  const backLabel = customBackLabel ?? (isFavouritesSet ? 'Back to Favourites' : 'Back to Set List');
+  const singularNoun = isPhrase ? 'phrase' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : 'words';
+  const foreignMeta = sourceId === 'foreign' ? getForeignSetMeta(setNumber) : undefined;
 
-  if (loading || error) {
+  if (error) {
     return (
       <DataLoadState
-        loading={loading}
+        loading={false}
         error={error}
         onRetry={retry}
         onBack={onBackToHome}
@@ -53,7 +64,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
     );
   }
 
-  if (isFavouritesSet && setWords.length === 0) {
+  if (isFavouritesSet && expectedWordCount === 0) {
     return (
       <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
         <div>
@@ -121,8 +132,12 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
           </h2>
           <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
             {isFavouritesSet
-              ? `${setWords.length} word${setWords.length === 1 ? '' : 's'} · sorted A–Z`
-              : `Words ${startWordIndex}–${endWordIndex} · ${setWords.length} Words in this set`}
+              ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} · sorted A–Z`
+              : sourceId === 'idioms'
+              ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} in this set`
+              : sourceId === 'foreign'
+              ? `${foreignMeta?.rangeLabel ?? `Phrases ${startWordIndex}–${endWordIndex}`} · ${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun}`
+              : `Words ${startWordIndex}–${endWordIndex} · ${displayedWordCount} Words in this set`}
           </p>
         </div>
 
@@ -206,7 +221,9 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
               </h3>
             </div>
             <p style={{ fontSize: '0.875rem', color: '#1e40af', lineHeight: 1.5 }}>
-              Learn words one by one with pronunciation, concise meaning, synonyms, antonyms, and contextual sentences.
+              {isPhrase
+                ? 'Learn phrases one by one with concise meaning, synonyms, and contextual sentences.'
+                : 'Learn words one by one with pronunciation, concise meaning, synonyms, antonyms, and contextual sentences.'}
             </p>
             <div style={{
               marginTop: 'auto',
@@ -259,7 +276,9 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
               </h3>
             </div>
             <p style={{ fontSize: '0.875rem', color: 'var(--practice-desc)', lineHeight: 1.5 }}>
-              Test your mastery of this set across 5 exam-style practice modes: Meaning, Sentence Completion, and Synonyms/Antonyms.
+              {isPhrase
+                ? 'Test your mastery of this set with Find the Meaning practice mode.'
+                : 'Test your mastery of this set across 5 exam-style practice modes: Meaning, Sentence Completion, and Synonyms/Antonyms.'}
             </p>
             <div style={{
               marginTop: 'auto',
@@ -278,66 +297,84 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
         {/* Word preview list within set */}
         <div style={{ marginTop: '16px', borderTop: '1px solid #e2e8f0', paddingTop: '16px' }}>
           <div style={{ fontSize: '0.85rem', fontWeight: 600, color: 'var(--text-muted)', marginBottom: '8px' }}>
-            Words in {setLabel} ({setWords.length}){isFavouritesSet ? ' · tap ★ to remove' : ''}:
+            {isPhrase ? 'Phrases' : 'Words'} in {setLabel} ({displayedWordCount}){isFavouritesSet ? ' · tap ★ to remove' : ''}:
           </div>
-          <div style={{
-            display: 'flex',
-            flexWrap: 'wrap',
-            gap: '6px'
-          }}>
-            {setWords.map(w => {
-              if (isFavouritesSet) {
+          {loading ? (
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }} aria-hidden="true">
+              {Array.from({ length: displayedWordCount }, (_, idx) => (
+                <span
+                  key={idx}
+                  style={{
+                    width: '68px',
+                    height: '25px',
+                    borderRadius: '4px',
+                    backgroundColor: '#f1f5f9',
+                    border: '1px solid #e2e8f0',
+                    display: 'inline-block'
+                  }}
+                />
+              ))}
+            </div>
+          ) : (
+            <div style={{
+              display: 'flex',
+              flexWrap: 'wrap',
+              gap: '6px'
+            }}>
+              {setWords.map(w => {
+                if (isFavouritesSet) {
+                  return (
+                    <span
+                      key={w.id}
+                      style={{
+                        fontSize: '0.8rem',
+                        padding: '3px 6px 3px 8px',
+                        borderRadius: '4px',
+                        backgroundColor: '#f1f5f9',
+                        color: 'var(--text-secondary)',
+                        border: '1px solid #e2e8f0',
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '4px'
+                      }}
+                    >
+                      <span>{w.word}</span>
+                      <button
+                        type="button"
+                        aria-label={`Remove ${w.word} from favourites`}
+                        title="Remove from favourites"
+                        onClick={() => favourites.removeFavourite(w.id)}
+                        style={{ display: 'inline-flex', padding: '1px' }}
+                      >
+                        <Star size={12} fill="#f59e0b" color="#f59e0b" />
+                      </button>
+                    </span>
+                  );
+                }
+
+                const studied = progress.isWordStudied(w.id);
                 return (
                   <span
                     key={w.id}
                     style={{
                       fontSize: '0.8rem',
-                      padding: '3px 6px 3px 8px',
+                      padding: '3px 8px',
                       borderRadius: '4px',
-                      backgroundColor: '#f1f5f9',
-                      color: 'var(--text-secondary)',
-                      border: '1px solid #e2e8f0',
+                      backgroundColor: studied ? '#f0fdf4' : '#f1f5f9',
+                      color: studied ? '#15803d' : 'var(--text-secondary)',
+                      border: studied ? '1px solid #bbf7d0' : '1px solid #e2e8f0',
                       display: 'inline-flex',
                       alignItems: 'center',
                       gap: '4px'
                     }}
                   >
-                    <span>{w.word}</span>
-                    <button
-                      type="button"
-                      aria-label={`Remove ${w.word} from favourites`}
-                      title="Remove from favourites"
-                      onClick={() => favourites.removeFavourite(w.id)}
-                      style={{ display: 'inline-flex', padding: '1px' }}
-                    >
-                      <Star size={12} fill="#f59e0b" color="#f59e0b" />
-                    </button>
+                    {studied && <CheckCircle size={10} />}
+                    {w.word}
                   </span>
                 );
-              }
-
-              const studied = progress.isWordStudied(w.id);
-              return (
-                <span
-                  key={w.id}
-                  style={{
-                    fontSize: '0.8rem',
-                    padding: '3px 8px',
-                    borderRadius: '4px',
-                    backgroundColor: studied ? '#f0fdf4' : '#f1f5f9',
-                    color: studied ? '#15803d' : 'var(--text-secondary)',
-                    border: studied ? '1px solid #bbf7d0' : '1px solid #e2e8f0',
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: '4px'
-                  }}
-                >
-                  {studied && <CheckCircle size={10} />}
-                  {w.word}
-                </span>
-              );
-            })}
-          </div>
+              })}
+            </div>
+          )}
         </div>
       </div>
     </div>

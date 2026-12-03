@@ -1,4 +1,6 @@
-export type VocabSourceId = 'gre333' | 'wordsmart1' | 'wordsmart2';
+export type VocabSourceId = 'gre333' | 'wordsmart1' | 'wordsmart2' | 'idioms' | 'foreign';
+
+export type IdiomTier = 1 | 2 | 3;
 
 export interface ExampleSentence {
   en: string; // e.g., "Teachers often admonish students who arrive late."
@@ -25,21 +27,25 @@ export interface MultiSynonymData {
 }
 
 export interface VocabWord {
-  id: string;                 // e.g., "gre333-006"
-  source: VocabSourceId;      // "gre333" | "wordsmart1" | "wordsmart2"
-  setNumber: number;          // 1-based set index (20/set for GRE333, 25/set for WS1 & WS2)
-  indexInSource: number;      // 1-based index within the book
-  word: string;               // e.g., "Admonish"
-  partOfSpeech: string;       // e.g., "verb" | "noun" | "adjective"
-  pronunciationEn: string;    // e.g., "ad-MON-ish"
-  pronunciationBn: string;    // e.g., "অ্যাড-মনিশ"
+  id: string;                 // e.g., "gre333-006", "idioms-0001", "foreign-001"
+  source: VocabSourceId;      // "gre333" | "wordsmart1" | "wordsmart2" | "idioms" | "foreign"
+  setNumber: number;          // 1-based set index
+  indexInSource: number;      // 1-based index within the source
+  word: string;               // e.g., "Admonish", "At daggers drawn", "Prima facie"
+  partOfSpeech?: string;      // e.g., "verb" | "noun" | "adjective" (omitted for idioms/foreign)
+  pronunciationEn?: string;   // e.g., "ad-MON-ish" (omitted for idioms/foreign)
+  pronunciationBn?: string;   // e.g., "অ্যাড-মনিশ" (omitted for idioms/foreign)
+  origin?: string;            // e.g., "Latin" | "French" (for foreign phrases)
+  letter?: string;            // e.g., "A" .. "Z" (for idioms)
+  tier?: IdiomTier;           // 1 | 2 | 3 (for idioms)
+  tierSetNumber?: number;     // 1-based set index within letter tier (for idioms)
   meaningBn: string;          // e.g., "সতর্ক করা বা মৃদু তিরস্কার করা"
   meaningEn: string;          // Concise source meaning
-  synonyms: string[];         // Minimum 3-4 accurate synonyms
-  antonyms: string[];         // Minimum 3-4 accurate antonyms
+  synonyms: string[];         // 3-4 for vocab books; 0+ for idioms/foreign (empty if none fits)
+  antonyms?: string[];        // 3-4 for vocab books; omitted for idioms/foreign
   examples: [ExampleSentence, ExampleSentence]; // 2 contextual demo sentences with Bangla translations
-  sentenceCompletion: SentenceCompletionQuestion; // 5-option sentence completion question
-  multiSynonyms?: MultiSynonymData; // High-caliber multi-synonym question options
+  sentenceCompletion?: SentenceCompletionQuestion; // 5-option sentence completion question (vocab books)
+  multiSynonyms?: MultiSynonymData; // High-caliber multi-synonym question options (vocab books)
 }
 
 export interface VocabSet {

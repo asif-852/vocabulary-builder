@@ -1,6 +1,18 @@
 import React, { useEffect, useRef } from 'react';
 import { VocabSourceId } from '../data/vocabSchema';
-import { SOURCES_INFO, getSourceSetsMeta } from '../data/catalog';
+import {
+  SIDEBAR_SOURCES,
+  SOURCES_INFO,
+  getIdiomLetterWordIds,
+  getSourceSetsMeta,
+  getSourceWordIds
+} from '../data/catalog';
+import {
+  FOREIGN_SETS_META,
+  IDIOMS_LETTERS_META,
+  IDIOMS_TOTAL_CATALOG_WORDS
+} from '../data/idiomsMeta';
+import { prefetchSourceWords } from '../data/index';
 import { getFavouriteSetCount } from '../data/favourites';
 import { useStudyProgress } from '../hooks/useStudyProgress';
 import type { FavouritesApi } from '../hooks/useFavourites';
@@ -11,6 +23,7 @@ interface HomeViewProps {
   activeSource: VocabSourceId;
   onSelectSource: (sourceId: VocabSourceId) => void;
   onSelectSet: (sourceId: VocabSourceId, setNumber: number) => void;
+  onSelectLetter: (letter: string) => void;
   onOpenFavourites: (sourceId: VocabSourceId) => void;
   progress: ReturnType<typeof useStudyProgress>;
   favourites: FavouritesApi;
@@ -22,15 +35,16 @@ export const HomeView: React.FC<HomeViewProps> = ({
   activeSource,
   onSelectSource,
   onSelectSet,
+  onSelectLetter,
   onOpenFavourites,
   progress,
   favourites,
   isDrawerOpen,
   onCloseDrawer
 }) => {
-  const sources: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2'];
   const sidebarRef = useRef<HTMLElement | null>(null);
   const touchStartX = useRef<number | null>(null);
+  const activeTab: VocabSourceId = activeSource === 'foreign' ? 'idioms' : activeSource;
 
   // Lock page scroll & handle Escape key while mobile drawer is open
   useEffect(() => {
@@ -77,6 +91,26 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
   const handleReset = (sourceId: VocabSourceId, title: string) => {
     if (window.confirm(`Are you sure you want to reset all Study progress for ${title}? This cannot be undone.`)) {
+      if (sourceId === 'idioms') {
+        progress.resetSourceProgress('idioms');
+        progress.resetSourceProgress('foreign');
+        try {
+          for (let i = localStorage.length - 1; i >= 0; i--) {
+            const key = localStorage.key(i);
+            if (
+              key &&
+              (key.startsWith('vocab_builder_study_idx_idioms_') ||
+                key.startsWith('vocab_builder_study_idx_foreign_'))
+            ) {
+              localStorage.removeItem(key);
+            }
+          }
+        } catch {
+          // ignore
+        }
+        return;
+      }
+
       progress.resetSourceProgress(sourceId);
       try {
         const prefix = `vocab_builder_study_idx_${sourceId}_`;
@@ -92,12 +126,22 @@ export const HomeView: React.FC<HomeViewProps> = ({
     }
   };
 
-  const info = SOURCES_INFO[activeSource];
-  const sets = getSourceSetsMeta(activeSource);
-  const sourceProg = progress.getSourceProgress(activeSource);
+  const info = SOURCES_INFO[activeTab];
+  const sets = activeTab === 'idioms' ? [] : getSourceSetsMeta(activeTab);
+  const idiomsReadyIds = getSourceWordIds('idioms');
+  const foreignWordIds = getSourceWordIds('foreign');
+  const combinedPhraseProg = progress.getIdsProgress([...idiomsReadyIds, ...foreignWordIds]);
+  const idiomsOnlyProg = progress.getIdsProgress(idiomsReadyIds);
+  const foreignOnlyProg = progress.getIdsProgress(foreignWordIds);
+  const sourceProg = activeTab === 'idioms' ? combinedPhraseProg : progress.getSourceProgress(activeTab);
 
   const warmSource = () => {
-    import('../data/index').then(m => m.prefetchSourceWords(activeSource)).catch(() => {});
+    if (activeTab === 'idioms') {
+      prefetchSourceWords('idioms');
+      prefetchSourceWords('foreign');
+    } else {
+      prefetchSourceWords(activeTab);
+    }
   };
 
   return (
@@ -143,10 +187,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
         <div className="sidebar-section-label">Word Libraries</div>
 
         <nav className="sidebar-source-list" aria-label="Select vocabulary library">
-          {sources.map(src => {
+          {SIDEBAR_SOURCES.map(src => {
             const srcInfo = SOURCES_INFO[src];
-            const isSelected = activeSource === src;
-            const srcProg = progress.getSourceProgress(src);
+            const isSelected = activeTab === src;
+            const srcProg = src === 'idioms' ? combinedPhraseProg : progress.getSourceProgress(src);
+            const totalDisplay = src === 'idioms' ? combinedPhraseProg.totalCount : srcInfo.totalWords;
 
             return (
               <button
@@ -161,7 +206,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               >
                 <span className="sidebar-source-name">{srcInfo.shortTitle}</span>
                 <span className="sidebar-source-count">
-                  {srcProg.studiedCount}/{srcInfo.totalWords}
+                  {srcProg.studiedCount}/{totalDisplay}
                 </span>
               </button>
             );
@@ -224,7 +269,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
 
             <button
-              onClick={() => handleReset(activeSource, info.shortTitle)}
+              onClick={() => handleReset(activeTab, info.shortTitle)}
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
@@ -253,7 +298,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
               fontWeight: 500
             }}>
               <span style={{ color: 'var(--text-secondary)' }}>
-                Study Progress: <strong>{sourceProg.studiedCount}</strong> / {sourceProg.totalCount} words
+                Study Progress: <strong>{sourceProg.studiedCount}</strong> / {sourceProg.totalCount}{' '}
+                {activeTab === 'idioms' ? 'phrases' : 'words'}
               </span>
               <span style={{ color: 'var(--accent-primary)', fontWeight: 600 }}>
                 {sourceProg.percentage}%
@@ -268,118 +314,447 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
         </div>
 
-        {/* Set Grid */}
-        <div className="home-set-grid">
-          {sets.map(s => {
-            const setProg = progress.getSetProgress(activeSource, s.setNumber);
-
-            return (
-              <div
-                key={s.setNumber}
-                onClick={() => onSelectSet(activeSource, s.setNumber)}
-                style={{
-                  backgroundColor: '#ffffff',
-                  border: setProg.status === 'completed'
-                    ? '1px solid #86efac'
-                    : '1px solid var(--border-color)',
-                  borderRadius: 'var(--radius-md)',
-                  padding: '14px 12px',
-                  cursor: 'pointer',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  gap: '8px',
-                  transition: 'all 0.15s ease',
-                  boxShadow: 'var(--shadow-sm)'
-                }}
-                onMouseEnter={(e) => {
-                  warmSource();
-                  e.currentTarget.style.borderColor = 'var(--accent-primary)';
-                  e.currentTarget.style.transform = 'translateY(-1px)';
-                }}
-                onTouchStart={warmSource}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.borderColor = setProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
-                  e.currentTarget.style.transform = 'none';
-                }}
-              >
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                  <span style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-primary)' }}>
-                    Set {s.setNumber}
-                  </span>
-                  {setProg.status === 'completed' && (
-                    <CheckCircle2 size={16} color="var(--success)" />
-                  )}
-                </div>
-
-                <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
-                  Words {s.startWordIndex}–{s.endWordIndex}
-                </div>
-
+        {activeTab === 'idioms' ? (
+          <>
+            {/* Section 1: Idioms & Phrases (A-Z) */}
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+              <div style={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'baseline',
+                flexWrap: 'wrap',
+                gap: '8px',
+                padding: '0 2px'
+              }}>
                 <div>
-                  {setProg.status === 'completed' && (
-                    <span className="status-badge completed">
-                      Completed ({setProg.studiedCount}/{setProg.totalCount})
-                    </span>
-                  )}
-                  {setProg.status === 'in_progress' && (
-                    <span className="status-badge in-progress">
-                      In progress ({setProg.studiedCount}/{setProg.totalCount})
-                    </span>
-                  )}
-                  {setProg.status === 'not_started' && (
-                    <span className="status-badge not-started">
-                      Not started ({s.wordCount})
-                    </span>
-                  )}
+                  <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: 'var(--text-primary)' }}>
+                    Idioms &amp; Phrases (A–Z)
+                  </h3>
+                  <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+                    {IDIOMS_LETTERS_META.length} letter sections · {IDIOMS_TOTAL_CATALOG_WORDS} total phrases organized by importance tiers
+                  </p>
                 </div>
+                <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-secondary)' }}>
+                  {idiomsOnlyProg.studiedCount} / {idiomsOnlyProg.totalCount} studied
+                </span>
               </div>
-            );
-          })}
 
-          {(() => {
-            const favCount = favourites.getFavouriteCount(activeSource);
-            const favSets = getFavouriteSetCount(favCount);
-            return (
-              <div
-                onClick={() => onOpenFavourites(activeSource)}
-                style={{
-                  backgroundColor: '#fffbeb',
-                  border: '1px solid #fcd34d',
-                  borderRadius: 'var(--radius-md)',
-                  padding: '14px 12px',
-                  cursor: 'pointer',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  gap: '8px',
-                  transition: 'all 0.15s ease',
-                  boxShadow: 'var(--shadow-sm)'
-                }}
-                onMouseEnter={(e) => {
-                  warmSource();
-                  e.currentTarget.style.borderColor = '#f59e0b';
-                  e.currentTarget.style.transform = 'translateY(-1px)';
-                }}
-                onTouchStart={warmSource}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.borderColor = '#fcd34d';
-                  e.currentTarget.style.transform = 'none';
-                }}
-              >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                  <Star size={16} fill="#f59e0b" color="#f59e0b" />
-                  <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
-                    Favourite Words
-                  </span>
-                </div>
-                <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
-                  {favCount > 0
-                    ? `${favCount} word${favCount === 1 ? '' : 's'} · ${favSets} set${favSets === 1 ? '' : 's'}`
-                    : 'No words yet · Tap ☆ on a card'}
-                </div>
+              <div className="home-set-grid">
+                {IDIOMS_LETTERS_META.map(letterMeta => {
+                  const letterWordIds = getIdiomLetterWordIds(letterMeta.letter);
+                  const letterProg = progress.getIdsProgress(letterWordIds);
+                  const tierInfo =
+                    letterMeta.totalTiers === 1
+                      ? `${letterMeta.totalSets} set`
+                      : `${letterMeta.totalTiers} tiers · ${letterMeta.totalSets} sets`;
+
+                  if (!letterMeta.ready) {
+                    return (
+                      <div
+                        key={letterMeta.letter}
+                        style={{
+                          backgroundColor: '#f8fafc',
+                          border: '1px solid var(--border-color)',
+                          borderRadius: 'var(--radius-md)',
+                          padding: '14px 12px',
+                          display: 'flex',
+                          flexDirection: 'column',
+                          gap: '8px',
+                          opacity: 0.72,
+                          cursor: 'default'
+                        }}
+                      >
+                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                          <span style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-secondary)' }}>
+                            Letter {letterMeta.letter}
+                          </span>
+                        </div>
+                        <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                          {letterMeta.totalWords} phrase{letterMeta.totalWords === 1 ? '' : 's'} · {tierInfo}
+                        </div>
+                        <div>
+                          <span className="status-badge not-started">
+                            Coming in next batch
+                          </span>
+                        </div>
+                      </div>
+                    );
+                  }
+
+                  return (
+                    <div
+                      key={letterMeta.letter}
+                      onClick={() => onSelectLetter(letterMeta.letter)}
+                      onMouseEnter={warmSource}
+                      onTouchStart={warmSource}
+                      style={{
+                        backgroundColor: '#ffffff',
+                        border: letterProg.status === 'completed'
+                          ? '1px solid #86efac'
+                          : '1px solid var(--border-color)',
+                        borderRadius: 'var(--radius-md)',
+                        padding: '14px 12px',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '8px',
+                        transition: 'all 0.15s ease',
+                        boxShadow: 'var(--shadow-sm)'
+                      }}
+                      onMouseOver={(e) => {
+                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
+                        e.currentTarget.style.transform = 'translateY(-1px)';
+                      }}
+                      onMouseOut={(e) => {
+                        e.currentTarget.style.borderColor = letterProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
+                        e.currentTarget.style.transform = 'none';
+                      }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                        <span style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-primary)' }}>
+                          Letter {letterMeta.letter}
+                        </span>
+                        {letterProg.status === 'completed' && (
+                          <CheckCircle2 size={16} color="var(--success)" />
+                        )}
+                      </div>
+
+                      <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                        {letterMeta.totalWords} phrase{letterMeta.totalWords === 1 ? '' : 's'} · {tierInfo}
+                      </div>
+
+                      <div>
+                        {letterProg.status === 'completed' && (
+                          <span className="status-badge completed">
+                            Completed ({letterProg.studiedCount}/{letterProg.totalCount})
+                          </span>
+                        )}
+                        {letterProg.status === 'in_progress' && (
+                          <span className="status-badge in-progress">
+                            In progress ({letterProg.studiedCount}/{letterProg.totalCount})
+                          </span>
+                        )}
+                        {letterProg.status === 'not_started' && (
+                          <span className="status-badge not-started">
+                            Not started ({letterMeta.totalWords})
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+
+                {(() => {
+                  const favCount = favourites.getFavouriteCount('idioms');
+                  const favSets = getFavouriteSetCount(favCount);
+                  return (
+                    <div
+                      onClick={() => onOpenFavourites('idioms')}
+                      style={{
+                        backgroundColor: '#fffbeb',
+                        border: '1px solid #fcd34d',
+                        borderRadius: 'var(--radius-md)',
+                        padding: '14px 12px',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '8px',
+                        transition: 'all 0.15s ease',
+                        boxShadow: 'var(--shadow-sm)'
+                      }}
+                      onMouseEnter={(e) => {
+                        warmSource();
+                        e.currentTarget.style.borderColor = '#f59e0b';
+                        e.currentTarget.style.transform = 'translateY(-1px)';
+                      }}
+                      onTouchStart={warmSource}
+                      onMouseLeave={(e) => {
+                        e.currentTarget.style.borderColor = '#fcd34d';
+                        e.currentTarget.style.transform = 'none';
+                      }}
+                    >
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                        <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                        <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
+                          Favourite Idioms
+                        </span>
+                      </div>
+                      <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
+                        {favCount > 0
+                          ? `${favCount} phrase${favCount === 1 ? '' : 's'} · ${favSets} set${favSets === 1 ? '' : 's'}`
+                          : 'No phrases yet · Tap ☆ on a card'}
+                      </div>
+                    </div>
+                  );
+                })()}
               </div>
-            );
-          })()}
-        </div>
+            </div>
+
+            {/* Section 2: Foreign Phrases */}
+            <div style={{
+              borderTop: '1px solid var(--border-color)',
+              paddingTop: '18px',
+              display: 'flex',
+              flexDirection: 'column',
+              gap: '12px'
+            }}>
+              <div style={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'baseline',
+                flexWrap: 'wrap',
+                gap: '8px',
+                padding: '0 2px'
+              }}>
+                <div>
+                  <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: 'var(--text-primary)' }}>
+                    Foreign Phrases
+                  </h3>
+                  <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
+                    Essential Latin, French, Greek, Italian &amp; Spanish expressions
+                  </p>
+                </div>
+                <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-secondary)' }}>
+                  {foreignOnlyProg.studiedCount} / {foreignOnlyProg.totalCount} studied
+                </span>
+              </div>
+
+              <div className="home-set-grid">
+                {FOREIGN_SETS_META.map(s => {
+                  const setProg = progress.getSetProgress('foreign', s.setNumber);
+                  return (
+                    <div
+                      key={s.setNumber}
+                      onClick={() => onSelectSet('foreign', s.setNumber)}
+                      onMouseEnter={warmSource}
+                      onTouchStart={warmSource}
+                      style={{
+                        backgroundColor: '#ffffff',
+                        border: setProg.status === 'completed'
+                          ? '1px solid #86efac'
+                          : '1px solid var(--border-color)',
+                        borderRadius: 'var(--radius-md)',
+                        padding: '14px 12px',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '8px',
+                        transition: 'all 0.15s ease',
+                        boxShadow: 'var(--shadow-sm)',
+                        minWidth: 0
+                      }}
+                      onMouseOver={(e) => {
+                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
+                        e.currentTarget.style.transform = 'translateY(-1px)';
+                      }}
+                      onMouseOut={(e) => {
+                        e.currentTarget.style.borderColor = setProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
+                        e.currentTarget.style.transform = 'none';
+                      }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                        <span style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-primary)' }}>
+                          Set {s.setNumber}
+                        </span>
+                        {setProg.status === 'completed' && (
+                          <CheckCircle2 size={16} color="var(--success)" />
+                        )}
+                      </div>
+
+                      <div
+                        style={{
+                          fontSize: '0.78rem',
+                          color: 'var(--text-muted)',
+                          whiteSpace: 'nowrap',
+                          overflow: 'hidden',
+                          textOverflow: 'ellipsis'
+                        }}
+                        title={s.rangeLabel}
+                      >
+                        {s.rangeLabel}
+                      </div>
+
+                      <div>
+                        {setProg.status === 'completed' && (
+                          <span className="status-badge completed">
+                            Completed ({setProg.studiedCount}/{setProg.totalCount})
+                          </span>
+                        )}
+                        {setProg.status === 'in_progress' && (
+                          <span className="status-badge in-progress">
+                            In progress ({setProg.studiedCount}/{setProg.totalCount})
+                          </span>
+                        )}
+                        {setProg.status === 'not_started' && (
+                          <span className="status-badge not-started">
+                            Not started ({s.wordCount})
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+
+                {(() => {
+                  const favCount = favourites.getFavouriteCount('foreign');
+                  const favSets = getFavouriteSetCount(favCount);
+                  return (
+                    <div
+                      onClick={() => onOpenFavourites('foreign')}
+                      style={{
+                        backgroundColor: '#fffbeb',
+                        border: '1px solid #fcd34d',
+                        borderRadius: 'var(--radius-md)',
+                        padding: '14px 12px',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '8px',
+                        transition: 'all 0.15s ease',
+                        boxShadow: 'var(--shadow-sm)'
+                      }}
+                      onMouseEnter={(e) => {
+                        warmSource();
+                        e.currentTarget.style.borderColor = '#f59e0b';
+                        e.currentTarget.style.transform = 'translateY(-1px)';
+                      }}
+                      onTouchStart={warmSource}
+                      onMouseLeave={(e) => {
+                        e.currentTarget.style.borderColor = '#fcd34d';
+                        e.currentTarget.style.transform = 'none';
+                      }}
+                    >
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                        <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                        <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
+                          Favourite Foreign
+                        </span>
+                      </div>
+                      <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
+                        {favCount > 0
+                          ? `${favCount} phrase${favCount === 1 ? '' : 's'} · ${favSets} set${favSets === 1 ? '' : 's'}`
+                          : 'No phrases yet · Tap ☆ on a card'}
+                      </div>
+                    </div>
+                  );
+                })()}
+              </div>
+            </div>
+          </>
+        ) : (
+          /* Standard Book Set Grid */
+          <div className="home-set-grid">
+            {sets.map(s => {
+              const setProg = progress.getSetProgress(activeTab, s.setNumber);
+
+              return (
+                <div
+                  key={s.setNumber}
+                  onClick={() => onSelectSet(activeTab, s.setNumber)}
+                  style={{
+                    backgroundColor: '#ffffff',
+                    border: setProg.status === 'completed'
+                      ? '1px solid #86efac'
+                      : '1px solid var(--border-color)',
+                    borderRadius: 'var(--radius-md)',
+                    padding: '14px 12px',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '8px',
+                    transition: 'all 0.15s ease',
+                    boxShadow: 'var(--shadow-sm)'
+                  }}
+                  onMouseEnter={(e) => {
+                    warmSource();
+                    e.currentTarget.style.borderColor = 'var(--accent-primary)';
+                    e.currentTarget.style.transform = 'translateY(-1px)';
+                  }}
+                  onTouchStart={warmSource}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.borderColor = setProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
+                    e.currentTarget.style.transform = 'none';
+                  }}
+                >
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                    <span style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-primary)' }}>
+                      Set {s.setNumber}
+                    </span>
+                    {setProg.status === 'completed' && (
+                      <CheckCircle2 size={16} color="var(--success)" />
+                    )}
+                  </div>
+
+                  <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                    Words {s.startWordIndex}–{s.endWordIndex}
+                  </div>
+
+                  <div>
+                    {setProg.status === 'completed' && (
+                      <span className="status-badge completed">
+                        Completed ({setProg.studiedCount}/{setProg.totalCount})
+                      </span>
+                    )}
+                    {setProg.status === 'in_progress' && (
+                      <span className="status-badge in-progress">
+                        In progress ({setProg.studiedCount}/{setProg.totalCount})
+                      </span>
+                    )}
+                    {setProg.status === 'not_started' && (
+                      <span className="status-badge not-started">
+                        Not started ({s.wordCount})
+                      </span>
+                    )}
+                  </div>
+                </div>
+              );
+            })}
+
+            {(() => {
+              const favCount = favourites.getFavouriteCount(activeTab);
+              const favSets = getFavouriteSetCount(favCount);
+              return (
+                <div
+                  onClick={() => onOpenFavourites(activeTab)}
+                  style={{
+                    backgroundColor: '#fffbeb',
+                    border: '1px solid #fcd34d',
+                    borderRadius: 'var(--radius-md)',
+                    padding: '14px 12px',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '8px',
+                    transition: 'all 0.15s ease',
+                    boxShadow: 'var(--shadow-sm)'
+                  }}
+                  onMouseEnter={(e) => {
+                    warmSource();
+                    e.currentTarget.style.borderColor = '#f59e0b';
+                    e.currentTarget.style.transform = 'translateY(-1px)';
+                  }}
+                  onTouchStart={warmSource}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.borderColor = '#fcd34d';
+                    e.currentTarget.style.transform = 'none';
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                    <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
+                      Favourite Words
+                    </span>
+                  </div>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
+                    {favCount > 0
+                      ? `${favCount} word${favCount === 1 ? '' : 's'} · ${favSets} set${favSets === 1 ? '' : 's'}`
+                      : 'No words yet · Tap ☆ on a card'}
+                  </div>
+                </div>
+              );
+            })()}
+          </div>
+        )}
       </section>
     </div>
   );

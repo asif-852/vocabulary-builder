@@ -73,8 +73,7 @@ export function useStudyProgress() {
     });
   }, [saveToStorage]);
 
-  const getSetProgress = useCallback((sourceId: VocabSourceId, setNumber: number): SetProgressInfo => {
-    const wordIds = getSetWordIds(sourceId, setNumber);
+  const getIdsProgress = useCallback((wordIds: string[]): SetProgressInfo => {
     const totalCount = wordIds.length;
     if (totalCount === 0) {
       return { studiedCount: 0, totalCount: 0, status: 'not_started', percentage: 0 };
@@ -97,6 +96,10 @@ export function useStudyProgress() {
     const percentage = Math.round((studiedCount / totalCount) * 100);
     return { studiedCount, totalCount, status, percentage };
   }, [studiedWordIds]);
+
+  const getSetProgress = useCallback((sourceId: VocabSourceId, setNumber: number): SetProgressInfo => {
+    return getIdsProgress(getSetWordIds(sourceId, setNumber));
+  }, [getIdsProgress]);
 
   const getSourceProgress = useCallback((sourceId: VocabSourceId): SourceProgressInfo => {
     const wordIds = getSourceWordIds(sourceId);
@@ -140,6 +143,7 @@ export function useStudyProgress() {
     isWordStudied,
     markWordStudied,
     markMultipleWordsStudied,
+    getIdsProgress,
     getSetProgress,
     getSourceProgress,
     resetSourceProgress,
