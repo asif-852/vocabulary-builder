@@ -116,7 +116,7 @@ export const SOURCES_INFO: Record<VocabSourceId, SourceInfo> = {
     totalSets: PREPOSITIONS_SETS_META.length,
     wordsPerSet: 25,
     lastSetWords: PREPOSITIONS_SETS_META[PREPOSITIONS_SETS_META.length - 1]?.wordCount ?? 0,
-    description: 'Essential A–Z appropriate prepositions with usage patterns (sb/sth) & practice'
+    description: 'Essential appropriate prepositions'
   }
 };
 
@@ -174,18 +174,15 @@ export function formatSourceSetLabel(sourceId: VocabSourceId, setNumber: number,
       return `Letter ${setMeta.letter}`;
     }
     if (letterMeta.totalTiers === 1) {
-      return `Letter ${setMeta.letter} · Set ${setMeta.tierSetNumber}`;
+      return `Letter ${setMeta.letter} | Set ${setMeta.tierSetNumber}`;
     }
-    return `Letter ${setMeta.letter} · Tier ${setMeta.tier} · Set ${setMeta.tierSetNumber}`;
+    return `Letter ${setMeta.letter} | Tier ${setMeta.tier} | Set ${setMeta.tierSetNumber}`;
   }
   if (sourceId === 'prepositions') {
     const setMeta = getPrepositionSetMeta(setNumber);
     if (!setMeta) return `Set ${setNumber}`;
     const letterMeta = getPrepositionLetterMeta(setMeta.letter);
     if (!letterMeta) return `Set ${setNumber}`;
-    if (letterMeta.totalSets === 1) {
-      return letterMeta.displayLabel;
-    }
     return `${letterMeta.displayLabel} · Set ${setMeta.letterSetNumber}`;
   }
   return `Set ${setNumber}`;

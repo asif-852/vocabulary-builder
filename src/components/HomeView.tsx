@@ -13,10 +13,7 @@ import {
   IDIOMS_LETTERS_META,
   IDIOMS_TOTAL_CATALOG_WORDS
 } from '../data/idiomsMeta';
-import {
-  PREPOSITIONS_LETTERS_META,
-  PREPOSITIONS_TOTAL_WORDS
-} from '../data/prepositionsMeta';
+import { PREPOSITIONS_LETTERS_META } from '../data/prepositionsMeta';
 import { prefetchSourceWords } from '../data/index';
 import { getFavouriteSetCount } from '../data/favourites';
 import { useStudyProgress } from '../hooks/useStudyProgress';
@@ -342,7 +339,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               }}>
                 <div>
                   <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: 'var(--text-primary)' }}>
-                    Idioms &amp; Phrases (A–Z)
+                    English Idioms &amp; Phrases (A–Z)
                   </h3>
                   <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
                     {IDIOMS_TOTAL_CATALOG_WORDS} total phrases organized by importance tiers
@@ -643,30 +640,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
           </>
         ) : activeTab === 'prepositions' ? (
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
-            <div style={{
-              display: 'flex',
-              justifyContent: 'space-between',
-              alignItems: 'baseline',
-              flexWrap: 'wrap',
-              gap: '8px',
-              padding: '0 2px'
-            }}>
-              <div>
-                <h3 style={{ fontSize: '1.05rem', fontWeight: 700, color: 'var(--text-primary)' }}>
-                  Appropriate Preposition (A–Z)
-                </h3>
-                <p className="prep-legend" style={{ marginTop: '2px' }}>
-                  {PREPOSITIONS_TOTAL_WORDS} total entries · sets of 25 · sb = somebody · sth = something
-                </p>
-              </div>
-              <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-secondary)' }}>
-                {sourceProg.studiedCount} / {sourceProg.totalCount} studied
-              </span>
-            </div>
-
-            <div className="home-set-grid">
-              {PREPOSITIONS_LETTERS_META.map(letterMeta => {
+          <div className="home-set-grid">
+            {PREPOSITIONS_LETTERS_META.map(letterMeta => {
                 const letterWordIds = getPrepositionLetterWordIds(letterMeta.letter);
                 const letterProg = progress.getIdsProgress(letterWordIds);
 
@@ -776,7 +751,6 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   </div>
                 );
               })()}
-            </div>
           </div>
         ) : (
           /* Standard Book Set Grid */

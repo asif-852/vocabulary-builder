@@ -102,7 +102,7 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
               {meta.totalWords} {meta.totalWords === 1 ? 'entry' : 'entries'} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
             </p>
             <p className="prep-legend" style={{ marginTop: '2px' }}>
-              sb = somebody · sth = something
+              Notice: sb = somebody · sth = something
             </p>
           </div>
 

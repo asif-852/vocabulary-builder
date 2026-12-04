@@ -373,7 +373,8 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             </h2>
           ) : (
             <h2
-              style={{
+              className={isPhrase ? 'phrase-expression-heading' : undefined}
+              style={isPhrase ? undefined : {
                 fontSize: '2rem',
                 fontWeight: 700,
                 color: 'var(--text-primary)',
@@ -389,8 +390,14 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
           {/* Inline Bangla meaning: only visible when explanation is ON */}
           {explanationOn && currentWord.meaningBn && (
             <span
-              className={isPrep ? 'bangla-text prep-bangla-inline' : 'bangla-text'}
-              style={isPrep ? undefined : {
+              className={
+                isPrep
+                  ? 'bangla-text prep-bangla-inline'
+                  : isPhrase
+                  ? 'bangla-text phrase-bangla-inline'
+                  : 'bangla-text'
+              }
+              style={isPrep || isPhrase ? undefined : {
                 fontSize: '1.25rem',
                 color: '#334155',
                 fontWeight: 500

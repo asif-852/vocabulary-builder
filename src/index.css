@@ -747,6 +747,25 @@ button {
   line-height: 1.4;
 }
 
+.phrase-expression-heading {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  margin: 0;
+  padding: 0;
+  line-height: 1.25;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.phrase-bangla-inline {
+  font-size: 1.25rem;
+  color: #334155;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
 .prep-disambiguator {
   margin-top: 8px;
   font-size: 0.85rem;
@@ -783,6 +802,18 @@ button {
 
   .prep-bangla-inline {
     font-size: 1.05rem;
+  }
+
+  .phrase-expression-heading {
+    font-size: 1.38rem;
+    line-height: 1.4;
+    width: 100%;
+  }
+
+  .phrase-bangla-inline {
+    font-size: 1.05rem;
+    flex-basis: 100%;
+    display: block;
   }
 }
 

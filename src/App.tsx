@@ -216,11 +216,7 @@ export const App: React.FC = () => {
     const meta = getPrepositionLetterMeta(letter);
     if (!meta || meta.sets.length === 0) return;
     handleSelectSource('prepositions');
-    if (meta.totalSets === 1 && meta.sets[0]) {
-      navigateTo({ type: 'set_hub', sourceId: 'prepositions', setNumber: meta.sets[0].setNumber });
-    } else {
-      navigateTo({ type: 'letter_hub', sourceId: 'prepositions', letter: meta.letter });
-    }
+    navigateTo({ type: 'letter_hub', sourceId: 'prepositions', letter: meta.letter });
   };
 
   const handleStartStudy = (sourceId: VocabSourceId, setNumber: number, fav?: boolean) => {
@@ -304,12 +300,12 @@ export const App: React.FC = () => {
               const isMultiSetIdiomLetter = Boolean(idiomLetterMeta && idiomLetterMeta.totalSets > 1);
               const prepSetMeta = view.sourceId === 'prepositions' && !view.fav ? getPrepositionSetMeta(view.setNumber) : undefined;
               const prepLetterMeta = prepSetMeta ? getPrepositionLetterMeta(prepSetMeta.letter) : undefined;
-              const isMultiSetPrepLetter = Boolean(prepLetterMeta && prepLetterMeta.totalSets > 1);
+              const hasPrepLetterHub = Boolean(prepLetterMeta);
               const setHubBackLabel = view.fav
                 ? 'Back to Favourites'
                 : isMultiSetIdiomLetter && idiomLetterMeta
                 ? `Back to Letter ${idiomLetterMeta.letter}`
-                : isMultiSetPrepLetter && prepLetterMeta
+                : hasPrepLetterHub && prepLetterMeta
                 ? `Back to ${prepLetterMeta.displayLabel}`
                 : view.sourceId === 'idioms' || view.sourceId === 'foreign'
                 ? 'Back to Idioms & Phrases'
@@ -330,7 +326,7 @@ export const App: React.FC = () => {
                         navigateTo({ type: 'fav_hub', sourceId: view.sourceId });
                       } else if (isMultiSetIdiomLetter && idiomLetterMeta) {
                         navigateTo({ type: 'letter_hub', sourceId: 'idioms', letter: idiomLetterMeta.letter });
-                      } else if (isMultiSetPrepLetter && prepLetterMeta) {
+                      } else if (hasPrepLetterHub && prepLetterMeta) {
                         navigateTo({ type: 'letter_hub', sourceId: 'prepositions', letter: prepLetterMeta.letter });
                       } else {
                         handleSelectSource(view.sourceId === 'foreign' ? 'idioms' : view.sourceId);
