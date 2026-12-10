@@ -156,7 +156,7 @@ def main() -> int:
     w(r"\begin{center}")
     w(r"  {\LARGE\textbf{GROUP VERBS \& PHRASAL VERBS}}\\[3pt]")
     w(r"  {\large\textbf{Enhanced Exam \& Everyday Reference Edition}}\\[4pt]")
-    w(r"  {\small Comprehensive Bilingual (English -- Bangla) Compilation Built on \textit{Master English} + Modern Exam \& Everyday Corpus}")
+    w(r"  {\small Comprehensive Bilingual (English -- Bangla) Compilation Built on Core Exam + Modern Everyday Corpus}")
     w(r"\end{center}")
     w(r"\vspace{2pt}\noindent\rule{\linewidth}{1.2pt}\par\vspace{6pt}")
     w("")
@@ -164,7 +164,7 @@ def main() -> int:
     # Summary Table
     w(r"\noindent\begin{tabularx}{\linewidth}{@{}l X l X@{}}")
     w(r"\toprule")
-    w(rf"\textbf{{Total Group Verbs:}} & {meta['totalEntries']} & \textbf{{Master English Core:}} & {meta['masterEnglishCoreEntries']} (100\% preserved) \\")
+    w(rf"\textbf{{Total Group Verbs:}} & {meta['totalEntries']} & \textbf{{Core Exam Entries:}} & {meta['coreExamEntries']} (100\% preserved) \\")
     w(rf"\textbf{{Total Numbered Senses:}} & {meta['totalSenses']} & \textbf{{Newly Added Entries:}} & {meta['newlyAddedEntries']} (practical \& exam verbs) \\")
     w(rf"\textbf{{Multi-Meaning Entries:}} & {meta['multiSenseEntries']} & \textbf{{Major Verb Families:}} & {meta['majorVerbFamilies']} (≥ 3 entries each) \\")
     w(r"\bottomrule")

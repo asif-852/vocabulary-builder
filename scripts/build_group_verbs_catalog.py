@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ENHANCED_JSON = ROOT / "scripts" / "group_verbs_enhanced.json"
-MASTER_MCQS_JSON = ROOT / "scripts" / "group_verbs_master_mcqs.json"
+EXAM_MCQS_JSON = ROOT / "scripts" / "group_verbs_exam_mcqs.json"
 APP_BATCHES_GLOB = str(ROOT / "scripts" / "group_verbs_app_batches" / "app_*.json")
 BN_BATCHES_GLOB = str(ROOT / "scripts" / "group_verbs_bn_batches" / "bn_*.json")
 MCQ_OVERRIDES_GLOB = str(ROOT / "scripts" / "group_verbs_mcq_overrides" / "mcq_*.json")
@@ -76,8 +76,8 @@ def rebalance_mcq_options(sc: dict, seed_key: str) -> dict:
 def main() -> None:
     with open(ENHANCED_JSON, encoding="utf-8") as f:
         enh = json.load(f)
-    with open(MASTER_MCQS_JSON, encoding="utf-8") as f:
-        master_mcqs = json.load(f)
+    with open(EXAM_MCQS_JSON, encoding="utf-8") as f:
+        exam_mcqs = json.load(f)
 
     app_data: dict[str, dict] = {}
     for p in sorted(glob.glob(APP_BATCHES_GLOB)):
@@ -104,8 +104,8 @@ def main() -> None:
         for hw, payload in ov_obj.items():
             if hw in mcq_overrides:
                 raise ValueError(f"Duplicate headword across MCQ overrides: {hw}")
-            if hw in master_mcqs:
-                raise ValueError(f"Override headword also exists in master_mcqs: {hw}")
+            if hw in exam_mcqs:
+                raise ValueError(f"Override headword also exists in exam_mcqs: {hw}")
             mcq_overrides[hw] = payload
 
     tiers_data: dict[str, int] = {}
@@ -228,7 +228,7 @@ def main() -> None:
                     if len(senses) == 1:
                         mcq = (
                             single_fixes.get(headword)
-                            or master_mcqs.get(headword)
+                            or exam_mcqs.get(headword)
                             or mcq_overrides.get(headword)
                             or app_entry.get("sentenceCompletion")
                         )

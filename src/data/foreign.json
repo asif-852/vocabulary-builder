@@ -6,6 +6,7 @@
     "indexInSource": 1,
     "word": "À la mode",
     "origin": "French",
+    "grammarRole": "adverb",
     "meaningBn": "চলতি ফ্যাশন বা রীতি অনুযায়ী; আধুনিক ও কেতাদুরস্ত",
     "meaningEn": "In or according to the current fashion; stylish and up to date",
     "synonyms": [
@@ -31,6 +32,7 @@
     "indexInSource": 2,
     "word": "A posteriori",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "কার্য থেকে কারণের দিকে যুক্তি প্রয়োগ করে প্রাপ্ত; পূর্বানুমানের বদলে প্রত্যক্ষ অভিজ্ঞতা বা পর্যবেক্ষণলব্ধ",
     "meaningEn": "Reasoning from observed facts or effects back to their causes; based on experience or empirical observation rather than prior theory",
     "synonyms": [
@@ -55,6 +57,7 @@
     "indexInSource": 3,
     "word": "A priori",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "কারণ থেকে কার্যের দিকে যুক্তি প্রয়োগ করে প্রাপ্ত; প্রত্যক্ষ অভিজ্ঞতা বা প্রমাণের আগেই তত্ত্ব বা অনুমানের ভিত্তিতে গৃহীত",
     "meaningEn": "Reasoning from general principles or causes to expected effects; known or assumed prior to empirical observation or experience",
     "synonyms": [
@@ -79,6 +82,7 @@
     "indexInSource": 4,
     "word": "À propos",
     "origin": "French",
+    "grammarRole": "adjective",
     "meaningBn": "প্রাসঙ্গিক, যথাযথ ও সুসঙ্গত; কোনো বিষয়ে বা প্রসঙ্গে",
     "meaningEn": "Relevant, appropriate, and directly to the point; with reference to or concerning",
     "synonyms": [
@@ -104,6 +108,7 @@
     "indexInSource": 5,
     "word": "Ab initio",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "শুরু থেকেই; প্রথম থেকে বা সূচনালগ্ন হতে",
     "meaningEn": "From the very beginning; in law, from the inception of an agreement or act",
     "synonyms": [
@@ -129,6 +134,7 @@
     "indexInSource": 6,
     "word": "Ab intra",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "ভেতর থেকে; বাইরের বদলে অভ্যন্তরীণ উৎস থেকে সৃষ্ট বা পরিচালিত",
     "meaningEn": "From within; originating from the inside rather than from an external source",
     "synonyms": [
@@ -153,6 +159,7 @@
     "indexInSource": 7,
     "word": "Ab invito",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "অনিচ্ছা সত্ত্বেও; ইচ্ছার বিরুদ্ধে বা অনিচ্ছাকৃতভাবে",
     "meaningEn": "Unwillingly; reluctantly or against one's will",
     "synonyms": [
@@ -178,6 +185,7 @@
     "indexInSource": 8,
     "word": "Ab origine",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "উৎপত্তি থেকে; একেবারে আদি বা সূচনালগ্ন থেকে",
     "meaningEn": "From the origin or earliest beginning",
     "synonyms": [
@@ -202,6 +210,7 @@
     "indexInSource": 9,
     "word": "Ab ovo",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "একেবারে গোড়া বা শুরু থেকে (অনেক সময় বিরক্তিকরভাবে অতি দূর অতীত থেকে)",
     "meaningEn": "From the very beginning (literally 'from the egg'); often used of an account or narrative started tediously far back",
     "synonyms": [
@@ -227,6 +236,7 @@
     "indexInSource": 10,
     "word": "Ad hoc",
     "origin": "Latin",
+    "grammarRole": "adjective",
     "meaningBn": "কোনো বিশেষ বা তাৎক্ষণিক উদ্দেশ্যে গঠিত বা গৃহীত; তদর্থক (স্থায়ী ব্যবস্থার অংশ নয় এমন)",
     "meaningEn": "Created, arranged, or done for a particular, immediate purpose only, rather than as part of a permanent plan",
     "synonyms": [
@@ -251,6 +261,7 @@
     "indexInSource": 11,
     "word": "Ad hominem",
     "origin": "Latin",
+    "grammarRole": "adjective",
     "meaningBn": "যুক্তির বিষয়বস্তুর বদলে ব্যক্তির চরিত্র, উদ্দেশ্য বা ব্যক্তিগত বৈশিষ্ট্যকে আক্রমণ করে এমন; ব্যক্তিগত বা ব্যক্তিকেন্দ্রিক",
     "meaningEn": "Directed against a person's character or motives rather than the position or argument they are maintaining; personal",
     "synonyms": [
@@ -274,6 +285,7 @@
     "indexInSource": 12,
     "word": "Ad infinitum",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "সীমাহীনভাবে; অনির্দিষ্টকাল বা অনন্তকাল পর্যন্ত; অবিরামভাবে",
     "meaningEn": "Again and again in the same way; without end or limit; forever",
     "synonyms": [
@@ -299,6 +311,7 @@
     "indexInSource": 13,
     "word": "Ad interim",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "অন্তর্বর্তীকালীন; মধ্যবর্তী সময়ের জন্য বা আপাতত",
     "meaningEn": "For the intervening time; in the meantime; temporary or provisional until a permanent arrangement is made",
     "synonyms": [
@@ -324,6 +337,7 @@
     "indexInSource": 14,
     "word": "Ad libitum (ad lib.)",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "নিজের ইচ্ছামতো, যতটুকু খুশি ততটুকু; তাৎক্ষণিকভাবে বা পূর্বপ্রস্তুতি ছাড়াই স্বতঃস্ফূর্তভাবে",
     "meaningEn": "At one's pleasure; as much or as often as desired; spoken or performed spontaneously without prior preparation",
     "synonyms": [
@@ -349,6 +363,7 @@
     "indexInSource": 15,
     "word": "Ad nauseam",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "অসহ্য বা বিরক্তিকর পর্যায় পর্যন্ত; বারবার পুনরাবৃত্তির ফলে বিতৃষ্ণা জন্মানো পর্যন্ত",
     "meaningEn": "To a sickening, tedious, or excessive degree, especially through constant repetition",
     "synonyms": [
@@ -372,6 +387,7 @@
     "indexInSource": 16,
     "word": "Ad referendum",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "অধিকতর বিবেচনা বা উচ্চতর কর্তৃপক্ষের চূড়ান্ত অনুমোদনের সাপেক্ষে; পরবর্তী বিবেচনার জন্য",
     "meaningEn": "For further consideration; accepted or signed provisionally, subject to referral and final approval by a higher authority",
     "synonyms": [
@@ -397,6 +413,7 @@
     "indexInSource": 17,
     "word": "Ad valorem",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "পণ্যের মূল্য অনুসারে বা মূল্যের অনুপাতে (বিশেষত কর বা শুল্কের ক্ষেত্রে)",
     "meaningEn": "In proportion to the estimated value of the goods or transaction concerned, especially of a tax or duty",
     "synonyms": [
@@ -421,6 +438,7 @@
     "indexInSource": 18,
     "word": "Ad verbum",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "অক্ষরে অক্ষরে; হুবহু বা প্রতিটি শব্দ ঠিক রেখে",
     "meaningEn": "Word for word; verbatim; reproducing the exact words",
     "synonyms": [
@@ -445,6 +463,7 @@
     "indexInSource": 19,
     "word": "Adieu",
     "origin": "French",
+    "grammarRole": "clause",
     "meaningBn": "বিদায়; বিদায় সম্ভাষণ ('bid adieu' অর্থে বিদায় জানানো)",
     "meaningEn": "Goodbye or farewell, used either at parting or as a noun meaning a farewell (as in 'bid adieu')",
     "synonyms": [
@@ -469,6 +488,7 @@
     "indexInSource": 20,
     "word": "Affidavit",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "হলফনামা বা শপথপত্র; আদালতে প্রমাণ বা আইনি কাজে ব্যবহারের জন্য শপথপূর্বক লিখিত বিবৃতি",
     "meaningEn": "A written statement confirmed by oath or affirmation, for use as evidence in court or formal legal proceedings",
     "synonyms": [
@@ -492,6 +512,7 @@
     "indexInSource": 21,
     "word": "Alma mater",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "যে স্কুল, কলেজ বা বিশ্ববিদ্যালয়ে কেউ আগে পড়াশোনা করেছে (নিজের প্রাক্তন শিক্ষাপ্রতিষ্ঠান); আক্ষরিক অর্থে ধাত্রীমাতা বা লালনকারী জননী",
     "meaningEn": "The school, college, or university that one once attended; literally, a nourishing or fostering mother",
     "synonyms": [],
@@ -513,6 +534,7 @@
     "indexInSource": 22,
     "word": "Alter ego",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "নিজের দ্বিতীয় সত্তা বা বিকল্প ব্যক্তিত্ব; একান্ত অন্তরঙ্গ ও প্রাণের বন্ধু",
     "meaningEn": "A second self or alternative personality; an intimate and trusted friend who feels like another version of oneself",
     "synonyms": [
@@ -538,6 +560,7 @@
     "indexInSource": 23,
     "word": "Alter idem",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "ঠিক অনুরূপ আরেকটি; হুবহু একই রকম বা অবিকল প্রতিরূপ",
     "meaningEn": "Another thing or person that is precisely the same; an exact counterpart or duplicate",
     "synonyms": [
@@ -562,6 +585,7 @@
     "indexInSource": 24,
     "word": "Amicus curiae",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "আদালতের বন্ধু; মামলার পক্ষভুক্ত না থেকেও আদালতকে আইনি মতামত বা তথ্য দিয়ে সহায়তাকারী নিরপেক্ষ পরামর্শদাতা (আইনজ্ঞ, ব্যক্তি বা সংস্থা)",
     "meaningEn": "An impartial adviser (literally 'friend of the court'), not a party to a case, invited or permitted by a court to assist it with legal expertise or information",
     "synonyms": [],
@@ -583,6 +607,7 @@
     "indexInSource": 25,
     "word": "Anno Christi",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "যিশু খ্রিস্টের অব্দে (খ্রিস্টের জন্মবর্ষ থেকে গণিত অব্দ বা খ্রিস্টাব্দে)",
     "meaningEn": "In the year of Christ (indicating a year reckoned from the birth of Jesus Christ; abbreviated A.C.)",
     "synonyms": [],
@@ -604,6 +629,7 @@
     "indexInSource": 26,
     "word": "Anno Domini",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "খ্রিস্টাব্দে; যিশু খ্রিস্টের জন্মবর্ষ থেকে গণিত অব্দে",
     "meaningEn": "In the year of our Lord; used to indicate a year of the Christian era after the traditional date of the birth of Jesus Christ (commonly abbreviated A.D.)",
     "synonyms": [],
@@ -625,6 +651,7 @@
     "indexInSource": 27,
     "word": "Ante meridiem (a.m.)",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "দুপুরের আগে; মধ্যরাত থেকে মধ্যাহ্নের মধ্যবর্তী সময়।",
     "meaningEn": "Before noon; in the period between midnight and midday.",
     "synonyms": [],
@@ -646,6 +673,7 @@
     "indexInSource": 28,
     "word": "Au contraire",
     "origin": "French",
+    "grammarRole": "adverb",
     "meaningBn": "বিপরীতপক্ষে; বরং ঠিক এর উল্টো।",
     "meaningEn": "On the contrary; quite the opposite.",
     "synonyms": [
@@ -670,6 +698,7 @@
     "indexInSource": 29,
     "word": "Au fait",
     "origin": "French",
+    "grammarRole": "adjective",
     "meaningBn": "কোনো বিষয়ে সম্যক অবগত ও ওয়াকিবহাল; নিপুণ বা সুদক্ষ।",
     "meaningEn": "Well-informed and thoroughly familiar with a subject; skilled or up to date.",
     "synonyms": [
@@ -695,6 +724,7 @@
     "indexInSource": 30,
     "word": "Au fond",
     "origin": "French",
+    "grammarRole": "adverb",
     "meaningBn": "মূলত বা গোড়ায়; অন্তর্নিহিতভাবে বা প্রকৃতপক্ষে।",
     "meaningEn": "Basically or fundamentally; in essence, at bottom.",
     "synonyms": [
@@ -720,6 +750,7 @@
     "indexInSource": 31,
     "word": "Au revoir",
     "origin": "French",
+    "grammarRole": "clause",
     "meaningBn": "আবার সাক্ষাৎ না হওয়া পর্যন্ত বিদায়; আবার দেখা হবে।",
     "meaningEn": "Goodbye until we meet again.",
     "synonyms": [
@@ -744,6 +775,7 @@
     "indexInSource": 32,
     "word": "Bel esprit",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "প্রতিভাসম্পন্ন, বুদ্ধিদীপ্ত বা রসিক ব্যক্তি; সূক্ষ্ম মননের অধিকারী।",
     "meaningEn": "A brilliant, witty, or cultured person; a fine mind or genius.",
     "synonyms": [
@@ -769,6 +801,7 @@
     "indexInSource": 33,
     "word": "Bon ami",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "ভালো বা সৎ বন্ধু; ঘনিষ্ঠ ও বিশ্বস্ত সুহৃদ।",
     "meaningEn": "A good or trusted friend; a close companion.",
     "synonyms": [
@@ -793,6 +826,7 @@
     "indexInSource": 34,
     "word": "Bon mot",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "চতুর, সরস বা বুদ্ধিদীপ্ত উক্তি।",
     "meaningEn": "A clever, witty, or apt remark.",
     "synonyms": [
@@ -818,6 +852,7 @@
     "indexInSource": 35,
     "word": "Bon voyage",
     "origin": "French",
+    "grammarRole": "clause",
     "meaningBn": "শুভ যাত্রার শুভেচ্ছা; যাত্রা শুভ হোক।",
     "meaningEn": "An expression wishing someone a pleasant and safe journey.",
     "synonyms": [
@@ -842,6 +877,7 @@
     "indexInSource": 36,
     "word": "Bona fide",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "সৎ উদ্দেশ্যে ও আন্তরিকতার সঙ্গে; খাঁটি, প্রকৃত বা অকৃত্রিম।",
     "meaningEn": "In good faith; genuine, authentic, and without intention to deceive.",
     "synonyms": [
@@ -867,6 +903,7 @@
     "indexInSource": 37,
     "word": "Bourgeoisie",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "মধ্যবিত্ত শ্রেণি; বিশেষত পুঁজি ও সম্পত্তির মালিক বুর্জোয়া শ্রেণি।",
     "meaningEn": "The middle class, typically associated with conventional values or the ownership of capital and property.",
     "synonyms": [
@@ -891,6 +928,7 @@
     "indexInSource": 38,
     "word": "Carpe diem",
     "origin": "Latin",
+    "grammarRole": "clause",
     "meaningBn": "বর্তমান সময়কে কাজে লাগাও বা উপভোগ করো; আজকের দিনটিকে সার্থক করে তোলো।",
     "meaningEn": "Seize the day; enjoy and make the most of the present moment without worrying overly about the future.",
     "synonyms": [
@@ -915,6 +953,7 @@
     "indexInSource": 39,
     "word": "Contra pacem",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "শান্তির বিরুদ্ধে; আইনগত অর্থে জনশান্তি ও শৃঙ্খলার পরিপন্থী।",
     "meaningEn": "Against the peace; in law, contrary to public peace and order.",
     "synonyms": [],
@@ -936,6 +975,7 @@
     "indexInSource": 40,
     "word": "Coup d'état",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "বলপ্রয়োগ বা অবৈধ উপায়ে হঠাৎ সরকার পরিবর্তন; সামরিক বা রাষ্ট্রীয় অভ্যুত্থান।",
     "meaningEn": "A sudden, violent, or unlawful overthrow of an existing government by a small group, often the military.",
     "synonyms": [
@@ -960,6 +1000,7 @@
     "indexInSource": 41,
     "word": "Cul-de-sac",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "কানাগলি বা একমুখ বন্ধ রাস্তা; রূপক অর্থে অচলাবস্থা বা ফলহীন পরিস্থিতি।",
     "meaningEn": "A street or passage closed at one end; figuratively, a situation or course of action that leads nowhere.",
     "synonyms": [
@@ -985,6 +1026,7 @@
     "indexInSource": 42,
     "word": "Curriculum vitae",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "চাকরি বা উচ্চশিক্ষার আবেদনের জন্য প্রস্তুত শিক্ষাগত যোগ্যতা, পেশাগত অভিজ্ঞতা ও অর্জনের সংক্ষিপ্ত জীবনবৃত্তান্ত।",
     "meaningEn": "A brief written account of a person's education, qualifications, and career experience, typically used when applying for a job or academic position.",
     "synonyms": [
@@ -1009,6 +1051,7 @@
     "indexInSource": 43,
     "word": "De facto",
     "origin": "Latin",
+    "grammarRole": "adjective",
     "meaningBn": "বাস্তবিক, কার্যত বা প্রকৃতপক্ষে; আইনগত স্বীকৃতি না থাকলেও বাস্তবে বিদ্যমান।",
     "meaningEn": "Existing or holding true in fact and practice, even without formal legal recognition; actual.",
     "synonyms": [
@@ -1034,6 +1077,7 @@
     "indexInSource": 44,
     "word": "De jure",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "আইন অনুসারে; আইনগতভাবে স্বীকৃত বা আইনগত অধিকার বলে।",
     "meaningEn": "According to law; existing or recognized by legal right, as contrasted with de facto.",
     "synonyms": [
@@ -1059,6 +1103,7 @@
     "indexInSource": 45,
     "word": "De novo",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "নতুন করে; একেবারে শুরু থেকে পুনরায়।",
     "meaningEn": "Afresh or anew; starting again from the beginning.",
     "synonyms": [
@@ -1084,6 +1129,7 @@
     "indexInSource": 46,
     "word": "Début",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "কোনো শিল্পী, খেলোয়াড় বা ব্যক্তির প্রথম প্রকাশ্য আবির্ভাব; অভিষেক বা প্রথম প্রকাশ।",
     "meaningEn": "A person's first public appearance in a role, sport, or performance; a formal first launch or presentation.",
     "synonyms": [
@@ -1109,6 +1155,7 @@
     "indexInSource": 47,
     "word": "Détenu",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "আটক বন্দী; বিশেষত রাজনৈতিক কারণে আটক ব্যক্তি বা রাজবন্দী।",
     "meaningEn": "A person held in official custody or detention, especially a political prisoner.",
     "synonyms": [
@@ -1134,6 +1181,7 @@
     "indexInSource": 48,
     "word": "Dramatis personae",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "নাটকের চরিত্রসমূহ বা চরিত্রতালিকা; রূপক অর্থে কোনো বাস্তব ঘটনার প্রধান অংশগ্রহণকারীরা।",
     "meaningEn": "The characters in a drama or play, or the printed list of them; figuratively, the principal participants in a real event.",
     "synonyms": [
@@ -1158,6 +1206,7 @@
     "indexInSource": 49,
     "word": "Édition de luxe",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "রাজসংস্করণ; কোনো বই বা প্রকাশনার জাঁকালো, উচ্চমানের ও ব্যয়বহুল বিশেষ সংস্করণ।",
     "meaningEn": "A lavishly produced, high-quality, and expensive special edition of a book or publication.",
     "synonyms": [
@@ -1183,6 +1232,7 @@
     "indexInSource": 50,
     "word": "El Dorado",
     "origin": "Spanish",
+    "grammarRole": "noun",
     "meaningBn": "কিংবদন্তির স্বর্ণরাজ্য বা সোনার দেশ; রূপক অর্থে বিপুল সম্পদ বা সমৃদ্ধির প্রভূত সম্ভাবনাময় স্থান।",
     "meaningEn": "A legendary land or city of fabulous gold and wealth; figuratively, any place or venture offering extraordinary riches or opportunity.",
     "synonyms": [],
@@ -1204,6 +1254,7 @@
     "indexInSource": 51,
     "word": "Élite",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "সমাজ বা কোনো ক্ষেত্রের বাছাইকৃত ও সর্বোৎকৃষ্ট অংশ বা অভিজাত শ্রেণি; (বিশেষণ হিসেবে) শ্রেষ্ঠ বা অভিজাত।",
     "meaningEn": "A select group regarded as the best or most powerful in society or a field; (as an adjective) superior, top-tier, or specially chosen.",
     "synonyms": [
@@ -1229,6 +1280,7 @@
     "indexInSource": 52,
     "word": "En bloc",
     "origin": "French",
+    "grammarRole": "adverb",
     "meaningBn": "একযোগে; সম্মিলিতভাবে বা একটি অখণ্ড একক হিসেবে।",
     "meaningEn": "As a whole or single unit; all together at the same time.",
     "synonyms": [
@@ -1254,6 +1306,7 @@
     "indexInSource": 53,
     "word": "En brosse",
     "origin": "French",
+    "grammarRole": "adjective",
     "meaningBn": "(চুলের ক্ষেত্রে) ব্রাশের মতো খাটো ও খাড়া ছাঁটে কাটা; কদমছাঁট",
     "meaningEn": "(of hair) cut short and stiff like the bristles of a brush; styled in a crew cut",
     "synonyms": [
@@ -1277,6 +1330,7 @@
     "indexInSource": 54,
     "word": "En masse",
     "origin": "French",
+    "grammarRole": "adverb",
     "meaningBn": "দলবদ্ধভাবে; দলবেঁধে; একযোগে",
     "meaningEn": "in a large group or body; all together as a whole",
     "synonyms": [
@@ -1302,6 +1356,7 @@
     "indexInSource": 55,
     "word": "En passant",
     "origin": "French",
+    "grammarRole": "adverb",
     "meaningBn": "প্রসঙ্গক্রমে; কথা প্রসঙ্গে",
     "meaningEn": "in passing; incidentally; by the way",
     "synonyms": [
@@ -1327,6 +1382,7 @@
     "indexInSource": 56,
     "word": "En rapport",
     "origin": "French",
+    "grammarRole": "adjective",
     "meaningBn": "সম্মতিতে; ঐকমত্যে; সদ্ভাব বা সুসম্পর্কে",
     "meaningEn": "in harmony, agreement, or sympathetic accord with someone",
     "synonyms": [
@@ -1352,6 +1408,7 @@
     "indexInSource": 57,
     "word": "En route",
     "origin": "French",
+    "grammarRole": "adverb",
     "meaningBn": "পথে; পথিমধ্যে; যাওয়ার পথে",
     "meaningEn": "on the way; during the course of a journey",
     "synonyms": [
@@ -1376,6 +1433,7 @@
     "indexInSource": 58,
     "word": "En vérité",
     "origin": "French",
+    "grammarRole": "adverb",
     "meaningBn": "প্রকৃতপক্ষে; বাস্তবে; সত্যিকার অর্থে",
     "meaningEn": "in truth; in reality; truly",
     "synonyms": [
@@ -1401,6 +1459,7 @@
     "indexInSource": 59,
     "word": "Ergo",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "অতএব; সুতরাং; সে কারণে; সেজন্য",
     "meaningEn": "therefore; consequently (used to introduce a logical conclusion)",
     "synonyms": [
@@ -1426,6 +1485,7 @@
     "indexInSource": 60,
     "word": "Et cetera (etc.)",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "ইত্যাদি; প্রভৃতি; এবং অবশিষ্ট",
     "meaningEn": "and other similar things; and the rest; and so forth",
     "synonyms": [
@@ -1451,6 +1511,7 @@
     "indexInSource": 61,
     "word": "Ex gratia",
     "origin": "Latin",
+    "grammarRole": "adjective",
     "meaningBn": "দাক্ষিণ্য বা অনুগ্রহ হিসেবে (আইনগত বাধ্যবাধকতা ছাড়াই প্রদত্ত); সৌজন্যমূলক",
     "meaningEn": "(of a payment or benefit) given as a favour or act of grace rather than out of legal obligation",
     "synonyms": [
@@ -1475,6 +1536,7 @@
     "indexInSource": 62,
     "word": "Ex hypothesi",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "অনুমান হতে; অনুমান অনুসারে; কল্পিত শর্ত অনুযায়ী",
     "meaningEn": "by hypothesis; following logically from the stated assumption or premise",
     "synonyms": [
@@ -1499,6 +1561,7 @@
     "indexInSource": 63,
     "word": "Ex nihilo",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "শূন্য হতে; কোনো পূর্ব-উপাদান ছাড়াই",
     "meaningEn": "out of nothing; without any pre-existing material or basis",
     "synonyms": [
@@ -1523,6 +1586,7 @@
     "indexInSource": 64,
     "word": "Ex officio",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "পদাধিকারবলে; পদহেতু; পদের কারণে",
     "meaningEn": "by virtue of one's official position or status, rather than by separate appointment or election",
     "synonyms": [
@@ -1546,6 +1610,7 @@
     "indexInSource": 65,
     "word": "Ex parte",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "একপাক্ষিক; একতরফা; কেবল একপক্ষের বক্তব্য শুনে বা একপক্ষের স্বার্থে গৃহীত",
     "meaningEn": "with respect to or in the interests of one side only; (in law) conducted for or on the application of one party without the other party present",
     "synonyms": [
@@ -1570,6 +1635,7 @@
     "indexInSource": 66,
     "word": "Ex post facto",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "ঘটনার পরে; কাজ শেষ হওয়ার পর; ভূতাপেক্ষ বা অতীতকালীন বিষয়ে প্রযোজ্য",
     "meaningEn": "after the fact; having retrospective effect or force, especially of a law applying to acts committed before it was enacted",
     "synonyms": [
@@ -1595,6 +1661,7 @@
     "indexInSource": 67,
     "word": "Ex tempore",
     "origin": "Latin",
+    "grammarRole": "adjective",
     "meaningBn": "তাৎক্ষণিক; পূর্বপ্রস্তুতিহীন; উপস্থিতমতো",
     "meaningEn": "spoken or done without previous preparation; improvised on the spur of the moment",
     "synonyms": [
@@ -1620,6 +1687,7 @@
     "indexInSource": 68,
     "word": "Exempli gratia (e.g.)",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "উদাহরণস্বরূপ; যেমন; দৃষ্টান্তস্বরূপ",
     "meaningEn": "for example; for instance; by way of illustration",
     "synonyms": [
@@ -1644,6 +1712,7 @@
     "indexInSource": 69,
     "word": "Exit",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "বহির্গমন পথ (ভবন বা যানবাহন থেকে বের হওয়ার পথ); প্রস্থান",
     "meaningEn": "a way out of an enclosed space such as a building or vehicle; an act of departing (also a stage direction indicating that an actor leaves the stage)",
     "synonyms": [
@@ -1669,6 +1738,7 @@
     "indexInSource": 70,
     "word": "Exordium",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "প্রস্তাবনামূলক অংশ; প্রারম্ভিক অংশ; উপক্রমণিকা",
     "meaningEn": "the beginning or introductory part of a speech, treatise, or literary work",
     "synonyms": [
@@ -1694,6 +1764,7 @@
     "indexInSource": 71,
     "word": "Fait accompli",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "নিষ্পন্ন কাজ; চূড়ান্তভাবে সম্পন্ন ও অপরিবর্তনীয় ঘটনা",
     "meaningEn": "an accomplished fact; something already done and beyond alteration before those affected can oppose or influence it",
     "synonyms": [
@@ -1718,6 +1789,7 @@
     "indexInSource": 72,
     "word": "Faux pas",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "ভুল পদক্ষেপ; সামাজিক অসৌজন্যমূলক বা বিব্রতকর ভুল",
     "meaningEn": "a tactless or embarrassing social blunder; a mistake or false step in conduct or etiquette",
     "synonyms": [
@@ -1742,6 +1814,7 @@
     "indexInSource": 73,
     "word": "Felo de se",
     "origin": "Anglo-Latin",
+    "grammarRole": "noun",
     "meaningBn": "আত্মহত্যাকারী; সজ্ঞানে আত্মহননকারী ব্যক্তি (প্রাচীন আইনে আত্মহনন বা আত্মহত্যাকারী)",
     "meaningEn": "a person who intentionally takes their own life; (historically in law) a self-murderer or the act of deliberate suicide",
     "synonyms": [],
@@ -1763,6 +1836,7 @@
     "indexInSource": 74,
     "word": "Functus officio",
     "origin": "Latin",
+    "grammarRole": "adjective",
     "meaningBn": "দায়িত্ব বা মেয়াদ শেষ হওয়ায় আর কোনো ক্ষমতা বা কার্যকারিতা না থাকা (কর্মকর্তা, আদালত বা আইনি দলিলের ক্ষেত্রে)",
     "meaningEn": "(of an official, court, or legal instrument) having fulfilled its mandate or term of office and therefore having no further legal authority or effect",
     "synonyms": [],
@@ -1784,6 +1858,7 @@
     "indexInSource": 75,
     "word": "Habeas corpus",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "বন্দিপ্রত্যক্ষীকরণ রিট; আটক ব্যক্তিকে সশরীরে আদালতে হাজির করে আটকের বৈধতা যাচাইয়ের মৌলিক আইনি অধিকার",
     "meaningEn": "a legal writ requiring a person under arrest or detention to be brought before a judge or court to determine whether the detention is lawful (a fundamental safeguard against unlawful imprisonment)",
     "synonyms": [],
@@ -1805,6 +1880,7 @@
     "indexInSource": 76,
     "word": "Ibidem (ibid.)",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "একই স্থানে; তদেব; পূর্বোল্লিখিত গ্রন্থ বা সূত্রে (পাদটীকা ও তথ্যসূত্রে ঠিক আগের উদ্ধৃত উৎসকে বোঝাতে ব্যবহৃত)",
     "meaningEn": "in the same place (used in footnotes, citations, and bibliographies to refer to the same book, chapter, or passage cited immediately before)",
     "synonyms": [
@@ -1829,6 +1905,7 @@
     "indexInSource": 77,
     "word": "Id est (i.e.)",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "অর্থাৎ; তা হলো; অন্য কথায়",
     "meaningEn": "that is; that is to say; in other words (used to clarify or restate something just mentioned)",
     "synonyms": [
@@ -1854,6 +1931,7 @@
     "indexInSource": 78,
     "word": "Il penseroso",
     "origin": "Italian",
+    "grammarRole": "noun",
     "meaningBn": "চিন্তামগ্ন বা ভাবগম্ভীর ব্যক্তি (জন মিল্টনের বিখ্যাত কবিতার শিরোনাম হিসেবেও পরিচিত)",
     "meaningEn": "the pensive, contemplative, or melancholy man or person (also famous as the title of John Milton's poem)",
     "synonyms": [
@@ -1878,6 +1956,7 @@
     "indexInSource": 79,
     "word": "Impasse",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "অচলাবস্থা, অসমাধানযোগ্য বা চরম সংকট; কানাগলি বা মুখবন্ধ গলিপথ",
     "meaningEn": "A situation in which no progress is possible, especially because of disagreement; a deadlock or blind alley.",
     "synonyms": [
@@ -1903,6 +1982,7 @@
     "indexInSource": 80,
     "word": "In absentia",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "অনুপস্থিতিতে, অসাক্ষাতে",
     "meaningEn": "While not present; in one's absence (especially at a legal trial or formal ceremony).",
     "synonyms": [
@@ -1926,6 +2006,7 @@
     "indexInSource": 81,
     "word": "In principio",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "শুরুতে, প্রারম্ভে, সূচনায়",
     "meaningEn": "In the beginning; at the outset or start.",
     "synonyms": [
@@ -1951,6 +2032,7 @@
     "indexInSource": 82,
     "word": "In propria persona",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "স্বয়ং, নিজেই, সশরীরে; (আইনশাস্ত্রে) আইনজীবী ছাড়া নিজেই নিজের পক্ষে আদালতে উপস্থিত হয়ে",
     "meaningEn": "In one's own person; personally, especially representing oneself in court without an attorney.",
     "synonyms": [
@@ -1975,6 +2057,7 @@
     "indexInSource": 83,
     "word": "In re",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "বিষয়ে, প্রসঙ্গে; (আইন ও দাপ্তরিক নথিতে) সংক্রান্ত বা সম্পর্কিত",
     "meaningEn": "In the matter of; concerning or regarding (commonly used in legal case titles and formal correspondence).",
     "synonyms": [
@@ -2000,6 +2083,7 @@
     "indexInSource": 84,
     "word": "In toto",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "সম্পূর্ণরূপে, সামগ্রিকভাবে, সর্বসাকুল্যে",
     "meaningEn": "As a whole; completely, entirely, or without exception.",
     "synonyms": [
@@ -2025,6 +2109,7 @@
     "indexInSource": 85,
     "word": "In transitu",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "পথে, যাত্রাপথে, পরিবহনকালে",
     "meaningEn": "On the way from one place to another; in the course of transit or transport.",
     "synonyms": [
@@ -2050,6 +2135,7 @@
     "indexInSource": 86,
     "word": "Inter alia",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "অন্যান্য বিষয়ের মধ্যে, অন্যান্য কিছুর মধ্যে",
     "meaningEn": "Among other things; used to indicate that the items mentioned are part of a larger group.",
     "synonyms": [
@@ -2073,6 +2159,7 @@
     "indexInSource": 87,
     "word": "Inter se",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "নিজেদের মধ্যে, পরস্পরের মধ্যে",
     "meaningEn": "Between or among themselves, as distinguished from relations with outside parties.",
     "synonyms": [
@@ -2097,6 +2184,7 @@
     "indexInSource": 88,
     "word": "Intra vires",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "আইনগত ক্ষমতা বা এখতিয়ারের মধ্যে",
     "meaningEn": "Within the legal powers or authority granted to a person, corporation, or public body.",
     "synonyms": [],
@@ -2118,6 +2206,7 @@
     "indexInSource": 89,
     "word": "Ipso facto",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "সেই ঘটনা বা সত্যের বলেই, স্বয়ংক্রিয়ভাবে, ঠিক সে কারণেই",
     "meaningEn": "By that very fact or act; as an inevitable consequence of the fact itself.",
     "synonyms": [
@@ -2142,6 +2231,7 @@
     "indexInSource": 90,
     "word": "Ipso jure",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "আইনবলেই, স্বয়ং আইনের বিধান অনুযায়ী",
     "meaningEn": "By the law itself; by the mere operation of law without requiring any further legal act.",
     "synonyms": [
@@ -2165,6 +2255,7 @@
     "indexInSource": 91,
     "word": "Jure divino",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "ঐশ্বরিক বিধানে, ঐশ্বরিক অধিকারে",
     "meaningEn": "By divine law or divine right.",
     "synonyms": [
@@ -2189,6 +2280,7 @@
     "indexInSource": 92,
     "word": "Laissez-faire",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "হস্তক্ষেপ না করার নীতি, অবাধ বা হস্তক্ষেপহীন নীতি (বিশেষত অর্থনীতিতে সরকারি নিয়ন্ত্রণমুক্ত ব্যবস্থা)",
     "meaningEn": "A policy or attitude of letting things take their own course without interference, especially an economic doctrine opposing government regulation of markets.",
     "synonyms": [
@@ -2214,6 +2306,7 @@
     "indexInSource": 93,
     "word": "Lapsus calami",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "লিখতে ভুল, লেখার অসাবধানতাজনিত ভুল",
     "meaningEn": "A slip of the pen; an accidental mistake made in writing.",
     "synonyms": [
@@ -2237,6 +2330,7 @@
     "indexInSource": 94,
     "word": "Lapsus linguae",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "বলতে ভুল, কথার অসাবধানতাজনিত ভুল",
     "meaningEn": "A slip of the tongue; an unintentional mistake made in speaking.",
     "synonyms": [
@@ -2261,6 +2355,7 @@
     "indexInSource": 95,
     "word": "Lex loci",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "কোনো নির্দিষ্ট স্থানের প্রচলিত আইন বা প্রথা",
     "meaningEn": "The law or legal custom of a particular place, especially the place where an act occurs or a transaction is made.",
     "synonyms": [
@@ -2284,6 +2379,7 @@
     "indexInSource": 96,
     "word": "Lex non scripta",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "অলিখিত আইন, প্রথাগত বা বিচারিক নজিরভিত্তিক আইন",
     "meaningEn": "Unwritten law; law based on custom, usage, and judicial precedent rather than formal legislative enactment, such as common law.",
     "synonyms": [
@@ -2309,6 +2405,7 @@
     "indexInSource": 97,
     "word": "Lex rex",
     "origin": "Latin",
+    "grammarRole": "clause",
     "meaningBn": "আইনই রাজা; আইনের শাসনের মূলনীতি অর্থাৎ শাসকও আইনের ঊর্ধ্বে নন",
     "meaningEn": "The law is king; the principle of the rule of law, holding that the law is supreme even over the ruler.",
     "synonyms": [],
@@ -2330,6 +2427,7 @@
     "indexInSource": 98,
     "word": "Lex scripta",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "লিখিত আইন, বিধিবদ্ধ আইন, সংবিধি",
     "meaningEn": "Written law; law formally enacted by a legislative body, as distinguished from unwritten or customary law.",
     "synonyms": [
@@ -2355,6 +2453,7 @@
     "indexInSource": 99,
     "word": "Lex terrae",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "দেশের আইন, প্রচলিত রাষ্ট্রীয় আইন",
     "meaningEn": "The law of the land; the general law in force throughout a country or jurisdiction.",
     "synonyms": [
@@ -2378,6 +2477,7 @@
     "indexInSource": 100,
     "word": "Lingua franca",
     "origin": "Italian",
+    "grammarRole": "noun",
     "meaningBn": "ভিন্ন ভাষাভাষীদের মধ্যে যোগাযোগের সাধারণ মাধ্যম ভাষা; সর্বসাধারণের ব্যবহারের ভাষা বা মিশ্র সংযোগ ভাষা",
     "meaningEn": "A common language adopted for communication between speakers whose native languages differ; historically also a mixed trade language.",
     "synonyms": [
@@ -2402,6 +2502,7 @@
     "indexInSource": 101,
     "word": "Locus standi",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "আদালতে মামলা দায়ের বা বক্তব্য পেশ করার আইনগত অধিকার, হস্তক্ষেপ করার অধিকার; আক্ষরিক অর্থে দাঁড়ানোর স্থান",
     "meaningEn": "The legal right or capacity to bring an action or be heard in court; more generally, a recognized right to intervene, or literally a place to stand.",
     "synonyms": [
@@ -2426,6 +2527,7 @@
     "indexInSource": 102,
     "word": "Magnum opus",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "প্রধান ও সর্বশ্রেষ্ঠ সৃষ্টকর্ম, মহৎ সৃষ্টি (বিশেষত কোনো লেখক বা শিল্পীর)",
     "meaningEn": "A large and important work of art, music, or literature, especially the greatest achievement of an artist's or writer's career.",
     "synonyms": [
@@ -2450,6 +2552,7 @@
     "indexInSource": 103,
     "word": "Mala fide",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "অসদুদ্দেশ্যে, অসৎ অভিপ্রায়ে, বিশ্বাসঘাতকভাবে বা প্রতারণামূলকভাবে",
     "meaningEn": "In bad faith; with dishonest, fraudulent, or deceptive intent, or treacherously.",
     "synonyms": [
@@ -2475,6 +2578,7 @@
     "indexInSource": 104,
     "word": "Mens legis",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "আইনের মূল উদ্দেশ্য, অন্তর্নিহিত ভাব বা অভিপ্রায়।",
     "meaningEn": "The mind, underlying purpose, or true spirit and intention of a law (as opposed to its literal wording).",
     "synonyms": [
@@ -2499,6 +2603,7 @@
     "indexInSource": 105,
     "word": "Mens rea",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "অপরাধমূলক মানসিকতা বা দোষী মন; অপরাধ সংঘটনের অভিপ্রায়।",
     "meaningEn": "Criminal intent or a guilty mind; the mental state of knowledge or intention that constitutes an essential element of a crime.",
     "synonyms": [
@@ -2523,6 +2628,7 @@
     "indexInSource": 106,
     "word": "Modus operandi",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "কাজ করার নির্দিষ্ট পদ্ধতি বা ধারা; কার্যপ্রণালি।",
     "meaningEn": "A particular method or habitual way of working or operating, especially one characteristic of a person, organization, or criminal.",
     "synonyms": [
@@ -2547,6 +2653,7 @@
     "indexInSource": 107,
     "word": "Modus vivendi",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "জীবনযাপন পদ্ধতি বা জীবনধারা; বিবদমান পক্ষগুলোর মধ্যে সাময়িক সহাবস্থানের সমঝোতা।",
     "meaningEn": "A way or mode of living; also, an informal or temporary arrangement enabling conflicting parties to coexist peacefully.",
     "synonyms": [
@@ -2571,6 +2678,7 @@
     "indexInSource": 108,
     "word": "Mon ami",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "আমার বন্ধু, প্রিয় বন্ধু (বন্ধুত্বপূর্ণ বা ভদ্র সম্বোধন)।",
     "meaningEn": "My friend (used as a friendly or polite term of address).",
     "synonyms": [
@@ -2595,6 +2703,7 @@
     "indexInSource": 109,
     "word": "Mon cher",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "আমার প্রিয় বা প্রিয়তম (স্নেহপূর্ণ বা ভদ্র সম্বোধন; ফরাসিতে ঐতিহ্যগতভাবে পুরুষবাচক)।",
     "meaningEn": "My dear; an affectionate or polite form of address (traditionally masculine in French).",
     "synonyms": [
@@ -2618,6 +2727,7 @@
     "indexInSource": 110,
     "word": "Nolens volens",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "ইচ্ছায় হোক বা অনিচ্ছায় হোক; ইচ্ছা-অনিচ্ছা নির্বিশেষে।",
     "meaningEn": "Whether willing or unwilling; willingly or unwillingly, willy-nilly.",
     "synonyms": [
@@ -2642,6 +2752,7 @@
     "indexInSource": 111,
     "word": "Non sequitur",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "অসংগত বা অযৌক্তিক সিদ্ধান্ত; এমন বক্তব্য বা উপসংহার যা পূর্ববর্তী যুক্তি থেকে প্রমাণিত বা অনুসৃত হয় না।",
     "meaningEn": "A conclusion or statement that does not logically follow from the previous argument or evidence (literally, 'it does not follow').",
     "synonyms": [
@@ -2666,6 +2777,7 @@
     "indexInSource": 112,
     "word": "Nota bene (N.B.)",
     "origin": "Latin",
+    "grammarRole": "clause",
     "meaningBn": "বিশেষ দ্রষ্টব্য; কোনো গুরুত্বপূর্ণ তথ্যের প্রতি দৃষ্টি আকর্ষণের নির্দেশ (ভালোভাবে লক্ষ করুন)।",
     "meaningEn": "Note well or take special notice; used in writing (often abbreviated as N.B.) to draw attention to an important detail or qualification.",
     "synonyms": [
@@ -2691,6 +2803,7 @@
     "indexInSource": 113,
     "word": "Nouveau riche",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "নব্য ধনী; সম্প্রতি ধনী হওয়া ব্যক্তি বা শ্রেণি, যারা জাঁকজমক ও বিলাসিতার মাধ্যমে নিজেদের সম্পদ জাহির করে।",
     "meaningEn": "A person who has recently acquired wealth, or such people collectively, especially when perceived as displaying it ostentatiously or lacking traditional refinement (also used as an adjective).",
     "synonyms": [
@@ -2714,6 +2827,7 @@
     "indexInSource": 114,
     "word": "Obiter dictum",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "প্রসঙ্গক্রমে উল্লিখিত বিষয় বা আনুষঙ্গিক মন্তব্য; আইনি ক্ষেত্রে, রায়ের মূল সিদ্ধান্তের জন্য অপরিহার্য নয় এবং বাধ্যতামূলক নজির তৈরি করে না এমন বিচারিক মন্তব্য।",
     "meaningEn": "An incidental remark or observation made in passing; in law, a judge's passing comment in a ruling that is not essential to the decision and does not set a binding precedent.",
     "synonyms": [
@@ -2738,6 +2852,7 @@
     "indexInSource": 115,
     "word": "On dit",
     "origin": "French",
+    "grammarRole": "noun",
     "meaningBn": "জনশ্রুতি, লোকমুখে শোনা কথা বা গুজব।",
     "meaningEn": "A piece of gossip, hearsay, or current rumour; literally, 'people say' or 'it is said.'",
     "synonyms": [
@@ -2763,6 +2878,7 @@
     "indexInSource": 116,
     "word": "Onus probandi",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "প্রমাণের দায় বা দায়ভার (কোনো অভিযোগ বা দাবি সত্য বলে প্রমাণ করার দায়িত্ব)।",
     "meaningEn": "The burden or obligation of proving a disputed assertion or charge, especially in legal proceedings.",
     "synonyms": [
@@ -2786,6 +2902,7 @@
     "indexInSource": 117,
     "word": "Par excellence",
     "origin": "French",
+    "grammarRole": "adjective",
     "meaningBn": "সর্বোৎকৃষ্টভাবে, শ্রেষ্ঠত্বের বিচারে অনন্য বা অদ্বিতীয়; উৎকৃষ্টতার কারণে সর্বশ্রেষ্ঠ।",
     "meaningEn": "Better or more than all others of the same kind; pre-eminently, by way of supreme excellence (used postpositively after a noun).",
     "synonyms": [
@@ -2811,6 +2928,7 @@
     "indexInSource": 118,
     "word": "Par exemple",
     "origin": "French",
+    "grammarRole": "adverb",
     "meaningBn": "উদাহরণস্বরূপ, দৃষ্টান্তস্বরূপ।",
     "meaningEn": "For example; by way of illustration.",
     "synonyms": [
@@ -2835,6 +2953,7 @@
     "indexInSource": 119,
     "word": "Pari passu",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "একত্রে, সমতালে বা সমপদক্ষেপে, যুগপৎ; আইন ও অর্থনীতির ক্ষেত্রে সমান মর্যাদায় বা কোনো অগ্রাধিকার ছাড়াই।",
     "meaningEn": "Side by side and at an equal pace; in law and finance, on an equal footing and without partiality or preference.",
     "synonyms": [
@@ -2860,6 +2979,7 @@
     "indexInSource": 120,
     "word": "Particeps criminis",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "অপরাধের অংশীদার বা দুষ্কর্মের সহযোগী।",
     "meaningEn": "A partner or sharer in a crime; an accomplice.",
     "synonyms": [
@@ -2885,6 +3005,7 @@
     "indexInSource": 121,
     "word": "Pater familias",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "পরিবারের কর্তা বা পিতা; কুলপতি বা গৃহকর্তা।",
     "meaningEn": "The male head or father of a family or household; a patriarch.",
     "synonyms": [
@@ -2909,6 +3030,7 @@
     "indexInSource": 122,
     "word": "Persona non grata",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "অবাঞ্ছিত বা অগ্রহণযোগ্য ব্যক্তি (বিশেষত কোনো স্বাগতিক রাষ্ট্র কর্তৃক অবাঞ্ছিত ঘোষিত বিদেশি কূটনীতিক)।",
     "meaningEn": "An unacceptable or unwelcome person; especially in diplomacy, a foreign diplomat or representative declared unwelcome by the host country.",
     "synonyms": [
@@ -2933,6 +3055,7 @@
     "indexInSource": 123,
     "word": "Post meridiem (p.m.)",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "অপরাহ্ণ; মধ্যাহ্ন বা দুপুর ১২টার পর থেকে মধ্যরাত পর্যন্ত সময়।",
     "meaningEn": "After midday; the period between noon and midnight (abbreviated as p.m.).",
     "synonyms": [],
@@ -2954,6 +3077,7 @@
     "indexInSource": 124,
     "word": "Post mortem",
     "origin": "Latin",
+    "grammarRole": "adjective",
     "meaningBn": "মৃত্যু-পরবর্তী; মৃত্যুর কারণ নির্ণয়ে শবদেহ পরীক্ষা বা ময়নাতদন্ত; রূপক অর্থে, কোনো ঘটনা শেষ হওয়ার পর তার পর্যালোচনা।",
     "meaningEn": "Occurring or performed after death; a medical examination of a corpse to determine the cause of death (autopsy); figuratively, an evaluation or analysis of an event after it has ended.",
     "synonyms": [
@@ -2978,6 +3102,7 @@
     "indexInSource": 125,
     "word": "Posthumous",
     "origin": "Latin",
+    "grammarRole": "adjective",
     "meaningBn": "মরণোত্তর বা মৃত্যু-পরবর্তী (ব্যক্তির মৃত্যুর পর প্রকাশিত, প্রদত্ত বা সংঘটিত; পিতার মৃত্যুর পর জন্মগ্রহণকারী)।",
     "meaningEn": "Occurring, published, or awarded after a person's death; also, born after the death of one's father.",
     "synonyms": [],
@@ -2999,6 +3124,7 @@
     "indexInSource": 126,
     "word": "Prima facie",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "আপাতদৃষ্টিতে বা প্রথম দর্শনে; ভিন্ন কিছু প্রমাণিত না হওয়া পর্যন্ত প্রাথমিকভাবে সত্য বা গৃহীত (আইনি ক্ষেত্রে, খণ্ডন না করা পর্যন্ত মামলা প্রতিষ্ঠার জন্য পর্যাপ্ত)।",
     "meaningEn": "At first sight or on initial impression; accepted as true or valid unless proved otherwise (in law, sufficient to establish a case or presumption unless rebutted).",
     "synonyms": [
@@ -3024,6 +3150,7 @@
     "indexInSource": 127,
     "word": "Primus inter pares",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "সমকক্ষদের মধ্যে প্রথম বা অগ্রগণ্য; সমমর্যাদাসম্পন্ন ব্যক্তিদের মধ্যে নেতৃত্বের অবস্থানে থাকা ব্যক্তি (যেমন মন্ত্রিসভায় প্রধানমন্ত্রী)।",
     "meaningEn": "First among equals; a leading figure who holds precedence within a group of peers of equal formal rank (often applied to a prime minister among cabinet members).",
     "synonyms": [
@@ -3047,6 +3174,7 @@
     "indexInSource": 128,
     "word": "Prior",
     "origin": "Latin",
+    "grammarRole": "adjective",
     "meaningBn": "পূর্ববর্তী বা আগের; কোনো কিছুর আগে সংঘটিত বা অধিকতর অগ্রাধিকারপ্রাপ্ত (প্রায়শ 'prior to' হিসেবে 'পূর্বে' অর্থে ব্যবহৃত)।",
     "meaningEn": "Existing or occurring before in time or order; taking precedence in importance or claim (often used with 'to' to mean 'before').",
     "synonyms": [
@@ -3072,6 +3200,7 @@
     "indexInSource": 129,
     "word": "Pro bono publico",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "জনকল্যাণের জন্য, জনসাধারণের হিতার্থে; বিনা পারিশ্রমিকে জনস্বার্থে প্রদত্ত (বিশেষত আইনি বা পেশাগত সেবা)",
     "meaningEn": "For the public good; done voluntarily and without charge, especially professional legal or medical work undertaken for the public welfare.",
     "synonyms": [
@@ -3096,6 +3225,7 @@
     "indexInSource": 130,
     "word": "Pro patria",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "স্বদেশের জন্য; দেশমাতৃকার তরে",
     "meaningEn": "For one's (or our) country; for the fatherland.",
     "synonyms": [
@@ -3120,6 +3250,7 @@
     "indexInSource": 131,
     "word": "Pro rata",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "আনুপাতিক হারে; সেই অনুপাতে, নির্ধারিত অংশ বা হার অনুযায়ী",
     "meaningEn": "In proportion; calculated or distributed proportionally according to an exact rate, share, or factor.",
     "synonyms": [
@@ -3145,6 +3276,7 @@
     "indexInSource": 132,
     "word": "Pro tempore",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "আপাতত, সাময়িকভাবে, বর্তমানে (বিশেষত অস্থায়ীভাবে দায়িত্ব পালনকারী পদের ক্ষেত্রে ব্যবহৃত; সংক্ষেপে pro tem.)",
     "meaningEn": "For the time being; temporarily, often used of an official acting in an interim capacity (commonly abbreviated as pro tem.).",
     "synonyms": [
@@ -3170,6 +3302,7 @@
     "indexInSource": 133,
     "word": "Quorum",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "সভার বৈধ কার্যপরিচালনার জন্য ন্যূনতম প্রয়োজনীয় সদস্যসংখ্যা; কোরাম, গণপূর্তি",
     "meaningEn": "The minimum number of members of an assembly, board, or organization required to be present for its proceedings or decisions to be legally valid.",
     "synonyms": [],
@@ -3191,6 +3324,7 @@
     "indexInSource": 134,
     "word": "Ratio decidendi",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "আদালতের রায় বা সিদ্ধান্তের মূল আইনগত যুক্তি ও ভিত্তি (যা পরবর্তী মামলায় নজির হিসেবে বাধ্যতামূলক হয়)",
     "meaningEn": "The legal principle or essential reasoning upon which a judicial decision is based, which serves as binding precedent in future cases (literally, 'the reason for deciding').",
     "synonyms": [],
@@ -3212,6 +3346,7 @@
     "indexInSource": 135,
     "word": "Res judicata",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "চূড়ান্তভাবে নিষ্পত্তিকৃত বিষয়; আদালতের দ্বারা ইতোমধ্যে মীমাংসিত কোনো মামলা যা একই পক্ষগুলোর মধ্যে পুনরায় বিচার করা যায় না",
     "meaningEn": "A matter that has already been finally adjudicated by a competent court and therefore cannot be pursued or litigated again between the same parties (literally, 'a matter judged').",
     "synonyms": [],
@@ -3233,6 +3368,7 @@
     "indexInSource": 136,
     "word": "Res nullius",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "বেওয়ারিশ সম্পত্তি; মালিকবিহীন দ্রব্য বা বস্তু যার কোনো আইনগত স্বত্বাধিকারী নেই",
     "meaningEn": "Nobody's property; ownerless goods or things that have no legal owner and may be acquired through possession.",
     "synonyms": [
@@ -3256,6 +3392,7 @@
     "indexInSource": 137,
     "word": "Sine cura",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "সতর্কতা অবলম্বনের দায়িত্ব বা কাজের ভার ছাড়াই (ইংরেজি 'sinecure' শব্দের লাতিন মূল, যা বিনা পরিশ্রমে বেতন-ভাতা পাওয়া যায় এমন পদকে নির্দেশ করে)",
     "meaningEn": "Without care, charge, or responsibility; the Latin root of 'sinecure', referring to an office or position carrying a salary or benefit with little or no actual work.",
     "synonyms": [],
@@ -3277,6 +3414,7 @@
     "indexInSource": 138,
     "word": "Sine die",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "অনির্দিষ্টকালের জন্য; পরবর্তী কোনো তারিখ নির্ধারণ না করেই",
     "meaningEn": "Without a future date being fixed for resumption or reassembly; indefinitely (literally, 'without a day').",
     "synonyms": [
@@ -3301,6 +3439,7 @@
     "indexInSource": 139,
     "word": "Sine dubio",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "নিঃসন্দেহে, সন্দেহ ব্যতীত, নিঃসংশয়ে",
     "meaningEn": "Without doubt; beyond any question or uncertainty.",
     "synonyms": [
@@ -3326,6 +3465,7 @@
     "indexInSource": 140,
     "word": "Sine mora",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "অবিলম্বে, কোনো বিলম্ব ছাড়াই, তৎক্ষণাৎ",
     "meaningEn": "Without delay; immediately or promptly.",
     "synonyms": [
@@ -3351,6 +3491,7 @@
     "indexInSource": 141,
     "word": "Sine prole",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "নিঃসন্তান; কোনো সন্তান বা প্রত্যক্ষ উত্তরাধিকারী না রেখে",
     "meaningEn": "Without issue or children; leaving no offspring or direct descendants (used especially in law and genealogy, often abbreviated s.p.).",
     "synonyms": [
@@ -3375,6 +3516,7 @@
     "indexInSource": 142,
     "word": "Sine qua non",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "অপরিহার্য শর্ত বা উপাদান; এমন কিছু যা ছাড়া কোনো বিষয় অচল বা অসম্ভব",
     "meaningEn": "An indispensable condition, element, or prerequisite without which something cannot exist or succeed (literally, 'without which not').",
     "synonyms": [
@@ -3400,6 +3542,7 @@
     "indexInSource": 143,
     "word": "Stare decisis",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "পূর্ববর্তী বিচারিক রায় বা নজির অনুসরণ ও মেনে চলার আইনি নীতি; পূর্বনির্ধারিত বিষয়ে অটল থাকা",
     "meaningEn": "The legal doctrine requiring courts to follow and stand by precedents established in previous judicial decisions (literally, 'to stand by things decided').",
     "synonyms": [
@@ -3423,6 +3566,7 @@
     "indexInSource": 144,
     "word": "Status quo",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "পূর্বাবস্থা বা স্থিতাবস্থা; কোনো পরিবর্তন ছাড়া বিদ্যমান পরিস্থিতি",
     "meaningEn": "The existing state of affairs or current condition, especially regarding social, political, or legal situations; also used for maintaining the former or unchanged state.",
     "synonyms": [
@@ -3447,6 +3591,7 @@
     "indexInSource": 145,
     "word": "Sua sponte",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "স্বতঃপ্রণোদিত হয়ে, স্বেচ্ছায়, নিজের উদ্যোগে বা কোনো পক্ষের আবেদন ছাড়াই",
     "meaningEn": "Of one's own accord or voluntarily, without prompting or request from another party (commonly used in law when a court takes action on its own initiative).",
     "synonyms": [
@@ -3472,6 +3617,7 @@
     "indexInSource": 146,
     "word": "Sub judice",
     "origin": "Latin",
+    "grammarRole": "adjective",
     "meaningBn": "বিচারাধীন, আদালতের বিবেচনাধীন; আদালতে বিচারাধীন বিষয়",
     "meaningEn": "Under a judge or judicial consideration; currently before a court for trial or decision (and, in many legal systems, restricted from public prejudgment).",
     "synonyms": [
@@ -3495,6 +3641,7 @@
     "indexInSource": 147,
     "word": "Subpoena",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "দণ্ডাধীন; দণ্ডের ভয় দেখিয়ে আদালতে হাজির হওয়া বা প্রমাণ দাখিলের জন্য জারি করা সমন বা পরোয়ানা",
     "meaningEn": "A formal court writ or summons ordering a person to appear in court or produce evidence under penalty for non-compliance (literally, 'under penalty'); as a verb, to summon by such a writ.",
     "synonyms": [],
@@ -3516,6 +3663,7 @@
     "indexInSource": 148,
     "word": "Ultra vires",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "আইনগত ক্ষমতা বা এখতিয়ার-বহির্ভূত; আইন দ্বারা নির্ধারিত সীমা অতিক্রমকারী",
     "meaningEn": "Beyond one's legal power, authority, or jurisdiction; describing acts by a government body, official, or corporation that exceed the powers granted by law or charter.",
     "synonyms": [
@@ -3540,6 +3688,7 @@
     "indexInSource": 149,
     "word": "Veto",
     "origin": "Latin",
+    "grammarRole": "noun",
     "meaningBn": "ভেটো; কোনো প্রস্তাব বা আইন পাসে আপত্তি জানিয়ে তা বাতিল বা রদ করার ক্ষমতা, অথবা ক্রিয়া হিসেবে তা নাকচ করা (আক্ষরিক অর্থে 'আমি মানি না' বা 'আমি নিষেধ করি')",
     "meaningEn": "A formal or constitutional right or power to reject or block a decision, proposal, or legislative bill (from Latin, literally 'I forbid'); as a verb, to refuse to approve or formally prohibit.",
     "synonyms": [],
@@ -3561,6 +3710,7 @@
     "indexInSource": 150,
     "word": "Vice versa",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "বিপরীতক্রমে; অবস্থান, কথা বা শর্তাবলি উল্টে দিয়ে; উল্টোভাবে",
     "meaningEn": "With the main terms, order, or positions reversed; the other way around.",
     "synonyms": [
@@ -3585,6 +3735,7 @@
     "indexInSource": 151,
     "word": "Videlicet (viz.)",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "যথা, অর্থাৎ (সুনির্দিষ্ট বিবরণ বা তালিকা উল্লেখের আগে ব্যবহৃত; সংক্ষেপে viz.)",
     "meaningEn": "That is to say; namely, to wit (used to introduce a specific clarification, list, or exact detail; usually written in the abbreviated form 'viz.').",
     "synonyms": [
@@ -3610,6 +3761,7 @@
     "indexInSource": 152,
     "word": "Vis-à-vis",
     "origin": "French",
+    "grammarRole": "adverb",
     "meaningBn": "মুখোমুখি, বিপরীতে; সম্পর্কে, তুলনায় বা সাপেক্ষে; সমকক্ষ বা বিপরীত দিকে অবস্থিত ব্যক্তি",
     "meaningEn": "Face to face with or opposite to; in relation to, concerning, or as compared with; as a noun, a counterpart or person sitting opposite.",
     "synonyms": [
@@ -3635,6 +3787,7 @@
     "indexInSource": 153,
     "word": "Viva voce",
     "origin": "Latin",
+    "grammarRole": "adverb",
     "meaningBn": "মৌখিকভাবে, মুখে মুখে, মৌখিক; মৌখিক পরীক্ষা বা সাক্ষাৎকার",
     "meaningEn": "Orally or by word of mouth rather than in writing (adverb/adjective); an oral examination or interview, especially for an academic degree or competitive selection (noun).",
     "synonyms": [

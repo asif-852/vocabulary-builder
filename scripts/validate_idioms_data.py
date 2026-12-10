@@ -19,6 +19,7 @@ FORBIDDEN_FIELDS = {
 
 BANGLA_RE = re.compile(r"[\u0980-\u09FF]")
 LATIN_LETTER_RE = re.compile(r"[A-Za-z]")
+VALID_GRAMMAR_ROLES = {"verb", "noun", "adjective", "adverb", "clause"}
 
 
 def norm_phrase(s: str) -> str:
@@ -114,6 +115,9 @@ def validate_dataset(data: list, source_name: str, id_regex: str, errors: list):
                     errors.append(f"{ctx} ex[{ex_i}]: invalid English example {en!r}")
                 check_bangla(bn, f"{ctx} ex[{ex_i}].bn", errors)
 
+        if item.get("grammarRole") not in VALID_GRAMMAR_ROLES:
+            errors.append(f"{ctx}: invalid or missing grammarRole={item.get('grammarRole')!r}")
+
         if source_name == "foreign":
             if not (item.get("origin") or "").strip():
                 errors.append(f"{ctx}: missing origin")
@@ -183,6 +187,9 @@ def main():
         print(f"Idioms Curated Ready ({len(ready_letters)} letters {ready_letters}): {len(idioms)} entries")
         print(f"Idioms Pending ({len(pending_letters)} letters): {pending_letters}")
         print(f"With-synonyms count: foreign={sum(1 for x in foreign if x['synonyms'])}/{len(foreign)}, idioms={sum(1 for x in idioms if x['synonyms'])}/{len(idioms)}")
+        for name, ds in (("idioms", idioms), ("foreign", foreign)):
+            counts = {r: sum(1 for x in ds if x.get("grammarRole") == r) for r in ("verb", "noun", "adjective", "adverb", "clause")}
+            print(f"GrammarRole ({name}): {counts}")
 
     if errors:
         print(f"\nFAILED with {len(errors)} error(s):")

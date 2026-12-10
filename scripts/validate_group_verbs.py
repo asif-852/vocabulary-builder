@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent
 BATCH_DIR = ROOT / "group_verbs_batches"
 OUTPUT_PATH = ROOT / "group_verbs_enhanced.json"
 
-MASTER_ENGLISH_REQUIRED = [
+CORE_EXAM_REQUIRED = [
     "act for", "act on", "act up to", "act under", "act up",
     "bear away", "bear down", "bear on", "bear out", "bear up", "bear with",
     "blow away", "blow down", "blow off", "blow over", "blow out", "blow up",
@@ -192,7 +192,7 @@ def main() -> int:
     variant_to_entry: dict[str, dict] = {}
 
     for idx, entry in enumerate(all_entries):
-        for key in ("headword", "baseVerb", "letter", "inMasterEnglish", "senses"):
+        for key in ("headword", "baseVerb", "letter", "isCoreExam", "senses"):
             if key not in entry:
                 errors.append(f"Entry #{idx} missing key '{key}': {entry}")
                 continue
@@ -253,13 +253,13 @@ def main() -> int:
                 if re.search(pat, f"{en} {ex}"):
                     errors.append(f"Entry '{hw}' sense {s_idx} contains banned typo matching {pat}")
 
-    # Check 100% Master English coverage
-    missing_master = []
-    for req in MASTER_ENGLISH_REQUIRED:
+    # Check 100% Core Exam coverage
+    missing_core = []
+    for req in CORE_EXAM_REQUIRED:
         if req not in variant_to_entry:
-            missing_master.append(req)
-    if missing_master:
-        errors.append(f"Missing {len(missing_master)} Master English items: {missing_master}")
+            missing_core.append(req)
+    if missing_core:
+        errors.append(f"Missing {len(missing_core)} Core Exam items: {missing_core}")
 
     # Check Practical English showcase targets
     missing_practical = [req for req in PRACTICAL_REQUIRED if req not in variant_to_entry]
@@ -295,7 +295,7 @@ def main() -> int:
     total_entries = len(sorted_entries)
     total_senses = sum(len(e["senses"]) for e in sorted_entries)
     multi_sense_count = sum(1 for e in sorted_entries if len(e["senses"]) > 1)
-    master_count = sum(1 for e in sorted_entries if e["inMasterEnglish"])
+    core_count = sum(1 for e in sorted_entries if e["isCoreExam"])
     family_counts = Counter(e["baseVerb"].lower() for e in sorted_entries)
     major_families = {k: v for k, v in family_counts.items() if v >= 3}
 
@@ -305,8 +305,8 @@ def main() -> int:
             "totalEntries": total_entries,
             "totalSenses": total_senses,
             "multiSenseEntries": multi_sense_count,
-            "masterEnglishCoreEntries": master_count,
-            "newlyAddedEntries": total_entries - master_count,
+            "coreExamEntries": core_count,
+            "newlyAddedEntries": total_entries - core_count,
             "majorVerbFamilies": len(major_families),
         },
         "entries": sorted_entries,
@@ -318,8 +318,8 @@ def main() -> int:
     print(f"  Total entries       : {total_entries}")
     print(f"  Total senses        : {total_senses}")
     print(f"  Multi-sense entries : {multi_sense_count}")
-    print(f"  Master English core : {master_count}")
-    print(f"  Newly added entries : {total_entries - master_count}")
+    print(f"  Core exam entries   : {core_count}")
+    print(f"  Newly added entries : {total_entries - core_count}")
     print(f"  Major families (>=3): {len(major_families)}")
     print(f"  Usage notes         : {len(sorted_notes)}")
     print(f"  Output written to   : {OUTPUT_PATH}")

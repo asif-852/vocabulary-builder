@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ENHANCED_JSON = ROOT / "scripts" / "group_verbs_enhanced.json"
-MASTER_MCQS_JSON = ROOT / "scripts" / "group_verbs_master_mcqs.json"
+EXAM_MCQS_JSON = ROOT / "scripts" / "group_verbs_exam_mcqs.json"
 DATA_JSON = ROOT / "src" / "data" / "groupverbs.json"
 META_TS = ROOT / "src" / "data" / "groupVerbsMeta.ts"
 
@@ -149,8 +149,8 @@ def has_outer_wrapping_parens(text: str) -> bool:
 def main() -> None:
     with open(ENHANCED_JSON, encoding="utf-8") as f:
         enh = json.load(f)
-    with open(MASTER_MCQS_JSON, encoding="utf-8") as f:
-        master_mcqs = json.load(f)
+    with open(EXAM_MCQS_JSON, encoding="utf-8") as f:
+        exam_mcqs = json.load(f)
     with open(DATA_JSON, encoding="utf-8") as f:
         data = json.load(f)
     meta_text = META_TS.read_text(encoding="utf-8")
@@ -205,7 +205,7 @@ def main() -> None:
 
         examples = row.get("examples", [])
         other_meanings = row.get("otherMeanings")
-        is_master = word in master_mcqs
+        is_exam_mcq = word in exam_mcqs
 
         for ex_i, ex in enumerate(examples):
             en_text = ex.get("en", "").strip()
@@ -326,7 +326,7 @@ def main() -> None:
                 for ex in examples:
                     if filled.strip().lower() == ex["en"].strip().lower():
                         errors.append(f"[{eid} {word}] Q{q_idx} MCQ filled sentence matches example: {filled}")
-                    elif not is_master and jaccard(filled, ex["en"]) >= 0.80:
+                    elif not is_exam_mcq and jaccard(filled, ex["en"]) >= 0.80:
                         errors.append(f"[{eid} {word}] Q{q_idx} authored MCQ too close to example: {filled} vs {ex['en']}")
 
                 opts_lower = [o.strip().lower() for o in opts]
@@ -336,13 +336,13 @@ def main() -> None:
                         ans_last == b and any(o.split()[-1] == a for o in opts_lower)
                     ):
                         msg = f"[{eid} {word}] Q{q_idx} ambiguous option pair ({a}/{b}) in {opts}"
-                        if is_master and q_idx == 0:
+                        if is_exam_mcq and q_idx == 0:
                             warnings.append(msg)
                         else:
                             errors.append(msg)
 
                 is_particle_q = is_particle_only(opts)
-                if not is_master and not is_particle_q:
+                if not is_exam_mcq and not is_particle_q:
                     authored_exceptions.append((f"{eid}#s{q_idx}", word, opts))
                 elif is_particle_q:
                     sent_tokens = set(re.findall(r"[a-z]+", blank_sent.lower()))
