@@ -1,0 +1,2079 @@
+{
+  "entries": [
+    {
+      "headword": "Call at",
+      "baseVerb": "call",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Visit a place briefly (used with places, not people)",
+          "meaningBn": "কোনো স্থানে গিয়ে স্বল্প সময়ের জন্য দেখা করা বা থামা",
+          "example": "He called at my office yesterday to drop off the signed contract."
+        }
+      ]
+    },
+    {
+      "headword": "Call back",
+      "baseVerb": "call",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Return a phone call or ask someone to return",
+          "meaningBn": "ফিরতি ফোন করা বা কাউকে ফিরে আসতে বলা",
+          "example": "I am in a meeting right now; may I call you back in twenty minutes?"
+        }
+      ]
+    },
+    {
+      "headword": "Call by",
+      "baseVerb": "call",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make a brief informal visit while passing nearby",
+          "meaningBn": "পাশ দিয়ে যাওয়ার পথে অল্প সময়ের জন্য দেখা করে যাওয়া",
+          "example": "Drop a message if you plan to call by this afternoon."
+        }
+      ]
+    },
+    {
+      "headword": "Call for",
+      "baseVerb": "call",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Demand, ask for, or require",
+          "meaningBn": "দাবি করা, কৈফিয়ত চাওয়া বা প্রয়োজন হওয়া",
+          "example": "This urgent situation calls for immediate action from the board."
+        },
+        {
+          "meaningEn": "Publicly demand an investigation, resignation, or reform",
+          "meaningBn": "প্রকাশ্যে তদন্ত বা সংস্কারের দাবি জানানো",
+          "example": "Citizens called for a transparent inquiry into the bridge collapse."
+        },
+        {
+          "meaningEn": "Go to someone's house or office to collect them or something",
+          "meaningBn": "কাউকে সাথে নিয়ে যাওয়ার জন্য বাসা বা অফিসে যাওয়া",
+          "example": "I will call for you at seven o'clock so we can go together."
+        }
+      ]
+    },
+    {
+      "headword": "Call forth",
+      "baseVerb": "call",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Elicit or evoke a reaction, emotion, or effort",
+          "meaningBn": "কোনো প্রতিক্রিয়া, আবেগ বা প্রচেষ্টা জাগিয়ে তোলা",
+          "example": "The crisis called forth extraordinary courage from ordinary citizens."
+        }
+      ]
+    },
+    {
+      "headword": "Call in",
+      "baseVerb": "call",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Summon or send for someone (such as a doctor or expert)",
+          "meaningBn": "ডেকে পাঠানো (যেমন ডাক্তার বা বিশেষজ্ঞ)",
+          "example": "When his fever spiked, we immediately called in a doctor."
+        },
+        {
+          "meaningEn": "Recall defective goods, currency notes, or loans",
+          "meaningBn": "ত্রুটিপূর্ণ পণ্য, নোট বা ঋণ ফেরত নেওয়া",
+          "example": "The automaker called in ten thousand vehicles due to a brake defect."
+        },
+        {
+          "meaningEn": "Make a brief visit or phone the office (e.g., call in sick)",
+          "meaningBn": "অল্প সময়ের জন্য দেখা করা বা অফিসে ফোন করে অসুস্থতা জানানো",
+          "example": "Two team members called in sick this morning."
+        }
+      ]
+    },
+    {
+      "headword": "Call off",
+      "baseVerb": "call",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Cancel a planned event, meeting, or match",
+          "meaningBn": "পূর্বনির্ধারিত অনুষ্ঠান, সভা বা খেলা বাতিল করা",
+          "example": "The cricket match was called off because the ground was waterlogged."
+        },
+        {
+          "meaningEn": "Withdraw a strike, protest, or attack",
+          "meaningBn": "ধর্মঘট, আন্দোলন বা আক্রমণ প্রত্যাহার করা",
+          "example": "After successful negotiations, the transport workers called off their strike."
+        }
+      ]
+    },
+    {
+      "headword": "Call on / upon",
+      "baseVerb": "call",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Pay a formal visit to a person",
+          "meaningBn": "কারও সাথে আনুষ্ঠানিকভাবে সাক্ষাৎ করা",
+          "example": "The newly appointed ambassador called on the President this morning."
+        },
+        {
+          "meaningEn": "Formally invite or appeal to someone to speak or act",
+          "meaningBn": "কাউকে বক্তব্য রাখতে বা পদক্ষেপ নিতে আহ্বান জানানো",
+          "example": "The chairperson called upon the guest speaker to address the hall."
+        }
+      ]
+    },
+    {
+      "headword": "Call out",
+      "baseVerb": "call",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Shout or speak loudly to attract attention",
+          "meaningBn": "দৃষ্টি আকর্ষণের জন্য জোরে ডাকা বা চিৎকার করা",
+          "example": "The injured climber called out for help from the ridge."
+        },
+        {
+          "meaningEn": "Publicly criticize someone's unfair or dishonest behavior",
+          "meaningBn": "কারও অন্যায় বা অসৎ আচরণের প্রকাশ্য সমালোচনা করা",
+          "example": "Journalists called out the official for giving misleading figures."
+        },
+        {
+          "meaningEn": "Summon emergency services or troops to respond",
+          "meaningBn": "জরুরি সেবা বা বাহিনীকে মোতায়েনের জন্য তলব করা",
+          "example": "Local authorities called out the coast guard to assist flood victims."
+        }
+      ]
+    },
+    {
+      "headword": "Call over",
+      "baseVerb": "call",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Read out names aloud from a list or roll",
+          "meaningBn": "তালিকা থেকে নাম বা রোল ডাকা",
+          "example": "The teacher called over the names of all students before the exam."
+        }
+      ]
+    },
+    {
+      "headword": "Call up",
+      "baseVerb": "call",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Telephone someone",
+          "meaningBn": "কাউকে টেলিফোন বা ফোন করা",
+          "example": "Father will call up tomorrow evening to share the good news."
+        },
+        {
+          "meaningEn": "Remember or bring something back to mind",
+          "meaningBn": "কোনো নাম বা ঘটনা স্মরণ করা",
+          "example": "I recognize his face, though I cannot call up his name right now."
+        },
+        {
+          "meaningEn": "Summon someone for military service or national duty",
+          "meaningBn": "সামরিক বা জাতীয় সেবায় যোগদানের জন্য ডেকে পাঠানো",
+          "example": "Three young bowlers were called up to the national squad."
+        }
+      ]
+    },
+    {
+      "headword": "Calm down",
+      "baseVerb": "calm",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become quiet, relaxed, or less agitated",
+          "meaningBn": "শান্ত হওয়া বা উত্তেজনা কমানো",
+          "example": "Take a deep breath and calm down before answering the question."
+        }
+      ]
+    },
+    {
+      "headword": "Care for",
+      "baseVerb": "care",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Look after someone who is sick, young, or elderly",
+          "meaningBn": "অসুস্থ, শিশু বা বয়স্কদের যত্ন ও দেখাশোনা করা",
+          "example": "Nurses work tirelessly to care for patients in the intensive care unit."
+        },
+        {
+          "meaningEn": "Like or want something (often in questions or negatives)",
+          "meaningBn": "পছন্দ করা বা আগ্রহী হওয়া",
+          "example": "Would you care for a cup of tea while you wait?"
+        }
+      ]
+    },
+    {
+      "headword": "Carry away",
+      "baseVerb": "carry",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Remove or transport someone or something away",
+          "meaningBn": "স্থানান্তরিত করা বা সরিয়ে নিয়ে যাওয়া",
+          "example": "The injured player was carried away on a stretcher."
+        },
+        {
+          "meaningEn": "Cause someone's death (e.g., by flood or current)",
+          "meaningBn": "স্রোত বা দুর্যোগে ভেসে গিয়ে মৃত্যু ঘটানো",
+          "example": "Two wooden boats were carried away by the swollen river current."
+        },
+        {
+          "meaningEn": "Overcome with strong emotion or excitement (usually passive: be carried away)",
+          "meaningBn": "আবেগ বা উচ্ছ্বাসে ভেসে যাওয়া বা আত্মহারা হওয়া",
+          "example": "Do not get carried away by early praise; keep working steadily."
+        }
+      ]
+    },
+    {
+      "headword": "Carry forward",
+      "baseVerb": "carry",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Transfer a balance or continue a project into the next stage",
+          "meaningBn": "হিসাবের জের পরবর্তী পাতায় নেওয়া বা কাজ এগিয়ে নিয়ে যাওয়া",
+          "example": "Unused leave days can be carried forward into the next calendar year."
+        }
+      ]
+    },
+    {
+      "headword": "Carry off",
+      "baseVerb": "carry",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Win a prize, title, or honor",
+          "meaningBn": "পুরস্কার বা শিরোপা জিতে নেওয়া",
+          "example": "Our debating club carried off the championship trophy."
+        },
+        {
+          "meaningEn": "Cause the death of many people (of a disease)",
+          "meaningBn": "মহামারী বা রোগে বহু মানুষের মৃত্যু ঘটানো",
+          "example": "Cholera carried off hundreds of villagers before clean water arrived."
+        },
+        {
+          "meaningEn": "Handle a difficult role or situation with confidence",
+          "meaningBn": "কঠিন পরিস্থিতি বা ভূমিকা আত্মবিশ্বাসের সাথে সামলে নেওয়া",
+          "example": "Despite stage fright, she carried off the keynote speech gracefully."
+        }
+      ]
+    },
+    {
+      "headword": "Carry on",
+      "baseVerb": "carry",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Continue doing something",
+          "meaningBn": "কোনো কাজ চালিয়ে যাওয়া",
+          "example": "He promised to carry on his father's charitable work."
+        },
+        {
+          "meaningEn": "Conduct or manage a business, conversation, or trade",
+          "meaningBn": "ব্যবসা, বাণিজ্য বা কথোপকথন পরিচালনা করা",
+          "example": "They have carried on a flourishing textile business for thirty years."
+        },
+        {
+          "meaningEn": "Behave excitedly, noisily, or foolishly",
+          "meaningBn": "অতিরিক্ত চিৎকার-চেঁচামেচি বা অযথা বাড়াবাড়ি করা",
+          "example": "Stop carrying on like that over a minor delay."
+        }
+      ]
+    },
+    {
+      "headword": "Carry out",
+      "baseVerb": "carry",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Execute, implement, or obey an order, plan, or experiment",
+          "meaningBn": "আদেশ, পরিকল্পনা বা পরীক্ষা সম্পাদন ও বাস্তবায়ন করা",
+          "example": "Your plan looks practical; now it is time to carry it out."
+        }
+      ]
+    },
+    {
+      "headword": "Carry over",
+      "baseVerb": "carry",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Transfer figures to the next page or extend into a later period",
+          "meaningBn": "হিসাবের জের পরপৃষ্ঠায় টানা বা পরবর্তী সময়ে বয়ে নেওয়া",
+          "example": "The accountant carried over the closing balance to the next ledger page."
+        }
+      ]
+    },
+    {
+      "headword": "Carry through",
+      "baseVerb": "carry",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Bring success or sustain someone through a difficult task",
+          "meaningBn": "কঠিন কাজের মধ্য দিয়ে সফলতা এনে দেওয়া বা টিকে থাকতে সাহায্য করা",
+          "example": "His perseverance and discipline will carry him through any ordeal."
+        }
+      ]
+    },
+    {
+      "headword": "Carry with",
+      "baseVerb": "carry",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Persuade an audience or group to agree with one's view",
+          "meaningBn": "শ্রোতা বা দলের সমর্থন ও সহমত আদায় করা",
+          "example": "The speaker's sincerity carried the entire audience with him."
+        }
+      ]
+    },
+    {
+      "headword": "Cash in (on)",
+      "baseVerb": "cash",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Take financial or strategic advantage of a situation",
+          "meaningBn": "কোনো সুযোগ বা পরিস্থিতির সুবিধা নিয়ে লাভবান হওয়া",
+          "example": "Several vendors tried to cash in on the festive shopping rush."
+        }
+      ]
+    },
+    {
+      "headword": "Cast about / around (for)",
+      "baseVerb": "cast",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Search widely in one's mind or surroundings for an idea or solution",
+          "meaningBn": "কোনো উপায়, ধারণা বা সমাধানের খোঁজে চারদিকে অনুসন্ধান করা",
+          "example": "Left without funding, the organizers cast about for alternative sponsors."
+        }
+      ]
+    },
+    {
+      "headword": "Cast aside",
+      "baseVerb": "cast",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Discard, abandon, or get rid of someone or something",
+          "meaningBn": "পরিত্যাগ করা, দূরে সরিয়ে দেওয়া বা মুক্ত হওয়া",
+          "example": "Because of his sudden wealth, he sadly cast aside his old friends."
+        }
+      ]
+    },
+    {
+      "headword": "Cast down",
+      "baseVerb": "cast",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Depress, discourage, or sadden (often passive: be cast down)",
+          "meaningBn": "মনমরা, হতাশ বা বিষণ্ণ হওয়া",
+          "example": "Do not be cast down by a single setback in your preparation."
+        }
+      ]
+    },
+    {
+      "headword": "Cast off",
+      "baseVerb": "cast",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Discard, shed, or untie a boat from its mooring",
+          "meaningBn": "বর্জন করা, খুলে ফেলা বা নৌকার বাঁধন খুলে যাত্রা শুরু করা",
+          "example": "Many trees cast off their dry leaves at the end of winter."
+        }
+      ]
+    },
+    {
+      "headword": "Cast out",
+      "baseVerb": "cast",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Expel or force someone to leave a community or place",
+          "meaningBn": "বিতাড়িত বা সমাজচ্যুত করা",
+          "example": "They refused to cast out anyone who sought shelter during the storm."
+        }
+      ]
+    },
+    {
+      "headword": "Catch on",
+      "baseVerb": "catch",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Become popular or fashionable",
+          "meaningBn": "জনপ্রিয় বা প্রচলিত হয়ে ওঠা",
+          "example": "Digital payments caught on rapidly among small shopkeepers."
+        },
+        {
+          "meaningEn": "Understand or realize what is happening",
+          "meaningBn": "দেরিতে হলেও ব্যাপারটি বুঝতে পারা",
+          "example": "It took him a moment to catch on to the hidden joke."
+        }
+      ]
+    },
+    {
+      "headword": "Catch out",
+      "baseVerb": "catch",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Expose someone making a mistake or telling a lie",
+          "meaningBn": "কারও ভুল বা মিথ্যা ধরে ফেলা; অপ্রস্তুত অবস্থায় ফেলা",
+          "example": "The cross-questioning caught the witness out in a clear contradiction."
+        }
+      ]
+    },
+    {
+      "headword": "Catch up (with)",
+      "baseVerb": "catch",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Reach someone ahead or attain the same standard as others",
+          "meaningBn": "পিছন থেকে এগিয়ে এসে কারও নাগাল ধরা বা সমকক্ষ হওয়া",
+          "example": "You have missed several lectures and must work hard to catch up with the class."
+        },
+        {
+          "meaningEn": "Talk with a friend or relative after time apart to exchange recent life updates",
+          "meaningBn": "দীর্ঘদিন পর পরিচিত কারও সাথে দেখা করে বা ফোনে জীবনের সাম্প্রতিক খোঁজখবর বিনিময় করা",
+          "example": "Let us grab a cup of tea this Friday evening and properly catch up."
+        }
+      ]
+    },
+    {
+      "headword": "Catch up on",
+      "baseVerb": "catch",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Do pending work or learn recent news after missing time",
+          "meaningBn": "জমে থাকা কাজ শেষ করা বা সাম্প্রতিক খবরাখবর জেনে নেওয়া",
+          "example": "I spent Sunday afternoon catching up on unread emails and sleep."
+        }
+      ]
+    },
+    {
+      "headword": "Cave in",
+      "baseVerb": "cave",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Collapse inward (of a roof, wall, or tunnel)",
+          "meaningBn": "ছাদ, দেয়াল বা সুড়ঙ্গ ধসে পড়া",
+          "example": "Heavy monsoon rains caused the old mine tunnel to cave in."
+        },
+        {
+          "meaningEn": "Give in or surrender under intense pressure",
+          "meaningBn": "প্রবল চাপের মুখে নতি স্বীকার করা",
+          "example": "Despite initial firmness, the council caved in to public pressure."
+        }
+      ]
+    },
+    {
+      "headword": "Check in",
+      "baseVerb": "check",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Register one's arrival at a hotel, airport, or hospital",
+          "meaningBn": "হোটেল বা বিমানবন্দরে পৌঁছে নাম নিবন্ধন করা",
+          "example": "Passengers should check in at least two hours before international flights."
+        },
+        {
+          "meaningEn": "Contact someone briefly to see how they are doing or give a quick status update",
+          "meaningBn": "কারও খোঁজখবর নিতে বা নিজের বর্তমান অবস্থা জানাতে সংক্ষেপে যোগাযোগ করা",
+          "example": "I am just checking in to see how your recovery is going after the fever."
+        }
+      ]
+    },
+    {
+      "headword": "Check off",
+      "baseVerb": "check",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Mark items on a list as completed or verified",
+          "meaningBn": "তালিকার পাশে টিক চিহ্ন দিয়ে সম্পন্ন বা যাচাই করা",
+          "example": "She checked off each item on her packing list before locking the suitcase."
+        }
+      ]
+    },
+    {
+      "headword": "Check out",
+      "baseVerb": "check",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Pay the bill and return the key when leaving a hotel",
+          "meaningBn": "বিল পরিশোধ করে ও চাবি ফিরিয়ে দিয়ে হোটেল ত্যাগ করা",
+          "example": "Guests are requested to check out before noon."
+        },
+        {
+          "meaningEn": "Inspect, verify, or examine something",
+          "meaningBn": "পরীক্ষা করে দেখা বা যাচাই করা",
+          "example": "You should check out the new bookstore near the university campus."
+        },
+        {
+          "meaningEn": "Borrow books from a library",
+          "meaningBn": "গ্রন্থাগার থেকে বই ধার নেওয়া",
+          "example": "Students may check out up to four reference books at a time."
+        }
+      ]
+    },
+    {
+      "headword": "Check up (on)",
+      "baseVerb": "check",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Investigate or verify someone's condition or progress",
+          "meaningBn": "কারও অবস্থা, কাজের অগ্রগতি বা সত্যতা যাচাই করা",
+          "example": "The supervisor dropped by to check up on the trainee's progress."
+        }
+      ]
+    },
+    {
+      "headword": "Cheer up",
+      "baseVerb": "cheer",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become happier or make someone feel less sad",
+          "meaningBn": "প্রফুল্ল হওয়া বা মন ভালো করে দেওয়া",
+          "example": "Cheer up! One disappointing mock test does not decide your future."
+        }
+      ]
+    },
+    {
+      "headword": "Chip in",
+      "baseVerb": "chip",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Contribute money, effort, or help to a shared cause",
+          "meaningBn": "সম্মিলিত কাজে অর্থ, শ্রম বা সাহায্য দিয়ে অংশ নেওয়া",
+          "example": "All colleagues chipped in to buy a farewell gift for the retiring clerk."
+        },
+        {
+          "meaningEn": "Add a brief remark to a conversation",
+          "meaningBn": "আলোচনার মাঝে সংক্ষিপ্ত মন্তব্য যোগ করা",
+          "example": "Wait a moment before you chip in with your suggestion."
+        }
+      ]
+    },
+    {
+      "headword": "Clamp down (on)",
+      "baseVerb": "clamp",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Take strict action to suppress or control illegal or harmful activity",
+          "meaningBn": "অবৈধ বা ক্ষতিকর কর্মকাণ্ড দমনে কঠোর ব্যবস্থা নেওয়া",
+          "example": "Regulators have clamped down on unlicensed pharmacies across the city."
+        }
+      ]
+    },
+    {
+      "headword": "Clear away",
+      "baseVerb": "clear",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Remove dishes, clutter, or debris to leave a space tidy",
+          "meaningBn": "থালাবাসন বা আবর্জনা সরিয়ে জায়গা পরিষ্কার করা",
+          "example": "Help me clear away the dinner plates before we serve dessert."
+        }
+      ]
+    },
+    {
+      "headword": "Clear off",
+      "baseVerb": "clear",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Leave a place quickly; go away",
+          "meaningBn": "দ্রুত কোনো স্থান ত্যাগ করা বা সরে পড়া",
+          "example": "The trespassers cleared off as soon as the watchman blew his whistle."
+        }
+      ]
+    },
+    {
+      "headword": "Clear out",
+      "baseVerb": "clear",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Empty and tidy a room, drawer, or cupboard",
+          "meaningBn": "ঘর, ড্রয়ার বা আলমারি খালি করে পরিষ্কার করা",
+          "example": "We spent Saturday clearing out old newspapers from the storeroom."
+        },
+        {
+          "meaningEn": "Leave a place abruptly or permanently",
+          "meaningBn": "হঠাৎ বা স্থায়ীভাবে কোনো জায়গা ছেড়ে চলে যাওয়া",
+          "example": "The tenants cleared out overnight without paying the electricity bill."
+        }
+      ]
+    },
+    {
+      "headword": "Clear up",
+      "baseVerb": "clear",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Solve a mystery or clarify a misunderstanding",
+          "meaningBn": "রহস্য উদঘাটন করা বা ভুল বোঝাবুঝি দূর করা",
+          "example": "A frank phone call helped clear up the misunderstanding between them."
+        },
+        {
+          "meaningEn": "Improve and become bright (of weather)",
+          "meaningBn": "আবহাওয়া পরিষ্কার ও রৌদ্রোজ্জ্বল হওয়া",
+          "example": "The forecast says the rain should clear up by late afternoon."
+        },
+        {
+          "meaningEn": "Recover or disappear (of an illness, infection, or rash)",
+          "meaningBn": "রোগ বা সংক্রমণ সেরে যাওয়া",
+          "example": "With proper medication, the skin infection cleared up within a week."
+        },
+        {
+          "meaningEn": "Tidy a mess after an activity or meal",
+          "meaningBn": "কাজ বা খাওয়ার পর এলোমেলো জিনিস গুছিয়ে পরিষ্কার করা",
+          "example": "Please clear up your study desk before going to bed."
+        }
+      ]
+    },
+    {
+      "headword": "Close down",
+      "baseVerb": "close",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Shut a business, factory, or institution permanently",
+          "meaningBn": "ব্যবসা, কারখানা বা প্রতিষ্ঠান স্থায়ীভাবে বন্ধ হয়ে যাওয়া বা করা",
+          "example": "Several small bookshops closed down due to rising rent."
+        }
+      ]
+    },
+    {
+      "headword": "Close in (on)",
+      "baseVerb": "close",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Approach nearer and surround a target or suspect",
+          "meaningBn": "কাছে এগিয়ে এসে ঘিরে ফেলা",
+          "example": "Detectives steadily closed in on the suspect's hideout."
+        }
+      ]
+    },
+    {
+      "headword": "Close off",
+      "baseVerb": "close",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Block a street, area, or passage so people cannot enter",
+          "meaningBn": "রাস্তা বা এলাকা প্রবেশের জন্য বন্ধ করে দেওয়া",
+          "example": "Police closed off the main avenue during the marathon."
+        }
+      ]
+    },
+    {
+      "headword": "Close up",
+      "baseVerb": "close",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Lock up a shop for the day or heal over (of a wound)",
+          "meaningBn": "দোকান বন্ধ করা বা ক্ষত জোড়া লেগে যাওয়া",
+          "example": "The shopkeeper closes up at 10 p.m. every night."
+        }
+      ]
+    },
+    {
+      "headword": "Come about",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Happen or take place",
+          "meaningBn": "ঘটা বা সংঘটিত হওয়া",
+          "example": "I still cannot understand how the accident came about."
+        }
+      ]
+    },
+    {
+      "headword": "Come across",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Meet or find someone or something by chance",
+          "meaningBn": "হঠাৎ সাক্ষাৎ পাওয়া বা অপ্রত্যাশিতভাবে খুঁজে পাওয়া",
+          "example": "I came across an old friend at the market yesterday."
+        },
+        {
+          "meaningEn": "Make a particular impression on others",
+          "meaningBn": "অন্যদের কাছে নির্দিষ্ট কোনো ভাবমূর্তি তৈরি করা বা প্রতীয়মান হওয়া",
+          "example": "First impressions matter because how you come across shapes trust."
+        }
+      ]
+    },
+    {
+      "headword": "Come after",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Follow or chase someone",
+          "meaningBn": "পিছু নেওয়া বা অনুসরণ করা",
+          "example": "The night guard came after the fleeing intruder with a flashlight."
+        }
+      ]
+    },
+    {
+      "headword": "Come along",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Arrive, accompany someone, or appear at a place",
+          "meaningBn": "পৌঁছানো, সাথে আসা বা উপস্থিত হওয়া",
+          "example": "You go ahead now, and I will come along ten minutes later."
+        },
+        {
+          "meaningEn": "Hurry up (used as an encouragement)",
+          "meaningBn": "তাড়াতাড়ি করা",
+          "example": "Come along, children, or we shall miss the morning bus."
+        },
+        {
+          "meaningEn": "Make progress or develop",
+          "meaningBn": "অগ্রগতি লাভ করা বা উন্নতি হওয়া",
+          "example": "How is your thesis research coming along this semester?"
+        }
+      ]
+    },
+    {
+      "headword": "Come apart",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Break into pieces or fall apart",
+          "meaningBn": "খুলে বা ভেঙে টুকরো টুকরো হয়ে যাওয়া",
+          "example": "The old binding came apart when I opened the heavy volume."
+        }
+      ]
+    },
+    {
+      "headword": "Come at",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Get within reach of; obtain or discover",
+          "meaningBn": "নাগাল পাওয়া বা খুঁজে বের করা",
+          "example": "The hungry fox tried to come at the ripe grapes, but they hung too high."
+        },
+        {
+          "meaningEn": "Rush toward someone to attack",
+          "meaningBn": "আক্রমণের উদ্দেশ্যে তেড়ে আসা",
+          "example": "The cornered intruder came at the guard with an iron rod."
+        }
+      ]
+    },
+    {
+      "headword": "Come back",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Return to a place, memory, or former popularity",
+          "meaningBn": "ফিরে আসা বা আবার মনে পড়া",
+          "example": "Retro fashion styles seem to come back every couple of decades."
+        }
+      ]
+    },
+    {
+      "headword": "Come between",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Harm a relationship or interfere between two people",
+          "meaningBn": "দুজন মানুষের সম্পর্কের মাঝে দূরত্ব বা বাধা সৃষ্টি করা",
+          "example": "Nothing should ever come between true friends."
+        }
+      ]
+    },
+    {
+      "headword": "Come by",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Obtain or acquire something (often rare or difficult to find)",
+          "meaningBn": "পাওয়া, সংগ্রহ করা বা অর্জন করা",
+          "example": "Honest jobs are hard to come by in a sluggish economy."
+        },
+        {
+          "meaningEn": "Make a short informal visit",
+          "meaningBn": "অল্প সময়ের জন্য বাসায় ঘুরে যাওয়া",
+          "example": "Please come by our house whenever you are in town."
+        }
+      ]
+    },
+    {
+      "headword": "Come down",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Decrease in price, level, or intensity",
+          "meaningBn": "দাম, মাত্রা বা পরিমাণ কমে যাওয়া",
+          "example": "The price of winter vegetables has come down significantly this week."
+        },
+        {
+          "meaningEn": "Be handed down from past generations",
+          "meaningBn": "বংশপরম্পরায় চলে আসা",
+          "example": "This silver pocket watch came down to me from my grandfather."
+        }
+      ]
+    },
+    {
+      "headword": "Come down on",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Criticize, scold, or punish severely",
+          "meaningBn": "তীব্র সমালোচনা করা বা কঠোর শাস্তি দেওয়া",
+          "example": "The tax inspector came down heavily on the firm for late filing."
+        }
+      ]
+    },
+    {
+      "headword": "Come down with",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Become ill with an infectious or non-fatal sickness",
+          "meaningBn": "কোনো রোগে (যেমন জ্বর, বসন্ত) আক্রান্ত হওয়া",
+          "example": "My nephew came down with chickenpox last weekend."
+        }
+      ]
+    },
+    {
+      "headword": "Come forward",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Offer help, information, or volunteer for a duty",
+          "meaningBn": "সাহায্য বা তথ্য দিতে এগিয়ে আসা",
+          "example": "Several witnesses came forward after police issued a public appeal."
+        }
+      ]
+    },
+    {
+      "headword": "Come from",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Originate from a place, family, or source (Modern Grammar)",
+          "meaningBn": "কোনো স্থান, পরিবার বা উৎস থেকে আসা বা জন্মগ্রহণ করা",
+          "example": "He comes from a well-respected family in Rajshahi."
+        }
+      ]
+    },
+    {
+      "headword": "Come in",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Enter a room, arrive at a station, or finish in a race",
+          "meaningBn": "ভেতরে প্রবেশ করা, পৌঁছানো বা প্রতিযোগিতায় স্থান লাভ করা",
+          "example": "Our runner came in second in the 400-meter final."
+        },
+        {
+          "meaningEn": "Become fashionable or take office",
+          "meaningBn": "প্রচলিত হওয়া বা ক্ষমতায় আসা",
+          "example": "The new tax rules come in from the start of the fiscal year."
+        }
+      ]
+    },
+    {
+      "headword": "Come in for",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Receive blame, criticism, or praise",
+          "meaningBn": "সমালোচনা, নিন্দা বা প্রশংসার শিকার হওয়া",
+          "example": "The transport agency came in for heavy criticism over poor maintenance."
+        }
+      ]
+    },
+    {
+      "headword": "Come into",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Inherit money or property after someone's death",
+          "meaningBn": "উত্তরাধিকারসূত্রে অর্থ বা সম্পত্তি লাভ করা",
+          "example": "She came into a modest fortune when her uncle passed away."
+        },
+        {
+          "meaningEn": "Enter into effect, operation, or view",
+          "meaningBn": "কার্যকর হওয়া বা প্রচলনে আসা",
+          "example": "The updated environmental law will come into force next month."
+        }
+      ]
+    },
+    {
+      "headword": "Come of",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Be born or descended from a family (Traditional Grammar)",
+          "meaningBn": "কোনো বংশ বা পরিবারে জন্মগ্রহণ করা",
+          "example": "He comes of a noble and educated family."
+        },
+        {
+          "meaningEn": "Result from or arise out of something",
+          "meaningBn": "কোনো কিছুর ফলস্বরূপ ঘটা",
+          "example": "Nothing good can come of spreading baseless rumors."
+        }
+      ]
+    },
+    {
+      "headword": "Come off",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Take place or be held as scheduled",
+          "meaningBn": "অনুষ্ঠিত হওয়া বা সম্পন্ন হওয়া",
+          "example": "Our college annual sports day comes off on December 15."
+        },
+        {
+          "meaningEn": "Detach or fall off from something",
+          "meaningBn": "খুলে যাওয়া বা আলাদা হয়ে পড়ে যাওয়া",
+          "example": "A button came off my coat in the crowded subway."
+        },
+        {
+          "meaningEn": "Succeed or end in a specified manner",
+          "meaningBn": "সফল হওয়া বা নির্দিষ্ট ফলাফল নিয়ে শেষ হওয়া",
+          "example": "His ambitious stage play came off better than anyone expected."
+        }
+      ]
+    },
+    {
+      "headword": "Come on",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Start to rain, grow, or begin broadcasting",
+          "meaningBn": "শুরু হওয়া (বৃষ্টি, রোগ বা অনুষ্ঠান)",
+          "example": "The evening news comes on at nine o'clock sharp."
+        },
+        {
+          "meaningEn": "Hurry up or encourage someone",
+          "meaningBn": "তাড়াতাড়ি করার বা উৎসাহ দেওয়ার আহ্বান",
+          "example": "Come on, we still have two miles to walk before sunset."
+        }
+      ]
+    },
+    {
+      "headword": "Come out",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Be published or released (of a book, film, or result)",
+          "meaningBn": "প্রকাশিত হওয়া (বই, চলচ্চিত্র বা পরীক্ষার ফলাফল)",
+          "example": "Her new collection of short stories will come out next week."
+        },
+        {
+          "meaningEn": "Become known or visible",
+          "meaningBn": "প্রকাশ পাওয়া বা দৃশ্যমান হওয়া",
+          "example": "Sooner or later, the full truth is bound to come out."
+        },
+        {
+          "meaningEn": "Disappear after washing (of a stain)",
+          "meaningBn": "ধোয়ার পর দাগ উঠে যাওয়া",
+          "example": "Thankfully, the ink stain came out after soaking the shirt overnight."
+        }
+      ]
+    },
+    {
+      "headword": "Come over",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Influence or seize someone suddenly (of a feeling or change)",
+          "meaningBn": "হঠাৎ কোনো অনুভূতি বা পরিবর্তনে প্রভাবিত হওয়া",
+          "example": "A noticeable calm came over him after he spoke with his mentor."
+        },
+        {
+          "meaningEn": "Visit someone's home or travel across a distance",
+          "meaningBn": "কারও বাসায় বেড়াতে আসা",
+          "example": "Why do you not come over for tea this Saturday afternoon?"
+        }
+      ]
+    },
+    {
+      "headword": "Come round / around",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Recover from illness or regain consciousness",
+          "meaningBn": "আরোগ্য লাভ করা বা অজ্ঞান অবস্থা থেকে জ্ঞান ফেরা",
+          "example": "Take this medicine regularly and you will soon come round."
+        },
+        {
+          "meaningEn": "Change one's opinion and agree with someone",
+          "meaningBn": "মত পরিবর্তন করে কারও সাথে একমত হওয়া",
+          "example": "At first he opposed the merger, but he eventually came around."
+        },
+        {
+          "meaningEn": "Visit someone informally",
+          "meaningBn": "অল্প সময়ের জন্য দেখা করতে আসা",
+          "example": "My cousin came round to borrow my notes before the exam."
+        },
+        {
+          "meaningEn": "Occur again regularly (of a date or season)",
+          "meaningBn": "নিয়মিত বিরতিতে আবার ফিরে আসা (ঋতু বা উৎসব)",
+          "example": "Whenever winter comes around, migratory birds fill the wetlands."
+        }
+      ]
+    },
+    {
+      "headword": "Come through",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Survive a dangerous illness, ordeal, or difficult period",
+          "meaningBn": "বিপদ, কঠিন রোগ বা পরীক্ষা নিরাপদে পার হয়ে আসা",
+          "example": "Everyone was relieved when she came through the surgery safely."
+        },
+        {
+          "meaningEn": "Arrive as expected (of news, funds, or approval)",
+          "meaningBn": "প্রত্যাশিত খবর, অর্থ বা অনুমোদন এসে পৌঁছানো",
+          "example": "The scholarship approval finally came through yesterday morning."
+        }
+      ]
+    },
+    {
+      "headword": "Come to",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Amount to a total sum of money or number",
+          "meaningBn": "সর্বমোট বা পরিমাণে দাঁড়ানো",
+          "example": "His monthly household expenses come to thirty thousand taka."
+        },
+        {
+          "meaningEn": "Regain consciousness after fainting",
+          "meaningBn": "অজ্ঞান অবস্থা থেকে চেতনা ফিরে পাওয়া",
+          "example": "When we found him, he had fainted, but he came to within half an hour."
+        },
+        {
+          "meaningEn": "Reach a decision, conclusion, or agreement",
+          "meaningBn": "কোনো সিদ্ধান্ত বা সমঝোতায় পৌঁছানো",
+          "example": "Both sides worked late to come to an amicable settlement."
+        }
+      ]
+    },
+    {
+      "headword": "Come true",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Actually happen as hoped, wished, or predicted",
+          "meaningBn": "স্বপ্ন বা আশা বাস্তবে সত্যি হওয়া",
+          "example": "Winning the national fellowship was a dream come true for her."
+        }
+      ]
+    },
+    {
+      "headword": "Come under",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Be subjected to (criticism, attack, pressure) or fall within a category",
+          "meaningBn": "অধীন হওয়া বা সমালোচনা/চাপের শিকার হওয়া",
+          "example": "The company came under strong criticism from consumer groups."
+        }
+      ]
+    },
+    {
+      "headword": "Come up",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Appear, arise, or be mentioned unexpectedly",
+          "meaningBn": "উপস্থিত হওয়া, দেখা দেওয়া বা আলোচনায় উঠে আসা",
+          "example": "Several previously unknown viruses have come up in recent decades."
+        },
+        {
+          "meaningEn": "Be equal to or match a standard (often with 'to')",
+          "meaningBn": "সমান হওয়া বা মানদণ্ডে পৌঁছানো",
+          "example": "His latest essay did not quite come up to the high standard of his earlier work."
+        },
+        {
+          "meaningEn": "Approach soon (of an exam, event, or deadline)",
+          "meaningBn": "সামনে এগিয়ে আসা (পরীক্ষা বা সময়সীমা)",
+          "example": "With the final examinations coming up, the library stays full all day."
+        }
+      ]
+    },
+    {
+      "headword": "Come up against",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Encounter a difficulty, obstacle, or opposition",
+          "meaningBn": "বাধা, সমস্যা বা বিরোধিতার সম্মুখীন হওয়া",
+          "example": "The construction team came up against unexpected bedrock beneath the site."
+        }
+      ]
+    },
+    {
+      "headword": "Come up to",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Reach an expected standard or level",
+          "meaningBn": "প্রত্যাশিত মান বা পর্যায়ে পৌঁছানো",
+          "example": "The hotel's service did not come up to our expectations."
+        }
+      ]
+    },
+    {
+      "headword": "Come up with",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Think of or produce an idea, plan, answer, or money",
+          "meaningBn": "নতুন ধারণা, পরিকল্পনা বা সমাধান উদ্ভাবন করা; টাকা জোগাড় করা",
+          "example": "I am broke right now, so I must come up with a practical way to earn extra income."
+        }
+      ]
+    },
+    {
+      "headword": "Come upon",
+      "baseVerb": "come",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Discover or encounter suddenly by chance",
+          "meaningBn": "হঠাৎ সামনে এসে পড়া বা খুঁজে পাওয়া",
+          "example": "Exploring the attic, she came upon a bundle of handwritten letters."
+        }
+      ]
+    },
+    {
+      "headword": "Count for",
+      "baseVerb": "count",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Have value, weight, or importance",
+          "meaningBn": "গুরুত্ব, মূল্য বা প্রভাব থাকা",
+          "example": "Empty promises count for very little during a real crisis."
+        }
+      ]
+    },
+    {
+      "headword": "Count in",
+      "baseVerb": "count",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Include someone in an activity or plan",
+          "meaningBn": "কোনো পরিকল্পনা বা কাজে কাউকে অন্তর্ভুক্ত করা",
+          "example": "If you are organizing a group study session on Friday, count me in."
+        }
+      ]
+    },
+    {
+      "headword": "Count on / upon",
+      "baseVerb": "count",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Rely on or depend confidently on someone or something",
+          "meaningBn": "কারও বা কোনো কিছুর ওপর ভরসা বা নির্ভর করা",
+          "example": "You can always count on her to stay calm under pressure."
+        }
+      ]
+    },
+    {
+      "headword": "Count out",
+      "baseVerb": "count",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Exclude someone from an activity or consider someone defeated",
+          "meaningBn": "কোনো পরিকল্পনা থেকে কাউকে বাদ দেওয়া বা পরাজিত ধরে নেওয়া",
+          "example": "Count me out of the late-night trip; I have an early exam tomorrow."
+        }
+      ]
+    },
+    {
+      "headword": "Cover up",
+      "baseVerb": "cover",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Conceal a mistake, crime, or embarrassing truth",
+          "meaningBn": "ভুল, অপরাধ বা অপ্রিয় সত্য ধামাচাপা দেওয়া",
+          "example": "Attempting to cover up the accounting error only made the scandal worse."
+        }
+      ]
+    },
+    {
+      "headword": "Crack down (on)",
+      "baseVerb": "crack",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Take severe or decisive measures to stop illegal or bad behavior",
+          "meaningBn": "অপরাধ বা অনিয়ম দমনে কঠোর অভিযান বা ব্যবস্থা নেওয়া",
+          "example": "The new police chief is determined to crack down on drug trafficking in the city."
+        }
+      ]
+    },
+    {
+      "headword": "Crack up",
+      "baseVerb": "crack",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Burst out laughing suddenly",
+          "meaningBn": "অট্টহাসিতে ফেটে পড়া",
+          "example": "Everyone in the room cracked up when he imitated the announcer."
+        },
+        {
+          "meaningEn": "Suffer an emotional or mental breakdown under stress",
+          "meaningBn": "অতিরিক্ত চাপে মানসিকভাবে ভেঙে পড়া",
+          "example": "Without rest, even the toughest worker can eventually crack up."
+        }
+      ]
+    },
+    {
+      "headword": "Crop up",
+      "baseVerb": "crop",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Appear or happen unexpectedly (especially of problems)",
+          "meaningBn": "অপ্রত্যাশিতভাবে কোনো সমস্যা বা বিষয় সামনে চলে আসা",
+          "example": "An urgent family matter cropped up, forcing me to cancel the trip."
+        }
+      ]
+    },
+    {
+      "headword": "Cross out / off",
+      "baseVerb": "cross",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Draw a line through written words or items on a list",
+          "meaningBn": "লেখা বা তালিকার নাম কলম দিয়ে কেটে দেওয়া",
+          "example": "Cross out any irrelevant phrases before submitting your draft."
+        }
+      ]
+    },
+    {
+      "headword": "Cross over",
+      "baseVerb": "cross",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Move from one side, party, or field to another",
+          "meaningBn": "রাস্তা পার হওয়া বা এক পক্ষ/ক্ষেত্র থেকে অন্য পক্ষে যাওয়া",
+          "example": "Look both ways carefully before you cross over the busy avenue."
+        }
+      ]
+    },
+    {
+      "headword": "Cry out (for)",
+      "baseVerb": "cry",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Need something urgently or shout loudly in pain/fear",
+          "meaningBn": "কোনো কিছুর তীব্র অভাব বা জরুরি প্রয়োজন অনুভূত হওয়া; আর্তনাদ করা",
+          "example": "The rural clinic is crying out for trained nurses and modern equipment."
+        }
+      ]
+    },
+    {
+      "headword": "Cut across",
+      "baseVerb": "cut",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Take a shortcut across an area, or affect different groups alike",
+          "meaningBn": "সংক্ষিপ্ত পথে আড়াআড়ি যাওয়া বা দল-মত নির্বিশেষে সবাইকে স্পর্শ করা",
+          "example": "Rising inflation cuts across every income group in the country."
+        }
+      ]
+    },
+    {
+      "headword": "Cut back (on)",
+      "baseVerb": "cut",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Reduce spending, consumption, or production",
+          "meaningBn": "খরচ, ভোগ বা উৎপাদন কমিয়ে আনা",
+          "example": "Many households had to cut back on dining out after utility bills rose."
+        }
+      ]
+    },
+    {
+      "headword": "Cut down",
+      "baseVerb": "cut",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Fell a tree or bring something down by cutting",
+          "meaningBn": "গাছ কেটে ফেলা",
+          "example": "The farmer cut down the dead oak tree with an axe."
+        },
+        {
+          "meaningEn": "Reduce an amount, expense, or length",
+          "meaningBn": "ব্যয়, সময় বা পরিমাণ কমানো",
+          "example": "You must cut down your monthly expenditure to clear your debts."
+        }
+      ]
+    },
+    {
+      "headword": "Cut down (on)",
+      "baseVerb": "cut",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Consume or do less of something (sugar, smoking, spending)",
+          "meaningBn": "কোনো কিছুর ব্যবহার বা অভ্যাস কমিয়ে আনা",
+          "example": "The doctor advised him to cut down on sugar and fried food."
+        }
+      ]
+    },
+    {
+      "headword": "Cut in",
+      "baseVerb": "cut",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Interrupt someone while they are speaking",
+          "meaningBn": "কথার মাঝে ঢুকে পড়া বা বাধা দেওয়া",
+          "example": "The secretary cut in to tell him he had an urgent phone call."
+        },
+        {
+          "meaningEn": "Pull sharply in front of another vehicle while driving",
+          "meaningBn": "গাড়ি চালিয়ে হঠাৎ অন্য গাড়ির সামনে ঢুকে পড়া",
+          "example": "A speeding motorcycle cut in dangerously right ahead of our bus."
+        }
+      ]
+    },
+    {
+      "headword": "Cut off",
+      "baseVerb": "cut",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Disconnect or stop a supply (electricity, water, phone)",
+          "meaningBn": "বিদ্যুৎ, পানি বা যোগাযোগ সংযোগ বিচ্ছিন্ন করা",
+          "example": "Our water supply was cut off for ten hours during pipeline repairs."
+        },
+        {
+          "meaningEn": "Isolate or separate someone from others or from a place",
+          "meaningBn": "বহির্বিশ্ব বা অন্যদের থেকে বিচ্ছিন্ন করা",
+          "example": "Floodwaters cut off the remote village from the rest of the district."
+        },
+        {
+          "meaningEn": "Die prematurely or end suddenly (often passive: be cut off)",
+          "meaningBn": "অকালে মৃত্যুবরণ করা বা হঠাৎ থেমে যাওয়া",
+          "example": "The promising young poet was cut off in the prime of his life."
+        }
+      ]
+    },
+    {
+      "headword": "Cut out",
+      "baseVerb": "cut",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stop eating, using, or doing something completely",
+          "meaningBn": "কোনো কিছু খাওয়া বা করা পুরোপুরি বন্ধ করা",
+          "example": "To save money, she cut out unnecessary online subscriptions."
+        },
+        {
+          "meaningEn": "Remove a shape or passage by cutting",
+          "meaningBn": "কাঁচি বা ছুরি দিয়ে কেটে আলাদা করা",
+          "example": "He cut out the editorial from the morning newspaper and filed it."
+        },
+        {
+          "meaningEn": "Be naturally suited for a role (used as 'be cut out for')",
+          "meaningBn": "কোনো কাজের জন্য সহজাতভাবে উপযুক্ত হওয়া",
+          "example": "With her patience and clarity, she is truly cut out for teaching."
+        }
+      ]
+    },
+    {
+      "headword": "Cut short",
+      "baseVerb": "cut",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "End an event, trip, or speech earlier than planned",
+          "meaningBn": "কোনো সফর, অনুষ্ঠান বা বক্তৃতা নির্ধারিত সময়ের আগেই সংক্ষিপ্ত করে শেষ করা",
+          "example": "They had to cut short their vacation because of a family emergency."
+        }
+      ]
+    },
+    {
+      "headword": "Cut through",
+      "baseVerb": "cut",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Deal quickly with red tape, confusion, or obstacles",
+          "meaningBn": "আমলাতান্ত্রিক জটিলতা বা বাধা দ্রুত অতিক্রম করা",
+          "example": "The online portal helped cut through months of paperwork."
+        }
+      ]
+    },
+    {
+      "headword": "Cut up",
+      "baseVerb": "cut",
+      "letter": "C",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Cut something into smaller pieces",
+          "meaningBn": "ছোট ছোট টুকরায় কাটা",
+          "example": "Cut up the vegetables finely before adding them to the soup."
+        },
+        {
+          "meaningEn": "Make someone deeply upset or distressed (usually passive: be cut up)",
+          "meaningBn": "মর্মাহত বা মানসিকভাবে ভীষণ কষ্ট পাওয়া",
+          "example": "He was badly cut up by the harsh and unfair criticism."
+        }
+      ]
+    },
+    {
+      "headword": "Call around",
+      "baseVerb": "call",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Telephone several people or businesses to ask questions or compare prices",
+          "meaningBn": "তথ্য বা দরদাম যাচাই করতে বিভিন্ন স্থানে ফোন করা",
+          "example": "Call around a few local print shops before finalizing the booklet order."
+        }
+      ]
+    },
+    {
+      "headword": "Camp out",
+      "baseVerb": "camp",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Sleep outdoors in a tent, or wait outside overnight for tickets or relief",
+          "meaningBn": "তাঁবু খাটিয়ে বাইরে রাত্রিযাপন করা বা সারারাত বাইরে অপেক্ষা করা",
+          "example": "Students camped out near the mountain lake under clear starlit skies."
+        }
+      ]
+    },
+    {
+      "headword": "Cater to / for",
+      "baseVerb": "cater",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Satisfy the specific needs, tastes, or expectations of a group",
+          "meaningBn": "নির্দিষ্ট কোনো গোষ্ঠীর চাহিদা, রুচি বা প্রয়োজন মেটানো",
+          "example": "Our learning app is designed to cater to both exam aspirants and everyday learners."
+        },
+        {
+          "meaningEn": "Supply food, drinks, and service for an event or gathering",
+          "meaningBn": "অনুষ্ঠানে খাবার ও পানীয় সরবরাহের ব্যবস্থা করা",
+          "example": "A family-run kitchen catered for all three hundred guests at the seminar."
+        }
+      ]
+    },
+    {
+      "headword": "Center on / around",
+      "baseVerb": "center",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Have someone or something as the main topic, theme, or focus",
+          "meaningBn": "কোনো নির্দিষ্ট বিষয়কে কেন্দ্র করে আবর্তিত হওয়া বা মূল মনোযোগ থাকা",
+          "example": "Tonight's panel discussion centers on practical ways to improve urban transit."
+        }
+      ]
+    },
+    {
+      "headword": "Chalk up (to)",
+      "baseVerb": "chalk",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Attribute a mistake, loss, or outcome to a specific cause (chalk it up to)",
+          "meaningBn": "কোনো ভুল বা ফলাফলকে নির্দিষ্ট কারণের খাতায় ফেলে মেনে নেওয়া",
+          "example": "Try not to dwell on that small error; simply chalk it up to experience."
+        },
+        {
+          "meaningEn": "Achieve or record wins, points, or successes",
+          "meaningBn": "জয়, পয়েন্ট বা সাফল্য অর্জন করে খাতায় যোগ করা",
+          "example": "The disciplined squad chalked up five consecutive home victories this season."
+        }
+      ]
+    },
+    {
+      "headword": "Check over",
+      "baseVerb": "check",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Inspect something carefully for errors, defects, or health problems",
+          "meaningBn": "ভুল, ত্রুটি বা সমস্যা আছে কি না তা মনোযোগ দিয়ে পরীক্ষা করে দেখা",
+          "example": "Always check over your filled application form before clicking submit."
+        }
+      ]
+    },
+    {
+      "headword": "Cheer on",
+      "baseVerb": "cheer",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Shout words of encouragement to support a player, runner, or friend",
+          "meaningBn": "খেলোয়াড় বা পরিচিত কাউকে করতালি ও স্লোগানে উৎসাহ জোগানো",
+          "example": "Hundreds of alumni stood along the track to cheer on the college runners."
+        }
+      ]
+    },
+    {
+      "headword": "Chew out",
+      "baseVerb": "chew",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Scold or reprimand someone harshly and angrily (informal)",
+          "meaningBn": "রাগান্বিত হয়ে কাউকে তীব্র ভাষায় বকাঝকা করা",
+          "example": "The supervisor chewed him out for forgetting to lock the server room."
+        }
+      ]
+    },
+    {
+      "headword": "Chew over",
+      "baseVerb": "chew",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Think slowly and thoughtfully about an idea, offer, or problem before deciding",
+          "meaningBn": "সিদ্ধান্ত নেওয়ার আগে কোনো প্রস্তাব বা সমস্যা নিয়ে ধীরস্থিরভাবে ভাবনাচিন্তা করা",
+          "example": "Give me a couple of days to chew over the relocation terms."
+        }
+      ]
+    },
+    {
+      "headword": "Chill out",
+      "baseVerb": "chill",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Relax completely and stop worrying or feeling angry (informal)",
+          "meaningBn": "উদ্বেগ বা রাগ ঝেড়ে ফেলে মন শান্ত ও হালকা করা",
+          "example": "You have studied hard all week; take Friday evening to chill out."
+        }
+      ]
+    },
+    {
+      "headword": "Chime in",
+      "baseVerb": "chime",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Join a conversation by adding a helpful remark or agreeing",
+          "meaningBn": "আলোচনার মাঝে প্রাসঙ্গিক মন্তব্য বা সমর্থন যোগ করা",
+          "example": "Whenever the topic turns to cricket, my younger brother always chimes in."
+        }
+      ]
+    },
+    {
+      "headword": "Choke up",
+      "baseVerb": "choke",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become too overwhelmed by emotion or tears to speak clearly",
+          "meaningBn": "আবেগাপ্লুত হয়ে গলা ধরে আসা এবং কথা বলতে না পারা",
+          "example": "The retiring headmaster choked up halfway through his farewell speech."
+        },
+        {
+          "meaningEn": "Block or clog a road, pipe, or channel",
+          "meaningBn": "রাস্তা, নালি বা পথ বন্ধ হয়ে যাওয়া",
+          "example": "Fallen leaves choked up the rooftop rainwater drain after the storm."
+        }
+      ]
+    },
+    {
+      "headword": "Chop up",
+      "baseVerb": "chop",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Cut food, wood, or material into smaller pieces with a knife or axe",
+          "meaningBn": "ছুরি বা দা দিয়ে ছোট ছোট টুকরায় কাটা",
+          "example": "Chop up the onions and fresh ginger finely before heating the pan."
+        }
+      ]
+    },
+    {
+      "headword": "Circle back (to)",
+      "baseVerb": "circle",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Return later to an earlier topic, question, or person after checking details",
+          "meaningBn": "পরে আবার আগের প্রসঙ্গে বা প্রশ্নে ফিরে এসে আলোচনা বা উত্তর দেওয়া",
+          "example": "Great question—let us finish the budget first and circle back to hiring."
+        }
+      ]
+    },
+    {
+      "headword": "Clean out",
+      "baseVerb": "clean",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Empty and clean a cupboard, room, or drawer completely",
+          "meaningBn": "ঘর, আলমারি বা ড্রয়ার খালি করে ভালোভাবে পরিষ্কার করা",
+          "example": "We spent Saturday morning cleaning out the dusty storage room."
+        },
+        {
+          "meaningEn": "Spend or take all of someone's money",
+          "meaningBn": "কারও সমস্ত টাকা খরচ করে ফেলা বা হাতিয়ে নেওয়া",
+          "example": "Unexpected car repairs nearly cleaned out my emergency savings this month."
+        }
+      ]
+    },
+    {
+      "headword": "Clean up",
+      "baseVerb": "clean",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make a dirty or messy place neat and clean",
+          "meaningBn": "অগোছালো বা নোংরা জায়গা পরিষ্কার-পরিচ্ছন্ন করা",
+          "example": "Volunteers stayed behind to clean up the auditorium after the festival."
+        },
+        {
+          "meaningEn": "Eliminate crime, pollution, or corruption from an area",
+          "meaningBn": "অপরাধ, দূষণ বা দুর্নীতি দূর করে পরিবেশ স্বচ্ছ করা",
+          "example": "Civic groups teamed up to clean up plastic waste along the riverbank."
+        },
+        {
+          "meaningEn": "Make a huge profit or win decisively (informal)",
+          "meaningBn": "বড় অঙ্কের লাভ বা বিজয় অর্জন করা",
+          "example": "Early investors cleaned up when demand for solar batteries surged."
+        }
+      ]
+    },
+    {
+      "headword": "Click through",
+      "baseVerb": "click",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Navigate step-by-step through links, slides, or web screens by clicking",
+          "meaningBn": "মাউস ক্লিক করে একের পর এক স্ক্রিন, স্লাইড বা লিংকের ভেতর দিয়ে যাওয়া",
+          "example": "Users rarely click through more than three onboarding screens before starting."
+        }
+      ]
+    },
+    {
+      "headword": "Cling on (to)",
+      "baseVerb": "cling",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Hold tightly to something physically, or refuse to give up hope or power",
+          "meaningBn": "শক্ত করে আঁকড়ে ধরে থাকা বা আশা/ক্ষমতা ছাড়তে না চাওয়া",
+          "example": "Even after falling two goals behind, the supporters clung on to hope."
+        }
+      ]
+    },
+    {
+      "headword": "Clock in",
+      "baseVerb": "clock",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Record the exact time of arriving for work",
+          "meaningBn": "কর্মস্থলে পৌঁছানোর সঠিক সময় নথিভুক্ত করা বা হাজিরা দেওয়া",
+          "example": "All factory technicians clock in at eight sharp using their smart badges."
+        }
+      ]
+    },
+    {
+      "headword": "Clock out",
+      "baseVerb": "clock",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Record the exact time of leaving work at the end of a shift",
+          "meaningBn": "কাজ শেষে কর্মস্থল ত্যাগের সময় নথিভুক্ত করা",
+          "example": "Remember to clock out at the terminal before leaving the workshop."
+        }
+      ]
+    },
+    {
+      "headword": "Clog up",
+      "baseVerb": "clog",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Block a pipe, drain, street, or inbox so flow stops or slows",
+          "meaningBn": "নালি, রাস্তা বা ইনবক্স আটকে গিয়ে স্বাভাবিক চলাচল বন্ধ হয়ে যাওয়া",
+          "example": "Plastic wrappers quickly clog up city storm drains during monsoon showers."
+        }
+      ]
+    },
+    {
+      "headword": "Cloud over",
+      "baseVerb": "cloud",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become covered with dark clouds (of the sky)",
+          "meaningBn": "আকাশ কালো মেঘে ঢেকে যাওয়া",
+          "example": "The bright morning sky suddenly clouded over just before noon."
+        },
+        {
+          "meaningEn": "Look suddenly sad, troubled, or anxious (of someone's face)",
+          "meaningBn": "হঠাৎ মুখ বিষণ্ণ বা চিন্তিত হয়ে ওঠা",
+          "example": "Her cheerful expression clouded over as soon as she read the message."
+        }
+      ]
+    },
+    {
+      "headword": "Clue (sb) in (on)",
+      "baseVerb": "clue",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Give someone essential background information they had missed",
+          "meaningBn": "কেউ যা জানে না এমন প্রয়োজনীয় তথ্য বা প্রেক্ষাপট জানিয়ে দেওয়া",
+          "example": "Since I missed yesterday's meeting, could you clue me in on the final decision?"
+        }
+      ]
+    },
+    {
+      "headword": "Coast through",
+      "baseVerb": "coast",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Pass or complete a course, game, or task effortlessly with minimal strain",
+          "meaningBn": "কোনো বাড়তি কষ্ট বা চাপ ছাড়াই অনায়াসে পার হয়ে যাওয়া",
+          "example": "Having mastered the basics early, he coasted through the rest of the term."
+        }
+      ]
+    },
+    {
+      "headword": "Cool down / off",
+      "baseVerb": "cool",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become cooler in temperature, or do gentle stretches after exercise",
+          "meaningBn": "তাপমাত্রা কমে ঠান্ডা হওয়া বা ব্যায়ামের পর শরীর স্বাভাবিক অবস্থায় আনা",
+          "example": "Always cool down with five minutes of slow walking after a brisk run."
+        },
+        {
+          "meaningEn": "Become calm and less angry after an emotional argument",
+          "meaningBn": "রাগ বা উত্তেজনা কমে শান্ত ও ধীরস্থির হওয়া",
+          "example": "Step outside for fresh air and cool off before replying to that harsh email."
+        }
+      ]
+    },
+    {
+      "headword": "Copy (sb) in (on)",
+      "baseVerb": "copy",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Include someone as a CC recipient on an email so they stay informed",
+          "meaningBn": "ইমেইলের সিসি-তে কাউকে যুক্ত করে বার্তার অনুলিপি পাঠানো",
+          "example": "Please copy the project lead in on all client scheduling emails."
+        }
+      ]
+    },
+    {
+      "headword": "Cough up",
+      "baseVerb": "cough",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Pay money that is owed, especially reluctantly (informal)",
+          "meaningBn": "অনিচ্ছা সত্ত্বেও বকেয়া টাকা বা জরিমানা গুনতে বাধ্য হওয়া",
+          "example": "After months of reminders, the overdue tenant finally coughed up the rent."
+        },
+        {
+          "meaningEn": "Expel phlegm or a small object from the throat by coughing",
+          "meaningBn": "কাশি দিয়ে গলা থেকে কফ বা আটকে থাকা কিছু বের করা",
+          "example": "Warm salt-water gargles help you cough up stubborn chest congestion."
+        }
+      ]
+    },
+    {
+      "headword": "Crank out",
+      "baseVerb": "crank",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Produce items, articles, or code quickly and mechanically in large volume",
+          "meaningBn": "দ্রুতগতিতে ও একটানা প্রচুর পরিমাণে কিছু তৈরি বা উৎপাদন করা",
+          "example": "The small print shop cranked out two thousand flyers overnight."
+        }
+      ]
+    },
+    {
+      "headword": "Crank up",
+      "baseVerb": "crank",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Increase volume, intensity, speed, or output sharply",
+          "meaningBn": "শব্দ, গতি, উৎপাদন বা চাপ হঠাৎ বাড়িয়ে দেওয়া",
+          "example": "Crank up the speaker volume slightly so everyone in the hall can hear."
+        }
+      ]
+    },
+    {
+      "headword": "Creep in",
+      "baseVerb": "creep",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Start appearing gradually and almost unnoticed (of mistakes, doubts, or chill)",
+          "meaningBn": "অজান্তেই ধীরে ধীরে ঢুকে পড়া (ভুল, সন্দেহ বা শীত)",
+          "example": "Careless spelling mistakes tend to creep in when you rush proofreading."
+        }
+      ]
+    },
+    {
+      "headword": "Creep up (on)",
+      "baseVerb": "creep",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Approach someone quietly from behind without being heard",
+          "meaningBn": "নিঃশব্দে অজান্তে কারও কাছে এগিয়ে আসা",
+          "example": "A cool evening mist crept up quietly from the river valley."
+        },
+        {
+          "meaningEn": "Arrive faster than expected (of a deadline, age, or cost)",
+          "meaningBn": "সময়ের আগেই বা অজান্তে এগিয়ে আসা (সময়সীমা বা খরচ)",
+          "example": "Final exam week always seems to creep up on students faster than expected."
+        }
+      ]
+    },
+    {
+      "headword": "Curl up",
+      "baseVerb": "curl",
+      "letter": "C",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Sit or lie comfortably with one's legs tucked up (e.g., to read or sleep)",
+          "meaningBn": "পা গুটিয়ে আরাম করে শুয়ে বা বসে থাকা",
+          "example": "On rainy afternoons, I love to curl up on the sofa with a good novel."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "baseVerb": "call",
+      "letter": "C",
+      "title": "Usage Contrast — Call at vs. Call on vs. Call in vs. Call for",
+      "body": "Call at + place (visit a place: call at an office); Call on/upon + person (visit a person or formally appeal to them); Call in (summon an expert such as a doctor); Call for (demand, require, or collect someone)."
+    },
+    {
+      "baseVerb": "come",
+      "letter": "C",
+      "title": "Usage Contrast — Come of vs. Come from; Come across",
+      "body": "Traditional Grammar uses 'come of' for family descent ('He comes of a noble family'), while Modern Grammar accepts 'come from' ('He comes from a good family'). Note also: 'come across' means meet by chance — never add 'with' after 'come across' (write 'I came across him', not 'came across with him')."
+    }
+  ]
+}

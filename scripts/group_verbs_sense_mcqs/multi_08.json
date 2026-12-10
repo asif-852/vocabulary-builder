@@ -1,0 +1,1343 @@
+{
+  "Tear into": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Outraged by the delayed train, angry commuters tore _____ the station master for poor planning.",
+      "options": [
+        "up",
+        "into",
+        "down",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Famished after the long trek, the campers tore _____ the steaming rice and curry.",
+      "options": [
+        "away",
+        "into",
+        "back",
+        "on"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Tear up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Furious upon reading the rude letter, she tore _____ the sheets and threw them into the bin.",
+      "options": [
+        "by",
+        "into",
+        "down",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Watching her son graduate with honors, the proud mother felt her eyes tear _____.",
+      "options": [
+        "down",
+        "out",
+        "up",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Tell on / upon": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Overwork will tell _____ your health.",
+      "options": [
+        "upon",
+        "at",
+        "of",
+        "off"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Afraid of punishment, the cheeky boy warned his sister not to tell _____ him to their parents.",
+      "options": [
+        "by",
+        "on",
+        "down",
+        "from"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Thaw out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Leave the frozen fish in cool water for thirty minutes to thaw _____ before marinating.",
+      "options": [
+        "off",
+        "out",
+        "down",
+        "up"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Once tea was served in the cozy parlor, the shy new guests began to thaw _____.",
+      "options": [
+        "down",
+        "off",
+        "by",
+        "out"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Think of": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "What do the local residents think _____ the municipality's plan to widen the main bazaar road?",
+      "options": [
+        "of",
+        "up",
+        "back",
+        "out"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "When planning the long road trip, remember to think _____ the toddlers and schedule frequent rest stops.",
+      "options": [
+        "of",
+        "up",
+        "out",
+        "down"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Throw away": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Before moving to a new apartment, sort your old clothes instead of throwing _____ everything in haste.",
+      "options": [
+        "in",
+        "back",
+        "up",
+        "away"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "By arriving forty minutes late, the candidate foolishly threw _____ a rare scholarship interview.",
+      "options": [
+        "in",
+        "away",
+        "back",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Throw in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "When I bought the second-hand bicycle, the generous seller threw _____ a sturdy lock for free.",
+      "options": [
+        "in",
+        "out",
+        "off",
+        "up"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "While the committee debated the budget, the quiet intern politely threw _____ a helpful remark.",
+      "options": [
+        "down",
+        "off",
+        "in",
+        "away"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Throw off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Warm herbal tea and plenty of sleep helped Meera throw _____ her stubborn winter cold.",
+      "options": [
+        "in",
+        "out",
+        "off",
+        "up"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The old cast-iron radiator still threw _____ plenty of warmth during chilly evenings.",
+      "options": [
+        "in",
+        "down",
+        "back",
+        "off"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Throw out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "When the unruly guest refused to stop shouting, the security guards had to throw him _____.",
+      "options": [
+        "out",
+        "in",
+        "up",
+        "on"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The judge decided to throw _____ the baseless complaint due to a total lack of evidence.",
+      "options": [
+        "in",
+        "on",
+        "out",
+        "up"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Before narrowing down a slogan, our design team likes to throw _____ dozens of bold concepts.",
+      "options": [
+        "away",
+        "out",
+        "down",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Throw up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Eating spoiled seafood at the roadside stall caused two travelers to throw _____ later that night.",
+      "options": [
+        "out",
+        "in",
+        "off",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Initial lab tests of the groundwater sample threw _____ several alarming traces of heavy metals.",
+      "options": [
+        "away",
+        "in",
+        "up",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Tick off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "As each passenger boarded the tour bus, the guide ticked _____ their names on the printed roster.",
+      "options": [
+        "off",
+        "up",
+        "in",
+        "on"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Leaving dirty dishes in the shared sink every morning tends to tick _____ the other roommates.",
+      "options": [
+        "up",
+        "out",
+        "in",
+        "off"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Tie up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Before stacking the old newspapers for recycling, tie them _____ securely with stout twine.",
+      "options": [
+        "away",
+        "in",
+        "up",
+        "off"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "A fallen delivery truck on the narrow bridge tied _____ morning traffic for nearly two hours.",
+      "options": [
+        "up",
+        "off",
+        "in",
+        "away"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Both companies hope to tie _____ the distribution deal before the trade fair ends tomorrow.",
+      "options": [
+        "away",
+        "up",
+        "off",
+        "out"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Toss out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Clean out the pantry shelves and toss _____ any stale biscuit packets from last month.",
+      "options": [
+        "around",
+        "up",
+        "out",
+        "in"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "During the casual lunch chat, Maya tossed _____ a clever theme for the annual drama festival.",
+      "options": [
+        "away",
+        "down",
+        "out",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Trip up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Mind the loose rug edge by the stairs so you do not trip _____ while carrying the tea tray.",
+      "options": [
+        "in",
+        "off",
+        "by",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Tricky wording in multiple-choice questions can easily trip _____ even well-prepared candidates.",
+      "options": [
+        "down",
+        "over",
+        "up",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Tune in (to)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Every Friday night, listeners across the country tune _____ the classical music radio program.",
+      "options": [
+        "out of",
+        "in to",
+        "off from",
+        "up with"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Good counselors learn to tune _____ the quiet anxieties behind a patient's polite smile.",
+      "options": [
+        "in to",
+        "out of",
+        "off from",
+        "away with"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Turn around / round": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Hearing footsteps behind him in the quiet alley, the guard quickly turned _____ to check.",
+      "options": [
+        "off",
+        "around",
+        "down",
+        "in"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "With strict cost control and better customer service, the new CEO managed to turn _____ the failing airline.",
+      "options": [
+        "around",
+        "away",
+        "down",
+        "off"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Turn away": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Shocked by the harsh scene on screen, many viewers turned _____ in discomfort.",
+      "options": [
+        "up",
+        "out",
+        "away",
+        "in"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "With every hotel room fully booked for the festival, the front desk had to turn _____ dozens of walk-in guests.",
+      "options": [
+        "in",
+        "on",
+        "away",
+        "up"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Turn back": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "A sudden landslide blocked the hill highway, forcing all buses to turn _____ toward the valley.",
+      "options": [
+        "down",
+        "back",
+        "in",
+        "out"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Lacking proper security passes, several uninvited visitors were turned _____ at the embassy gate.",
+      "options": [
+        "in",
+        "up",
+        "on",
+        "back"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Turn down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "I can think of no reason why he turned _____ my offer.",
+      "options": [
+        "down",
+        "over",
+        "out",
+        "after"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The phrasal verb 'turn down' goes well with _____.",
+      "options": [
+        "Volume",
+        "Page",
+        "Health",
+        "Work"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Turn in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "I was advised to turn _____ the money which I had found hidden behind the bushes.",
+      "options": [
+        "away",
+        "in",
+        "aside",
+        "out"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Exhausted after unpacking twenty heavy boxes, the weary travelers decided to turn _____ at nine o'clock.",
+      "options": [
+        "in",
+        "down",
+        "off",
+        "away"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Realizing the police had surrounded the warehouse, the wanted burglar chose to turn himself _____ peacefully.",
+      "options": [
+        "out",
+        "in",
+        "off",
+        "away"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Turn off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Please turn _____ the ceiling fan when you leave the empty classroom to save electricity.",
+      "options": [
+        "up",
+        "into",
+        "off",
+        "over"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After driving six miles on the main highway, turn _____ onto the shaded village lane.",
+      "options": [
+        "up",
+        "out",
+        "off",
+        "over"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Arrogant remarks during the very first meeting immediately turned _____ several potential donors.",
+      "options": [
+        "in",
+        "up",
+        "over",
+        "off"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Turn on": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Turn _____ the oven, I want to bake a pizza.",
+      "options": [
+        "down",
+        "up",
+        "out",
+        "on"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The final election outcome turns _____ voter turnout in the northern districts.",
+      "options": [
+        "on",
+        "in",
+        "off",
+        "out"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Turn out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The old gentleman turned _____ to be a very good friend of my grandfather.",
+      "options": [
+        "in",
+        "over",
+        "upon",
+        "out"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Thousands of cheerful citizens turned _____ along the boulevard to welcome the returning champions.",
+      "options": [
+        "in",
+        "out",
+        "off",
+        "over"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Working in two shifts, the automated bakery turns _____ five thousand crisp loaves daily.",
+      "options": [
+        "in",
+        "down",
+        "out",
+        "away"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "Unable to afford the sudden rent hike, the poor family was turned _____ onto the street.",
+      "options": [
+        "in",
+        "on",
+        "up",
+        "out"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 4,
+      "sentenceWithBlank": "The security guard asked the visitor to turn _____ his jacket pockets for inspection.",
+      "options": [
+        "out",
+        "off",
+        "down",
+        "by"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Turn over": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "You may turn _____ the page and begin.",
+      "options": [
+        "at",
+        "on",
+        "over",
+        "in"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Following the audit, the former treasurer was ordered to turn _____ all bank ledgers to the board.",
+      "options": [
+        "out",
+        "over",
+        "off",
+        "up"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Despite higher import duties, the busy electronics showroom still turns _____ nearly four crore taka annually.",
+      "options": [
+        "in",
+        "off",
+        "over",
+        "up"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "For three quiet evenings, Hasan turned _____ the surprising transfer proposal in his mind before replying.",
+      "options": [
+        "off",
+        "away",
+        "in",
+        "over"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Turn to": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "In times of sudden financial crisis, small farmers often turn _____ local cooperatives for support.",
+      "options": [
+        "off",
+        "down",
+        "away",
+        "to"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After retiring from civil engineering, Mr. Karim turned _____ organic vegetable farming with great enthusiasm.",
+      "options": [
+        "to",
+        "off",
+        "away",
+        "down"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Turn up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "He turned _____ today when we thought he had died.",
+      "options": [
+        "in",
+        "off",
+        "up",
+        "for"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After weeks of searching the attic, my grandfather's old brass compass finally turned _____ inside a trunk.",
+      "options": [
+        "off",
+        "up",
+        "down",
+        "away"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Because we could barely hear the weather alert over the rain, dad turned _____ the radio volume.",
+      "options": [
+        "in",
+        "out",
+        "up",
+        "away"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Veer off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "When a front tire blew out, the delivery van began to veer _____ into the muddy roadside ditch.",
+      "options": [
+        "in",
+        "up",
+        "at",
+        "off"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "During his lecture on solar energy, the guest speaker suddenly veered _____ onto ancient poetry.",
+      "options": [
+        "in",
+        "off",
+        "down",
+        "up"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Wade into": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Rolling up their trousers above the knee, the fishermen waded _____ the shallow lagoon to pull the net.",
+      "options": [
+        "into",
+        "off",
+        "up",
+        "out"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Unfazed by the crowded inbox, the new coordinator waded _____ the urgent client complaints.",
+      "options": [
+        "out",
+        "off",
+        "into",
+        "up"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Wake up (to)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Hearing the rooster crow outside the window, the young farmer woke _____ before sunrise.",
+      "options": [
+        "off",
+        "up",
+        "in",
+        "out"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Citizens must wake _____ the dangers of plastic waste before our rivers suffer lasting harm.",
+      "options": [
+        "out of",
+        "up to",
+        "in on",
+        "off from"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Walk (all) over": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "If you never say no to unreasonable favors, selfish colleagues will soon walk all _____ you.",
+      "options": [
+        "past",
+        "into",
+        "over",
+        "off"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "With their star striker scoring three early goals, the defending champions walked all _____ the visiting squad.",
+      "options": [
+        "past",
+        "into",
+        "over",
+        "away"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Walk away (from)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After months of unfair treatment, the skilled technician decided to walk _____ the toxic workplace.",
+      "options": [
+        "away from",
+        "in on",
+        "off with",
+        "up to"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Thanks to working seatbelts and airbags, the lucky driver walked _____ the highway collision without a single scratch.",
+      "options": [
+        "in on",
+        "off with",
+        "up to",
+        "away from"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Walk off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "When the debate grew tense, she refused to compromise and walked _____ mid-sentence.",
+      "options": [
+        "off",
+        "in",
+        "up",
+        "into"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After sitting through a three-hour banquet, the cousins strolled around the lake to walk _____ their rich dessert.",
+      "options": [
+        "off",
+        "in",
+        "up",
+        "out"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Walk out (on)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Protesting the sudden pay cut, fifty workers walked _____ of the meeting in silence.",
+      "options": [
+        "away",
+        "in",
+        "out",
+        "down"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Years later, neighbors still could not believe he had walked _____ his devoted wife and two young children.",
+      "options": [
+        "in to",
+        "out on",
+        "up with",
+        "away at"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Wander off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "During the forest trail excursion, stay with your guide and do not wander _____ from the group.",
+      "options": [
+        "down",
+        "in",
+        "off",
+        "up"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Halfway through reading the dry report, my attention began to wander _____ toward weekend plans.",
+      "options": [
+        "in",
+        "up",
+        "off",
+        "down"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Warm up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Give the car engine two minutes to warm _____ on freezing mornings before driving off.",
+      "options": [
+        "down",
+        "off",
+        "out",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Initially quiet and reserved, the wedding reception began to warm _____ once the folk singers took the stage.",
+      "options": [
+        "down",
+        "off",
+        "away",
+        "up"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Wash down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After eating the dry crackers, the travelers washed them _____ with cool spring water.",
+      "options": [
+        "down",
+        "off",
+        "out",
+        "up"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Before applying fresh white paint, the workers used hoses to wash _____ the dusty brick facade.",
+      "options": [
+        "down",
+        "in",
+        "up",
+        "at"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Wash out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The outdoor charity concert had to be washed _____ after sudden torrential rain flooded the field.",
+      "options": [
+        "out",
+        "up",
+        "down",
+        "off"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Soaking the white shirt in lemon juice helped wash _____ the stubborn ink smudge.",
+      "options": [
+        "in",
+        "out",
+        "up",
+        "down"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Wash up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After the guests left, the siblings shared the chore to wash _____ all the greasy plates and pans.",
+      "options": [
+        "away",
+        "over",
+        "up",
+        "in"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After the violent cyclone subsided, dozens of broken fishing nets washed _____ on the beach.",
+      "options": [
+        "down",
+        "off",
+        "up",
+        "in"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Water down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Environmental groups warned the council not to water _____ the strict factory safety rules.",
+      "options": [
+        "up",
+        "down",
+        "off",
+        "out"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The thirsty hikers had to water _____ the overly sweet mango syrup before drinking it.",
+      "options": [
+        "up",
+        "off",
+        "out",
+        "down"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Wave aside / off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Busy reviewing the urgent file, the director waved _____ his assistant's polite apology with a nod.",
+      "options": [
+        "in",
+        "out",
+        "up",
+        "aside"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Seeing the delivery van already overloaded, the warehouse clerk waved _____ the approaching driver.",
+      "options": [
+        "off",
+        "up",
+        "out",
+        "into"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Wear out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Walking ten kilometers a day on gravel paths will quickly wear _____ cheap sandals.",
+      "options": [
+        "on",
+        "out",
+        "off",
+        "up"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Carrying heavy bricks up four flights all afternoon left the young mason completely worn _____.",
+      "options": [
+        "off",
+        "out",
+        "in",
+        "up"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Whip up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Because the guests were starving after their long drive, she quickly whipped _____ a spicy lentil soup.",
+      "options": [
+        "out",
+        "down",
+        "up",
+        "off"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Using loud drums and bright banners, cheerleaders tried to whip _____ crowd spirit before kickoff.",
+      "options": [
+        "down",
+        "off",
+        "up",
+        "out"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Wind down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After a hectic week of hospital shifts, doctors need quiet time to wind _____ on Sunday.",
+      "options": [
+        "down",
+        "up",
+        "off",
+        "out"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Facing falling demand for cassette players, the factory decided to wind _____ production over six months.",
+      "options": [
+        "in",
+        "off",
+        "out",
+        "down"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Wind up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "If you keep missing morning buses, you may wind _____ losing your attendance bonus.",
+      "options": [
+        "out",
+        "off",
+        "down",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Running short of time, the keynote speaker quickly wound _____ his remarks and invited questions.",
+      "options": [
+        "up",
+        "off",
+        "out",
+        "in"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Before letting the antique tin robot march across the floor, you must wind _____ the key on its back.",
+      "options": [
+        "down",
+        "up",
+        "off",
+        "out"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "Knowing how easily his friend blushes, Samir kept trying to wind him _____ about the mistake.",
+      "options": [
+        "down",
+        "off",
+        "up",
+        "in"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Wipe out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Unchecked deforestation could completely wipe _____ several rare bird habitats in the hills.",
+      "options": [
+        "down",
+        "off",
+        "up",
+        "out"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Three consecutive hours of swimming against strong currents left the young athletes completely wiped _____.",
+      "options": [
+        "up",
+        "off",
+        "in",
+        "out"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Work out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "You've borrowed such a great deal of money from me lately! I need to _____ exactly how much you owe me.",
+      "options": [
+        "clear up",
+        "work out",
+        "put out",
+        "make up"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "You can't predict everything. Often things don't _____ as you expect.",
+      "options": [
+        "make out",
+        "get out",
+        "work out",
+        "break out"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "To build stamina before the marathon, she began to work _____ at the neighborhood gym five mornings a week.",
+      "options": [
+        "out",
+        "up",
+        "off",
+        "in"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "After hours of careful mediation, both families managed to work _____ an amicable property settlement.",
+      "options": [
+        "off",
+        "out",
+        "in",
+        "by"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Work up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Before proposing a major shift, it took weeks for the shy intern to work _____ the courage to speak.",
+      "options": [
+        "up",
+        "in",
+        "out",
+        "off"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Seeing the delayed flight notice, several anxious passengers grew visibly worked _____ at the gate.",
+      "options": [
+        "out",
+        "off",
+        "up",
+        "in"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Wrap up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "With all questions answered, the moderator thanked the panel and decided to wrap _____ the symposium.",
+      "options": [
+        "out",
+        "off",
+        "up",
+        "in"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "She bought glossy silver ribbon to wrap _____ her cousin's wedding present neatly.",
+      "options": [
+        "out",
+        "off",
+        "away",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Deeply wrapped _____ his new chess puzzle, the boy barely heard the dinner bell ring.",
+      "options": [
+        "up in",
+        "off by",
+        "out on",
+        "away with"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Write off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After three years without any repayment, the small cooperative finally had to write _____ the overdue loan.",
+      "options": [
+        "up",
+        "off",
+        "in",
+        "away"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After the severe hailstorm ruined the vehicle's frame, the insurer had to write _____ the car.",
+      "options": [
+        "up",
+        "down",
+        "off",
+        "out"
+      ],
+      "correctIndex": 2
+    }
+  ]
+}

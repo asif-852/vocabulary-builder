@@ -1,0 +1,1245 @@
+{
+  "Abide by": {
+    "secondExample": "All tournament players must abide by the referee's final decision without protest."
+  },
+  "Account for": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Online transactions now account _____ nearly seventy percent of the bank's retail volume.",
+      "options": [
+        "for",
+        "with",
+        "upon",
+        "into"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Act as": {
+    "secondExample": "A thick wool blanket can act as a makeshift barrier against the draft under the door.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "During the dean's medical leave, Professor Rahman will act _____ interim department chair.",
+      "options": [
+        "for",
+        "as",
+        "under",
+        "out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Act for": {
+    "secondExample": "In the absence of the managing partner, a trusted associate will act for the firm at the signing."
+  },
+  "Act out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Young children often _____ when they are overtired and overwhelmed by noise.",
+      "options": [
+        "act as",
+        "act for",
+        "act out",
+        "act under"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Act under": {
+    "secondExample": "The rescue volunteers acted under strict safety guidelines issued by the fire chief.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The customs inspectors were acting _____ written orders from the port authority.",
+      "options": [
+        "above",
+        "upon",
+        "over",
+        "under"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Act up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "My old knee injury always starts _____ whenever humid monsoon weather arrives.",
+      "options": [
+        "acting up",
+        "acting out",
+        "acting as",
+        "acting for"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Act up to": {
+    "secondExample": "Unfortunately, the expensive blender failed to act up to the glowing promises in the advertisement.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The newly hired apprentice worked hard to act _____ his mentor's high standards.",
+      "options": [
+        "out of",
+        "up to",
+        "down on",
+        "away from"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Add up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Several minor clues in his alibi simply do not _____, making detectives suspicious.",
+      "options": [
+        "add on",
+        "add in",
+        "add up",
+        "add over"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Add up to": {
+    "secondExample": "Buying a cup of takeaway coffee every morning adds up to a surprising sum by year's end.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Missed deadlines and sloppy proofreading eventually added _____ a rejected grant proposal.",
+      "options": [
+        "out of",
+        "on to",
+        "in for",
+        "up to"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Allow for": {
+    "secondExample": "When tailoring a cotton shirt, be sure to allow for slight shrinkage after the first wash.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Good project planners always allow _____ unexpected supply delays in their schedules.",
+      "options": [
+        "for",
+        "with",
+        "about",
+        "into"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Answer back": {
+    "secondExample": "He lost his temper and answered back when the coach pointed out a basic mistake.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The teenager was grounded for a week after _____ to his grandfather at the dinner table.",
+      "options": [
+        "answering for",
+        "answering back",
+        "asking after",
+        "allowing for"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Answer for": {
+    "secondExample": "The contractor must answer for any structural flaws discovered during the building inspection.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Caretakers must answer _____ any missing tools locked inside the workshop.",
+      "options": [
+        "back",
+        "to",
+        "for",
+        "after"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Answer to": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Every branch manager in this bank answers _____ the head of regional operations.",
+      "options": [
+        "for",
+        "back",
+        "with",
+        "to"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Ask after": {
+    "secondExample": "My aunt called from Sylhet just to ask after my grandmother's recovery.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "When we ran into our former professor, she kindly asked _____ my younger sister.",
+      "options": [
+        "after",
+        "out",
+        "around",
+        "in"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Ask for": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Riding a motorcycle without a helmet on a busy highway is simply asking _____ trouble.",
+      "options": [
+        "after",
+        "for",
+        "out",
+        "in"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Ask out": {
+    "secondExample": "Nadia smiled warmly when Tariq asked her out to the art exhibition this Saturday.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After months of friendly chats at the library, he finally asked her _____ to dinner.",
+      "options": [
+        "in",
+        "after",
+        "out",
+        "around"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Ask over / round": {
+    "secondExample": "Why don't you ask a couple of cousins over for tea while the weather is cool?",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Since the storm spoiled our picnic, let us ask our cousins _____ to our apartment for board games.",
+      "options": [
+        "after",
+        "for",
+        "away",
+        "over"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Back down": {
+    "secondExample": "Neither union leader was willing to back down during the tense wage negotiations.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Realizing the residents would not stop protesting, the developer finally backed _____.",
+      "options": [
+        "down",
+        "up",
+        "in",
+        "on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Back off": {
+    "secondExample": "Once the stray dog bared its teeth, the curious boy wisely backed off.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Once the security guard stepped between them, the pushy photographer finally _____.",
+      "options": [
+        "backed out",
+        "backed off",
+        "backed up",
+        "banked on"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Back out (of)": {
+    "secondExample": "Two keynote speakers backed out at the last minute, forcing the hosts to revise the schedule.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "You cannot _____ of the rental contract now that the deposit has already been signed over.",
+      "options": [
+        "back up",
+        "back down",
+        "back out",
+        "back on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Back up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Please _____ your historical claim with verified archival records before publishing.",
+      "options": [
+        "back down",
+        "back out",
+        "back off",
+        "back up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Bail out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Emergency state loans were required to _____ the regional airline after fuel prices spiked.",
+      "options": [
+        "bail out",
+        "back out",
+        "branch out",
+        "bow out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Bank on": {
+    "secondExample": "We are banking on dry weather for Saturday's outdoor book fair.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Do not _____ getting a seat on the express train without booking a ticket early.",
+      "options": [
+        "bail out",
+        "bank on",
+        "bear with",
+        "back off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Bear away / off": {
+    "secondExample": "Our college debate squad bore away the championship trophy for the third consecutive year.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The young sprinter from Rajshahi bore _____ the top prize in the national finals.",
+      "options": [
+        "with",
+        "out",
+        "away",
+        "up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Bear down (on)": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Dark monsoon clouds began bearing _____ on the fishing boats near the coast.",
+      "options": [
+        "out",
+        "up",
+        "with",
+        "down"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Bear on / upon": {
+    "secondExample": "Several newly uncovered letters bear directly upon the boundary dispute.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Those outdated rumors do not bear _____ the financial audit we are conducting today.",
+      "options": [
+        "on",
+        "out",
+        "up",
+        "with"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Bear out": {
+    "secondExample": "Recent census data bears out the economist's warning about rapid urban migration.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Independent satellite images _____ the villagers' report of severe riverbank erosion.",
+      "options": [
+        "bear up",
+        "bear out",
+        "bear with",
+        "bear away"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Bear up": {
+    "secondExample": "Although exhausted by months of treatment, the elderly patient bore up with remarkable cheerfulness.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Friends admired how bravely she _____ after losing her small business in the fire.",
+      "options": [
+        "bore out",
+        "bore away",
+        "bore up",
+        "bore down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Bear with": {
+    "secondExample": "The reception desk asked waiting callers to bear with them while the phone lines were repaired.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Please _____ me for a few moments while I reboot the projector.",
+      "options": [
+        "bear out",
+        "bear away",
+        "bear down",
+        "bear with"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Beat down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Relentless tropical rain _____ on the tin roof throughout the night.",
+      "options": [
+        "beat down",
+        "beat off",
+        "beat up",
+        "blew out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Beat off": {
+    "secondExample": "The goalkeeper made three diving saves to beat off the visitors' late attack.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The small garrison managed to beat _____ two overnight assaults before reinforcements arrived.",
+      "options": [
+        "down",
+        "off",
+        "up",
+        "in"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Beat up": {
+    "secondExample": "Police arrested three suspects accused of beating up a night watchman near the warehouse.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Hooligans threatened to _____ anyone who refused to hand over cash at the gate.",
+      "options": [
+        "beat off",
+        "beat down",
+        "beat up",
+        "back out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Blow down": {
+    "secondExample": "Fierce winter gusts blew down the wooden fence behind our garden."
+  },
+  "Blow over": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Wait until this heated dispute over seating arrangements _____ before raising new proposals.",
+      "options": [
+        "blows up",
+        "blows off",
+        "blows out",
+        "blows over"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Blow up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Engineers carefully controlled the blast to _____ the condemned concrete chimney.",
+      "options": [
+        "blow up",
+        "blow over",
+        "blow out",
+        "blow off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Blurt out": {
+    "secondExample": "Little Arif accidentally blurted out the surprise party plans as soon as his uncle walked in."
+  },
+  "Boil down to": {
+    "secondExample": "Choosing between the two apartments really boils down to how long you want your daily commute to be.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Most delays on this construction site boil _____ poor coordination between subcontractors.",
+      "options": [
+        "over into",
+        "down to",
+        "up with",
+        "out of"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Book up": {
+    "secondExample": "Seats on the Eid night coaches book up weeks in advance, so reserve yours early."
+  },
+  "Bottle up": {
+    "secondExample": "Writing in a private journal helps people who tend to bottle up grief after a loss.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Counselors warn that _____ intense frustration often leads to sudden emotional outbursts.",
+      "options": [
+        "bouncing back",
+        "branching out",
+        "bottling up",
+        "breaking off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Bounce back": {
+    "secondExample": "Local tourism bounced back quickly once the coastal highway reopened after the floods."
+  },
+  "Branch out": {
+    "secondExample": "Our neighborhood bakery recently branched out into homemade ice cream and pastries.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Having mastered portrait photography, Tariq decided to _____ into documentary filmmaking.",
+      "options": [
+        "bottle up",
+        "back down",
+        "blurt out",
+        "branch out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Break away": {
+    "secondExample": "Several young reformers broke away from the old party to establish an independent movement.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The startled calf managed to break _____ from its tether and sprint across the meadow.",
+      "options": [
+        "away",
+        "down",
+        "in",
+        "up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Break forth": {
+    "secondExample": "Warm laughter broke forth across the courtyard when the grandfather told his favorite childhood tale.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Spring blossoms began to break _____ along the orchard branches after the mild rain.",
+      "options": [
+        "down",
+        "forth",
+        "up",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Break off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Both delegations decided to _____ trade talks when neither side offered a compromise.",
+      "options": [
+        "break in",
+        "break out",
+        "break off",
+        "break up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Break through": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After five years of failed trials, the lab team finally broke _____ with a heat-resistant alloy.",
+      "options": [
+        "away",
+        "down",
+        "off",
+        "through"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Break up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because of poor mountain reception, your voice keeps _____ on the phone.",
+      "options": [
+        "breaking up",
+        "breaking in",
+        "breaking off",
+        "breaking out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Break with": {
+    "secondExample": "The young architect broke with centuries of rigid style to design an open, sunlit museum.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She chose to break _____ outdated family customs and pursue a career in marine biology.",
+      "options": [
+        "into",
+        "with",
+        "through",
+        "forth"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Bring about": {
+    "secondExample": "Community literacy drives have brought about a steady rise in rural school enrollment."
+  },
+  "Bring back": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The scent of roasted chestnuts always _____ vivid memories of winter fairs.",
+      "options": [
+        "brings about",
+        "brings down",
+        "brings back",
+        "brings forth"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Bring down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Expanding local solar power should gradually _____ monthly electricity tariffs.",
+      "options": [
+        "bring about",
+        "bring forth",
+        "bring up",
+        "bring down"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Bring forth": {
+    "secondExample": "Careful pruning and rich compost will bring forth healthy roses by early spring."
+  },
+  "Bring forward": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because of the upcoming holiday, the board brought the budget vote _____ by three days.",
+      "options": [
+        "forward",
+        "down",
+        "about",
+        "back"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Bring in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "City planners decided to bring _____ an independent acoustic engineer to curb highway noise.",
+      "options": [
+        "down",
+        "in",
+        "forth",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Bring off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "With barely ten days to rehearse, the drama club still brought _____ a polished opening night.",
+      "options": [
+        "down",
+        "in",
+        "off",
+        "up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Bring on": {
+    "secondExample": "Sudden shifts from blazing afternoon heat to icy air conditioning often bring on a sore throat.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Skipping meals and working past midnight can easily bring _____ severe migraines.",
+      "options": [
+        "back",
+        "out",
+        "up",
+        "on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Bring round / around": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Sprinkling cool water on his face helped bring the dizzy commuter _____.",
+      "options": [
+        "round",
+        "down",
+        "forth",
+        "about"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Bring through": {
+    "secondExample": "Strong teamwork among the nurses brought the premature infant safely through the critical first week.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Dedicated coaching and steady family support brought the nervous candidate _____ the tough interview.",
+      "options": [
+        "about",
+        "through",
+        "forth",
+        "down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Bring together": {
+    "secondExample": "A shared love of classical music brought together neighbors who had barely spoken before.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The charity cricket tournament aims to _____ rival schools for a common cause.",
+      "options": [
+        "bring down",
+        "bring off",
+        "bring together",
+        "bring forth"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Brush aside": {
+    "secondExample": "The captain brushed aside minor ankle pain and played the entire second half.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The arrogant contractor brushed _____ the inspector's warning about weak foundations.",
+      "options": [
+        "up",
+        "out",
+        "through",
+        "aside"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Brush off": {
+    "secondExample": "I tried to apologize for the misunderstanding, yet he coldly brushed me off and walked away.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Instead of hearing out the interns' grievances, the supervisor impatiently brushed them _____.",
+      "options": [
+        "off",
+        "up",
+        "in",
+        "down"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Brush up (on)": {
+    "secondExample": "Before starting his new accounting job, Salman spent the weekend brushing up on spreadsheet shortcuts.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "You should brush _____ on your basic algebra before sitting for the graduate aptitude exam.",
+      "options": [
+        "off",
+        "up",
+        "aside",
+        "out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Build up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Consistent daily vocabulary practice will gradually _____ your reading speed and confidence.",
+      "options": [
+        "burn down",
+        "bump into",
+        "build up",
+        "brush off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Bump into": {
+    "secondExample": "While rushing through the train station, I bumped into my university roommate.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Guess who I bumped _____ at the grocery store this afternoon—our old physics teacher!",
+      "options": [
+        "onto",
+        "upon",
+        "over",
+        "into"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Burn down": {
+    "secondExample": "An electrical short circuit caused the abandoned textile shed to burn down overnight.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Firefighters worked desperately to stop the blaze before the entire market could _____.",
+      "options": [
+        "burn down",
+        "burn out",
+        "burn off",
+        "break in"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Burn out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Without proper rest between shifts, even the most dedicated emergency nurses eventually _____.",
+      "options": [
+        "burn down",
+        "burn out",
+        "burn up",
+        "blow down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Burn up": {
+    "secondExample": "Sprinting up four flights of stairs is a fast way to burn up extra energy.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Dry pine needles _____ within seconds when exposed to an unattended spark.",
+      "options": [
+        "burn out",
+        "burn down",
+        "burn up",
+        "blow over"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Burst forth": {
+    "secondExample": "Sunlight burst forth between the heavy gray clouds just as the ferry reached the pier.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A torrent of applause burst _____ from the auditorium when the curtains rose.",
+      "options": [
+        "up",
+        "in",
+        "out",
+        "forth"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Burst out": {
+    "secondExample": "When the toddler wore his father's oversized shoes, the whole family burst out laughing.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Upon reading the acceptance email, Farhana _____ cheering in the middle of the hallway.",
+      "options": [
+        "burst out",
+        "burst in",
+        "broke down",
+        "blew over"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Butt in": {
+    "secondExample": "Wait for your turn to speak instead of trying to butt in on a private phone call.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Whenever two colleagues debate an idea, he has a bad habit of _____ uninvited.",
+      "options": [
+        "backing out",
+        "butting in",
+        "buying up",
+        "bottling up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Buy into": {
+    "secondExample": "Investors were eager to buy into the clean-energy startup after seeing its prototype.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Voters refused to buy _____ the candidate's unrealistic promise of zero taxes.",
+      "options": [
+        "out",
+        "up",
+        "into",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Buy out": {
+    "secondExample": "She saved for years to buy out her retired uncle's stake in the family pharmacy.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Two founding partners agreed to _____ the third investor and run the studio alone.",
+      "options": [
+        "buy into",
+        "buy up",
+        "back up",
+        "buy out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Buy up": {
+    "secondExample": "Shoppers quickly bought up all the bottled water and flashlights ahead of the cyclone warning.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Collectors tried to _____ every remaining first-edition copy before the bookstore closed.",
+      "options": [
+        "buy up",
+        "buy out",
+        "buy into",
+        "back out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Add on": {
+    "secondExample": "Remember to add on sales tax before comparing the final prices of both laptops.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The tailor will _____ a small fee if you request express overnight alterations.",
+      "options": [
+        "add up",
+        "add on",
+        "aim for",
+        "allow for"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Aim at / for": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "This beginner robotics workshop is aimed _____ high school students curious about coding.",
+      "options": [
+        "in",
+        "by",
+        "at",
+        "up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Air out": {
+    "secondExample": "Hang your damp wool coat on the balcony for an hour to air out the musty smell.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before guests arrive at the cabin, open the shutters to _____ the dusty rooms.",
+      "options": [
+        "add on",
+        "ask in",
+        "act out",
+        "air out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Angle for": {
+    "secondExample": "Judging by her frequent hints about free concert passes, she was clearly angling for an extra ticket.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Stop _____ a compliment every time you finish a routine chore.",
+      "options": [
+        "angling for",
+        "answering for",
+        "asking after",
+        "acting under"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Ask around": {
+    "secondExample": "I asked around at the book market until a vendor pointed me toward the rare map stall.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before hiring a mover, _____ your neighbors to see whom they trust.",
+      "options": [
+        "ask after",
+        "ask around",
+        "ask out",
+        "ask in"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Ask in": {
+    "secondExample": "When Auntie Nasrin knocked on the porch door, mother hurried out to ask her in.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "It is rude to leave visitors standing on the doorstep without asking them _____.",
+      "options": [
+        "out",
+        "after",
+        "in",
+        "around"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Average out (at / to)": {
+    "secondExample": "Although daily orders fluctuate, weekly café sales usually average out to about four hundred cups.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Over the full semester, my study hours _____ at roughly three hours each evening.",
+      "options": [
+        "add on",
+        "angle for",
+        "air out",
+        "average out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Back away (from)": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Unwilling to risk public backlash, the board quietly backed _____ from the proposed fee hike.",
+      "options": [
+        "away",
+        "up",
+        "in",
+        "on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Band together": {
+    "secondExample": "Small dairy farmers banded together to negotiate fairer milk prices with wholesale buyers.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Commuters decided to _____ and petition the transit office for safer crosswalks.",
+      "options": [
+        "back down",
+        "band together",
+        "branch out",
+        "bow out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Bargain for / on": {
+    "secondExample": "Moving into a century-old house meant facing costly plumbing repairs we had never bargained for.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Heavy fog delayed the ferry by four hours—an obstacle the travelers had not bargained _____.",
+      "options": [
+        "to",
+        "in",
+        "for",
+        "out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Bash out": {
+    "secondExample": "The columnist could bash out a lively five-hundred-word opinion piece on almost any deadline.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Give me ten minutes to _____ a rough agenda before the committee enters the room.",
+      "options": [
+        "bawl out",
+        "beef up",
+        "belt out",
+        "bash out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Bawl out": {
+    "secondExample": "The kitchen supervisor bawled out the new dishwasher for leaving wet trays near the stove.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Instead of calmly explaining the error, the strict sergeant _____ the recruit in front of everyone.",
+      "options": [
+        "bawled out",
+        "buttered up",
+        "backed up",
+        "brightened up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Beef up": {
+    "secondExample": "The software team plans to beef up password protection before launching the banking app.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The museum decided to _____ its weekend staff to handle the summer tourist rush.",
+      "options": [
+        "bash out",
+        "beef up",
+        "bog down",
+        "bow out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Belt out": {
+    "secondExample": "Children around the campfire happily belted out classic rhymes at the top of their lungs.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Even without a microphone, the stage singer could _____ an anthem that filled the hall.",
+      "options": [
+        "bawl out",
+        "bash out",
+        "belt out",
+        "bend down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Bend down": {
+    "secondExample": "He had to bend down to check the serial number printed on the bottom shelf.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Please _____ carefully and lift the heavy crate with your knees rather than your back.",
+      "options": [
+        "back off",
+        "boot up",
+        "bog down",
+        "bend down"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Black out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Severe heat and dehydration caused the marching cadet to _____ during the midday parade.",
+      "options": [
+        "black out",
+        "blank out",
+        "boot up",
+        "bottom out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Blank out": {
+    "secondExample": "Whenever stage fright hits me, I blank out on the opening line of my speech.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Even though she knew her neighbor's name well, she suddenly _____ when introducing him.",
+      "options": [
+        "backed out",
+        "blanked out",
+        "branched out",
+        "bowed out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Blend in (with)": {
+    "secondExample": "Painted in muted olive tones, the ranger cabin blends in seamlessly with the surrounding forest.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The plain brick extension was designed to _____ with the historic library facade.",
+      "options": [
+        "block off",
+        "bog down",
+        "blend in",
+        "breeze through"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Block off": {
+    "secondExample": "Police officers blocked off the narrow side street while emergency crews cleared the fallen pole.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Construction crews used orange cones to _____ the freshly paved lane.",
+      "options": [
+        "block out",
+        "blend in",
+        "boil over",
+        "block off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Block out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Noise-canceling headphones help commuters _____ the roar of subway trains.",
+      "options": [
+        "block out",
+        "block off",
+        "boot up",
+        "breeze through"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Bog down": {
+    "secondExample": "Heavy mud bogged down the supply trucks several miles outside the village.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Negotiations quickly got _____ in trivial legal phrasing and stalled for weeks.",
+      "options": [
+        "blocked off",
+        "bogged down",
+        "bundled up",
+        "buttered up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Boil over": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Turn down the burner immediately or the simmering lentil soup will _____.",
+      "options": [
+        "boil down",
+        "boot up",
+        "boil over",
+        "bottom out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Boot up": {
+    "secondExample": "Every morning at nine, the lab technician boots up all thirty workstations before students arrive.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Wait a few seconds for the desktop monitor to _____ before opening the database.",
+      "options": [
+        "bog down",
+        "bend down",
+        "brighten up",
+        "boot up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Boss around / about": {
+    "secondExample": "Stop trying to boss your younger siblings around whenever our parents step out.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Nobody likes working alongside a senior clerk who constantly _____ new interns.",
+      "options": [
+        "bosses around",
+        "butters up",
+        "bails out",
+        "banks on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Bottom out": {
+    "secondExample": "Used-car prices appeared to bottom out last autumn before edging upward again in January.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Analysts expect residential property values to _____ this winter before demand rebounds.",
+      "options": [
+        "boil over",
+        "bottom out",
+        "branch out",
+        "break forth"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Bounce (sth) off (sb)": {
+    "secondExample": "Before submitting the syllabus, the lecturer bounced a few reading topics off her teaching assistants.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Can we meet briefly so I can _____ some headline ideas off you?",
+      "options": [
+        "brush",
+        "breeze",
+        "bounce",
+        "butter"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Bow out (of)": {
+    "secondExample": "Struggling with a persistent shoulder strain, the defending champion decided to bow out of the doubles match.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rather than risk a bitter split, the longtime treasurer opted to _____ gracefully before elections.",
+      "options": [
+        "beef up",
+        "band together",
+        "boot up",
+        "bow out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Breeze through": {
+    "secondExample": "Having practiced mock interviews for months, Karim breezed through the final selection panel.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She studied the traffic handbook thoroughly and _____ her driving theory test in ten minutes.",
+      "options": [
+        "breezed through",
+        "bogged down",
+        "blended in",
+        "blanked out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Brighten up": {
+    "secondExample": "Fresh yellow curtains immediately brightened up the dim north-facing kitchen.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The whole office seemed to _____ once the gloomy afternoon rain finally cleared.",
+      "options": [
+        "bottom out",
+        "brighten up",
+        "black out",
+        "burn out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Bundle up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Make sure the toddlers _____ in wool scarves and mittens before stepping out into the frost.",
+      "options": [
+        "brighten up",
+        "boot up",
+        "bundle up",
+        "butter up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Butter up": {
+    "secondExample": "Whenever Samira wants an extension on her curfew, she tries to butter up her father with compliments.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The sly tenant kept _____ the landlord with praise before asking for a rent discount.",
+      "options": [
+        "bawling out",
+        "bossing around",
+        "backing off",
+        "buttering up"
+      ],
+      "correctIndex": 3
+    }
+  }
+}

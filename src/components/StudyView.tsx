@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { VocabWord, VocabSourceId } from '../data/vocabSchema';
-import { isPhraseSource, isPrepositionSource } from '../data/catalog';
+import { isGroupVerbSource, isPhraseSource, isPrepositionSource } from '../data/catalog';
 import {
   formatPrepositionDisplay,
   getSlotTooltip,
@@ -232,6 +232,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
 
   const isPhrase = isPhraseSource(sourceId);
   const isPrep = isPrepositionSource(sourceId);
+  const isGroupVerb = isGroupVerbSource(sourceId);
   const isStudied = progress.isWordStudied(currentWord.id);
   const isFav = favourites.isFavourite(currentWord.id);
   const prepTokens = isPrep ? parsePrepositionPattern(currentWord.pattern, currentWord.word) : [];
@@ -281,7 +282,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
 
         {/* Center: Set X · Word/Phrase/Entry Y of Z */}
         <div className="study-top-info">
-          {setLabel} · {isPhrase ? 'Phrase' : isPrep ? 'Entry' : 'Word'} {currentIndex + 1} of {words.length}
+          {setLabel} · {isPhrase ? 'Phrase' : isPrep || isGroupVerb ? 'Entry' : 'Word'} {currentIndex + 1} of {words.length}
         </div>
 
         {/* Right: Explanation Toggle Switch */}
@@ -373,8 +374,8 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             </h2>
           ) : (
             <h2
-              className={isPhrase ? 'phrase-expression-heading' : undefined}
-              style={isPhrase ? undefined : {
+              className={isPhrase || isGroupVerb ? 'phrase-expression-heading' : undefined}
+              style={isPhrase || isGroupVerb ? undefined : {
                 fontSize: '2rem',
                 fontWeight: 700,
                 color: 'var(--text-primary)',
@@ -393,11 +394,11 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
               className={
                 isPrep
                   ? 'bangla-text prep-bangla-inline'
-                  : isPhrase
+                  : isPhrase || isGroupVerb
                   ? 'bangla-text phrase-bangla-inline'
                   : 'bangla-text'
               }
-              style={isPrep || isPhrase ? undefined : {
+              style={isPrep || isPhrase || isGroupVerb ? undefined : {
                 fontSize: '1.25rem',
                 color: '#334155',
                 fontWeight: 500
@@ -415,7 +416,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
         {explanationOn ? (
           <div style={{ marginTop: isPrep ? '10px' : '8px', display: 'flex', flexDirection: 'column', gap: '14px' }}>
             {/* Metadata Sub-header (POS + pronunciation for vocab books; POS pill only for prepositions; origin | TTS for foreign phrases) */}
-            {!isPhrase && !isPrep ? (
+            {!isPhrase && !isPrep && !isGroupVerb ? (
               <div style={{
                 fontSize: '0.85rem',
                 color: 'var(--text-muted)',
@@ -475,7 +476,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             </div>
 
             {/* Synonyms & Antonyms Block */}
-            {(currentWord.synonyms.length > 0 || (!isPhrase && !isPrep && (currentWord.antonyms?.length ?? 0) > 0)) && (
+            {(currentWord.synonyms.length > 0 || (!isPhrase && !isPrep && !isGroupVerb && (currentWord.antonyms?.length ?? 0) > 0)) && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', fontSize: '0.95rem' }}>
                 {currentWord.synonyms.length > 0 && (
                   <div>
@@ -487,7 +488,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
                     </span>
                   </div>
                 )}
-                {!isPhrase && !isPrep && (currentWord.antonyms?.length ?? 0) > 0 && (
+                {!isPhrase && !isPrep && !isGroupVerb && (currentWord.antonyms?.length ?? 0) > 0 && (
                   <div>
                     <strong style={{ color: '#991b1b' }}>Antonyms: </strong>
                     <span style={{ color: '#1f2937' }}>
@@ -528,6 +529,21 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
                   </div>
                 ))}
             </div>
+
+            {/* Additional meanings (no sentences) for multi-meaning group verbs */}
+            {isGroupVerb && currentWord.otherMeanings && currentWord.otherMeanings.length > 0 && (
+              <div className="gv-other-meanings">
+                <div className="gv-other-title">Other Meanings</div>
+                <ol className="gv-other-list">
+                  {currentWord.otherMeanings.map((m, mIdx) => (
+                    <li key={mIdx} className="gv-other-item">
+                      <span>{m.meaningEn} </span>
+                      <span className="bangla-text gv-other-bn">({m.meaningBn})</span>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            )}
           </div>
         ) : (
           /* When explanation is OFF, show optional disambiguator + subtle prompt */

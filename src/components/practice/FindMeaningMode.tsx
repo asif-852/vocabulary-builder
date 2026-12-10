@@ -259,7 +259,14 @@ const FindMeaningContent: React.FC<{
           <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', textTransform: 'uppercase', fontWeight: 600 }}>
             {isPhrase ? 'Choose the correct meaning:' : 'Choose the correct definition:'}
           </div>
-          <div style={{ display: 'flex', alignItems: 'baseline', gap: '10px', marginTop: '4px', flexWrap: 'wrap' }}>
+          <div style={{
+            display: 'flex',
+            flexDirection: isPhrase ? 'column' : 'row',
+            alignItems: isPhrase ? 'flex-start' : 'baseline',
+            gap: isPhrase ? '4px' : '10px',
+            marginTop: '4px',
+            flexWrap: 'wrap'
+          }}>
             <h2 style={{ fontSize: '1.8rem', fontWeight: 800, color: 'var(--text-primary)', letterSpacing: isPhrase ? '-0.01em' : '0.02em' }}>
               {isPhrase ? currentQ.targetWord.word : currentQ.targetWord.word.toUpperCase()}
             </h2>
@@ -353,36 +360,20 @@ const FindMeaningContent: React.FC<{
             borderRadius: 'var(--radius-md)',
             padding: '14px 16px',
             display: 'flex',
-            flexDirection: 'column',
+            alignItems: 'center',
             gap: '6px'
           }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-              {currentState.isCorrect ? (
-                <>
-                  <Check size={18} color="#16a34a" />
-                  <strong style={{ color: '#15803d' }}>Correct!</strong>
-                </>
-              ) : (
-                <>
-                  <X size={18} color="#dc2626" />
-                  <strong style={{ color: '#b91c1c' }}>Incorrect.</strong>
-                </>
-              )}
-            </div>
-            <div style={{ fontSize: '0.9rem', color: '#1e293b' }}>
-              <strong>{currentQ.targetWord.word}</strong> means: {currentQ.targetWord.meaningEn}
-            </div>
-            <div style={{ fontSize: '0.9rem', color: '#334155' }}>
-              <span className="bangla-text"><strong>বাংলা অর্থ:</strong> {currentQ.targetWord.meaningBn}</span>
-              {currentQ.targetWord.synonyms.length > 0 && (
-                <>
-                  <span className="bangla-text"> | <strong>সমার্থক শব্দ:</strong> </span>
-                  <span style={{ color: '#15803d', fontWeight: 600 }}>
-                    {currentQ.targetWord.synonyms.join(', ')}
-                  </span>
-                </>
-              )}
-            </div>
+            {currentState.isCorrect ? (
+              <>
+                <Check size={18} color="#16a34a" />
+                <strong style={{ color: '#15803d' }}>Correct!</strong>
+              </>
+            ) : (
+              <>
+                <X size={18} color="#dc2626" />
+                <strong style={{ color: '#b91c1c' }}>Incorrect.</strong>
+              </>
+            )}
           </div>
         )}
       </div>

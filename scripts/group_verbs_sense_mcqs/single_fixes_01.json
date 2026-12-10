@@ -1,0 +1,142 @@
+{
+  "Act under": {
+    "sentenceWithBlank": "The customs inspectors were acting _____ written orders from the port authority.",
+    "options": [
+      "over",
+      "under",
+      "into",
+      "above"
+    ],
+    "correctIndex": 1
+  },
+  "Book up": {
+    "sentenceWithBlank": "Every dining table at the riverside restaurant is booked _____ until next Friday.",
+    "options": [
+      "in",
+      "down",
+      "up",
+      "off"
+    ],
+    "correctIndex": 2
+  },
+  "Burst forth": {
+    "sentenceWithBlank": "A torrent of applause burst _____ from the auditorium when the curtains rose.",
+    "options": [
+      "down",
+      "up",
+      "in",
+      "forth"
+    ],
+    "correctIndex": 3
+  },
+  "Cast aside": {
+    "sentenceWithBlank": "Once she achieved high office, she callously cast _____ the mentors who had helped her start.",
+    "options": [
+      "up",
+      "aside",
+      "in",
+      "about"
+    ],
+    "correctIndex": 1
+  },
+  "Deal in": {
+    "sentenceWithBlank": "That old shop near the port has dealt _____ rare books and maps for forty years.",
+    "options": [
+      "out",
+      "on",
+      "by",
+      "in"
+    ],
+    "correctIndex": 3
+  },
+  "Die by": {
+    "sentenceWithBlank": "The captured rebel chose to die _____ the sword rather than surrender.",
+    "options": [
+      "of",
+      "at",
+      "by",
+      "off"
+    ],
+    "correctIndex": 2
+  },
+  "Die from": {
+    "sentenceWithBlank": "The exhausted porter died _____ overwork after hauling heavy crates all summer.",
+    "options": [
+      "on",
+      "from",
+      "in",
+      "to"
+    ],
+    "correctIndex": 1
+  },
+  "Draw from": {
+    "sentenceWithBlank": "Every quote in the essay is drawn _____ primary historical diaries.",
+    "options": [
+      "off",
+      "to",
+      "from",
+      "at"
+    ],
+    "correctIndex": 2
+  },
+  "Fall in with": {
+    "sentenceWithBlank": "Several independent councilors refused to fall _____ the mayor's controversial zoning plan.",
+    "options": [
+      "in with",
+      "out of",
+      "off from",
+      "back by"
+    ],
+    "correctIndex": 0
+  },
+  "Get in with": {
+    "sentenceWithBlank": "Shy by nature, Tariq found it hard to get _____ the popular students at his new college.",
+    "options": [
+      "in with",
+      "up on",
+      "down for",
+      "out by"
+    ],
+    "correctIndex": 0
+  },
+  "Grovel at": {
+    "sentenceWithBlank": "A dignified citizen should never have to grovel _____ the feet of an arrogant official.",
+    "options": [
+      "on",
+      "by",
+      "about",
+      "at"
+    ],
+    "correctIndex": 3
+  },
+  "Lay by": {
+    "sentenceWithBlank": "Prudent families try to lay _____ a modest sum every month for unforeseen medical expenses.",
+    "options": [
+      "over",
+      "down",
+      "off",
+      "by"
+    ],
+    "correctIndex": 3
+  },
+  "Live up to": {
+    "sentenceWithBlank": "The celebrated young violinist struggled to live _____ the high expectations of her teachers.",
+    "options": [
+      "up on",
+      "up to",
+      "up for",
+      "up at"
+    ],
+    "correctIndex": 1
+  },
+  "Look after": {
+    "sentenceWithBlank": "A trained nurse looked _____ the recovering patient throughout the night.",
+    "options": [
+      "with",
+      "at",
+      "to",
+      "after"
+    ],
+    "correctIndex": 3
+  }
+}

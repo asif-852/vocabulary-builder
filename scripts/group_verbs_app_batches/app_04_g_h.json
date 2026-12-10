@@ -1,0 +1,1482 @@
+{
+  "Gear up (for)": {
+    "secondExample": "Local farmers are gearing up for the winter vegetable harvest by repairing irrigation pumps.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Hospitals across the district are _____ a major vaccination drive next month.",
+      "options": [
+        "gearing up for",
+        "giving in to",
+        "going back on",
+        "getting away with"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Get across": {
+    "secondExample": "The community health worker used colorful posters to get her hygiene message across to villagers.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Clear diagrams can help you _____ a technical point much faster than long paragraphs.",
+      "options": [
+        "get into",
+        "get across",
+        "get down",
+        "get by"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Get ahead": {
+    "secondExample": "Discipline and punctual habits helped Nafisa get ahead in her competitive accounting firm.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Hard work and adaptability are crucial for anyone hoping to _____ in a crowded job market.",
+      "options": [
+        "get down",
+        "get off",
+        "get ahead",
+        "get out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Get along (with)": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Even though the two roommates have opposite hobbies, they _____ surprisingly well.",
+      "options": [
+        "get over",
+        "get along",
+        "get away",
+        "get across"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Get around / round": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Even with a sprained ankle, Grandfather refused to use a wheelchair to _____ the garden.",
+      "options": [
+        "get across",
+        "get away",
+        "get ahead",
+        "get around"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Get around to": {
+    "secondExample": "After postponing the repair for months, my father finally got around to fixing the leaking roof.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "With back-to-back exams this month, I have not _____ reading the novel you lent me.",
+      "options": [
+        "got around to",
+        "got away with",
+        "got along with",
+        "got rid of"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Get at": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After hours of questioning witnesses, the committee finally managed to _____ the facts behind the missing funds.",
+      "options": [
+        "get off",
+        "get at",
+        "get by",
+        "get up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Get away": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After working sixty hours a week for months, she desperately needs to _____ to the seaside for a weekend.",
+      "options": [
+        "get across",
+        "get through",
+        "get away",
+        "get behind"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Get away with": {
+    "secondExample": "The dishonest contractor thought he could get away with using substandard cement until the inspector arrived."
+  },
+  "Get back": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "It took three weeks of paperwork to _____ my misplaced passport from the embassy.",
+      "options": [
+        "get away",
+        "get back",
+        "get ahead",
+        "get along"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Get back at": {
+    "secondExample": "Instead of trying to get back at the teammate who criticized him, Tariq focused on improving his bowling.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Spreading spiteful gossip to _____ an old rival usually hurts your own reputation most.",
+      "options": [
+        "get along with",
+        "get down to",
+        "get back at",
+        "get out of"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Get back to": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I do not have the exact figures on my desk right now, so I will _____ you tomorrow morning.",
+      "options": [
+        "get away with",
+        "get rid of",
+        "get ahead of",
+        "get back to"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Get behind": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After missing two weeks due to fever, Arif began to _____ with his laboratory reports.",
+      "options": [
+        "get behind",
+        "get across",
+        "get ahead",
+        "get around"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Get down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Please speak a little more slowly so the stenographer can _____ every word of the testimony.",
+      "options": [
+        "get along",
+        "get down",
+        "get ahead",
+        "get away"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Get down to": {
+    "secondExample": "Once the guests left, Nadia cleared the table and got down to revising for her economics final.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Now that the committee has elected its chair, we must _____ drafting the annual budget.",
+      "options": [
+        "get away with",
+        "get out of",
+        "get down to",
+        "get back at"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Get in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The night express from Sylhet is delayed by fog and will not _____ before midnight.",
+      "options": [
+        "get up",
+        "get off",
+        "get by",
+        "get in"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Get in with": {
+    "secondExample": "The ambitious intern tried to get in with the senior editors by volunteering for extra proofreading."
+  },
+  "Get into": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "During the pandemic lockdown, many students _____ baking bread and indoor gardening.",
+      "options": [
+        "got into",
+        "got over",
+        "got off",
+        "got down"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Get out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "If word of the surprise inspection _____ beforehand, the factory managers will hide the violations.",
+      "options": [
+        "gets up",
+        "gets out",
+        "gets by",
+        "gets on"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Get out of": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Lazy employees always look for clever excuses to _____ attending weekend training sessions.",
+      "options": [
+        "get back at",
+        "get in with",
+        "get out of",
+        "get down to"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Get rid of": {
+    "secondExample": "Before moving to the new apartment, we sorted our closets to get rid of broken furniture and old magazines.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Regular ventilation and sunlight are the simplest ways to _____ damp odors in a closed room.",
+      "options": [
+        "get along with",
+        "get away with",
+        "get down to",
+        "get rid of"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Get together": {
+    "secondExample": "Every Eid, relatives from across the country get together at our ancestral home in Cumilla.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Our volunteer club likes to _____ once a month to plan upcoming blood-donation camps.",
+      "options": [
+        "get together",
+        "get down",
+        "get across",
+        "get through"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Give back": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Successful athletes often establish youth academies to _____ to the neighborhoods where they started.",
+      "options": [
+        "give away",
+        "give back",
+        "give off",
+        "give up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Give forth": {
+    "secondExample": "Freshly roasted coffee beans gave forth a rich aroma that filled the entire café.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "When opened in the sunlit hall, the ancient cedar chest _____ a faint scent of sandalwood.",
+      "options": [
+        "gave in",
+        "gave up",
+        "gave forth",
+        "gave away"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Give off": {
+    "secondExample": "Faulty old batteries can leak acid and give off harmful chemical fumes.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rotting organic waste in uncovered bins tends to _____ an unbearable stench in summer.",
+      "options": [
+        "give up",
+        "give in",
+        "give away",
+        "give off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Give out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After twenty years of daily commuting, the old sedan's engine finally _____ on the highway.",
+      "options": [
+        "gave out",
+        "gave away",
+        "gave in",
+        "gave back"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Give way (to)": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "During the heavy downpour, the weakened river embankment finally _____ and flooded the fields.",
+      "options": [
+        "gave back",
+        "gave way",
+        "gave off",
+        "gave up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Gloss over": {
+    "secondExample": "In his press briefing, the spokesperson tried to gloss over the factory's safety violations.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Honest auditors never _____ accounting discrepancies just to please company executives.",
+      "options": [
+        "gear up",
+        "grow into",
+        "gloss over",
+        "go ahead"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Go about": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Could you advise me on how to _____ applying for an overseas research grant?",
+      "options": [
+        "go against",
+        "go without",
+        "go beyond",
+        "go about"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Go after": {
+    "secondExample": "Two security guards immediately went after the pickpocket as he bolted toward the alley.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "If you want to _____ a career in civil engineering, start building strong math fundamentals now.",
+      "options": [
+        "go after",
+        "go off",
+        "go under",
+        "go without"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Go against": {
+    "secondExample": "Fabricating survey data would go against every rule of academic integrity.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She refused to sign the certificate because doing so would _____ her professional ethics.",
+      "options": [
+        "go along",
+        "go against",
+        "go ahead",
+        "go around"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Go ahead": {
+    "secondExample": "Once the safety inspector signed the permit, the contractors were cleared to go ahead with construction.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Even after two keynote speakers cancelled, the organizers decided to _____ with the conference.",
+      "options": [
+        "go back",
+        "go under",
+        "go ahead",
+        "go without"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Go along with": {
+    "secondExample": "I cannot go along with a budget cut that reduces funding for school libraries.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Although the new shift schedule sounded tiring, most staff agreed to _____ the trial for one month.",
+      "options": [
+        "go back on",
+        "go down with",
+        "go out of",
+        "go along with"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Go away": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Even after scrubbing with strong soap, the stubborn ink stain would not _____.",
+      "options": [
+        "go away",
+        "go ahead",
+        "go along",
+        "go under"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Go back": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The stone ruins on that hillside _____ more than five centuries to the Sultanate period.",
+      "options": [
+        "go ahead",
+        "go back",
+        "go through",
+        "go over"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Go back on": {
+    "secondExample": "Voters rarely forgive a candidate who goes back on his written pledge right after taking office."
+  },
+  "Go beyond": {
+    "secondExample": "A truly great mentor goes beyond teaching textbooks and helps students build character.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The new environmental law must _____ vague promises and impose real fines on polluters.",
+      "options": [
+        "go under",
+        "go off",
+        "go beyond",
+        "go without"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Go by": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Three quiet months _____ before the expedition team finally received word from base camp.",
+      "options": [
+        "went in",
+        "went off",
+        "went for",
+        "went by"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Go down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Retailers expect vegetable prices to _____ once the winter harvest reaches urban markets.",
+      "options": [
+        "go down",
+        "go on",
+        "go out",
+        "go over"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Go down with": {
+    "secondExample": "Two of our lead debaters went down with food poisoning the night before the final round.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because the hostel water was contaminated, several residents _____ a sudden stomach infection.",
+      "options": [
+        "went along with",
+        "went down with",
+        "went back on",
+        "went through with"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Go for": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Between the desktop and the lighter laptop, I would _____ the laptop for daily university travel.",
+      "options": [
+        "go off",
+        "go under",
+        "go for",
+        "go without"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Go in for": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Our school's top science students plan to _____ the national physics olympiad this autumn.",
+      "options": [
+        "go back on",
+        "go down with",
+        "go along with",
+        "go in for"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Go into": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "An independent engineering board was appointed to _____ the structural failure of the overpass.",
+      "options": [
+        "go into",
+        "go after",
+        "go off",
+        "go without"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Go off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Never leave cooked fish outside the refrigerator overnight, or it will _____ by morning.",
+      "options": [
+        "go ahead",
+        "go off",
+        "go on",
+        "go over"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Go over": {
+    "secondExample": "Before signing any rental lease, always go over the maintenance clauses line by line."
+  },
+  "Go round / around": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Did the caterers pack enough lunch boxes to _____ all eighty volunteers at the camp?",
+      "options": [
+        "go off",
+        "go under",
+        "go round",
+        "go without"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Go through with": {
+    "secondExample": "Although the surgical procedure carried real risks, the patient had the courage to go through with it.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Once he realized how costly the legal battle would be, he lost his nerve and could not _____ the lawsuit.",
+      "options": [
+        "go down with",
+        "go back on",
+        "go along with",
+        "go through with"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Go under": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Without emergency credit, dozens of small textile workshops would _____ during a sharp drop in exports.",
+      "options": [
+        "go under",
+        "go ahead",
+        "go over",
+        "go along"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Go up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Whenever import duties rise, the retail price of cooking oil tends to _____ within days.",
+      "options": [
+        "go off",
+        "go up",
+        "go under",
+        "go without"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Go with": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "These handmade clay pots will _____ the wooden bookshelves in your living room.",
+      "options": [
+        "go without",
+        "go against",
+        "go with",
+        "go under"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Go without": {
+    "secondExample": "When the remote mountain road was blocked by landslides, villagers had to go without fresh supplies for a week.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "To save enough money for his sister's tuition, Jamal chose to _____ luxuries for an entire year.",
+      "options": [
+        "go after",
+        "go beyond",
+        "go ahead",
+        "go without"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Grovel at": {
+    "secondExample": "No honest citizen should ever have to grovel at the desk of a corrupt official for basic rights."
+  },
+  "Grow apart": {
+    "secondExample": "After moving to opposite sides of the globe, the two cousins slowly grew apart over the years.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Without regular communication, even the closest college friends can gradually _____.",
+      "options": [
+        "grow apart",
+        "grow into",
+        "grow up",
+        "grow on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Grow into": {
+    "secondExample": "The oversized winter coat looked comical on the toddler, though his mother assured us he would grow into it.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Every new manager needs a few months of real challenges to _____ the responsibilities of the post.",
+      "options": [
+        "grow apart",
+        "grow into",
+        "grow on",
+        "grow out of"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Grow on": {
+    "secondExample": "Classical sitar music seemed unfamiliar to him initially, yet it gradually grew on him.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The minimalist painting looked too plain at first glance, but it really _____ you over time.",
+      "options": [
+        "grows up",
+        "grows apart",
+        "grows on",
+        "grows into"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Grow out of": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Children rarely keep toys forever; they usually _____ them within a couple of years.",
+      "options": [
+        "go along with",
+        "get away with",
+        "give in to",
+        "grow out of"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Grow up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Watching her younger brothers _____ in a house full of books inspired her love of teaching.",
+      "options": [
+        "grow up",
+        "grow apart",
+        "grow on",
+        "grow out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Hammer out": {
+    "secondExample": "Diplomats from both nations spent three days in Geneva trying to hammer out a border trade agreement.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After hours of tense debate, the coalition partners finally managed to _____ a compromise on tax policy.",
+      "options": [
+        "hang back",
+        "hammer out",
+        "hand off",
+        "harp on"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Hand back": {
+    "secondExample": "After scanning my passport at the counter, the immigration officer handed it back with a polite nod.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Please _____ the borrowed lab keys to the security desk before leaving the building.",
+      "options": [
+        "hang back",
+        "head for",
+        "hand back",
+        "hit back"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Hand down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The silver pocket watch was _____ from grandfather to grandson for three generations.",
+      "options": [
+        "handed in",
+        "handed out",
+        "handed back",
+        "handed down"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Hand in": {
+    "secondExample": "Disappointed by the lack of transparency, the chief accountant decided to hand in his resignation.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "All scholarship applicants must _____ their signed recommendation letters at the registrar's counter by Thursday.",
+      "options": [
+        "hand in",
+        "hand out",
+        "hand back",
+        "hang up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Hand on": {
+    "secondExample": "When the senior technician retired, she handed on her annotated maintenance manuals to the incoming apprentice.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After checking the patient's chart, the departing nurse _____ the clipboard to the incoming night nurse.",
+      "options": [
+        "handed out",
+        "handed on",
+        "handed back",
+        "hung up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Hand out": {
+    "secondExample": "Before the seminar began, ushers stood by the auditorium doors to hand out printed programs.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "At the end of the marathon, medical volunteers _____ electrolyte drinks to exhausted runners.",
+      "options": [
+        "handed in",
+        "handed back",
+        "handed out",
+        "handed down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Hand over": {
+    "secondExample": "Police ordered the armed suspect to drop his weapon and hand over the stolen briefcase.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After losing the election, the prime minister peacefully _____ power to the incoming administration.",
+      "options": [
+        "handed out",
+        "handed in",
+        "handed back",
+        "handed over"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Hang around / about": {
+    "secondExample": "Instead of hanging around the shopping mall all afternoon, let us go to the public library.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "With nothing urgent to do, a few stray teenagers continued to _____ the closed cinema hall.",
+      "options": [
+        "hang around",
+        "hang up",
+        "hang back",
+        "hang on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Hang back": {
+    "secondExample": "When the rescue boat approached, the frightened child hung back behind his older sister.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Do not _____ in fear when the professor invites questions; curiosity helps everyone learn.",
+      "options": [
+        "hang up",
+        "hang back",
+        "hang out",
+        "hang on"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Hang on": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Could you _____ for just a minute while I fetch the signed receipt from the front desk?",
+      "options": [
+        "hang up",
+        "hang back",
+        "hang on",
+        "hang out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Hang out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "On rainy weekends, neighborhood teenagers like to _____ at the corner bookshop and chat over coffee.",
+      "options": [
+        "hang up",
+        "hang back",
+        "hang on",
+        "hang out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Hang over": {
+    "secondExample": "An unpaid bank loan hung over the small business like a dark cloud all winter.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Uncertainty about the upcoming entrance exam _____ every final-year student throughout spring.",
+      "options": [
+        "hung over",
+        "hung up",
+        "hung back",
+        "hung out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Hang together": {
+    "secondExample": "Unless every chapter hangs together logically, the thesis will fail to persuade the examiners.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The witness's conflicting dates mean his entire explanation fails to _____.",
+      "options": [
+        "hang around",
+        "hang together",
+        "hang back",
+        "hang on"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Harp on (about)": {
+    "secondExample": "Instead of harping on about past budget cuts, the board should focus on next quarter's revenue plan.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Stop _____ about the delayed flight and let us check the alternative train schedule.",
+      "options": [
+        "hanging back",
+        "heading off",
+        "harping on",
+        "holding out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Head for": {
+    "secondExample": "As soon as the final bell rang, hundreds of students headed for the main bus stand.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "With coastal winds rising fast, fishing trawlers were ordered to _____ the nearest sheltered harbor.",
+      "options": [
+        "head off",
+        "head up",
+        "hold off",
+        "head for"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Head off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Swift intervention by community elders helped _____ a bitter dispute over the village boundary.",
+      "options": [
+        "head off",
+        "head up",
+        "head for",
+        "hang on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Head up": {
+    "secondExample": "An experienced pediatric surgeon will head up the hospital's expanded emergency wing.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The board appointed a veteran software architect to _____ the newly formed cybersecurity division.",
+      "options": [
+        "head off",
+        "head up",
+        "hang back",
+        "harp on"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Hear from": {
+    "secondExample": "After submitting the visa application, applicants usually hear from the consulate within three weeks.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Did you finally hear _____ your sister after she arrived safely in Kuala Lumpur?",
+      "options": [
+        "out",
+        "by",
+        "from",
+        "on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Hear of": {
+    "secondExample": "I had never heard of that small coastal poet until her anthology won a national prize.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Most students in our class had never _____ that obscure medieval astronomer before yesterday's lecture.",
+      "options": [
+        "heard out",
+        "heard from",
+        "headed for",
+        "heard of"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Hear out": {
+    "secondExample": "Although the committee disagreed with his initial point, they courteously heard him out.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A fair judge must _____ the defense counsel completely without cutting anyone short.",
+      "options": [
+        "hear out",
+        "hear of",
+        "head for",
+        "hold off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Heat up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Competition between the two telecom providers began to _____ as soon as rural 5G licenses were announced.",
+      "options": [
+        "heal up",
+        "heat up",
+        "heap up",
+        "hurry up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Help out": {
+    "secondExample": "Whenever the bookstore gets crowded before term starts, retired teachers come by to help out.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Our cousins kindly offered to _____ with childcare while my parents attended the medical conference.",
+      "options": [
+        "hold out",
+        "hang out",
+        "help out",
+        "head out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Hinge on / upon": {
+    "secondExample": "Whether the factory can expand next year hinges upon securing a reliable power supply.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Passage of the municipal transit bill will _____ whether rural councilors support the funding clause.",
+      "options": [
+        "harp on",
+        "hang on",
+        "hold on",
+        "hinge on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Hit back": {
+    "secondExample": "Within hours of the misleading article's release, the research institute hit back with verified laboratory data.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "During the live press conference, the coach _____ at reporters who accused his players of lacking discipline.",
+      "options": [
+        "hit back",
+        "hung back",
+        "held back",
+        "headed back"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Hit it off": {
+    "secondExample": "Although they came from different cities, the new roommates hit it off within ten minutes of unpacking.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Despite the age gap, the retired architect and the young intern _____ right away during lunch.",
+      "options": [
+        "called it off",
+        "hit it off",
+        "put it off",
+        "cut it off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Hit on / upon": {
+    "secondExample": "While sketching late at night, the young designer hit on an ingenious folding mechanism for the desk.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After weeks of failed experiments, the chemistry team finally _____ a solvent that worked at room temperature.",
+      "options": [
+        "hinged upon",
+        "called upon",
+        "hit upon",
+        "fell upon"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Hit out (at)": {
+    "secondExample": "In her editorial, the journalist hit out at careless contractors who left open trenches along school roads.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Local commuters _____ at the transport authority for raising bus fares without improving service.",
+      "options": [
+        "held out",
+        "hung out",
+        "handed out",
+        "hit out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Hold back": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Hearing the news of her brother's recovery, she could barely _____ her tears of relief.",
+      "options": [
+        "hold back",
+        "hold out",
+        "hold up",
+        "hold on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Hold down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Strict traffic rules near hospitals help _____ excessive honking during visiting hours.",
+      "options": [
+        "hold forth",
+        "hold down",
+        "hold out",
+        "hold over"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Hold forth": {
+    "secondExample": "Every evening at the club lounge, the retired colonel would hold forth on regional history to anyone nearby.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rather than taking questions from the audience, the keynote speaker _____ on economic theory for an hour.",
+      "options": [
+        "held out",
+        "held back",
+        "held forth",
+        "held down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Hold in": {
+    "secondExample": "Realizing the meeting was being recorded, she struggled to hold in her frustration.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The young actor had to _____ a sudden sneeze while standing motionless on stage.",
+      "options": [
+        "hold on",
+        "hold out",
+        "hold over",
+        "hold in"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Hold on": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "As the ferry swayed in the sudden river gust, passengers were told to _____ to the steel railings.",
+      "options": [
+        "hold on",
+        "hold out",
+        "hold up",
+        "hold over"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Hold out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Doctors cautioned that the new therapy may not _____ an immediate cure, though it slows symptoms.",
+      "options": [
+        "hold back",
+        "hold out",
+        "hold down",
+        "hold with"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Hold over": {
+    "secondExample": "Because two board members were away on official travel, the budget vote was held over until December.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Since key witnesses failed to appear in time, the disciplinary hearing had to be _____ until next week.",
+      "options": [
+        "held out",
+        "held in",
+        "held over",
+        "held on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Hold to": {
+    "secondExample": "Whatever happens, she refuses to abandon her standards and continues to hold to her core principles.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Despite pressure from advertisers, the newspaper's editorial board chose to _____ its strict fact-checking standard.",
+      "options": [
+        "hold off",
+        "hold out",
+        "hold forth",
+        "hold to"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Hold together": {
+    "secondExample": "Even after their main sponsor withdrew, the community orchestra managed to hold together and finish the season.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Shared trust and clear communication kept the rescue team able to _____ during the darkest hours.",
+      "options": [
+        "hold together",
+        "hold over",
+        "hold back",
+        "hold forth"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Hold up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A fallen banyan tree across the highway _____ morning commuters for nearly two hours.",
+      "options": [
+        "held down",
+        "held up",
+        "held out",
+        "held forth"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Hold with": {
+    "secondExample": "My grandmother never held with wasting leftover bread, always turning it into crisp crumbs.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Our principal does not _____ canceling science classes just to make extra time for sports rehearsals.",
+      "options": [
+        "hold out",
+        "hold up",
+        "hold with",
+        "hold on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Home in on": {
+    "secondExample": "Using thermal sensors, the rescue drone homed in on the hikers' faint campfire in the dense fog.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Good editors quickly _____ awkward transitions and repetitive phrasing in a rough draft.",
+      "options": [
+        "hang on to",
+        "hold out for",
+        "hit back at",
+        "home in on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Hurry up": {
+    "secondExample": "If the builders do not hurry up with the roof repairs, the monsoon rains will ruin the ceiling.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We need to _____ and pack our luggage if we hope to catch the 7 a.m. coach.",
+      "options": [
+        "hurry up",
+        "hush up",
+        "hold back",
+        "hang back"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Hush up": {
+    "secondExample": "No matter how hard the club tried to hush up the refereeing scandal, spectators posted videos online.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Whistleblowers exposed the toxic spill despite managers' efforts to _____ the incident.",
+      "options": [
+        "hurry up",
+        "hush up",
+        "heap up",
+        "heat up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Gang up (on)": {
+    "secondExample": "Instead of letting bullies gang up on new students, older prefects patrolled the courtyard at recess.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Several rival firms tried to _____ the small startup by slashing prices below cost.",
+      "options": [
+        "gear up for",
+        "get back to",
+        "gang up on",
+        "go along with"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Geek out (over)": {
+    "secondExample": "At the robotics fair, high school students geeked out over miniature solar-powered rovers.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Astronomy enthusiasts love to _____ rare planetary alignments and high-powered telescope lenses.",
+      "options": [
+        "get rid of",
+        "go back on",
+        "grow out of",
+        "geek out over"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Get back into": {
+    "secondExample": "Following a six-month knee injury, the midfielder slowly got back into full team training.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Once the rainy season ends, my uncle plans to _____ weekend cycling along the river embankment.",
+      "options": [
+        "get back into",
+        "get away with",
+        "get out of",
+        "get rid of"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Get (sth) over with": {
+    "secondExample": "I prefer to schedule my dental checkup early in the morning just to get it over with.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rather than dreading the oral presentation all week, she volunteered to go first and _____.",
+      "options": [
+        "get away with it",
+        "get it over with",
+        "get back at it",
+        "get out of it"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Glaze over": {
+    "secondExample": "Whenever the speaker launched into dense legal jargon, half the audience's eyes would glaze over.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "If a presentation has too many cluttered slides, listeners' eyes quickly _____.",
+      "options": [
+        "gloss over",
+        "grow apart",
+        "glaze over",
+        "go ahead"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Gobble up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rising electricity and rent bills can _____ nearly half of a young family's monthly income.",
+      "options": [
+        "give back",
+        "go without",
+        "grow into",
+        "gobble up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Goof off / around": {
+    "secondExample": "If you goof around during lab hours, you will never finish the titration before the bell.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "With the science exhibition only two days away, nobody can afford to _____ during rehearsal.",
+      "options": [
+        "goof off",
+        "gear up",
+        "go ahead",
+        "grow up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Grind down": {
+    "secondExample": "Months of relentless drought began to grind down the morale of farmers in the northern plains.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Constant unfair criticism at work can slowly _____ a junior employee's confidence.",
+      "options": [
+        "grind out",
+        "grind down",
+        "gear up",
+        "grow on"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Grind out": {
+    "secondExample": "Even during a slump in sales, the small workshop continued to grind out steady weekly orders.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "To meet the strict publishing deadline, the editorial staff had to _____ twelve pages of copy every day.",
+      "options": [
+        "grind down",
+        "glaze over",
+        "grind out",
+        "gloss over"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Hack into": {
+    "secondExample": "Two-factor authentication helps prevent strangers from trying to hack into your email account.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Weak default passwords make it dangerously easy for intruders to _____ a home Wi-Fi router.",
+      "options": [
+        "home in",
+        "hinge on",
+        "head for",
+        "hack into"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Hand off (to)": {
+    "secondExample": "At the end of the morning shift, nurses carefully hand off patient charts to the afternoon crew.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "At noon, the outgoing air-traffic controller smoothly _____ radar duties to her afternoon replacement.",
+      "options": [
+        "handed off",
+        "hung back",
+        "headed off",
+        "held forth"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Hang in (there)": {
+    "secondExample": "My coach told me to hang in there during the final lap even though my legs felt heavy.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Recovery after knee surgery takes patience, so _____ until physical therapy restores your strength.",
+      "options": [
+        "go under",
+        "hang in there",
+        "fall flat",
+        "glaze over"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Hash out": {
+    "secondExample": "Before signing the joint venture, both partners met to hash out every revenue-sharing clause.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The student council held an open forum to _____ clear guidelines for club budgets.",
+      "options": [
+        "hush up",
+        "hang back",
+        "hash out",
+        "harp on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Haul in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The blockbuster animated film managed to _____ record box-office earnings during its opening weekend.",
+      "options": [
+        "hand in",
+        "hang on",
+        "hold off",
+        "haul in"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Head back": {
+    "secondExample": "After photographing the sunrise from the pier, we packed our gear and headed back to the guesthouse.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Since the museum closes in fifteen minutes, we should _____ toward the metro station soon.",
+      "options": [
+        "head back",
+        "head up",
+        "hold forth",
+        "hang in"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Heal up / over": {
+    "secondExample": "With proper rest and physiotherapy, the sprained ankle should heal up within three weeks.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Doctors assured the goalkeeper that the minor collarbone fracture would _____ completely before the next season.",
+      "options": [
+        "heap up",
+        "heal up",
+        "heat up",
+        "hurry up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Heap up": {
+    "secondExample": "Autumn leaves had heaped up along the garden wall after the strong overnight breeze.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Clean laundry was _____ in a tall basket waiting to be folded.",
+      "options": [
+        "hushed up",
+        "hurried up",
+        "heaped up",
+        "headed up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Hedge against": {
+    "secondExample": "Farmers often plant two different crops each season to hedge against unpredictable monsoon rainfall.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Long-term airlines buy fuel contracts in advance to _____ sharp spikes in oil prices.",
+      "options": [
+        "hinge upon",
+        "hold out",
+        "hunt down",
+        "hedge against"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Hold (sth) against (sb)": {
+    "secondExample": "Even though she arrived late to the interview due to flooding, the panel did not hold it against her.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Tareq made an honest clerical slip, yet nobody on the team chose to _____ it against him.",
+      "options": [
+        "hold",
+        "hang",
+        "hand",
+        "head"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Hold out for": {
+    "secondExample": "Rather than accepting the first low bid on her house, she decided to hold out for a fairer price.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The experienced designer rejected the modest initial offer and chose to _____ better royalties.",
+      "options": [
+        "hold back on",
+        "hold out for",
+        "hang on to",
+        "home in on"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Hook up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The technician arrived early to _____ the sound system and microphones before the seminar.",
+      "options": [
+        "hush up",
+        "heap up",
+        "hook up",
+        "hold up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Huddle up / together": {
+    "secondExample": "During the unexpected power outage, the campers huddled together around the lantern to read maps.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "As freezing winds swept across the ridge, the mountain climbers _____ inside the tent for warmth.",
+      "options": [
+        "hurried up",
+        "heaped up",
+        "hushed up",
+        "huddled up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Hunt down": {
+    "secondExample": "Police used train station footage to hunt down the fraud suspect across three districts.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Archivists spent months trying to _____ the composer's missing handwritten letters in private collections.",
+      "options": [
+        "hunt down",
+        "hold down",
+        "hand down",
+        "grind down"
+      ],
+      "correctIndex": 0
+    }
+  }
+}

@@ -1,7 +1,7 @@
 import type { VocabSourceId } from './data/vocabSchema';
 import { loadSourceWords, prefetchBanglaFont, prefetchSourceWords } from './data/index';
 
-const ALL_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2', 'idioms', 'foreign', 'prepositions'];
+const ALL_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2', 'idioms', 'foreign', 'prepositions', 'groupverbs'];
 
 let scheduled = false;
 let started = false;

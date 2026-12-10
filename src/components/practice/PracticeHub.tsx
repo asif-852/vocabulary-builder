@@ -1,16 +1,21 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { PracticeModeId, VocabSourceId } from '../../data/vocabSchema';
 import {
   SOURCES_INFO,
   getForeignSetMeta,
+  getGroupVerbSetMeta,
   getSetWordRange,
   getSourcePracticeModes,
+  getWordSentenceQuestions,
   isPhraseSource,
-  isPrepositionSource
+  isPrepositionSource,
+  isGroupVerbSource
 } from '../../data/catalog';
 import {
   loadSourceWords,
   loadAllCorpusWords,
+  getFavouriteSetWords,
+  isSourceLoaded,
   setNeedsAllCorporaForMeaning,
   prefetchBanglaFont
 } from '../../data/index';
@@ -23,6 +28,7 @@ interface PracticeHubProps {
   setNumber: number;
   setLabel: string;
   favouriteWordCount?: number;
+  favouriteIds?: string[];
   onBackToSet: () => void;
   onSelectMode: (mode: PracticeModeId) => void;
 }
@@ -32,28 +38,40 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
   setNumber,
   setLabel,
   favouriteWordCount,
+  favouriteIds,
   onBackToSet,
   onSelectMode
 }) => {
   const sourceInfo = SOURCES_INFO[sourceId];
   const isPhrase = isPhraseSource(sourceId);
   const isPrep = isPrepositionSource(sourceId);
+  const isGroupVerb = isGroupVerbSource(sourceId);
   const { startWordIndex: startIdx, endWordIndex: endIdx, wordCount } = getSetWordRange(sourceId, setNumber);
   const isFav = favouriteWordCount !== undefined;
   const foreignMeta = sourceId === 'foreign' ? getForeignSetMeta(setNumber) : undefined;
-  const singularNoun = isPhrase ? 'phrase' : isPrep ? 'entry' : 'word';
-  const pluralNoun = isPhrase ? 'phrases' : isPrep ? 'entries' : 'words';
+  const gvQuestionCount = isGroupVerb && !isFav ? (getGroupVerbSetMeta(setNumber)?.questionCount ?? wordCount) : wordCount;
+  const singularNoun = isPhrase ? 'phrase' : isPrep || isGroupVerb ? 'entry' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : isPrep || isGroupVerb ? 'entries' : 'words';
+  const [sourceLoadedTick, setSourceLoadedTick] = useState(0);
 
   useEffect(() => {
     prefetchBanglaFont();
     loadSourceWords(sourceId)
       .then(() => {
-        if (!isPhrase && !isPrep && (isFav || setNeedsAllCorporaForMeaning(sourceId, setNumber))) {
+        setSourceLoadedTick(t => t + 1);
+        if (!isPhrase && !isPrep && !isGroupVerb && (isFav || setNeedsAllCorporaForMeaning(sourceId, setNumber))) {
           return loadAllCorpusWords();
         }
       })
       .catch(() => undefined);
-  }, [sourceId, setNumber, isFav, isPhrase, isPrep]);
+  }, [sourceId, setNumber, isFav, isPhrase, isPrep, isGroupVerb]);
+
+  const favQuestionCount = isFav && isGroupVerb && favouriteIds && isSourceLoaded(sourceId) && sourceLoadedTick >= 0
+    ? getFavouriteSetWords(sourceId, favouriteIds, setNumber).reduce(
+        (sum, w) => sum + getWordSentenceQuestions(w).length,
+        0
+      )
+    : undefined;
 
   const allModes: {
     id: PracticeModeId;
@@ -76,9 +94,11 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
       title: 'Sentence Completion',
       description: isPrep
         ? 'Fill in the blank with the appropriate preposition among 4 options.'
+        : isGroupVerb
+        ? 'Fill in the blank with the appropriate group verb among 4 options.'
         : 'Exam-style sentences with blanks and 5 plausible options. Includes full Bangla option breakdowns.',
       icon: <FileText size={20} color="#059669" />,
-      badge: isPrep ? '4 Options' : '5 Options'
+      badge: isPrep || isGroupVerb ? '4 Options' : '5 Options'
     },
     {
       id: 'multi_synonym',
@@ -171,11 +191,17 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
           </h2>
           <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
             {isFav
-              ? `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} (${favouriteWordCount} question${favouriteWordCount === 1 ? '' : 's'}) · Test your mastery with interactive practice drills`
+              ? isGroupVerb
+                ? favQuestionCount !== undefined
+                  ? `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} (${favQuestionCount} question${favQuestionCount === 1 ? '' : 's'}) · Test your mastery with Sentence Completion`
+                  : `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} · Test your mastery with Sentence Completion`
+                : `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} (${favouriteWordCount} question${favouriteWordCount === 1 ? '' : 's'}) · Test your mastery with interactive practice drills`
               : isPhrase
               ? `${sourceId === 'foreign' && foreignMeta ? `${foreignMeta.rangeLabel} · ` : ''}${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with Find the Meaning`
               : isPrep
               ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with Sentence Completion`
+              : isGroupVerb
+              ? `${gvQuestionCount} question${gvQuestionCount === 1 ? '' : 's'}${gvQuestionCount !== wordCount ? ` (${wordCount} ${wordCount === 1 ? singularNoun : pluralNoun})` : ''} · Test your mastery with Sentence Completion`
               : `Words ${startIdx}-${endIdx} (${wordCount} questions per mode) · Test your mastery with interactive practice drills`}
           </p>
         </div>

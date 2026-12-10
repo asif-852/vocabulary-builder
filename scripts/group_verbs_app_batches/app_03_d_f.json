@@ -1,0 +1,1752 @@
+{
+  "Dawn on / upon": {
+    "secondExample": "It slowly dawned upon the committee that the revised budget left nothing for laboratory repairs.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After hours of checking the figures, the true cause of the error finally _____ her.",
+      "options": [
+        "drew back",
+        "dealt in",
+        "drove at",
+        "dawned on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Deal in": {
+    "secondExample": "The wholesale merchant on Islampur Road deals in imported spices and dried fruit.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "That old shop near the port has dealt _____ rare books and maps for forty years.",
+      "options": [
+        "by",
+        "with",
+        "in",
+        "out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Deal out": {
+    "secondExample": "The referee dealt out three yellow cards within ten minutes of a rough second half.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "At the start of the game, the host _____ seven cards to every player around the table.",
+      "options": [
+        "dealt with",
+        "dealt out",
+        "dealt in",
+        "dug into"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Deal with": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A skilled manager must know how to _____ sudden staff shortages calmly.",
+      "options": [
+        "deal in",
+        "deal with",
+        "die down",
+        "deal out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Die away": {
+    "secondExample": "We stood quietly on the hill until the echoes of the evening bell died away."
+  },
+  "Die by": {
+    "secondExample": "Ancient chronicles record several kings who died by poison during palace conspiracies."
+  },
+  "Die down": {
+    "secondExample": "Once the initial rumors died down, daily trade at the market returned to normal.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We waited inside the shelter until the violent gusty winds began to _____.",
+      "options": [
+        "die down",
+        "die out",
+        "die off",
+        "die by"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Die from": {
+    "secondExample": "During the heatwave, several elderly patients died from severe dehydration."
+  },
+  "Die in": {
+    "secondExample": "Though he lived modestly, the retired poet died in peace surrounded by his grandchildren."
+  },
+  "Die of": {
+    "secondExample": "Without clean drinking water, stray livestock often die of preventable infections."
+  },
+  "Die off": {
+    "secondExample": "When industrial waste polluted the lake, native fish species died off within two seasons."
+  },
+  "Die on": {
+    "secondExample": "Historical records state that the brave rebel died on the scaffold without showing fear.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The famous playwright died _____ the twenty-third of April in his hometown.",
+      "options": [
+        "of",
+        "on",
+        "from",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Die out": {
+    "secondExample": "Unless young weavers are trained, this traditional handloom craft may die out completely."
+  },
+  "Die through": {
+    "secondExample": "Tragically, the rare orchard trees died through months of careless watering.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The injured traveler died _____ the gross negligence of the unlicensed clinic.",
+      "options": [
+        "through",
+        "away",
+        "out",
+        "down"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Dig into": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The detectives had to _____ old bank statements to uncover the hidden transfer.",
+      "options": [
+        "drop behind",
+        "dig into",
+        "do without",
+        "die down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Dig up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Workers laying water pipes accidentally _____ a bronze statue buried centuries ago.",
+      "options": [
+        "dried up",
+        "dug into",
+        "dealt out",
+        "dug up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Dispose of": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Every citizen should _____ household plastic waste in designated recycling bins.",
+      "options": [
+        "do for",
+        "fall for",
+        "dispose of",
+        "deal in"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Do away with": {
+    "secondExample": "The university decided to do away with handwritten attendance sheets in favor of smart cards."
+  },
+  "Do for": {
+    "secondExample": "After twisting his ankle in the opening set, the exhausted tennis player knew he was done for.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "If another flood hits the low-lying fields this month, the winter crop will be _____.",
+      "options": [
+        "done out",
+        "done for",
+        "done over",
+        "done with"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Do in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "In that classic detective story, the greedy nephew plots to _____ his wealthy uncle.",
+      "options": [
+        "do over",
+        "do in",
+        "do up",
+        "do without"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Do out of": {
+    "secondExample": "Carefully read every clause so nobody can do you out of your promised bonus.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She was furious when she learned the crooked agent had tried to _____ her commission.",
+      "options": [
+        "do her out of",
+        "do her up in",
+        "do her over for",
+        "do her away with"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Do over": {
+    "secondExample": "Before the guests arrived, they decided to do the living room over in pale cream paint.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Spilled ink ruined the whole poster, so the students had to _____ from scratch.",
+      "options": [
+        "do it for",
+        "do it out",
+        "do it away",
+        "do it over"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Do with": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After working outside in the scorching sun all morning, I could _____ a cold drink.",
+      "options": [
+        "do with",
+        "do for",
+        "do without",
+        "do over"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Do without": {
+    "secondExample": "When sugar ran out at the camp, everyone learned to do without sweet tea for a week.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Since the printer is broken today, we must _____ printed handouts during the seminar.",
+      "options": [
+        "do over",
+        "do without",
+        "do up",
+        "do away"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Doze off": {
+    "secondExample": "The warm afternoon breeze made it hard for the night watchman not to doze off.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The lecture was so monotonous that several students in the back row began to _____.",
+      "options": [
+        "drive up",
+        "doze off",
+        "draw out",
+        "dress down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Drag on": {
+    "secondExample": "Without a clear chairman, the committee debate dragged on well past midnight.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Everyone grew impatient as the inconclusive negotiations _____ for a third month.",
+      "options": [
+        "dried up",
+        "drew back",
+        "dropped off",
+        "dragged on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Drag out": {
+    "secondExample": "The defense lawyer tried to drag out cross-examination until the court adjourned for lunch.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "There is no reason to _____ the ceremony when the chief guest has another flight to catch.",
+      "options": [
+        "drag out",
+        "doze off",
+        "drive out",
+        "drop off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Draw away": {
+    "secondExample": "Slowly the ferry drew away from the crowded jetty toward the open river.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "With a sudden burst of speed, the champion sprinter _____ from the rest of the field.",
+      "options": [
+        "drew near",
+        "drew in",
+        "drew back",
+        "drew away"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Draw back": {
+    "secondExample": "At the edge of the steep cliff, the hiker instinctively drew back in alarm.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Seeing the unexpected legal risks, several sponsors decided to _____ from the venture.",
+      "options": [
+        "draw away",
+        "draw back",
+        "draw on",
+        "draw out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Draw from": {
+    "secondExample": "The novelist drew inspiration from folk songs sung by boatmen along the Padma."
+  },
+  "Draw in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The colorful street festival _____ curious visitors from neighboring towns.",
+      "options": [
+        "drove out",
+        "dried up",
+        "drew in",
+        "drew back"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Draw near / close": {
+    "secondExample": "Excitement mounted across the stadium as the final whistle drew close.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Farmers began harvesting early as the monsoon season _____.",
+      "options": [
+        "drew away",
+        "drew out",
+        "drew back",
+        "drew near"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Draw on / upon": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "In tough times, a wise family can _____ its emergency savings rather than borrowing.",
+      "options": [
+        "draw in",
+        "draw away",
+        "draw upon",
+        "draw back"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Draw out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He went to the nearest bank branch to _____ fifty thousand taka for tuition.",
+      "options": [
+        "draw out",
+        "draw near",
+        "draw in",
+        "draw back"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Dream up": {
+    "secondExample": "Whenever he arrives late to class, he tries to dream up a fresh excuse.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Only a very imaginative architect could _____ a floating library built on bamboo rafts.",
+      "options": [
+        "dream up",
+        "dry up",
+        "dress down",
+        "drift off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Dress down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The coach _____ the goalkeeper for wandering far out of position during the final.",
+      "options": [
+        "dressed up",
+        "drifted apart",
+        "dressed down",
+        "drove up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Dress up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Children love to _____ in bright new clothes on the morning of Eid.",
+      "options": [
+        "drop behind",
+        "doze off",
+        "dress down",
+        "dress up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Drift apart": {
+    "secondExample": "Without regular phone calls, even close childhood friends can gradually drift apart.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Though they were inseparable in school, conflicting careers caused them to _____.",
+      "options": [
+        "draw near",
+        "drop by",
+        "drift apart",
+        "drift off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Drift off": {
+    "secondExample": "Wrapped in a warm blanket after dinner, the baby soon drifted off peacefully.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Tired from the overnight journey, she sat in the armchair and quickly _____.",
+      "options": [
+        "drove away",
+        "drifted off",
+        "dropped out",
+        "drifted apart"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Drive at": {
+    "secondExample": "Please speak plainly so I can understand what you are driving at.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I listened carefully to his long remarks, yet I could not tell what he was _____.",
+      "options": [
+        "driving up",
+        "driving out",
+        "driving at",
+        "driving off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Drive away / off": {
+    "secondExample": "Bright security lights were installed to drive off wild boars from the vegetable plot.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rude service at the front desk will quickly _____ regular customers.",
+      "options": [
+        "draw in",
+        "drive at",
+        "drive up",
+        "drive away"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Drive out": {
+    "secondExample": "Public awareness campaigns helped drive out unsafe herbal mixtures from village bazaars.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The new civic patrol worked to _____ illegal street vendors blocking the hospital gate.",
+      "options": [
+        "drive up",
+        "drive out",
+        "drive at",
+        "draw in"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Drive up": {
+    "secondExample": "Sudden demand before the festival drove up hotel room rates across the hill town.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A prolonged shortage of fertilizer will inevitably _____ food prices.",
+      "options": [
+        "drive out",
+        "drive up",
+        "drive at",
+        "drive away"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Drop behind": {
+    "secondExample": "If our printing press breaks down again, we will drop behind on textbook deliveries.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The injured cyclist began to _____ the main group on the steep mountain climb.",
+      "options": [
+        "drop by",
+        "drop behind",
+        "drop off",
+        "drop out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Drop by / in (on)": {
+    "secondExample": "On her way back from the clinic, Auntie often drops by for a quick cup of tea.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Feel free to _____ my office tomorrow afternoon if you need help with the form.",
+      "options": [
+        "drop behind",
+        "drop by",
+        "drop off",
+        "drop out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Drop off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Tourist bookings usually _____ sharply once the heavy monsoon rains begin.",
+      "options": [
+        "drop out",
+        "drop by",
+        "drop in",
+        "drop off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Drop out (of)": {
+    "secondExample": "After pulling a hamstring at the halfway mark, the favored runner had to drop out of the race.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Special scholarships were introduced so fewer girls would _____ secondary school.",
+      "options": [
+        "drop in on",
+        "drop behind on",
+        "drop off at",
+        "drop out of"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Dry up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "During the severe summer drought, even the deepest village wells began to _____.",
+      "options": [
+        "die down",
+        "dry up",
+        "drag on",
+        "draw near"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Dwell on / upon": {
+    "secondExample": "In his biography, the author dwells upon the quiet years he spent teaching in a river island school."
+  },
+  "Ease off / up": {
+    "secondExample": "Traffic along the bridge finally eased up after the morning rush hour ended.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The doctor told her to stay indoors until the severe headache began to _____.",
+      "options": [
+        "egg on",
+        "even out",
+        "ease off",
+        "eat into"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Eat away (at)": {
+    "secondExample": "Salty sea air slowly ate away at the iron railings along the coastal pier.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Constant worry over unpaid debts can steadily _____ a person's peace of mind.",
+      "options": [
+        "explain away",
+        "eat away at",
+        "embark upon",
+        "ease off on"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Eat into": {
+    "secondExample": "Frequent power outages ate into the workshop's weekly production schedule.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rising fuel costs have begun to _____ the small airline's profit margins.",
+      "options": [
+        "eat into",
+        "egg on",
+        "ease up",
+        "eat out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Eat out": {
+    "secondExample": "To celebrate her promotion, the whole family plans to eat out on Friday evening."
+  },
+  "Eat up": {
+    "secondExample": "Long hours of video editing can quickly eat up an entire weekend.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Grandmother smiled as the hungry children _____ every single mango slice on the plate.",
+      "options": [
+        "ate into",
+        "ate out",
+        "eased off",
+        "ate up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Egg on": {
+    "secondExample": "Older boys egged on the nervous beginner until he agreed to climb the tall banyan tree.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Instead of calming the argument, noisy bystanders _____ the two rivals to keep shouting.",
+      "options": [
+        "egged on",
+        "evened out",
+        "eased off",
+        "explained away"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Embark on / upon": {
+    "secondExample": "Next spring, the museum will embark upon a five-year restoration of ancient manuscripts.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before you _____ such an ambitious expedition, check every piece of climbing gear.",
+      "options": [
+        "eat away",
+        "explain away",
+        "ease off",
+        "embark upon"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "End up": {
+    "secondExample": "If you ignore regular maintenance, you may end up paying twice as much for major engine repairs."
+  },
+  "Enter into": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The two neighboring countries agreed to _____ a formal water-sharing treaty.",
+      "options": [
+        "enter into",
+        "explain away",
+        "even out",
+        "eat into"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Even out": {
+    "secondExample": "Once the new bridge opens, delivery times across the two districts should even out.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Initial differences in reading speed usually _____ by the end of the first semester.",
+      "options": [
+        "even out",
+        "fall apart",
+        "eat up",
+        "egg on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Expand on / upon": {
+    "secondExample": "During the question-and-answer session, the scientist expanded upon her data on wetland birds."
+  },
+  "Explain away": {
+    "secondExample": "He tried to explain away the broken window as a gust of wind, though a cricket ball lay indoors.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The accountant could not _____ the large discrepancy between the receipts and the ledger.",
+      "options": [
+        "face up to",
+        "embark upon",
+        "explain away",
+        "fade away"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Face up to": {
+    "secondExample": "A responsible leader must face up to tough economic truths rather than hiding them.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Sooner or later, the committee will have to _____ the fact that the old bridge is unsafe.",
+      "options": [
+        "face up to",
+        "feel up to",
+        "fall back on",
+        "fall out with"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Fade away / out": {
+    "secondExample": "As evening settled over the valley, the distant sound of flute music slowly faded away.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Without regular practice, childhood fluency in a second language can gradually _____.",
+      "options": [
+        "fall back",
+        "fire up",
+        "fade away",
+        "fend off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Fall among": {
+    "secondExample": "Shipwrecked sailors feared they might fall among hostile islanders along the coast.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The careless traveler strayed off the main road and _____ a band of robbers.",
+      "options": [
+        "fell behind",
+        "fell through",
+        "fell at",
+        "fell among"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Fall apart": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Without trust between the partners, the joint business venture quickly _____.",
+      "options": [
+        "fell apart",
+        "fended off",
+        "fell back",
+        "fitted out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Fall at": {
+    "secondExample": "The young actor's face fell at the director's decision to cancel the tour.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The little girl's face _____ the sight of the empty sweet jar.",
+      "options": [
+        "fell into",
+        "fell for",
+        "fell among",
+        "fell at"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Fall away": {
+    "secondExample": "Once the main festival ended, tourist crowds along the beach began to fall away.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Public interest in the headline soon _____ as newer stories dominated the news.",
+      "options": [
+        "fell upon",
+        "fell in",
+        "fell away",
+        "fell for"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Fall back": {
+    "secondExample": "When floodwaters rose suddenly, the rescue team had to fall back to higher ground.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Facing fierce artillery fire, the advancing platoon was ordered to _____ to the ridge.",
+      "options": [
+        "fall into",
+        "fall back",
+        "fall for",
+        "fall out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Fall back on / upon": {
+    "secondExample": "When the ferry service stopped, commuters had to fall back on wooden country boats.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "If the solar batteries fail overnight, the clinic can _____ a diesel generator.",
+      "options": [
+        "fall out with",
+        "face up to",
+        "feel up to",
+        "fall back on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Fall behind": {
+    "secondExample": "After missing two weeks with fever, she worked extra hours so she would not fall behind in chemistry."
+  },
+  "Fall down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Their ambitious proposal _____ when tested against real classroom budgets.",
+      "options": [
+        "falls for",
+        "falls among",
+        "falls down",
+        "falls at"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Fall flat": {
+    "secondExample": "The new advertising slogan fell flat because shoppers found it confusing."
+  },
+  "Fall for": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Wise shoppers never _____ fake clearance sales offering luxury watches at impossible prices.",
+      "options": [
+        "fall away",
+        "fall for",
+        "fall short",
+        "fall back"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Fall from": {
+    "secondExample": "A hush filled the courtroom as the stern verdict fell from the judge's lips."
+  },
+  "Fall in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "At the sound of the bugle, the soldiers quickly _____ along the parade ground.",
+      "options": [
+        "fell in",
+        "fell off",
+        "fell out",
+        "fell away"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Fall in with": {
+    "secondExample": "On the trail to Bandarban, we fell in with a cheerful group of geology students."
+  },
+  "Fall into": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "For clear grading, all science essays _____ four distinct categories.",
+      "options": [
+        "fall away",
+        "fall into",
+        "fall back",
+        "fall flat"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Fall out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The two business partners _____ over how to share the annual profits.",
+      "options": [
+        "fell for",
+        "fell out",
+        "fell in",
+        "fell away"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Fall out with": {
+    "secondExample": "Life is too short to fall out with neighbors over a trivial fence line.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She did not want to _____ her sister just before the family reunion.",
+      "options": [
+        "fall back on",
+        "feel up to",
+        "face up to",
+        "fall out with"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Fall over": {
+    "secondExample": "Strong winds knocked the stack of empty crates down, causing several boxes to fall over.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Mind the slippery wet tiles in the hallway or you might _____.",
+      "options": [
+        "fall in",
+        "fall over",
+        "fall short",
+        "fall away"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Fall short (of)": {
+    "secondExample": "Even after extra fundraising, donations fell short of the amount needed for a new ambulance.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Despite months of preparation, the bridge project fell _____ the safety inspector's standards.",
+      "options": [
+        "short of",
+        "in with",
+        "back on",
+        "out with"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Fall through": {
+    "secondExample": "Our weekend boat trip fell through when a sudden cyclone warning was issued."
+  },
+  "Feed on": {
+    "secondExample": "Barn owls hunt at night and feed mainly on field mice and small insects.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Wild silkworms in this forest _____ the tender leaves of mulberry trees.",
+      "options": [
+        "feel for",
+        "fend off",
+        "feed on",
+        "fight off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Feel for": {
+    "secondExample": "With the power out, he had to feel for the light switch along the dark hallway wall.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Anyone who has lost a home in a storm must deeply _____ the flood victims.",
+      "options": [
+        "fend for",
+        "figure on",
+        "fish for",
+        "feel for"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Feel up to": {
+    "secondExample": "Are you sure you feel up to climbing four flights of stairs so soon after surgery?",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After a sleepless night on the train, she did not _____ attending the afternoon reception.",
+      "options": [
+        "fall back on",
+        "fall out with",
+        "face up to",
+        "feel up to"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Fend for (oneself)": {
+    "secondExample": "Moving to Dhaka for university taught him how to cook, budget, and fend for himself.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Once the orphaned bear cub grew strong enough, it was released to _____ itself in the reserve.",
+      "options": [
+        "figure on",
+        "fight off",
+        "feel for",
+        "fend for"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Fend off": {
+    "secondExample": "Using only a stout walking stick, the shepherd managed to fend off the stray jackal.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The goalkeeper made three rapid saves to _____ relentless attacks in stoppage time.",
+      "options": [
+        "fend off",
+        "fizzle out",
+        "fill out",
+        "ferret out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Ferret out": {
+    "secondExample": "Persistent journalists ferreted out the real owner behind the shell company.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "It took weeks of patient inquiry for the investigator to _____ the missing shipping records.",
+      "options": [
+        "filter out",
+        "fizzle out",
+        "fend off",
+        "ferret out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Fight back": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Hearing the sad farewell speech, several graduates had to _____ their tears.",
+      "options": [
+        "fend off",
+        "fizzle out",
+        "freeze up",
+        "fight back"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Fight off": {
+    "secondExample": "After lunch, he drank strong black coffee to fight off drowsiness during the afternoon seminar.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Regular sleep and balanced nutrition help the body _____ winter colds.",
+      "options": [
+        "flare up",
+        "fire off",
+        "ferret out",
+        "fight off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Figure on": {
+    "secondExample": "The outdoor wedding planners had not figured on an unseasonal downpour in November.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "When estimating travel time, you should _____ delays at the busy river crossing.",
+      "options": [
+        "fend off",
+        "figure on",
+        "feel for",
+        "figure out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Figure out": {
+    "secondExample": "With a bit of patience, the young mechanic figured out why the engine kept stalling."
+  },
+  "Fill in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Could you _____ for me at the reception desk while I step out for twenty minutes?",
+      "options": [
+        "find out",
+        "fill up",
+        "fill in",
+        "finish off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Fill out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Every scholarship candidate must _____ the application form and attach two photographs.",
+      "options": [
+        "fill up",
+        "fizzle out",
+        "fill out",
+        "find out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Fill up": {
+    "secondExample": "As soon as the guest speaker was announced, every seat in the auditorium filled up.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Remember to _____ the water bottles before we begin the desert hike.",
+      "options": [
+        "finish off",
+        "fill in",
+        "fill up",
+        "fire up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Find out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Let me call the station master to _____ when the night express arrives.",
+      "options": [
+        "fill out",
+        "find out",
+        "fizzle out",
+        "flesh out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Finish off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "That steep final kilometer in the midday sun nearly _____ the tired runners.",
+      "options": [
+        "flared up",
+        "fitted out",
+        "finished off",
+        "fired up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Fire up": {
+    "secondExample": "The mechanic fired up the generator to test whether the wiring held steady.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The coach's inspiring pep talk _____ the young squad before the second half.",
+      "options": [
+        "fizzled out",
+        "fired up",
+        "finished off",
+        "faded away"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Fit in (with)": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Let us choose a meeting hour that _____ everyone's afternoon classes.",
+      "options": [
+        "feeds back into",
+        "falls back on",
+        "fits in with",
+        "faces up to"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Fit out": {
+    "secondExample": "Donors helped fit out the village clinic with solar refrigerators and diagnostic kits.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The polar expedition team was _____ with insulated tents and satellite radios.",
+      "options": [
+        "fleshed out",
+        "fitted out",
+        "fixed up",
+        "fired up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Fix up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Over the winter break, they _____ the dilapidated boathouse into a cozy reading room.",
+      "options": [
+        "fixed up",
+        "finished off",
+        "fizzled out",
+        "filled out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Fizzle out": {
+    "secondExample": "Their initial enthusiasm for waking at dawn to jog fizzled out by the second week.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Without steady sponsorship, the neighborhood youth tournament soon _____.",
+      "options": [
+        "flared up",
+        "fleshed out",
+        "fizzled out",
+        "followed up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Flare up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "His old knee inflammation tends to _____ whenever the damp monsoon weather arrives.",
+      "options": [
+        "flare up",
+        "fizzle out",
+        "freeze out",
+        "flatten out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Flesh out": {
+    "secondExample": "Before submitting the grant proposal, the researchers fleshed out the budget with exact equipment quotes.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Your draft notes look promising, but you should _____ each argument with historical evidence.",
+      "options": [
+        "flesh out",
+        "filter out",
+        "freeze out",
+        "fizzle out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Follow through (on / with)": {
+    "secondExample": "The city promised to repair every streetlight and actually followed through on the pledge within a month.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "It is easy to make big promises during a campaign, yet rare to _____ them.",
+      "options": [
+        "flash back to",
+        "frown upon",
+        "fall back on",
+        "follow through on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Follow up (on)": {
+    "secondExample": "The clinic nurse called a week later to follow up on the patient's recovery.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After sending the repair request, remember to _____ it if you hear nothing by Friday.",
+      "options": [
+        "fumble around for",
+        "follow up on",
+        "frown upon",
+        "fool around with"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Frown on / upon": {
+    "secondExample": "In formal boardrooms, checking personal messages during a presentation is frowned upon.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Older villagers still _____ loud late-night music near the mosque.",
+      "options": [
+        "feed on",
+        "follow through",
+        "feel for",
+        "frown upon"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Dash off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I only have two minutes before my bus leaves, so let me _____ a brief thank-you note.",
+      "options": [
+        "dash off",
+        "drone on",
+        "double back",
+        "dial back"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Dial back / down": {
+    "secondExample": "Realizing the room was too loud, the host dialed down the music so guests could converse.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "To reach a peaceful compromise, both speakers agreed to _____ their aggressive rhetoric.",
+      "options": [
+        "dial back",
+        "double down",
+        "drum up",
+        "drown out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Dig in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Instead of compromising on the salary cap, the union leaders decided to _____.",
+      "options": [
+        "doze off",
+        "drift off",
+        "duck out",
+        "dig in"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Dish out": {
+    "secondExample": "Volunteers stood along the roadside dishing out warm khichuri to flood-affected families.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before you _____ harsh criticism of her report, check how carefully she verified the data.",
+      "options": [
+        "dumb down",
+        "drum up",
+        "dust off",
+        "dish out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Dive in / into": {
+    "secondExample": "As soon as the fresh textbooks arrived, the eager students dived into the first unit.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "There is plenty of work waiting on the workbench, so let us roll up our sleeves and _____.",
+      "options": [
+        "duck out",
+        "double back",
+        "dive in",
+        "drone on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Divvy up": {
+    "secondExample": "After the bake sale, the club treasurer helped divvy up the proceeds among three charities.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "To finish cleaning the hall before noon, let us _____ the rows among the four volunteers.",
+      "options": [
+        "dumb down",
+        "drown out",
+        "dust off",
+        "divvy up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Double back": {
+    "secondExample": "When the forest path ended at a swollen stream, the hikers had to double back to the main ridge.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Halfway to the ferry terminal, I realized I forgot my ticket and had to _____.",
+      "options": [
+        "dive in",
+        "drone on",
+        "double down",
+        "double back"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Double down (on)": {
+    "secondExample": "Despite sluggish early sales, the publisher doubled down on regional-language audiobooks.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rather than abandoning solar power after one cloudy winter, the town _____ renewable energy.",
+      "options": [
+        "doubled down on",
+        "dropped behind in",
+        "ducked out of",
+        "drilled down into"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Double up (as)": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "During the school book fair, the gymnasium will _____ an exhibition hall.",
+      "options": [
+        "drag on with",
+        "double up as",
+        "double down on",
+        "drill down into"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Drag (sb) into": {
+    "secondExample": "Try not to drag your younger brother into unnecessary neighborhood quarrels.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I want no part of that office gossip, so please do not _____ the argument.",
+      "options": [
+        "ease me into",
+        "drag me into",
+        "egg me on",
+        "freeze me out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Drill down (into)": {
+    "secondExample": "Analysts drilled down into monthly export charts to see which garment items grew fastest.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "To uncover why attendance fell in rural schools, researchers must _____ the regional survey data.",
+      "options": [
+        "duck out of",
+        "double down on",
+        "fumble around for",
+        "drill down into"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Drone on": {
+    "secondExample": "Rain tapped on the tin roof while the lecturer droned on about outdated tax tables.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Half the audience checked their watches as the speaker _____ without pausing for questions.",
+      "options": [
+        "dashed off",
+        "doubled back",
+        "droned on",
+        "dived in"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Drown out": {
+    "secondExample": "Loud construction drilling next door drowned out every word of the phone call.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The cheers of forty thousand fans completely _____ the referee's final whistle.",
+      "options": [
+        "filtered out",
+        "dried up",
+        "faded away",
+        "drowned out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Drum up": {
+    "secondExample": "The local theater troupe hung colorful banners to drum up ticket sales for Friday's show.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Community leaders organized a town hall meeting to _____ funding for the new library.",
+      "options": [
+        "dial back",
+        "drum up",
+        "empty out",
+        "dumb down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Duck out (of)": {
+    "secondExample": "Noticeably uneasy about washing dishes, he tried to duck out of kitchen duty.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She whispered an apology and quietly _____ the crowded conference room to answer her phone.",
+      "options": [
+        "doubled down on",
+        "ducked out of",
+        "dropped out of",
+        "drilled down into"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Dumb down": {
+    "secondExample": "Science writers should respect readers and never dumb down essential findings.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Critics complained that the new exam _____ the literature syllabus to mere memorization.",
+      "options": [
+        "dumbed down",
+        "dusted off",
+        "divvied up",
+        "edged out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Dust off": {
+    "secondExample": "Every winter, we dust off the old carrom board for family tournaments on the veranda.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before applying for the translation job, I need to _____ my rusty French grammar.",
+      "options": [
+        "dumb down",
+        "dust off",
+        "dial back",
+        "drown out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Ease into": {
+    "secondExample": "The orientation week helps freshmen ease into university life without feeling overwhelmed.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After six months away from the piano, she decided to _____ practice with simple scales.",
+      "options": [
+        "ease into",
+        "edge out",
+        "empty out",
+        "eke out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Edge out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "In a thrilling photo finish, the visitor _____ the local favorite by half a stride.",
+      "options": [
+        "eked out",
+        "edged out",
+        "emptied out",
+        "eyed up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Eke out": {
+    "secondExample": "Even with rising rents, the elderly cobbler eked out a living from his tiny roadside stall.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Stranded climbers had to _____ their remaining biscuits and water for three whole days.",
+      "options": [
+        "fish out",
+        "edge out",
+        "filter out",
+        "eke out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Empty out": {
+    "secondExample": "Waiters began to sweep the floor only after the cafe emptied out at closing time.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Please _____ the old cardboard crates in the storeroom before the new shipment arrives.",
+      "options": [
+        "eye up",
+        "eke out",
+        "edge out",
+        "empty out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Eye up": {
+    "secondExample": "Two hungry crows perched on the railing eyeing up the unattended plate of biscuits.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The curious toddler stood beside the bakery counter, _____ the tray of warm pastries.",
+      "options": [
+        "easing into",
+        "eyeing up",
+        "emptying out",
+        "eking out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Factor in": {
+    "secondExample": "Engineers must factor in seasonal river swelling when designing rural culverts.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Your project timeline looks realistic only if you _____ unexpected monsoon delays.",
+      "options": [
+        "factor in",
+        "fasten up",
+        "fan out",
+        "filter out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Fan out": {
+    "secondExample": "As soon as the hikers were reported missing, scouts fanned out through the pine valley.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Upon reaching the park gate, the volunteers _____ to collect litter along every footpath.",
+      "options": [
+        "flipped through",
+        "flattened out",
+        "fanned out",
+        "floated around"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Fasten up": {
+    "secondExample": "It was chilly on the deck, so she fastened up her woollen coat to the collar.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Make sure you _____ your life jacket securely before stepping into the speedboat.",
+      "options": [
+        "freak out",
+        "freeze up",
+        "fasten up",
+        "freshen up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Feed back (to / into)": {
+    "secondExample": "Customer complaints from the call center feed back into weekly software improvements.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Every student survey will _____ the curriculum review scheduled for next spring.",
+      "options": [
+        "fall back on",
+        "feed back into",
+        "fumble around for",
+        "flash back to"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Feel out": {
+    "secondExample": "Before announcing the merger publicly, the directors felt out key shareholders privately.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Try to _____ your supervisor's opinion on remote work before sending a formal memo.",
+      "options": [
+        "fish out",
+        "feel out",
+        "freeze out",
+        "filter out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Filter out": {
+    "secondExample": "Sand and charcoal layers in the pitcher filter out silt from muddy well water.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A good email program can automatically _____ spam messages before they reach your inbox.",
+      "options": [
+        "feel out",
+        "fish out",
+        "filter out",
+        "fire off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Fire away": {
+    "secondExample": "The guest author closed her notebook and invited the audience to fire away with their hardest questions.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I have finished explaining the rules—if anyone has doubts, please _____!",
+      "options": [
+        "flood in",
+        "fool around",
+        "flake out",
+        "fire away"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Fire off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Wait until you verify the facts before you _____ a sharp complaint letter to the editor.",
+      "options": [
+        "fire off",
+        "filter out",
+        "flatten out",
+        "freshen up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Fish for": {
+    "secondExample": "She kept asking if the dress looked awful, clearly fishing for compliments.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "When the reporter asked casual questions about the contract, she was plainly _____ clues.",
+      "options": [
+        "feeding on",
+        "figuring on",
+        "feeling for",
+        "fishing for"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Fish out": {
+    "secondExample": "Using a long net, the gardener fished out fallen leaves from the courtyard fountain.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He reached into his coat pocket and _____ a crumpled railway receipt.",
+      "options": [
+        "fished out",
+        "filtered out",
+        "fizzled out",
+        "ferreted out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Flake out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Never assign crucial tasks to someone who tends to _____ right before deadlines.",
+      "options": [
+        "fire away",
+        "flood in",
+        "flake out",
+        "freshen up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Flash back (to)": {
+    "secondExample": "Hearing the old brass school bell made him flash back to his first morning in Dhaka.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Right after the opening courtroom scene, the film _____ the night of the robbery.",
+      "options": [
+        "feeds back into",
+        "flashes back to",
+        "falls back on",
+        "fits in with"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Flatten out": {
+    "secondExample": "After climbing steeply for twenty minutes, the mountain road finally flattened out onto a plateau.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Economists expect housing costs to _____ once new apartment blocks are completed.",
+      "options": [
+        "flood in",
+        "freeze up",
+        "flatten out",
+        "freak out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Flip through": {
+    "secondExample": "Before buying a dictionary, shoppers usually flip through a few pages to check the print size.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I only had time to _____ the morning headlines before catching the commuter train.",
+      "options": [
+        "flash back",
+        "fumble around",
+        "flip through",
+        "fish for"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Float around": {
+    "secondExample": "Wild rumors about an early bonus have been floating around the factory floor all week.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "An unverified rumor has been _____ the neighborhood that the old cinema will reopen.",
+      "options": [
+        "flattening out",
+        "floating around",
+        "fanning out",
+        "flooding in"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Flood in": {
+    "secondExample": "Once the helpline number was broadcast, emergency requests flooded in from every coastal union.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Within minutes of opening registration, hundreds of applications began to _____.",
+      "options": [
+        "fizzle out",
+        "flood in",
+        "flatten out",
+        "flake out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Fool around": {
+    "secondExample": "Quit fooling around with that loose electrical cord and focus on finishing your chores.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "If you _____ all semester instead of studying, final exams will catch you unprepared.",
+      "options": [
+        "freshen up",
+        "fan out",
+        "fool around",
+        "follow through"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Fork out / over": {
+    "secondExample": "Commuters hate having to fork over extra bridge tolls every time rates go up.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because he missed the free repair window, he had to _____ a hefty sum for a new battery.",
+      "options": [
+        "fork out",
+        "ferret out",
+        "fish out",
+        "filter out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Freak out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Stay calm and do not _____ if the power flickers during the online test.",
+      "options": [
+        "freak out",
+        "flatten out",
+        "fan out",
+        "freshen up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Freeze out": {
+    "secondExample": "Established wholesalers lowered prices temporarily to freeze out smaller competitors.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Unfairly, the senior committee members tried to _____ the new representative from budget talks.",
+      "options": [
+        "freeze up",
+        "flesh out",
+        "freshen up",
+        "freeze out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Freeze up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "During sub-zero January nights, the old brass padlock on the barn gate can _____ completely.",
+      "options": [
+        "freshen up",
+        "freeze out",
+        "flatten out",
+        "freeze up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Freshen up": {
+    "secondExample": "Before stepping onto the stage, the keynote speaker went backstage to freshen up.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After the dusty two-hour drive, the guests went upstairs to _____ before dinner.",
+      "options": [
+        "freak out",
+        "fasten up",
+        "freshen up",
+        "freeze up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Fumble around (for)": {
+    "secondExample": "Half-asleep in the dark room, he fumbled around on the nightstand for his spectacles.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Standing at the locked gate in the rain, she _____ her house keys inside her coat.",
+      "options": [
+        "fumbled around for",
+        "followed through on",
+        "flashed back to",
+        "freaked out over"
+      ],
+      "correctIndex": 0
+    }
+  }
+}

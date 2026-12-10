@@ -1,0 +1,1402 @@
+{
+  "Give over": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Instead of 'abandon' we can say _____.",
+      "options": [
+        "Give forth",
+        "Give in",
+        "Give away",
+        "Give over"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The whole afternoon session was given _____ to answering questions from first-year students.",
+      "options": [
+        "off",
+        "over",
+        "out",
+        "aside"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Give up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "You should _____ your bad habit of smoking.",
+      "options": [
+        "give out",
+        "give up",
+        "give in",
+        "give away"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The student could not answer the question, so he _____.",
+      "options": [
+        "gave off",
+        "gave into",
+        "gave up",
+        "gave away"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Facing overwhelming evidence, the wanted embezzler walked into the courthouse to give himself _____.",
+      "options": [
+        "off",
+        "by",
+        "up",
+        "down"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Give way (to)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The old embankment gave way _____ the relentless pressure of the river.",
+      "options": [
+        "from",
+        "at",
+        "for",
+        "to"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "By the late nineteenth century, horse-drawn carriages began to give way _____ steam locomotives and electric trams.",
+      "options": [
+        "from",
+        "to",
+        "at",
+        "by"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Go about": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Could you advise me on how to go _____ applying for an overseas research grant?",
+      "options": [
+        "against",
+        "without",
+        "beyond",
+        "about"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Strange whispers have been going _____ the village ever since the old lighthouse lantern flickered back on.",
+      "options": [
+        "off",
+        "away",
+        "about",
+        "without"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Go away": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Before we go _____ for the summer holidays, remember to lock every window and shut off the main water valve.",
+      "options": [
+        "by",
+        "through",
+        "away",
+        "under"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Even after soaking the collar in warm soapy water, the stubborn ink stain refused to go _____.",
+      "options": [
+        "away",
+        "along",
+        "ahead",
+        "under"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Go back": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Halfway to the railway station, she realized she had forgotten her ticket and had to go _____ for it.",
+      "options": [
+        "ahead",
+        "without",
+        "back",
+        "under"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Archaeologists proved that the pottery shards discovered near the riverbanks go _____ nearly two thousand years.",
+      "options": [
+        "away",
+        "off",
+        "down",
+        "back"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Go by": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "A fair referee must go _____ the official rulebook rather than crowd reactions.",
+      "options": [
+        "in",
+        "by",
+        "off",
+        "out"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Three peaceful weeks had gone _____ without a single complaint from any of the guests.",
+      "options": [
+        "off",
+        "by",
+        "under",
+        "apart"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "During the undercover investigation, the veteran journalist chose to go _____ an assumed surname.",
+      "options": [
+        "off",
+        "across",
+        "by",
+        "aside"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "Standing on the balcony, the children waved as the decorated parade floats began to go _____.",
+      "options": [
+        "by",
+        "under",
+        "apart",
+        "aside"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Go down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Retailers expect vegetable prices to go _____ once the winter harvest reaches urban markets.",
+      "options": [
+        "down",
+        "on",
+        "out",
+        "over"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Coastguard crews rescued all fourteen sailors minutes before the damaged cargo vessel began to go _____.",
+      "options": [
+        "out",
+        "ahead",
+        "down",
+        "aside"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "That bold economic reform is likely to go _____ in history as a turning point for rural trade.",
+      "options": [
+        "off",
+        "away",
+        "out",
+        "down"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Go for": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Between the desktop and the lighter laptop, I would go _____ the laptop for daily university travel.",
+      "options": [
+        "off",
+        "by",
+        "under",
+        "for"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Startled by the camera flash, the cornered badger hissed and went _____ the photographer's boot.",
+      "options": [
+        "by",
+        "for",
+        "with",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Punctuality is strictly expected of junior clerks, and the exact same principle goes _____ senior managers.",
+      "options": [
+        "off",
+        "into",
+        "for",
+        "under"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Go in for": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Our school's top science students plan to go _____ the national physics olympiad this autumn.",
+      "options": [
+        "back on",
+        "in for",
+        "down with",
+        "away with"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "In her spare time, my aunt likes to go _____ classical calligraphy and watercolor sketching.",
+      "options": [
+        "down with",
+        "back on",
+        "in for",
+        "out of"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Go into": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "An independent engineering board was appointed to go _____ the structural failure of the overpass.",
+      "options": [
+        "away",
+        "under",
+        "into",
+        "off"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Following a brief stint in journalism, Tariq decided to go _____ public banking.",
+      "options": [
+        "into",
+        "across",
+        "along",
+        "down"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Because the press briefing lasted only ten minutes, the spokesperson could not go _____ all the technical details of the treaty.",
+      "options": [
+        "away",
+        "into",
+        "down",
+        "ahead"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Go off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Soldiers cleared the testing range before the controlled explosive was set to go _____.",
+      "options": [
+        "ahead",
+        "off",
+        "on",
+        "over"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Every morning at dawn, the factory shift siren goes _____ across the industrial estate.",
+      "options": [
+        "under",
+        "off",
+        "away",
+        "by"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "During the severe thunderstorm, all the streetlamps along the avenue suddenly went _____.",
+      "options": [
+        "under",
+        "by",
+        "off",
+        "away"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "If left unrefrigerated in humid summer weather, fresh fish and dairy products quickly go _____.",
+      "options": [
+        "by",
+        "out",
+        "ahead",
+        "off"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 4,
+      "sentenceWithBlank": "Thanks to the volunteers' hard work, the science exhibition went _____ far better than the organizers had expected.",
+      "options": [
+        "off",
+        "by",
+        "under",
+        "away"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Go on": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "It's late. How much longer are you going to go _____ working?",
+      "options": [
+        "with",
+        "on",
+        "along",
+        "through"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Hearing loud cheers from the courtyard, the headmaster walked over to find out what was going _____.",
+      "options": [
+        "apart",
+        "on",
+        "aside",
+        "without"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Go out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Hardly had he entered the room when the electricity _____.",
+      "options": [
+        "went out",
+        "went off",
+        "went of",
+        "went away"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Because both parents had been working late all week, the family decided to go _____ for a celebratory meal on Friday evening.",
+      "options": [
+        "under",
+        "apart",
+        "out",
+        "aside"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Handwritten ledgers mostly went _____ once affordable spreadsheet software became standard in small offices.",
+      "options": [
+        "by",
+        "under",
+        "aside",
+        "out"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Go round / around": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Did the caterers pack enough lunch boxes to go _____ all eighty volunteers at the camp?",
+      "options": [
+        "without",
+        "round",
+        "off",
+        "under"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "An unconfirmed story has been going _____ the office all morning about a possible merger.",
+      "options": [
+        "off",
+        "around",
+        "under",
+        "without"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Go through": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "I must first go _____ the accounts.",
+      "options": [
+        "through",
+        "to",
+        "with",
+        "down"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "I went _____ great sufferings.",
+      "options": [
+        "on",
+        "for",
+        "through",
+        "with"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "After months of municipal inspection, the zoning permit for the community clinic finally went _____ yesterday.",
+      "options": [
+        "off",
+        "away",
+        "through",
+        "under"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Go under": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Without emergency credit, dozens of small textile workshops would go _____ during a sharp drop in exports.",
+      "options": [
+        "ahead",
+        "under",
+        "around",
+        "by"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Caught in a violent whirlpool, the wooden canoe spun twice and went _____ before the swimmers could reach the bank.",
+      "options": [
+        "apart",
+        "aside",
+        "off",
+        "under"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Go up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Whenever import duties rise, the retail price of cooking oil tends to go _____ within days.",
+      "options": [
+        "off",
+        "under",
+        "up",
+        "without"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Because the dry warehouse held barrels of varnish, the entire storage shed went _____ in flames within minutes.",
+      "options": [
+        "up",
+        "by",
+        "under",
+        "aside"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Go with": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After reviewing the risks, the treasurer decided to go _____ the finance committee on the revised budget.",
+      "options": [
+        "with",
+        "off",
+        "under",
+        "without"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "An interior designer recommended pale oak curtains because they go _____ the warm terracotta floor tiles.",
+      "options": [
+        "off",
+        "with",
+        "under",
+        "by"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Gobble up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Famished after the long trek, the hikers sat down and gobbled _____ every last flatbread on the plate.",
+      "options": [
+        "off",
+        "up",
+        "by",
+        "in"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Rising fuel surcharges and sudden repair bills can gobble _____ a small delivery firm's quarterly profits.",
+      "options": [
+        "off",
+        "by",
+        "up",
+        "in"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Grow out of": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Children rarely keep toys forever; they usually grow _____ them within a couple of years.",
+      "options": [
+        "out of",
+        "along with",
+        "up to",
+        "down on"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The annual neighborhood tree-planting drive grew _____ an informal weekend cleanup started by three retired teachers.",
+      "options": [
+        "up to",
+        "down on",
+        "along with",
+        "out of"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Grow up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Watching her younger brothers grow _____ in a house full of books inspired her love of teaching.",
+      "options": [
+        "in",
+        "up",
+        "by",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Stop sulking over minor disagreements and grow _____ enough to apologize when you make a mistake.",
+      "options": [
+        "up",
+        "in",
+        "off",
+        "by"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Hand down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The silver pocket watch was handed _____ from grandfather to grandson for three generations.",
+      "options": [
+        "down",
+        "out",
+        "back",
+        "in"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After four hours of deliberation, the magistrate returned to the courtroom to hand _____ a strict sentence.",
+      "options": [
+        "in",
+        "down",
+        "back",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Hang on": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Could you hang _____ for just a minute while I fetch the signed receipt from the front desk?",
+      "options": [
+        "back",
+        "on",
+        "out",
+        "up"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Even after losing two key players to injury, the exhausted squad managed to hang _____ for a narrow victory.",
+      "options": [
+        "back",
+        "off",
+        "on",
+        "up"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Hang out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "On rainy weekends, neighborhood teenagers like to hang _____ at the corner bookshop and chat over coffee.",
+      "options": [
+        "up",
+        "out",
+        "back",
+        "on"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Before leaving for work, mother asked me to hang the freshly rinsed towels _____ on the balcony clothesline.",
+      "options": [
+        "back",
+        "off",
+        "down",
+        "out"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Hang up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The phrasal verb 'hang up' goes best with _____.",
+      "options": [
+        "calendar",
+        "death sentence",
+        "telephone",
+        "friend"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "As soon as he stepped inside from the hallway, the guest looked for a wooden peg to hang his woolen overcoat _____.",
+      "options": [
+        "up",
+        "back",
+        "off",
+        "by"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Haul in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Police officers soon traced the getaway van and hauled the main suspect _____ for questioning.",
+      "options": [
+        "over",
+        "by",
+        "on",
+        "in"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Despite higher ticket prices, the stadium concert managed to haul _____ record revenue for the charity.",
+      "options": [
+        "off",
+        "in",
+        "by",
+        "on"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Head off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Swift intervention by community elders helped head _____ a bitter dispute over the village boundary.",
+      "options": [
+        "back",
+        "up",
+        "for",
+        "off"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After finishing breakfast at the hostel, the trainees packed their notebooks and headed _____ to catch the morning ferry.",
+      "options": [
+        "under",
+        "apart",
+        "off",
+        "without"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Heat up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Please wait five minutes while I heat the leftover lentil curry _____ on the stove.",
+      "options": [
+        "away",
+        "out",
+        "up",
+        "off"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Rivalry between the two smartphone makers began to heat _____ just before the holiday shopping season.",
+      "options": [
+        "off",
+        "out",
+        "away",
+        "up"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Hold back": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Hearing the news of her brother's recovery, she could barely hold _____ her tears of relief.",
+      "options": [
+        "on",
+        "out",
+        "back",
+        "up"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Lack of affordable laboratory equipment can hold _____ talented young researchers from completing their experiments.",
+      "options": [
+        "back",
+        "on",
+        "out",
+        "over"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "When the teacher asked who knew the solution, shy pupils tended to hold _____ even though they had written the right answer.",
+      "options": [
+        "on",
+        "back",
+        "out",
+        "down"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Hold down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Despite attending evening classes, he managed to hold _____ a full-time accounting job for three years.",
+      "options": [
+        "down",
+        "out",
+        "back",
+        "over"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Even after midnight, the upstairs tenants played loud drums and refused to hold _____ the noise.",
+      "options": [
+        "out",
+        "off",
+        "down",
+        "over"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Hold off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Try to hold _____ from bad companions.",
+      "options": [
+        "on",
+        "back",
+        "over",
+        "off"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Dark monsoon clouds gathered overhead, yet the downpour managed to hold _____ until the harvest workers carried the grain indoors.",
+      "options": [
+        "in",
+        "by",
+        "over",
+        "off"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Hold on": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The receptionist asked the caller to hold _____ for a moment while she checked the appointment log.",
+      "options": [
+        "on",
+        "in",
+        "over",
+        "off"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "When the ferry hit a sudden river swell, passengers had to hold _____ firmly to the wooden railings.",
+      "options": [
+        "on",
+        "off",
+        "out",
+        "up"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Hold out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Doctors cautioned that the new therapy may not hold _____ an immediate cure, though it slows symptoms.",
+      "options": [
+        "over",
+        "down",
+        "off",
+        "out"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "With winter approaching early, the mountain village had barely enough firewood to hold _____ until March.",
+      "options": [
+        "back",
+        "out",
+        "in",
+        "over"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Hold up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "A fallen banyan tree across the highway held _____ morning commuters for nearly two hours.",
+      "options": [
+        "in",
+        "up",
+        "by",
+        "out"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Two masked men on motorcycles tried to hold _____ a cash-delivery van near the district post office.",
+      "options": [
+        "in",
+        "by",
+        "up",
+        "out"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Forensic auditors tested the company's financial claims, which simply failed to hold _____ against bank records.",
+      "options": [
+        "in",
+        "by",
+        "off",
+        "up"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Hook up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The technician arrived early to hook _____ the sound system and microphones before the seminar.",
+      "options": [
+        "out",
+        "off",
+        "up",
+        "by"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "An alumna from our department offered to hook graduating students _____ with recruiters at two software firms.",
+      "options": [
+        "up",
+        "out",
+        "off",
+        "by"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Join up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Inspired by his older brother's service in the navy, Karim decided to join _____ right after finishing college.",
+      "options": [
+        "out",
+        "up",
+        "off",
+        "away"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The two rescue squads plan to join _____ at the northern ridge before nightfall.",
+      "options": [
+        "away",
+        "off",
+        "out",
+        "up"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Keep back": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The witness promised the court that he would not keep _____ any crucial evidence.",
+      "options": [
+        "back",
+        "out",
+        "up",
+        "by"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "As the ceremonial parade approached the narrow avenue, marshals raised wooden barriers to keep onlookers _____.",
+      "options": [
+        "up",
+        "by",
+        "back",
+        "on"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Keep down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "I need to find some chemical that will _____ the weeds in the garden.",
+      "options": [
+        "keep down",
+        "keep off",
+        "keep on",
+        "keep out"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Recovering from a stomach infection, the child was so weak that he struggled to keep _____ even a spoonful of plain rice.",
+      "options": [
+        "on",
+        "by",
+        "over",
+        "down"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Keep in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The culprit was kept _____ custody.",
+      "options": [
+        "to",
+        "on",
+        "in",
+        "with"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "New interns soon learn how helpful it is to keep _____ with the senior technicians who run the workshop.",
+      "options": [
+        "in",
+        "off",
+        "out",
+        "by"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Keep off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "I hope that the rain will _____ for our picnic tomorrow.",
+      "options": [
+        "keep off",
+        "set back",
+        "stay out",
+        "put off"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Because of her severe allergy, Maya has to keep _____ all shellfish and roasted nuts.",
+      "options": [
+        "on",
+        "off",
+        "by",
+        "under"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Keep up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Even when the uphill climb grew exhausting, the lead runner managed to keep _____ a steady pace.",
+      "options": [
+        "off",
+        "away",
+        "out",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Drinking two cups of strong black coffee after dinner kept me _____ well past midnight.",
+      "options": [
+        "off",
+        "by",
+        "up",
+        "down"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Kick around": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Before drafting the final proposal, the team sat down to kick _____ a few fresh marketing ideas.",
+      "options": [
+        "by",
+        "away",
+        "around",
+        "under"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Nobody rides that rusty bicycle anymore; it has just been kicking _____ in the back shed for years.",
+      "options": [
+        "by",
+        "under",
+        "away",
+        "around"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Kick in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Once the new winter electricity tariff kicked _____, monthly utility bills rose sharply.",
+      "options": [
+        "up",
+        "back",
+        "in",
+        "out"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "To afford a farewell gift for their retiring coach, each player agreed to kick _____ a small share of the cost.",
+      "options": [
+        "in",
+        "up",
+        "out",
+        "off"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Kick off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The annual science symposium will kick _____ with a keynote lecture by the dean.",
+      "options": [
+        "out",
+        "back",
+        "in",
+        "off"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Reaching the sandy beach at sunset, the children happily kicked _____ their sandals and ran toward the waves.",
+      "options": [
+        "in",
+        "off",
+        "back",
+        "out"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Knock back": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Repairing the flooded basement engine knocked the homeowner _____ nearly fifty thousand taka.",
+      "options": [
+        "off",
+        "back",
+        "out",
+        "down"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Before rushing back to the afternoon lecture, he knocked _____ a glass of chilled lemonade in a single gulp.",
+      "options": [
+        "off",
+        "out",
+        "back",
+        "in"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Knock down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "A careless cyclist nearly knocked _____ a pedestrian while speeding through the narrow market lane.",
+      "options": [
+        "in",
+        "back",
+        "down",
+        "off"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Because the model was being discontinued, the electronics dealer knocked the retail price _____ to half its original value.",
+      "options": [
+        "in",
+        "out",
+        "by",
+        "down"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "After furious bidding in the auction hall, the antique brass astrolabe was finally knocked _____ to a private collector for eighty thousand dollars.",
+      "options": [
+        "down",
+        "in",
+        "back",
+        "off"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Knock off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The carpenters usually knock _____ at five o'clock and pack their tools into the van.",
+      "options": [
+        "down",
+        "out",
+        "back",
+        "off"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Because the hardcover edition had a slightly bent corner, the stall owner kindly knocked twenty percent _____ the sticker price.",
+      "options": [
+        "out",
+        "off",
+        "in",
+        "back"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Investigators shut down an underground factory that had been knocking _____ luxury leather handbags for illegal export.",
+      "options": [
+        "down",
+        "back",
+        "off",
+        "in"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Knock out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The strong sedative prescribed before dental surgery knocked the patient _____ within three minutes.",
+      "options": [
+        "in",
+        "back",
+        "by",
+        "out"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "A surprise victory by the underdog team knocked _____ the tournament favorites in the semifinals.",
+      "options": [
+        "in",
+        "up",
+        "out",
+        "off"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Climbing six flights of stairs in the July heat with heavy luggage completely knocked him _____ for the rest of the evening.",
+      "options": [
+        "out",
+        "in",
+        "back",
+        "by"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Lap up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Flattered by the glowing newspaper reviews, the debut novelist lapped _____ every word of praise from the critics.",
+      "options": [
+        "by",
+        "up",
+        "off",
+        "in"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Thirsty from chasing the ball, the puppy eagerly lapped _____ the bowl of cool water.",
+      "options": [
+        "by",
+        "off",
+        "in",
+        "up"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Latch on (to)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Young entrepreneurs quickly latched _____ the idea of delivering fresh produce straight from farms.",
+      "options": [
+        "in on",
+        "up with",
+        "on to",
+        "out of"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "At the reception, a talkative stranger latched _____ the visiting professor and followed him from table to table.",
+      "options": [
+        "in on",
+        "up with",
+        "on to",
+        "out of"
+      ],
+      "correctIndex": 2
+    }
+  ]
+}

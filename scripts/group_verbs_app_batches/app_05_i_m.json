@@ -1,0 +1,1838 @@
+{
+  "Inquire after": {
+    "secondExample": "Whenever Uncle visits, he never forgets to inquire after my grandmother's health.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A former colleague stopped by our house yesterday to _____ my uncle's condition after his surgery.",
+      "options": [
+        "inquire into",
+        "inquire after",
+        "look up",
+        "call off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Inquire into": {
+    "secondExample": "Journalists began to inquire into why the newly paved bridge developed cracks within a month.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Police detectives arrived at the bank to _____ the sudden vault breach.",
+      "options": [
+        "inquire into",
+        "inquire after",
+        "give away",
+        "put off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Iron out": {
+    "secondExample": "A brief follow-up call helped the editors iron out a few formatting inconsistencies.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The two department heads met early to _____ minor scheduling conflicts before the semester began.",
+      "options": [
+        "turn down",
+        "stir up",
+        "break off",
+        "iron out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Join in": {
+    "secondExample": "Even shy guests eventually joined in the traditional folk dance.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Once the debate grew lively, several quiet audience members decided to _____.",
+      "options": [
+        "drop out",
+        "walk out",
+        "join in",
+        "back down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Join up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The two rescue squads plan to _____ at the northern ridge before nightfall.",
+      "options": [
+        "split apart",
+        "join up",
+        "drop off",
+        "back down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Jot down": {
+    "secondExample": "The receptionist jotted down the caller's phone number on a sticky note.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Keep a pen handy during the briefing so you can _____ key dates quickly.",
+      "options": [
+        "jot down",
+        "tear up",
+        "cross out",
+        "hand over"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Jump at": {
+    "secondExample": "When offered a fully funded fellowship abroad, Tariq jumped at it immediately.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Most young reporters would _____ the opportunity to interview the Nobel laureate.",
+      "options": [
+        "shrink from",
+        "put off",
+        "give up",
+        "jump at"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Jump in": {
+    "secondExample": "Before the speaker could finish his sentence, an impatient listener jumped in with a question.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "If you spot a math error during the demonstration, please _____ and point it out.",
+      "options": [
+        "hang up",
+        "back out",
+        "jump in",
+        "fade away"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Jump on": {
+    "secondExample": "Critics quickly jumped on the minister's misquoted statistic during the live broadcast.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We had to sprint across the platform to _____ the commuter train before its doors shut.",
+      "options": [
+        "jump at",
+        "jump on",
+        "look over",
+        "break into"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Keep at": {
+    "secondExample": "Learning calligraphy requires patience, so keep at your daily strokes even when progress feels slow.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Mastering a violin concerto takes months, but if you _____ this difficult piece, your technique will steadily improve.",
+      "options": [
+        "keep at",
+        "walk away from",
+        "give up on",
+        "grow tired of"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Keep away (from)": {
+    "secondExample": "Parents warned the children to keep away from the steep, muddy riverbank after the storm.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Hikers were told to _____ the unstable cliff edge during strong coastal winds.",
+      "options": [
+        "drop in on",
+        "look forward to",
+        "make up for",
+        "keep away from"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Keep back": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The witness promised the court that he would not _____ any crucial evidence.",
+      "options": [
+        "call off",
+        "carry out",
+        "keep back",
+        "hand over"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Keep from": {
+    "secondExample": "The strict diet kept him from eating his favorite sweets at the wedding feast.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Hearing the absurd excuse, the principal could barely _____ laughing aloud.",
+      "options": [
+        "get over",
+        "keep from",
+        "look into",
+        "count on"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Keep on": {
+    "secondExample": "Despite the light drizzle, the marathon runners kept on sprinting toward the finish line.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Even after two rejections, the young novelist decided to _____ writing new drafts.",
+      "options": [
+        "keep on",
+        "give up",
+        "put off",
+        "shrink from"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Keep out (of)": {
+    "secondExample": "Close the mesh screen tightly to keep mosquitoes out of the bedroom.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I prefer to _____ office gossip and focus strictly on my research duties.",
+      "options": [
+        "come down with",
+        "look up to",
+        "fall back on",
+        "keep out of"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Keep to": {
+    "secondExample": "If the speaker keeps to the allotted ten minutes, everyone will have time for questions.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The bus driver promised to _____ the published timetable despite holiday crowds.",
+      "options": [
+        "set aside",
+        "give up",
+        "keep to",
+        "put off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Keep up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "An unexpected thunderstorm and howling wind _____ the villagers past midnight.",
+      "options": [
+        "kept down",
+        "kept up",
+        "kept off",
+        "kept out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Keep up with": {
+    "secondExample": "By reading weekly science journals, Dr. Hasan keeps up with breakthroughs in genetics."
+  },
+  "Key in": {
+    "secondExample": "The cashier keyed in the barcode digits manually when the scanner failed.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before pressing enter, carefully _____ your passport number into the online visa form.",
+      "options": [
+        "key in",
+        "cross out",
+        "wipe off",
+        "tear down"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Kick back": {
+    "secondExample": "On Friday afternoons, the friends like to kick back on the rooftop with hot tea.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After completing the grueling audit, the accountants finally got a chance to _____ by the beach.",
+      "options": [
+        "lash out",
+        "kick out",
+        "knuckle down",
+        "kick back"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Kick in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Once the new winter electricity tariff _____, monthly utility bills rose sharply.",
+      "options": [
+        "died down",
+        "dropped off",
+        "kicked in",
+        "wore out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Kick off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The annual science symposium will _____ with a keynote lecture by the dean.",
+      "options": [
+        "kick out",
+        "kick off",
+        "die down",
+        "wear out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Kick out": {
+    "secondExample": "The landlord threatened to kick out any tenant who repeatedly broke building rules.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After causing three disruptions in the quiet study hall, the noisy visitor was _____.",
+      "options": [
+        "kicked out",
+        "let in",
+        "taken on",
+        "looked after"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Knock down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A careless cyclist nearly _____ a pedestrian while speeding through the narrow market lane.",
+      "options": [
+        "picked up",
+        "cheered on",
+        "looked after",
+        "knocked down"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Knock off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The carpenters usually _____ at five o'clock and pack their tools into the van.",
+      "options": [
+        "set out",
+        "clock in",
+        "knock off",
+        "turn up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Knock out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A surprise victory by the underdog team _____ the tournament favorites in the semifinals.",
+      "options": [
+        "cheered on",
+        "knocked out",
+        "looked after",
+        "stood by"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Knock over": {
+    "secondExample": "A playful gust of wind knocked over the terracotta flowerpots along the balcony.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Watch your elbow as you reach for the salt, or you might _____ that tall glass of water.",
+      "options": [
+        "knock over",
+        "pick up",
+        "put away",
+        "fill up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Knuckle down": {
+    "secondExample": "Once the playful summer break ended, the apprentices knuckled down to master woodworking.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Stop procrastinating and _____ to your bar-exam preparation if you want to pass.",
+      "options": [
+        "mess around",
+        "kick back",
+        "laze around",
+        "knuckle down"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Lash out (at)": {
+    "secondExample": "Cornered by tough questions at the press conference, the director lashed out at a junior reporter.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Instead of calmly explaining the delay, the frustrated passenger began to _____ the ticket clerk.",
+      "options": [
+        "look up to",
+        "make up to",
+        "lash out at",
+        "stand by"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Latch on (to)": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Young entrepreneurs quickly _____ the idea of delivering fresh produce straight from farms.",
+      "options": [
+        "ran away from",
+        "latched on to",
+        "broke out of",
+        "backed out of"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Laugh off": {
+    "secondExample": "The veteran actor laughed off rumors of his sudden retirement during the award ceremony.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rather than getting defensive about his torn sleeve, he managed to _____ the mishap.",
+      "options": [
+        "laugh off",
+        "bring about",
+        "dwell on",
+        "cry over"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Lay aside": {
+    "secondExample": "She laid aside her embroidery hoop when the doorbell rang.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rival councilors agreed to _____ partisan disputes until flood relief reached every ward.",
+      "options": [
+        "set off",
+        "stir up",
+        "bring on",
+        "lay aside"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Lay by": {
+    "secondExample": "Our grandparents taught us to lay by a small reserve of grain before winter arrives.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Prudent families try to _____ a modest sum every month for unforeseen medical expenses.",
+      "options": [
+        "give away",
+        "use up",
+        "lay by",
+        "throw out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Lay down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before entering the examination hall, students were asked to _____ their mobile phones on the front desk.",
+      "options": [
+        "lay off",
+        "lay down",
+        "lay up",
+        "lay into"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Lay in": {
+    "secondExample": "Campers laid in dry firewood and drinking water before trekking deeper into the forest.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before the winter ferry service paused, shopkeepers _____ ample stocks of flour and salt.",
+      "options": [
+        "laid in",
+        "gave out",
+        "sold off",
+        "used up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Lay into": {
+    "secondExample": "Furious commuters laid into the bus company after three consecutive trips were canceled.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After the third consecutive loss, the frustrated captain _____ the careless fielders in the locker room.",
+      "options": [
+        "cheered on",
+        "stood by",
+        "looked after",
+        "laid into"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Lay out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The architect carefully _____ the blueprints across the conference table for everyone to inspect.",
+      "options": [
+        "laid off",
+        "laid by",
+        "laid out",
+        "laid up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Lay up": {
+    "secondExample": "A severe bout of dengue left my cousin laid up in bed for ten days.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Following knee surgery, the veteran defender was _____ at home for six weeks.",
+      "options": [
+        "laid out",
+        "laid up",
+        "laid down",
+        "laid off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Lead on": {
+    "secondExample": "A dishonest recruiter led applicants on for months despite having no open positions.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Be honest from the start and do not _____ clients with unrealistic delivery promises.",
+      "options": [
+        "lead on",
+        "let down",
+        "look after",
+        "pass by"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Lead to": {
+    "secondExample": "Careless disposal of industrial waste often leads to severe river pollution.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A minor wiring fault in the basement can easily _____ a dangerous electrical fire.",
+      "options": [
+        "result from",
+        "stem from",
+        "keep from",
+        "lead to"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Lead up to": {
+    "secondExample": "Several small border skirmishes occurred in the months leading up to the peace treaty.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Hotel bookings surged across the city in the days _____ the international trade expo.",
+      "options": [
+        "breaking away from",
+        "looking down on",
+        "leading up to",
+        "putting up with"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Leak out": {
+    "secondExample": "Word of the surprise merger leaked out hours before the official stock exchange filing.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Although the committee met behind closed doors, the final shortlist soon _____.",
+      "options": [
+        "died down",
+        "leaked out",
+        "fell flat",
+        "turned back"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Lean on": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After losing his father, Arif could always _____ his older sister for steady emotional support.",
+      "options": [
+        "lean on",
+        "lash out at",
+        "look down on",
+        "walk out on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Leave behind": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "In his rush to catch the express train, Farhan accidentally _____ his leather briefcase.",
+      "options": [
+        "put on",
+        "kept up",
+        "took over",
+        "left behind"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Leave off": {
+    "secondExample": "The storm forced the painters to leave off working on the exterior walls until Monday.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Open your textbook to page forty-two so we can continue from where we _____.",
+      "options": [
+        "went ahead",
+        "set out",
+        "left off",
+        "carried on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Leave out": {
+    "secondExample": "When compiling the bibliography, do not leave out any journal articles you cited.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The clerk apologized because he had accidentally _____ two signatures from the attendance sheet.",
+      "options": [
+        "filled in",
+        "left out",
+        "handed over",
+        "brought up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Leave over": {
+    "secondExample": "After printing all the invitations, we had twenty blank envelopes left over in the box.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Whatever fabric is _____ after sewing the curtains can be stitched into matching cushion covers.",
+      "options": [
+        "left over",
+        "used up",
+        "worn out",
+        "burned up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Let down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The entire team trusted him to bring the slides, so he must not _____ them today.",
+      "options": [
+        "cheer up",
+        "look after",
+        "stand by",
+        "let down"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Let go (of)": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "When the kite string tugged fiercely in the gale, the child refused to _____.",
+      "options": [
+        "run off",
+        "give in",
+        "let go",
+        "sit down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Let in": {
+    "secondExample": "The usher stood by the side door to let in ticket holders after the intermission.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Crack open the attic window slightly to _____ some fresh evening air.",
+      "options": [
+        "shut out",
+        "let in",
+        "keep off",
+        "hold back"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Let in on": {
+    "secondExample": "She promised not to tell anyone if her cousin let her in on the hidden gift plan.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Since Uncle Rafiq loves surprises, let us _____ Grandma's birthday trip.",
+      "options": [
+        "let him in on",
+        "leave him out of",
+        "keep him out of",
+        "talk him out of"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Let off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Seeing how sincerely the boy apologized, the coach _____ with just a light warning.",
+      "options": [
+        "called him out",
+        "locked him up",
+        "sent him away",
+        "let him off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Let on": {
+    "secondExample": "Though she recognized the disguised visitor immediately, she did not let on.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Keep a calm expression during the meeting and never _____ that you already read the memo.",
+      "options": [
+        "look up",
+        "find out",
+        "let on",
+        "break in"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Let out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Our landlord plans to _____ the newly painted upstairs flat to a small family.",
+      "options": [
+        "break into",
+        "let out",
+        "move into",
+        "tear down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Let up": {
+    "secondExample": "Traffic noise outside the apartment rarely lets up before midnight.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Mountaineers waited inside the stone hut until the blinding blizzard finally began to _____.",
+      "options": [
+        "let up",
+        "break out",
+        "build up",
+        "pick up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Level off / out": {
+    "secondExample": "After climbing steeply for ten minutes, the aircraft leveled off at thirty thousand feet.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Economists expect housing prices to _____ later this year after months of rapid increases.",
+      "options": [
+        "spin out",
+        "shoot up",
+        "fall apart",
+        "level off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Lie down": {
+    "secondExample": "After standing on duty for eight hours, the nurse needed to lie down and rest her feet.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "You look dizzy from the heat; please _____ on the couch and drink some water.",
+      "options": [
+        "jump off",
+        "stand up",
+        "lie down",
+        "run away"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Lie in": {
+    "secondExample": "On rainy Sunday mornings, teenagers love to lie in until ten o'clock.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The real strength of this textbook _____ its crystal-clear examples and gradual exercises.",
+      "options": [
+        "stands against",
+        "lies in",
+        "looks down on",
+        "turns away from"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Light up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The little boy's eyes _____ the moment he unwrapped the shiny brass telescope.",
+      "options": [
+        "lit up",
+        "went out",
+        "calmed down",
+        "cooled off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Line up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Commuters _____ patiently along the platform as the morning metro pulled in.",
+      "options": [
+        "ran off",
+        "broke up",
+        "turned away",
+        "lined up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Link up (with)": {
+    "secondExample": "Local NGOs linked up with volunteer doctors to organize free eye camps.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Our university library plans to _____ regional archives to share rare historical manuscripts.",
+      "options": [
+        "steer clear of",
+        "part ways with",
+        "link up with",
+        "run out of"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Live by": {
+    "secondExample": "Punctuality and fairness are two golden rules that every judge ought to live by.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Integrity was a strict moral code that the retired headmaster chose to _____.",
+      "options": [
+        "live down",
+        "live by",
+        "live off",
+        "live through"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Live down": {
+    "secondExample": "It took the comedian years to live down his disastrous opening-night performance.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Tariq hoped his classmates would soon forget so he could _____ that clumsy speech.",
+      "options": [
+        "live down",
+        "live by",
+        "live off",
+        "live on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Live off": {
+    "secondExample": "During the lean season, coastal villagers largely live off dried fish and stored rice.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Instead of seeking employment, he tried to _____ the modest rent from two small shops.",
+      "options": [
+        "live down",
+        "live up to",
+        "live through",
+        "live off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Live on": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Although the celebrated novelist passed away decades ago, her stories _____ in classrooms today.",
+      "options": [
+        "fade off",
+        "die out",
+        "live on",
+        "wear away"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Live out": {
+    "secondExample": "Winning the fellowship allowed the young astronomer to live out her dream of visiting an observatory.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After forty years of teaching, Professor Karim plans to _____ his days in his ancestral village.",
+      "options": [
+        "live down",
+        "live out",
+        "live off",
+        "live by"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Live through": {
+    "secondExample": "Elderly residents recalled how the town lived through the devastating cyclone of 1991.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Few people in our neighborhood have _____ three major floods and rebuilt every single time.",
+      "options": [
+        "lived through",
+        "lived down",
+        "lived off",
+        "lived by"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Live up to": {
+    "secondExample": "The new science museum certainly lived up to the glowing reviews in the newspaper."
+  },
+  "Lock in": {
+    "secondExample": "By booking six months ahead, travelers can lock in much cheaper airfares.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Signing a two-year lease allowed the café owner to _____ a stable monthly rent.",
+      "options": [
+        "drop off",
+        "lock out",
+        "give away",
+        "lock in"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Lock out": {
+    "secondExample": "I accidentally left my keys on the kitchen counter and locked myself out.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "If you step onto the balcony without checking the latch, the heavy glass door can _____.",
+      "options": [
+        "cheer you up",
+        "let you in",
+        "lock you out",
+        "calm you down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Lock up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The night watchman checks every window and _____ the warehouse gates at nine sharp.",
+      "options": [
+        "breaks into",
+        "locks up",
+        "opens up",
+        "lets out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Log in / on": {
+    "secondExample": "Wait a moment while I log in to the hospital dashboard to check the test results.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Registered candidates can _____ with their email address to view their interview schedule.",
+      "options": [
+        "log in",
+        "log off",
+        "sign off",
+        "check out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Log out / off": {
+    "secondExample": "Remember to log out of your bank portal before closing the shared browser.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "For account security, always _____ when you finish working on an office kiosk.",
+      "options": [
+        "key in",
+        "log in",
+        "sign up",
+        "log out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Look after": {
+    "secondExample": "Who will look after your houseplants while you attend the workshop in Rajshahi?"
+  },
+  "Look ahead": {
+    "secondExample": "Instead of dwelling on last quarter's dip, the founders are looking ahead to next year's expansion.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Good urban planners must _____ decades to design drainage systems for a growing city.",
+      "options": [
+        "look down",
+        "look back",
+        "look ahead",
+        "fall behind"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Look around / round": {
+    "secondExample": "Feel free to look around the bookshop while I fetch the latest grammar edition.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We arrived half an hour early, so we decided to _____ the historic courtyard.",
+      "options": [
+        "look away",
+        "look around",
+        "turn back",
+        "run out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Look back (on)": {
+    "secondExample": "Whenever I look back on my school debates, I smile at how nervous I used to be.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After retiring from the navy, the captain often _____ his early voyages across the Pacific.",
+      "options": [
+        "looked back on",
+        "looked forward to",
+        "looked down on",
+        "looked out for"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Look down on / upon": {
+    "secondExample": "No educated person should ever look down on manual laborers who build our cities."
+  },
+  "Look for": {
+    "secondExample": "Volunteers spent hours looking for the missing toddler near the crowded fairground."
+  },
+  "Look forward to": {
+    "secondExample": "Graduating seniors are looking forward to celebrating their convocation next month.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "All the students are eagerly _____ visiting the botanical garden next Friday.",
+      "options": [
+        "looking out for",
+        "looking down on",
+        "looking back on",
+        "looking forward to"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Look in (on)": {
+    "secondExample": "The head nurse promised to look in on the post-surgery patient every half hour.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Whenever I travel past Rajshahi, I try to _____ my former debate coach for tea.",
+      "options": [
+        "walk out on",
+        "look down on",
+        "look in on",
+        "run away from"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Look into": {
+    "secondExample": "The university ombudsman promised to look into the scholarship distribution complaint."
+  },
+  "Look like": {
+    "secondExample": "With dark thunderclouds piling over the horizon, it looks like a heavy downpour is coming.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "From a distance, the snow-capped peaks _____ giant silver waves against the sky.",
+      "options": [
+        "look after",
+        "look like",
+        "look over",
+        "look up to"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Look on / upon": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Instead of stepping forward to assist the fallen cyclist, several bystanders simply _____ from the sidewalk.",
+      "options": [
+        "looked on",
+        "walked away",
+        "sat down",
+        "nodded off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Look out": {
+    "secondExample": "Look out when stepping off the ferry onto the slippery wooden pier."
+  },
+  "Look out for": {
+    "secondExample": "While driving along rural highways at dusk, look out for stray cattle crossing the road."
+  },
+  "Look over": {
+    "secondExample": "Before signing any lease agreement, ask a trusted lawyer to look over every clause."
+  },
+  "Look through": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Please _____ these draft receipts and tell me if any April expenses are missing.",
+      "options": [
+        "look up to",
+        "look down on",
+        "look forward to",
+        "look through"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Look up to": {
+    "secondExample": "Young cricketers across the country look up to disciplined captains who lead by example."
+  },
+  "Lose out (on / to)": {
+    "secondExample": "Slow internet caused several applicants to lose out on limited early-bird seats.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because our shop closed early on Fridays, we often _____ weekend tourist sales.",
+      "options": [
+        "made up for",
+        "cashed in on",
+        "lost out on",
+        "kept up with"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Made up of": {
+    "secondExample": "Water is made up of two hydrogen atoms bonded to a single oxygen atom."
+  },
+  "Make after": {
+    "secondExample": "The brave shopkeeper made after the shoplifter down the narrow alley.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "As soon as the thief bolted from the jewelry store, two guards _____ him.",
+      "options": [
+        "looked after",
+        "made after",
+        "stood by",
+        "waited on"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Make away with": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A clever monkey slipped through the open kitchen window and _____ the entire basket of ripe mangoes.",
+      "options": [
+        "made away with",
+        "made up for",
+        "made do with",
+        "looked up to"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Make for": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "When sudden hail began to fall, the hikers immediately _____ the nearest stone shelter.",
+      "options": [
+        "kept away from",
+        "backed away from",
+        "ran out of",
+        "made for"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Make from": {
+    "secondExample": "Traditional yogurt is made from warm milk fermented with live cultures."
+  },
+  "Make into": {
+    "secondExample": "Skilled artisans can make recycled plastic bottles into sturdy woven bags.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The artist gathered scrap iron and _____ a towering sculpture for the city plaza.",
+      "options": [
+        "cut it off from",
+        "gave it away to",
+        "made it into",
+        "wrote it off as"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Make off (with)": {
+    "secondExample": "Two masked youths made off with a tray of watches from the display counter.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A bold seagull swooped down over the pier and _____ the tourist's sandwich.",
+      "options": [
+        "made up for",
+        "made off with",
+        "kept up with",
+        "fallen in with"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Make over": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The interior designer was hired to _____ the dated hotel lobby before the tourism summit.",
+      "options": [
+        "make over",
+        "shut down",
+        "turn away",
+        "write off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Make up for": {
+    "secondExample": "His sincere apology and extra effort made up for the missed deadline."
+  },
+  "Make up one's mind": {
+    "secondExample": "We must reserve the hotel rooms tonight, so please make up your mind quickly.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The train leaves in twenty minutes, so you need to _____ right away.",
+      "options": [
+        "make off with it",
+        "make up for it",
+        "make do with it",
+        "make up your mind"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Make up to": {
+    "secondExample": "After forgetting her birthday, he tried to make up to his sister by baking her favorite cake.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Everyone noticed how the intern kept _____ the manager right before promotion reviews.",
+      "options": [
+        "falling out with",
+        "looking down on",
+        "making up to",
+        "backing away from"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Map out": {
+    "secondExample": "The expedition team mapped out every water stop along the mountain trail.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before launching a startup, founders should _____ a clear three-year financial strategy.",
+      "options": [
+        "mess up",
+        "map out",
+        "write off",
+        "blot out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Mark down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Strict biology graders always _____ lab reports that omit measurement units.",
+      "options": [
+        "mark down",
+        "mark out",
+        "hand in",
+        "draw up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Mark out": {
+    "secondExample": "Surveyors used bright orange stakes to mark out the boundary of the new park.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Volunteers used white lime powder to _____ the running lanes on the school field.",
+      "options": [
+        "fade away",
+        "wipe out",
+        "rub off",
+        "mark out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Mark up": {
+    "secondExample": "Luxury boutiques sometimes mark up designer handbags to three times their wholesale cost.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because shipping costs doubled, local importers had to _____ kitchen appliances by ten percent.",
+      "options": [
+        "cut off",
+        "mark down",
+        "mark up",
+        "give away"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Measure up (to)": {
+    "secondExample": "Fans worried the sequel would not measure up to the brilliance of the original film.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Several applicants had impressive résumés, yet none could _____ the firm's rigorous technical test.",
+      "options": [
+        "look down on",
+        "measure up to",
+        "walk out on",
+        "run away from"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Meet with": {
+    "secondExample": "The pilot program met with enthusiastic approval from parents and teachers alike.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "His bold proposal to digitize land records _____ unexpected praise from rural elders.",
+      "options": [
+        "met with",
+        "fell through",
+        "backed out",
+        "dropped off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Mess around": {
+    "secondExample": "Stop messing around in the chemistry lab before someone breaks a beaker.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Stop _____ in the corridor and get back into the exam hall before the bell rings.",
+      "options": [
+        "lining up",
+        "knuckling down",
+        "sitting down",
+        "messing around"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Mess up": {
+    "secondExample": "Rainy gusts messed up the neatly stacked pamphlets on the registration desk.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "One wrong keystroke can _____ the entire spreadsheet formula if you forget to save a backup.",
+      "options": [
+        "tidy up",
+        "sort out",
+        "mess up",
+        "iron out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Miss out (on)": {
+    "secondExample": "By leaving the conference early, she missed out on the networking dinner.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Submit your application before Friday so you do not _____ the summer internship.",
+      "options": [
+        "cash in on",
+        "miss out on",
+        "look down on",
+        "keep up with"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Mix up": {
+    "secondExample": "The twins wore identical sweaters, so even their cousins kept mixing them up.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Label every sample jar clearly so the lab assistant does not _____ the solutions.",
+      "options": [
+        "mix up",
+        "sort out",
+        "set apart",
+        "tell apart"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Mop up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Grab a dry towel and _____ that spilled orange juice before someone slips on the tiles.",
+      "options": [
+        "splash around",
+        "pour out",
+        "spill over",
+        "mop up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Move in": {
+    "secondExample": "Once the painters finish the living room, we will finally move in next Saturday.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The newlyweds spent all weekend unpacking boxes right after they _____.",
+      "options": [
+        "checked out",
+        "moved out",
+        "moved in",
+        "cleared out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Move on": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Once everyone has signed the attendance sheet, let us _____ to the next agenda item.",
+      "options": [
+        "move back",
+        "move on",
+        "hold back",
+        "turn back"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Move out": {
+    "secondExample": "Tenants must return the gate keys when they move out at the end of the lease.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Our upstairs neighbors hired a pickup truck to _____ before their lease expired at noon.",
+      "options": [
+        "move out",
+        "move in",
+        "stay on",
+        "drop by"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Move over": {
+    "secondExample": "The photographer asked the guests on the left to move over slightly so everyone fit inside the frame.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The driver signaled for the slow tractor to _____ so the ambulance could pass safely.",
+      "options": [
+        "move up",
+        "move in",
+        "move out",
+        "move over"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Move up": {
+    "secondExample": "After completing her certification, she moved up to senior analyst within six months.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Following four consecutive victories, the academy team _____ to third place in the standings.",
+      "options": [
+        "dropped down",
+        "fell behind",
+        "moved up",
+        "slipped back"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Mull over": {
+    "secondExample": "Before signing the partnership deed, let us mull over the liability terms overnight.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He took a quiet evening walk to _____ the unexpected transfer offer before replying.",
+      "options": [
+        "brush off",
+        "mull over",
+        "blurt out",
+        "jump at"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Ice over / up": {
+    "secondExample": "During severe cold snaps, the shallow canal can ice over before sunrise.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Pilots checked the wings carefully because freezing fog can quickly cause surfaces to _____.",
+      "options": [
+        "ice over",
+        "melt away",
+        "dry out",
+        "warm up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Inch forward / ahead": {
+    "secondExample": "Climbers inched forward along the narrow rocky ledge in dense mist.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Stuck behind an overturned truck, morning traffic could barely _____ along the highway.",
+      "options": [
+        "speed off",
+        "race ahead",
+        "dash past",
+        "inch forward"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Invite along": {
+    "secondExample": "We should invite our visiting cousin along when we go boating on the lake.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Since the van has two spare seats, let us _____ for the museum trip.",
+      "options": [
+        "leave him out",
+        "turn him down",
+        "invite him along",
+        "let him down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Invite over": {
+    "secondExample": "On Eid afternoon, families warmly invite relatives over for sweets and conversation.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "It has been months since we saw them, so let us _____ our old classmates for dinner.",
+      "options": [
+        "kick out",
+        "invite over",
+        "turn away",
+        "send off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Jazz up": {
+    "secondExample": "A few bright throw pillows will instantly jazz up that plain gray sofa.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The chef sprinkled toasted sesame seeds and fresh herbs to _____ the plain rice dish.",
+      "options": [
+        "jazz up",
+        "tone down",
+        "water down",
+        "wear out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Jump ahead (to)": {
+    "secondExample": "Let us not jump ahead to next year's budget until we finish auditing this quarter.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Wait for the foundation concrete to cure; do not _____ painting the walls yet.",
+      "options": [
+        "fall behind in",
+        "look back on",
+        "hold back from",
+        "jump ahead to"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Jump out (at)": {
+    "secondExample": "A handwritten postscript at the bottom of the letter immediately jumped out at me.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "When we compared the two balance sheets, a glaring math discrepancy _____ us.",
+      "options": [
+        "blended in with",
+        "slipped away from",
+        "jumped out at",
+        "hid behind"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Keep (sth) to oneself": {
+    "secondExample": "Even though she felt frustrated by the rumor, she kept her feelings to herself.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Until the committee announces the winner publicly, please _____.",
+      "options": [
+        "blurt it out",
+        "keep it to yourself",
+        "pass it around",
+        "give it away"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Kick around": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before drafting the final proposal, the team sat down to _____ a few fresh marketing ideas.",
+      "options": [
+        "kick around",
+        "shut down",
+        "throw away",
+        "turn off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Kill off": {
+    "secondExample": "A sudden late frost killed off most of the young mango blossoms in the orchard.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Severe river pollution has nearly _____ several native species of freshwater fish.",
+      "options": [
+        "built up",
+        "brought back",
+        "cared for",
+        "killed off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Knock back": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Repairing the flooded basement engine _____ the homeowner nearly fifty thousand taka.",
+      "options": [
+        "paid off",
+        "brought in",
+        "knocked back",
+        "saved up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Lace up": {
+    "secondExample": "The goalkeeper knelt on the turf to lace up his boots before kickoff.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Grab your hiking boots and _____ them tightly before we tackle the steep rocky trail.",
+      "options": [
+        "kick off",
+        "lace up",
+        "take off",
+        "pull out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Lag behind": {
+    "secondExample": "If rural schools lack reliable internet, their students may lag behind urban peers in coding.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Unless the factory modernizes its looms, output will _____ rival mills.",
+      "options": [
+        "lag behind",
+        "pull ahead of",
+        "keep up with",
+        "catch up with"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Land up": {
+    "secondExample": "Without a printed map, we missed the highway exit and landed up in a quiet fishing village.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "If you keep ignoring traffic signs, you will _____ miles away from the bus terminal.",
+      "options": [
+        "turn back",
+        "set off",
+        "back out",
+        "land up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Lap up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Thirsty from chasing the ball, the puppy eagerly _____ the bowl of cool water.",
+      "options": [
+        "poured out",
+        "spilled over",
+        "lapped up",
+        "turned away"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Laze around": {
+    "secondExample": "On rainy afternoons, the cats laze around on the warm windowsill for hours.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Instead of rushing through errands on vacation, we simply want to _____ by the veranda.",
+      "options": [
+        "knuckle down",
+        "laze around",
+        "rush off",
+        "work out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Leaf through": {
+    "secondExample": "Waiting in the dentist's reception room, she leafed through a travel magazine.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I had only two minutes to _____ the catalog before the auctioneer opened the bidding.",
+      "options": [
+        "leaf through",
+        "put away",
+        "throw out",
+        "fill in"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Lean in (to)": {
+    "secondExample": "Instead of shying away from tough negotiations, skilled diplomats lean into complex talks.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rather than avoiding public speaking, nervous students should _____ short class presentations.",
+      "options": [
+        "run away from",
+        "shrink from",
+        "back out of",
+        "lean into"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Let through": {
+    "secondExample": "Open the bamboo blinds halfway to let through a gentle breeze without harsh glare.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Once the ambulance siren sounded, traffic police cleared the lane to _____ it immediately.",
+      "options": [
+        "hold back",
+        "block off",
+        "let through",
+        "turn away"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Lighten up": {
+    "secondExample": "The stern coach began to lighten up once the team secured its spot in the finals.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Tell the nervous presenter to _____ and smile; the audience is already on his side.",
+      "options": [
+        "tense up",
+        "lighten up",
+        "lash out",
+        "freeze up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Limber up": {
+    "secondExample": "Before lifting heavy weights, athletes spend ten minutes limbering up their shoulders and knees.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Classical dancers always _____ backstage for fifteen minutes before stepping onto the stage.",
+      "options": [
+        "limber up",
+        "pass out",
+        "nod off",
+        "pack up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Liven up": {
+    "secondExample": "Fresh acoustic music helped liven up the otherwise quiet neighborhood market.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Adding colorful charts and short stories can _____ even the driest statistics lecture.",
+      "options": [
+        "shut down",
+        "drag out",
+        "cut off",
+        "liven up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Load up (on)": {
+    "secondExample": "Before the holiday rush, bakers loaded up on flour, butter, and cardamom.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Hikers should _____ energy bars and clean water before starting the five-hour ascent.",
+      "options": [
+        "give away",
+        "run out of",
+        "load up on",
+        "throw out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Loop (sb) in": {
+    "secondExample": "Please loop the finance officer in when sending the revised invoice.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before we finalize the workshop dates, we should _____ so she can confirm room availability.",
+      "options": [
+        "leave her out",
+        "loop her in",
+        "turn her down",
+        "put her off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Loosen up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A friendly icebreaker game helped the shy newcomers _____ before the workshop began.",
+      "options": [
+        "loosen up",
+        "clam up",
+        "tense up",
+        "back off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Luck out": {
+    "secondExample": "We lucked out and found the last empty parking spot right beside the stadium gate.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Our picnic group really _____ when the rain stopped five minutes before we unpacked lunch.",
+      "options": [
+        "broke down",
+        "missed out",
+        "fell behind",
+        "lucked out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Make do (with)": {
+    "secondExample": "When the oven broke down, the campers made do with a small portable stove.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Since the delivery truck was delayed, the chef had to _____ whatever fresh herbs remained.",
+      "options": [
+        "run out of",
+        "do away with",
+        "make do with",
+        "look down on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Max out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Too many simultaneous video downloads will _____ our monthly data plan before Friday.",
+      "options": [
+        "free up",
+        "max out",
+        "back up",
+        "set aside"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Mellow out": {
+    "secondExample": "Once the hectic harvest ended, the irritable farmer seemed to mellow out considerably.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Having retired from courtroom battles, the once-strict judge has noticeably _____.",
+      "options": [
+        "mellowed out",
+        "flared up",
+        "lashed out",
+        "tightened up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Melt away": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The child's fear of the dark _____ as soon as his father lit the bedside lamp.",
+      "options": [
+        "settled in",
+        "piled up",
+        "built up",
+        "melted away"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Mess with": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Never _____ delicate lab dials unless the instructor gives explicit permission.",
+      "options": [
+        "do away with",
+        "put up with",
+        "mess with",
+        "come up with"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Mill around / about": {
+    "secondExample": "Travelers milled around the departure lounge waiting for the fog delay to clear.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Dozens of eager fans continued to _____ outside the theater doors hoping for an autograph.",
+      "options": [
+        "clear out",
+        "mill around",
+        "march off",
+        "settle down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Mount up": {
+    "secondExample": "Every day we delay repairs, the water damage and repair expenses mount up.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Unread emails quickly _____ if you ignore your inbox for a whole week.",
+      "options": [
+        "mount up",
+        "dwindle away",
+        "drop off",
+        "run out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Move along": {
+    "secondExample": "The traffic warden waved his hand to keep slow vehicles moving along the narrow bridge.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Ushers politely asked visitors to _____ so the crowded museum corridor would not jam.",
+      "options": [
+        "sit tight",
+        "block up",
+        "hang back",
+        "move along"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Muddle through": {
+    "secondExample": "Even though two translators fell ill, the small team managed to muddle through the live summit.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Without a seasoned guide, the inexperienced trekkers somehow managed to _____ the foggy pass.",
+      "options": [
+        "back away from",
+        "give up on",
+        "muddle through",
+        "walk out on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Muscle in (on)": {
+    "secondExample": "Aggressive developers tried to muscle in on the cooperative's riverside farmland.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Larger telecom rivals attempted to _____ the small firm's loyal rural customer base.",
+      "options": [
+        "steer clear of",
+        "muscle in on",
+        "pull out of",
+        "bow out of"
+      ],
+      "correctIndex": 1
+    }
+  }
+}

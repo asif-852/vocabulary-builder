@@ -1,0 +1,1457 @@
+{
+  "Account for": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Neither witness could account _____ the loud metallic crash heard behind the warehouse.",
+      "options": [
+        "to",
+        "for",
+        "into",
+        "upon"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Online transactions now account _____ nearly seventy percent of the bank's retail volume.",
+      "options": [
+        "with",
+        "upon",
+        "into",
+        "for"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Act on / upon": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "I acted _____ your suggestion.",
+      "options": [
+        "with",
+        "upon",
+        "to",
+        "by"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Prolonged exposure to salt air will gradually act _____ unprotected iron railings, causing rust.",
+      "options": [
+        "for",
+        "with",
+        "upon",
+        "into"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Act out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "During the literature workshop, each group had to act _____ a short dialogue from the play.",
+      "options": [
+        "out",
+        "by",
+        "up",
+        "in"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Psychologists note that teens carrying unresolved grief sometimes act _____ through sudden defiance at school.",
+      "options": [
+        "off",
+        "over",
+        "out",
+        "away"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Act up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The substitute teacher struggled to keep order when several bored pupils started acting _____ in the back row.",
+      "options": [
+        "by",
+        "off",
+        "away",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "My old knee injury always starts acting _____ whenever humid monsoon weather arrives.",
+      "options": [
+        "by",
+        "up",
+        "in",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Add up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Before approving the reimbursement, the auditor will add _____ every hotel bill in the folder.",
+      "options": [
+        "up",
+        "off",
+        "by",
+        "away"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Several minor clues in his alibi simply do not add _____, making detectives suspicious.",
+      "options": [
+        "in",
+        "on",
+        "up",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Aim at / for": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "This beginner robotics workshop is aimed _____ high school students curious about coding.",
+      "options": [
+        "up",
+        "by",
+        "at",
+        "in"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The municipal water authority is aiming _____ zero pipeline leakage across all downtown districts by next winter.",
+      "options": [
+        "by",
+        "for",
+        "with",
+        "into"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Answer to": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Every branch manager in this bank answers _____ the head of regional operations.",
+      "options": [
+        "for",
+        "to",
+        "back",
+        "with"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Shelter volunteers found a stray collie answering _____ the name Rusty, just as the missing-pet poster stated.",
+      "options": [
+        "for",
+        "back",
+        "to",
+        "with"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Ask for": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Travelers at the information booth frequently ask _____ a printed map of the subway network.",
+      "options": [
+        "out",
+        "in",
+        "by",
+        "for"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Riding a motorcycle without a helmet on a busy highway is simply asking _____ trouble.",
+      "options": [
+        "in",
+        "for",
+        "after",
+        "out"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Back away (from)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Startled by the hissing goose, the young child slowly backed _____ from the edge of the pond.",
+      "options": [
+        "in",
+        "away",
+        "on",
+        "over"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Unwilling to risk public backlash, the board quietly backed _____ from the proposed fee hike.",
+      "options": [
+        "away",
+        "up",
+        "in",
+        "on"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Back up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Please back _____ your historical claim with verified archival records before publishing.",
+      "options": [
+        "away",
+        "down",
+        "out",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Before formatting the laptop's hard drive, technicians remind users to back _____ all family photos to an external drive.",
+      "options": [
+        "off",
+        "away",
+        "up",
+        "out"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "The truck driver had to back _____ slowly along the dead-end alley until reaching the main street.",
+      "options": [
+        "up",
+        "by",
+        "on",
+        "for"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "Fallen autumn leaves clogged the street grate, causing rainwater to back _____ onto the sidewalk.",
+      "options": [
+        "out",
+        "down",
+        "away",
+        "up"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Bail out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Emergency state loans were required to bail _____ the regional airline after fuel prices spiked.",
+      "options": [
+        "up",
+        "out",
+        "away",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After the midnight arrest, his uncle rushed to the courthouse with cash to bail him _____.",
+      "options": [
+        "up",
+        "in",
+        "out",
+        "over"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Bear down (on)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The advancing regiment bore _____ the stubborn resistance along the ridge before noon.",
+      "options": [
+        "out",
+        "down",
+        "up",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Dark monsoon clouds began bearing _____ on the fishing boats near the coast.",
+      "options": [
+        "down",
+        "out",
+        "up",
+        "with"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Beat down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Relentless tropical rain beat _____ on the tin roof throughout the night.",
+      "options": [
+        "down",
+        "out",
+        "off",
+        "up"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "With patient haggling, the tourist beat the carpet merchant _____ from fifty dollars to thirty.",
+      "options": [
+        "out",
+        "off",
+        "over",
+        "down"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Black out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Severe heat and dehydration caused the marching cadet to black _____ during the midday parade.",
+      "options": [
+        "away",
+        "down",
+        "off",
+        "out"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "During the wartime air-raid drill, wardens ordered every household to black _____ all street-facing windows.",
+      "options": [
+        "up",
+        "out",
+        "down",
+        "away"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Block out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Noise-canceling headphones help commuters block _____ the roar of subway trains.",
+      "options": [
+        "in",
+        "out",
+        "up",
+        "over"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Remember to block _____ Tuesday afternoon on your schedule so no extra client meetings get booked.",
+      "options": [
+        "up",
+        "over",
+        "out",
+        "by"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Even years after the shipwreck, the survivor struggled to block _____ the terrifying images of rising water.",
+      "options": [
+        "in",
+        "up",
+        "on",
+        "out"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Blow away": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The tree has been blown _____ by the storm.",
+      "options": [
+        "off",
+        "out",
+        "away",
+        "up"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Critics at the film festival were completely blown _____ by the debut director's cinematography.",
+      "options": [
+        "away",
+        "out",
+        "off",
+        "down"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Blow off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The engine blows _____ carbon dioxide.",
+      "options": [
+        "away",
+        "off",
+        "up",
+        "out"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Clients grew frustrated when the consultant repeatedly blew _____ scheduled phone calls without sending a message.",
+      "options": [
+        "out",
+        "off",
+        "over",
+        "up"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Blow out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The child blew _____ the candle.",
+      "options": [
+        "out",
+        "over",
+        "in",
+        "with"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Running over a jagged metal bolt caused the bus's rear tire to blow _____ mid-journey.",
+      "options": [
+        "over",
+        "off",
+        "out",
+        "in"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Blow over": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Fishermen moored their boats tightly along the pier until the fierce gale could blow _____.",
+      "options": [
+        "off",
+        "up",
+        "for",
+        "over"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Wait until this heated dispute over seating arrangements blows _____ before raising new proposals.",
+      "options": [
+        "out",
+        "over",
+        "off",
+        "up"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Blow up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Engineers carefully controlled the blast to blow _____ the condemned concrete chimney.",
+      "options": [
+        "off",
+        "over",
+        "up",
+        "out"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Use the brass foot pump in the shed to blow _____ the deflated rubber raft before launching it.",
+      "options": [
+        "up",
+        "out",
+        "off",
+        "away"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Usually calm under pressure, the head chef unexpectedly blew _____ when two entire trays of pastries were dropped.",
+      "options": [
+        "out",
+        "up",
+        "over",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "Please ask the print shop to blow _____ this tiny passport photograph to poster size for the exhibition.",
+      "options": [
+        "down",
+        "off",
+        "up",
+        "out"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Boil over": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Turn down the burner immediately or the simmering lentil soup will boil _____ onto the stove.",
+      "options": [
+        "in",
+        "through",
+        "over",
+        "out"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Months of suppressed resentment between the two rival neighborhoods finally boiled _____ into street protests.",
+      "options": [
+        "down",
+        "away",
+        "off",
+        "over"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Break down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "He was driving in a busy street when his car broke _____.",
+      "options": [
+        "out",
+        "off",
+        "in",
+        "down"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The old man was very weak. His health broke _____ under pressure of work.",
+      "options": [
+        "down",
+        "upon",
+        "through",
+        "away"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Overcome by relief after the rescue call, the worried mother broke _____ and wept openly.",
+      "options": [
+        "away",
+        "down",
+        "off",
+        "over"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "To make the textbook chapter easier to study, the tutor broke _____ the dense argument into five clear steps.",
+      "options": [
+        "away",
+        "in",
+        "down",
+        "over"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 4,
+      "sentenceWithBlank": "Paramedics had to break _____ the jammed oak door with a crowbar to reach the unconscious tenant.",
+      "options": [
+        "out",
+        "away",
+        "off",
+        "down"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Break in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "It's impolite to break _____ when someone else is talking.",
+      "options": [
+        "in",
+        "on",
+        "into",
+        "off"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Alarm sensors triggered at 2 a.m. when masked intruders attempted to break _____ via the skylight.",
+      "options": [
+        "down",
+        "in",
+        "off",
+        "away"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Marathon runners never wear brand-new sneakers on race day without taking time to break them _____ first.",
+      "options": [
+        "up",
+        "out",
+        "in",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Break into": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The thief broke _____ the house last night.",
+      "options": [
+        "in",
+        "among",
+        "at",
+        "into"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "As soon as the final whistle blew, the jubilant home crowd broke _____ spontaneous applause.",
+      "options": [
+        "down",
+        "away",
+        "off",
+        "into"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Break off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Both delegations decided to break _____ trade talks when neither side offered a compromise.",
+      "options": [
+        "in",
+        "out",
+        "away",
+        "off"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Careful not to crumble the whole biscuit, she gently broke _____ a small corner to taste.",
+      "options": [
+        "off",
+        "down",
+        "in",
+        "out"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Break out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Famine breaks _____ no more in Japan.",
+      "options": [
+        "down",
+        "out",
+        "off",
+        "up"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Guards launched a search across the marshes after an inmate managed to break _____ of the minimum-security ward.",
+      "options": [
+        "down",
+        "out",
+        "in",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Whenever he eats shellfish, itchy red hives immediately break _____ across his forearms.",
+      "options": [
+        "up",
+        "off",
+        "out",
+        "away"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Break through": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Swirling floodwaters rapidly broke _____ the sandbag levee along the riverbank.",
+      "options": [
+        "off",
+        "away",
+        "out",
+        "through"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After five years of failed trials, the lab team finally broke _____ with a heat-resistant alloy.",
+      "options": [
+        "off",
+        "down",
+        "away",
+        "through"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Break up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Our university usually breaks _____ for the summer vacation in the middle of June.",
+      "options": [
+        "down",
+        "up",
+        "in",
+        "out"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Unable to reconcile their differing career plans, the engaged pair quietly decided to break _____.",
+      "options": [
+        "up",
+        "down",
+        "out",
+        "in"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Mounted officers moved slowly down the avenue to break _____ the unauthorized street rally.",
+      "options": [
+        "in",
+        "up",
+        "out",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "As the train entered the mountain tunnel, my sister's voice started breaking _____ on the line.",
+      "options": [
+        "in",
+        "away",
+        "up",
+        "over"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Bring back": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Several alumni petitioned the school board to bring _____ the traditional Saturday morning debate club.",
+      "options": [
+        "down",
+        "off",
+        "away",
+        "back"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The scent of roasted chestnuts always brings _____ vivid memories of winter fairs.",
+      "options": [
+        "over",
+        "off",
+        "down",
+        "back"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Bring down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Expanding local solar power should gradually bring _____ monthly electricity tariffs.",
+      "options": [
+        "off",
+        "out",
+        "down",
+        "forth"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "A parliamentary vote of no confidence eventually brought _____ the fragile coalition cabinet.",
+      "options": [
+        "down",
+        "in",
+        "up",
+        "out"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "A fierce tackle from the defender brought the sprinting striker _____ just outside the penalty box.",
+      "options": [
+        "in",
+        "down",
+        "forth",
+        "up"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Bring forward": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Because of the upcoming holiday, the board brought the budget vote _____ by three days.",
+      "options": [
+        "about",
+        "back",
+        "forward",
+        "down"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "At the town hall, two residents brought _____ a detailed plan to convert the vacant lot into a playground.",
+      "options": [
+        "down",
+        "off",
+        "forward",
+        "away"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Bring in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Weekend craft stalls at the harbor market bring _____ substantial extra earnings for local potters.",
+      "options": [
+        "out",
+        "up",
+        "off",
+        "in"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "City planners decided to bring _____ an independent acoustic engineer to curb highway noise.",
+      "options": [
+        "down",
+        "forth",
+        "in",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Bring off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "With barely ten days to rehearse, the drama club still brought _____ a polished opening night.",
+      "options": [
+        "in",
+        "off",
+        "up",
+        "down"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Before the disabled cargo ship capsized in heavy swells, helicopter crews brought the entire crew _____.",
+      "options": [
+        "off",
+        "up",
+        "forth",
+        "about"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Bring out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "He brought _____ a new edition of his book.",
+      "options": [
+        "on",
+        "in",
+        "out",
+        "to"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Working under pressure always brings _____ the best in him.",
+      "options": [
+        "across",
+        "through",
+        "out",
+        "up"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Bring round / around": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Sprinkling cool water on his face helped bring the dizzy commuter _____.",
+      "options": [
+        "forth",
+        "about",
+        "down",
+        "round"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Patiently presenting the cost-saving data eventually brought the skeptical directors _____ to supporting the upgrade.",
+      "options": [
+        "down",
+        "around",
+        "forth",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Bring up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "His aunt brought him _____ when his parents died.",
+      "options": [
+        "grown",
+        "off",
+        "up",
+        "over"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Please do not _____ unpleasant issues during dinner.",
+      "options": [
+        "bring up",
+        "give in",
+        "bring down",
+        "give up"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "After swallowing seawater while learning to swim, the child started bringing _____ everything he had eaten for lunch.",
+      "options": [
+        "in",
+        "on",
+        "up",
+        "about"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Build up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Consistent daily vocabulary practice will gradually build _____ your reading speed and confidence.",
+      "options": [
+        "down",
+        "in",
+        "up",
+        "off"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Through honest service and punctual deliveries, the family bakery built _____ a spotless reputation across town.",
+      "options": [
+        "out",
+        "off",
+        "down",
+        "up"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Bundle up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Make sure the toddlers bundle _____ in wool scarves and mittens before stepping out into the frost.",
+      "options": [
+        "up",
+        "in",
+        "out",
+        "on"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Before the movers arrived, we bundled _____ our old letters and tied them securely with twine.",
+      "options": [
+        "up",
+        "on",
+        "off",
+        "over"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Burn out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Because nobody added fresh logs before midnight, the hearth fire slowly burned _____ to cold gray ash.",
+      "options": [
+        "in",
+        "out",
+        "on",
+        "over"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Without proper rest between shifts, even the most dedicated emergency nurses eventually burn _____.",
+      "options": [
+        "off",
+        "up",
+        "down",
+        "out"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Burst in / into": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The girl burst _____ tears.",
+      "options": [
+        "out",
+        "into",
+        "on",
+        "with"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Without knocking first, an excited messenger burst _____ the conference room holding an urgent telegram.",
+      "options": [
+        "out",
+        "off",
+        "into",
+        "over"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Call for": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Winning the national scholarship calls _____ years of steady discipline and hard work.",
+      "options": [
+        "over",
+        "off",
+        "for",
+        "out"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Outraged commuters rallied outside City Hall to call _____ an independent audit of the delayed rail project.",
+      "options": [
+        "in",
+        "off",
+        "out",
+        "for"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Please have the signed parcel ready at reception when the courier calls _____ it at noon.",
+      "options": [
+        "for",
+        "out",
+        "off",
+        "on"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Call in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "It hurts when I walk. Please call _____ a doctor.",
+      "options": [
+        "out",
+        "for",
+        "in",
+        "of"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After discovering a faulty latch, the appliance maker had to call _____ over four thousand toasters.",
+      "options": [
+        "up",
+        "in",
+        "off",
+        "on"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "With a sore throat and high fever, the receptionist had to call _____ sick before the morning shift.",
+      "options": [
+        "out",
+        "for",
+        "in",
+        "up"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Call off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The match was called _____ because the weather was bad.",
+      "options": [
+        "up",
+        "on",
+        "off",
+        "in"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The strike was called _____.",
+      "options": [
+        "off",
+        "up",
+        "for",
+        "in"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Call on / upon": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The ambassador called _____ the president.",
+      "options": [
+        "back",
+        "at",
+        "upon",
+        "out"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "During the graduation ceremony, the principal called _____ the valedictorian to deliver her farewell address.",
+      "options": [
+        "at",
+        "off",
+        "in",
+        "upon"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Call out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "When she spotted her cousin across the crowded platform, she called _____ to him at once.",
+      "options": [
+        "off",
+        "for",
+        "out",
+        "at"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Consumer watchdogs bravely called _____ the manufacturer for hiding toxic ingredients in children's paint.",
+      "options": [
+        "out",
+        "in",
+        "up",
+        "off"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Seeing flames engulf the dry pine forest, the mayor immediately called _____ volunteer fire brigades from neighboring towns.",
+      "options": [
+        "off",
+        "out",
+        "back",
+        "down"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Call up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Whenever she feels homesick at college, she calls _____ her older sister for a long chat.",
+      "options": [
+        "off",
+        "out",
+        "up",
+        "by"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Hearing the opening bars of that folk melody always calls _____ vivid scenes from our village harvest.",
+      "options": [
+        "off",
+        "out",
+        "in",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "During the border emergency, thousands of army reservists were called _____ for active duty.",
+      "options": [
+        "up",
+        "off",
+        "by",
+        "over"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Care for": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "She stayed home from work to care _____ her sick grandmother.",
+      "options": [
+        "for",
+        "into",
+        "over",
+        "at"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "I do not really care _____ overly sweet desserts after dinner, though fresh fruit is always welcome.",
+      "options": [
+        "to",
+        "for",
+        "with",
+        "at"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Carry away": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Sanitation crews arrived at dawn to carry _____ fallen tree branches left behind by the gale.",
+      "options": [
+        "on",
+        "up",
+        "away",
+        "through"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Every monsoon, swollen mountain torrents carry _____ careless travelers attempting to cross the shallow ford.",
+      "options": [
+        "on",
+        "out",
+        "through",
+        "away"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Do not get carried _____ by rumors; wait until the official results are published.",
+      "options": [
+        "away",
+        "off",
+        "out",
+        "over"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Carry off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The young debater carried _____ the first prize at the inter-university tournament.",
+      "options": [
+        "out",
+        "off",
+        "over",
+        "on"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Before modern antibiotics were discovered, winter influenza epidemics carried _____ thousands of elderly patients.",
+      "options": [
+        "off",
+        "out",
+        "on",
+        "through"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Even without a teleprompter, the nervous newcomer carried _____ the live television interview effortlessly.",
+      "options": [
+        "away",
+        "off",
+        "up",
+        "over"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Carry on": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Despite the sudden power cut, the orchestra carried _____ playing without missing a beat.",
+      "options": [
+        "away",
+        "off",
+        "on",
+        "out"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "For nearly four generations, the two families carried _____ a thriving spice trade across the bay.",
+      "options": [
+        "out",
+        "off",
+        "on",
+        "away"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Passengers stared in disbelief as the spoiled child carried _____ loudly in the aisle over a missing snack.",
+      "options": [
+        "out",
+        "off",
+        "away",
+        "on"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Catch on": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "At first the new recycling rule seemed odd, but it quickly caught _____ across every neighborhood.",
+      "options": [
+        "off",
+        "out",
+        "up",
+        "on"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Everyone else chuckled at the double meaning before the sleepy listener finally caught _____.",
+      "options": [
+        "out",
+        "on",
+        "off",
+        "away"
+      ],
+      "correctIndex": 1
+    }
+  ]
+}

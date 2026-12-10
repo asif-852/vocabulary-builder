@@ -1,0 +1,1380 @@
+{
+  "Catch up (with)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "You have missed a lot of lessons and you may find it difficult to catch _____ with the rest of the class.",
+      "options": [
+        "about",
+        "on",
+        "out",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After living in different cities for five years, the former classmates met at a cafe to catch _____.",
+      "options": [
+        "down",
+        "up",
+        "in",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Cater to / for": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The newly opened community library aims to cater _____ readers of every age group.",
+      "options": [
+        "on",
+        "at",
+        "to",
+        "with"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "A well-known bakery was hired to cater _____ the annual graduation banquet.",
+      "options": [
+        "for",
+        "at",
+        "by",
+        "with"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Cave in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "During the earthquake, the ceiling of the abandoned warehouse suddenly caved _____.",
+      "options": [
+        "out",
+        "off",
+        "in",
+        "over"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After days of peaceful protests, the management finally caved _____ to the workers' safety demands.",
+      "options": [
+        "out",
+        "in",
+        "off",
+        "down"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Chalk up (to)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Do not let one careless slip in the mock interview discourage you; simply chalk it _____ to inexperience.",
+      "options": [
+        "up",
+        "down",
+        "out",
+        "off"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The visiting cricket team chalked _____ another convincing victory on the final day of the tour.",
+      "options": [
+        "by",
+        "in",
+        "off",
+        "up"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Check in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "We arrived at the seaside resort early and waited at the lobby to check _____.",
+      "options": [
+        "out",
+        "off",
+        "up",
+        "in"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Whenever my sister travels alone, she promises to check _____ with our parents every evening.",
+      "options": [
+        "away",
+        "in",
+        "down",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Check out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Hotel guests are politely reminded to settle their bills and check _____ before noon.",
+      "options": [
+        "off",
+        "in",
+        "out",
+        "over"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Before buying a used bicycle, you should carefully check _____ its brakes and tires.",
+      "options": [
+        "out",
+        "about",
+        "along",
+        "by"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "With a valid membership card, readers can check _____ five novels at once from the public library.",
+      "options": [
+        "about",
+        "down",
+        "out",
+        "on"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Chip in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Each member of the hostel agreed to chip _____ five hundred taka for the winter blanket drive.",
+      "options": [
+        "on",
+        "out",
+        "off",
+        "in"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "While the senior engineers debated the budget, a junior intern politely chipped _____ with a practical idea.",
+      "options": [
+        "away",
+        "in",
+        "off",
+        "out"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Choke up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Overcome with gratitude, the award winner choked _____ as she thanked her parents on stage.",
+      "options": [
+        "up",
+        "down",
+        "in",
+        "off"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Mineral deposits slowly choked _____ the old copper water pipes in the basement.",
+      "options": [
+        "about",
+        "by",
+        "up",
+        "in"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Clean out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Before moving offices, the staff had to clean _____ their locked desk drawers.",
+      "options": [
+        "out",
+        "about",
+        "by",
+        "in"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The unexpected hospital bill nearly cleaned _____ our family's travel savings.",
+      "options": [
+        "down",
+        "out",
+        "up",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Clean up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After the children finished their art project, it took an hour to clean _____ the messy classroom.",
+      "options": [
+        "at",
+        "up",
+        "by",
+        "in"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The new municipal commissioner vowed to clean _____ corruption in the city's licensing office.",
+      "options": [
+        "out",
+        "off",
+        "away",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "With three lucky investments in renewable energy, the young trader really cleaned _____ last quarter.",
+      "options": [
+        "in",
+        "off",
+        "up",
+        "out"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Clear out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Before moving to a new apartment, we must clear _____ the dusty attic.",
+      "options": [
+        "over",
+        "out",
+        "off",
+        "in"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "When the police sirens grew louder, the illegal street vendors quickly cleared _____ of the alley.",
+      "options": [
+        "by",
+        "down",
+        "in",
+        "out"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Clear up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The accountant presented every receipt to clear _____ the confusion over the missing funds.",
+      "options": [
+        "up",
+        "about",
+        "in",
+        "off"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Thick morning fog usually clears _____ once the sun rises above the river.",
+      "options": [
+        "down",
+        "up",
+        "in",
+        "on"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "The doctor assured me that this mild throat irritation should clear _____ in two or three days.",
+      "options": [
+        "by",
+        "up",
+        "down",
+        "in"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "Once the birthday party ended, the cousins stayed to clear _____ the scattered wrappers and balloons.",
+      "options": [
+        "about",
+        "by",
+        "up",
+        "in"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Cloud over": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Although the forecast promised sunshine, the afternoon sky quickly clouded _____ before our picnic.",
+      "options": [
+        "in",
+        "down",
+        "off",
+        "over"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The father's smiling face clouded _____ when he heard the doctor's grave tone.",
+      "options": [
+        "about",
+        "away",
+        "off",
+        "over"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Come across": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "I came _____ him at the market.",
+      "options": [
+        "on",
+        "in",
+        "across",
+        "from"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "First impressions are important because how you _____ initially can be as important as what you say.",
+      "options": [
+        "come by",
+        "come back",
+        "come out",
+        "come across"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Come along": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "We are visiting the botanical garden tomorrow morning; would you like to come _____ with us?",
+      "options": [
+        "along",
+        "about",
+        "across",
+        "apart"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Come _____, everybody, the museum doors are about to close!",
+      "options": [
+        "about",
+        "along",
+        "apart",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Her watercolor painting is coming _____ nicely now that she practices every evening.",
+      "options": [
+        "apart",
+        "along",
+        "off",
+        "down"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Come at": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The researcher struggled to come _____ the original manuscripts locked in the private archive.",
+      "options": [
+        "apart",
+        "away",
+        "at",
+        "off"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Startled by the lantern light, the wild boar came _____ the campers.",
+      "options": [
+        "at",
+        "through",
+        "by",
+        "of"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Come by": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "How did you come _____ the watch?",
+      "options": [
+        "by",
+        "of",
+        "on",
+        "with"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "My neighbor promised to come _____ this afternoon to drop off the spare key.",
+      "options": [
+        "against",
+        "apart",
+        "of",
+        "by"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Come down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Consumers hoped fuel prices would come _____ before the harvest season began.",
+      "options": [
+        "apart",
+        "about",
+        "out",
+        "down"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "These handwritten folk ballads have come _____ through five generations of our family.",
+      "options": [
+        "down",
+        "about",
+        "apart",
+        "off"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Come in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Despite a slow start, our school relay team came _____ first in the regional final.",
+      "options": [
+        "in",
+        "about",
+        "off",
+        "by"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "When the new administration came _____, several outdated trade regulations were abolished.",
+      "options": [
+        "away",
+        "in",
+        "down",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Come into": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The orphan came _____ a large estate after his grandfather's will was read.",
+      "options": [
+        "into",
+        "over",
+        "off",
+        "down"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The stricter highway speed limits will come _____ effect on the first day of January.",
+      "options": [
+        "about",
+        "between",
+        "into",
+        "under"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Come of": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "He comes _____ a noble family.",
+      "options": [
+        "from",
+        "forth",
+        "off",
+        "of"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Everyone wondered what would come _____ the long midnight negotiations between the two rivals.",
+      "options": [
+        "against",
+        "at",
+        "to",
+        "of"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Come off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The annual prize-giving ceremony will come _____ next Thursday in the college auditorium.",
+      "options": [
+        "after",
+        "across",
+        "off",
+        "into"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Because the glue had dried out, the plastic handle of the suitcase suddenly came _____.",
+      "options": [
+        "off",
+        "about",
+        "by",
+        "in"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Although the outdoor concert faced heavy wind, the whole event came _____ remarkably well.",
+      "options": [
+        "among",
+        "off",
+        "apart",
+        "by"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Come on": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Remember to switch on the radio before the weather bulletin comes _____ at seven.",
+      "options": [
+        "across",
+        "off",
+        "out",
+        "on"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Come _____, we only have five minutes left to reach the examination hall!",
+      "options": [
+        "across",
+        "apart",
+        "on",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Come out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "His new book will come _____ next week.",
+      "options": [
+        "on",
+        "in",
+        "out",
+        "after"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After months of silence, the real motive behind his resignation finally came _____ during the inquiry.",
+      "options": [
+        "against",
+        "apart",
+        "by",
+        "out"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Even after scrubbing with hot water and lemon juice, the stubborn tea stain would not come _____.",
+      "options": [
+        "out",
+        "about",
+        "in",
+        "over"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Come over": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "A sudden wave of dizziness came _____ him as he stood up in the crowded bus.",
+      "options": [
+        "off",
+        "about",
+        "over",
+        "across"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Since your relatives are staying nearby, invite them to come _____ to our apartment for dinner.",
+      "options": [
+        "about",
+        "over",
+        "against",
+        "apart"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Come round / around": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The patient will come _____ soon.",
+      "options": [
+        "in",
+        "off",
+        "round",
+        "by"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Although my uncle strongly objected to the trip at first, he gradually came _____ to our point of view.",
+      "options": [
+        "apart",
+        "off",
+        "round",
+        "out"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Our neighbors often come _____ in the evening for a quiet chat on the veranda.",
+      "options": [
+        "about",
+        "against",
+        "apart",
+        "around"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "Every time the mango harvest season comes _____, rural markets burst with sweet fragrance.",
+      "options": [
+        "around",
+        "against",
+        "apart",
+        "off"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Come through": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "With courage and determination, the small town came _____ the devastating cyclone stronger than before.",
+      "options": [
+        "about",
+        "through",
+        "apart",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Everyone cheered when the final grant approval came _____ before the deadline.",
+      "options": [
+        "across",
+        "through",
+        "between",
+        "apart"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Come to": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "With service charges included, the restaurant bill came _____ two thousand taka.",
+      "options": [
+        "to",
+        "off",
+        "over",
+        "by"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Shortly after the ambulance arrived, the dizzy commuter came _____ and asked for water.",
+      "options": [
+        "against",
+        "apart",
+        "to",
+        "by"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "After debating for four hours, the committee finally came _____ a unanimous decision.",
+      "options": [
+        "off",
+        "out",
+        "over",
+        "to"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Come up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Several new diseases _____ in recent years.",
+      "options": [
+        "have found",
+        "have discovered",
+        "grown up",
+        "have come up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Unfortunately, the contractor's rushed bridge repairs did not come _____ to the municipality's safety standards.",
+      "options": [
+        "up",
+        "across",
+        "apart",
+        "off"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Our annual debate tournament is coming _____ this Friday, so all teams are rehearsing.",
+      "options": [
+        "apart",
+        "up",
+        "by",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Cool down / off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Leave the freshly baked bread on the wire rack for twenty minutes to cool _____ before slicing it.",
+      "options": [
+        "about",
+        "apart",
+        "down",
+        "in"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After the heated debate, both speakers stepped outside for ten minutes to cool _____.",
+      "options": [
+        "down",
+        "up",
+        "in",
+        "over"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Cough up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After receiving a final legal notice, the debtor reluctantly coughed _____ the overdue fee.",
+      "options": [
+        "off",
+        "up",
+        "down",
+        "out"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The toddler managed to cough _____ the tiny plastic bead that had lodged in his throat.",
+      "options": [
+        "down",
+        "in",
+        "off",
+        "up"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Crack up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The entire lecture hall cracked _____ when the professor accidentally made a witty pun during calculus.",
+      "options": [
+        "up",
+        "off",
+        "out",
+        "down"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After enduring months of relentless pressure and sleepless nights, the overworked executive feared he might crack _____.",
+      "options": [
+        "up",
+        "apart",
+        "by",
+        "out"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Creep up (on)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Wearing soft canvas shoes, the playful child tried to creep _____ behind her grandfather to surprise him.",
+      "options": [
+        "about",
+        "up",
+        "off",
+        "through"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Without a monthly budget, small online fees quietly creep _____ you.",
+      "options": [
+        "out on",
+        "off on",
+        "up on",
+        "down on"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Cut down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The farmer cut _____ the tree with an axe.",
+      "options": [
+        "down",
+        "at",
+        "off",
+        "out"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "You should try to cut _____ on coffee. You drink far too much of it.",
+      "options": [
+        "out",
+        "up",
+        "down",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Cut in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Babu's secretary _____ to tell him he had a phone call.",
+      "options": [
+        "cut out",
+        "cut in",
+        "take out",
+        "took in"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Without signaling, a delivery van swerved and cut _____ ahead of our car at the roundabout.",
+      "options": [
+        "about",
+        "apart",
+        "in",
+        "up"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Cut off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Our electricity was _____ for about ten hours today.",
+      "options": [
+        "cut off",
+        "cut up",
+        "cut out",
+        "cut down"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "When the only wooden bridge collapsed, the hillside settlement was cut _____ from the mainland.",
+      "options": [
+        "in",
+        "on",
+        "over",
+        "off"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Everyone mourned when the talented young astronomer was tragically cut _____ at the age of twenty-six.",
+      "options": [
+        "off",
+        "in",
+        "over",
+        "up"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Cut out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After experiencing insomnia, he decided to cut _____ caffeine altogether after lunch.",
+      "options": [
+        "over",
+        "in",
+        "out",
+        "up"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Using sharp craft scissors, the children carefully cut _____ paper stars to decorate the bulletin board.",
+      "options": [
+        "about",
+        "out",
+        "in",
+        "over"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Honestly, someone who dislikes crowded rooms is not cut _____ for event management.",
+      "options": [
+        "down",
+        "in",
+        "out",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Cut up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Before tossing the ripe mangoes into the blender, cut them _____ into bite-sized cubes.",
+      "options": [
+        "about",
+        "by",
+        "in",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "She was visibly cut _____ after hearing that her lifelong friend was moving abroad.",
+      "options": [
+        "off",
+        "out",
+        "down",
+        "up"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Dash off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Realizing he was late for the flight, Arif grabbed his suitcase and dashed _____.",
+      "options": [
+        "off",
+        "about",
+        "against",
+        "of"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "I only have two minutes before my bus leaves, so let me dash _____ a brief thank-you note.",
+      "options": [
+        "up",
+        "off",
+        "out",
+        "away"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Deal with": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "A skilled manager must know how to deal _____ sudden staff shortages calmly.",
+      "options": [
+        "with",
+        "out",
+        "in",
+        "on"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The opening section of the textbook deals _____ the basic principles of microeconomics.",
+      "options": [
+        "at",
+        "with",
+        "by",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Die for": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Many freedom fighters died _____ the country.",
+      "options": [
+        "in",
+        "on",
+        "to",
+        "for"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Having studied in the library since dawn, Nabil was dying _____ a hot cup of coffee.",
+      "options": [
+        "about",
+        "at",
+        "for",
+        "with"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Dig in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Instead of compromising on the salary cap, the union leaders decided to dig _____.",
+      "options": [
+        "up",
+        "off",
+        "out",
+        "in"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "As soon as the warm pasta was placed on the table, the hungry hikers needed no second invitation to dig _____.",
+      "options": [
+        "about",
+        "by",
+        "off",
+        "in"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Dig into": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The detectives had to dig _____ old bank statements to uncover the hidden transfer.",
+      "options": [
+        "in",
+        "into",
+        "off",
+        "away"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Wait until the host offers a prayer before you dig _____ the roasted chicken and rice.",
+      "options": [
+        "into",
+        "about",
+        "by",
+        "off"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Dig up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Workers laying water pipes accidentally dug _____ a bronze statue buried centuries ago.",
+      "options": [
+        "in",
+        "off",
+        "into",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "During the heated election campaign, rival journalists managed to dig _____ an old, embarrassing letter.",
+      "options": [
+        "about",
+        "up",
+        "by",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Dispose of": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Every citizen should dispose _____ household plastic waste in designated recycling bins.",
+      "options": [
+        "of",
+        "away",
+        "from",
+        "off"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "With remarkable efficiency, the chairperson disposed _____ every minor objection in under ten minutes.",
+      "options": [
+        "at",
+        "by",
+        "of",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Do in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Playing two consecutive football matches in the afternoon heat completely did me _____.",
+      "options": [
+        "about",
+        "by",
+        "off",
+        "in"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "In that classic detective story, the greedy nephew plots to do _____ his wealthy uncle.",
+      "options": [
+        "in",
+        "away",
+        "out",
+        "off"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Do up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "When spring comes, people often feel inclined to _____ their houses.",
+      "options": [
+        "do in",
+        "do over",
+        "do through",
+        "do up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The skirt does _____ at the back.",
+      "options": [
+        "on",
+        "in",
+        "out",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Before heading to the post office, she carefully did the porcelain vase _____ in thick bubble wrap and ribbon.",
+      "options": [
+        "up",
+        "about",
+        "by",
+        "off"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Do with": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After working outside in the scorching sun all morning, I could do _____ a cold drink.",
+      "options": [
+        "out",
+        "for",
+        "with",
+        "over"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The sudden delay in the train schedule had nothing to do _____ the weather conditions.",
+      "options": [
+        "at",
+        "with",
+        "by",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Double up (as)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "During the school book fair, the gymnasium will double _____ an exhibition hall.",
+      "options": [
+        "up as",
+        "back on",
+        "down on",
+        "out for"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Struck by a sudden cramp while sprinting, the athlete doubled _____ in pain near the finish line.",
+      "options": [
+        "down",
+        "in",
+        "up",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Draw in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Passengers stepped toward the platform edge as the evening express train slowly drew _____.",
+      "options": [
+        "about",
+        "apart",
+        "of",
+        "in"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The colorful street festival drew _____ curious visitors from neighboring towns.",
+      "options": [
+        "off",
+        "out",
+        "back",
+        "in"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Draw on / upon": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "In tough times, a wise family can draw _____ its emergency savings rather than borrowing.",
+      "options": [
+        "away",
+        "upon",
+        "back",
+        "in"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "As autumn drew _____, the maple leaves along the quiet boulevard turned golden.",
+      "options": [
+        "on",
+        "about",
+        "apart",
+        "off"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}

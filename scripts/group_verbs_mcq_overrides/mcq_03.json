@@ -1,0 +1,1312 @@
+{
+  "Fall at": {
+    "sentenceWithBlank": "The little girl's face fell _____ the sight of the empty sweet jar.",
+    "options": [
+      "at",
+      "for",
+      "from",
+      "into"
+    ],
+    "correctIndex": 0
+  },
+  "Fall away": {
+    "sentenceWithBlank": "Public interest in the headline soon fell _____ as newer stories dominated the news.",
+    "options": [
+      "in",
+      "away",
+      "back",
+      "under"
+    ],
+    "correctIndex": 1
+  },
+  "Fan out": {
+    "sentenceWithBlank": "Upon reaching the park gate, the volunteers fanned _____ to collect litter along every footpath.",
+    "options": [
+      "in",
+      "up",
+      "out",
+      "off"
+    ],
+    "correctIndex": 2
+  },
+  "Fasten up": {
+    "sentenceWithBlank": "Before cycling into the chilly morning breeze, Tariq fastened his windbreaker _____ to the neck.",
+    "options": [
+      "away",
+      "back",
+      "off",
+      "up"
+    ],
+    "correctIndex": 3
+  },
+  "Feel out": {
+    "sentenceWithBlank": "Try to feel your supervisor _____ on the proposal before submitting a formal memo.",
+    "options": [
+      "out",
+      "off",
+      "down",
+      "back"
+    ],
+    "correctIndex": 0
+  },
+  "Ferret out": {
+    "sentenceWithBlank": "It took weeks of patient inquiry for the investigator to ferret _____ the missing shipping records.",
+    "options": [
+      "in",
+      "out",
+      "away",
+      "down"
+    ],
+    "correctIndex": 1
+  },
+  "Figure on": {
+    "sentenceWithBlank": "When estimating travel time, you should figure _____ delays at the busy river crossing.",
+    "options": [
+      "at",
+      "by",
+      "on",
+      "off"
+    ],
+    "correctIndex": 2
+  },
+  "Fire away": {
+    "sentenceWithBlank": "I have finished explaining the rules—if anyone has doubts, please fire _____!",
+    "options": [
+      "in",
+      "down",
+      "over",
+      "away"
+    ],
+    "correctIndex": 3
+  },
+  "Fire off": {
+    "sentenceWithBlank": "Wait until you verify the facts before you fire _____ a sharp complaint letter to the editor.",
+    "options": [
+      "off",
+      "in",
+      "by",
+      "over"
+    ],
+    "correctIndex": 0
+  },
+  "Fish for": {
+    "sentenceWithBlank": "When the reporter asked casual questions about the contract, she was plainly fishing _____ clues.",
+    "options": [
+      "at",
+      "for",
+      "on",
+      "to"
+    ],
+    "correctIndex": 1
+  },
+  "Fish out": {
+    "sentenceWithBlank": "He reached into his coat pocket and fished _____ a crumpled railway receipt.",
+    "options": [
+      "in",
+      "off",
+      "out",
+      "down"
+    ],
+    "correctIndex": 2
+  },
+  "Fit out": {
+    "sentenceWithBlank": "The polar expedition team was fitted _____ with insulated tents and satellite radios.",
+    "options": [
+      "off",
+      "down",
+      "away",
+      "out"
+    ],
+    "correctIndex": 3
+  },
+  "Fizzle out": {
+    "sentenceWithBlank": "Without steady sponsorship, the neighborhood youth tournament soon fizzled _____.",
+    "options": [
+      "out",
+      "in",
+      "off",
+      "down"
+    ],
+    "correctIndex": 0
+  },
+  "Flake out": {
+    "sentenceWithBlank": "Never assign crucial tasks to someone who tends to flake _____ right before deadlines.",
+    "options": [
+      "in",
+      "out",
+      "up",
+      "away"
+    ],
+    "correctIndex": 1
+  },
+  "Flash back (to)": {
+    "sentenceWithBlank": "Right after the opening courtroom scene, the film flashes _____ the night of the robbery.",
+    "options": [
+      "out of",
+      "away from",
+      "back to",
+      "down to"
+    ],
+    "correctIndex": 2
+  },
+  "Flatten out": {
+    "sentenceWithBlank": "Economists expect housing costs to flatten _____ once new apartment blocks are completed.",
+    "options": [
+      "in",
+      "up",
+      "away",
+      "out"
+    ],
+    "correctIndex": 3
+  },
+  "Float around": {
+    "sentenceWithBlank": "An unverified rumor has been floating _____ that the old cinema will reopen.",
+    "options": [
+      "around",
+      "away",
+      "down",
+      "through"
+    ],
+    "correctIndex": 0
+  },
+  "Flood in": {
+    "sentenceWithBlank": "Within minutes of opening registration, hundreds of applications began to flood _____.",
+    "options": [
+      "off",
+      "in",
+      "down",
+      "away"
+    ],
+    "correctIndex": 1
+  },
+  "Fool around": {
+    "sentenceWithBlank": "If you fool _____ all semester instead of studying, final exams will catch you unprepared.",
+    "options": [
+      "away",
+      "down",
+      "around",
+      "through"
+    ],
+    "correctIndex": 2
+  },
+  "Fork out / over": {
+    "sentenceWithBlank": "Because he missed the free repair window, he had to fork _____ a hefty sum for a new battery.",
+    "options": [
+      "in",
+      "down",
+      "by",
+      "out"
+    ],
+    "correctIndex": 3
+  },
+  "Freak out": {
+    "sentenceWithBlank": "Stay calm and do not freak _____ if the power flickers during the online test.",
+    "options": [
+      "out",
+      "in",
+      "off",
+      "down"
+    ],
+    "correctIndex": 0
+  },
+  "Freeze out": {
+    "sentenceWithBlank": "Unfairly, the senior committee members tried to freeze _____ the new representative from budget talks.",
+    "options": [
+      "up",
+      "out",
+      "over",
+      "down"
+    ],
+    "correctIndex": 1
+  },
+  "Freeze up": {
+    "sentenceWithBlank": "Even seasoned debaters sometimes freeze _____ if they forget their opening line on stage.",
+    "options": [
+      "out",
+      "over",
+      "up",
+      "away"
+    ],
+    "correctIndex": 2
+  },
+  "Fumble around (for)": {
+    "sentenceWithBlank": "Standing at the locked gate in the rain, she fumbled _____ her house keys inside her coat.",
+    "options": [
+      "ahead of",
+      "away from",
+      "out of",
+      "around for"
+    ],
+    "correctIndex": 3
+  },
+  "Get across": {
+    "sentenceWithBlank": "Clear diagrams can help you get your point _____ much faster than long paragraphs.",
+    "options": [
+      "across",
+      "into",
+      "by",
+      "down"
+    ],
+    "correctIndex": 0
+  },
+  "Get along (with)": {
+    "sentenceWithBlank": "Even though the two roommates have opposite hobbies, they get _____ surprisingly well.",
+    "options": [
+      "away",
+      "along",
+      "across",
+      "over"
+    ],
+    "correctIndex": 1
+  },
+  "Get back to": {
+    "sentenceWithBlank": "I do not have the exact figures on my desk right now, so I will get _____ you tomorrow morning.",
+    "options": [
+      "away from",
+      "out of",
+      "back to",
+      "down to"
+    ],
+    "correctIndex": 2
+  },
+  "Get into": {
+    "sentenceWithBlank": "During the pandemic lockdown, many students got _____ baking bread and indoor gardening.",
+    "options": [
+      "down",
+      "off",
+      "over",
+      "into"
+    ],
+    "correctIndex": 3
+  },
+  "Get rid of": {
+    "sentenceWithBlank": "Regular ventilation and sunlight are the simplest ways to get rid _____ damp odors in a closed room.",
+    "options": [
+      "of",
+      "from",
+      "off",
+      "with"
+    ],
+    "correctIndex": 0
+  },
+  "Get together": {
+    "sentenceWithBlank": "Our volunteer club likes to get _____ once a month to plan upcoming blood-donation camps.",
+    "options": [
+      "down",
+      "together",
+      "through",
+      "across"
+    ],
+    "correctIndex": 1
+  },
+  "Give off": {
+    "sentenceWithBlank": "Rotting organic waste in uncovered bins tends to give _____ an unbearable stench in summer.",
+    "options": [
+      "in",
+      "away",
+      "off",
+      "up"
+    ],
+    "correctIndex": 2
+  },
+  "Give out": {
+    "sentenceWithBlank": "The invigilator walked down the aisles to give _____ the question papers before the exam began.",
+    "options": [
+      "in",
+      "off",
+      "up",
+      "out"
+    ],
+    "correctIndex": 3
+  },
+  "Go ahead": {
+    "sentenceWithBlank": "Even after two keynote speakers cancelled, the organizers decided to go _____ with the conference.",
+    "options": [
+      "ahead",
+      "back",
+      "without",
+      "under"
+    ],
+    "correctIndex": 0
+  },
+  "Go off": {
+    "sentenceWithBlank": "Soldiers cleared the testing range before the controlled explosive was set to go _____.",
+    "options": [
+      "on",
+      "off",
+      "over",
+      "ahead"
+    ],
+    "correctIndex": 1
+  },
+  "Grow up": {
+    "sentenceWithBlank": "Watching her younger brothers grow _____ in a house full of books inspired her love of teaching.",
+    "options": [
+      "in",
+      "by",
+      "up",
+      "off"
+    ],
+    "correctIndex": 2
+  },
+  "Gear up (for)": {
+    "sentenceWithBlank": "Hospitals across the district are gearing _____ a major vaccination drive next month.",
+    "options": [
+      "back on",
+      "away from",
+      "out of",
+      "up for"
+    ],
+    "correctIndex": 3
+  },
+  "Get ahead": {
+    "sentenceWithBlank": "Hard work and adaptability are crucial for anyone hoping to get _____ in a crowded job market.",
+    "options": [
+      "ahead",
+      "down",
+      "off",
+      "away"
+    ],
+    "correctIndex": 0
+  },
+  "Get around / round": {
+    "sentenceWithBlank": "Grandfather refused to buy a walking stick even though he struggled to get _____ without help.",
+    "options": [
+      "away",
+      "around",
+      "ahead",
+      "down"
+    ],
+    "correctIndex": 1
+  },
+  "Get around to": {
+    "sentenceWithBlank": "With back-to-back exams this month, I have not got _____ reading the novel you lent me.",
+    "options": [
+      "away with",
+      "out of",
+      "around to",
+      "up for"
+    ],
+    "correctIndex": 2
+  },
+  "Get at": {
+    "sentenceWithBlank": "After hours of questioning witnesses, the committee finally managed to get _____ the facts behind the missing funds.",
+    "options": [
+      "up",
+      "by",
+      "off",
+      "at"
+    ],
+    "correctIndex": 3
+  },
+  "Get away": {
+    "sentenceWithBlank": "Although the pickpocket sprinted toward the crowded bazaar, police officers ensured he could not get _____.",
+    "options": [
+      "away",
+      "along",
+      "down",
+      "on"
+    ],
+    "correctIndex": 0
+  },
+  "Get back": {
+    "sentenceWithBlank": "It took three weeks of paperwork to get my misplaced passport _____ from the embassy.",
+    "options": [
+      "ahead",
+      "along",
+      "down",
+      "back"
+    ],
+    "correctIndex": 3
+  },
+  "Get down": {
+    "sentenceWithBlank": "The fire marshal warned the stranded painter to climb slowly and get _____ from the narrow roof ledge.",
+    "options": [
+      "along",
+      "down",
+      "ahead",
+      "across"
+    ],
+    "correctIndex": 1
+  },
+  "Get down to": {
+    "sentenceWithBlank": "Now that the committee has elected its chair, we must get _____ drafting the annual budget.",
+    "options": [
+      "away with",
+      "out of",
+      "down to",
+      "back at"
+    ],
+    "correctIndex": 2
+  },
+  "Get out of": {
+    "sentenceWithBlank": "Lazy employees always look for clever excuses to get _____ attending weekend training sessions.",
+    "options": [
+      "in with",
+      "back at",
+      "down to",
+      "out of"
+    ],
+    "correctIndex": 3
+  },
+  "Give way (to)": {
+    "sentenceWithBlank": "The old embankment gave way _____ the relentless pressure of the river.",
+    "options": [
+      "to",
+      "at",
+      "for",
+      "from"
+    ],
+    "correctIndex": 0
+  },
+  "Go about": {
+    "sentenceWithBlank": "Could you advise me on how to go _____ applying for an overseas research grant?",
+    "options": [
+      "against",
+      "about",
+      "without",
+      "beyond"
+    ],
+    "correctIndex": 1
+  },
+  "Go after": {
+    "sentenceWithBlank": "If you want to go _____ a career in civil engineering, start building strong math fundamentals now.",
+    "options": [
+      "without",
+      "under",
+      "after",
+      "off"
+    ],
+    "correctIndex": 2
+  },
+  "Go against": {
+    "sentenceWithBlank": "She refused to sign the certificate because doing so would go _____ her professional ethics.",
+    "options": [
+      "under",
+      "over",
+      "off",
+      "against"
+    ],
+    "correctIndex": 3
+  },
+  "Go along with": {
+    "sentenceWithBlank": "Although the new shift schedule sounded tiring, most staff agreed to go _____ the trial for one month.",
+    "options": [
+      "along with",
+      "back on",
+      "down with",
+      "out of"
+    ],
+    "correctIndex": 0
+  },
+  "Go beyond": {
+    "sentenceWithBlank": "The new environmental law must go _____ vague promises and impose real fines on polluters.",
+    "options": [
+      "under",
+      "beyond",
+      "behind",
+      "off"
+    ],
+    "correctIndex": 1
+  },
+  "Go by": {
+    "sentenceWithBlank": "A fair referee must go _____ the official rulebook rather than crowd reactions.",
+    "options": [
+      "off",
+      "in",
+      "by",
+      "out"
+    ],
+    "correctIndex": 2
+  },
+  "Go down": {
+    "sentenceWithBlank": "Retailers expect vegetable prices to go _____ once the winter harvest reaches urban markets.",
+    "options": [
+      "on",
+      "over",
+      "out",
+      "down"
+    ],
+    "correctIndex": 3
+  },
+  "Go for": {
+    "sentenceWithBlank": "Between the desktop and the lighter laptop, I would go _____ the laptop for daily university travel.",
+    "options": [
+      "for",
+      "off",
+      "under",
+      "by"
+    ],
+    "correctIndex": 0
+  },
+  "Go in for": {
+    "sentenceWithBlank": "Our school's top science students plan to go _____ the national physics olympiad this autumn.",
+    "options": [
+      "back on",
+      "in for",
+      "down with",
+      "away with"
+    ],
+    "correctIndex": 1
+  },
+  "Go into": {
+    "sentenceWithBlank": "An independent engineering board was appointed to go _____ the structural failure of the overpass.",
+    "options": [
+      "under",
+      "off",
+      "into",
+      "away"
+    ],
+    "correctIndex": 2
+  },
+  "Go through with": {
+    "sentenceWithBlank": "Once he realized how costly the legal battle would be, he lost his nerve and could not go _____ the lawsuit.",
+    "options": [
+      "away with",
+      "down with",
+      "in for",
+      "through with"
+    ],
+    "correctIndex": 3
+  },
+  "Go up": {
+    "sentenceWithBlank": "Whenever import duties rise, the retail price of cooking oil tends to go _____ within days.",
+    "options": [
+      "up",
+      "off",
+      "under",
+      "without"
+    ],
+    "correctIndex": 0
+  },
+  "Go with": {
+    "sentenceWithBlank": "After reviewing the risks, the treasurer decided to go _____ the finance committee on the revised budget.",
+    "options": [
+      "under",
+      "with",
+      "without",
+      "off"
+    ],
+    "correctIndex": 1
+  },
+  "Go without": {
+    "sentenceWithBlank": "To save enough money for his sister's tuition, Jamal chose to go _____ luxuries for an entire year.",
+    "options": [
+      "beyond",
+      "after",
+      "without",
+      "ahead"
+    ],
+    "correctIndex": 2
+  },
+  "Gang up (on)": {
+    "sentenceWithBlank": "Several rival firms tried to gang _____ the small startup by slashing prices below cost.",
+    "options": [
+      "back to",
+      "along with",
+      "out of",
+      "up on"
+    ],
+    "correctIndex": 3
+  },
+  "Geek out (over)": {
+    "sentenceWithBlank": "Astronomy enthusiasts love to geek _____ rare planetary alignments and high-powered telescope lenses.",
+    "options": [
+      "out over",
+      "in with",
+      "back on",
+      "down to"
+    ],
+    "correctIndex": 0
+  },
+  "Get (sth) over with": {
+    "sentenceWithBlank": "Rather than dreading the oral presentation all week, she volunteered to go first and get it _____.",
+    "options": [
+      "back at",
+      "over with",
+      "out of",
+      "away with"
+    ],
+    "correctIndex": 1
+  },
+  "Get back at": {
+    "sentenceWithBlank": "Spreading spiteful gossip to get _____ an old rival usually hurts your own reputation most.",
+    "options": [
+      "down to",
+      "out of",
+      "back at",
+      "away with"
+    ],
+    "correctIndex": 2
+  },
+  "Get back into": {
+    "sentenceWithBlank": "Once the rainy season ends, my uncle plans to get _____ weekend cycling along the river embankment.",
+    "options": [
+      "away with",
+      "out of",
+      "down on",
+      "back into"
+    ],
+    "correctIndex": 3
+  },
+  "Get behind": {
+    "sentenceWithBlank": "After missing two weeks due to fever, Arif began to get _____ with his laboratory reports.",
+    "options": [
+      "behind",
+      "ahead",
+      "across",
+      "around"
+    ],
+    "correctIndex": 0
+  },
+  "Get in": {
+    "sentenceWithBlank": "The night express from Sylhet is delayed by fog and will not get _____ before midnight.",
+    "options": [
+      "by",
+      "in",
+      "up",
+      "off"
+    ],
+    "correctIndex": 1
+  },
+  "Get out": {
+    "sentenceWithBlank": "Once the taxi pulled up beside the gate, the passengers paid the fare and got _____.",
+    "options": [
+      "away",
+      "by",
+      "out",
+      "up"
+    ],
+    "correctIndex": 2
+  },
+  "Give back": {
+    "sentenceWithBlank": "Please remember to give my calculator _____ as soon as your statistics exam ends.",
+    "options": [
+      "back",
+      "off",
+      "in",
+      "up"
+    ],
+    "correctIndex": 0
+  },
+  "Give forth": {
+    "sentenceWithBlank": "When opened in the sunlit hall, the ancient cedar chest gave _____ a faint scent of sandalwood.",
+    "options": [
+      "in",
+      "forth",
+      "away",
+      "up"
+    ],
+    "correctIndex": 1
+  },
+  "Glaze over": {
+    "sentenceWithBlank": "If a presentation has too many cluttered slides, listeners' eyes quickly glaze _____.",
+    "options": [
+      "in",
+      "off",
+      "over",
+      "away"
+    ],
+    "correctIndex": 2
+  },
+  "Gloss over": {
+    "sentenceWithBlank": "Honest auditors never gloss _____ accounting discrepancies just to please company executives.",
+    "options": [
+      "in",
+      "off",
+      "down",
+      "over"
+    ],
+    "correctIndex": 3
+  },
+  "Go away": {
+    "sentenceWithBlank": "Before we go _____ for the summer holidays, remember to lock every window and shut off the main water valve.",
+    "options": [
+      "away",
+      "under",
+      "by",
+      "through"
+    ],
+    "correctIndex": 0
+  },
+  "Go back": {
+    "sentenceWithBlank": "Halfway to the railway station, she realized she had forgotten her ticket and had to go _____ for it.",
+    "options": [
+      "ahead",
+      "back",
+      "under",
+      "without"
+    ],
+    "correctIndex": 1
+  },
+  "Go down with": {
+    "sentenceWithBlank": "Because the hostel water was contaminated, several residents went _____ a sudden stomach infection.",
+    "options": [
+      "back on",
+      "along with",
+      "down with",
+      "through with"
+    ],
+    "correctIndex": 2
+  },
+  "Go round / around": {
+    "sentenceWithBlank": "Did the caterers pack enough lunch boxes to go _____ all eighty volunteers at the camp?",
+    "options": [
+      "under",
+      "without",
+      "off",
+      "round"
+    ],
+    "correctIndex": 3
+  },
+  "Go under": {
+    "sentenceWithBlank": "Without emergency credit, dozens of small textile workshops would go _____ during a sharp drop in exports.",
+    "options": [
+      "under",
+      "by",
+      "ahead",
+      "around"
+    ],
+    "correctIndex": 0
+  },
+  "Gobble up": {
+    "sentenceWithBlank": "Famished after the long trek, the hikers sat down and gobbled _____ every last flatbread on the plate.",
+    "options": [
+      "in",
+      "up",
+      "by",
+      "off"
+    ],
+    "correctIndex": 1
+  },
+  "Goof off / around": {
+    "sentenceWithBlank": "With the science exhibition only two days away, nobody can afford to goof _____ during rehearsal.",
+    "options": [
+      "in",
+      "by",
+      "off",
+      "down"
+    ],
+    "correctIndex": 2
+  },
+  "Grind down": {
+    "sentenceWithBlank": "Constant unfair criticism at work can slowly grind _____ a junior employee's confidence.",
+    "options": [
+      "out",
+      "by",
+      "off",
+      "down"
+    ],
+    "correctIndex": 3
+  },
+  "Grind out": {
+    "sentenceWithBlank": "To meet the strict publishing deadline, the editorial staff had to grind _____ twelve pages of copy every day.",
+    "options": [
+      "out",
+      "down",
+      "away",
+      "by"
+    ],
+    "correctIndex": 0
+  },
+  "Grow apart": {
+    "sentenceWithBlank": "Without regular communication, even the closest college friends can gradually grow _____.",
+    "options": [
+      "off",
+      "apart",
+      "under",
+      "along"
+    ],
+    "correctIndex": 1
+  },
+  "Grow into": {
+    "sentenceWithBlank": "Every new manager needs a few months of real challenges to grow _____ the responsibilities of the post.",
+    "options": [
+      "off",
+      "away",
+      "into",
+      "by"
+    ],
+    "correctIndex": 2
+  },
+  "Grow on": {
+    "sentenceWithBlank": "The minimalist painting looked too plain at first glance, but it really grows _____ you over time.",
+    "options": [
+      "into",
+      "up",
+      "apart",
+      "on"
+    ],
+    "correctIndex": 3
+  },
+  "Grow out of": {
+    "sentenceWithBlank": "Children rarely keep toys forever; they usually grow _____ them within a couple of years.",
+    "options": [
+      "out of",
+      "up to",
+      "down on",
+      "along with"
+    ],
+    "correctIndex": 0
+  },
+  "Hand in": {
+    "sentenceWithBlank": "All scholarship applicants must hand _____ their signed recommendation letters at the registrar's counter by Thursday.",
+    "options": [
+      "back",
+      "in",
+      "out",
+      "down"
+    ],
+    "correctIndex": 1
+  },
+  "Hand out": {
+    "sentenceWithBlank": "At the end of the marathon, medical volunteers handed _____ electrolyte drinks to exhausted runners.",
+    "options": [
+      "back",
+      "in",
+      "out",
+      "down"
+    ],
+    "correctIndex": 2
+  },
+  "Hand over": {
+    "sentenceWithBlank": "After losing the election, the prime minister peacefully handed _____ power to the incoming administration.",
+    "options": [
+      "in",
+      "out",
+      "up",
+      "over"
+    ],
+    "correctIndex": 3
+  },
+  "Hang on": {
+    "sentenceWithBlank": "Could you hang _____ for just a minute while I fetch the signed receipt from the front desk?",
+    "options": [
+      "on",
+      "out",
+      "up",
+      "back"
+    ],
+    "correctIndex": 0
+  },
+  "Hang out": {
+    "sentenceWithBlank": "On rainy weekends, neighborhood teenagers like to hang _____ at the corner bookshop and chat over coffee.",
+    "options": [
+      "on",
+      "out",
+      "back",
+      "up"
+    ],
+    "correctIndex": 1
+  },
+  "Hear of": {
+    "sentenceWithBlank": "Most students in our class had never heard _____ that obscure medieval astronomer before yesterday's lecture.",
+    "options": [
+      "from",
+      "out",
+      "of",
+      "into"
+    ],
+    "correctIndex": 2
+  },
+  "Hear out": {
+    "sentenceWithBlank": "A fair judge must hear the defense counsel _____ completely without cutting anyone short.",
+    "options": [
+      "of",
+      "from",
+      "up",
+      "out"
+    ],
+    "correctIndex": 3
+  },
+  "Heat up": {
+    "sentenceWithBlank": "Please wait five minutes while I heat the leftover lentil curry _____ on the stove.",
+    "options": [
+      "up",
+      "out",
+      "off",
+      "away"
+    ],
+    "correctIndex": 0
+  },
+  "Help out": {
+    "sentenceWithBlank": "Our cousins kindly offered to help _____ with childcare while my parents attended the medical conference.",
+    "options": [
+      "up",
+      "out",
+      "away",
+      "over"
+    ],
+    "correctIndex": 1
+  },
+  "Hinge on / upon": {
+    "sentenceWithBlank": "Passage of the municipal transit bill will hinge _____ whether rural councilors support the funding clause.",
+    "options": [
+      "by",
+      "for",
+      "on",
+      "with"
+    ],
+    "correctIndex": 2
+  },
+  "Hit it off": {
+    "sentenceWithBlank": "Despite the age gap, the retired architect and the young intern hit it _____ right away during lunch.",
+    "options": [
+      "in",
+      "down",
+      "on",
+      "off"
+    ],
+    "correctIndex": 3
+  },
+  "Hit on / upon": {
+    "sentenceWithBlank": "After weeks of failed experiments, the chemistry team finally hit _____ a solvent that worked at room temperature.",
+    "options": [
+      "upon",
+      "at",
+      "by",
+      "against"
+    ],
+    "correctIndex": 0
+  },
+  "Hold on": {
+    "sentenceWithBlank": "The receptionist asked the caller to hold _____ for a moment while she checked the appointment log.",
+    "options": [
+      "off",
+      "on",
+      "in",
+      "over"
+    ],
+    "correctIndex": 1
+  },
+  "Hold out": {
+    "sentenceWithBlank": "Doctors cautioned that the new therapy may not hold _____ an immediate cure, though it slows symptoms.",
+    "options": [
+      "down",
+      "over",
+      "out",
+      "off"
+    ],
+    "correctIndex": 2
+  },
+  "Hurry up": {
+    "sentenceWithBlank": "We need to hurry _____ and pack our luggage if we hope to catch the 7 a.m. coach.",
+    "options": [
+      "in",
+      "off",
+      "down",
+      "up"
+    ],
+    "correctIndex": 3
+  },
+  "Hack into": {
+    "sentenceWithBlank": "Weak default passwords make it dangerously easy for intruders to hack _____ a home Wi-Fi router.",
+    "options": [
+      "into",
+      "off",
+      "over",
+      "down"
+    ],
+    "correctIndex": 0
+  },
+  "Hammer out": {
+    "sentenceWithBlank": "After hours of tense debate, the coalition partners finally managed to hammer _____ a compromise on tax policy.",
+    "options": [
+      "in",
+      "out",
+      "off",
+      "over"
+    ],
+    "correctIndex": 1
+  },
+  "Hand back": {
+    "sentenceWithBlank": "Please hand _____ the borrowed lab keys to the security desk before leaving the building.",
+    "options": [
+      "out",
+      "down",
+      "back",
+      "around"
+    ],
+    "correctIndex": 2
+  },
+  "Hand down": {
+    "sentenceWithBlank": "The silver pocket watch was handed _____ from grandfather to grandson for three generations.",
+    "options": [
+      "back",
+      "in",
+      "out",
+      "down"
+    ],
+    "correctIndex": 3
+  },
+  "Hang around / about": {
+    "sentenceWithBlank": "With nothing urgent to do, a few stray teenagers continued to hang _____ the closed cinema hall.",
+    "options": [
+      "around",
+      "back",
+      "on",
+      "up"
+    ],
+    "correctIndex": 0
+  },
+  "Hang in (there)": {
+    "sentenceWithBlank": "Recovery after knee surgery takes patience, so hang _____ there; your strength will return steadily.",
+    "options": [
+      "down",
+      "in",
+      "off",
+      "by"
+    ],
+    "correctIndex": 1
+  },
+  "Head back": {
+    "sentenceWithBlank": "Since the museum closes in fifteen minutes, we should head _____ toward the metro station soon.",
+    "options": [
+      "in",
+      "by",
+      "back",
+      "against"
+    ],
+    "correctIndex": 2
+  },
+  "Head for": {
+    "sentenceWithBlank": "With coastal winds rising fast, fishing trawlers were ordered to head _____ the nearest sheltered harbor.",
+    "options": [
+      "off",
+      "up",
+      "back",
+      "for"
+    ],
+    "correctIndex": 3
+  },
+  "Head off": {
+    "sentenceWithBlank": "Swift intervention by community elders helped head _____ a bitter dispute over the village boundary.",
+    "options": [
+      "off",
+      "up",
+      "for",
+      "back"
+    ],
+    "correctIndex": 0
+  },
+  "Head up": {
+    "sentenceWithBlank": "The board appointed a veteran software architect to head _____ the newly formed cybersecurity division.",
+    "options": [
+      "off",
+      "up",
+      "for",
+      "back"
+    ],
+    "correctIndex": 1
+  },
+  "Hit back": {
+    "sentenceWithBlank": "During the live press conference, the coach hit _____ at reporters who accused his players of lacking discipline.",
+    "options": [
+      "off",
+      "on",
+      "back",
+      "up"
+    ],
+    "correctIndex": 2
+  },
+  "Hit out (at)": {
+    "sentenceWithBlank": "Local commuters hit _____ at the transport authority for raising bus fares without improving service.",
+    "options": [
+      "off",
+      "up",
+      "in",
+      "out"
+    ],
+    "correctIndex": 3
+  },
+  "Hold (sth) against (sb)": {
+    "sentenceWithBlank": "Tareq made an honest clerical slip, yet nobody on the team chose to hold it _____ him.",
+    "options": [
+      "against",
+      "among",
+      "within",
+      "alongside"
+    ],
+    "correctIndex": 0
+  },
+  "Hold back": {
+    "sentenceWithBlank": "Hearing the news of her brother's recovery, she could barely hold _____ her tears of relief.",
+    "options": [
+      "up",
+      "back",
+      "on",
+      "out"
+    ],
+    "correctIndex": 1
+  },
+  "Hold down": {
+    "sentenceWithBlank": "Despite attending evening classes, he managed to hold _____ a full-time accounting job for three years.",
+    "options": [
+      "back",
+      "out",
+      "down",
+      "over"
+    ],
+    "correctIndex": 2
+  },
+  "Hold over": {
+    "sentenceWithBlank": "Since key witnesses failed to appear in time, the disciplinary hearing had to be held _____ until next week.",
+    "options": [
+      "on",
+      "out",
+      "in",
+      "over"
+    ],
+    "correctIndex": 3
+  },
+  "Hold to": {
+    "sentenceWithBlank": "Despite pressure from advertisers, the newspaper's editorial board chose to hold _____ its strict fact-checking standard.",
+    "options": [
+      "to",
+      "in",
+      "off",
+      "back"
+    ],
+    "correctIndex": 0
+  },
+  "Hold up": {
+    "sentenceWithBlank": "A fallen banyan tree across the highway held _____ morning commuters for nearly two hours.",
+    "options": [
+      "out",
+      "up",
+      "in",
+      "by"
+    ],
+    "correctIndex": 1
+  },
+  "Hook up": {
+    "sentenceWithBlank": "The technician arrived early to hook _____ the sound system and microphones before the seminar.",
+    "options": [
+      "off",
+      "out",
+      "up",
+      "by"
+    ],
+    "correctIndex": 2
+  },
+  "Hunt down": {
+    "sentenceWithBlank": "Archivists spent months trying to hunt _____ the composer's missing handwritten letters in private collections.",
+    "options": [
+      "in",
+      "off",
+      "by",
+      "down"
+    ],
+    "correctIndex": 3
+  },
+  "Hand off (to)": {
+    "sentenceWithBlank": "At noon, the outgoing air-traffic controller smoothly handed _____ radar duties to her afternoon replacement.",
+    "options": [
+      "off",
+      "back",
+      "in",
+      "out"
+    ],
+    "correctIndex": 0
+  },
+  "Hand on": {
+    "sentenceWithBlank": "After checking the patient's chart, the departing nurse handed _____ the clipboard to the incoming night nurse.",
+    "options": [
+      "in",
+      "on",
+      "out",
+      "down"
+    ],
+    "correctIndex": 1
+  },
+  "Hang back": {
+    "sentenceWithBlank": "Do not hang _____ in fear when the professor invites questions; curiosity helps everyone learn.",
+    "options": [
+      "up",
+      "on",
+      "back",
+      "out"
+    ],
+    "correctIndex": 2
+  },
+  "Hang over": {
+    "sentenceWithBlank": "Uncertainty about the upcoming entrance exam hung _____ every final-year student throughout spring.",
+    "options": [
+      "back",
+      "out",
+      "up",
+      "over"
+    ],
+    "correctIndex": 3
+  },
+  "Hang together": {
+    "sentenceWithBlank": "The witness's conflicting dates mean his entire explanation fails to hang _____.",
+    "options": [
+      "together",
+      "back",
+      "around",
+      "on"
+    ],
+    "correctIndex": 0
+  },
+  "Harp on (about)": {
+    "sentenceWithBlank": "Stop harping _____ about the delayed flight and let us check the alternative train schedule.",
+    "options": [
+      "out",
+      "on",
+      "in",
+      "up"
+    ],
+    "correctIndex": 1
+  },
+  "Hash out": {
+    "sentenceWithBlank": "The student council held an open forum to hash _____ clear guidelines for club budgets.",
+    "options": [
+      "in",
+      "off",
+      "out",
+      "down"
+    ],
+    "correctIndex": 2
+  },
+  "Haul in": {
+    "sentenceWithBlank": "Police officers soon traced the getaway van and hauled the main suspect _____ for questioning.",
+    "options": [
+      "by",
+      "on",
+      "over",
+      "in"
+    ],
+    "correctIndex": 3
+  },
+  "Heal up / over": {
+    "sentenceWithBlank": "Doctors assured the goalkeeper that the minor collarbone fracture would heal _____ completely before the next season.",
+    "options": [
+      "up",
+      "in",
+      "off",
+      "away"
+    ],
+    "correctIndex": 0
+  },
+  "Heap up": {
+    "sentenceWithBlank": "Clean laundry was heaped _____ in a tall basket waiting to be folded.",
+    "options": [
+      "off",
+      "up",
+      "out",
+      "by"
+    ],
+    "correctIndex": 1
+  },
+  "Hedge against": {
+    "sentenceWithBlank": "Long-term airlines buy fuel contracts in advance to hedge _____ sharp spikes in oil prices.",
+    "options": [
+      "into",
+      "under",
+      "against",
+      "among"
+    ],
+    "correctIndex": 2
+  }
+}

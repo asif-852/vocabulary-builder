@@ -1,5 +1,5 @@
-import { VocabWord, VocabSet, VocabSourceId } from './vocabSchema';
-import { SOURCES_INFO, isPhraseSource, isPrepositionSource } from './catalog';
+import { VocabWord, VocabSet, VocabSourceId, PhraseGrammarRole } from './vocabSchema';
+import { SOURCES_INFO, isPhraseSource, isPrepositionSource, isGroupVerbSource } from './catalog';
 import { FAV_SET_SIZE, sortFavouriteWords } from './favourites';
 import gre333Url from './gre333.json?url';
 import wordsmart1Url from './wordsmart1.json?url';
@@ -7,6 +7,7 @@ import wordsmart2Url from './wordsmart2.json?url';
 import idiomsUrl from './idioms.json?url';
 import foreignUrl from './foreign.json?url';
 import prepositionsUrl from './prepositions.json?url';
+import groupverbsUrl from './groupverbs.json?url';
 
 export { SOURCES_INFO };
 
@@ -16,10 +17,11 @@ const SOURCE_URLS: Record<VocabSourceId, string> = {
   wordsmart2: wordsmart2Url,
   idioms: idiomsUrl,
   foreign: foreignUrl,
-  prepositions: prepositionsUrl
+  prepositions: prepositionsUrl,
+  groupverbs: groupverbsUrl
 };
 
-const ALL_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2', 'idioms', 'foreign', 'prepositions'];
+const ALL_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2', 'idioms', 'foreign', 'prepositions', 'groupverbs'];
 const VOCAB_BOOK_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2'];
 
 const sourceCache: Partial<Record<VocabSourceId, VocabWord[]>> = {};
@@ -127,7 +129,7 @@ export function wordsNeedAllCorporaForMeaning(
   setWords: VocabWord[],
   count = 3
 ): boolean {
-  if (isPhraseSource(sourceId) || isPrepositionSource(sourceId)) return false;
+  if (isPhraseSource(sourceId) || isPrepositionSource(sourceId) || isGroupVerbSource(sourceId)) return false;
   const corpus = getSourceWords(sourceId);
   if (corpus.length === 0 || setWords.length === 0) return false;
   return setWords.some(targetWord => {
@@ -251,8 +253,30 @@ export function selectDiverseDistractors<T extends { word: string }>(
   return selected;
 }
 
+const PHRASE_ROLE_FALLBACKS: Record<PhraseGrammarRole, PhraseGrammarRole[]> = {
+  verb: ['verb'],
+  noun: ['noun'],
+  adjective: ['adjective', 'adverb'],
+  adverb: ['adverb', 'adjective'],
+  clause: ['clause', 'adverb', 'adjective']
+};
+
+function selectLengthMatchedPool(candidates: VocabWord[], targetLen: number, count: number): VocabWord[] {
+  const tightTol = Math.max(20, Math.round(targetLen * 0.4));
+  const tight = candidates.filter(w => Math.abs(w.meaningEn.trim().length - targetLen) <= tightTol);
+  if (tight.length >= Math.max(count * 3, 12)) {
+    return tight;
+  }
+  const mediumTol = Math.max(35, Math.round(targetLen * 0.7));
+  const medium = candidates.filter(w => Math.abs(w.meaningEn.trim().length - targetLen) <= mediumTol);
+  if (medium.length >= Math.max(count * 2, 6)) {
+    return medium;
+  }
+  return candidates;
+}
+
 /**
- * Returns distractor definitions of the EXACT SAME part of speech from the corpus.
+ * Returns distractor definitions of the EXACT SAME part of speech (or grammarRole for phrases) from the corpus.
  * Guarantees no semantic overlap, synonym conflict, or mention of target word.
  */
 export function getMeaningDistractors(targetWord: VocabWord, count = 3): VocabWord[] {
@@ -280,7 +304,21 @@ export function getMeaningDistractors(targetWord: VocabWord, count = 3): VocabWo
   };
 
   if (isPhraseSource(targetWord.source)) {
-    const pool = corpus.filter(isValidDistractor);
+    const valid = corpus.filter(isValidDistractor);
+    const role = targetWord.grammarRole;
+    let rolePool = valid;
+    if (role) {
+      const allowed = new Set<PhraseGrammarRole>();
+      for (const fallbackRole of PHRASE_ROLE_FALLBACKS[role]) {
+        allowed.add(fallbackRole);
+        const matched = valid.filter(w => w.grammarRole !== undefined && allowed.has(w.grammarRole));
+        if (matched.length >= count) {
+          rolePool = matched;
+          break;
+        }
+      }
+    }
+    const pool = selectLengthMatchedPool(rolePool, targetMeaningEn.length, count);
     const seed = hashString(targetWord.word, targetWord.indexInSource + 47);
     const targetInitial = targetWord.word.charAt(0).toUpperCase();
     return selectDiverseDistractors(pool, count, seed, new Set([targetInitial]));

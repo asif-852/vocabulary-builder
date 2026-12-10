@@ -3,6 +3,7 @@ import { VocabSourceId } from '../data/vocabSchema';
 import {
   SIDEBAR_SECTIONS,
   SOURCES_INFO,
+  getGroupVerbLetterWordIds,
   getIdiomLetterWordIds,
   getPrepositionLetterWordIds,
   getSourceSetsMeta,
@@ -14,6 +15,7 @@ import {
   IDIOMS_TOTAL_CATALOG_WORDS
 } from '../data/idiomsMeta';
 import { PREPOSITIONS_LETTERS_META } from '../data/prepositionsMeta';
+import { GROUPVERBS_LETTERS_META } from '../data/groupVerbsMeta';
 import { prefetchSourceWords } from '../data/index';
 import { getFavouriteSetCount } from '../data/favourites';
 import { useStudyProgress } from '../hooks/useStudyProgress';
@@ -25,7 +27,7 @@ interface HomeViewProps {
   activeSource: VocabSourceId;
   onSelectSource: (sourceId: VocabSourceId) => void;
   onSelectSet: (sourceId: VocabSourceId, setNumber: number) => void;
-  onSelectLetter: (sourceId: 'idioms' | 'prepositions', letter: string) => void;
+  onSelectLetter: (sourceId: 'idioms' | 'prepositions' | 'groupverbs', letter: string) => void;
   onOpenFavourites: (sourceId: VocabSourceId) => void;
   progress: ReturnType<typeof useStudyProgress>;
   favourites: FavouritesApi;
@@ -129,7 +131,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
   };
 
   const info = SOURCES_INFO[activeTab];
-  const sets = activeTab === 'idioms' || activeTab === 'prepositions' ? [] : getSourceSetsMeta(activeTab);
+  const sets = activeTab === 'idioms' || activeTab === 'prepositions' || activeTab === 'groupverbs' ? [] : getSourceSetsMeta(activeTab);
   const idiomsReadyIds = getSourceWordIds('idioms');
   const foreignWordIds = getSourceWordIds('foreign');
   const combinedPhraseProg = progress.getIdsProgress([...idiomsReadyIds, ...foreignWordIds]);
@@ -310,7 +312,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             }}>
               <span style={{ color: 'var(--text-secondary)' }}>
                 Study Progress: <strong>{sourceProg.studiedCount}</strong> / {sourceProg.totalCount}{' '}
-                {activeTab === 'idioms' ? 'phrases' : activeTab === 'prepositions' ? 'entries' : 'words'}
+                {activeTab === 'idioms' ? 'phrases' : activeTab === 'prepositions' || activeTab === 'groupverbs' ? 'entries' : 'words'}
               </span>
               <span style={{ color: 'var(--accent-primary)', fontWeight: 600 }}>
                 {sourceProg.percentage}%
@@ -639,119 +641,130 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </div>
             </div>
           </>
-        ) : activeTab === 'prepositions' ? (
-          <div className="home-set-grid">
-            {PREPOSITIONS_LETTERS_META.map(letterMeta => {
-                const letterWordIds = getPrepositionLetterWordIds(letterMeta.letter);
-                const letterProg = progress.getIdsProgress(letterWordIds);
+        ) : activeTab === 'prepositions' || activeTab === 'groupverbs' ? (
+          (() => {
+            const letterSourceId = activeTab;
+            const lettersMeta = letterSourceId === 'prepositions'
+              ? PREPOSITIONS_LETTERS_META
+              : GROUPVERBS_LETTERS_META;
+            const getLetterIds = letterSourceId === 'prepositions'
+              ? getPrepositionLetterWordIds
+              : getGroupVerbLetterWordIds;
+            const favTitle = letterSourceId === 'prepositions'
+              ? 'Favourite Prepositions'
+              : 'Favourite Group Verbs';
+            const favCount = favourites.getFavouriteCount(letterSourceId);
+            const favSets = getFavouriteSetCount(favCount);
 
-                return (
-                  <div
-                    key={letterMeta.letter}
-                    onClick={() => onSelectLetter('prepositions', letterMeta.letter)}
-                    onMouseEnter={warmSource}
-                    onTouchStart={warmSource}
-                    style={{
-                      backgroundColor: '#ffffff',
-                      border: letterProg.status === 'completed'
-                        ? '1px solid #86efac'
-                        : '1px solid var(--border-color)',
-                      borderRadius: 'var(--radius-md)',
-                      padding: '14px 12px',
-                      cursor: 'pointer',
-                      display: 'flex',
-                      flexDirection: 'column',
-                      gap: '8px',
-                      transition: 'all 0.15s ease',
-                      boxShadow: 'var(--shadow-sm)'
-                    }}
-                    onMouseOver={(e) => {
-                      e.currentTarget.style.borderColor = 'var(--accent-primary)';
-                      e.currentTarget.style.transform = 'translateY(-1px)';
-                    }}
-                    onMouseOut={(e) => {
-                      e.currentTarget.style.borderColor = letterProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
-                      e.currentTarget.style.transform = 'none';
-                    }}
-                  >
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                      <span style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-primary)' }}>
-                        {letterMeta.displayLabel}
-                      </span>
-                      {letterProg.status === 'completed' && (
-                        <CheckCircle2 size={16} color="var(--success)" />
-                      )}
-                    </div>
+            return (
+              <div className="home-set-grid">
+                {lettersMeta.map(letterMeta => {
+                  const letterWordIds = getLetterIds(letterMeta.letter);
+                  const letterProg = progress.getIdsProgress(letterWordIds);
 
-                    <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
-                      {letterMeta.totalWords} {letterMeta.totalWords === 1 ? 'entry' : 'entries'}
-                    </div>
+                  return (
+                    <div
+                      key={letterMeta.letter}
+                      onClick={() => onSelectLetter(letterSourceId, letterMeta.letter)}
+                      onMouseEnter={warmSource}
+                      onTouchStart={warmSource}
+                      style={{
+                        backgroundColor: '#ffffff',
+                        border: letterProg.status === 'completed'
+                          ? '1px solid #86efac'
+                          : '1px solid var(--border-color)',
+                        borderRadius: 'var(--radius-md)',
+                        padding: '14px 12px',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '8px',
+                        transition: 'all 0.15s ease',
+                        boxShadow: 'var(--shadow-sm)'
+                      }}
+                      onMouseOver={(e) => {
+                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
+                        e.currentTarget.style.transform = 'translateY(-1px)';
+                      }}
+                      onMouseOut={(e) => {
+                        e.currentTarget.style.borderColor = letterProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
+                        e.currentTarget.style.transform = 'none';
+                      }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                        <span style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-primary)' }}>
+                          {letterMeta.displayLabel}
+                        </span>
+                        {letterProg.status === 'completed' && (
+                          <CheckCircle2 size={16} color="var(--success)" />
+                        )}
+                      </div>
 
-                    <div>
-                      {letterProg.status === 'completed' && (
-                        <span className="status-badge completed">
-                          Completed ({letterProg.studiedCount}/{letterProg.totalCount})
-                        </span>
-                      )}
-                      {letterProg.status === 'in_progress' && (
-                        <span className="status-badge in-progress">
-                          In progress ({letterProg.studiedCount}/{letterProg.totalCount})
-                        </span>
-                      )}
-                      {letterProg.status === 'not_started' && (
-                        <span className="status-badge not-started">
-                          Not started ({letterMeta.totalWords})
-                        </span>
-                      )}
+                      <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                        {letterMeta.totalWords} {letterMeta.totalWords === 1 ? 'entry' : 'entries'}
+                      </div>
+
+                      <div>
+                        {letterProg.status === 'completed' && (
+                          <span className="status-badge completed">
+                            Completed ({letterProg.studiedCount}/{letterProg.totalCount})
+                          </span>
+                        )}
+                        {letterProg.status === 'in_progress' && (
+                          <span className="status-badge in-progress">
+                            In progress ({letterProg.studiedCount}/{letterProg.totalCount})
+                          </span>
+                        )}
+                        {letterProg.status === 'not_started' && (
+                          <span className="status-badge not-started">
+                            Not started ({letterMeta.totalWords})
+                          </span>
+                        )}
+                      </div>
                     </div>
+                  );
+                })}
+
+                <div
+                  onClick={() => onOpenFavourites(letterSourceId)}
+                  style={{
+                    backgroundColor: '#fffbeb',
+                    border: '1px solid #fcd34d',
+                    borderRadius: 'var(--radius-md)',
+                    padding: '14px 12px',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '8px',
+                    transition: 'all 0.15s ease',
+                    boxShadow: 'var(--shadow-sm)'
+                  }}
+                  onMouseEnter={(e) => {
+                    warmSource();
+                    e.currentTarget.style.borderColor = '#f59e0b';
+                    e.currentTarget.style.transform = 'translateY(-1px)';
+                  }}
+                  onTouchStart={warmSource}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.borderColor = '#fcd34d';
+                    e.currentTarget.style.transform = 'none';
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                    <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
+                      {favTitle}
+                    </span>
                   </div>
-                );
-              })}
-
-              {(() => {
-                const favCount = favourites.getFavouriteCount('prepositions');
-                const favSets = getFavouriteSetCount(favCount);
-                return (
-                  <div
-                    onClick={() => onOpenFavourites('prepositions')}
-                    style={{
-                      backgroundColor: '#fffbeb',
-                      border: '1px solid #fcd34d',
-                      borderRadius: 'var(--radius-md)',
-                      padding: '14px 12px',
-                      cursor: 'pointer',
-                      display: 'flex',
-                      flexDirection: 'column',
-                      gap: '8px',
-                      transition: 'all 0.15s ease',
-                      boxShadow: 'var(--shadow-sm)'
-                    }}
-                    onMouseEnter={(e) => {
-                      warmSource();
-                      e.currentTarget.style.borderColor = '#f59e0b';
-                      e.currentTarget.style.transform = 'translateY(-1px)';
-                    }}
-                    onTouchStart={warmSource}
-                    onMouseLeave={(e) => {
-                      e.currentTarget.style.borderColor = '#fcd34d';
-                      e.currentTarget.style.transform = 'none';
-                    }}
-                  >
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                      <Star size={16} fill="#f59e0b" color="#f59e0b" />
-                      <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
-                        Favourite Prepositions
-                      </span>
-                    </div>
-                    <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
-                      {favCount > 0
-                        ? `${favCount} ${favCount === 1 ? 'entry' : 'entries'} · ${favSets} set${favSets === 1 ? '' : 's'}`
-                        : 'No entries yet · Tap ☆ on a card'}
-                    </div>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
+                    {favCount > 0
+                      ? `${favCount} ${favCount === 1 ? 'entry' : 'entries'} · ${favSets} set${favSets === 1 ? '' : 's'}`
+                      : 'No entries yet · Tap ☆ on a card'}
                   </div>
-                );
-              })()}
-          </div>
+                </div>
+              </div>
+            );
+          })()
         ) : (
           /* Standard Book Set Grid */
           <div className="home-set-grid">

@@ -756,6 +756,7 @@ button {
   padding: 0;
   line-height: 1.25;
   min-width: 0;
+  width: 100%;
   overflow-wrap: anywhere;
 }
 
@@ -764,6 +765,8 @@ button {
   color: #334155;
   font-weight: 500;
   line-height: 1.4;
+  flex-basis: 100%;
+  display: block;
 }
 
 .prep-disambiguator {
@@ -773,8 +776,45 @@ button {
 }
 
 .prep-legend {
-  font-size: 0.78rem;
+  font-size: 0.9rem;
   color: var(--text-muted);
+  line-height: 1.4;
+  margin: 0;
+}
+
+.gv-other-meanings {
+  margin-top: 4px;
+  padding-top: 12px;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.gv-other-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.gv-other-list {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.gv-other-item {
+  font-size: 0.96rem;
+  line-height: 1.5;
+  color: #1e293b;
+}
+
+.gv-other-bn {
+  color: #475569;
 }
 
 @media (max-width: 640px) {
@@ -807,13 +847,14 @@ button {
   .phrase-expression-heading {
     font-size: 1.38rem;
     line-height: 1.4;
-    width: 100%;
   }
 
   .phrase-bangla-inline {
     font-size: 1.05rem;
-    flex-basis: 100%;
-    display: block;
+  }
+
+  .gv-other-item {
+    font-size: 0.95rem;
   }
 }
 

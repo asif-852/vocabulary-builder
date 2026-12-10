@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, Star, Trash2 } from 'lucide-react';
 import { VocabSourceId, VocabWord } from '../data/vocabSchema';
-import { SOURCES_INFO, isPhraseSource, isPrepositionSource } from '../data/catalog';
+import { SOURCES_INFO, isGroupVerbSource, isPhraseSource, isPrepositionSource } from '../data/catalog';
 import {
   FAV_SET_SIZE,
   getFavouriteSetCount,
@@ -27,6 +27,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
   const sourceInfo = SOURCES_INFO[sourceId];
   const isPhrase = isPhraseSource(sourceId);
   const isPrep = isPrepositionSource(sourceId);
+  const isGroupVerb = isGroupVerbSource(sourceId);
   const favLabel =
     sourceId === 'idioms'
       ? 'Favourite Idioms'
@@ -34,14 +35,18 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
       ? 'Favourite Foreign Phrases'
       : sourceId === 'prepositions'
       ? 'Favourite Prepositions'
+      : sourceId === 'groupverbs'
+      ? 'Favourite Group Verbs'
       : 'Favourite Words';
   const backLabel = isPhrase
     ? 'Back to Idioms & Phrases'
     : isPrep
     ? 'Back to Appropriate Preposition'
+    : isGroupVerb
+    ? 'Back to Group Verbs'
     : 'Back to Set List';
-  const singularNoun = isPhrase ? 'phrase' : isPrep ? 'entry' : 'word';
-  const pluralNoun = isPhrase ? 'phrases' : isPrep ? 'entries' : 'words';
+  const singularNoun = isPhrase ? 'phrase' : isPrep || isGroupVerb ? 'entry' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : isPrep || isGroupVerb ? 'entries' : 'words';
   const favIds = favourites.getSourceFavouriteIds(sourceId);
   const count = favIds.length;
   const setCount = getFavouriteSetCount(count);
@@ -183,6 +188,8 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
             ? `Keep tricky or frequently missed ${pluralNoun} here for focused review. Each set works with Study cards and Find the Meaning practice mode.`
             : isPrep
             ? 'Keep tricky or frequently missed prepositions here for focused review. Each set works with Study cards and Sentence Completion practice mode.'
+            : isGroupVerb
+            ? 'Keep tricky or frequently missed group verbs here for focused review. Each set works with Study cards and Sentence Completion practice mode.'
             : 'Keep tricky or frequently missed words here for focused review. Each set works with Study cards and all 5 practice modes.'}
         </p>
       </div>

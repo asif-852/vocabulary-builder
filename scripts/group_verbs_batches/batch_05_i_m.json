@@ -1,0 +1,2434 @@
+{
+  "entries": [
+    {
+      "headword": "Inquire after",
+      "baseVerb": "inquire",
+      "letter": "I",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Ask politely about someone's health or well-being",
+          "meaningBn": "কারও স্বাস্থ্য বা কুশল সম্পর্কে খোঁজখবর নেওয়া",
+          "example": "She telephoned to inquire after her retired professor's recovery."
+        }
+      ]
+    },
+    {
+      "headword": "Inquire into",
+      "baseVerb": "inquire",
+      "letter": "I",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Investigate or look officially into a matter or complaint",
+          "meaningBn": "কোনো বিষয় বা অভিযোগের আনুষ্ঠানিক তদন্ত করা",
+          "example": "A three-member committee was formed to inquire into the warehouse fire."
+        }
+      ]
+    },
+    {
+      "headword": "Iron out",
+      "baseVerb": "iron",
+      "letter": "I",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Resolve minor difficulties, disagreements, or wrinkles in a plan",
+          "meaningBn": "আলোচনার মাধ্যমে ছোটখাটো সমস্যা বা মতপার্থক্য দূর করে মীমাংসা করা",
+          "example": "Both delegations met privately to iron out the remaining trade disagreements."
+        }
+      ]
+    },
+    {
+      "headword": "Join in",
+      "baseVerb": "join",
+      "letter": "J",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Participate in an activity or conversation with others",
+          "meaningBn": "অন্যদের সাথে কোনো কাজে, খেলায় বা আলোচনায় যোগ দেওয়া",
+          "example": "All the students joined in the chorus at the end of the assembly."
+        }
+      ]
+    },
+    {
+      "headword": "Join up",
+      "baseVerb": "join",
+      "letter": "J",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Enlist in the armed forces",
+          "meaningBn": "সশস্ত্র বাহিনীতে যোগদান করা",
+          "example": "When war broke out, many young volunteers decided to join up."
+        },
+        {
+          "meaningEn": "Connect or unite two separate roads, groups, or parts",
+          "meaningBn": "দুটি অংশ, পথ বা দলকে সংযুক্ত করা",
+          "example": "The two trekking teams joined up at the base camp before dawn."
+        }
+      ]
+    },
+    {
+      "headword": "Jot down",
+      "baseVerb": "jot",
+      "letter": "J",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Write a brief note quickly so as not to forget",
+          "meaningBn": "ভুলে না যাওয়ার জন্য দ্রুত সংক্ষেপে টুকে বা লিখে রাখা",
+          "example": "Always keep a small pocket notebook to jot down sudden ideas."
+        }
+      ]
+    },
+    {
+      "headword": "Jump at",
+      "baseVerb": "jump",
+      "letter": "J",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Accept an offer, opportunity, or invitation eagerly",
+          "meaningBn": "সাদরে বা লুফে নিয়ে কোনো সুযোগ বা প্রস্তাব গ্রহণ করা",
+          "example": "Any fresh graduate would jump at the chance to intern at that institute."
+        }
+      ]
+    },
+    {
+      "headword": "Jump in",
+      "baseVerb": "jump",
+      "letter": "J",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Interrupt a conversation or enter an activity eagerly",
+          "meaningBn": "আলোচনায় হঠাৎ কথা বলা বা উৎসাহের সাথে ঝাঁপিয়ে পড়া",
+          "example": "Feel free to jump in whenever you have a practical suggestion."
+        }
+      ]
+    },
+    {
+      "headword": "Jump on",
+      "baseVerb": "jump",
+      "letter": "J",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Criticize someone sharply or board a bus/train quickly",
+          "meaningBn": "কারও ভুলের ওপর তীব্র সমালোচনা করা বা দ্রুত গাড়িতে উঠে পড়া",
+          "example": "Reporters immediately jumped on the candidate's careless remark."
+        }
+      ]
+    },
+    {
+      "headword": "Keep at",
+      "baseVerb": "keep",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Continue working steadily and persistently at a difficult task",
+          "meaningBn": "কঠিন কাজে লেগে থাকা; হাল না ছেড়ে চেষ্টা চালিয়ে যাওয়া",
+          "example": "Mathematics feels tough at first, but if you keep at it, fluency follows."
+        }
+      ]
+    },
+    {
+      "headword": "Keep away (from)",
+      "baseVerb": "keep",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stay at a safe distance or avoid something harmful",
+          "meaningBn": "দূরে থাকা বা এড়িয়ে চলা",
+          "example": "Keep away from exposed electrical wires during heavy monsoon rain."
+        }
+      ]
+    },
+    {
+      "headword": "Keep back",
+      "baseVerb": "keep",
+      "letter": "K",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Conceal or withhold information or money",
+          "meaningBn": "কারও কাছ থেকে তথ্য বা পাওনা গোপন করা বা আটকে রাখা",
+          "example": "A true friend should not keep back vital facts in times of trouble."
+        },
+        {
+          "meaningEn": "Stay at a distance behind a barrier, or restrain emotions/crowds",
+          "meaningBn": "পিছনে সরে থাকা বা ভিড়/আবেগ সংবরণ করে রাখা",
+          "example": "Security guards asked spectators to keep back behind the yellow line."
+        }
+      ]
+    },
+    {
+      "headword": "Keep down",
+      "baseVerb": "keep",
+      "letter": "K",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Control, suppress, or limit the growth or level of something",
+          "meaningBn": "দমন করা, নিয়ন্ত্রণ করা বা বৃদ্ধির মাত্রা কম রাখা",
+          "example": "I need an eco-friendly spray to keep down the weeds in the garden."
+        },
+        {
+          "meaningEn": "Keep food in the stomach without vomiting",
+          "meaningBn": "বমি না করে খাবার পেটে ধরে রাখতে পারা",
+          "example": "With severe nausea, the patient could barely keep down clear broth."
+        }
+      ]
+    },
+    {
+      "headword": "Keep from",
+      "baseVerb": "keep",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Prevent oneself or someone from doing something",
+          "meaningBn": "বিরত রাখা বা আটকে রাখা",
+          "example": "Seeing the funny cartoon, she could hardly keep from smiling."
+        }
+      ]
+    },
+    {
+      "headword": "Keep in",
+      "baseVerb": "keep",
+      "letter": "K",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Confine someone indoors, in detention, or in custody",
+          "meaningBn": "ভেতরে বা হেফাজতে আটকে রাখা",
+          "example": "The suspect was kept in police custody pending further questioning."
+        },
+        {
+          "meaningEn": "Stay on friendly terms with someone (keep in with)",
+          "meaningBn": "কারও সাথে সুসম্পর্ক বজায় রাখা",
+          "example": "It is wise to keep in with experienced mentors in your field."
+        }
+      ]
+    },
+    {
+      "headword": "Keep off",
+      "baseVerb": "keep",
+      "letter": "K",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Stay away from a place, surface, or topic, or fail to start (of rain)",
+          "meaningBn": "দূরে থাকা, প্রবেশ না করা বা বৃষ্টি না নামা",
+          "example": "I hope the rain keeps off for our outdoor picnic tomorrow."
+        },
+        {
+          "meaningEn": "Avoid eating, drinking, or touching something",
+          "meaningBn": "কোনো খাদ্য বা অভ্যাস থেকে বিরত থাকা",
+          "example": "The physician advised him to keep off greasy street food."
+        }
+      ]
+    },
+    {
+      "headword": "Keep on",
+      "baseVerb": "keep",
+      "letter": "K",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Continue doing something without stopping",
+          "meaningBn": "কোনো কাজ বিরতিহীনভাবে চালিয়ে যাওয়া",
+          "example": "Keep on walking steadily until you reach the riverbank."
+        }
+      ]
+    },
+    {
+      "headword": "Keep out (of)",
+      "baseVerb": "keep",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stay outside or prevent entry; avoid getting involved in trouble",
+          "meaningBn": "বাইরে থাকা, প্রবেশ না করা বা ঝামেলা থেকে দূরে থাকা",
+          "example": "The warning sign on the high-voltage gate read: Keep out!"
+        }
+      ]
+    },
+    {
+      "headword": "Keep to",
+      "baseVerb": "keep",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Follow a path, schedule, promise, or limit strictly",
+          "meaningBn": "নিয়ম, প্রতিশ্রুতি, সময়সূচি বা পথ কঠোরভাবে মেনে চলা",
+          "example": "Please keep to the main trail while trekking through the reserve."
+        }
+      ]
+    },
+    {
+      "headword": "Keep up",
+      "baseVerb": "keep",
+      "letter": "K",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Maintain a standard, pace, effort, or morale",
+          "meaningBn": "গতি, মান, প্রচেষ্টা বা মনোবল বজায় রাখা",
+          "example": "Well done on your mock scores; keep up the steady effort!"
+        },
+        {
+          "meaningEn": "Stay awake past one's usual bedtime",
+          "meaningBn": "ঘুমোতে না দিয়ে জাগিয়ে রাখা",
+          "example": "I hope the loud music next door did not keep you up all night."
+        }
+      ]
+    },
+    {
+      "headword": "Keep up with",
+      "baseVerb": "keep",
+      "letter": "K",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Move at the same speed as someone or stay informed about recent changes",
+          "meaningBn": "কারও সাথে তাল মিলিয়ে চলা বা সাম্প্রতিক পরিবর্তনের সাথে নিজেকে হালনাগাদ রাখা",
+          "example": "I had to jog quickly to keep up with the briskly walking guide."
+        }
+      ]
+    },
+    {
+      "headword": "Key in",
+      "baseVerb": "key",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Enter data or commands into a computer or device using a keyboard",
+          "meaningBn": "কীবোর্ডের মাধ্যমে কম্পিউটার বা যন্ত্রে তথ্য প্রবেশ করানো",
+          "example": "Key in your personal identification number carefully at the terminal."
+        }
+      ]
+    },
+    {
+      "headword": "Kick back",
+      "baseVerb": "kick",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Relax comfortably and take it easy",
+          "meaningBn": "আরাম করে বিশ্রাম নেওয়া",
+          "example": "After submitting his final thesis, he kicked back for an entire weekend."
+        }
+      ]
+    },
+    {
+      "headword": "Kick in",
+      "baseVerb": "kick",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Start taking effect or operating (of medicine, rules, or an engine)",
+          "meaningBn": "কার্যকর হওয়া শুরু করা (ওষুধ, নিয়ম বা যন্ত্র)",
+          "example": "The painkiller took twenty minutes to kick in."
+        },
+        {
+          "meaningEn": "Contribute money to a shared fund",
+          "meaningBn": "যৌথ তহবিলে টাকা দেওয়া",
+          "example": "Every member kicked in five hundred taka for the community library."
+        }
+      ]
+    },
+    {
+      "headword": "Kick off",
+      "baseVerb": "kick",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Begin a football match, event, meeting, or campaign",
+          "meaningBn": "খেলা, সভা বা অনুষ্ঠান শুরু হওয়া বা করা",
+          "example": "The international book fair will kick off at 10 a.m. tomorrow."
+        },
+        {
+          "meaningEn": "Remove shoes quickly with one's feet without bending down",
+          "meaningBn": "হাত না লাগিয়ে পা ঝেড়ে দ্রুত জুতা বা স্যান্ডেল খুলে ফেলা",
+          "example": "He walked in tired, kicked off his dusty shoes by the mat, and sat down."
+        }
+      ]
+    },
+    {
+      "headword": "Kick out",
+      "baseVerb": "kick",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Expel or force someone to leave a place or group",
+          "meaningBn": "জোর করে বের করে দেওয়া বা বহিষ্কার করা",
+          "example": "The unruly spectator was kicked out of the stadium by security."
+        }
+      ]
+    },
+    {
+      "headword": "Knock down",
+      "baseVerb": "knock",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Demolish a building or strike someone down with a vehicle or blow",
+          "meaningBn": "ভবন ভেঙে ফেলা বা ধাক্কা দিয়ে মাটিতে ফেলে দেওয়া",
+          "example": "The city council decided to knock down the unsafe dilapidated structure."
+        },
+        {
+          "meaningEn": "Reduce a price significantly",
+          "meaningBn": "মূল্য অনেকটা কমিয়ে দেওয়া",
+          "example": "During the clearance sale, winter jackets were knocked down by forty percent."
+        },
+        {
+          "meaningEn": "Sell an item at an auction to the highest bidder",
+          "meaningBn": "নিলামে সর্বোচ্চ দরদাতার কাছে বিক্রি করা",
+          "example": "The rare manuscript was knocked down to a university museum."
+        }
+      ]
+    },
+    {
+      "headword": "Knock off",
+      "baseVerb": "knock",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stop working for the day (informal)",
+          "meaningBn": "দিনের কাজ শেষ করে ছুটি করা",
+          "example": "Most factory workers knock off at six o'clock in the evening."
+        },
+        {
+          "meaningEn": "Deduct an amount from a price or produce quickly",
+          "meaningBn": "দাম থেকে কিছু ছাড় দেওয়া বা দ্রুত তৈরি করে ফেলা",
+          "example": "The bookseller knocked fifty taka off the bill for regular students."
+        },
+        {
+          "meaningEn": "Steal or illegally copy branded goods",
+          "meaningBn": "চুরি করা বা নকল পণ্য তৈরি করা",
+          "example": "Customs seized a shipment of knocked-off designer watches."
+        }
+      ]
+    },
+    {
+      "headword": "Knock out",
+      "baseVerb": "knock",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Render someone unconscious by a blow or medication",
+          "meaningBn": "আঘাতে বা ওষুধে অচেতন করে ফেলা",
+          "example": "The champion knocked out his challenger in the fourth round."
+        },
+        {
+          "meaningEn": "Eliminate a team or competitor from a tournament",
+          "meaningBn": "প্রতিযোগিতা থেকে কোনো দলকে বাদ করে দেওয়া",
+          "example": "An upset defeat knocked the defending champions out in the quarterfinals."
+        },
+        {
+          "meaningEn": "Exhaust completely or amaze someone",
+          "meaningBn": "পুরোপুরি ক্লান্ত করে দেওয়া বা মুগ্ধ করা",
+          "example": "Moving furniture all afternoon completely knocked me out."
+        }
+      ]
+    },
+    {
+      "headword": "Knock over",
+      "baseVerb": "knock",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Hit something accidentally and cause it to fall",
+          "meaningBn": "ধাক্কা লেগে উল্টে ফেলে দেওয়া",
+          "example": "Be careful not to knock over the ink bottle on the crowded desk."
+        }
+      ]
+    },
+    {
+      "headword": "Knuckle down",
+      "baseVerb": "knuckle",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Begin working or studying seriously and diligently",
+          "meaningBn": "আড্ডা ছেড়ে পুরো মনোযোগ দিয়ে পড়াশোনা বা কাজে লেগে পড়া",
+          "example": "With finals only three weeks away, it is time to knuckle down."
+        }
+      ]
+    },
+    {
+      "headword": "Lash out (at)",
+      "baseVerb": "lash",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Suddenly attack someone physically or criticize fiercely in anger",
+          "meaningBn": "হঠাৎ ক্ষিপ্ত হয়ে শারীরিক আক্রমণ বা তীব্র ভাষায় আক্রমণ করা",
+          "example": "Stressed by the defeat, the coach lashed out at the match officials."
+        }
+      ]
+    },
+    {
+      "headword": "Latch on (to)",
+      "baseVerb": "latch",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Understand an idea or recognize its value",
+          "meaningBn": "কোনো ধারণা বা সুযোগ বুঝতে পেরে তা আঁকড়ে ধরা",
+          "example": "Educators quickly latched on to the benefits of interactive flashcard drills."
+        },
+        {
+          "meaningEn": "Attach oneself persistently to another person",
+          "meaningBn": "কাউকে না ছেড়ে পিছু লেগে থাকা",
+          "example": "A stray puppy latched on to the hikers for two miles."
+        }
+      ]
+    },
+    {
+      "headword": "Laugh off",
+      "baseVerb": "laugh",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Dismiss an embarrassment, threat, or criticism with a laugh",
+          "meaningBn": "বিব্রতকর পরিস্থিতি বা সমালোচনা হেসে উড়িয়ে দেওয়া",
+          "example": "He tried to laugh off his slip of the tongue and continued the presentation."
+        }
+      ]
+    },
+    {
+      "headword": "Lay aside",
+      "baseVerb": "lay",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Put something down temporarily, or set aside differences/savings",
+          "meaningBn": "কিছুক্ষণের জন্য সরিয়ে রাখা বা মতভেদ ভুলে একপাশে রাখা",
+          "example": "Both leaders agreed to lay aside personal differences for the public good."
+        }
+      ]
+    },
+    {
+      "headword": "Lay by",
+      "baseVerb": "lay",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Save money or supplies carefully for future needs",
+          "meaningBn": "ভবিষ্যতের প্রয়োজনে অর্থ বা সামগ্রী সঞ্চয় করে রাখা",
+          "example": "Wise earners always lay by a portion of their income for emergencies."
+        }
+      ]
+    },
+    {
+      "headword": "Lay down",
+      "baseVerb": "lay",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Establish a strict rule, law, or standard officially",
+          "meaningBn": "কঠোর নিয়ম, নীতি বা শর্ত প্রণয়ন ও নির্ধারণ করা",
+          "example": "The safety board laid down clear guidelines for chemical storage."
+        },
+        {
+          "meaningEn": "Surrender weapons or sacrifice one's life (lay down one's arms/life)",
+          "meaningBn": "অস্ত্র সমর্পণ করা বা জীবন উৎসর্গ করা",
+          "example": "Brave patriots laid down their lives to secure national freedom."
+        },
+        {
+          "meaningEn": "Put down something one is carrying",
+          "meaningBn": "হাতে থাকা জিনিস নিচে নামিয়ে রাখা",
+          "example": "Lay down the heavy crates gently on the wooden pallet."
+        }
+      ]
+    },
+    {
+      "headword": "Lay in",
+      "baseVerb": "lay",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Store up a stock of food, fuel, or supplies for future use",
+          "meaningBn": "ভবিষ্যতের জন্য খাদ্য বা রসদ মজুত করে রাখা",
+          "example": "Island residents laid in extra rice and kerosene before the cyclone season."
+        }
+      ]
+    },
+    {
+      "headword": "Lay into",
+      "baseVerb": "lay",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Attack or criticize someone violently and relentlessly",
+          "meaningBn": "প্রচণ্ডভাবে প্রহার করা বা তীব্র ভাষায় তুলোধুনো করা",
+          "example": "Editorial columnists laid into the ministry over the delayed flood relief."
+        }
+      ]
+    },
+    {
+      "headword": "Lay off",
+      "baseVerb": "lay",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Dismiss workers temporarily or permanently due to lack of work",
+          "meaningBn": "কাজ না থাকায় বা আর্থিক সংকটে কর্মী ছাঁটাই করা বা সাময়িক অব্যাহতি দেওয়া",
+          "example": "Due to the financial crisis, factories were forced to lay off thirty workers."
+        },
+        {
+          "meaningEn": "Stop doing or consuming something harmful (informal)",
+          "meaningBn": "ক্ষতিকর কোনো অভ্যাস বা বিরক্তিকর আচরণ বন্ধ করা",
+          "example": "Lay off the salty snacks if you want to keep your blood pressure steady."
+        }
+      ]
+    },
+    {
+      "headword": "Lay out",
+      "baseVerb": "lay",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Arrange items neatly or design the layout of a garden, page, or town",
+          "meaningBn": "সাজিয়ে রাখা বা নকশা ও বিন্যাস তৈরি করা",
+          "example": "She laid out all the surgical instruments on a clean tray."
+        },
+        {
+          "meaningEn": "Explain a plan, argument, or proposal clearly and systematically",
+          "meaningBn": "পরিকল্পনা বা যুক্তি সুস্পষ্টভাবে তুলে ধরা",
+          "example": "The white paper lays out a ten-year roadmap for renewable energy."
+        },
+        {
+          "meaningEn": "Spend a considerable sum of money",
+          "meaningBn": "উল্লেখযোগ্য পরিমাণ অর্থ ব্যয় করা",
+          "example": "They had to lay out a huge sum to repair the storm-damaged roof."
+        }
+      ]
+    },
+    {
+      "headword": "Lay up",
+      "baseVerb": "lay",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Force someone to stay in bed through illness or injury (passive: laid up)",
+          "meaningBn": "অসুস্থতা বা আঘাতের কারণে শয্যাশায়ী হওয়া",
+          "example": "A sprained ankle kept the striker laid up for nearly a month."
+        }
+      ]
+    },
+    {
+      "headword": "Lead on",
+      "baseVerb": "lead",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Deceive someone into believing something untrue (especially false affection or hope)",
+          "meaningBn": "মিথ্যা আশা বা বিভ্রান্তিকর আশ্বাস দিয়ে প্রতারিত করা",
+          "example": "Do not lead him on with vague promises if the job is already filled."
+        }
+      ]
+    },
+    {
+      "headword": "Lead to",
+      "baseVerb": "lead",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Cause or result in a particular outcome, or form a path toward a place",
+          "meaningBn": "কোনো ফলাফল ডেকে আনা বা কোনো স্থানে নিয়ে যাওয়া",
+          "example": "Prolonged sleep deprivation often leads to poor concentration."
+        }
+      ]
+    },
+    {
+      "headword": "Lead up to",
+      "baseVerb": "lead",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Precede and prepare the way for an important event",
+          "meaningBn": "কোনো বড় ঘটনার পূর্বসূচনা বা ক্ষেত্র প্রস্তুত করা",
+          "example": "Tension grew steadily in the weeks leading up to the championship final."
+        }
+      ]
+    },
+    {
+      "headword": "Leak out",
+      "baseVerb": "leak",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become secretly known to the public despite efforts to hide it",
+          "meaningBn": "গোপন তথ্য ফাঁস হয়ে প্রকাশ্যে চলে আসা",
+          "example": "Details of the confidential audit somehow leaked out to the press."
+        }
+      ]
+    },
+    {
+      "headword": "Lean on",
+      "baseVerb": "lean",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Rely on someone for emotional or practical support",
+          "meaningBn": "সহায়তা বা মানসিক আশ্রয়ের জন্য কারও ওপর নির্ভর করা",
+          "example": "During difficult times, we all need trusted friends we can lean on."
+        },
+        {
+          "meaningEn": "Put unfair pressure on someone to force compliance",
+          "meaningBn": "কারও ওপর অন্যায়ভাবে চাপ সৃষ্টি করা",
+          "example": "Local brokers leaned on the witness to alter his statement."
+        }
+      ]
+    },
+    {
+      "headword": "Leave behind",
+      "baseVerb": "leave",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Forget to take something, or leave someone/something in the past",
+          "meaningBn": "ভুলে ফেলে আসা বা পেছনে ফেলে যাওয়া",
+          "example": "Check under your seat so you do not leave behind your umbrella."
+        },
+        {
+          "meaningEn": "Outdistance competitors or produce a lasting legacy",
+          "meaningBn": "প্রতিদ্বন্দ্বীদের পেছনে ফেলে এগিয়ে যাওয়া বা উত্তরাধিকার রেখে যাওয়া",
+          "example": "The great educator left behind a proud legacy of rural schools."
+        }
+      ]
+    },
+    {
+      "headword": "Leave off",
+      "baseVerb": "leave",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stop doing something or omit from a list",
+          "meaningBn": "কোনো কাজ থামানো বা তালিকা থেকে বাদ দেওয়া",
+          "example": "Let us resume our reading right where we left off yesterday."
+        }
+      ]
+    },
+    {
+      "headword": "Leave out",
+      "baseVerb": "leave",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Omit or exclude someone or something intentionally or by mistake",
+          "meaningBn": "বাদ দেওয়া বা অন্তর্ভুক্ত না করা",
+          "example": "Be careful not to leave out any candidate's name from the final roll."
+        }
+      ]
+    },
+    {
+      "headword": "Leave over",
+      "baseVerb": "leave",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Remain unused after the rest has been eaten, spent, or dealt with",
+          "meaningBn": "খরচ বা ব্যবহারের পর অবশিষ্ট থাকা",
+          "example": "We can refrigerate whatever curry is left over for tomorrow's lunch."
+        }
+      ]
+    },
+    {
+      "headword": "Let down",
+      "baseVerb": "let",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Disappoint someone by failing to fulfill a trust or promise",
+          "meaningBn": "প্রত্যাশা ভঙ্গ করে হতাশ করা বা বিপদে ফেলা",
+          "example": "Please do not let me down; I am counting heavily on your support."
+        },
+        {
+          "meaningEn": "Lower something (e.g., curtains, air from a tire) or lengthen a garment",
+          "meaningBn": "নিচে নামানো, বাতাস ছেড়ে দেওয়া বা পোশাকের ঝুল বাড়ানো",
+          "example": "Someone had mischievously let down the rear tire of his bicycle."
+        }
+      ]
+    },
+    {
+      "headword": "Let go (of)",
+      "baseVerb": "let",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Release one's physical grip on something",
+          "meaningBn": "হাতের মুঠো বা বাঁধন ছেড়ে দেওয়া",
+          "example": "Hold the rope tight and do not let go until you reach the bank."
+        },
+        {
+          "meaningEn": "Dismiss employees due to financial cuts or move on from past grief",
+          "meaningBn": "কর্মী ছাঁটাই করা বা অতীতের কষ্ট ভুলে এগিয়ে যাওয়া",
+          "example": "The struggling startup had to let go of ten contract staff last quarter."
+        }
+      ]
+    },
+    {
+      "headword": "Let in",
+      "baseVerb": "let",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Allow someone or light/air/water to enter",
+          "meaningBn": "ভেতরে প্রবেশ করতে দেওয়া",
+          "example": "Open the eastern blinds to let in the morning sunlight."
+        }
+      ]
+    },
+    {
+      "headword": "Let in on",
+      "baseVerb": "let",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Share a secret or confidential plan with someone",
+          "meaningBn": "কোনো গোপন বিষয় বা পরিকল্পনার কথা কাউকে জানানো",
+          "example": "Only three senior engineers were let in on the product launch date."
+        }
+      ]
+    },
+    {
+      "headword": "Let off",
+      "baseVerb": "let",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Excuse someone from punishment or a required duty",
+          "meaningBn": "শাস্তি বা দায়িত্ব থেকে রেহাই বা মাফ দেওয়া",
+          "example": "Since it was his first offense, the magistrate let him off with a warning."
+        },
+        {
+          "meaningEn": "Fire a gun or detonate fireworks/explosives",
+          "meaningBn": "গুলি ছোড়া বা আতশবাজি ফোটানো",
+          "example": "Joyful fans let off firecrackers outside the stadium after the win."
+        }
+      ]
+    },
+    {
+      "headword": "Let on",
+      "baseVerb": "let",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Reveal a secret or pretend to know/feel something",
+          "meaningBn": "গোপন কথা প্রকাশ করা বা ভান করা",
+          "example": "Even though he knew the surprise party plan, he never let on."
+        }
+      ]
+    },
+    {
+      "headword": "Let out",
+      "baseVerb": "let",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Allow a person or animal to leave an enclosed space",
+          "meaningBn": "বাইরে বের হতে দেওয়া",
+          "example": "Open the back door and let the cat out into the garden."
+        },
+        {
+          "meaningEn": "Emit a sound such as a sigh, scream, or groan",
+          "meaningBn": "দীর্ঘশ্বাস, চিৎকার বা আর্তনাদ ছাড়া",
+          "example": "She let out a huge sigh of relief when she saw her name on the merit list."
+        },
+        {
+          "meaningEn": "Rent out a house, room, or shop to a tenant",
+          "meaningBn": "বাড়ি বা ঘর ভাড়া দেওয়া",
+          "example": "They decided to let out the ground-floor apartment to university students."
+        },
+        {
+          "meaningEn": "Reveal a secret accidentally or make clothing wider",
+          "meaningBn": "গোপন কথা ফাঁস করে দেওয়া বা পোশাক ঢিলা করা",
+          "example": "Do not let out a single word about the scholarship until it is official."
+        }
+      ]
+    },
+    {
+      "headword": "Let up",
+      "baseVerb": "let",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become less intense or stop (of rain, wind, pressure, or effort)",
+          "meaningBn": "তীব্রতা কমা বা থামা (বৃষ্টি, ঝড় বা চাপ)",
+          "example": "The monsoon downpour did not let up for six consecutive hours."
+        }
+      ]
+    },
+    {
+      "headword": "Level off / out",
+      "baseVerb": "level",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stop rising or falling and remain steady (of prices, planes, or growth)",
+          "meaningBn": "ওঠানামা থেমে স্থিতিশীল হওয়া",
+          "example": "After rising sharply all spring, inflation finally began to level off."
+        }
+      ]
+    },
+    {
+      "headword": "Lie down",
+      "baseVerb": "lie",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Rest horizontally on a bed or sofa",
+          "meaningBn": "বিছানা বা সোফায় শুয়ে বিশ্রাম নেওয়া",
+          "example": "Go lie down for half an hour if your migraine is getting worse."
+        }
+      ]
+    },
+    {
+      "headword": "Lie in",
+      "baseVerb": "lie",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stay in bed later than usual in the morning, or consist of (formal: lie in)",
+          "meaningBn": "সকালে দেরি করে ঘুম থেকে ওঠা; কোনো কিছুর মধ্যে নিহিত থাকা",
+          "example": "True greatness lies in quiet humility and service to others."
+        }
+      ]
+    },
+    {
+      "headword": "Light up",
+      "baseVerb": "light",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become bright with light, or illuminate an area",
+          "meaningBn": "আলোয় আলোকিত হওয়া বা করা",
+          "example": "Lanterns lit up the courtyard throughout the festival evening."
+        },
+        {
+          "meaningEn": "Become suddenly joyful and animated (of a face or eyes)",
+          "meaningBn": "আনন্দে মুখ বা চোখ উজ্জ্বল হয়ে ওঠা",
+          "example": "Her face lit up the moment she read the acceptance letter."
+        }
+      ]
+    },
+    {
+      "headword": "Line up",
+      "baseVerb": "line",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Form a queue or arrange people/objects in a straight row",
+          "meaningBn": "সারিবদ্ধভাবে দাঁড়ানো বা সাজানো",
+          "example": "Students lined up neatly outside the auditorium before the ceremony."
+        },
+        {
+          "meaningEn": "Arrange or secure speakers, sponsors, or events in advance",
+          "meaningBn": "আগে থেকেই বক্তা, পৃষ্ঠপোষক বা কর্মসূচি ঠিক করে রাখা",
+          "example": "The organizers have lined up three renowned scientists for the symposium."
+        }
+      ]
+    },
+    {
+      "headword": "Link up (with)",
+      "baseVerb": "link",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Connect or join together with another person, group, or system",
+          "meaningBn": "অন্য দল, ব্যক্তি বা ব্যবস্থার সাথে যুক্ত হওয়া",
+          "example": "The rural clinic linked up with the city hospital for telemedicine support."
+        }
+      ]
+    },
+    {
+      "headword": "Live by",
+      "baseVerb": "live",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Follow a moral principle, belief, or rule consistently in daily life",
+          "meaningBn": "কোনো নীতি বা আদর্শ মেনে জীবনযাপন করা",
+          "example": "Honesty and hard work were the core values my grandfather lived by."
+        }
+      ]
+    },
+    {
+      "headword": "Live down",
+      "baseVerb": "live",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make people forget an embarrassing mistake or disgrace over time",
+          "meaningBn": "সময়ের সাথে সাথে অতীতের বিব্রতকর ভুল বা কলঙ্ক ভুলিয়ে দেওয়া",
+          "example": "He feared he would never live down scoring an own goal in the final."
+        }
+      ]
+    },
+    {
+      "headword": "Live off",
+      "baseVerb": "live",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Depend on a specific source of money, food, or someone else for survival",
+          "meaningBn": "কোনো নির্দিষ্ট আয়, খাদ্য বা অন্যের ওপর নির্ভর করে জীবনধারণ করা",
+          "example": "Many retired teachers live off a modest pension and small savings."
+        }
+      ]
+    },
+    {
+      "headword": "Live on",
+      "baseVerb": "live",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Survive by eating one main kind of food or spending a certain amount",
+          "meaningBn": "কোনো নির্দিষ্ট খাবার খেয়ে বা সীমিত আয়ে জীবন কাটানো",
+          "example": "During fieldwork, researchers mostly lived on rice, lentils, and fruit."
+        },
+        {
+          "meaningEn": "Continue to exist or be remembered after death",
+          "meaningBn": "মৃত্যুর পরও মানুষের স্মৃতিতে বেঁচে থাকা",
+          "example": "Great poets live on through the timeless verses they leave behind."
+        }
+      ]
+    },
+    {
+      "headword": "Live out",
+      "baseVerb": "live",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Spend the rest of one's life in a place, or fulfill a cherished dream",
+          "meaningBn": "জীবনের বাকি সময় কাটানো বা লালিত স্বপ্ন বাস্তবায়ন করা",
+          "example": "She hopes to live out her retirement years gardening in Sylhet."
+        }
+      ]
+    },
+    {
+      "headword": "Live through",
+      "baseVerb": "live",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Survive and endure a very difficult historical event or crisis",
+          "meaningBn": "ভয়াবহ সংকট, যুদ্ধ বা দুর্যোগের মধ্য দিয়ে বেঁচে থাকা",
+          "example": "Our grandparents lived through both famine and war with quiet resilience."
+        }
+      ]
+    },
+    {
+      "headword": "Live up to",
+      "baseVerb": "live",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Be as good as expected; fulfill claims, standards, or a reputation",
+          "meaningBn": "প্রত্যাশামতো বা সুনাম অনুযায়ী মান বজায় রাখা",
+          "example": "Sadly, this expensive product does not live up to the claims in the advertisement."
+        }
+      ]
+    },
+    {
+      "headword": "Lock in",
+      "baseVerb": "lock",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Secure a fixed price, rate, or agreement, or shut someone inside",
+          "meaningBn": "নির্দিষ্ট দাম/চুক্তি চূড়ান্ত করা বা তালাবদ্ধ করে ভেতরে রাখা",
+          "example": "Borrowers rushed to lock in low fixed interest rates before the hike."
+        }
+      ]
+    },
+    {
+      "headword": "Lock out",
+      "baseVerb": "lock",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Prevent someone from entering a building or computer account",
+          "meaningBn": "তালা দিয়ে বাইরে আটকে রাখা বা প্রবেশাধিকার বন্ধ করা",
+          "example": "Three wrong password attempts will lock you out of your online banking account."
+        }
+      ]
+    },
+    {
+      "headword": "Lock up",
+      "baseVerb": "lock",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Secure all doors and windows of a house or shop with locks",
+          "meaningBn": "দরজা-জানালা ভালোভাবে তালাবদ্ধ করা",
+          "example": "Make sure you lock up the laboratory carefully before leaving at night."
+        },
+        {
+          "meaningEn": "Put someone in prison or lock valuables in a safe",
+          "meaningBn": "কারাগারে বা নিরাপদ স্থানে আটকে রাখা",
+          "example": "Lock up your passport and cash inside the hotel safe."
+        }
+      ]
+    },
+    {
+      "headword": "Log in / on",
+      "baseVerb": "log",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Sign into a computer system, website, or application using credentials",
+          "meaningBn": "ব্যবহারকারীর নাম ও পাসওয়ার্ড দিয়ে কম্পিউটার বা ওয়েবসাইটে প্রবেশ করা",
+          "example": "Students must log in to the university portal to download their admit cards."
+        }
+      ]
+    },
+    {
+      "headword": "Log out / off",
+      "baseVerb": "log",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Exit a computer session or online account safely",
+          "meaningBn": "কম্পিউটার সেশন বা অনলাইন অ্যাকাউন্ট থেকে প্রস্থান করা",
+          "example": "Always log out of your email account when using a public library computer."
+        }
+      ]
+    },
+    {
+      "headword": "Look after",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Take care of someone or something; attend to",
+          "meaningBn": "দেখাশোনা করা বা যত্ন নেওয়া",
+          "example": "Everybody should look after their aging parents with warmth and respect."
+        }
+      ]
+    },
+    {
+      "headword": "Look ahead",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Think about and plan for the future",
+          "meaningBn": "ভবিষ্যতের দিকে তাকিয়ে আগাম পরিকল্পনা করা",
+          "example": "Wise policymakers look ahead twenty years rather than just one budget cycle."
+        }
+      ]
+    },
+    {
+      "headword": "Look around / round",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Walk through a place to inspect it or search for something",
+          "meaningBn": "চারপাশে ঘুরে দেখা বা খোঁজা",
+          "example": "Let us look around the campus museum before our afternoon train."
+        }
+      ]
+    },
+    {
+      "headword": "Look at",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Direct one's eyes toward someone or something; gaze",
+          "meaningBn": "কোনো কিছুর দিকে তাকানো",
+          "example": "Looking directly at the midday sun can permanently damage your eyes."
+        },
+        {
+          "meaningEn": "Examine, consider, or inspect a problem or document",
+          "meaningBn": "পরীক্ষা করে দেখা বা বিবেচনা করা",
+          "example": "Could the technician look at this noisy printer sometime today?"
+        }
+      ]
+    },
+    {
+      "headword": "Look back (on)",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Think about and reflect on past events or memories",
+          "meaningBn": "অতীতের ঘটনা বা স্মৃতির দিকে ফিরে তাকানো",
+          "example": "Years later, she looked back on her university days with deep fondness."
+        }
+      ]
+    },
+    {
+      "headword": "Look down on / upon",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Despise or regard someone as inferior",
+          "meaningBn": "ঘৃণা করা, তুচ্ছতাচ্ছিল্য করা বা ছোট করে দেখা",
+          "example": "The privileged should never look down upon the poor or less fortunate."
+        }
+      ]
+    },
+    {
+      "headword": "Look for",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Search for or try to find someone or something",
+          "meaningBn": "খোঁজা বা সন্ধান করা",
+          "example": "He could not find his fountain pen, so he started looking for it everywhere."
+        }
+      ]
+    },
+    {
+      "headword": "Look forward to",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Expect with pleasure; eagerly anticipate (followed by noun or V-ing)",
+          "meaningBn": "সাদরে প্রত্যাশা করা বা আগ্রহভরে অপেক্ষা করা",
+          "example": "I am looking forward to meeting the research team next Monday."
+        }
+      ]
+    },
+    {
+      "headword": "Look in (on)",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make a short casual visit to check on someone",
+          "meaningBn": "অল্প সময়ের জন্য ঢুঁ মেরে কারও খোঁজখবর নেওয়া",
+          "example": "Our neighbor kindly looked in on my grandmother while we were away."
+        }
+      ]
+    },
+    {
+      "headword": "Look into",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Investigate or examine a problem, crime, or complaint carefully",
+          "meaningBn": "তদন্ত করা বা খতিয়ে দেখা",
+          "example": "The police are looking into the theft at the municipal archive."
+        }
+      ]
+    },
+    {
+      "headword": "Look like",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Resemble someone or something in appearance; seem likely",
+          "meaningBn": "দেখতে একই রকম হওয়া বা সম্ভাব্য মনে হওয়া",
+          "example": "Certain marine sponges look like delicate underwater plants."
+        }
+      ]
+    },
+    {
+      "headword": "Look on / upon",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Regard or consider someone or something in a particular way",
+          "meaningBn": "কোনো দৃষ্টিতে দেখা বা বিবেচনা করা",
+          "example": "We should persuade humanity to look upon global challenges in a spirit of unity."
+        },
+        {
+          "meaningEn": "Watch an event happen without getting involved",
+          "meaningBn": "নীরব দর্শক হিসেবে দাঁড়িয়ে দেখা",
+          "example": "Instead of helping, several bystanders merely looked on."
+        }
+      ]
+    },
+    {
+      "headword": "Look out",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Be careful, watch out, or stay alert for danger",
+          "meaningBn": "সতর্ক হওয়া বা সাবধান থাকা",
+          "example": "Look out! A speeding truck is turning the blind corner."
+        }
+      ]
+    },
+    {
+      "headword": "Look out for",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Watch attentively for danger or an opportunity; take care of someone",
+          "meaningBn": "সতর্ক দৃষ্টি রাখা, খোঁজ রাখা বা কারও কল্যাণ দেখা",
+          "example": "Airport security advised travelers to look out for unattended baggage."
+        }
+      ]
+    },
+    {
+      "headword": "Look over",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Examine, inspect, or review documents or property",
+          "meaningBn": "পরীক্ষা করে দেখা বা পর্যালোচনা করা",
+          "example": "The university professors will look over the admission answer scripts."
+        }
+      ]
+    },
+    {
+      "headword": "Look through",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Read or browse quickly through pages, files, or items",
+          "meaningBn": "দ্রুত চোখ বুলিয়ে দেখা বা খুঁজে দেখা",
+          "example": "I looked through all my desk drawers, yet I could not find the receipt."
+        },
+        {
+          "meaningEn": "Pretend not to see or recognize someone deliberately",
+          "meaningBn": "চিনেও না চেনার ভান করে এড়িয়ে যাওয়া",
+          "example": "She walked right past me in the corridor and looked straight through me."
+        }
+      ]
+    },
+    {
+      "headword": "Look to",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Pay attention to or ensure something is handled properly",
+          "meaningBn": "মনোযোগ দেওয়া বা সচেষ্ট হওয়া",
+          "example": "Look to it that such a careless safety lapse does not happen again."
+        },
+        {
+          "meaningEn": "Rely on or expect help, guidance, or leadership from someone",
+          "meaningBn": "কারও দিকে সাহায্যের বা দিকনির্দেশনার জন্য তাকিয়ে থাকা",
+          "example": "Junior analysts look to senior engineers for mentorship."
+        }
+      ]
+    },
+    {
+      "headword": "Look up",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Search for information in a dictionary, directory, or database",
+          "meaningBn": "অভিধান, তালিকা বা তথ্যসূত্রে কোনো শব্দ বা তথ্য খুঁজে বের করা",
+          "example": "If you do not know the meaning of a word, look it up in a dictionary."
+        },
+        {
+          "meaningEn": "Improve or get better (of business, health, or the economy)",
+          "meaningBn": "অবস্থা বা মূল্যের উন্নতি হওয়া; বেড়ে ওঠা",
+          "example": "After a prolonged recession, the economic outlook is finally looking up."
+        },
+        {
+          "meaningEn": "Visit or contact an old friend or relative when in town",
+          "meaningBn": "শহরে এলে পুরোনো পরিচিত কারও খোঁজ করে দেখা করা",
+          "example": "Be sure to look me up whenever your work brings you to Sylhet."
+        }
+      ]
+    },
+    {
+      "headword": "Look up to",
+      "baseVerb": "look",
+      "letter": "L",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Admire, revere, and deeply respect someone",
+          "meaningBn": "শ্রদ্ধা করা, সম্মান করা বা আদর্শ মানা",
+          "example": "A true leader must be someone whom young people can look up to."
+        }
+      ]
+    },
+    {
+      "headword": "Lose out (on / to)",
+      "baseVerb": "lose",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Miss a fair chance or be defeated by a rival",
+          "meaningBn": "সুযোগ হারানো বা প্রতিদ্বন্দ্বীর কাছে হেরে বঞ্চিত হওয়া",
+          "example": "By delaying their bid, local builders lost out on the highway contract."
+        }
+      ]
+    },
+    {
+      "headword": "Made up of",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Composed of or consisting of distinct parts or members",
+          "meaningBn": "কোনো কিছুর সমবায়ে বা সমন্বয়ে গঠিত হওয়া",
+          "example": "Bangladesh is made up of sixty-four administrative districts."
+        }
+      ]
+    },
+    {
+      "headword": "Make after",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Chase or pursue someone fleeing",
+          "meaningBn": "পশ্চাদ্ধাবন করা বা পিছু ধাওয়া করা",
+          "example": "The alert police constable made after the fleeing pickpocket."
+        }
+      ]
+    },
+    {
+      "headword": "Make away with",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Steal and escape with something valuable",
+          "meaningBn": "চুরি করে নিয়ে চম্পট দেওয়া",
+          "example": "Masked burglars made away with cash and heirloom jewelry."
+        },
+        {
+          "meaningEn": "Kill or destroy someone (often reflexive: make away with oneself)",
+          "meaningBn": "হত্যা করা বা আত্মহত্যা করা",
+          "example": "Driven by despair in the tragedy, the character made away with himself."
+        }
+      ]
+    },
+    {
+      "headword": "Make for",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Head directly toward a place or destination",
+          "meaningBn": "কোনো স্থানের উদ্দেশ্যে যাত্রা করা বা এগিয়ে যাওয়া",
+          "example": "As dark storm clouds gathered, the fishing boat made for London harbor."
+        },
+        {
+          "meaningEn": "Help produce or contribute to a positive result",
+          "meaningBn": "কোনো ভালো ফলাফল অর্জনে সহায়ক হওয়া",
+          "example": "Clear headings and white space make for a much more readable textbook."
+        }
+      ]
+    },
+    {
+      "headword": "Make from",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Manufacture from raw material whose form is chemically or physically transformed",
+          "meaningBn": "কোনো উপাদান থেকে রূপান্তরিত হয়ে তৈরি হওয়া",
+          "example": "Paper is made from wood pulp, and glass is made from silica sand."
+        }
+      ]
+    },
+    {
+      "headword": "Make into",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Transform or convert someone or something into another form",
+          "meaningBn": "এক রূপ থেকে অন্য রূপে পরিণত করা",
+          "example": "They renovated the abandoned railway depot and made it into a public library."
+        }
+      ]
+    },
+    {
+      "headword": "Make of",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Construct from material whose original nature remains visible",
+          "meaningBn": "কোনো উপাদান দ্বারা তৈরি হওয়া (যেখানে মূল উপাদানটি স্পষ্ট থাকে)",
+          "example": "This classic dining table is made of solid teak wood."
+        },
+        {
+          "meaningEn": "Understand, think, or form an opinion about someone or something",
+          "meaningBn": "কোনো বিষয়ে ধারণা করা বা অর্থ বুঝতে পারা",
+          "example": "What do you make of the central bank's latest interest rate decision?"
+        }
+      ]
+    },
+    {
+      "headword": "Make off (with)",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Escape hurriedly, often carrying stolen goods",
+          "meaningBn": "চুরি করে বা দ্রুত পালিয়ে যাওয়া",
+          "example": "The snatchers made off with the traveler's luggage on a motorbike."
+        }
+      ]
+    },
+    {
+      "headword": "Make out",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Understand, discern, or read with difficulty",
+          "meaningBn": "বুঝতে পারা, উপলব্ধি করা বা কষ্টে পড়তে পারা",
+          "example": "Through the torrential rain, I could barely make out the highway signs."
+        },
+        {
+          "meaningEn": "Prove, claim, or pretend something to be true",
+          "meaningBn": "প্রমাণ করা বা মিথ্যা দাবি করা",
+          "example": "He tried to make out that he had worked on the report all alone."
+        },
+        {
+          "meaningEn": "Write out a check, receipt, or official list",
+          "meaningBn": "চেক, রসিদ বা তালিকা লিখে প্রস্তুত করা",
+          "example": "Please make out the bank draft payable to the University Treasurer."
+        }
+      ]
+    },
+    {
+      "headword": "Make over",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Renovate, improve, or transform the appearance or image of something",
+          "meaningBn": "চেহারা, ভাবমূর্তি বা রূপ সংস্কার ও উন্নত করা",
+          "example": "The newly elected mayor needs to make over his administration's public image."
+        },
+        {
+          "meaningEn": "Legally transfer ownership of money or property to someone",
+          "meaningBn": "আইনগতভাবে সম্পত্তি বা অর্থ অন্যের নামে হস্তান্তর করা",
+          "example": "Before retiring, he made over the family farmhouse to his daughter."
+        }
+      ]
+    },
+    {
+      "headword": "Make up",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Invent a story, excuse, or lie",
+          "meaningBn": "গল্প, অজুহাত বা মিথ্যা বানিয়ে বলা",
+          "example": "Have you ever had to make up an excuse for arriving late to a lecture?"
+        },
+        {
+          "meaningEn": "Form, constitute, or compose a whole",
+          "meaningBn": "পূর্ণ অংশ গঠন করা",
+          "example": "Women make up nearly half of the incoming medical school class."
+        },
+        {
+          "meaningEn": "Complete a missing amount or catch up on missed work",
+          "meaningBn": "ঘাটতি পূরণ করা বা ক্ষতি পুষিয়ে নেওয়া",
+          "example": "I still need five hundred taka to make up the required deposit."
+        },
+        {
+          "meaningEn": "Reconcile after a quarrel or argument",
+          "meaningBn": "ঝগড়ার পর মিটমাট করে নেওয়া",
+          "example": "The two brothers argued all morning, but they made up before dinner."
+        },
+        {
+          "meaningEn": "Apply cosmetics to the face",
+          "meaningBn": "সাজসজ্জা বা প্রসাধন করা",
+          "example": "Stage actors take forty minutes to make up before the curtain rises."
+        }
+      ]
+    },
+    {
+      "headword": "Make up for",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Compensate for a loss, defect, or past failure",
+          "meaningBn": "ক্ষতিপূরণ দেওয়া বা ঘাটতি পুষিয়ে দেওয়া",
+          "example": "The breathtaking mountain scenery more than made up for the rough roads."
+        }
+      ]
+    },
+    {
+      "headword": "Make up one's mind",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Decide firmly after considering options; resolve",
+          "meaningBn": "মনস্থির করা বা চূড়ান্ত সিদ্ধান্ত নেওয়া",
+          "example": "I have finally made up my mind to sit for the civil service exam."
+        }
+      ]
+    },
+    {
+      "headword": "Make up to",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Flatter or act overly friendly to gain favor",
+          "meaningBn": "সুবিধা আদায়ের জন্য কারও তোষামোদ করা বা মন জোগানো",
+          "example": "He kept making up to the new supervisor before annual appraisals."
+        }
+      ]
+    },
+    {
+      "headword": "Map out",
+      "baseVerb": "map",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Plan something carefully and in detail",
+          "meaningBn": "বিস্তারিতভাবে কোনো পরিকল্পনা বা রূপরেখা তৈরি করা",
+          "example": "Before starting preparation, map out a realistic six-month study schedule."
+        }
+      ]
+    },
+    {
+      "headword": "Mark down",
+      "baseVerb": "mark",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Reduce the price of goods in a store",
+          "meaningBn": "পণ্যের বিক্রয়মূল্য কমিয়ে দেওয়া",
+          "example": "Seasonal stationery items were marked down by thirty percent."
+        },
+        {
+          "meaningEn": "Give a student a lower grade or write down notes quickly",
+          "meaningBn": "পরীক্ষায় নম্বর কেটে নেওয়া বা দ্রুত লিখে রাখা",
+          "example": "Examiners mark down essays that ignore the word limit."
+        }
+      ]
+    },
+    {
+      "headword": "Mark out",
+      "baseVerb": "mark",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Draw boundary lines on ground or single someone out for special destiny",
+          "meaningBn": "সীমারেখা চিহ্নিত করা বা বিশেষভাবে চিহ্নিত হওয়া",
+          "example": "Groundsmen used white chalk to mark out the football pitch."
+        }
+      ]
+    },
+    {
+      "headword": "Mark up",
+      "baseVerb": "mark",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Increase the selling price of goods above cost",
+          "meaningBn": "পণ্যের দাম বাড়িয়ে নির্ধারণ করা",
+          "example": "Retailers often mark up imported electronics before festival holidays."
+        }
+      ]
+    },
+    {
+      "headword": "Measure up (to)",
+      "baseVerb": "measure",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Be as good as expected or required; meet a standard",
+          "meaningBn": "প্রত্যাশিত মান বা যোগ্যতার সমকক্ষ হওয়া",
+          "example": "The prototype simply failed to measure up to strict safety benchmarks."
+        }
+      ]
+    },
+    {
+      "headword": "Meet with",
+      "baseVerb": "meet",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Experience something unexpected (an accident, success, resistance)",
+          "meaningBn": "দুর্ঘটনা, সাফল্য বা বাধার সম্মুখীন হওয়া",
+          "example": "The reform proposal met with stiff resistance from older committee members."
+        }
+      ]
+    },
+    {
+      "headword": "Mess around",
+      "baseVerb": "mess",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Waste time playfully or behave foolishly without serious intent",
+          "meaningBn": "হেলাফেলায় সময় নষ্ট করা বা অযথা দুষ্টুমি করা",
+          "example": "Stop messing around with your phone and finish your revision."
+        }
+      ]
+    },
+    {
+      "headword": "Mess up",
+      "baseVerb": "mess",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make a mistake, spoil, or make untidy",
+          "meaningBn": "ভুল করে কাজ পণ্ড করা বা এলোমেলো করে ফেলা",
+          "example": "A single miscalculation messed up the entire laboratory experiment."
+        }
+      ]
+    },
+    {
+      "headword": "Miss out (on)",
+      "baseVerb": "miss",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Fail to experience or obtain something enjoyable or beneficial",
+          "meaningBn": "ভালো কোনো সুযোগ বা অভিজ্ঞতা থেকে বঞ্চিত হওয়া",
+          "example": "Register early so you do not miss out on the free seminar seats."
+        }
+      ]
+    },
+    {
+      "headword": "Mix up",
+      "baseVerb": "mix",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Confuse two people or things with each other",
+          "meaningBn": "দুটি জিনিস বা ব্যক্তিকে গুলিয়ে ফেলা",
+          "example": "People constantly mix up 'affect' and 'effect' in formal writing."
+        }
+      ]
+    },
+    {
+      "headword": "Mop up",
+      "baseVerb": "mop",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Soak up spilled liquid with a cloth or sponge",
+          "meaningBn": "কাপড় বা মপ দিয়ে মেঝের পানি মুছে পরিষ্কার করা",
+          "example": "Quickly mop up the spilled coffee before it stains the carpet."
+        },
+        {
+          "meaningEn": "Finish the remaining tasks or clear away leftover pockets of resistance",
+          "meaningBn": "বাকি থাকা ছোট কাজ শেষ করা বা অবশিষ্ট শত্রু নির্মূল করা",
+          "example": "Peacekeepers spent the morning mopping up isolated pockets of unrest."
+        }
+      ]
+    },
+    {
+      "headword": "Move in",
+      "baseVerb": "move",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Start living in a new house or working in a new office",
+          "meaningBn": "নতুন বাসা বা অফিসে বসবাস ও কাজ শুরু করা",
+          "example": "Our new neighbors moved in with two truckloads of furniture on Friday."
+        }
+      ]
+    },
+    {
+      "headword": "Move on",
+      "baseVerb": "move",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Start a new activity, topic, or stage of life after finishing another",
+          "meaningBn": "আগের অধ্যায় বা বিষয় ছেড়ে সামনে এগিয়ে যাওয়া",
+          "example": "Once we finish reviewing phrasal verbs, we will move on to idioms."
+        },
+        {
+          "meaningEn": "Accept a loss or disappointment and continue living positively",
+          "meaningBn": "দুঃখ বা ব্যর্থতা ভুলে জীবনে এগিয়ে যাওয়া",
+          "example": "It took time after the setback, but he eventually moved on."
+        }
+      ]
+    },
+    {
+      "headword": "Move out",
+      "baseVerb": "move",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Leave one's current home or office permanently with one's belongings",
+          "meaningBn": "বাসা বা অফিস ছেড়ে জিনিসপত্রসহ অন্যত্র চলে যাওয়া",
+          "example": "Graduating seniors must move out of the hostel by the end of June."
+        }
+      ]
+    },
+    {
+      "headword": "Move over",
+      "baseVerb": "move",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Shift slightly aside to make room for someone else",
+          "meaningBn": "অন্যের বসার বা দাঁড়ানোর জায়গা করে দিতে একটু সরে যাওয়া",
+          "example": "Could you please move over slightly so this elderly passenger can sit?"
+        }
+      ]
+    },
+    {
+      "headword": "Move up",
+      "baseVerb": "move",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Advance to a higher rank, grade, or position",
+          "meaningBn": "উচ্চতর পদ, শ্রেণি বা অবস্থানে উন্নীত হওয়া",
+          "example": "With three straight wins, the club moved up to second place in the league."
+        }
+      ]
+    },
+    {
+      "headword": "Mull over",
+      "baseVerb": "mull",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Think carefully and at length about a proposal or decision",
+          "meaningBn": "কোনো প্রস্তাব বা সিদ্ধান্ত নিয়ে গভীরভাবে চিন্তাভাবনা করা",
+          "example": "She asked for a few days to mull over the overseas job offer."
+        }
+      ]
+    },
+    {
+      "headword": "Ice over / up",
+      "baseVerb": "ice",
+      "letter": "I",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become covered with a thin layer of ice (of water, windshields, or roads)",
+          "meaningBn": "বরফের আস্তরণে ঢেকে যাওয়া (পানি, রাস্তা বা কাঁচ)",
+          "example": "The mountain pond usually ices over completely by late December."
+        }
+      ]
+    },
+    {
+      "headword": "Inch forward / ahead",
+      "baseVerb": "inch",
+      "letter": "I",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Move forward very slowly, bit by bit (especially in heavy traffic)",
+          "meaningBn": "অত্যন্ত ধীরগতিতে একটু একটু করে সামনে এগোনো",
+          "example": "Commuter buses inched forward along the flooded intersection."
+        }
+      ]
+    },
+    {
+      "headword": "Invite along",
+      "baseVerb": "invite",
+      "letter": "I",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Ask someone to join an outing, trip, or event already being planned",
+          "meaningBn": "আগে থেকে ঠিক করা ভ্রমণ বা আয়োজনে কাউকে সাথে যাওয়ার আমন্ত্রণ জানানো",
+          "example": "Since we had an extra seat in the car, we invited Rafiq along to the book fair."
+        }
+      ]
+    },
+    {
+      "headword": "Invite over",
+      "baseVerb": "invite",
+      "letter": "I",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Ask guests or friends to visit one's home",
+          "meaningBn": "বন্ধু বা অতিথিদের নিজের বাসায় আসার আমন্ত্রণ জানানো",
+          "example": "Let us invite our new neighbors over for tea this Saturday afternoon."
+        }
+      ]
+    },
+    {
+      "headword": "Jazz up",
+      "baseVerb": "jazz",
+      "letter": "J",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make a plain outfit, slide deck, or room livelier and more interesting",
+          "meaningBn": "সাদামাটা কোনো লেখা, ঘর বা উপস্থাপনাকে আরও আকর্ষণীয় ও প্রাণবন্ত করে তোলা",
+          "example": "Adding real-world examples will really jazz up this grammar handbook."
+        }
+      ]
+    },
+    {
+      "headword": "Jump ahead (to)",
+      "baseVerb": "jump",
+      "letter": "J",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Skip directly forward to a later page, topic, or stage",
+          "meaningBn": "মাঝখানের অংশ বাদ দিয়ে সরাসরি পরের অধ্যায় বা ধাপে চলে যাওয়া",
+          "example": "Do not jump ahead to the answer key before trying all five questions."
+        }
+      ]
+    },
+    {
+      "headword": "Jump out (at)",
+      "baseVerb": "jump",
+      "letter": "J",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Immediately catch someone's attention as striking, obvious, or unusual",
+          "meaningBn": "তাকানো মাত্রই চোখে পড়া বা স্পষ্টভাবে নজরে আসা",
+          "example": "Three glaring formatting errors jumped out at me on the very first page."
+        }
+      ]
+    },
+    {
+      "headword": "Keep (sth) to oneself",
+      "baseVerb": "keep",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Refrain from sharing private thoughts, secrets, or confidential news with others",
+          "meaningBn": "ব্যক্তিগত কথা বা গোপন তথ্য নিজের মধ্যেই গোপন রাখা",
+          "example": "Until the offer is signed, it is wiser to keep the news to yourself."
+        }
+      ]
+    },
+    {
+      "headword": "Kick around",
+      "baseVerb": "kick",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Discuss rough ideas casually in a group before deciding",
+          "meaningBn": "চূড়ান্ত সিদ্ধান্তের আগে অনানুষ্ঠানিকভাবে বিভিন্ন ধারণা নিয়ে আলাপ-আলোচনা করা",
+          "example": "Let us kick around a few layout concepts over lunch before building the prototype."
+        },
+        {
+          "meaningEn": "Lie around unused in a place, or treat someone roughly",
+          "meaningBn": "অবহেলায় পড়ে থাকা বা দুর্ব্যবহার করা",
+          "example": "An old dictionary has been kicking around on the top shelf for years."
+        }
+      ]
+    },
+    {
+      "headword": "Kill off",
+      "baseVerb": "kill",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Destroy a population, species, or enthusiasm completely, or end a character's role",
+          "meaningBn": "কোনো প্রজাতি, প্রবণতা বা চরিত্রকে সম্পূর্ণভাবে শেষ করে দেওয়া",
+          "example": "Excessive pesticide runoff killed off fish across the shallow marsh."
+        }
+      ]
+    },
+    {
+      "headword": "Knock back",
+      "baseVerb": "knock",
+      "letter": "K",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Cost someone a considerable amount of money (informal)",
+          "meaningBn": "কারও বড় অঙ্কের টাকা খরচ করানো",
+          "example": "Replacing all four worn-out tires knocked me back twenty thousand taka."
+        },
+        {
+          "meaningEn": "Drink something quickly in one gulp, or reject a proposal/application",
+          "meaningBn": "এক চুমুকে পান করা বা প্রস্তাব নাকচ করে দেওয়া",
+          "example": "The planning committee knocked back our initial budget for being too vague."
+        }
+      ]
+    },
+    {
+      "headword": "Lace up",
+      "baseVerb": "lace",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Fasten the shoelaces of sneakers, boots, or skates tightly",
+          "meaningBn": "জুতা বা বুটের ফিতা শক্ত করে বাঁধা",
+          "example": "Lace up your running shoes snugly before heading out on the gravel path."
+        }
+      ]
+    },
+    {
+      "headword": "Lag behind",
+      "baseVerb": "lag",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Move, progress, or perform more slowly than peers or competitors",
+          "meaningBn": "অন্যদের তুলনায় গতি, দক্ষতা বা অগ্রগতিতে পিছিয়ে পড়া",
+          "example": "Without steady practice, even bright students can lag behind in spoken fluency."
+        }
+      ]
+    },
+    {
+      "headword": "Land up",
+      "baseVerb": "land",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Finally arrive in an unplanned place or awkward situation",
+          "meaningBn": "অবশেষে অপ্রত্যাশিত কোনো স্থানে বা পরিস্থিতিতে গিয়ে পড়া",
+          "example": "Take the wrong transfer bus and you will land up miles from the station."
+        }
+      ]
+    },
+    {
+      "headword": "Lap up",
+      "baseVerb": "lap",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Accept praise, attention, or exciting news eagerly without skepticism",
+          "meaningBn": "প্রশংসা, মনোযোগ বা আকর্ষণীয় খবর সাদরে লুফে নেওয়া",
+          "example": "The young orator lapped up the applause from the packed auditorium."
+        },
+        {
+          "meaningEn": "Drink water or milk quickly using the tongue (of cats or dogs)",
+          "meaningBn": "জিভ দিয়ে চেটে পানি বা দুধ পান করা",
+          "example": "The thirsty kitten lapped up the saucer of warm milk in seconds."
+        }
+      ]
+    },
+    {
+      "headword": "Laze around",
+      "baseVerb": "laze",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Relax idly and pleasantly without doing any serious work",
+          "meaningBn": "কোনো কাজ না করে অলসভাবে আরাম করে সময় কাটানো",
+          "example": "After finishing final exams, I plan to laze around all Friday morning."
+        }
+      ]
+    },
+    {
+      "headword": "Leaf through",
+      "baseVerb": "leaf",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Turn the pages of a book or file rapidly, glancing briefly at the contents",
+          "meaningBn": "বই বা নথির পাতা দ্রুত উল্টে এক নজর দেখে যাওয়া",
+          "example": "He leafed through the index to see which verb families were included."
+        }
+      ]
+    },
+    {
+      "headword": "Lean in (to)",
+      "baseVerb": "lean",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Embrace a challenge, opportunity, or responsibility actively rather than avoiding it",
+          "meaningBn": "পিছিয়ে না থেকে সাহস ও আগ্রহের সাথে চ্যালেঞ্জ বা সুযোগ গ্রহণ করা",
+          "example": "Great teams lean into tough feedback because it sharpens their craft."
+        }
+      ]
+    },
+    {
+      "headword": "Let through",
+      "baseVerb": "let",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Allow people, vehicles, or light to pass through a gate, barrier, or filter",
+          "meaningBn": "ফটক, ব্যারিকেড বা বাঁধা পেরিয়ে ভেতরে যেতে দেওয়া",
+          "example": "Security officers checked our passes and let us through to the press area."
+        }
+      ]
+    },
+    {
+      "headword": "Lighten up",
+      "baseVerb": "lighten",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become less tense, overly serious, or stern, and adopt a warmer mood",
+          "meaningBn": "অতিরিক্ত গাম্ভীর্য বা টেনশন ছেড়ে মন হালকা ও সহজ করা",
+          "example": "Lighten up a bit—one awkward pause during a speech is not the end of the world."
+        }
+      ]
+    },
+    {
+      "headword": "Limber up",
+      "baseVerb": "limber",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Do gentle stretching exercises to loosen muscles before sport or performance",
+          "meaningBn": "খেলা বা শারীরিক পরিশ্রমের আগে পেশি সচল করতে হালকা স্ট্রেচিং করা",
+          "example": "Sprinters limber up along the sideline for twenty minutes before every heat."
+        }
+      ]
+    },
+    {
+      "headword": "Liven up",
+      "baseVerb": "liven",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make a dull event, room, or conversation more cheerful and energetic",
+          "meaningBn": "নীরস পরিবেশ, আসর বা আলোচনায় প্রাণচাঞ্চল্য ফিরিয়ে আনা",
+          "example": "A couple of humorous real-life anecdotes can liven up any dry lecture."
+        }
+      ]
+    },
+    {
+      "headword": "Load up (on)",
+      "baseVerb": "load",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Buy or gather a large supply of something, or fill a vehicle with cargo",
+          "meaningBn": "প্রচুর পরিমাণে কোনো জিনিস মজুত করা বা গাড়িতে মাল বোঝাই করা",
+          "example": "Travelers loaded up on bottled water and dry snacks before boarding the ferry."
+        }
+      ]
+    },
+    {
+      "headword": "Loop (sb) in",
+      "baseVerb": "loop",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Include someone in an email thread, meeting, or conversation so they stay informed",
+          "meaningBn": "আলোচনা বা ইমেইল থ্রেডে কাউকে যুক্ত করা যাতে তিনি সব তথ্য জানতে পারেন",
+          "example": "Loop the designer in on tomorrow's review so she hears the feedback directly."
+        }
+      ]
+    },
+    {
+      "headword": "Loosen up",
+      "baseVerb": "loosen",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Relax socially and become less nervous or stiff",
+          "meaningBn": "জড়তা বা স্নায়বিক চাপ কাটিয়ে সহজ ও স্বতঃস্ফূর্ত হওয়া",
+          "example": "Take a deep breath and loosen up before walking into the interview room."
+        },
+        {
+          "meaningEn": "Stretch tight muscles before exercise",
+          "meaningBn": "শরীরের জমে থাকা শক্ত পেশি শিথিল করা",
+          "example": "Gentle shoulder rolls help loosen up your neck after hours at a desk."
+        }
+      ]
+    },
+    {
+      "headword": "Luck out",
+      "baseVerb": "luck",
+      "letter": "L",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Have good fortune or achieve a happy outcome purely by luck (informal)",
+          "meaningBn": "কপালগুণে অপ্রত্যাশিতভাবে দারুণ সুযোগ বা ভালো ফল পেয়ে যাওয়া",
+          "example": "We really lucked out with clear blue skies on our wedding afternoon."
+        }
+      ]
+    },
+    {
+      "headword": "Make do (with)",
+      "baseVerb": "make",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Manage acceptably with whatever limited tools or resources are available",
+          "meaningBn": "যা আছে তা দিয়েই কোনোমতে কাজ চালিয়ে নেওয়া",
+          "example": "Our projector broke, so the instructor made do with the whiteboard and markers."
+        }
+      ]
+    },
+    {
+      "headword": "Max out",
+      "baseVerb": "max",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Reach the highest possible limit of a card, budget, capacity, or server",
+          "meaningBn": "কার্ড, বাজেট বা ধারণক্ষমতার সর্বোচ্চ সীমায় পৌঁছে যাওয়া",
+          "example": "Careless holiday spending can quickly max out your credit limit."
+        },
+        {
+          "meaningEn": "Use up all of one's physical energy completely",
+          "meaningBn": "শারীরিক শক্তি পুরোপুরি নিঃশেষ করে ফেলা",
+          "example": "He maxed out on the final hill climb and needed water immediately."
+        }
+      ]
+    },
+    {
+      "headword": "Mellow out",
+      "baseVerb": "mellow",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become calmer, more relaxed, and less easily irritated over time",
+          "meaningBn": "বয়স বা পরিবেশের কারণে আগের চেয়ে শান্ত, সহনশীল ও নমনীয় হয়ে ওঠা",
+          "example": "After leaving his high-stress sales post, he noticeably mellowed out."
+        }
+      ]
+    },
+    {
+      "headword": "Melt away",
+      "baseVerb": "melt",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Turn into liquid and vanish (of ice or snow)",
+          "meaningBn": "গলে পানি হয়ে মিলিয়ে যাওয়া",
+          "example": "Winter frost melted away quickly once the mid-morning sun climbed higher."
+        },
+        {
+          "meaningEn": "Disappear quietly and completely (of a crowd, fear, or tension)",
+          "meaningBn": "ভিড়, ভয় বা দুশ্চিন্তা ধীরে ধীরে সম্পূর্ণ মিলিয়ে যাওয়া",
+          "example": "My nervousness melted away as soon as the interviewer smiled warmly."
+        }
+      ]
+    },
+    {
+      "headword": "Mess with",
+      "baseVerb": "mess",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Tamper carelessly with equipment, files, or settings",
+          "meaningBn": "অযথা যন্ত্রপাতি, ফাইল বা সেটিংস ঘাঁটাঘাঁটি করে নষ্ট করা",
+          "example": "Do not mess with the server configuration unless you know what each flag does."
+        },
+        {
+          "meaningEn": "Provoke, bother, or treat someone unfairly (informal)",
+          "meaningBn": "কাউকে অযথা বিরক্ত করা, উসকানো বা ঝামেলায় ফেলা",
+          "example": "Honest regulators refuse to let shady brokers mess with rural savers."
+        }
+      ]
+    },
+    {
+      "headword": "Mill around / about",
+      "baseVerb": "mill",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Walk around aimlessly in a crowded group while waiting",
+          "meaningBn": "অপেক্ষার সময় ভিড়ের মধ্যে এদিক-ওদিক উদ্দেশ্যহীনভাবে ঘোরাঘুরি করা",
+          "example": "Graduates milled around the courtyard taking photos before the procession."
+        }
+      ]
+    },
+    {
+      "headword": "Mount up",
+      "baseVerb": "mount",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Increase steadily and accumulate into a large total (bills, debts, tasks)",
+          "meaningBn": "বিল, দেনা বা জমে থাকা কাজ ক্রমশ বেড়ে বিশাল আকার ধারণ করা",
+          "example": "Unpaid utility bills quickly mount up if you ignore monthly reminders."
+        }
+      ]
+    },
+    {
+      "headword": "Move along",
+      "baseVerb": "move",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Progress steadily forward, or step onward so a passage stays clear",
+          "meaningBn": "কাজ এগিয়ে চলা বা ভিড় না জমিয়ে সামনে এগিয়ে যাওয়া",
+          "example": "Security asked commuters to move along quickly at the narrow ticket gate."
+        }
+      ]
+    },
+    {
+      "headword": "Muddle through",
+      "baseVerb": "muddle",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Succeed in completing something despite confusion, poor tools, or lack of a clear plan",
+          "meaningBn": "পর্যাপ্ত প্রস্তুতি বা স্পষ্ট পরিকল্পনা না থাকলেও কোনোমতে কাজটি পার করে নেওয়া",
+          "example": "Even without a printed manual, we managed to muddle through the setup."
+        }
+      ]
+    },
+    {
+      "headword": "Muscle in (on)",
+      "baseVerb": "muscle",
+      "letter": "M",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Force one's way aggressively into someone else's business, role, or share",
+          "meaningBn": "জোর করে অন্যের কাজ, বাজার বা সুযোগের মধ্যে অনধিকার প্রবেশ করা",
+          "example": "Big chains tried to muscle in on the neighborhood grocers' holiday trade."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "baseVerb": "make",
+      "letter": "M",
+      "title": "Exam Classic — Made of vs. Made from vs. Made up of",
+      "body": "Made of = physical material remains unchanged and visible ('The table is made of wood'; 'The building is made of bricks'). Made from = original material undergoes transformation ('Paper is made from wood'; 'Curd is made from milk'; 'Glass is made from sand'). Made up of = composed of distinct parts or members ('The team is made up of eleven players'; 'Bangladesh is made up of 64 districts')."
+    }
+  ]
+}

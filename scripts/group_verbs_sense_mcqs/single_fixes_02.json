@@ -1,0 +1,62 @@
+{
+  "Make up for": {
+    "sentenceWithBlank": "The generous year-end bonus helped make _____ the unpaid overtime from last autumn.",
+    "options": [
+      "up for",
+      "out of",
+      "off with",
+      "down to"
+    ],
+    "correctIndex": 0
+  },
+  "Put (sb) up": {
+    "sentenceWithBlank": "Since all local inns were fully booked, my uncle kindly offered to put us _____ for the weekend.",
+    "options": [
+      "off",
+      "up",
+      "out",
+      "by"
+    ],
+    "correctIndex": 1
+  },
+  "Put by": {
+    "sentenceWithBlank": "Prudent families always try to put a little money _____ before the lean winter months arrive.",
+    "options": [
+      "off",
+      "out",
+      "by",
+      "down"
+    ],
+    "correctIndex": 2
+  },
+  "Put up with": {
+    "sentenceWithBlank": "Working beside the busy railway tracks, residents had to put _____ constant vibrations every night.",
+    "options": [
+      "down to",
+      "in for",
+      "out of",
+      "up with"
+    ],
+    "correctIndex": 3
+  },
+  "Set in": {
+    "sentenceWithBlank": "Dark monsoon clouds gathered overhead and steady rain set _____ before noon.",
+    "options": [
+      "up",
+      "out",
+      "in",
+      "off"
+    ],
+    "correctIndex": 2
+  },
+  "Take after": {
+    "sentenceWithBlank": "From her expressive eyes to her dry wit, Rina clearly takes _____ her maternal aunt.",
+    "options": [
+      "after",
+      "on",
+      "over",
+      "up"
+    ],
+    "correctIndex": 0
+  }
+}

@@ -1,0 +1,1602 @@
+{
+  "Abide by": {
+    "sentenceWithBlank": "We should _____ the rules of our country.",
+    "options": [
+      "abide by",
+      "by the by",
+      "abide in",
+      "a lot"
+    ],
+    "correctIndex": 0
+  },
+  "Act for": {
+    "sentenceWithBlank": "The lawyer acts _____ the clients.",
+    "options": [
+      "of",
+      "for",
+      "against",
+      "on"
+    ],
+    "correctIndex": 1
+  },
+  "Act on / upon": {
+    "sentenceWithBlank": "You should _____ your teacher's advice.",
+    "options": [
+      "act as",
+      "act upon",
+      "act against",
+      "act for"
+    ],
+    "correctIndex": 1
+  },
+  "Blow away": {
+    "sentenceWithBlank": "The tree has been blown _____ by the storm.",
+    "options": [
+      "away",
+      "up",
+      "off",
+      "out"
+    ],
+    "correctIndex": 0
+  },
+  "Blow down": {
+    "sentenceWithBlank": "The storm blew _____ many trees during Sidr.",
+    "options": [
+      "down",
+      "up",
+      "out",
+      "off"
+    ],
+    "correctIndex": 0
+  },
+  "Blow off": {
+    "sentenceWithBlank": "The engine blows _____ carbon dioxide.",
+    "options": [
+      "away",
+      "off",
+      "out",
+      "up"
+    ],
+    "correctIndex": 1
+  },
+  "Blow out": {
+    "sentenceWithBlank": "The sudden breeze made the candles _____.",
+    "options": [
+      "blew out",
+      "blow out",
+      "blown out",
+      "blow off"
+    ],
+    "correctIndex": 1
+  },
+  "Blurt out": {
+    "sentenceWithBlank": "He blurted _____ the secret.",
+    "options": [
+      "out",
+      "in",
+      "with",
+      "up"
+    ],
+    "correctIndex": 0
+  },
+  "Book up": {
+    "sentenceWithBlank": "I called the hotel, but they said they were booked _____.",
+    "options": [
+      "full",
+      "out",
+      "up",
+      "packed"
+    ],
+    "correctIndex": 2
+  },
+  "Bounce back": {
+    "sentenceWithBlank": "The Bangladesh Cricket team _____ with a victory against England.",
+    "options": [
+      "bounced up",
+      "turned up",
+      "bounced back",
+      "sprang up"
+    ],
+    "correctIndex": 2
+  },
+  "Break down": {
+    "sentenceWithBlank": "His health has _____ because of hard labour.",
+    "options": [
+      "broken down",
+      "broken up",
+      "broken out",
+      "broken into"
+    ],
+    "correctIndex": 0
+  },
+  "Break in": {
+    "sentenceWithBlank": "It's impolite to break _____ when someone else is talking.",
+    "options": [
+      "in",
+      "on",
+      "into",
+      "off"
+    ],
+    "correctIndex": 0
+  },
+  "Break into": {
+    "sentenceWithBlank": "The thief broke _____ the house last night.",
+    "options": [
+      "in",
+      "into",
+      "at",
+      "among"
+    ],
+    "correctIndex": 1
+  },
+  "Break out": {
+    "sentenceWithBlank": "Measles had _____ in the village.",
+    "options": [
+      "come out",
+      "broken out",
+      "checked out",
+      "set out"
+    ],
+    "correctIndex": 1
+  },
+  "Bring about": {
+    "sentenceWithBlank": "His pride has _____ his ruin.",
+    "options": [
+      "brought up",
+      "brought down",
+      "brought about",
+      "brought around"
+    ],
+    "correctIndex": 2
+  },
+  "Bring forth": {
+    "sentenceWithBlank": "The timely rain _____ good crops.",
+    "options": [
+      "brings in",
+      "brings about",
+      "brings up",
+      "brings forth"
+    ],
+    "correctIndex": 3
+  },
+  "Bring out": {
+    "sentenceWithBlank": "Working under pressure always brings _____ the best in him.",
+    "options": [
+      "out",
+      "up",
+      "through",
+      "across"
+    ],
+    "correctIndex": 0
+  },
+  "Bring up": {
+    "sentenceWithBlank": "His aunt brought him _____ when his parents died.",
+    "options": [
+      "grown",
+      "up",
+      "over",
+      "off"
+    ],
+    "correctIndex": 1
+  },
+  "Burst in / into": {
+    "sentenceWithBlank": "The girl burst _____ tears.",
+    "options": [
+      "into",
+      "on",
+      "with",
+      "out"
+    ],
+    "correctIndex": 0
+  },
+  "Call in": {
+    "sentenceWithBlank": "He was asked to _____ a doctor.",
+    "options": [
+      "call out",
+      "call for",
+      "call in",
+      "call on"
+    ],
+    "correctIndex": 2
+  },
+  "Call off": {
+    "sentenceWithBlank": "The match was called _____ because the weather was bad.",
+    "options": [
+      "on",
+      "off",
+      "in",
+      "up"
+    ],
+    "correctIndex": 1
+  },
+  "Call on / upon": {
+    "sentenceWithBlank": "The ambassador called _____ the president.",
+    "options": [
+      "at",
+      "upon",
+      "back",
+      "out"
+    ],
+    "correctIndex": 1
+  },
+  "Call over": {
+    "sentenceWithBlank": "The teacher _____ the rolls.",
+    "options": [
+      "called in",
+      "called on",
+      "called up",
+      "called over"
+    ],
+    "correctIndex": 3
+  },
+  "Call up": {
+    "sentenceWithBlank": "I called _____ his address on the computer.",
+    "options": [
+      "on",
+      "after",
+      "up",
+      "for"
+    ],
+    "correctIndex": 2
+  },
+  "Carry out": {
+    "sentenceWithBlank": "You must carry _____ my order.",
+    "options": [
+      "out",
+      "with",
+      "by",
+      "down"
+    ],
+    "correctIndex": 0
+  },
+  "Cast aside": {
+    "sentenceWithBlank": "Because of his sudden richness, he cast _____ his old friends.",
+    "options": [
+      "aside",
+      "up",
+      "down",
+      "off"
+    ],
+    "correctIndex": 0
+  },
+  "Cast off": {
+    "sentenceWithBlank": "Trees have _____ off their leaves.",
+    "options": [
+      "thrown",
+      "fallen",
+      "cast",
+      "put"
+    ],
+    "correctIndex": 2
+  },
+  "Catch up (with)": {
+    "sentenceWithBlank": "They were all walking too fast and I found it difficult to _____.",
+    "options": [
+      "catch up",
+      "catch on",
+      "hold on",
+      "hold up"
+    ],
+    "correctIndex": 0
+  },
+  "Come about": {
+    "sentenceWithBlank": "How did the accident _____?",
+    "options": [
+      "come across",
+      "come down",
+      "come to",
+      "come about"
+    ],
+    "correctIndex": 3
+  },
+  "Come across": {
+    "sentenceWithBlank": "I came _____ him at the market.",
+    "options": [
+      "on",
+      "in",
+      "across",
+      "from"
+    ],
+    "correctIndex": 2
+  },
+  "Come by": {
+    "sentenceWithBlank": "How did you come _____ the watch?",
+    "options": [
+      "with",
+      "by",
+      "on",
+      "of"
+    ],
+    "correctIndex": 1
+  },
+  "Come down with": {
+    "sentenceWithBlank": "My nephew _____ chicken pox this weekend.",
+    "options": [
+      "came round with",
+      "came along with",
+      "came down with",
+      "came over with"
+    ],
+    "correctIndex": 2
+  },
+  "Come of": {
+    "sentenceWithBlank": "He comes _____ a noble family.",
+    "options": [
+      "from",
+      "forth",
+      "of",
+      "off"
+    ],
+    "correctIndex": 2
+  },
+  "Come out": {
+    "sentenceWithBlank": "His new book will come _____ next week.",
+    "options": [
+      "in",
+      "after",
+      "out",
+      "on"
+    ],
+    "correctIndex": 2
+  },
+  "Come round / around": {
+    "sentenceWithBlank": "The patient will _____ soon.",
+    "options": [
+      "come in",
+      "come off",
+      "come round",
+      "come by"
+    ],
+    "correctIndex": 2
+  },
+  "Come true": {
+    "sentenceWithBlank": "Winning the competition was a dream _____ true for me.",
+    "options": [
+      "seem",
+      "grow",
+      "come",
+      "become"
+    ],
+    "correctIndex": 2
+  },
+  "Come under": {
+    "sentenceWithBlank": "The company came _____ strong criticism from the public.",
+    "options": [
+      "under",
+      "from",
+      "into",
+      "onto"
+    ],
+    "correctIndex": 0
+  },
+  "Come up": {
+    "sentenceWithBlank": "Several new diseases _____ in recent years.",
+    "options": [
+      "grown up",
+      "have come up",
+      "have found",
+      "have discovered"
+    ],
+    "correctIndex": 1
+  },
+  "Come up with": {
+    "sentenceWithBlank": "I'm broke. I have to _____ an idea for making money.",
+    "options": [
+      "come up with",
+      "put up with",
+      "run out of",
+      "get on with"
+    ],
+    "correctIndex": 0
+  },
+  "Crack down (on)": {
+    "sentenceWithBlank": "The new police chief is trying to _____ on the current drug problem in the city.",
+    "options": [
+      "crack down",
+      "crack over",
+      "crack up",
+      "crack out"
+    ],
+    "correctIndex": 0
+  },
+  "Cut down": {
+    "sentenceWithBlank": "The farmer cut _____ the tree with an axe.",
+    "options": [
+      "down",
+      "off",
+      "out",
+      "at"
+    ],
+    "correctIndex": 0
+  },
+  "Cut down (on)": {
+    "sentenceWithBlank": "You should try to cut _____ on coffee; you drink far too much of it.",
+    "options": [
+      "out",
+      "up",
+      "down",
+      "off"
+    ],
+    "correctIndex": 2
+  },
+  "Cut in": {
+    "sentenceWithBlank": "Babu's secretary _____ to tell him he had a phone call.",
+    "options": [
+      "cut out",
+      "cut in",
+      "took in",
+      "take out"
+    ],
+    "correctIndex": 1
+  },
+  "Cut off": {
+    "sentenceWithBlank": "Our electricity was _____ for about ten hours today.",
+    "options": [
+      "cut up",
+      "cut off",
+      "cut out",
+      "cut down"
+    ],
+    "correctIndex": 1
+  },
+  "Die away": {
+    "sentenceWithBlank": "The sound died _____ in the distance.",
+    "options": [
+      "away",
+      "over",
+      "off",
+      "for"
+    ],
+    "correctIndex": 0
+  },
+  "Die by": {
+    "sentenceWithBlank": "He died _____ an accident yesterday.",
+    "options": [
+      "of",
+      "from",
+      "off",
+      "by"
+    ],
+    "correctIndex": 3
+  },
+  "Die for": {
+    "sentenceWithBlank": "Mr. Rafiq died for _____.",
+    "options": [
+      "cholera",
+      "overeating",
+      "his nation",
+      "smoking"
+    ],
+    "correctIndex": 2
+  },
+  "Die from": {
+    "sentenceWithBlank": "He died _____ hunger.",
+    "options": [
+      "in",
+      "on",
+      "to",
+      "from"
+    ],
+    "correctIndex": 3
+  },
+  "Die in": {
+    "sentenceWithBlank": "His cousin died _____ a car accident.",
+    "options": [
+      "by",
+      "in",
+      "from",
+      "for"
+    ],
+    "correctIndex": 1
+  },
+  "Die of": {
+    "sentenceWithBlank": "The orphan boy died _____ cholera.",
+    "options": [
+      "of",
+      "by",
+      "from",
+      "to"
+    ],
+    "correctIndex": 0
+  },
+  "Die off": {
+    "sentenceWithBlank": "Cattle _____ in the village.",
+    "options": [
+      "died off",
+      "died away",
+      "died down",
+      "died out"
+    ],
+    "correctIndex": 0
+  },
+  "Die out": {
+    "sentenceWithBlank": "The custom died _____ centuries back.",
+    "options": [
+      "away",
+      "over",
+      "in",
+      "out"
+    ],
+    "correctIndex": 3
+  },
+  "Do away with": {
+    "sentenceWithBlank": "We have _____ the rules in order to simplify the process.",
+    "options": [
+      "done away with",
+      "put with",
+      "go with",
+      "get rid with"
+    ],
+    "correctIndex": 0
+  },
+  "Do up": {
+    "sentenceWithBlank": "When spring comes, people often feel inclined to _____ their houses.",
+    "options": [
+      "do over",
+      "do through",
+      "do up",
+      "do in"
+    ],
+    "correctIndex": 2
+  },
+  "Draw from": {
+    "sentenceWithBlank": "The company's customers are drawn _____ a cross section of backgrounds.",
+    "options": [
+      "off",
+      "to",
+      "out of",
+      "from"
+    ],
+    "correctIndex": 3
+  },
+  "Draw up": {
+    "sentenceWithBlank": "He _____ a plan of action to start a new career.",
+    "options": [
+      "calculated",
+      "charted",
+      "painted",
+      "drew up"
+    ],
+    "correctIndex": 3
+  },
+  "Dwell on / upon": {
+    "sentenceWithBlank": "Let us not _____ your past mistakes.",
+    "options": [
+      "dwell on",
+      "dwell",
+      "dwell at",
+      "dwell about"
+    ],
+    "correctIndex": 0
+  },
+  "Eat out": {
+    "sentenceWithBlank": "Instead of eating at home, we decided to _____.",
+    "options": [
+      "eat up",
+      "launch out",
+      "eat out",
+      "meal out"
+    ],
+    "correctIndex": 2
+  },
+  "End up": {
+    "sentenceWithBlank": "I couldn't find a hotel and _____ sleeping on the bench at the station.",
+    "options": [
+      "ended up",
+      "blew up",
+      "cleaned up",
+      "broke up"
+    ],
+    "correctIndex": 0
+  },
+  "Expand on / upon": {
+    "sentenceWithBlank": "His speech was articulate and I asked him to _____ his ideas.",
+    "options": [
+      "make bigger",
+      "spread out",
+      "expand on",
+      "clear out"
+    ],
+    "correctIndex": 2
+  },
+  "Fall behind": {
+    "sentenceWithBlank": "Please don't _____ on your payments.",
+    "options": [
+      "fall back",
+      "fall behind",
+      "fall on",
+      "fall off"
+    ],
+    "correctIndex": 1
+  },
+  "Fall flat": {
+    "sentenceWithBlank": "His speech _____ upon the audience.",
+    "options": [
+      "fall through",
+      "fall short",
+      "fell flat",
+      "fall out"
+    ],
+    "correctIndex": 2
+  },
+  "Fall from": {
+    "sentenceWithBlank": "Not a word fell _____ his lips.",
+    "options": [
+      "at",
+      "of",
+      "through",
+      "from"
+    ],
+    "correctIndex": 3
+  },
+  "Fall in with": {
+    "sentenceWithBlank": "The opposition failed to _____ the ruling party's philosophy.",
+    "options": [
+      "fall in with",
+      "fall down",
+      "carry down",
+      "fall flat on agree"
+    ],
+    "correctIndex": 0
+  },
+  "Fall off": {
+    "sentenceWithBlank": "He fell _____ his bike.",
+    "options": [
+      "upon",
+      "from",
+      "of",
+      "off"
+    ],
+    "correctIndex": 3
+  },
+  "Fall on / upon": {
+    "sentenceWithBlank": "They fell _____ the retreating army and routed them.",
+    "options": [
+      "on",
+      "down",
+      "off",
+      "out"
+    ],
+    "correctIndex": 0
+  },
+  "Fall through": {
+    "sentenceWithBlank": "The project _____ for want of funds.",
+    "options": [
+      "fell through",
+      "fall back",
+      "fall away",
+      "fell down"
+    ],
+    "correctIndex": 0
+  },
+  "Figure out": {
+    "sentenceWithBlank": "I could not _____ the reason for this delay.",
+    "options": [
+      "drop out",
+      "figure out",
+      "look out",
+      "shake away"
+    ],
+    "correctIndex": 1
+  },
+  "Get away with": {
+    "sentenceWithBlank": "If I thought I could _____ it, I wouldn't pay my taxes at all.",
+    "options": [
+      "do away with",
+      "put up with",
+      "get away with",
+      "grow out of"
+    ],
+    "correctIndex": 2
+  },
+  "Get by": {
+    "sentenceWithBlank": "It's no longer possible to get by _____ a dollar a day.",
+    "options": [
+      "on",
+      "at",
+      "by",
+      "for"
+    ],
+    "correctIndex": 0
+  },
+  "Get in with": {
+    "sentenceWithBlank": "He is a very difficult person to get _____.",
+    "options": [
+      "on with",
+      "in with",
+      "up with",
+      "out with"
+    ],
+    "correctIndex": 1
+  },
+  "Get off": {
+    "sentenceWithBlank": "We'll be getting _____ the train in ten minutes.",
+    "options": [
+      "in",
+      "off",
+      "up",
+      "down"
+    ],
+    "correctIndex": 1
+  },
+  "Get on": {
+    "sentenceWithBlank": "The bus came and I got _____.",
+    "options": [
+      "on",
+      "in",
+      "inside",
+      "over"
+    ],
+    "correctIndex": 0
+  },
+  "Get on with": {
+    "sentenceWithBlank": "Bashir gets _____ well with his colleagues.",
+    "options": [
+      "on",
+      "over",
+      "for",
+      "at"
+    ],
+    "correctIndex": 0
+  },
+  "Get over": {
+    "sentenceWithBlank": "He got _____ his illness quickly.",
+    "options": [
+      "over",
+      "on",
+      "at",
+      "by"
+    ],
+    "correctIndex": 0
+  },
+  "Get through": {
+    "sentenceWithBlank": "Munir wants to _____ the admission test.",
+    "options": [
+      "call on",
+      "break of",
+      "get through",
+      "find out"
+    ],
+    "correctIndex": 2
+  },
+  "Get up": {
+    "sentenceWithBlank": "Ripon gets _____ late.",
+    "options": [
+      "in",
+      "on",
+      "up",
+      "through"
+    ],
+    "correctIndex": 2
+  },
+  "Give away": {
+    "sentenceWithBlank": "Instead of 'distribute' we can say _____.",
+    "options": [
+      "Give out",
+      "Give up",
+      "Give away",
+      "Give over"
+    ],
+    "correctIndex": 2
+  },
+  "Give in": {
+    "sentenceWithBlank": "The young wrestler _____ when his opponent caught him in a hold from which he could not escape.",
+    "options": [
+      "came about",
+      "call off",
+      "gave in",
+      "gave onto"
+    ],
+    "correctIndex": 2
+  },
+  "Give over": {
+    "sentenceWithBlank": "Instead of 'abandon' we can say _____.",
+    "options": [
+      "Give over",
+      "Give away",
+      "Give in",
+      "Give forth"
+    ],
+    "correctIndex": 0
+  },
+  "Give up": {
+    "sentenceWithBlank": "You should _____ your bad habit of smoking.",
+    "options": [
+      "give in",
+      "give up",
+      "give away",
+      "give out"
+    ],
+    "correctIndex": 1
+  },
+  "Go back on": {
+    "sentenceWithBlank": "When you make a promise, you must not go _____ on it.",
+    "options": [
+      "by",
+      "around",
+      "along",
+      "back"
+    ],
+    "correctIndex": 3
+  },
+  "Go on": {
+    "sentenceWithBlank": "It's late. How much longer are you going to go _____ working?",
+    "options": [
+      "along",
+      "on",
+      "through",
+      "with"
+    ],
+    "correctIndex": 1
+  },
+  "Go out": {
+    "sentenceWithBlank": "Hardly had he entered the room when the electricity _____.",
+    "options": [
+      "went off",
+      "went of",
+      "went away",
+      "went out"
+    ],
+    "correctIndex": 3
+  },
+  "Go over": {
+    "sentenceWithBlank": "You need to _____ your essay for spell-check before you hand in your exam paper.",
+    "options": [
+      "hang out",
+      "point out",
+      "cut off",
+      "go over"
+    ],
+    "correctIndex": 3
+  },
+  "Go through": {
+    "sentenceWithBlank": "Instead of 'experience' we can say _____.",
+    "options": [
+      "go through",
+      "go aside",
+      "go upon",
+      "go about"
+    ],
+    "correctIndex": 0
+  },
+  "Grovel at": {
+    "sentenceWithBlank": "The peasant refused to grovel _____ the feet of his master.",
+    "options": [
+      "on",
+      "about",
+      "upon",
+      "at"
+    ],
+    "correctIndex": 3
+  },
+  "Hang up": {
+    "sentenceWithBlank": "The phrasal verb 'hang up' goes best with _____.",
+    "options": [
+      "death sentence",
+      "friend",
+      "telephone",
+      "calendar"
+    ],
+    "correctIndex": 2
+  },
+  "Hold off": {
+    "sentenceWithBlank": "I wish the boss would _____ off on his demands.",
+    "options": [
+      "climb",
+      "hold",
+      "hit",
+      "blow"
+    ],
+    "correctIndex": 1
+  },
+  "Keep down": {
+    "sentenceWithBlank": "I need to find some chemical that will _____ the weeds in the garden.",
+    "options": [
+      "keep off",
+      "keep out",
+      "keep down",
+      "keep on"
+    ],
+    "correctIndex": 2
+  },
+  "Keep in": {
+    "sentenceWithBlank": "The culprit was kept _____ custody.",
+    "options": [
+      "on",
+      "to",
+      "with",
+      "in"
+    ],
+    "correctIndex": 3
+  },
+  "Keep off": {
+    "sentenceWithBlank": "I hope that the rain will _____ for our picnic tomorrow.",
+    "options": [
+      "set back",
+      "put off",
+      "stay out",
+      "keep off"
+    ],
+    "correctIndex": 3
+  },
+  "Keep up with": {
+    "sentenceWithBlank": "I had to run to _____ the rickshaw.",
+    "options": [
+      "keep up",
+      "keep with",
+      "keep up with",
+      "keep on"
+    ],
+    "correctIndex": 2
+  },
+  "Lay off": {
+    "sentenceWithBlank": "Owing to power cut in the area, factories are being forced to _____.",
+    "options": [
+      "throw away",
+      "send off",
+      "put off",
+      "lay off"
+    ],
+    "correctIndex": 3
+  },
+  "Live up to": {
+    "sentenceWithBlank": "You have got quite a reputation _____.",
+    "options": [
+      "live up to",
+      "live up towards",
+      "live up for",
+      "live up on"
+    ],
+    "correctIndex": 0
+  },
+  "Look after": {
+    "sentenceWithBlank": "Who looked _____ you?",
+    "options": [
+      "after",
+      "with",
+      "at",
+      "to"
+    ],
+    "correctIndex": 0
+  },
+  "Look at": {
+    "sentenceWithBlank": "Looking directly _____ the sun is bad for your eyes.",
+    "options": [
+      "in",
+      "at",
+      "through",
+      "upon"
+    ],
+    "correctIndex": 1
+  },
+  "Look down on / upon": {
+    "sentenceWithBlank": "Don't look down _____ the poor.",
+    "options": [
+      "into",
+      "upon",
+      "off",
+      "of"
+    ],
+    "correctIndex": 1
+  },
+  "Look for": {
+    "sentenceWithBlank": "I am looking _____ a good job.",
+    "options": [
+      "for",
+      "into",
+      "after",
+      "up"
+    ],
+    "correctIndex": 0
+  },
+  "Look into": {
+    "sentenceWithBlank": "The chairman looked _____ the matter.",
+    "options": [
+      "up",
+      "to",
+      "in",
+      "into"
+    ],
+    "correctIndex": 3
+  },
+  "Look out": {
+    "sentenceWithBlank": "Look _____! A truck is heading towards us.",
+    "options": [
+      "out",
+      "for",
+      "up",
+      "into"
+    ],
+    "correctIndex": 0
+  },
+  "Look out for": {
+    "sentenceWithBlank": "Airport authorities advised passengers to _____ suspicious looking people passing through the international terminal.",
+    "options": [
+      "look for",
+      "look out for",
+      "look after",
+      "look at"
+    ],
+    "correctIndex": 1
+  },
+  "Look over": {
+    "sentenceWithBlank": "The principal will _____ the answer scripts.",
+    "options": [
+      "look at",
+      "look into",
+      "look over",
+      "look for"
+    ],
+    "correctIndex": 2
+  },
+  "Look to": {
+    "sentenceWithBlank": "Look _____ it that this does not happen again.",
+    "options": [
+      "upon",
+      "to",
+      "into",
+      "over"
+    ],
+    "correctIndex": 1
+  },
+  "Look up": {
+    "sentenceWithBlank": "After a long recession the economic situation is looking _____.",
+    "options": [
+      "out",
+      "over",
+      "into",
+      "up"
+    ],
+    "correctIndex": 3
+  },
+  "Look up to": {
+    "sentenceWithBlank": "A leader must be one whom the people can _____.",
+    "options": [
+      "look up",
+      "look down",
+      "look on",
+      "look up to"
+    ],
+    "correctIndex": 3
+  },
+  "Made up of": {
+    "sentenceWithBlank": "The team is _____ eleven players.",
+    "options": [
+      "made of",
+      "made up of",
+      "made up",
+      "made"
+    ],
+    "correctIndex": 1
+  },
+  "Make from": {
+    "sentenceWithBlank": "Glass is made _____ sand.",
+    "options": [
+      "from",
+      "by",
+      "through",
+      "of"
+    ],
+    "correctIndex": 0
+  },
+  "Make of": {
+    "sentenceWithBlank": "The building is made _____ bricks.",
+    "options": [
+      "with",
+      "of",
+      "on",
+      "from"
+    ],
+    "correctIndex": 1
+  },
+  "Make out": {
+    "sentenceWithBlank": "I could not _____ the meaning of the passage.",
+    "options": [
+      "make of",
+      "make in",
+      "make up",
+      "make out"
+    ],
+    "correctIndex": 3
+  },
+  "Make up": {
+    "sentenceWithBlank": "Bees have compound eyes _____ almost 6,000 tiny lenses.",
+    "options": [
+      "made of",
+      "made in",
+      "made on",
+      "made up"
+    ],
+    "correctIndex": 3
+  },
+  "Make up for": {
+    "sentenceWithBlank": "We need to do more _____ the poor flood victims.",
+    "options": [
+      "reach out to",
+      "live up to",
+      "put up with",
+      "make up for"
+    ],
+    "correctIndex": 3
+  },
+  "Nail down": {
+    "sentenceWithBlank": "All the parties seem anxious to nail _____ a ceasefire.",
+    "options": [
+      "down",
+      "off",
+      "with",
+      "against"
+    ],
+    "correctIndex": 0
+  },
+  "Pass away": {
+    "sentenceWithBlank": "Pandit Ramkanai Das _____ at the age of 79.",
+    "options": [
+      "went away",
+      "passed away",
+      "left",
+      "disappeared away"
+    ],
+    "correctIndex": 1
+  },
+  "Pull through": {
+    "sentenceWithBlank": "The patient is still seriously ill but I am sure he will _____.",
+    "options": [
+      "pull into",
+      "pull through",
+      "came round",
+      "pull up"
+    ],
+    "correctIndex": 1
+  },
+  "Put (sb) up": {
+    "sentenceWithBlank": "Where do you put _____?",
+    "options": [
+      "on",
+      "it",
+      "out",
+      "up"
+    ],
+    "correctIndex": 3
+  },
+  "Put (sb) up to": {
+    "sentenceWithBlank": "My elder brother put me _____ making a prank telephone call.",
+    "options": [
+      "up",
+      "to",
+      "up to",
+      "into"
+    ],
+    "correctIndex": 2
+  },
+  "Put aside": {
+    "sentenceWithBlank": "When they had their first child, they put _____ a large sum for his education.",
+    "options": [
+      "on",
+      "into",
+      "aside",
+      "up"
+    ],
+    "correctIndex": 2
+  },
+  "Put by": {
+    "sentenceWithBlank": "We should _____ for a rainy day.",
+    "options": [
+      "put things off",
+      "put into",
+      "put down",
+      "put something by"
+    ],
+    "correctIndex": 3
+  },
+  "Put in": {
+    "sentenceWithBlank": "She _____ a brief appearance at the end of the party.",
+    "options": [
+      "put in",
+      "put up",
+      "put on",
+      "put across"
+    ],
+    "correctIndex": 0
+  },
+  "Put off": {
+    "sentenceWithBlank": "We requested the chairperson to _____ the meeting until tomorrow.",
+    "options": [
+      "hang up",
+      "do over",
+      "put off",
+      "take off"
+    ],
+    "correctIndex": 2
+  },
+  "Put on": {
+    "sentenceWithBlank": "I put the camera _____ a tripod so I can take a steady picture.",
+    "options": [
+      "by",
+      "above",
+      "in",
+      "on"
+    ],
+    "correctIndex": 3
+  },
+  "Put out": {
+    "sentenceWithBlank": "Please _____ the light.",
+    "options": [
+      "put off",
+      "put out",
+      "put on",
+      "put into"
+    ],
+    "correctIndex": 1
+  },
+  "Put up with": {
+    "sentenceWithBlank": "While living in poverty, the poet had to _____ a great deal of sufferings.",
+    "options": [
+      "see through",
+      "put up with",
+      "pass by",
+      "fall back"
+    ],
+    "correctIndex": 1
+  },
+  "Remand in (custody)": {
+    "sentenceWithBlank": "The accused men have been _____ custody to await trial.",
+    "options": [
+      "delivered into",
+      "put into",
+      "sent to",
+      "remanded in"
+    ],
+    "correctIndex": 3
+  },
+  "Round off": {
+    "sentenceWithBlank": "We round _____ the meal with sweets.",
+    "options": [
+      "off",
+      "away",
+      "up",
+      "down"
+    ],
+    "correctIndex": 0
+  },
+  "Run down": {
+    "sentenceWithBlank": "The tears ran _____ her face.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "down"
+    ],
+    "correctIndex": 3
+  },
+  "Run into": {
+    "sentenceWithBlank": "He ran _____ debt.",
+    "options": [
+      "on",
+      "into",
+      "after",
+      "for"
+    ],
+    "correctIndex": 1
+  },
+  "Run out (of)": {
+    "sentenceWithBlank": "I tried to write the second composition as well but I ran _____ time.",
+    "options": [
+      "behind",
+      "after",
+      "before",
+      "out of"
+    ],
+    "correctIndex": 3
+  },
+  "Run over": {
+    "sentenceWithBlank": "He has been _____ a car.",
+    "options": [
+      "run out",
+      "ran down",
+      "run into",
+      "run over"
+    ],
+    "correctIndex": 3
+  },
+  "See off": {
+    "sentenceWithBlank": "His father came to see him _____.",
+    "options": [
+      "of",
+      "after",
+      "off",
+      "away"
+    ],
+    "correctIndex": 2
+  },
+  "See through": {
+    "sentenceWithBlank": "The manager has promised to see the project _____.",
+    "options": [
+      "over",
+      "of",
+      "through",
+      "off"
+    ],
+    "correctIndex": 2
+  },
+  "Set down": {
+    "sentenceWithBlank": "The judge _____ my objection.",
+    "options": [
+      "set forth",
+      "set down",
+      "set in",
+      "set off"
+    ],
+    "correctIndex": 1
+  },
+  "Set in": {
+    "sentenceWithBlank": "The winter has set _____ very early/late this year.",
+    "options": [
+      "out",
+      "off",
+      "up",
+      "in"
+    ],
+    "correctIndex": 3
+  },
+  "Set off": {
+    "sentenceWithBlank": "I _____ for Chittagong by train.",
+    "options": [
+      "set away",
+      "set up",
+      "set down",
+      "set off"
+    ],
+    "correctIndex": 3
+  },
+  "Set out": {
+    "sentenceWithBlank": "She has not _____ her points clearly in the report.",
+    "options": [
+      "alienate",
+      "cut off",
+      "set out",
+      "set off"
+    ],
+    "correctIndex": 2
+  },
+  "Sort out": {
+    "sentenceWithBlank": "It took quite a while to _____ all our luggage.",
+    "options": [
+      "fall out",
+      "keep out",
+      "bear out",
+      "sort out"
+    ],
+    "correctIndex": 3
+  },
+  "Spring into (action)": {
+    "sentenceWithBlank": "He sprang quickly _____ action.",
+    "options": [
+      "on",
+      "at",
+      "in",
+      "into"
+    ],
+    "correctIndex": 3
+  },
+  "Stand against": {
+    "sentenceWithBlank": "Do not stand _____ the force of time.",
+    "options": [
+      "against of",
+      "against",
+      "against to",
+      "against off"
+    ],
+    "correctIndex": 1
+  },
+  "Stand by": {
+    "sentenceWithBlank": "Everybody stood _____ him.",
+    "options": [
+      "on",
+      "by",
+      "to",
+      "in"
+    ],
+    "correctIndex": 1
+  },
+  "Stand to": {
+    "sentenceWithBlank": "Your argument does not stand _____ reason.",
+    "options": [
+      "to",
+      "on",
+      "over",
+      "upon"
+    ],
+    "correctIndex": 0
+  },
+  "Switch off": {
+    "sentenceWithBlank": "Before leaving the room, _____ the lights and fans.",
+    "options": [
+      "put on",
+      "cut out",
+      "switch off",
+      "put from"
+    ],
+    "correctIndex": 2
+  },
+  "Take after": {
+    "sentenceWithBlank": "Shilu _____ her mother more than her father.",
+    "options": [
+      "takes after",
+      "goes after",
+      "looks after",
+      "calls after"
+    ],
+    "correctIndex": 0
+  },
+  "Take away": {
+    "sentenceWithBlank": "The waiter took the plates _____ after we had finished eating.",
+    "options": [
+      "off",
+      "up",
+      "away",
+      "out"
+    ],
+    "correctIndex": 2
+  },
+  "Take by": {
+    "sentenceWithBlank": "She took me _____ the hand and led me to the dais.",
+    "options": [
+      "at",
+      "in",
+      "on",
+      "by"
+    ],
+    "correctIndex": 3
+  },
+  "Take for": {
+    "sentenceWithBlank": "I took him _____ my friend.",
+    "options": [
+      "with",
+      "like",
+      "for",
+      "about"
+    ],
+    "correctIndex": 2
+  },
+  "Take in": {
+    "sentenceWithBlank": "The child was easily taken _____ by a cock and bull story told by his father.",
+    "options": [
+      "in",
+      "up",
+      "for",
+      "after"
+    ],
+    "correctIndex": 0
+  },
+  "Take off": {
+    "sentenceWithBlank": "You must get into the mosque after taking your shoes _____.",
+    "options": [
+      "on",
+      "off",
+      "without",
+      "with"
+    ],
+    "correctIndex": 1
+  },
+  "Take over": {
+    "sentenceWithBlank": "Our teacher is going to move and another teacher will have to _____ our class.",
+    "options": [
+      "take up",
+      "take over",
+      "take on",
+      "take in"
+    ],
+    "correctIndex": 1
+  },
+  "Take to": {
+    "sentenceWithBlank": "I took _____ walking, hoping to lose some weight.",
+    "options": [
+      "on",
+      "for",
+      "in",
+      "to"
+    ],
+    "correctIndex": 3
+  },
+  "Take up": {
+    "sentenceWithBlank": "He _____ playing the guitar and became very keen on it.",
+    "options": [
+      "take up",
+      "took up",
+      "take on",
+      "take in"
+    ],
+    "correctIndex": 1
+  },
+  "Tell on / upon": {
+    "sentenceWithBlank": "Hard labour _____ health.",
+    "options": [
+      "breaks upon",
+      "tells upon",
+      "turns upon",
+      "puts upon"
+    ],
+    "correctIndex": 1
+  },
+  "Think up": {
+    "sentenceWithBlank": "What you have to do is to _____ a new idea that will enable us to make a lot of money.",
+    "options": [
+      "think over",
+      "think about",
+      "think out",
+      "think up"
+    ],
+    "correctIndex": 3
+  },
+  "Turn down": {
+    "sentenceWithBlank": "Due to some internal conflict the Director _____ the proposal submitted by the Marketing Manager.",
+    "options": [
+      "turned away",
+      "turned down",
+      "turned off",
+      "turned out"
+    ],
+    "correctIndex": 1
+  },
+  "Turn in": {
+    "sentenceWithBlank": "I was advised to turn _____ the money which I had found hidden behind the bushes.",
+    "options": [
+      "in",
+      "aside",
+      "away",
+      "out"
+    ],
+    "correctIndex": 0
+  },
+  "Turn on": {
+    "sentenceWithBlank": "Turn _____ the oven, I want to bake a pizza.",
+    "options": [
+      "out",
+      "on",
+      "up",
+      "down"
+    ],
+    "correctIndex": 1
+  },
+  "Turn out": {
+    "sentenceWithBlank": "Nobody believed Ahmed at first but he _____ to be right.",
+    "options": [
+      "came out",
+      "turned out",
+      "worked out",
+      "carried out"
+    ],
+    "correctIndex": 1
+  },
+  "Turn over": {
+    "sentenceWithBlank": "The captain left the boat, because it _____.",
+    "options": [
+      "turned down",
+      "turned up",
+      "turned over",
+      "turned bottom"
+    ],
+    "correctIndex": 2
+  },
+  "Turn up": {
+    "sentenceWithBlank": "Don't worry, we'll have to wait a little longer because I am sure he'll _____ soon.",
+    "options": [
+      "turn up",
+      "turn in",
+      "turn into",
+      "turn down"
+    ],
+    "correctIndex": 0
+  },
+  "Work out": {
+    "sentenceWithBlank": "You've borrowed such a great deal of money from me lately! I need to _____ exactly how much you owe me.",
+    "options": [
+      "make up",
+      "work out",
+      "put out",
+      "clear up"
+    ],
+    "correctIndex": 1
+  }
+}

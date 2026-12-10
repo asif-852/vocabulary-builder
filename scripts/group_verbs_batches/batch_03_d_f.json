@@ -1,0 +1,2283 @@
+{
+  "entries": [
+    {
+      "headword": "Dawn on / upon",
+      "baseVerb": "dawn",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become clear or suddenly understood by someone",
+          "meaningBn": "কারও মনে হঠাৎ স্পষ্টভাবে উপলব্ধি হওয়া বা বোধোদয় ঘটা",
+          "example": "It suddenly dawned on him that he had left his passport at home."
+        }
+      ]
+    },
+    {
+      "headword": "Deal in",
+      "baseVerb": "deal",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Buy and sell a particular type of goods or business",
+          "meaningBn": "কোনো নির্দিষ্ট পণ্যের ব্যবসা করা",
+          "example": "His family has dealt in fine silk and handloom fabrics for generations."
+        }
+      ]
+    },
+    {
+      "headword": "Deal out",
+      "baseVerb": "deal",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Distribute cards, goods, or punishment to a group",
+          "meaningBn": "বণ্টন করা বা শাস্তি প্রদান করা",
+          "example": "The court dealt out strict penalties to the convicted smugglers."
+        }
+      ]
+    },
+    {
+      "headword": "Deal with",
+      "baseVerb": "deal",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Handle, manage, or take action regarding a problem or person",
+          "meaningBn": "কোনো সমস্যা, পরিস্থিতি বা ব্যক্তির সাথে মোকাবিলা করা বা সামলানো",
+          "example": "Our customer support team deals with hundreds of inquiries every day."
+        },
+        {
+          "meaningEn": "Be about a particular subject (of a book, lecture, or report)",
+          "meaningBn": "কোনো নির্দিষ্ট বিষয় নিয়ে আলোচনা করা",
+          "example": "The third chapter deals with monetary policy in developing economies."
+        }
+      ]
+    },
+    {
+      "headword": "Die away",
+      "baseVerb": "die",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Fade gradually until silent or invisible (of sound, light, or wind)",
+          "meaningBn": "আওয়াজ, আলো বা বাতাস ক্রমশ ক্ষীণ হয়ে মিলিয়ে যাওয়া",
+          "example": "The sound of the departing train slowly died away in the distance."
+        }
+      ]
+    },
+    {
+      "headword": "Die by",
+      "baseVerb": "die",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Die through violence, poison, suicide, or a weapon",
+          "meaningBn": "দুর্ঘটনা, আত্মহত্যা, বিষপান, অস্ত্র বা সহিংসতার মাধ্যমে মারা যাওয়া",
+          "example": "Many innocent civilians died by violence during the civil conflict."
+        }
+      ]
+    },
+    {
+      "headword": "Die down",
+      "baseVerb": "die",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Become weaker, calmer, or less intense (of wind, fire, or controversy)",
+          "meaningBn": "ঝড়, আগুন, উত্তেজনা বা বিতর্ক স্তিমিত বা দুর্বল হয়ে আসা",
+          "example": "The fierce flames finally died down after heavy rain began to fall."
+        }
+      ]
+    },
+    {
+      "headword": "Die for",
+      "baseVerb": "die",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Sacrifice one's life for one's country, beliefs, or a noble cause",
+          "meaningBn": "দেশ, বিশ্বাস বা মহৎ কোনো আদর্শের জন্য প্রাণ বিসর্জন দেওয়া",
+          "example": "Countless freedom fighters died for the independence of their homeland."
+        },
+        {
+          "meaningEn": "Want something desperately (informal, continuous: be dying for)",
+          "meaningBn": "কোনো কিছুর জন্য তীব্র আকাঙ্ক্ষা বোধ করা",
+          "example": "After walking three hours in the heat, I am dying for a glass of cold water."
+        }
+      ]
+    },
+    {
+      "headword": "Die from",
+      "baseVerb": "die",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Die as a result of an indirect or external cause (overwork, wounds, snakebite, overeating)",
+          "meaningBn": "আঘাত, ক্ষত, অতিরিক্ত পরিশ্রম, সাপের কামড় বা কোনো বাহ্যিক কারণে মারা যাওয়া",
+          "example": "The wounded soldier died from his injuries before reaching the field hospital."
+        }
+      ]
+    },
+    {
+      "headword": "Die in",
+      "baseVerb": "die",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Die in a particular state, place, or manner (peace, poverty, battle, harness)",
+          "meaningBn": "শান্তি, দারিদ্র্য, যুদ্ধক্ষেত্র বা কর্মরত অবস্থায় মারা যাওয়া",
+          "example": "My uncle died in harness while serving as headmaster of the village school."
+        }
+      ]
+    },
+    {
+      "headword": "Die of",
+      "baseVerb": "die",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Die directly from a disease, hunger, thirst, or old age",
+          "meaningBn": "অসুস্থতা, রোগ, ক্ষুধা, তৃষ্ণা বা বার্ধক্যের কারণে মারা যাওয়া",
+          "example": "Before modern sanitation, thousands died of cholera every year."
+        }
+      ]
+    },
+    {
+      "headword": "Die off",
+      "baseVerb": "die",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Die one after another until few or none remain",
+          "meaningBn": "একের পর এক মারা যাওয়া",
+          "example": "During the severe drought, cattle died off across the entire valley."
+        }
+      ]
+    },
+    {
+      "headword": "Die on",
+      "baseVerb": "die",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Die on a specific day, surface, or scaffold",
+          "meaningBn": "নির্দিষ্ট কোনো দিনে বা ফাঁসিকাষ্ঠে মারা যাওয়া",
+          "example": "The old scholar died peacefully on a bright autumn morning."
+        }
+      ]
+    },
+    {
+      "headword": "Die out",
+      "baseVerb": "die",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Become extinct or disappear completely (of species, customs, or traditions)",
+          "meaningBn": "সম্পূর্ণ বিলুপ্ত বা অদৃশ্য হয়ে যাওয়া (প্রজাতি বা প্রথা)",
+          "example": "Dinosaurs died out millions of years ago, and many old customs are fading too."
+        }
+      ]
+    },
+    {
+      "headword": "Die through",
+      "baseVerb": "die",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Die because of neglect, carelessness, or someone's fault",
+          "meaningBn": "অবহেলা বা অযত্নের কারণে মারা যাওয়া",
+          "example": "The lonely old man nearly died through the neglect of his caretakers."
+        }
+      ]
+    },
+    {
+      "headword": "Dig into",
+      "baseVerb": "dig",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Investigate deeply or search inside something (records, savings)",
+          "meaningBn": "গভীরভাবে অনুসন্ধান করা বা জমানো অর্থ/তথ্য ঘেঁটে দেখা",
+          "example": "Auditors dug into five years of financial ledgers to trace the missing funds."
+        },
+        {
+          "meaningEn": "Start eating enthusiastically",
+          "meaningBn": "আগ্রহের সাথে খাওয়া শুরু করা",
+          "example": "Everyone dug into the steaming biryani as soon as it was served."
+        }
+      ]
+    },
+    {
+      "headword": "Dig up",
+      "baseVerb": "dig",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Remove something from the ground by digging",
+          "meaningBn": "মাটি খুঁড়ে কোনো কিছু বের করা",
+          "example": "Archaeologists dug up ancient terracotta coins near the riverbank."
+        },
+        {
+          "meaningEn": "Discover hidden, forgotten, or embarrassing information",
+          "meaningBn": "খুঁজে খুঁজে গোপন বা পুরোনো তথ্য বের করা",
+          "example": "Investigative reporters dug up old emails that contradicted his testimony."
+        }
+      ]
+    },
+    {
+      "headword": "Dispose of",
+      "baseVerb": "dispose",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Throw away, sell, or get rid of something no longer needed",
+          "meaningBn": "কোনো অপ্রয়োজনীয় জিনিস ফেলে দেওয়া, বিক্রি করা বা নিষ্পত্তি করা",
+          "example": "Hospitals must dispose of medical waste safely according to regulations."
+        },
+        {
+          "meaningEn": "Finish dealing with a problem, task, or opponent",
+          "meaningBn": "কোনো সমস্যা বা কাজের সমাধান ও নিষ্পত্তি করা",
+          "example": "The committee quickly disposed of the routine agenda items."
+        }
+      ]
+    },
+    {
+      "headword": "Do away with",
+      "baseVerb": "do",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Abolish, eliminate, or get rid of a rule, habit, or practice",
+          "meaningBn": "বাতিল করা, বিলোপ করা বা বর্জন করা",
+          "example": "Computerization has enabled offices to do away with piles of paper forms."
+        }
+      ]
+    },
+    {
+      "headword": "Do for",
+      "baseVerb": "do",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Ruin, exhaust, or defeat completely (often passive: be done for)",
+          "meaningBn": "সর্বনাশ করা, ধ্বংস করা বা একেবারে কাবু হয়ে যাওয়া",
+          "example": "If this drought destroys the harvest, many small farmers will be done for."
+        }
+      ]
+    },
+    {
+      "headword": "Do in",
+      "baseVerb": "do",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make someone extremely tired (informal)",
+          "meaningBn": "অত্যন্ত ক্লান্ত বা অবসন্ন করে ফেলা",
+          "example": "Climbing six flights of stairs with heavy luggage really did me in."
+        },
+        {
+          "meaningEn": "Kill or murder someone (slang/informal)",
+          "meaningBn": "হত্যা করা বা শেষ করে দেওয়া",
+          "example": "In the mystery novel, the butler tried to do in his wealthy employer."
+        }
+      ]
+    },
+    {
+      "headword": "Do out of",
+      "baseVerb": "do",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Cheat or unfairly deprive someone of something",
+          "meaningBn": "প্রতারণা করে কাউকে প্রাপ্য থেকে বঞ্চিত করা",
+          "example": "The dishonest agent tried to do the heirs out of their rightful inheritance."
+        }
+      ]
+    },
+    {
+      "headword": "Do over",
+      "baseVerb": "do",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Do something again from the beginning or redecorate a room",
+          "meaningBn": "নতুন করে আবার করা বা ঘর নতুনভাবে সাজানো",
+          "example": "The formatting was corrupted, so I had to do the entire chart over."
+        }
+      ]
+    },
+    {
+      "headword": "Do up",
+      "baseVerb": "do",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Repair, renovate, or redecorate a building or room",
+          "meaningBn": "পুরোনো বাড়ি বা ঘর মেরামত ও সুন্দর করে সাজানো",
+          "example": "When spring arrives, people often feel inclined to do up their houses."
+        },
+        {
+          "meaningEn": "Fasten buttons, a zip, or shoelaces",
+          "meaningBn": "বোতাম, চেইন বা ফিতা বাঁধা বা আটকানো",
+          "example": "This formal skirt does up neatly at the back with a hidden zipper."
+        },
+        {
+          "meaningEn": "Wrap or tie up a parcel or package",
+          "meaningBn": "মোড়ক বা প্যাকেট কাগজ-দড়ি দিয়ে বাঁধা",
+          "example": "He was carrying a gift parcel neatly done up in brown paper."
+        }
+      ]
+    },
+    {
+      "headword": "Do with",
+      "baseVerb": "do",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Need or benefit from something (used with 'could')",
+          "meaningBn": "কোনো কিছুর প্রয়োজন বা উপকার বোধ করা",
+          "example": "After a ten-hour train ride, I could really do with a hot shower."
+        },
+        {
+          "meaningEn": "Be related to or connected with (have to do with)",
+          "meaningBn": "কোনো বিষয়ের সাথে সম্পর্ক বা সংশ্লিষ্টতা থাকা",
+          "example": "His resignation had nothing to do with his job performance."
+        }
+      ]
+    },
+    {
+      "headword": "Do without",
+      "baseVerb": "do",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Manage without having something",
+          "meaningBn": "কোনো কিছু ছাড়াই কাজ চালিয়ে নেওয়া",
+          "example": "If the power fails during the storm, we shall have to do without air conditioning."
+        }
+      ]
+    },
+    {
+      "headword": "Doze off",
+      "baseVerb": "doze",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Fall into a light sleep unintentionally",
+          "meaningBn": "তন্দ্রাচ্ছন্ন হয়ে ঘুমিয়ে পড়া বা ঢুলুনি আসা",
+          "example": "Several tired commuters dozed off on the quiet evening bus."
+        }
+      ]
+    },
+    {
+      "headword": "Drag on",
+      "baseVerb": "drag",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Continue tediously for too long",
+          "meaningBn": "বিরক্তিকরভাবে দীর্ঘ সময় ধরে চলতে থাকা",
+          "example": "The boundary dispute dragged on in court for nearly eight years."
+        }
+      ]
+    },
+    {
+      "headword": "Drag out",
+      "baseVerb": "drag",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Prolong an event, meeting, or process unnecessarily",
+          "meaningBn": "কোনো সভা বা প্রক্রিয়া অকারণে দীর্ঘায়িত করা",
+          "example": "Let us stick to the agenda and avoid dragging out the meeting."
+        }
+      ]
+    },
+    {
+      "headword": "Draw away",
+      "baseVerb": "draw",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Move further away or pull ahead of competitors",
+          "meaningBn": "দূরে সরে যাওয়া বা প্রতিযোগীদের পেছনে ফেলে এগিয়ে যাওয়া",
+          "example": "In the final lap, the marathon leader drew away from the chasing pack."
+        }
+      ]
+    },
+    {
+      "headword": "Draw back",
+      "baseVerb": "draw",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Retreat or hesitate to proceed with a commitment",
+          "meaningBn": "পিছিয়ে আসা বা প্রতিশ্রুতি থেকে সরে দাঁড়ানো",
+          "example": "Once the contract was drafted, the cautious investor drew back."
+        }
+      ]
+    },
+    {
+      "headword": "Draw from",
+      "baseVerb": "draw",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Obtain or select people, money, or ideas from a source",
+          "meaningBn": "কোনো উৎস থেকে গ্রহণ, সংগ্রহ বা নির্বাচন করা",
+          "example": "The company's customers are drawn from a wide cross-section of backgrounds."
+        }
+      ]
+    },
+    {
+      "headword": "Draw in",
+      "baseVerb": "draw",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become shorter (of daylight in autumn/winter) or arrive at a station (of a train)",
+          "meaningBn": "দিন ছোট হয়ে আসা বা ট্রেনের স্টেশনে ঢোকা",
+          "example": "As November approached, the evenings began to draw in noticeably earlier."
+        },
+        {
+          "meaningEn": "Attract people or involve someone in a situation",
+          "meaningBn": "মানুষকে আকর্ষণ করা বা জড়িয়ে ফেলা",
+          "example": "The free science exhibition drew in thousands of school students."
+        }
+      ]
+    },
+    {
+      "headword": "Draw near / close",
+      "baseVerb": "draw",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Approach in time or space",
+          "meaningBn": "কাছে এগিয়ে আসা (সময় বা দূরত্ব)",
+          "example": "As the examination date drew near, revision became intense."
+        }
+      ]
+    },
+    {
+      "headword": "Draw on / upon",
+      "baseVerb": "draw",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Use accumulated experience, savings, or resources as a source",
+          "meaningBn": "সঞ্চিত অভিজ্ঞতা, অর্থ বা সম্পদের ওপর নির্ভর বা ব্যবহার করা",
+          "example": "The retired judge drew on decades of legal experience when writing the article."
+        },
+        {
+          "meaningEn": "Approach gradually (of night, winter, or time)",
+          "meaningBn": "সন্ধ্যা বা শীত ধীরে ধীরে ঘনিয়ে আসা",
+          "example": "As evening drew on, a cool breeze blew across the campus."
+        }
+      ]
+    },
+    {
+      "headword": "Draw out",
+      "baseVerb": "draw",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Withdraw money from a bank account",
+          "meaningBn": "ব্যাংক থেকে টাকা তোলা",
+          "example": "She drew out enough cash from the ATM to cover travel expenses."
+        },
+        {
+          "meaningEn": "Encourage a shy person to talk freely",
+          "meaningBn": "লাজুক ব্যক্তিকে কথা বলতে উৎসাহিত করা",
+          "example": "The kindly interviewer managed to draw out even the quietest candidate."
+        },
+        {
+          "meaningEn": "Make something last longer than necessary",
+          "meaningBn": "টেনে লম্বা করা বা দীর্ঘায়িত করা",
+          "example": "Do not draw out the farewell speech; keep it warm and concise."
+        }
+      ]
+    },
+    {
+      "headword": "Draw up",
+      "baseVerb": "draw",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Prepare, draft, or write a formal plan, contract, or list",
+          "meaningBn": "চুক্তি, পরিকল্পনা বা তালিকা লিখিতভাবে প্রস্তুত বা খসড়া করা",
+          "example": "Bangladesh has drawn up a comprehensive trade agreement with its neighbor."
+        },
+        {
+          "meaningEn": "Come to a stop (of a vehicle)",
+          "meaningBn": "গাড়ি এসে থামা",
+          "example": "A black sedan drew up right outside the main gate."
+        }
+      ]
+    },
+    {
+      "headword": "Dream up",
+      "baseVerb": "dream",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Invent an imaginative or unusual idea, scheme, or excuse",
+          "meaningBn": "কল্পনা করে অভিনব কোনো পরিকল্পনা বা অজুহাত উদ্ভাবন করা",
+          "example": "Who dreamed up this clever marketing campaign for the book fair?"
+        }
+      ]
+    },
+    {
+      "headword": "Dress down",
+      "baseVerb": "dress",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Wear informal or casual clothes",
+          "meaningBn": "সাদামাটা বা অনানুষ্ঠানিক পোশাক পরা",
+          "example": "Employees are allowed to dress down on Thursdays at our office."
+        },
+        {
+          "meaningEn": "Reprimand or scold someone sharply",
+          "meaningBn": "কাউকে কড়া ভাষায় তিরস্কার করা বা বকা দেওয়া",
+          "example": "The sergeant dressed down the recruits for arriving late to drill."
+        }
+      ]
+    },
+    {
+      "headword": "Dress up",
+      "baseVerb": "dress",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Put on formal or special clothes for an occasion",
+          "meaningBn": "বিশেষ অনুষ্ঠান উপলক্ষে সুন্দর বা আনুষ্ঠানিক পোশাক পরা",
+          "example": "All the guests dressed up in traditional attire for the wedding reception."
+        },
+        {
+          "meaningEn": "Present facts or flaws in a more attractive way than reality",
+          "meaningBn": "কোনো দুর্বল বিষয়কে আকর্ষণীয় রূপে সাজিয়ে উপস্থাপন করা",
+          "example": "You cannot dress up poor quarterly results as a major victory."
+        }
+      ]
+    },
+    {
+      "headword": "Drift apart",
+      "baseVerb": "drift",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Gradually lose closeness in a friendship or relationship",
+          "meaningBn": "সময়ের সাথে সাথে সম্পর্কে দূরত্ব তৈরি হওয়া",
+          "example": "After moving to different cities, the two college roommates drifted apart."
+        }
+      ]
+    },
+    {
+      "headword": "Drift off",
+      "baseVerb": "drift",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Gradually fall asleep",
+          "meaningBn": "ধীরে ধীরে ঘুমিয়ে পড়া",
+          "example": "Listening to the steady rain on the roof, I drifted off to sleep."
+        }
+      ]
+    },
+    {
+      "headword": "Drive at",
+      "baseVerb": "drive",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Mean or try to suggest indirectly",
+          "meaningBn": "পরোক্ষভাবে কোনো কথা বোঝাতে চাওয়া বা ইঙ্গিত করা",
+          "example": "What exactly are you driving at with all these pointed questions?"
+        }
+      ]
+    },
+    {
+      "headword": "Drive away / off",
+      "baseVerb": "drive",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Force someone or something to leave, or depart in a vehicle",
+          "meaningBn": "তাড়িয়ে দেওয়া বা গাড়িতে চড়ে চলে যাওয়া",
+          "example": "High ticket prices may drive away loyal supporters from the stadium."
+        }
+      ]
+    },
+    {
+      "headword": "Drive out",
+      "baseVerb": "drive",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Expel or force people, animals, or bad practices to leave",
+          "meaningBn": "বিতাড়িত করা বা দূর করা",
+          "example": "Strict enforcement helped drive out counterfeit medicines from the market."
+        }
+      ]
+    },
+    {
+      "headword": "Drive up",
+      "baseVerb": "drive",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Cause prices, costs, or demand to rise sharply",
+          "meaningBn": "দাম বা খরচ হঠাৎ বাড়িয়ে দেওয়া",
+          "example": "Supply chain bottlenecks have driven up fuel and shipping costs."
+        }
+      ]
+    },
+    {
+      "headword": "Drop behind",
+      "baseVerb": "drop",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Fail to keep pace with others in progress or speed",
+          "meaningBn": "অগ্রগতি বা গতিতে অন্যদের চেয়ে পিছিয়ে পড়া",
+          "example": "Because of prolonged absence, he began to drop behind in mathematics."
+        }
+      ]
+    },
+    {
+      "headword": "Drop by / in (on)",
+      "baseVerb": "drop",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Visit someone casually without a formal appointment",
+          "meaningBn": "পূর্বঘোষণা ছাড়াই অল্প সময়ের জন্য বেড়াতে আসা",
+          "example": "Feel free to drop in on us whenever you are passing through Dhanmondi."
+        }
+      ]
+    },
+    {
+      "headword": "Drop off",
+      "baseVerb": "drop",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Deliver a passenger or parcel to a destination",
+          "meaningBn": "গন্তব্যে কাউকে বা কোনো জিনিস পৌঁছে দেওয়া",
+          "example": "Can you drop me off near the railway station on your way to work?"
+        },
+        {
+          "meaningEn": "Decrease in number, quality, or intensity",
+          "meaningBn": "সংখ্যা, মান বা আগ্রহ কমে যাওয়া",
+          "example": "Attendance at evening classes tends to drop off during winter."
+        },
+        {
+          "meaningEn": "Fall asleep",
+          "meaningBn": "ঘুমিয়ে পড়া",
+          "example": "He dropped off on the sofa while reading the morning paper."
+        }
+      ]
+    },
+    {
+      "headword": "Drop out (of)",
+      "baseVerb": "drop",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Leave school, college, a race, or a program before completing it",
+          "meaningBn": "পড়াশোনা, প্রতিযোগিতা বা কর্মসূচি শেষ না করেই মাঝপথে ছেড়ে দেওয়া",
+          "example": "Financial hardship forced many bright youths to drop out of college."
+        }
+      ]
+    },
+    {
+      "headword": "Dry up",
+      "baseVerb": "dry",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Lose all water or moisture completely (of a river or well)",
+          "meaningBn": "নদী, পুকুর বা জলাশয় সম্পূর্ণ শুকিয়ে যাওয়া",
+          "example": "Several shallow canals dried up during the unusually hot April."
+        },
+        {
+          "meaningEn": "Cease to be available (of funds, supplies, or ideas)",
+          "meaningBn": "অর্থ, সরবরাহ বা অনুপ্রেরণা ফুরিয়ে যাওয়া",
+          "example": "The research project stalled when external grant money dried up."
+        }
+      ]
+    },
+    {
+      "headword": "Dwell on / upon",
+      "baseVerb": "dwell",
+      "letter": "D",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Think, speak, or write at length about something (often past regrets)",
+          "meaningBn": "কোনো বিষয় নিয়ে দীর্ঘক্ষণ চিন্তাভাবনা করা বা বিশদভাবে আলোচনা করা",
+          "example": "Let us not dwell on past mistakes; instead, focus on tomorrow's exam."
+        }
+      ]
+    },
+    {
+      "headword": "Ease off / up",
+      "baseVerb": "ease",
+      "letter": "E",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become less intense, severe, or busy",
+          "meaningBn": "তীব্রতা, চাপ বা গতি কমে আসা; কিছুটা শিথিল হওয়া",
+          "example": "We waited under the awning until the torrential rain began to ease off."
+        }
+      ]
+    },
+    {
+      "headword": "Eat away (at)",
+      "baseVerb": "eat",
+      "letter": "E",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Gradually erode, destroy, or undermine something",
+          "meaningBn": "ধীরে ধীরে ক্ষয় করা বা নিঃশেষ করে ফেলা",
+          "example": "Rising inflation steadily eats away at the purchasing power of fixed incomes."
+        }
+      ]
+    },
+    {
+      "headword": "Eat into",
+      "baseVerb": "eat",
+      "letter": "E",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Use up a large part of money, time, or reserves",
+          "meaningBn": "সঞ্চয়, সময় বা সম্পদের বড় অংশ খরচ করে ফেলা",
+          "example": "Unexpected hospital bills ate into our emergency savings."
+        }
+      ]
+    },
+    {
+      "headword": "Eat out",
+      "baseVerb": "eat",
+      "letter": "E",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Eat a meal at a restaurant rather than at home",
+          "meaningBn": "বাড়ির পরিবর্তে রেস্তোরাঁয় গিয়ে খাওয়া",
+          "example": "Instead of cooking tonight, we decided to eat out at a nearby restaurant."
+        }
+      ]
+    },
+    {
+      "headword": "Eat up",
+      "baseVerb": "eat",
+      "letter": "E",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Finish all the food on one's plate, or consume resources rapidly",
+          "meaningBn": "সব খাবার খেয়ে শেষ করা বা দ্রুত সম্পদ নিঃশেষ করা",
+          "example": "Eat up your vegetables before asking for dessert."
+        }
+      ]
+    },
+    {
+      "headword": "Egg on",
+      "baseVerb": "egg",
+      "letter": "E",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Encourage or urge someone to do something foolish or risky",
+          "meaningBn": "কাউকে ঝুঁকিপূর্ণ বা অন্যায় কাজে উসকানি দেওয়া বা প্ররোচিত করা",
+          "example": "Cheered and egged on by his friends, he dived into the swift river."
+        }
+      ]
+    },
+    {
+      "headword": "Embark on / upon",
+      "baseVerb": "embark",
+      "letter": "E",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Begin a major, ambitious, or difficult undertaking",
+          "meaningBn": "নতুন ও গুরুত্বপূর্ণ কোনো কর্মযজ্ঞ বা যাত্রা শুরু করা",
+          "example": "After graduating, she embarked on a rewarding career in public health."
+        }
+      ]
+    },
+    {
+      "headword": "End up",
+      "baseVerb": "end",
+      "letter": "E",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Finally reach a particular place, situation, or outcome",
+          "meaningBn": "অবশেষে কোনো নির্দিষ্ট স্থান বা পরিস্থিতিতে গিয়ে পৌঁছানো",
+          "example": "I could not find a hotel room and ended up sleeping on a bench at the station."
+        }
+      ]
+    },
+    {
+      "headword": "Enter into",
+      "baseVerb": "enter",
+      "letter": "E",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Begin a formal agreement, contract, or discussion",
+          "meaningBn": "চুক্তি, আলোচনা বা সম্পর্কে আবদ্ধ হওয়া",
+          "example": "The two universities entered into a five-year research partnership."
+        },
+        {
+          "meaningEn": "Form part of a consideration or calculation",
+          "meaningBn": "বিবেচনা বা হিসাবের অন্তর্ভুক্ত হওয়া",
+          "example": "Personal bias must never enter into an impartial judicial decision."
+        }
+      ]
+    },
+    {
+      "headword": "Even out",
+      "baseVerb": "even",
+      "letter": "E",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become balanced, equal, or steady over time",
+          "meaningBn": "সমান বা ভারসাম্যপূর্ণ হওয়া",
+          "example": "Seasonal price swings usually even out by the end of the harvest."
+        }
+      ]
+    },
+    {
+      "headword": "Expand on / upon",
+      "baseVerb": "expand",
+      "letter": "E",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Give more details or elaborate on a statement or idea",
+          "meaningBn": "কোনো বক্তব্য বা ধারণা আরও বিস্তারিতভাবে ব্যাখ্যা করা",
+          "example": "His speech was clear, and I asked him to expand on his core proposals."
+        }
+      ]
+    },
+    {
+      "headword": "Explain away",
+      "baseVerb": "explain",
+      "letter": "E",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Minimize or dismiss a mistake or blame by making excuses",
+          "meaningBn": "অজুহাত বা ব্যাখ্যা দিয়ে নিজের দোষ বা ভুল হালকা করে দেখানো",
+          "example": "No clever excuse can explain away the missing signatures on the voucher."
+        }
+      ]
+    },
+    {
+      "headword": "Face up to",
+      "baseVerb": "face",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Accept and confront an unpleasant reality or difficult duty bravely",
+          "meaningBn": "কঠিন বাস্তবতা বা দায়িত্বের মুখোমুখি হওয়া এবং সাহসের সাথে মেনে নেওয়া",
+          "example": "Instead of blaming others, we must face up to the flaws in our own plan."
+        }
+      ]
+    },
+    {
+      "headword": "Fade away / out",
+      "baseVerb": "fade",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Gradually grow faint, diminish, and disappear",
+          "meaningBn": "ধীরে ধীরে ম্লান বা অদৃশ্য হয়ে যাওয়া",
+          "example": "As the ferry pulled out to sea, the harbor lights slowly faded away."
+        }
+      ]
+    },
+    {
+      "headword": "Fall among",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Happen to come among or encounter by misfortune",
+          "meaningBn": "দৈবক্রমে কোনো দলের বা বিপদের মধ্যে এসে পড়া",
+          "example": "The lone merchant fell among highway thieves on the forest road."
+        }
+      ]
+    },
+    {
+      "headword": "Fall apart",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Break into pieces due to poor condition or age",
+          "meaningBn": "জীর্ণ হয়ে ভেঙে টুকরো টুকরো হয়ে যাওয়া",
+          "example": "My old leather sandals are literally falling apart after three monsoons."
+        },
+        {
+          "meaningEn": "Collapse or fail completely (of a plan, marriage, or system)",
+          "meaningBn": "পরিকল্পনা, সম্পর্ক বা ব্যবস্থা সম্পূর্ণ ভেঙে পড়া",
+          "example": "The peace accord fell apart after both sides violated the ceasefire."
+        },
+        {
+          "meaningEn": "Lose emotional composure; break down",
+          "meaningBn": "মানসিকভাবে ভেঙে পড়া",
+          "example": "She nearly fell apart when she lost her job and home in the same week."
+        }
+      ]
+    },
+    {
+      "headword": "Fall at",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Drop or show sudden disappointment (especially of one's face)",
+          "meaningBn": "হতাশার ভাব প্রকাশ পাওয়া (বিশেষত মুখ ম্লান হওয়া)",
+          "example": "His face fell at the disappointing news of the postponement."
+        }
+      ]
+    },
+    {
+      "headword": "Fall away",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Gradually decrease, desert, or drop away",
+          "meaningBn": "সরে পড়া, দূরে সরে যাওয়া বা কমে যাওয়া",
+          "example": "Fair-weather friends soon fall away when adversity strikes."
+        }
+      ]
+    },
+    {
+      "headword": "Fall back",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Retreat or move backward (e.g., troops or crowds)",
+          "meaningBn": "পিছু হটা বা সরে আসা",
+          "example": "Outnumbered by reinforcements, the enemy unit was forced to fall back."
+        }
+      ]
+    },
+    {
+      "headword": "Fall back on / upon",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Turn to a reserve resource or alternative plan in an emergency",
+          "meaningBn": "সঙ্কটে শেষ অবলম্বন হিসেবে কোনো কিছুর শরণাপন্ন হওয়া",
+          "example": "Having lost his factory job, he fell back upon family agriculture."
+        }
+      ]
+    },
+    {
+      "headword": "Fall behind",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Fail to keep up with payments, a schedule, or competitors",
+          "meaningBn": "পরিশোধ, সময়সূচি বা অন্যদের তুলনায় পিছিয়ে পড়া",
+          "example": "Please do not fall behind on your monthly loan installments."
+        }
+      ]
+    },
+    {
+      "headword": "Fall down",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Collapse or tumble to the ground",
+          "meaningBn": "মাটিতে পড়ে যাওয়া বা ধসে পড়া",
+          "example": "He slipped on the wet marble steps and fell down heavily."
+        },
+        {
+          "meaningEn": "Fail to satisfy or prove inadequate (of an argument or system)",
+          "meaningBn": "যুক্তি বা ব্যবস্থায় দুর্বলতা বা ব্যর্থতা প্রকাশ পাওয়া",
+          "example": "His hypothesis falls down because it ignores historical data."
+        }
+      ]
+    },
+    {
+      "headword": "Fall flat",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Fail completely to produce the intended effect or response",
+          "meaningBn": "উদ্দিষ্ট প্রভাব ফেলতে সম্পূর্ণ ব্যর্থ হওয়া; নিষ্ফল হওয়া",
+          "example": "His rehearsed joke fell flat upon the silent audience."
+        }
+      ]
+    },
+    {
+      "headword": "Fall for",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Be deceived by a trick, scam, or lie",
+          "meaningBn": "প্রতারণা বা মিথ্যা কথায় বিভ্রান্ত হয়ে ফাঁদে পা দেওয়া",
+          "example": "Do not fall for suspicious messages promising instant lottery winnings."
+        },
+        {
+          "meaningEn": "Become strongly attracted to or fall in love with someone",
+          "meaningBn": "কারও প্রেমে পড়া বা মুগ্ধ হওয়া",
+          "example": "He fell for her warmth and sharp wit the moment they met."
+        }
+      ]
+    },
+    {
+      "headword": "Fall from",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Come out unintentionally or escape (of words from one's lips)",
+          "meaningBn": "মুখ থেকে বের হওয়া",
+          "example": "Not a single word of complaint fell from his lips during the ordeal."
+        }
+      ]
+    },
+    {
+      "headword": "Fall in",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Collapse inward (of a roof or structure)",
+          "meaningBn": "ধসে পড়া বা ভেঙে ভেতরে ঢুকে যাওয়া",
+          "example": "The neglected barn roof finally fell in during the cyclone."
+        },
+        {
+          "meaningEn": "Take one's place in a military line or formation",
+          "meaningBn": "সারিবদ্ধ হয়ে দাঁড়ানো (সামরিক)",
+          "example": "The commander ordered the cadets to fall in for morning inspection."
+        }
+      ]
+    },
+    {
+      "headword": "Fall in with",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Agree with a plan or view, or happen to join company with someone",
+          "meaningBn": "কারও মত বা পরিকল্পনার সাথে একমত হওয়া; পথিমধ্যে কারও সঙ্গ নেওয়া",
+          "example": "The opposition refused to fall in with the ruling party's economic proposal."
+        }
+      ]
+    },
+    {
+      "headword": "Fall into",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Enter a particular state, habit, or category",
+          "meaningBn": "কোনো অবস্থায়, অভ্যাসে বা শ্রেণিতে পড়ে যাওয়া",
+          "example": "Over the winter break, he fell into the habit of waking up at noon."
+        },
+        {
+          "meaningEn": "Be divided into parts or groups",
+          "meaningBn": "কয়েকটি ভাগে বিভক্ত হওয়া",
+          "example": "The examination questions fall into three distinct sections."
+        }
+      ]
+    },
+    {
+      "headword": "Fall off",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Decline, deteriorate, or decrease in quality or quantity",
+          "meaningBn": "মান বা পরিমাণ কমে যাওয়া; অবনতি ঘটা",
+          "example": "The quality of local manufactured goods has never fallen off."
+        },
+        {
+          "meaningEn": "Drop down from an elevated surface or vehicle",
+          "meaningBn": "উঁচু স্থান বা যানবাহন থেকে নিচে পড়ে যাওয়া",
+          "example": "He lost his balance and fell off his bicycle on the gravel road."
+        }
+      ]
+    },
+    {
+      "headword": "Fall on / upon",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Attack violently or descend suddenly upon someone",
+          "meaningBn": "হঠাৎ প্রবলভাবে আক্রমণ করা বা ঝাঁপিয়ে পড়া",
+          "example": "The defenders fell upon the retreating army and routed them."
+        },
+        {
+          "meaningEn": "Occur on a specific date or become someone's responsibility",
+          "meaningBn": "নির্দিষ্ট তারিখে পড়া বা কারও ওপর দায়িত্ব এসে পড়া",
+          "example": "This year, Independence Day falls on a Thursday."
+        }
+      ]
+    },
+    {
+      "headword": "Fall out",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Quarrel or have a serious disagreement (often with 'with')",
+          "meaningBn": "ঝগড়া করা বা সম্পর্ক নষ্ট হওয়া",
+          "example": "Do not fall out with your neighbors over trivial boundary issues."
+        },
+        {
+          "meaningEn": "Become detached and drop out (of hair or teeth)",
+          "meaningBn": "খসে পড়া বা ঝরে পড়া (চুল বা দাঁত)",
+          "example": "Stress and poor nutrition can cause hair to fall out prematurely."
+        }
+      ]
+    },
+    {
+      "headword": "Fall out with",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Argue and stop being friendly with someone",
+          "meaningBn": "কারও সাথে কলহ করে বন্ধুত্ব নষ্ট করা",
+          "example": "He fell out with his closest friend over an unpaid loan."
+        }
+      ]
+    },
+    {
+      "headword": "Fall over",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Lose balance and topple to the ground",
+          "meaningBn": "হোঁচট খেয়ে বা ভারসাম্য হারিয়ে উল্টে পড়ে যাওয়া",
+          "example": "Watch out for the loose cable so you do not trip and fall over."
+        }
+      ]
+    },
+    {
+      "headword": "Fall short (of)",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Fail to reach a required target, standard, or expectation",
+          "meaningBn": "প্রত্যাশিত লক্ষ্যমাত্রা বা মানে পৌঁছাতে ব্যর্থ হওয়া; ঘাটতি থাকা",
+          "example": "Revenue collections this quarter fell slightly short of the annual target."
+        }
+      ]
+    },
+    {
+      "headword": "Fall through",
+      "baseVerb": "fall",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Fail to materialize or be completed (of a plan, deal, or project)",
+          "meaningBn": "পরিকল্পনা বা প্রকল্প ব্যর্থ হওয়া; ভেস্তে যাওয়া",
+          "example": "The housing project fell through for want of adequate funding."
+        }
+      ]
+    },
+    {
+      "headword": "Feed on",
+      "baseVerb": "feed",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Eat a particular food habitually, or grow stronger from something",
+          "meaningBn": "কোনো নির্দিষ্ট খাদ্য খেয়ে বেঁচে থাকা বা পুষ্টি লাভ করা",
+          "example": "Kingfishers mainly feed on small fish and aquatic insects."
+        }
+      ]
+    },
+    {
+      "headword": "Feel for",
+      "baseVerb": "feel",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Sympathize deeply with someone in trouble, or grope blindly in the dark",
+          "meaningBn": "কারও দুঃখে সহানুভূতি বোধ করা; অন্ধকারে হাতড়ে খোঁজা",
+          "example": "We truly feel for the families displaced by the riverbank erosion."
+        }
+      ]
+    },
+    {
+      "headword": "Feel up to",
+      "baseVerb": "feel",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Have the physical or mental energy to do something",
+          "meaningBn": "কোনো কাজ করার মতো শারীরিক বা মানসিক শক্তি অনুভব করা",
+          "example": "After recovering from dengue, he still did not feel up to a long journey."
+        }
+      ]
+    },
+    {
+      "headword": "Fend for (oneself)",
+      "baseVerb": "fend",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Look after and support oneself without help from others",
+          "meaningBn": "কারও সাহায্য ছাড়া নিজেই নিজের ভরণপোষণ ও দেখভাল করা",
+          "example": "Young birds soon leave the nest and learn to fend for themselves."
+        }
+      ]
+    },
+    {
+      "headword": "Fend off",
+      "baseVerb": "fend",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Defend oneself against an attack, blow, or awkward questions",
+          "meaningBn": "আক্রমণ, আঘাত বা অস্বস্তিকর প্রশ্ন প্রতিহত করা",
+          "example": "The minister skillfully fended off tough questions during the press briefing."
+        }
+      ]
+    },
+    {
+      "headword": "Ferret out",
+      "baseVerb": "ferret",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Discover hidden facts or secrets by persistent searching",
+          "meaningBn": "তন্নতন্ন করে খুঁজে গোপন তথ্য বের করা",
+          "example": "Careful auditing ferreted out several duplicate invoices."
+        }
+      ]
+    },
+    {
+      "headword": "Fight back",
+      "baseVerb": "fight",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Defend oneself by attacking or resisting an opponent",
+          "meaningBn": "পাল্টা আঘাত করা বা প্রতিরোধ গড়ে তোলা",
+          "example": "Trailing by two goals, the home team fought back strongly in the second half."
+        },
+        {
+          "meaningEn": "Suppress an emotion such as tears or anger",
+          "meaningBn": "কান্না বা আবেগ চেপে রাখার চেষ্টা করা",
+          "example": "She fought back tears as she bid farewell to her students."
+        }
+      ]
+    },
+    {
+      "headword": "Fight off",
+      "baseVerb": "fight",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Repel an attacker, illness, or unwanted feeling",
+          "meaningBn": "আক্রমণ, রোগ বা তন্দ্রা প্রতিহত করে দূর করা",
+          "example": "Strong immunity helps the body fight off seasonal viral infections."
+        }
+      ]
+    },
+    {
+      "headword": "Figure on",
+      "baseVerb": "figure",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Expect or plan on something happening",
+          "meaningBn": "কোনো কিছু ঘটবে বলে আশা বা হিসাব করা",
+          "example": "We had not figured on such heavy traffic along the airport expressway."
+        }
+      ]
+    },
+    {
+      "headword": "Figure out",
+      "baseVerb": "figure",
+      "letter": "F",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Understand, solve, or find the answer to something by thinking",
+          "meaningBn": "গভীরভাবে চিন্তা করে সমাধান বের করা, বোঝা বা নির্ণয় করা",
+          "example": "I could not figure out the reason for the sudden flight delay."
+        }
+      ]
+    },
+    {
+      "headword": "Fill in",
+      "baseVerb": "fill",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Write required information in blanks on a form",
+          "meaningBn": "ফর্মের শূন্যস্থান পূরণ করা",
+          "example": "Please fill in your full name and registration number in block letters."
+        },
+        {
+          "meaningEn": "Temporarily substitute for someone at work (fill in for)",
+          "meaningBn": "সাময়িকভাবে অন্যের বদলে দায়িত্ব পালন করা",
+          "example": "Mr. Rahman will fill in for the science teacher while she is on leave."
+        },
+        {
+          "meaningEn": "Give someone missing details or recent news (fill sb in on)",
+          "meaningBn": "কাউকে সাম্প্রতিক তথ্য বা বিস্তারিত বিবরণ জানানো",
+          "example": "Let me fill you in on what happened at yesterday's faculty meeting."
+        }
+      ]
+    },
+    {
+      "headword": "Fill out",
+      "baseVerb": "fill",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Complete an official form or document",
+          "meaningBn": "দাপ্তরিক ফর্ম বা আবেদনপত্র সম্পূর্ণ পূরণ করা",
+          "example": "Applicants must fill out the online form before the deadline."
+        },
+        {
+          "meaningEn": "Gain weight or become fuller in shape",
+          "meaningBn": "শরীর ভরাট হওয়া বা ওজন বৃদ্ধি পাওয়া",
+          "example": "After months of nutritious meals, the thin stray dog began to fill out."
+        }
+      ]
+    },
+    {
+      "headword": "Fill up",
+      "baseVerb": "fill",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make or become completely full (e.g., fuel tank, hall, stomach)",
+          "meaningBn": "সম্পূর্ণ পূর্ণ করা বা ভরে যাওয়া",
+          "example": "Stop at the next station to fill up the petrol tank before hitting the highway."
+        }
+      ]
+    },
+    {
+      "headword": "Find out",
+      "baseVerb": "find",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Discover a fact, answer, or piece of information",
+          "meaningBn": "কোনো তথ্য বা সত্য খুঁজে বের করা বা জানতে পারা",
+          "example": "Check the university noticeboard to find out when the results are published."
+        },
+        {
+          "meaningEn": "Catch someone in a lie or wrongdoing",
+          "meaningBn": "কারও মিথ্যা বা গোপন অপরাধ ধরে ফেলা",
+          "example": "Dishonest shortcuts are almost always found out sooner or later."
+        }
+      ]
+    },
+    {
+      "headword": "Finish off",
+      "baseVerb": "finish",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Complete the final remaining part of a task or consume the rest",
+          "meaningBn": "কাজের অবশিষ্ট অংশ শেষ করা বা সম্পূর্ণ সাবাড় করা",
+          "example": "I just need twenty more minutes to finish off the concluding paragraph."
+        },
+        {
+          "meaningEn": "Destroy, defeat, or exhaust someone completely",
+          "meaningBn": "সম্পূর্ণ পরাস্ত করা বা নিঃশেষ করে দেওয়া",
+          "example": "That steep final climb completely finished off the exhausted cyclists."
+        }
+      ]
+    },
+    {
+      "headword": "Fire up",
+      "baseVerb": "fire",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Start an engine or computer, or excite/inspire people",
+          "meaningBn": "ইঞ্জিন বা যন্ত্র চালু করা; কাউকে উৎসাহিত বা উদ্দীপ্ত করা",
+          "example": "The captain's halftime speech fired up the players for a strong comeback."
+        }
+      ]
+    },
+    {
+      "headword": "Fit in (with)",
+      "baseVerb": "fit",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Belong harmoniously in a group, place, or environment",
+          "meaningBn": "নতুন পরিবেশ বা দলের সাথে খাপ খাইয়ে নেওয়া",
+          "example": "Despite changing schools mid-year, she quickly fit in with her classmates."
+        },
+        {
+          "meaningEn": "Match or agree with a schedule, plan, or standard",
+          "meaningBn": "সময়সূচি বা পরিকল্পনার সাথে সামঞ্জস্যপূর্ণ হওয়া",
+          "example": "Let me check if the dental appointment fits in with my work schedule."
+        }
+      ]
+    },
+    {
+      "headword": "Fit out",
+      "baseVerb": "fit",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Equip or supply a ship, room, or expedition with necessary gear",
+          "meaningBn": "প্রয়োজনীয় যন্ত্রপাতি ও সরঞ্জাম দিয়ে সজ্জিত করা",
+          "example": "The research vessel was fitted out with modern sonar instruments."
+        }
+      ]
+    },
+    {
+      "headword": "Fix up",
+      "baseVerb": "fix",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Repair, renovate, or tidy something",
+          "meaningBn": "মেরামত করা বা সাজিয়ে গুছিয়ে তোলা",
+          "example": "They bought an old cottage and fixed it up into a charming guesthouse."
+        },
+        {
+          "meaningEn": "Arrange an appointment, accommodation, or introduction for someone",
+          "meaningBn": "কারও জন্য থাকা, সাক্ষাৎ বা কাজের ব্যবস্থা করে দেওয়া",
+          "example": "Our host fixed us up with a quiet room overlooking the courtyard."
+        }
+      ]
+    },
+    {
+      "headword": "Fizzle out",
+      "baseVerb": "fizzle",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Gradually lose momentum and end weakly or unsuccessfully",
+          "meaningBn": "উৎসাহ বা গতি হারিয়ে ধীরে ধীরে নিভে যাওয়া বা ব্যর্থতায় শেষ হওয়া",
+          "example": "After a promising launch, the poorly funded initiative soon fizzled out."
+        }
+      ]
+    },
+    {
+      "headword": "Flare up",
+      "baseVerb": "flare",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Burst into sudden, intense flames",
+          "meaningBn": "আগুন হঠাৎ দাউদাউ করে জ্বলে ওঠা",
+          "example": "Dry autumn winds caused the smoldering brushfire to flare up again."
+        },
+        {
+          "meaningEn": "Erupt suddenly (of anger, violence, or a chronic illness)",
+          "meaningBn": "রাগ, সহিংসতা বা পুরোনো রোগ হঠাৎ তীব্র আকার ধারণ করা",
+          "example": "Border tensions flared up unexpectedly over the weekend."
+        }
+      ]
+    },
+    {
+      "headword": "Flesh out",
+      "baseVerb": "flesh",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Add supporting details and substance to an outline or plan",
+          "meaningBn": "সংক্ষিপ্ত রূপরেখায় বিস্তারিত তথ্য যোগ করে পূর্ণাঙ্গ রূপ দেওয়া",
+          "example": "We have a solid outline; now we need to flesh out each chapter with examples."
+        }
+      ]
+    },
+    {
+      "headword": "Follow through (on / with)",
+      "baseVerb": "follow",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Continue an action or promise to complete it fully",
+          "meaningBn": "শুরু করা কাজ বা প্রতিশ্রুতি শেষ পর্যন্ত বাস্তবায়ন করা",
+          "example": "Many people set bold goals, but only disciplined ones follow through on them."
+        }
+      ]
+    },
+    {
+      "headword": "Follow up (on)",
+      "baseVerb": "follow",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Check progress, pursue a lead, or take further action after an initial step",
+          "meaningBn": "প্রাথমিক পদক্ষেপের পর পরবর্তী খোঁজখবর নেওয়া বা কার্যকারিতা যাচাই করা",
+          "example": "I will follow up on my job application with a polite email tomorrow."
+        }
+      ]
+    },
+    {
+      "headword": "Frown on / upon",
+      "baseVerb": "frown",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Disapprove of something or view it unfavorably",
+          "meaningBn": "অপছন্দ করা বা নেতিবাচক দৃষ্টিতে দেখা; ভ্রূকুঞ্চিত করা",
+          "example": "University regulations strongly frown upon plagiarism in any form."
+        }
+      ]
+    },
+    {
+      "headword": "Dash off",
+      "baseVerb": "dash",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Leave a place hurriedly in a rush",
+          "meaningBn": "তাড়াহুড়ো করে দ্রুত কোনো স্থান ত্যাগ করা",
+          "example": "Sorry I cannot chat long; I have to dash off to catch the four o'clock train."
+        },
+        {
+          "meaningEn": "Write a short note, email, or sketch very quickly",
+          "meaningBn": "ঝটপট সংক্ষেপে কোনো নোট বা ইমেইল লিখে ফেলা",
+          "example": "Let me dash off a quick confirmation email before we lock the office."
+        }
+      ]
+    },
+    {
+      "headword": "Dial back / down",
+      "baseVerb": "dial",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Reduce the intensity, tone, or scale of something",
+          "meaningBn": "মাত্রা, ঝাঁজ বা তীব্রতা কিছুটা কমিয়ে আনা",
+          "example": "After early feedback, the team dialed back the harsh tone of the notice."
+        }
+      ]
+    },
+    {
+      "headword": "Dig in",
+      "baseVerb": "dig",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Refuse to yield or compromise one's position firmly",
+          "meaningBn": "নিজের অবস্থানে অনড় থেকে ছাড় দিতে অস্বীকৃতি জানানো",
+          "example": "Both sides dug in during wage talks, delaying any quick settlement."
+        },
+        {
+          "meaningEn": "Start eating food enthusiastically",
+          "meaningBn": "আগ্রহের সাথে খাওয়া শুরু করা",
+          "example": "The food is getting cold—please dig in without waiting for formalities!"
+        }
+      ]
+    },
+    {
+      "headword": "Dish out",
+      "baseVerb": "dish",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Serve food onto plates, or hand out criticism/advice freely",
+          "meaningBn": "থালায় খাবার বেড়ে দেওয়া বা অকাতরে উপদেশ/সমালোচনা বিলি করা",
+          "example": "It is easy to dish out advice from the sidelines when you bear no risk."
+        }
+      ]
+    },
+    {
+      "headword": "Dive in / into",
+      "baseVerb": "dive",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Start an activity, book, or project immediately and with great enthusiasm",
+          "meaningBn": "অবিলম্বে ও প্রবল আগ্রহের সাথে কোনো কাজে বা পাঠে ঝাঁপিয়ে পড়া",
+          "example": "Rather than delaying, let us dive straight into the practical examples."
+        }
+      ]
+    },
+    {
+      "headword": "Divvy up",
+      "baseVerb": "divvy",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Divide and share money, tasks, or supplies among a group (informal)",
+          "meaningBn": "দলের সবার মাঝে কাজ, টাকা বা অংশ ভাগ করে দেওয়া",
+          "example": "Let us divvy up the chapters so each team member reviews two sections."
+        }
+      ]
+    },
+    {
+      "headword": "Double back",
+      "baseVerb": "double",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Turn around and return along the exact same path just traveled",
+          "meaningBn": "যে পথে আসা হয়েছে সেই পথেই উল্টো ঘুরে ফিরে যাওয়া",
+          "example": "Realizing we had passed the trailhead, we doubled back half a mile."
+        }
+      ]
+    },
+    {
+      "headword": "Double down (on)",
+      "baseVerb": "double",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Strengthen one's commitment to a strategy or claim despite criticism or risk",
+          "meaningBn": "সমালোচনা বা ঝুঁকি সত্ত্বেও নিজের সিদ্ধান্ত বা অবস্থানে দ্বিগুণ দৃঢ় হওয়া",
+          "example": "Instead of retreating, the company doubled down on local manufacturing."
+        }
+      ]
+    },
+    {
+      "headword": "Double up (as)",
+      "baseVerb": "double",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Serve a second useful function or purpose",
+          "meaningBn": "একই সাথে দ্বিতীয় আরেকটি কাজে ব্যবহৃত হওয়া",
+          "example": "Our quiet dining table doubles up as my study desk every evening."
+        },
+        {
+          "meaningEn": "Bend over sharply from severe stomach pain or uncontrollable laughter",
+          "meaningBn": "পেটব্যথা বা অট্টহাসিতে ভাঁজ হয়ে ঝুঁকে পড়া",
+          "example": "The entire room doubled up with laughter at his witty impression."
+        }
+      ]
+    },
+    {
+      "headword": "Drag (sb) into",
+      "baseVerb": "drag",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Pull an unwilling person into an argument, scandal, or trouble",
+          "meaningBn": "অনিচ্ছুক কাউকে অযথা ঝামেলা বা তর্কের মধ্যে টেনে আনা",
+          "example": "Please do not drag me into your personal dispute with the landlord."
+        }
+      ]
+    },
+    {
+      "headword": "Drill down (into)",
+      "baseVerb": "drill",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Examine data, causes, or details at a deeper, more granular level",
+          "meaningBn": "তথ্য বা সমস্যার গভীরে ঢুকে খুঁটিনাটি বিশ্লেষণ করা",
+          "example": "Let us drill down into the district-level numbers to spot where delays occurred."
+        }
+      ]
+    },
+    {
+      "headword": "Drone on",
+      "baseVerb": "drone",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Speak tediously in a dull, monotonous voice for far too long",
+          "meaningBn": "একঘেয়ে ও বিরক্তিকর সুরে দীর্ঘক্ষণ বকে যাওয়া",
+          "example": "The guest speaker droned on for ninety minutes past the scheduled end."
+        }
+      ]
+    },
+    {
+      "headword": "Drown out",
+      "baseVerb": "drown",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make a louder sound that completely prevents another sound from being heard",
+          "meaningBn": "অন্য সব শব্দ ছাপিয়ে উচ্চস্বরে ঢেকে দেওয়া",
+          "example": "Roaring thunder drowned out the sound of the approaching train."
+        }
+      ]
+    },
+    {
+      "headword": "Drum up",
+      "baseVerb": "drum",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Generate support, interest, or business through active persuasion or promotion",
+          "meaningBn": "প্রচারণা ও উদ্যোগ চালিয়ে সমর্থন, আগ্রহ বা ক্রেতা জোগাড় করা",
+          "example": "Volunteers went door to door to drum up support for the blood drive."
+        }
+      ]
+    },
+    {
+      "headword": "Duck out (of)",
+      "baseVerb": "duck",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Leave a meeting or room quietly, or avoid a duty or obligation",
+          "meaningBn": "সবার অলক্ষ্যে চুপিসারে বেরিয়ে পড়া বা দায়িত্ব এড়িয়ে যাওয়া",
+          "example": "I need to duck out of the session five minutes early to take an urgent call."
+        }
+      ]
+    },
+    {
+      "headword": "Dumb down",
+      "baseVerb": "dumb",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Oversimplify a subject or content until it loses accuracy and depth",
+          "meaningBn": "সহজ করতে গিয়ে বিষয়বস্তুর মান ও গভীরতা নষ্ট করে ফেলা",
+          "example": "Good explanations clarify hard concepts without dumbing them down."
+        }
+      ]
+    },
+    {
+      "headword": "Dust off",
+      "baseVerb": "dust",
+      "letter": "D",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Bring an old skill, habit, or item back into active use after a long pause",
+          "meaningBn": "দীর্ঘ বিরতির পর পুরোনো দক্ষতা, পরিকল্পনা বা জিনিস ঝেড়েমুছে আবার ব্যবহার করা",
+          "example": "It is time to dust off my bicycle and ride to work on sunny mornings."
+        }
+      ]
+    },
+    {
+      "headword": "Ease into",
+      "baseVerb": "ease",
+      "letter": "E",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Move or adapt gently and gradually into a new routine, job, or exercise",
+          "meaningBn": "তাড়াহুড়ো না করে ধীরে ও স্বাচ্ছন্দ্যে নতুন রুটিন বা কাজে অভ্যস্ত হওয়া",
+          "example": "Ease into morning jogging with short intervals during your first week."
+        }
+      ]
+    },
+    {
+      "headword": "Edge out",
+      "baseVerb": "edge",
+      "letter": "E",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Defeat a close competitor by a very narrow margin",
+          "meaningBn": "খুব অল্প ব্যবধানে নিকটতম প্রতিদ্বন্দ্বীকে হারিয়ে এগিয়ে যাওয়া",
+          "example": "Our school relay team edged out the defending champions by a tenth of a second."
+        },
+        {
+          "meaningEn": "Gradually push someone out of a job, market, or position",
+          "meaningBn": "ধীরে ধীরে কাউকে পদ বা বাজার থেকে সরিয়ে দেওয়া",
+          "example": "Automated booking kiosks slowly edged out manual ticket counters."
+        }
+      ]
+    },
+    {
+      "headword": "Eke out",
+      "baseVerb": "eke",
+      "letter": "E",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stretch a small supply of money or food carefully, or earn a bare living",
+          "meaningBn": "সীমিত অর্থ বা সামগ্রী টেনেটুনে চালানো বা কষ্টে জীবনধারণ করা",
+          "example": "Small farmers eked out a modest living from rocky hillside terraces."
+        }
+      ]
+    },
+    {
+      "headword": "Empty out",
+      "baseVerb": "empty",
+      "letter": "E",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Remove all contents from a room, bag, or drawer, or become vacant of people",
+          "meaningBn": "ঘর, ব্যাগ বা ড্রয়ার পুরোপুরি খালি করা বা মানুষজন বেরিয়ে খালি হওয়া",
+          "example": "Empty out your pockets before putting trousers into the washing machine."
+        }
+      ]
+    },
+    {
+      "headword": "Eye up",
+      "baseVerb": "eye",
+      "letter": "E",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Look closely at someone or something with keen interest or desire",
+          "meaningBn": "আগ্রহ বা লোভাতুর দৃষ্টিতে কোনো কিছু বা কাউকে খুঁটিয়ে দেখা",
+          "example": "The stray cat sat on the garden wall eyeing up the fish basket."
+        }
+      ]
+    },
+    {
+      "headword": "Factor in",
+      "baseVerb": "factor",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Include an extra cost, risk, or delay as an important part of a calculation",
+          "meaningBn": "হিসাব বা পরিকল্পনার সময় সম্ভাব্য খরচ, ঝুঁকি বা বাড়তি সময় বিবেচনায় নেওয়া",
+          "example": "When budgeting for travel, remember to factor in highway tolls and meals."
+        }
+      ]
+    },
+    {
+      "headword": "Fan out",
+      "baseVerb": "fan",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Spread outward in different directions from a central point to search or cover ground",
+          "meaningBn": "এক বিন্দু থেকে চারদিকে ছড়িয়ে পড়া (খোঁজা বা পর্যবেক্ষণের জন্য)",
+          "example": "Rescue volunteers fanned out across the riverbank at first light."
+        }
+      ]
+    },
+    {
+      "headword": "Fasten up",
+      "baseVerb": "fasten",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Close buttons, zippers, straps, or seatbelts securely",
+          "meaningBn": "বোতাম, চেইন, ফিতা বা সিটবেল্ট শক্ত করে আটকানো",
+          "example": "Please fasten up your seatbelt before the plane begins taxiing."
+        }
+      ]
+    },
+    {
+      "headword": "Feed back (to / into)",
+      "baseVerb": "feed",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Give evaluative comments or supply results back to improve a process",
+          "meaningBn": "মতামত বা ফলাফল ফিরিয়ে দিয়ে পরবর্তী ধাপকে উন্নত করতে সাহায্য করা",
+          "example": "Reader comments feed directly into how we refine each upcoming chapter."
+        }
+      ]
+    },
+    {
+      "headword": "Feel out",
+      "baseVerb": "feel",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Cautiously test someone's mood or opinion before making a formal request",
+          "meaningBn": "আনুষ্ঠানিক প্রস্তাবের আগে কৌশলে কারও মনোভাব পরখ করে নেওয়া",
+          "example": "Let me feel out the committee chair before submitting the funding request."
+        }
+      ]
+    },
+    {
+      "headword": "Filter out",
+      "baseVerb": "filter",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Remove impurities, unwanted noise, or unsuitable entries from a mix",
+          "meaningBn": "ছাঁকনি বা যাচাইয়ের মাধ্যমে অপ্রয়োজনীয় শব্দ, ময়লা বা তথ্য বাদ দেওয়া",
+          "example": "Modern microphones filter out background fan noise remarkably well."
+        }
+      ]
+    },
+    {
+      "headword": "Fire away",
+      "baseVerb": "fire",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Start asking questions freely without hesitation (used as an invitation)",
+          "meaningBn": "নিঃসংকোচে প্রশ্ন করা শুরু করার আমন্ত্রণ জানানো",
+          "example": "I have ten minutes free for your questions—fire away!"
+        }
+      ]
+    },
+    {
+      "headword": "Fire off",
+      "baseVerb": "fire",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Write and send an email, message, or reply quickly (often in frustration)",
+          "meaningBn": "তৎক্ষণাৎ ক্ষিপ্রতার সাথে ইমেইল বা চিঠি পাঠিয়ে দেওয়া",
+          "example": "Take a moment to cool down before you fire off an angry reply."
+        },
+        {
+          "meaningEn": "Discharge shots from a firearm in quick succession",
+          "meaningBn": "পরপর দ্রুত গুলি ছোড়া",
+          "example": "Sentries fired off warning flares into the night sky."
+        }
+      ]
+    },
+    {
+      "headword": "Fish for",
+      "baseVerb": "fish",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Try subtly to obtain compliments, sympathy, or hidden information",
+          "meaningBn": "কৌশলে কারও মুখ থেকে প্রশংসা, সহানুভূতি বা তথ্য আদায় করার চেষ্টা করা",
+          "example": "He keeps mentioning his low scores just to fish for reassurance."
+        }
+      ]
+    },
+    {
+      "headword": "Fish out",
+      "baseVerb": "fish",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Pull something out from water, a deep pocket, or a cluttered bag",
+          "meaningBn": "পানি, গভীর পকেট বা ভরা ব্যাগের ভেতর থেকে হাতড়ে কিছু বের করা",
+          "example": "She fished out her metro card from the bottom of her backpack."
+        }
+      ]
+    },
+    {
+      "headword": "Flake out",
+      "baseVerb": "flake",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Fail unreliably to show up or cancel plans at the last minute (informal)",
+          "meaningBn": "শেষ মুহূর্তে কথা না রেখে অনুপস্থিত থাকা বা পরিকল্পনা বাতিল করা",
+          "example": "We were counting on his car, but he flaked out an hour before departure."
+        },
+        {
+          "meaningEn": "Collapse into sleep abruptly from total exhaustion",
+          "meaningBn": "অতিরিক্ত ক্লান্তিতে তৎক্ষণাৎ ঘুমিয়ে পড়া",
+          "example": "After twelve hours of moving boxes, I flaked out on the mattress."
+        }
+      ]
+    },
+    {
+      "headword": "Flash back (to)",
+      "baseVerb": "flash",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Return suddenly in memory or storytelling to an earlier moment in the past",
+          "meaningBn": "স্মৃতি বা গল্পের ধারা হঠাৎ অতীতের কোনো ঘটনায় ফিরে যাওয়া",
+          "example": "In chapter three, the novel flashes back to the protagonist's childhood village."
+        }
+      ]
+    },
+    {
+      "headword": "Flatten out",
+      "baseVerb": "flatten",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stop rising or falling and become flat or steady",
+          "meaningBn": "ওঠানামা থেমে সমান বা স্থিতিশীল হওয়া",
+          "example": "After a steep spike in January, weekly ticket demand flattened out."
+        }
+      ]
+    },
+    {
+      "headword": "Flip through",
+      "baseVerb": "flip",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Turn the pages of a book, magazine, or report quickly and casually",
+          "meaningBn": "বই, পত্রিকা বা প্রতিবেদনের পাতা দ্রুত উল্টেপাল্টে দেখা",
+          "example": "While waiting at the clinic, I flipped through a science magazine."
+        }
+      ]
+    },
+    {
+      "headword": "Float around",
+      "baseVerb": "float",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Circulate informally (of a rumor/idea) or lie about misplaced (of an object)",
+          "meaningBn": "গুজব বা ধারণা ঘুরপাক খাওয়া কিংবা জিনিসপত্র এদিক-সেদিক পড়ে থাকা",
+          "example": "Several copies of the draft timetable are floating around the staff room."
+        }
+      ]
+    },
+    {
+      "headword": "Flood in",
+      "baseVerb": "flood",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Arrive suddenly in overwhelming numbers (messages, orders, applicants)",
+          "meaningBn": "বন্যার স্রোতের মতো বিপুল সংখ্যায় আসতে থাকা",
+          "example": "Supportive messages flooded in as soon as the free PDF went live."
+        }
+      ]
+    },
+    {
+      "headword": "Fool around",
+      "baseVerb": "fool",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Waste time acting silly or behaving irresponsibly",
+          "meaningBn": "অকারণে দুষ্টুমি বা হালকা আচরণ করে সময় নষ্ট করা",
+          "example": "Stop fooling around near the lab equipment before someone gets hurt."
+        }
+      ]
+    },
+    {
+      "headword": "Fork out / over",
+      "baseVerb": "fork",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Pay out a significant amount of money, usually with reluctance",
+          "meaningBn": "অনিচ্ছা সত্ত্বেও মোটা অঙ্কের টাকা খরচ বা পরিশোধ করতে বাধ্য হওয়া",
+          "example": "He had to fork out twelve thousand taka to replace the cracked laptop screen."
+        }
+      ]
+    },
+    {
+      "headword": "Freak out",
+      "baseVerb": "freak",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Panic or react with extreme anxiety, shock, or anger (informal)",
+          "meaningBn": "আতঙ্কে, উদ্বেগে বা রাগে দিশেহারা হয়ে পড়া",
+          "example": "Do not freak out if an unfamiliar idiom appears; read the context clues calmly."
+        },
+        {
+          "meaningEn": "Become wildly excited or thrilled",
+          "meaningBn": "প্রবল উত্তেজনায় বা আনন্দে আত্মহারা হওয়া",
+          "example": "The crowd freaked out when the captain struck a winning six off the last ball."
+        }
+      ]
+    },
+    {
+      "headword": "Freeze out",
+      "baseVerb": "freeze",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Deliberately exclude someone from a group, decision, or market through coldness",
+          "meaningBn": "অসহযোগিতা বা শীতল আচরণের মাধ্যমে কাউকে দল বা সুযোগ থেকে একঘরে করে দেওয়া",
+          "example": "Longtime insiders tried to freeze out the reform-minded newcomer."
+        }
+      ]
+    },
+    {
+      "headword": "Freeze up",
+      "baseVerb": "freeze",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become suddenly unable to speak or move due to stage fright or panic",
+          "meaningBn": "ভয় বা নার্ভাসনেসে হঠাৎ স্তব্ধ ও নিশ্চল হয়ে যাওয়া",
+          "example": "Even prepared speakers sometimes freeze up when the microphone squeals."
+        },
+        {
+          "meaningEn": "Stop responding completely (of a computer screen or mechanical lock)",
+          "meaningBn": "কম্পিউটার বা যন্ত্র হঠাৎ হ্যাং হয়ে অচল হয়ে পড়া",
+          "example": "Save your work often in case the spreadsheet freezes up."
+        }
+      ]
+    },
+    {
+      "headword": "Freshen up",
+      "baseVerb": "freshen",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Wash one's face and hands and tidy oneself after travel or work",
+          "meaningBn": "ভ্রমণ বা কাজের পর হাত-মুখ ধুয়ে সতেজ হয়ে নেওয়া",
+          "example": "You must be tired from the bus ride; go freshen up before we serve lunch."
+        }
+      ]
+    },
+    {
+      "headword": "Fumble around (for)",
+      "baseVerb": "fumble",
+      "letter": "F",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Search clumsily with one's hands in the dark or in a hurry",
+          "meaningBn": "অন্ধকারে বা তাড়াহুড়োতে হাতড়ে হাতড়ে কিছু খোঁজা",
+          "example": "I fumbled around in my backpack for a spare pen before the exam began."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "baseVerb": "die",
+      "letter": "D",
+      "title": "High-Yield Preposition Table — 'Die' Combinations",
+      "body": "die of = disease, hunger, thirst, old age (die of cholera/cancer/hunger); die from = indirect cause, wound, overwork, snakebite, overeating (die from wounds/overwork); die by = suicide, poison, violence, accident (die by suicide/poison); die in = state or place (die in peace/poverty/battle/an accident); die for = country, belief, noble cause; die through = neglect; die out = become extinct; die away = fade (sound); die down = subside (storm/flames); die off = die one by one."
+    }
+  ]
+}

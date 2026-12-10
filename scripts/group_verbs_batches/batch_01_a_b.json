@@ -1,0 +1,1777 @@
+{
+  "entries": [
+    {
+      "headword": "Abide by",
+      "baseVerb": "abide",
+      "letter": "A",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Accept and follow a rule, law, decision, or agreement",
+          "meaningBn": "আইন, নিয়ম, সিদ্ধান্ত বা চুক্তি মেনে চলা",
+          "example": "Every citizen must abide by the laws of the country."
+        }
+      ]
+    },
+    {
+      "headword": "Account for",
+      "baseVerb": "account",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Explain the reason or cause of something",
+          "meaningBn": "কোনো কিছুর কারণ ব্যাখ্যা করা বা কৈফিয়ত দেওয়া",
+          "example": "The manager could not account for the sudden drop in quarterly sales."
+        },
+        {
+          "meaningEn": "Make up or constitute a particular share or proportion",
+          "meaningBn": "মোটের একটি নির্দিষ্ট অংশ বা শতাংশ গঠন করা",
+          "example": "Agricultural exports account for nearly a fifth of the region's revenue."
+        }
+      ]
+    },
+    {
+      "headword": "Act as",
+      "baseVerb": "act",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Perform the function or role of someone or something",
+          "meaningBn": "কারও বা কোনো কিছুর ভূমিকা বা দায়িত্ব পালন করা",
+          "example": "During the conference, she agreed to act as an interpreter for the guests."
+        }
+      ]
+    },
+    {
+      "headword": "Act for",
+      "baseVerb": "act",
+      "letter": "A",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Represent or act on behalf of someone",
+          "meaningBn": "কারও হয়ে বা কারও পক্ষে কাজ করা",
+          "example": "A senior lawyer will act for the clients in the High Court."
+        }
+      ]
+    },
+    {
+      "headword": "Act on / upon",
+      "baseVerb": "act",
+      "letter": "A",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Take action based on advice, information, or a suggestion",
+          "meaningBn": "পরামর্শ বা তথ্যের ওপর ভিত্তি করে কাজ করা বা নির্ভর করা",
+          "example": "I acted on your suggestion and submitted the application early."
+        },
+        {
+          "meaningEn": "Affect or have an impact on something",
+          "meaningBn": "কোনো কিছুর ওপর প্রভাব ফেলা বা ক্ষতি করা",
+          "example": "Excessive stress and lack of sleep will soon act upon your health."
+        }
+      ]
+    },
+    {
+      "headword": "Act out",
+      "baseVerb": "act",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Perform a scene or event through actions and speech",
+          "meaningBn": "অভিনয় করে বা ভঙ্গির মাধ্যমে কোনো ঘটনা ফুটিয়ে তোলা",
+          "example": "The students acted out a short scene from the novel in class."
+        },
+        {
+          "meaningEn": "Express repressed feelings through unruly or disruptive behavior",
+          "meaningBn": "অস্বস্তিকর অনুভূতি বা রাগ উচ্ছৃঙ্খল আচরণের মাধ্যমে প্রকাশ করা",
+          "example": "Children often act out when they feel neglected at home."
+        }
+      ]
+    },
+    {
+      "headword": "Act under",
+      "baseVerb": "act",
+      "letter": "A",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Act in obedience to someone's orders or authority",
+          "meaningBn": "কারও আদেশ, নির্দেশ বা কর্তৃত্ব অনুসারে কাজ করা",
+          "example": "The junior officer acted under the direct orders of his supervisor."
+        }
+      ]
+    },
+    {
+      "headword": "Act up",
+      "baseVerb": "act",
+      "letter": "A",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Misbehave or behave badly (especially of children)",
+          "meaningBn": "খারাপ বা অবাধ্য আচরণ করা (বিশেষত শিশুদের ক্ষেত্রে)",
+          "example": "Sometimes kids act up simply because they want attention."
+        },
+        {
+          "meaningEn": "Fail to function properly (of a machine or body part)",
+          "meaningBn": "যন্ত্রপাতি বা শরীরের কোনো অংশ ঠিকমতো কাজ না করা; গোলমাল করা",
+          "example": "My laptop has been acting up ever since the latest system update."
+        }
+      ]
+    },
+    {
+      "headword": "Act up to",
+      "baseVerb": "act",
+      "letter": "A",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Act according to a standard, promise, or expectation",
+          "meaningBn": "প্রত্যাশা, মানদণ্ড বা প্রতিশ্রুতি অনুযায়ী কাজ করা",
+          "example": "This new printing machine does not act up to my expectations."
+        }
+      ]
+    },
+    {
+      "headword": "Add up",
+      "baseVerb": "add",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Calculate the total of numbers or amounts",
+          "meaningBn": "সংখ্যা বা পরিমাণ যোগ করে মোট হিসাব বের করা",
+          "example": "Please add up the expenses from the receipts before filing the report."
+        },
+        {
+          "meaningEn": "Make sense; seem logical or consistent",
+          "meaningBn": "যুক্তিসংগত মনে হওয়া; খাপ খাওয়া",
+          "example": "His explanation does not add up when compared with the witness statement."
+        }
+      ]
+    },
+    {
+      "headword": "Add up to",
+      "baseVerb": "add",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Amount to a total; result in a combined effect",
+          "meaningBn": "সর্বমোট হওয়া; সামগ্রিকভাবে কোনো পরিণতিতে দাঁড়ানো",
+          "example": "All those small delays added up to a three-hour hold-up at the airport."
+        }
+      ]
+    },
+    {
+      "headword": "Allow for",
+      "baseVerb": "allow",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Take something into consideration when planning or calculating",
+          "meaningBn": "পরিকল্পনা বা হিসাবের সময় কোনো সম্ভাব্য বিষয় বিবেচনায় রাখা",
+          "example": "Leave early to allow for heavy morning traffic on the bridge."
+        }
+      ]
+    },
+    {
+      "headword": "Answer back",
+      "baseVerb": "answer",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Reply rudely or defiantly to someone in authority",
+          "meaningBn": "মুরব্বি বা কর্তৃপক্ষের কথার ওপর তর্ক বা অভদ্রভাবে জবাব দেওয়া",
+          "example": "The student was reprimanded for answering back to the teacher."
+        }
+      ]
+    },
+    {
+      "headword": "Answer for",
+      "baseVerb": "answer",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Be held responsible or accountable for something",
+          "meaningBn": "কোনো কিছুর জন্য দায়ী থাকা বা জবাবদিহি করা",
+          "example": "You will have to answer for any damage caused to the laboratory equipment."
+        }
+      ]
+    },
+    {
+      "headword": "Answer to",
+      "baseVerb": "answer",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Report to or be accountable to a superior",
+          "meaningBn": "কারও কাছে জবাবদিহি করতে বাধ্য থাকা",
+          "example": "All regional directors answer directly to the Chief Executive."
+        },
+        {
+          "meaningEn": "Match or correspond to a description or name",
+          "meaningBn": "বর্ণনা বা নামের সাথে মিলে যাওয়া",
+          "example": "The suspect answers to the description given by the security guard."
+        }
+      ]
+    },
+    {
+      "headword": "Ask after",
+      "baseVerb": "ask",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Inquire about someone's health or well-being",
+          "meaningBn": "কারও কুশল বা শারীরিক অবস্থার খোঁজখবর নেওয়া",
+          "example": "Whenever I meet Uncle Karim, he always asks after my parents."
+        }
+      ]
+    },
+    {
+      "headword": "Ask for",
+      "baseVerb": "ask",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Request something or ask to speak with someone",
+          "meaningBn": "কোনো কিছু চাওয়া বা কারও সাথে কথা বলতে চাওয়া",
+          "example": "He went to the reception desk and asked for the branch manager."
+        },
+        {
+          "meaningEn": "Provoke or invite trouble by foolish behavior",
+          "meaningBn": "বোকামিপূর্ণ আচরণে নিজের বিপদ ডেকে আনা",
+          "example": "Driving at that speed on a wet road is just asking for an accident."
+        }
+      ]
+    },
+    {
+      "headword": "Ask out",
+      "baseVerb": "ask",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Invite someone to go out on a date or social outing",
+          "meaningBn": "কাউকে বাইরে বেড়াতে বা নৈশভোজে যাওয়ার আমন্ত্রণ জানানো",
+          "example": "He finally gathered the courage to ask her out for coffee."
+        }
+      ]
+    },
+    {
+      "headword": "Ask over / round",
+      "baseVerb": "ask",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Invite someone to visit one's home",
+          "meaningBn": "কাউকে নিজের বাসায় বেড়াতে আসার আমন্ত্রণ জানানো",
+          "example": "We asked our new neighbors over for dinner on Friday evening."
+        }
+      ]
+    },
+    {
+      "headword": "Back down",
+      "baseVerb": "back",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Withdraw a claim, demand, or stance in an argument",
+          "meaningBn": "তর্ক বা দাবি থেকে পিছু হটা; অবস্থান প্রত্যাহার করা",
+          "example": "Faced with solid evidence, the company finally backed down from its demand."
+        }
+      ]
+    },
+    {
+      "headword": "Back off",
+      "baseVerb": "back",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Retreat or stop interfering, pressuring, or threatening",
+          "meaningBn": "সরে দাঁড়ানো; চাপ দেওয়া বা হস্তক্ষেপ করা বন্ধ করা",
+          "example": "The crowd backed off when the security officers stepped forward."
+        }
+      ]
+    },
+    {
+      "headword": "Back out (of)",
+      "baseVerb": "back",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Withdraw from an agreement, promise, or plan",
+          "meaningBn": "চুক্তি, প্রতিশ্রুতি বা পরিকল্পনা থেকে সরে দাঁড়ানো",
+          "example": "He promised to invest in our startup, but backed out at the last moment."
+        }
+      ]
+    },
+    {
+      "headword": "Back up",
+      "baseVerb": "back",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Support or confirm a person, statement, or claim",
+          "meaningBn": "কাউকে বা কোনো বক্তব্যকে সমর্থন বা প্রমাণ করা",
+          "example": "Several eyewitnesses backed up the driver's account of the accident."
+        },
+        {
+          "meaningEn": "Make a copy of computer files or data for safety",
+          "meaningBn": "নিরাপত্তার জন্য কম্পিউটার ফাইল বা তথ্যের অনুলিপি সংরক্ষণ করা",
+          "example": "Always back up your important documents before reinstalling the operating system."
+        },
+        {
+          "meaningEn": "Move a vehicle backward; reverse",
+          "meaningBn": "গাড়ি পেছনের দিকে চালানো",
+          "example": "Carefully back up the car into the narrow parking space."
+        },
+        {
+          "meaningEn": "Accumulate or become blocked (especially of traffic or drains)",
+          "meaningBn": "জমে থাকা বা আটকে যাওয়া (যেমন যানজট বা নালা)",
+          "example": "Traffic backed up for three miles after the highway collision."
+        }
+      ]
+    },
+    {
+      "headword": "Bail out",
+      "baseVerb": "bail",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Rescue a person or business from financial trouble",
+          "meaningBn": "আর্থিক সংকট থেকে কোনো ব্যক্তি বা প্রতিষ্ঠানকে উদ্ধার করা",
+          "example": "The central bank stepped in to bail out the struggling lender."
+        },
+        {
+          "meaningEn": "Secure someone's release from jail by paying bail",
+          "meaningBn": "জামিন দিয়ে কাউকে জেল থেকে মুক্ত করা",
+          "example": "His elder brother arrived at the station to bail him out."
+        }
+      ]
+    },
+    {
+      "headword": "Bank on",
+      "baseVerb": "bank",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Rely on or count on someone or something confidently",
+          "meaningBn": "কারও বা কোনো কিছুর ওপর পুরোপুরি নির্ভর বা ভরসা করা",
+          "example": "You can bank on Tariq to finish the presentation before the deadline."
+        }
+      ]
+    },
+    {
+      "headword": "Bear away / off",
+      "baseVerb": "bear",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Win a prize, honor, or competition",
+          "meaningBn": "পুরস্কার বা সম্মান জয় করে নেওয়া",
+          "example": "She bore away three gold medals at the annual university sports meet."
+        }
+      ]
+    },
+    {
+      "headword": "Bear down (on)",
+      "baseVerb": "bear",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Crush or overcome opposition by force",
+          "meaningBn": "শক্তি বা চাপে প্রতিপক্ষকে দমন করে জয়ী হওয়া",
+          "example": "He bore down all opposition through sheer determination."
+        },
+        {
+          "meaningEn": "Move swiftly toward someone or something in a threatening way",
+          "meaningBn": "ভীতিজনকভাবে দ্রুত কারও বা কোনো কিছুর দিকে এগিয়ে আসা",
+          "example": "A heavy storm cloud was bearing down on the coastal town."
+        }
+      ]
+    },
+    {
+      "headword": "Bear on / upon",
+      "baseVerb": "bear",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Relate to or be relevant to a subject",
+          "meaningBn": "কোনো বিষয়ের সাথে সম্পর্কিত বা প্রাসঙ্গিক হওয়া",
+          "example": "His personal remarks do not bear on the topic under discussion."
+        }
+      ]
+    },
+    {
+      "headword": "Bear out",
+      "baseVerb": "bear",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Support or confirm the truth of a statement or theory",
+          "meaningBn": "কোনো বক্তব্য বা তথ্যের সত্যতা সমর্থন বা প্রমাণ করা",
+          "example": "The laboratory results bear out his earlier diagnosis."
+        }
+      ]
+    },
+    {
+      "headword": "Bear up",
+      "baseVerb": "bear",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Stay strong and resilient during hardship or grief",
+          "meaningBn": "বিপদ বা দুঃসময়ে মনের জোর বজায় রাখা; ভেঙে না পড়া",
+          "example": "Her quiet patience bore her up throughout the family crisis."
+        }
+      ]
+    },
+    {
+      "headword": "Bear with",
+      "baseVerb": "bear",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Tolerate patiently; put up with",
+          "meaningBn": "ধৈর্য ধরে সহ্য করা",
+          "example": "Please bear with me for a minute while I locate the exact file."
+        }
+      ]
+    },
+    {
+      "headword": "Beat down",
+      "baseVerb": "beat",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Shine or fall with intense force (of sun or rain)",
+          "meaningBn": "প্রখরভাবে পড়া (সূর্যের তাপ বা প্রবল বৃষ্টি)",
+          "example": "The afternoon sun beat down mercilessly on the desert travelers."
+        },
+        {
+          "meaningEn": "Persuade a seller to lower the price",
+          "meaningBn": "দরকষাকষি করে বিক্রেতার কাছ থেকে দাম কমানো",
+          "example": "After ten minutes of bargaining, he beat the shopkeeper down by two hundred taka."
+        }
+      ]
+    },
+    {
+      "headword": "Beat off",
+      "baseVerb": "beat",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Drive back or repel an attacker or rival",
+          "meaningBn": "আক্রমণকারী বা প্রতিদ্বন্দ্বীকে প্রতিহত করে তাড়িয়ে দেওয়া",
+          "example": "The defending champions beat off a strong challenge in the final set."
+        }
+      ]
+    },
+    {
+      "headword": "Beat up",
+      "baseVerb": "beat",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Assault or hit someone violently",
+          "meaningBn": "কাউকে নির্দয়ভাবে মারধর করা",
+          "example": "A gang of muggers beat him up and snatched his wristwatch."
+        }
+      ]
+    },
+    {
+      "headword": "Blow away",
+      "baseVerb": "blow",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Carry away by wind or air current",
+          "meaningBn": "বাতাসে উড়িয়ে নিয়ে যাওয়া",
+          "example": "Many tin-roofed houses were blown away by the coastal storm."
+        },
+        {
+          "meaningEn": "Greatly impress or overwhelm someone",
+          "meaningBn": "অত্যন্ত মুগ্ধ বা অভিভূত করা",
+          "example": "The audience was blown away by the young violinist's performance."
+        }
+      ]
+    },
+    {
+      "headword": "Blow down",
+      "baseVerb": "blow",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Knock down or uproot by strong wind",
+          "meaningBn": "প্রবল ঝড় বা বাতাসে ভেঙে ফেলা বা উপড়ে ফেলা",
+          "example": "The cyclone blew down dozens of old trees along the highway."
+        }
+      ]
+    },
+    {
+      "headword": "Blow off",
+      "baseVerb": "blow",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Emit, release, or discharge gas, steam, or wind",
+          "meaningBn": "গ্যাস, বাষ্প বা ধোঁয়া নির্গত করা",
+          "example": "Old diesel engines blow off thick clouds of black smoke."
+        },
+        {
+          "meaningEn": "Ignore or fail to attend an appointment or obligation",
+          "meaningBn": "উপেক্ষা করা বা পূর্বনির্ধারিত সাক্ষাৎ বাতিল করে না যাওয়া",
+          "example": "He blew off the team meeting to watch the cricket match."
+        }
+      ]
+    },
+    {
+      "headword": "Blow out",
+      "baseVerb": "blow",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Extinguish a flame or candle by blowing air",
+          "meaningBn": "ফুঁ দিয়ে বা বাতাসে বাতি বা মোমবাতি নিভিয়ে দেওয়া",
+          "example": "She made a wish and blew out all the birthday candles at once."
+        },
+        {
+          "meaningEn": "Burst suddenly (especially of a vehicle tire)",
+          "meaningBn": "হঠাৎ ফেটে যাওয়া (বিশেষত গাড়ির টায়ার)",
+          "example": "The front tire blew out while the bus was crossing the bridge."
+        }
+      ]
+    },
+    {
+      "headword": "Blow over",
+      "baseVerb": "blow",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Pass away without causing serious lasting damage (of a storm or wind)",
+          "meaningBn": "ঝড় বা দমকা বাতাস বড় ক্ষতি না করেই থেমে যাওয়া",
+          "example": "Wait inside the shelter until the sudden afternoon squall blows over."
+        },
+        {
+          "meaningEn": "Fade away and be forgotten over time (of an argument, scandal, or crisis)",
+          "meaningBn": "সময়ের সাথে সাথে বিতর্ক, রাগ বা সংকট কেটে যাওয়া ও ভুলে যাওয়া",
+          "example": "Do not panic; this brief office controversy will soon blow over."
+        }
+      ]
+    },
+    {
+      "headword": "Blow up",
+      "baseVerb": "blow",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Destroy or explode with a bomb or blast",
+          "meaningBn": "বিস্ফোরণ ঘটিয়ে ধ্বংস করা বা উড়িয়ে দেওয়া",
+          "example": "The retreating soldiers blew up the railway bridge."
+        },
+        {
+          "meaningEn": "Inflate with air or gas",
+          "meaningBn": "বাতাস ভরে ফোলানো",
+          "example": "Help me blow up these balloons before the guests arrive."
+        },
+        {
+          "meaningEn": "Lose one's temper suddenly; erupt in anger",
+          "meaningBn": "হঠাৎ রেগে ফেটে পড়া",
+          "example": "The coach blew up when the players missed an easy catch."
+        },
+        {
+          "meaningEn": "Enlarge a photograph or exaggerate an issue",
+          "meaningBn": "ছবি বড় করা বা কোনো বিষয় অতিরঞ্জিত করা",
+          "example": "A minor disagreement was blown up into a major scandal by the press."
+        }
+      ]
+    },
+    {
+      "headword": "Blurt out",
+      "baseVerb": "blurt",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Say something suddenly and indiscreetly without thinking",
+          "meaningBn": "না ভেবে হঠাৎ গোপন বা অপ্রত্যাশিত কথা বলে ফেলা",
+          "example": "In her nervousness, she blurted out the secret before anyone asked."
+        }
+      ]
+    },
+    {
+      "headword": "Boil down to",
+      "baseVerb": "boil",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Reduce to the essential point or core reason",
+          "meaningBn": "মূল কথা বা সারসংক্ষেপে এসে দাঁড়ানো",
+          "example": "In the end, all our disagreements boil down to a lack of clear communication."
+        }
+      ]
+    },
+    {
+      "headword": "Book up",
+      "baseVerb": "book",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Reserve all available seats, rooms, or appointments",
+          "meaningBn": "সম্পূর্ণ বুকিং বা আসন সংরক্ষণ হয়ে যাওয়া",
+          "example": "I called the hotel, but they said every room was booked up for the weekend."
+        }
+      ]
+    },
+    {
+      "headword": "Bottle up",
+      "baseVerb": "bottle",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Suppress or keep strong emotions hidden inside",
+          "meaningBn": "মনের ক্ষোভ বা আবেগ চেপে রাখা",
+          "example": "It is unhealthy to bottle up your anger instead of talking things through."
+        }
+      ]
+    },
+    {
+      "headword": "Bounce back",
+      "baseVerb": "bounce",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Recover quickly from defeat, illness, or setback",
+          "meaningBn": "রোগ, ব্যর্থতা বা ধাক্কা কাটিয়ে দ্রুত সুস্থ বা সফল হয়ে ওঠা",
+          "example": "After losing the opening match, the team bounced back to win the series."
+        }
+      ]
+    },
+    {
+      "headword": "Branch out",
+      "baseVerb": "branch",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Expand into new areas of business, study, or activity",
+          "meaningBn": "নতুন শাখা, ব্যবসা বা কর্মক্ষেত্রে প্রসারিত হওয়া",
+          "example": "After years of selling books, the store decided to branch out into stationery."
+        }
+      ]
+    },
+    {
+      "headword": "Break away",
+      "baseVerb": "break",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Escape from confinement or separate from a group or tradition",
+          "meaningBn": "বন্দীদশা ভেঙে বের হয়ে আসা বা কোনো দল/প্রথা থেকে বিচ্ছিন্ন হওয়া",
+          "example": "Three prisoners broke away from the high-security prison last night."
+        }
+      ]
+    },
+    {
+      "headword": "Break down",
+      "baseVerb": "break",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Stop working or fail mechanically (of a machine or vehicle)",
+          "meaningBn": "যন্ত্র বা যানবাহন নষ্ট বা বিকল হয়ে যাওয়া",
+          "example": "We had a terrible journey because the train broke down halfway."
+        },
+        {
+          "meaningEn": "Fail or collapse (of health, talks, or a system)",
+          "meaningBn": "স্বাস্থ্য, আলোচনা বা ব্যবস্থা ভেঙে পড়া বা ব্যর্থ হওয়া",
+          "example": "His health broke down under the strain of relentless overwork."
+        },
+        {
+          "meaningEn": "Lose emotional control and start crying",
+          "meaningBn": "আবেগ ধরে রাখতে না পেরে কান্নায় ভেঙে পড়া",
+          "example": "She broke down in tears upon hearing the tragic news."
+        },
+        {
+          "meaningEn": "Divide information or tasks into smaller parts for analysis",
+          "meaningBn": "বিশ্লেষণের জন্য তথ্য বা কাজকে ছোট ছোট অংশে ভাগ করা",
+          "example": "Let us break down the total budget into monthly operational expenses."
+        },
+        {
+          "meaningEn": "Demolish or smash an obstacle such as a door or barrier",
+          "meaningBn": "দরজা বা প্রতিবন্ধকতা ভেঙে ফেলা",
+          "example": "Firefighters had to break down the locked door to rescue the family."
+        }
+      ]
+    },
+    {
+      "headword": "Break forth",
+      "baseVerb": "break",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Appear or emerge suddenly; burst out",
+          "meaningBn": "হঠাৎ প্রকাশিত হওয়া বা বের হয়ে আসা",
+          "example": "After hours of rain, the sun suddenly broke forth from the clouds."
+        }
+      ]
+    },
+    {
+      "headword": "Break in",
+      "baseVerb": "break",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Interrupt someone who is speaking or a conversation",
+          "meaningBn": "কথার মাঝে বাধা দেওয়া বা হঠাৎ কথা বলে ওঠা",
+          "example": "It is impolite to break in while someone else is explaining a point."
+        },
+        {
+          "meaningEn": "Enter a building illegally by force",
+          "meaningBn": "জোরপূর্বক বা দরজা ভেঙে প্রবেশ করা",
+          "example": "Burglars broke in through the back window while the family was away."
+        },
+        {
+          "meaningEn": "Train an animal or wear new shoes until comfortable",
+          "meaningBn": "পশুকে বশ মানানো বা নতুন জুতা পরতে পরতে আরামদায়ক করা",
+          "example": "It takes a few days to break in a pair of stiff leather boots."
+        }
+      ]
+    },
+    {
+      "headword": "Break into",
+      "baseVerb": "break",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Enter a building or vehicle forcibly to steal",
+          "meaningBn": "চুরি বা অবৈধ উদ্দেশ্যে ভেঙে প্রবেশ করা",
+          "example": "The thief broke into the empty house at midnight."
+        },
+        {
+          "meaningEn": "Suddenly begin an activity (e.g., running, singing, laughter)",
+          "meaningBn": "হঠাৎ কোনো কিছু শুরু করা (যেমন দৌড়, গান বা হাসি)",
+          "example": "Seeing the rescue boat, the stranded hikers broke into cheers."
+        }
+      ]
+    },
+    {
+      "headword": "Break off",
+      "baseVerb": "break",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Stop speaking suddenly or end a relationship/negotiation",
+          "meaningBn": "হঠাৎ কথা থামানো; সম্পর্ক বা আলোচনা ছিন্ন করা",
+          "example": "The speaker broke off in the middle of his sentence when the bell rang."
+        },
+        {
+          "meaningEn": "Detach a piece from something",
+          "meaningBn": "কোনো কিছুর অংশ ভেঙে আলাদা করা",
+          "example": "He broke off a small piece of chocolate and handed it to his sister."
+        }
+      ]
+    },
+    {
+      "headword": "Break out",
+      "baseVerb": "break",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Start suddenly (of war, fire, disease, or violence)",
+          "meaningBn": "হঠাৎ শুরু হওয়া বা প্রাদুর্ভাব ঘটা (যুদ্ধ, আগুন বা মহামারী)",
+          "example": "The Second World War broke out in September 1939."
+        },
+        {
+          "meaningEn": "Escape from prison or confinement",
+          "meaningBn": "কারাগার বা বন্দীদশা ভেঙে পালানো",
+          "example": "Two dangerous convicts broke out of the detention center."
+        },
+        {
+          "meaningEn": "Develop a rash, spots, or sweat on the skin",
+          "meaningBn": "ত্বকে ফুসকুড়ি, ঘাম বা দাগ দেখা দেওয়া",
+          "example": "Every time he feels anxious, he breaks out in a cold sweat."
+        }
+      ]
+    },
+    {
+      "headword": "Break through",
+      "baseVerb": "break",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Force a path past a barrier or enemy line",
+          "meaningBn": "বাধা বা শত্রুব্যূহ ভেদ করে এগিয়ে যাওয়া",
+          "example": "The riot police broke through the protesters' barricade."
+        },
+        {
+          "meaningEn": "Make a major discovery or achieve success after effort",
+          "meaningBn": "দীর্ঘ প্রচেষ্টার পর গুরুত্বপূর্ণ সাফল্য বা উদ্ভাবন অর্জন করা",
+          "example": "Researchers finally broke through in their search for an affordable vaccine."
+        }
+      ]
+    },
+    {
+      "headword": "Break up",
+      "baseVerb": "break",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Close for the day or holidays (of a school or meeting)",
+          "meaningBn": "স্কুল, সভা বা অনুষ্ঠান বন্ধ হওয়া বা ছুটি হওয়া",
+          "example": "Our college breaks up at 4 p.m. on weekdays."
+        },
+        {
+          "meaningEn": "End a romantic relationship or partnership",
+          "meaningBn": "প্রেম বা দাম্পত্য সম্পর্কের বিচ্ছেদ ঘটা",
+          "example": "After five years together, the couple decided to break up."
+        },
+        {
+          "meaningEn": "Disperse a crowd or gathering",
+          "meaningBn": "জনসমাবেশ বা ভিড় ছত্রভঙ্গ করা",
+          "example": "Police arrived to break up the unruly crowd outside the stadium."
+        },
+        {
+          "meaningEn": "Become distorted or lose signal during a phone call",
+          "meaningBn": "ফোন কলে কথা কেটে কেটে আসা বা সংযোগ দুর্বল হওয়া",
+          "example": "You are breaking up; let me step outside for better reception."
+        }
+      ]
+    },
+    {
+      "headword": "Break with",
+      "baseVerb": "break",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Quarrel with someone or abandon a long-standing tradition/group",
+          "meaningBn": "কারও সাথে ঝগড়া করে সম্পর্ক ছিন্ন করা বা পুরোনো প্রথা ত্যাগ করা",
+          "example": "He broke with his former business partner over financial disagreements."
+        }
+      ]
+    },
+    {
+      "headword": "Bring about",
+      "baseVerb": "bring",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Cause something to happen",
+          "meaningBn": "কোনো কিছু ঘটানো বা ডেকে আনা",
+          "example": "His arrogance brought about his own downfall."
+        }
+      ]
+    },
+    {
+      "headword": "Bring back",
+      "baseVerb": "bring",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Return something or reintroduce an old rule/custom",
+          "meaningBn": "ফিরিয়ে আনা বা পুরোনো কোনো নিয়ম পুনরায় চালু করা",
+          "example": "Please remember to bring back the library books by Friday."
+        },
+        {
+          "meaningEn": "Recall memories or feelings from the past",
+          "meaningBn": "অতীতের স্মৃতি বা অনুভূতি মনে করিয়ে দেওয়া",
+          "example": "That old song always brings back fond memories of my childhood."
+        }
+      ]
+    },
+    {
+      "headword": "Bring down",
+      "baseVerb": "bring",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Reduce prices, levels, or temperatures",
+          "meaningBn": "দাম, মাত্রা বা তাপমাত্রা কমানো বা নিম্নমুখী করা",
+          "example": "The bumper harvest brought down the price of essential commodities."
+        },
+        {
+          "meaningEn": "Cause the fall or defeat of a government or leader",
+          "meaningBn": "সরকার বা নেতৃত্বের পতন ঘটানো",
+          "example": "The corruption scandal eventually brought down the administration."
+        },
+        {
+          "meaningEn": "Shoot down an aircraft or bring someone to the ground",
+          "meaningBn": "গুলি করে ভূপাতিত করা বা মাটিতে নামিয়ে আনা",
+          "example": "Air defense units brought down the intruding drone."
+        }
+      ]
+    },
+    {
+      "headword": "Bring forth",
+      "baseVerb": "bring",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Produce, yield, or give rise to",
+          "meaningBn": "উৎপাদন করা বা জন্ম দেওয়া",
+          "example": "Timely monsoon rain brings forth abundant rice crops."
+        }
+      ]
+    },
+    {
+      "headword": "Bring forward",
+      "baseVerb": "bring",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Move an event or meeting to an earlier date or time",
+          "meaningBn": "কোনো অনুষ্ঠান বা সভার তারিখ এগিয়ে আনা",
+          "example": "The committee brought the annual general meeting forward by two weeks."
+        },
+        {
+          "meaningEn": "Propose a plan or idea for discussion",
+          "meaningBn": "আলোচনার জন্য কোনো প্রস্তাব বা ধারণা উপস্থাপন করা",
+          "example": "She brought forward a practical solution to the staffing shortage."
+        }
+      ]
+    },
+    {
+      "headword": "Bring in",
+      "baseVerb": "bring",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Yield profit or income",
+          "meaningBn": "আয় বা মুনাফা এনে দেওয়া",
+          "example": "His rental property brings in a steady income every month."
+        },
+        {
+          "meaningEn": "Introduce a new law, product, or expert",
+          "meaningBn": "নতুন আইন, পণ্য বা বিশেষজ্ঞ নিয়ে আসা/চালু করা",
+          "example": "The ministry plans to bring in stricter traffic regulations next year."
+        }
+      ]
+    },
+    {
+      "headword": "Bring off",
+      "baseVerb": "bring",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Succeed in accomplishing something difficult",
+          "meaningBn": "কঠিন কোনো কাজ সফলভাবে সম্পন্ন করা",
+          "example": "Against all odds, the young team brought off a remarkable victory."
+        },
+        {
+          "meaningEn": "Rescue people from a dangerous place or wrecked ship",
+          "meaningBn": "বিপদাপন্ন স্থান বা ডুবন্ত জাহাজ থেকে উদ্ধার করা",
+          "example": "Coast guards brought off all passengers from the stranded vessel."
+        }
+      ]
+    },
+    {
+      "headword": "Bring on",
+      "baseVerb": "bring",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Cause something unpleasant (such as illness or pain) to start",
+          "meaningBn": "অসুস্থতা বা অনাকাঙ্ক্ষিত অবস্থার সূত্রপাত ঘটানো",
+          "example": "Walking in the freezing rain brought on a severe cold."
+        }
+      ]
+    },
+    {
+      "headword": "Bring out",
+      "baseVerb": "bring",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Publish or launch a book, magazine, or product",
+          "meaningBn": "বই, পত্রিকা বা পণ্য ছাপিয়ে প্রকাশ করা",
+          "example": "The publisher brought out a revised edition of the dictionary."
+        },
+        {
+          "meaningEn": "Reveal or make a quality clearly noticeable",
+          "meaningBn": "কোনো গুণ বা বৈশিষ্ট্য স্পষ্টভাবে ফুটিয়ে তোলা",
+          "example": "Working under pressure always brings out the best in him."
+        }
+      ]
+    },
+    {
+      "headword": "Bring round / around",
+      "baseVerb": "bring",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Restore an unconscious person to consciousness",
+          "meaningBn": "অজ্ঞান ব্যক্তিকে জ্ঞান ফিরিয়ে আনা",
+          "example": "Doctors worked quickly to bring the fainted athlete round."
+        },
+        {
+          "meaningEn": "Persuade someone to change their mind and agree",
+          "meaningBn": "কাউকে বুঝিয়ে নিজের মতের পক্ষে আনা",
+          "example": "After a long discussion, we brought him around to our point of view."
+        }
+      ]
+    },
+    {
+      "headword": "Bring through",
+      "baseVerb": "bring",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Help someone survive or recover from a serious illness or crisis",
+          "meaningBn": "গুরুতর অসুখ বা সংকট থেকে আরোগ্য লাভ করানো বা পার করে আনা",
+          "example": "Timely surgery and proper care brought the patient safely through."
+        }
+      ]
+    },
+    {
+      "headword": "Bring together",
+      "baseVerb": "bring",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Unite people or cause them to meet",
+          "meaningBn": "মানুষকে একত্রিত করা বা মিলিত করা",
+          "example": "The alumni festival brought together graduates from across three decades."
+        }
+      ]
+    },
+    {
+      "headword": "Bring up",
+      "baseVerb": "bring",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Raise and educate a child",
+          "meaningBn": "সন্তান লালন-পালন ও প্রতিপালন করা",
+          "example": "His maternal grandmother brought him up after his parents passed away."
+        },
+        {
+          "meaningEn": "Mention or introduce a topic for discussion",
+          "meaningBn": "আলোচনার জন্য কোনো বিষয় উত্থাপন করা বা তোলা",
+          "example": "Please do not bring up unpleasant issues during dinner."
+        },
+        {
+          "meaningEn": "Vomit food from the stomach",
+          "meaningBn": "বমি করে খাবার উগরে ফেলা",
+          "example": "The sick baby kept bringing up whatever milk she drank."
+        }
+      ]
+    },
+    {
+      "headword": "Brush aside",
+      "baseVerb": "brush",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Dismiss or ignore an objection, warning, or criticism lightly",
+          "meaningBn": "আপত্তি, সতর্কতা বা সমালোচনা তুচ্ছ ভেবে উড়িয়ে দেওয়া",
+          "example": "The director brushed aside safety concerns and ordered work to continue."
+        }
+      ]
+    },
+    {
+      "headword": "Brush off",
+      "baseVerb": "brush",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Treat someone rudely or refuse to pay attention to them",
+          "meaningBn": "কাউকে অবজ্ঞা করা বা কথা পাত্তা না দিয়ে এড়িয়ে যাওয়া",
+          "example": "When reporters asked tough questions, the spokesperson brushed them off."
+        }
+      ]
+    },
+    {
+      "headword": "Brush up (on)",
+      "baseVerb": "brush",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Refresh or improve existing knowledge or a skill",
+          "meaningBn": "পুরোনো জ্ঞান বা দক্ষতা ঝালিয়ে নেওয়া",
+          "example": "I need to brush up on my French before traveling to Paris."
+        }
+      ]
+    },
+    {
+      "headword": "Build up",
+      "baseVerb": "build",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Gradually increase in size, strength, or amount",
+          "meaningBn": "ধীরে ধীরে পরিমাণ, শক্তি বা আকার বৃদ্ধি করা",
+          "example": "Regular jogging helps build up your stamina over time."
+        },
+        {
+          "meaningEn": "Develop a business, reputation, or relationship",
+          "meaningBn": "ব্যবসা, সুনাম বা সম্পর্ক গড়ে তোলা",
+          "example": "It took her ten years to build up a loyal client base."
+        }
+      ]
+    },
+    {
+      "headword": "Bump into",
+      "baseVerb": "bump",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Meet someone unexpectedly by chance",
+          "meaningBn": "হঠাৎ অপ্রত্যাশিতভাবে কারও সাথে দেখা হয়ে যাওয়া",
+          "example": "I bumped into my old schoolmate at the book fair yesterday."
+        }
+      ]
+    },
+    {
+      "headword": "Burn down",
+      "baseVerb": "burn",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Destroy a building completely by fire",
+          "meaningBn": "আগুনে পুড়ে ভবন সম্পূর্ণ ভস্মীভূত হওয়া বা করা",
+          "example": "The historic wooden warehouse burned down before fire engines arrived."
+        }
+      ]
+    },
+    {
+      "headword": "Burn out",
+      "baseVerb": "burn",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stop burning because no fuel remains",
+          "meaningBn": "জ্বালানি শেষ হয়ে আগুন নিভে যাওয়া",
+          "example": "The campfire had burned out by the time morning arrived."
+        },
+        {
+          "meaningEn": "Become physically or mentally exhausted from prolonged stress",
+          "meaningBn": "অতিরিক্ত পরিশ্রম ও চাপে মানসিকভাবে নিঃশেষ হয়ে পড়া",
+          "example": "Many medical residents burn out if they work back-to-back night shifts."
+        }
+      ]
+    },
+    {
+      "headword": "Burn up",
+      "baseVerb": "burn",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Consume completely by fire or use up energy",
+          "meaningBn": "সম্পূর্ণ পুড়ে যাওয়া বা শক্তি খরচ করা",
+          "example": "Most small meteors burn up completely upon entering Earth's atmosphere."
+        }
+      ]
+    },
+    {
+      "headword": "Burst forth",
+      "baseVerb": "burst",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Emerge or issue forth suddenly and forcefully",
+          "meaningBn": "হঠাৎ প্রবল বেগে বেরিয়ে আসা বা প্রকাশিত হওয়া",
+          "example": "A cheer burst forth from the crowd as the winning goal was scored."
+        }
+      ]
+    },
+    {
+      "headword": "Burst in / into",
+      "baseVerb": "burst",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Start crying, laughing, or singing suddenly",
+          "meaningBn": "হঠাৎ কান্না, হাসি বা গানে ফেটে পড়া",
+          "example": "The frightened child burst into tears at the sound of thunder."
+        },
+        {
+          "meaningEn": "Enter a room suddenly and forcefully",
+          "meaningBn": "হঠাৎ দরজা খুলে সজোরে ঘরে ঢুকে পড়া",
+          "example": "Reporters burst into the press room demanding a statement."
+        }
+      ]
+    },
+    {
+      "headword": "Burst out",
+      "baseVerb": "burst",
+      "letter": "B",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Suddenly begin laughing, crying, or speaking loudly",
+          "meaningBn": "হঠাৎ জোরে হেসে, কেঁদে বা চিৎকার করে ওঠা",
+          "example": "Everyone burst out laughing at his witty remark."
+        }
+      ]
+    },
+    {
+      "headword": "Butt in",
+      "baseVerb": "butt",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Interrupt a conversation or interfere rudely",
+          "meaningBn": "কথার মাঝে অনধিকার প্রবেশ করা বা বাধা দেওয়া",
+          "example": "Please do not butt in while I am explaining the rules."
+        }
+      ]
+    },
+    {
+      "headword": "Buy into",
+      "baseVerb": "buy",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Accept or believe in an idea, or purchase shares in a business",
+          "meaningBn": "কোনো ধারণা মেনে নেওয়া বা কোনো ব্যবসার অংশীদারিত্ব কেনা",
+          "example": "Not every employee bought into the management's new restructuring plan."
+        }
+      ]
+    },
+    {
+      "headword": "Buy out",
+      "baseVerb": "buy",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Purchase someone's share of a company to gain full ownership",
+          "meaningBn": "কারও অংশ কিনে নিয়ে পুরো প্রতিষ্ঠানের মালিকানা নেওয়া",
+          "example": "The larger corporation offered to buy out its smaller competitor."
+        }
+      ]
+    },
+    {
+      "headword": "Buy up",
+      "baseVerb": "buy",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Buy all or large quantities of something available",
+          "meaningBn": "বাজারে থাকা সবকিছু বা বিপুল পরিমাণ কিনে নেওয়া",
+          "example": "Speculators tried to buy up all the beachfront land before development began."
+        }
+      ]
+    },
+    {
+      "headword": "Add on",
+      "baseVerb": "add",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Include an extra item, feature, or charge to something already planned",
+          "meaningBn": "আগে থেকে নির্ধারিত কিছুর সাথে বাড়তি অংশ, সুবিধা বা খরচ যোগ করা",
+          "example": "The airline lets travelers add on extra checked baggage during online check-in."
+        }
+      ]
+    },
+    {
+      "headword": "Aim at / for",
+      "baseVerb": "aim",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Direct a product, message, or effort toward a particular audience",
+          "meaningBn": "নির্দিষ্ট কোনো শ্রেণির মানুষ বা লক্ষ্যের উদ্দেশ্যে কিছু তৈরি বা পরিচালনা করা",
+          "example": "This concise grammar handbook is aimed at both exam candidates and everyday speakers."
+        },
+        {
+          "meaningEn": "Strive to achieve a particular goal or target",
+          "meaningBn": "নির্দিষ্ট কোনো লক্ষ্য অর্জনের চেষ্টা করা",
+          "example": "We are aiming for at least ninety percent accuracy on timed practice sets."
+        }
+      ]
+    },
+    {
+      "headword": "Air out",
+      "baseVerb": "air",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Ventilate a room or hang clothes outside to remove staleness or dampness",
+          "meaningBn": "ঘর বা কাপড়ে তাজা বাতাস লাগিয়ে স্যাঁতসেঁতে ভাব বা ভ্যাপসা গন্ধ দূর করা",
+          "example": "Open the bedroom windows every morning to air out the room."
+        }
+      ]
+    },
+    {
+      "headword": "Angle for",
+      "baseVerb": "angle",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Try indirectly to obtain praise, a favor, or an invitation",
+          "meaningBn": "সরাসরি না চেয়ে কৌশলে প্রশংসা, সুবিধা বা আমন্ত্রণ আদায়ের চেষ্টা করা",
+          "example": "From the way he kept praising my camera, he was clearly angling for a loan of it."
+        }
+      ]
+    },
+    {
+      "headword": "Ask around",
+      "baseVerb": "ask",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Ask several people to find information, help, or recommendations",
+          "meaningBn": "তথ্য বা পরামর্শ পাওয়ার জন্য আশপাশের কয়েকজনের কাছে খোঁজখবর নেওয়া",
+          "example": "I will ask around at work to see if anyone knows a reliable electrician."
+        }
+      ]
+    },
+    {
+      "headword": "Ask in",
+      "baseVerb": "ask",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Invite someone standing at the door to come inside",
+          "meaningBn": "দরজায় দাঁড়ানো কাউকে ঘরের ভেতরে আসতে অনুরোধ করা",
+          "example": "Do not leave the courier waiting in the rain; ask him in for a moment."
+        }
+      ]
+    },
+    {
+      "headword": "Average out (at / to)",
+      "baseVerb": "average",
+      "letter": "A",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Result in a typical or mean figure over a period of time",
+          "meaningBn": "দীর্ঘ সময়ের হিসাবে গড়পড়তা একটি সংখ্যায় দাঁড়ানো",
+          "example": "Our monthly household electricity bills average out at roughly three thousand taka."
+        }
+      ]
+    },
+    {
+      "headword": "Back away (from)",
+      "baseVerb": "back",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Move backward slowly and cautiously away from danger or someone",
+          "meaningBn": "বিপদ বা কারও সামনে থেকে সতর্কতার সাথে ধীরে ধীরে পিছিয়ে আসা",
+          "example": "The hiker backed away slowly when he spotted a snake on the trail."
+        },
+        {
+          "meaningEn": "Retreat from a sensitive commitment, policy, or controversial idea",
+          "meaningBn": "বিতর্কিত সিদ্ধান্ত বা প্রতিশ্রুতি থেকে নিজেকে সরিয়ে নেওয়া",
+          "example": "Several sponsors backed away from the event after the sudden rule change."
+        }
+      ]
+    },
+    {
+      "headword": "Band together",
+      "baseVerb": "band",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Unite as a group to achieve a shared goal or defend common interests",
+          "meaningBn": "অভিন্ন লক্ষ্য অর্জন বা স্বার্থ রক্ষার জন্য দলবদ্ধ ও ঐক্যবদ্ধ হওয়া",
+          "example": "Neighborhood residents banded together to keep the local park clean and safe."
+        }
+      ]
+    },
+    {
+      "headword": "Bargain for / on",
+      "baseVerb": "bargain",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Expect or be prepared for a particular problem or cost (often negative)",
+          "meaningBn": "কোনো বাড়তি ঝামেলা বা পরিস্থিতির জন্য আগে থেকে প্রস্তুত থাকা বা আশা করা",
+          "example": "We got caught in a sudden downpour that we had not bargained for."
+        }
+      ]
+    },
+    {
+      "headword": "Bash out",
+      "baseVerb": "bash",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Write or type a draft, message, or report quickly without much polish",
+          "meaningBn": "খুব দ্রুত ও তাড়াহুড়ো করে কোনো খসড়া বা লেখা তৈরি করে ফেলা",
+          "example": "Give me fifteen minutes to bash out a quick summary before the call starts."
+        }
+      ]
+    },
+    {
+      "headword": "Bawl out",
+      "baseVerb": "bawl",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Scold or reprimand someone loudly and angrily",
+          "meaningBn": "উচ্চস্বরে ও রাগান্বিত হয়ে কাউকে কড়া ধমক বা বকা দেওয়া",
+          "example": "The foreman bawled out the careless driver for blocking the loading bay."
+        }
+      ]
+    },
+    {
+      "headword": "Beef up",
+      "baseVerb": "beef",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Strengthen, expand, or reinforce security, arguments, or resources",
+          "meaningBn": "নিরাপত্তা, যুক্তি বা জনবল বাড়িয়ে আরও জোরদার ও শক্তিশালী করা",
+          "example": "Station authorities beefed up security checks ahead of the holiday rush."
+        }
+      ]
+    },
+    {
+      "headword": "Belt out",
+      "baseVerb": "belt",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Sing a song loudly and with great energy",
+          "meaningBn": "খুব জোরালো গলায় ও আবেগের সাথে গান গাওয়া",
+          "example": "Everyone in the bus belted out folk songs throughout the picnic trip."
+        }
+      ]
+    },
+    {
+      "headword": "Bend down",
+      "baseVerb": "bend",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Lean one's upper body downward to pick up or reach something low",
+          "meaningBn": "নিচ থেকে কিছু তোলার বা দেখার জন্য শরীর নিচু করে ঝুঁকা",
+          "example": "She bent down to tie her daughter's loose shoelace."
+        }
+      ]
+    },
+    {
+      "headword": "Black out",
+      "baseVerb": "black",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Lose consciousness temporarily; faint",
+          "meaningBn": "সাময়িকভাবে জ্ঞান হারানো বা অজ্ঞান হয়ে পড়া",
+          "example": "The dehydrated runner blacked out just yards from the finish line."
+        },
+        {
+          "meaningEn": "Suffer a sudden electrical power failure or darken lights completely",
+          "meaningBn": "হঠাৎ বিদ্যুৎ চলে গিয়ে অন্ধকার হয়ে যাওয়া বা আলো নিভিয়ে দেওয়া",
+          "example": "A transformer fault blacked out three residential blocks for an hour."
+        }
+      ]
+    },
+    {
+      "headword": "Blank out",
+      "baseVerb": "blank",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Suddenly become unable to remember something obvious (e.g., in an exam or speech)",
+          "meaningBn": "হঠাৎ করেই জানা বিষয় বা তথ্য মাথা থেকে পুরোপুরি উড়ে যাওয়া",
+          "example": "I studied the formula ten times, yet I completely blanked out during the viva."
+        }
+      ]
+    },
+    {
+      "headword": "Blend in (with)",
+      "baseVerb": "blend",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Look natural and fit smoothly into one's surroundings or a group",
+          "meaningBn": "পরিবেশ, পোশাক বা দলের সাথে সহজেই মিশে যাওয়া যেন আলাদা চোখে না পড়ে",
+          "example": "Wear neutral colors if you want to blend in with the crowd."
+        }
+      ]
+    },
+    {
+      "headword": "Block off",
+      "baseVerb": "block",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Close a road, entrance, or area using barriers so nothing can pass",
+          "meaningBn": "ব্যারিকেড দিয়ে রাস্তা, প্রবেশপথ বা এলাকা বন্ধ করে দেওয়া",
+          "example": "Workers blocked off the flooded underpass until water pumps cleared the lane."
+        }
+      ]
+    },
+    {
+      "headword": "Block out",
+      "baseVerb": "block",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Shut out bright light, harsh noise, or an unwanted view",
+          "meaningBn": "তীব্র আলো, কোলাহল বা দৃশ্য আড়াল করে আটকে দেওয়া",
+          "example": "Thick blackout curtains help block out streetlights at night."
+        },
+        {
+          "meaningEn": "Reserve a specific slot of time on one's calendar so nothing else interferes",
+          "meaningBn": "অন্য কাজের চাপ এড়াতে সময়সূচিতে নির্দিষ্ট সময় আলাদা করে রাখা",
+          "example": "I blocked out Friday morning solely for uninterrupted writing."
+        },
+        {
+          "meaningEn": "Deliberately push a painful memory or worry out of one's mind",
+          "meaningBn": "কষ্টদায়ক স্মৃতি বা দুশ্চিন্তা মন থেকে সচেতনভাবে দূরে সরিয়ে রাখা",
+          "example": "She tried to block out memories of the frightening bus accident."
+        }
+      ]
+    },
+    {
+      "headword": "Bog down",
+      "baseVerb": "bog",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become stuck in slow, minor, or complicated details (often: get bogged down)",
+          "meaningBn": "জটিল বা খুঁটিনাটি বিষয়ে আটকে গিয়ে অগ্রগতি থমকে যাওয়া",
+          "example": "Let us not get bogged down in minor formatting rules before finishing the draft."
+        }
+      ]
+    },
+    {
+      "headword": "Boil over",
+      "baseVerb": "boil",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Overflow the edge of a pot while boiling",
+          "meaningBn": "উথলে পাত্র উপচে পড়ে যাওয়া",
+          "example": "Lower the stove flame before the milk boils over."
+        },
+        {
+          "meaningEn": "Erupt into open anger, panic, or conflict after building up",
+          "meaningBn": "দীর্ঘদিনের জমে থাকা ক্ষোভ বা উত্তেজনা হঠাৎ ফেটে পড়া",
+          "example": "Frustration over delayed commuter trains finally boiled over at the station."
+        }
+      ]
+    },
+    {
+      "headword": "Boot up",
+      "baseVerb": "boot",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Start a computer or operating system until it is ready for use",
+          "meaningBn": "কম্পিউটার বা অপারেটিং সিস্টেম চালু করা",
+          "example": "With a solid-state drive, my laptop boots up in under ten seconds."
+        }
+      ]
+    },
+    {
+      "headword": "Boss around / about",
+      "baseVerb": "boss",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Give orders to people continually in an arrogant, domineering manner",
+          "meaningBn": "কথায় কথায় অন্যের ওপর কর্তৃত্ব ফলানো ও হুকুম জারি করা",
+          "example": "Just because he was made team captain does not mean he can boss everyone around."
+        }
+      ]
+    },
+    {
+      "headword": "Bottom out",
+      "baseVerb": "bottom",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Reach the lowest point before beginning to improve or recover",
+          "meaningBn": "সর্বনিম্ন পর্যায়ে নেমে আসা যার পর ধীরে ধীরে উন্নতি শুরু হয়",
+          "example": "Economists believe regional inflation has finally bottomed out this quarter."
+        }
+      ]
+    },
+    {
+      "headword": "Bounce (sth) off (sb)",
+      "baseVerb": "bounce",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Share an idea with someone informally to test their reaction and get feedback",
+          "meaningBn": "কারও মতামত ও প্রতিক্রিয়া যাচাই করতে কোনো ধারণা প্রাথমিকভাবে শেয়ার করা",
+          "example": "Got five minutes? I would love to bounce a few app design ideas off you."
+        }
+      ]
+    },
+    {
+      "headword": "Bow out (of)",
+      "baseVerb": "bow",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Retire or withdraw politely and gracefully from a role, race, or competition",
+          "meaningBn": "ভদ্রভাবে ও সম্মানের সাথে কোনো দায়িত্ব বা প্রতিযোগিতা থেকে সরে দাঁড়ানো",
+          "example": "After twenty years on the board, the senior trustee chose to bow out gracefully."
+        }
+      ]
+    },
+    {
+      "headword": "Breeze through",
+      "baseVerb": "breeze",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Complete a test, interview, or difficult task effortlessly and confidently",
+          "meaningBn": "অনায়াসে ও স্বাচ্ছন্দ্যে কোনো পরীক্ষা বা কঠিন কাজ পার করে যাওয়া",
+          "example": "Thanks to steady daily reading, she breezed through the verbal section."
+        }
+      ]
+    },
+    {
+      "headword": "Brighten up",
+      "baseVerb": "brighten",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become happier and more cheerful, or become sunnier (of weather)",
+          "meaningBn": "মন প্রফুল্ল হয়ে ওঠা বা মেঘ কেটে রোদ ওঠা",
+          "example": "Her gloomy face brightened up the moment she heard the good news."
+        }
+      ]
+    },
+    {
+      "headword": "Bundle up",
+      "baseVerb": "bundle",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Dress warmly in layers of clothes for cold weather",
+          "meaningBn": "শীত থেকে বাঁচতে গরম কাপড় ভালোভাবে জড়িয়ে পরা",
+          "example": "Bundle up warmly before riding out in the chilly morning breeze."
+        },
+        {
+          "meaningEn": "Tie or gather loose items neatly into a compact package",
+          "meaningBn": "ছড়ানো জিনিস একসাথে বেঁধে বা গুছিয়ে বান্ডিল করা",
+          "example": "We bundled up old newspapers and donated them for recycling."
+        }
+      ]
+    },
+    {
+      "headword": "Butter up",
+      "baseVerb": "butter",
+      "letter": "B",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Flatter someone warmly in hopes of gaining a favor or permission",
+          "meaningBn": "কোনো সুবিধা আদায়ের উদ্দেশ্যে কাউকে মিষ্টি কথায় তোষামোদ করা",
+          "example": "He is only buttering up his elder brother because he wants to borrow the bike."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "baseVerb": "bear",
+      "letter": "B",
+      "title": "Exam Focus — Key 'Bear' Phrasal Verbs",
+      "body": "Bear out = confirm or support evidence; Bear with = tolerate patiently; Bear up = stay strong in a crisis; Bear away/off = win a prize; Bear on/upon = relate to a topic."
+    }
+  ]
+}

@@ -1,0 +1,1391 @@
+{
+  "Draw out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "He went to the nearest bank branch to draw _____ fifty thousand taka for tuition.",
+      "options": [
+        "out",
+        "away",
+        "in",
+        "back"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "With patient questions, the counselor slowly drew the reserved teenager _____ so he could share his worries.",
+      "options": [
+        "off",
+        "out",
+        "by",
+        "down"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Instead of concluding on time, the committee seemed determined to draw _____ the routine meeting until midnight.",
+      "options": [
+        "by",
+        "off",
+        "out",
+        "aside"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Draw up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "He _____ a plan of action to start a new career.",
+      "options": [
+        "painted",
+        "charted",
+        "drew up",
+        "calculated"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "A dusty jeep drew _____ beside the checkpoint so the officer could inspect our passes.",
+      "options": [
+        "off",
+        "away",
+        "down",
+        "up"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Dress down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Tired of formal blazers, the staff chose to dress _____ in simple polo shirts for the outdoor workshop.",
+      "options": [
+        "down",
+        "up",
+        "off",
+        "by"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The coach dressed _____ the goalkeeper for wandering far out of position during the final.",
+      "options": [
+        "out",
+        "off",
+        "down",
+        "up"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Dress up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Children love to dress _____ in bright new clothes on the morning of Eid.",
+      "options": [
+        "out",
+        "off",
+        "up",
+        "down"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "No clever slogan can dress _____ a flawed policy to make voters ignore its high cost.",
+      "options": [
+        "down",
+        "up",
+        "off",
+        "away"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Drop off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The driver slowed down outside the library to drop the students _____ before parking the van.",
+      "options": [
+        "out",
+        "down",
+        "off",
+        "away"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Tourist bookings usually drop _____ sharply once the heavy monsoon rains begin.",
+      "options": [
+        "out",
+        "by",
+        "off",
+        "in"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Listening to the steady patter of rain on the tin roof, the exhausted farmer soon dropped _____ in his armchair.",
+      "options": [
+        "out",
+        "away",
+        "by",
+        "off"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Dry up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "During the severe summer drought, even the deepest village wells began to dry _____.",
+      "options": [
+        "down",
+        "away",
+        "off",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Halfway through writing her second novel, the author's creative inspiration seemed to dry _____ completely.",
+      "options": [
+        "up",
+        "down",
+        "off",
+        "out"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Edge out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "In a thrilling photo finish, the visitor edged _____ the local favorite by half a stride.",
+      "options": [
+        "in",
+        "up",
+        "off",
+        "out"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Over the past decade, large supermarket chains have steadily edged _____ small neighborhood grocers.",
+      "options": [
+        "in",
+        "out",
+        "by",
+        "through"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Enter into": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The two neighboring countries agreed to enter _____ a formal water-sharing treaty.",
+      "options": [
+        "out",
+        "to",
+        "in",
+        "into"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Several hidden transport fees did not enter _____ our initial cost estimate for the field trip.",
+      "options": [
+        "at",
+        "by",
+        "into",
+        "from"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Fall apart": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Because the cheap glue had dried out, the old paperback's pages began to fall _____ as soon as I opened it.",
+      "options": [
+        "in",
+        "through",
+        "by",
+        "apart"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Without trust between the partners, the joint business venture quickly fell _____.",
+      "options": [
+        "off",
+        "apart",
+        "in",
+        "back"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Although he stayed brave during the crisis, he finally fell _____ in tears once everyone had left the room.",
+      "options": [
+        "apart",
+        "off",
+        "behind",
+        "across"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Fall down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The toddler tripped over a loose rug in the hallway and fell _____ with a loud thud.",
+      "options": [
+        "in",
+        "down",
+        "by",
+        "through"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Their ambitious proposal fell _____ when tested against real classroom budgets.",
+      "options": [
+        "back",
+        "down",
+        "out",
+        "off"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Fall for": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Wise shoppers never fall _____ fake clearance sales offering luxury watches at impossible prices.",
+      "options": [
+        "in",
+        "out",
+        "for",
+        "to"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Despite their very different backgrounds, the two musicians quickly fell _____ each other during the summer tour.",
+      "options": [
+        "into",
+        "by",
+        "for",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Fall in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Piled high with heavy wet snow, the old wooden ceiling creaked loudly and suddenly fell _____.",
+      "options": [
+        "by",
+        "out",
+        "off",
+        "in"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "At the sergeant's sharp command to form ranks, the recruits immediately fell _____ along the parade line.",
+      "options": [
+        "off",
+        "back",
+        "out",
+        "in"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Fall into": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Without regular practice, even skilled pianists can easily fall _____ careless playing habits.",
+      "options": [
+        "into",
+        "off",
+        "through",
+        "by"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "For clear grading, all science essays fall _____ four distinct categories.",
+      "options": [
+        "to",
+        "into",
+        "in",
+        "on"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Fall off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After the initial excitement faded, attendance at the weekly book club began to fall _____.",
+      "options": [
+        "in",
+        "off",
+        "out",
+        "by"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "He fell _____ his bike.",
+      "options": [
+        "of",
+        "from",
+        "upon",
+        "off"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Fall on / upon": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "They fell _____ the retreating army and routed them.",
+      "options": [
+        "down",
+        "out",
+        "off",
+        "on"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "When the lead organizer became ill, the entire burden of arranging the ceremony fell _____ his younger sister.",
+      "options": [
+        "off",
+        "out",
+        "on",
+        "by"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Fall out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The two business partners fell _____ over how to share the annual profits.",
+      "options": [
+        "off",
+        "in",
+        "down",
+        "out"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Around age six, a child's baby teeth naturally loosen and fall _____ to make room for permanent ones.",
+      "options": [
+        "in",
+        "through",
+        "by",
+        "out"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Fight back": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "When bullies cornered him behind the gym, the quiet boy refused to yield and bravely fought _____.",
+      "options": [
+        "back",
+        "in",
+        "by",
+        "down"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Hearing the sad farewell speech, several graduates had to fight _____ their tears.",
+      "options": [
+        "in",
+        "down",
+        "out",
+        "back"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Fill in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Use a blue pen to fill _____ the missing dates in the table below.",
+      "options": [
+        "off",
+        "in",
+        "by",
+        "away"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Could you fill _____ for me at the reception desk while I step out for twenty minutes?",
+      "options": [
+        "off",
+        "in",
+        "up",
+        "out"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Since I missed Monday's briefing, could you fill me _____ on the new safety rules?",
+      "options": [
+        "out",
+        "up",
+        "in",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Fill out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Every scholarship candidate must fill _____ the application form and attach two photographs.",
+      "options": [
+        "out",
+        "up",
+        "over",
+        "off"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After recovering from his long illness and eating regular meals, the pale teenager finally began to fill _____.",
+      "options": [
+        "in",
+        "off",
+        "by",
+        "out"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Find out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Let me call the station master to find _____ when the night express arrives.",
+      "options": [
+        "in",
+        "out",
+        "up",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The forged signature looked convincing at first, yet the clever cashier soon found the impostor _____.",
+      "options": [
+        "out",
+        "up",
+        "in",
+        "by"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Finish off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Before going out to play, please finish _____ the remaining slices of mango on your plate.",
+      "options": [
+        "in",
+        "off",
+        "by",
+        "away"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "That steep final kilometer in the midday sun nearly finished _____ the tired runners.",
+      "options": [
+        "in",
+        "up",
+        "out",
+        "off"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Fire off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Wait until you verify the facts before you fire _____ a sharp complaint letter to the editor.",
+      "options": [
+        "by",
+        "off",
+        "over",
+        "in"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "To celebrate the regiment's victory, soldiers lined the courtyard and fired _____ three ceremonial volleys.",
+      "options": [
+        "up",
+        "in",
+        "off",
+        "by"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Fit in (with)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Because he shared their love of folk music, the new neighbor easily fit _____ the friendly village community.",
+      "options": [
+        "out of",
+        "up to",
+        "off with",
+        "in with"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Let us choose a meeting hour that fits _____ everyone's afternoon classes.",
+      "options": [
+        "up to",
+        "on to",
+        "out with",
+        "in with"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Fix up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Over the winter break, they fixed _____ the dilapidated boathouse into a cozy reading room.",
+      "options": [
+        "up",
+        "off",
+        "in",
+        "on"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "My uncle knew the clinic director, so he quickly fixed me _____ with an early dental appointment.",
+      "options": [
+        "up",
+        "off",
+        "down",
+        "away"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Flake out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Never assign crucial tasks to someone who tends to flake _____ right before deadlines.",
+      "options": [
+        "out",
+        "up",
+        "in",
+        "away"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After hiking twenty kilometers up the steep ridge, the exhausted scouts flaked _____ inside their tents.",
+      "options": [
+        "up",
+        "out",
+        "in",
+        "by"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Flare up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "When someone poured kerosene onto the dying embers, the campfire suddenly flared _____ into bright flames.",
+      "options": [
+        "down",
+        "off",
+        "up",
+        "in"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "His old knee inflammation tends to flare _____ whenever the damp monsoon weather arrives.",
+      "options": [
+        "off",
+        "up",
+        "down",
+        "out"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Freak out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Stay calm and do not freak _____ if the power flickers during the online test.",
+      "options": [
+        "out",
+        "off",
+        "in",
+        "down"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The young fans completely freaked _____ with joy when their favorite singer walked onto the stage.",
+      "options": [
+        "off",
+        "down",
+        "by",
+        "out"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Freeze up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Even seasoned debaters sometimes freeze _____ if they forget their opening line on stage.",
+      "options": [
+        "away",
+        "up",
+        "over",
+        "out"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Because too many heavy programs were open at once, the old laptop froze _____ and ignored every click.",
+      "options": [
+        "up",
+        "down",
+        "out",
+        "off"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Get along (with)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Even though the two roommates have opposite hobbies, they get _____ surprisingly well.",
+      "options": [
+        "across",
+        "over",
+        "away",
+        "along"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Even though the main projector broke down, the speaker managed to get _____ nicely with just a whiteboard.",
+      "options": [
+        "across",
+        "along",
+        "behind",
+        "into"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Get around / round": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Grandfather refused to buy a walking stick even though he struggled to get _____ without help.",
+      "options": [
+        "ahead",
+        "away",
+        "down",
+        "around"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Even before the official notice was posted, rumors of an extra holiday quickly got _____ among the students.",
+      "options": [
+        "away",
+        "down",
+        "around",
+        "behind"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Clever software engineers eventually found a legal way to get _____ the outdated licensing restriction.",
+      "options": [
+        "away",
+        "ahead",
+        "along",
+        "around"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Get at": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After hours of questioning witnesses, the committee finally managed to get _____ the facts behind the missing funds.",
+      "options": [
+        "off",
+        "by",
+        "at",
+        "up"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Because he spoke in vague riddles, nobody in the room understood what he was getting _____.",
+      "options": [
+        "at",
+        "by",
+        "off",
+        "up"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Ever since the project stalled, the angry supervisor has been constantly getting _____ the junior clerk for every tiny delay.",
+      "options": [
+        "by",
+        "at",
+        "into",
+        "across"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Get away": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Although the pickpocket sprinted toward the crowded bazaar, police officers ensured he could not get _____.",
+      "options": [
+        "down",
+        "on",
+        "along",
+        "away"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After six hectic months at the clinic, the doctor badly needed to get _____ for a peaceful weekend by the sea.",
+      "options": [
+        "in",
+        "by",
+        "away",
+        "through"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Get back": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "It took three weeks of paperwork to get my misplaced passport _____ from the embassy.",
+      "options": [
+        "along",
+        "down",
+        "ahead",
+        "back"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Because the highway was flooded, our tour bus did not get _____ to the city until dawn.",
+      "options": [
+        "across",
+        "along",
+        "away",
+        "back"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Get back to": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "I do not have the exact figures on my desk right now, so I will get _____ you tomorrow morning.",
+      "options": [
+        "down to",
+        "away from",
+        "out of",
+        "back to"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Once the fire drill ended, the students filed indoors and quickly got _____ their chemistry experiment.",
+      "options": [
+        "back to",
+        "out of",
+        "away from",
+        "up to"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Get behind": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After missing two weeks due to fever, Arif began to get _____ with his laboratory reports.",
+      "options": [
+        "across",
+        "behind",
+        "ahead",
+        "around"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "If the whole neighborhood gets _____ the clean-river campaign, we can finish the cleanup in one weekend.",
+      "options": [
+        "around",
+        "behind",
+        "across",
+        "away"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Get by": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "It's no longer possible to get by _____ a dollar a day.",
+      "options": [
+        "on",
+        "at",
+        "for",
+        "by"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The narrow corridor was stacked with crates, leaving barely enough room for a person to get _____.",
+      "options": [
+        "in",
+        "up",
+        "by",
+        "away"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Get down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The fire marshal warned the stranded painter to climb slowly and get _____ from the narrow roof ledge.",
+      "options": [
+        "along",
+        "down",
+        "ahead",
+        "across"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The speaker talked so fast that reporters struggled to get _____ every word of his statement.",
+      "options": [
+        "over",
+        "off",
+        "by",
+        "down"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Months of unsuccessful job interviews began to get the young graduate _____, though his friends kept encouraging him.",
+      "options": [
+        "down",
+        "off",
+        "over",
+        "away"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Get in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The night express from Sylhet is delayed by fog and will not get _____ before midnight.",
+      "options": [
+        "off",
+        "by",
+        "in",
+        "up"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After campaigning tirelessly across the district, the independent candidate finally got _____ with a slim majority.",
+      "options": [
+        "off",
+        "in",
+        "by",
+        "away"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Get into": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After hanging out with reckless older boys, he quickly got _____ serious trouble at school.",
+      "options": [
+        "over",
+        "off",
+        "into",
+        "by"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "During the pandemic lockdown, many students got _____ baking bread and indoor gardening.",
+      "options": [
+        "over",
+        "into",
+        "off",
+        "down"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Standing at the curb with our suitcases, we hailed a passing minibus and quickly got _____ the vehicle.",
+      "options": [
+        "by",
+        "away",
+        "from",
+        "into"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Get off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "We'll be getting _____ the train in ten minutes.",
+      "options": [
+        "down",
+        "up",
+        "off",
+        "in"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Although the driver ran a red light, he got _____ lightly with just a small fine.",
+      "options": [
+        "off",
+        "in",
+        "on",
+        "up"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Because the factory runs two shifts, the morning crew gets _____ duty promptly at two o'clock.",
+      "options": [
+        "up",
+        "off",
+        "in",
+        "by"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Get on": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The bus came and I got _____.",
+      "options": [
+        "over",
+        "inside",
+        "on",
+        "in"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "How is your younger brother getting _____ in his new accounting course at the university?",
+      "options": [
+        "off",
+        "away",
+        "on",
+        "out"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Since my grandmother is getting _____ in years, she prefers taking the ground-floor bedroom.",
+      "options": [
+        "off",
+        "over",
+        "out",
+        "on"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Get on with": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Our teacher told us to _____ our work quietly.",
+      "options": [
+        "come up with",
+        "put up with",
+        "run out of",
+        "get on with"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Bashir gets _____ well with his colleagues.",
+      "options": [
+        "on",
+        "over",
+        "at",
+        "for"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Get out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Once the taxi pulled up beside the gate, the passengers paid the fare and got _____.",
+      "options": [
+        "away",
+        "up",
+        "by",
+        "out"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "We tried to keep the surprise party confidential, yet somehow the secret got _____ before Friday.",
+      "options": [
+        "out",
+        "away",
+        "by",
+        "down"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Get out of": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Lazy employees always look for clever excuses to get _____ attending weekend training sessions.",
+      "options": [
+        "back at",
+        "in with",
+        "down to",
+        "out of"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Although the internship was unpaid, the engineering students got valuable experience _____ working at the plant.",
+      "options": [
+        "away from",
+        "out of",
+        "down to",
+        "up to"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Get over": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "He got _____ his illness quickly.",
+      "options": [
+        "over",
+        "at",
+        "on",
+        "by"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "By pooling their savings, the villagers finally got _____ the huge obstacle of building a bridge without outside funding.",
+      "options": [
+        "by",
+        "off",
+        "over",
+        "with"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Get through": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Munir wants to _____ the admission test.",
+      "options": [
+        "break of",
+        "call on",
+        "get through",
+        "find out"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Let's go to the movie when you get _____ studying.",
+      "options": [
+        "out",
+        "through",
+        "from",
+        "up"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Because all lines to the ticket office were busy, I dialed six times before I could finally get _____.",
+      "options": [
+        "off",
+        "by",
+        "away",
+        "through"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "With twelve hungry hikers in the cabin, we got _____ an entire sack of rice in just three days.",
+      "options": [
+        "through",
+        "along",
+        "behind",
+        "across"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Get up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Ripon gets _____ late.",
+      "options": [
+        "through",
+        "up",
+        "in",
+        "on"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Before the festival began, the drama club members got _____ a lively street play to attract spectators.",
+      "options": [
+        "off",
+        "up",
+        "by",
+        "away"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Give away": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Instead of 'distribute' we can say _____.",
+      "options": [
+        "Give away",
+        "Give up",
+        "Give out",
+        "Give over"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Although the spy wore a local uniform, his unfamiliar accent immediately gave him _____.",
+      "options": [
+        "out",
+        "off",
+        "away",
+        "in"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Give back": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Please remember to give my calculator _____ as soon as your statistics exam ends.",
+      "options": [
+        "in",
+        "back",
+        "up",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After retiring from medicine, Dr. Karim opened a free village clinic to give _____ to his hometown.",
+      "options": [
+        "in",
+        "up",
+        "away",
+        "back"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Give in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The young wrestler _____ when his opponent caught him in a hold from which he could not escape.",
+      "options": [
+        "came about",
+        "gave in",
+        "call off",
+        "gave onto"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "In spite of my requests, he did not _____.",
+      "options": [
+        "give in",
+        "fall in",
+        "get off",
+        "give forth"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Every candidate must give _____ the signed application folder at the registrar's counter by four o'clock.",
+      "options": [
+        "in",
+        "up",
+        "away",
+        "off"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Give out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The invigilator walked down the aisles to give _____ the question papers before the exam began.",
+      "options": [
+        "off",
+        "out",
+        "up",
+        "in"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Just two kilometers from the summit, the old jeep's engine finally gave _____ and refused to restart.",
+      "options": [
+        "in",
+        "out",
+        "away",
+        "by"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "At noon, the mayor's office gave _____ an official statement confirming the new bridge opening date.",
+      "options": [
+        "off",
+        "away",
+        "out",
+        "up"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "Even on the foggy harbor pier, the tall lighthouse lantern gave _____ a steady beam across the waves.",
+      "options": [
+        "in",
+        "up",
+        "by",
+        "out"
+      ],
+      "correctIndex": 3
+    }
+  ]
+}

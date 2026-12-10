@@ -1,0 +1,1468 @@
+{
+  "Pull in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The night coach finally pulled _____ at the central terminal twenty minutes ahead of schedule.",
+      "options": [
+        "in",
+        "apart",
+        "away",
+        "down"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The annual book fair pulled _____ more than fifty thousand readers during its first three days.",
+      "options": [
+        "off",
+        "in",
+        "apart",
+        "out"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Pull out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "A sudden knee strain forced the top seed to pull _____ of the championship match.",
+      "options": [
+        "out",
+        "over",
+        "off",
+        "in"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The sleeper train had barely pulled _____ of the station when the conductor began checking tickets.",
+      "options": [
+        "over",
+        "down",
+        "out",
+        "up"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Pull together": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Every department will need to pull _____ if we want to finish the annual audit before Friday.",
+      "options": [
+        "down",
+        "together",
+        "off",
+        "apart"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After hearing the shocking news, he took three deep breaths to pull himself _____ before addressing the staff.",
+      "options": [
+        "apart",
+        "down",
+        "out",
+        "together"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Pull up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "A blue delivery van pulled _____ right outside the post office gate.",
+      "options": [
+        "down",
+        "up",
+        "apart",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The senior magistrate pulled _____ the defense lawyer for interrupting the witness.",
+      "options": [
+        "over",
+        "up",
+        "off",
+        "out"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Push back (on / against)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Union representatives decided to push _____ against the management's proposal to cut overtime pay.",
+      "options": [
+        "off",
+        "back",
+        "up",
+        "out"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Due to the speaker's delayed flight, the conference committee had to push _____ the opening keynote by two hours.",
+      "options": [
+        "in",
+        "down",
+        "back",
+        "away"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Put aside": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "When they had their first child, they put _____ a large sum for his education.",
+      "options": [
+        "on",
+        "aside",
+        "up",
+        "into"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The rival delegates agreed to put _____ their past disputes so they could draft a joint statement.",
+      "options": [
+        "on",
+        "into",
+        "through",
+        "aside"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Put away": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Please put _____ your winter blankets in the top cupboard now that warm weather has arrived.",
+      "options": [
+        "for",
+        "away",
+        "out",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Once he realized the venture lacked funding, he decided to put _____ any thoughts of opening a second branch.",
+      "options": [
+        "away",
+        "on",
+        "in",
+        "for"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Every month, the young engineer manages to put _____ a modest portion of her salary for emergencies.",
+      "options": [
+        "off",
+        "away",
+        "out",
+        "over"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "After returning from the twenty-kilometer mountain hike, the ravenous campers put _____ an entire pot of beef stew.",
+      "options": [
+        "off",
+        "over",
+        "away",
+        "by"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Put back": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After reading the dictionary entry, please put the heavy volume _____ on the top shelf.",
+      "options": [
+        "off",
+        "out",
+        "back",
+        "through"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Remember to put the wall clock _____ by one hour when daylight saving time ends tonight.",
+      "options": [
+        "out",
+        "into",
+        "over",
+        "back"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Put down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The governor ordered troops to put _____ the armed uprising before it spread to neighboring towns.",
+      "options": [
+        "off",
+        "down",
+        "up",
+        "out"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Before leaving the reception desk, please put _____ your email address in the visitor register.",
+      "options": [
+        "down",
+        "off",
+        "over",
+        "out"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "The courier carefully put _____ the fragile glass crate on the wooden porch.",
+      "options": [
+        "by",
+        "down",
+        "into",
+        "through"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "It is unfair to put your teammates _____ in front of clients whenever a small mistake occurs.",
+      "options": [
+        "in",
+        "by",
+        "down",
+        "through"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 4,
+      "sentenceWithBlank": "When the elderly stray dog developed untreatable organ failure, the veterinarian gently put it _____ to end its suffering.",
+      "options": [
+        "up",
+        "back",
+        "on",
+        "down"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Put forward": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "During the faculty meeting, two student representatives put _____ a promising candidate for the award.",
+      "options": [
+        "aside",
+        "away",
+        "off",
+        "forward"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Because the visiting professor must catch an earlier flight, the department put _____ her lecture from 5 p.m. to 2 p.m.",
+      "options": [
+        "forward",
+        "aside",
+        "down",
+        "through"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Put in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "To qualify for the national finals, the swimmers had to put _____ four hours of pool practice every morning.",
+      "options": [
+        "down",
+        "in",
+        "back",
+        "through"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "She _____ a brief appearance at the end of the party.",
+      "options": [
+        "put across",
+        "put on",
+        "put up",
+        "put in"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "After the heavy storm damaged the roof, the homeowners put _____ an insurance claim for repairs.",
+      "options": [
+        "on",
+        "back",
+        "in",
+        "aside"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Put off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "We asked the boss to put _____ the meeting until tomorrow.",
+      "options": [
+        "up",
+        "out",
+        "down",
+        "off"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The strong smell of stale oil completely put the diners _____ ordering anything from the menu.",
+      "options": [
+        "off",
+        "out",
+        "down",
+        "up"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Please keep your voices down so you do not put the pianist _____ during her solo recital.",
+      "options": [
+        "in",
+        "off",
+        "by",
+        "on"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Put on": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Don't forget to put _____ your waterproof boots before walking through the muddy trail.",
+      "options": [
+        "away",
+        "out",
+        "on",
+        "over"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Since the hall has grown rather dark, could you please put _____ the ceiling lights?",
+      "options": [
+        "away",
+        "by",
+        "over",
+        "on"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Whenever the teacher asks about missing homework, he tries to put _____ a look of total surprise.",
+      "options": [
+        "on",
+        "in",
+        "by",
+        "out"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "After eating a balanced diet for three months, the undernourished calf began to put _____ weight steadily.",
+      "options": [
+        "out",
+        "on",
+        "by",
+        "into"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 4,
+      "sentenceWithBlank": "Every December, the local cultural club puts _____ an outdoor folk music festival for charity.",
+      "options": [
+        "by",
+        "into",
+        "on",
+        "over"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Put out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Please _____ the light.",
+      "options": [
+        "put into",
+        "put on",
+        "put out",
+        "put off"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Shortly after the earthquake, the municipal council put _____ an urgent advisory on safe drinking water.",
+      "options": [
+        "off",
+        "away",
+        "by",
+        "out"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Our neighbor looked noticeably put _____ when construction trucks blocked his driveway all afternoon.",
+      "options": [
+        "out",
+        "away",
+        "in",
+        "by"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Put through": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Please stay on the line while the operator puts your call _____ to the regional branch.",
+      "options": [
+        "away",
+        "down",
+        "off",
+        "through"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Despite modest earnings, the farmer worked two jobs to put his younger sister _____ engineering college.",
+      "options": [
+        "off",
+        "through",
+        "away",
+        "by"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Put together": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "It took two volunteers all morning to put _____ the wooden display shelves from separate parts.",
+      "options": [
+        "away",
+        "off",
+        "out",
+        "together"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "With only forty minutes before the guests arrived, the host quickly put _____ a three-course dinner.",
+      "options": [
+        "away",
+        "off",
+        "together",
+        "through"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Put up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "During the week-long conference, the visiting delegates put _____ at a guesthouse near the university.",
+      "options": [
+        "up",
+        "in",
+        "away",
+        "off"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Before the trade fair opened, carpenters spent two days putting _____ wooden stalls across the courtyard.",
+      "options": [
+        "away",
+        "off",
+        "out",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Two retired teachers offered to put _____ half the capital needed to launch the village library.",
+      "options": [
+        "up",
+        "off",
+        "through",
+        "over"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "Although outnumbered by the league champions, the underdogs put _____ a remarkable defense until the final whistle.",
+      "options": [
+        "off",
+        "up",
+        "away",
+        "into"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Reach out (to)": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Community volunteers reached _____ to elderly residents living alone during the winter cold snap.",
+      "options": [
+        "out",
+        "in",
+        "off",
+        "up"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "As the toddler stumbled on the staircase, his grandfather reached _____ instinctively to catch his arm.",
+      "options": [
+        "off",
+        "into",
+        "out",
+        "through"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Reel in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The streaming platform offered a three-month discount to reel _____ budget-conscious subscribers.",
+      "options": [
+        "off",
+        "out",
+        "over",
+        "in"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Seasoned anglers know how slowly to reel _____ a heavy fish without snapping the line.",
+      "options": [
+        "down",
+        "over",
+        "in",
+        "off"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Rev up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Do not rev _____ your motorcycle engine in the quiet hospital lane.",
+      "options": [
+        "off",
+        "out",
+        "over",
+        "up"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The coach delivered a fiery halftime speech to rev _____ the exhausted players for the second half.",
+      "options": [
+        "up",
+        "down",
+        "off",
+        "out"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Roll over": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Bank customers can choose to roll _____ their maturing fixed deposit automatically for another year.",
+      "options": [
+        "over",
+        "out",
+        "back",
+        "in"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "When the morning alarm rang at six, he simply rolled _____ and pulled the blanket over his ears.",
+      "options": [
+        "in",
+        "over",
+        "by",
+        "through"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Round off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "We round _____ the meal with sweets.",
+      "options": [
+        "down",
+        "up",
+        "off",
+        "away"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "For simplicity in the invoice summary, please round _____ the total amount to the nearest dollar.",
+      "options": [
+        "away",
+        "by",
+        "off",
+        "through"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Round up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Park rangers worked until dusk to round _____ the stray cattle that had wandered onto the highway.",
+      "options": [
+        "off",
+        "over",
+        "up",
+        "down"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Because the software only accepts integer values, always round _____ any fractional score like 7.2 to 8.",
+      "options": [
+        "in",
+        "out",
+        "by",
+        "up"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Run away with": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "A pickpocket ran _____ the traveler's leather satchel while he was buying a train ticket.",
+      "options": [
+        "out on",
+        "away from",
+        "up against",
+        "away with"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Scoring four goals in the opening half, the visiting squad easily ran _____ the championship trophy.",
+      "options": [
+        "away with",
+        "out on",
+        "up against",
+        "back to"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Run down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Instead of praising others' achievements, bitter rivals often try to run them _____ in private.",
+      "options": [
+        "into",
+        "down",
+        "over",
+        "across"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "If you leave the car headlights switched on overnight, the battery will completely run _____ by morning.",
+      "options": [
+        "into",
+        "over",
+        "down",
+        "through"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "While texting behind the wheel, the distracted motorist ran _____ a street vendor pushing a wooden cart.",
+      "options": [
+        "off",
+        "away",
+        "by",
+        "down"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "After checking three regional archives, the historian finally ran _____ the missing nineteenth-century diary.",
+      "options": [
+        "down",
+        "over",
+        "off",
+        "away"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Run into": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "While browsing the second-hand bookstalls on Sunday, I happened to run _____ my old college roommate.",
+      "options": [
+        "off",
+        "into",
+        "down",
+        "back"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "He ran _____ debt.",
+      "options": [
+        "after",
+        "for",
+        "on",
+        "into"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "Because the brakes failed on the icy slope, the delivery truck skidded and ran _____ the stone garden wall.",
+      "options": [
+        "after",
+        "by",
+        "into",
+        "away"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Run off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Startled by the guard's flashlight, the intruders dropped the ladder and ran _____ into the dark alley.",
+      "options": [
+        "in",
+        "over",
+        "on",
+        "off"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The office assistant used the high-speed copier to run _____ two hundred handouts before the workshop.",
+      "options": [
+        "over",
+        "in",
+        "off",
+        "on"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Run on": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Because several delegates kept raising new amendments, the afternoon debate ran _____ well past sunset.",
+      "options": [
+        "on",
+        "away",
+        "off",
+        "down"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Most rural water pumps in this sunny region now run _____ solar panels instead of diesel.",
+      "options": [
+        "under",
+        "into",
+        "over",
+        "on"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Run over": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The goat was run _____ by a car.",
+      "options": [
+        "off",
+        "of",
+        "over",
+        "up"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Watch the boiling milk closely on the stove so the saucepan does not froth up and run _____.",
+      "options": [
+        "in",
+        "over",
+        "by",
+        "down"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "If the panel discussion runs _____ by more than ten minutes, the closing ceremony will start late.",
+      "options": [
+        "off",
+        "in",
+        "over",
+        "down"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 3,
+      "sentenceWithBlank": "Before walking into the boardroom, let us quickly run _____ the revised sales figures together.",
+      "options": [
+        "off",
+        "down",
+        "away",
+        "over"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Run through": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Before the curtain rises, the drama troupe will run _____ the final act one more time.",
+      "options": [
+        "through",
+        "out",
+        "away",
+        "after"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Buying luxury watches and sports cars, the reckless heir ran _____ his family fortune in two years.",
+      "options": [
+        "through",
+        "off",
+        "in",
+        "by"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "A quiet sense of dry humor runs _____ every essay in the author's latest collection.",
+      "options": [
+        "off",
+        "through",
+        "down",
+        "away"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Run up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "By ordering room service every night, the careless guest ran _____ an enormous hotel bill.",
+      "options": [
+        "down",
+        "up",
+        "out",
+        "off"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "With the school play opening tomorrow evening, the tailor quickly ran _____ three velvet curtains on her sewing machine.",
+      "options": [
+        "off",
+        "into",
+        "up",
+        "over"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Screw up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Forgetting to attach the supporting receipts can screw _____ the entire reimbursement claim.",
+      "options": [
+        "up",
+        "in",
+        "out",
+        "down"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Standing outside the principal's office, the nervous pupil had to screw _____ every ounce of nerve before knocking.",
+      "options": [
+        "down",
+        "off",
+        "out",
+        "up"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "See off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "His father came to see him _____.",
+      "options": [
+        "of",
+        "away",
+        "after",
+        "off"
+      ],
+      "correctIndex": 3
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Alert watchdogs barked loudly at the gate and quickly saw _____ the prowler before dawn.",
+      "options": [
+        "off",
+        "in",
+        "by",
+        "through"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "See out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "When the committee meeting ended, the host walked the guests to the front gate to see them _____.",
+      "options": [
+        "down",
+        "in",
+        "out",
+        "over"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Although several senior colleagues retired early, the dedicated dean chose to see _____ the rest of his five-year term.",
+      "options": [
+        "off",
+        "out",
+        "in",
+        "by"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "See through": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Even though the salesman sounded charming, my grandmother instantly saw _____ his exaggerated promises.",
+      "options": [
+        "off",
+        "in",
+        "through",
+        "by"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The manager has promised to see the project _____.",
+      "options": [
+        "off",
+        "through",
+        "over",
+        "of"
+      ],
+      "correctIndex": 1
+    }
+  ],
+  "Sell out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Demand for the championship final was so intense that every stadium seat sold _____ before midday.",
+      "options": [
+        "by",
+        "in",
+        "out",
+        "through"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Longtime supporters felt deeply betrayed when the activist seemed to sell _____ to the very polluters he once protested.",
+      "options": [
+        "off",
+        "up",
+        "in",
+        "out"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Send in": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Writers wishing to enter the national essay contest must send _____ their manuscripts by Friday.",
+      "options": [
+        "back",
+        "up",
+        "in",
+        "for"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "To restore order after the riot erupted inside the stadium, the police chief immediately sent _____ a reserve unit.",
+      "options": [
+        "in",
+        "by",
+        "back",
+        "down"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Send off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Before the holiday rush begins, she plans to send _____ a box of handmade woollens to her cousins abroad.",
+      "options": [
+        "up",
+        "off",
+        "for",
+        "by"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "For striking an opponent off the ball, the winger was sent _____ midway through the second half.",
+      "options": [
+        "in",
+        "off",
+        "for",
+        "up"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "In the comedy sketch, the young actor playfully sent _____ the mayor's dramatic hand gestures.",
+      "options": [
+        "in",
+        "by",
+        "off",
+        "down"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Send out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Two weeks before the annual convocation, the university office sent _____ formal invitations to all alumni.",
+      "options": [
+        "for",
+        "out",
+        "in",
+        "up"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "After sunset, the night-blooming jasmine bushes along the veranda send _____ a sweet, delicate fragrance.",
+      "options": [
+        "in",
+        "back",
+        "for",
+        "out"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Set about": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Armed with fresh paintbrushes and drop cloths, the volunteers set _____ restoring the village library.",
+      "options": [
+        "about",
+        "back",
+        "up",
+        "in"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Near the unlit crossroads, three masked muggers suddenly set _____ the lone delivery rider with wooden clubs.",
+      "options": [
+        "about",
+        "back",
+        "aside",
+        "forth"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Set apart": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The museum curators decided to set _____ a quiet upper gallery exclusively for fragile illuminated manuscripts.",
+      "options": [
+        "in",
+        "apart",
+        "back",
+        "forth"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "His patience and precision in the operating room set him _____ from less disciplined surgeons.",
+      "options": [
+        "apart",
+        "off",
+        "aside",
+        "down"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Set aside": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Every Friday afternoon, the software team sets _____ ninety minutes strictly for fixing minor bugs.",
+      "options": [
+        "down",
+        "off",
+        "aside",
+        "back"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The appellate bench chose to set _____ the lower court's ruling due to procedural errors.",
+      "options": [
+        "back",
+        "off",
+        "aside",
+        "up"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Set back": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "A weeklong power outage set _____ the laboratory's vaccine trials by almost a month.",
+      "options": [
+        "forth",
+        "up",
+        "back",
+        "aside"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Having the antique grandfather clock restored by a specialist set my uncle _____ nearly forty thousand taka.",
+      "options": [
+        "up",
+        "off",
+        "down",
+        "back"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Set down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The judge _____ my objection.",
+      "options": [
+        "set off",
+        "set down",
+        "set forth",
+        "set in"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "The shuttle driver politely asked where to set _____ the elderly passengers near the hospital gate.",
+      "options": [
+        "down",
+        "forth",
+        "in",
+        "by"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Set forth": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Carrying lanterns and compasses, the botanical survey team set _____ at first light toward the misty ridge.",
+      "options": [
+        "aside",
+        "forth",
+        "down",
+        "by"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "In her opening address, the dean clearly set _____ the university's ten-year research vision.",
+      "options": [
+        "forth",
+        "by",
+        "back",
+        "aside"
+      ],
+      "correctIndex": 0
+    }
+  ],
+  "Set off": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "I _____ for Chittagong by train.",
+      "options": [
+        "set off",
+        "set down",
+        "set up",
+        "set away"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "A single careless spark near the dry hayloft could set _____ a dangerous blaze within seconds.",
+      "options": [
+        "down",
+        "aside",
+        "off",
+        "by"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Set on / upon": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "While crossing the deserted market square at dusk, the merchant was unexpectedly set _____ by masked thieves.",
+      "options": [
+        "upon",
+        "aside",
+        "down",
+        "apart"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "When the trespassers ignored his warning, the orchard keeper threatened to set his guard dogs _____ them.",
+      "options": [
+        "aside",
+        "down",
+        "back",
+        "on"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Set out": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "With provisions packed onto the wooden boat, the explorers set _____ across the wide estuary at sunrise.",
+      "options": [
+        "out",
+        "down",
+        "aside",
+        "back"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Five years ago, the young architect set _____ to design low-cost flood-resilient homes for coastal villages.",
+      "options": [
+        "down",
+        "out",
+        "aside",
+        "by"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "She has not _____ her points clearly in the report.",
+      "options": [
+        "set off",
+        "cut off",
+        "set out",
+        "alienate"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Set up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Three former classmates pooled their savings to set _____ a community health clinic in Bogura.",
+      "options": [
+        "back",
+        "off",
+        "up",
+        "aside"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Stagehands arrived two hours early to set _____ the lighting rigs and acoustic monitors before the concert.",
+      "options": [
+        "back",
+        "aside",
+        "up",
+        "by"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 2,
+      "sentenceWithBlank": "The cashier proved he had been set _____ by showing security footage of someone else slipping cash into his locker.",
+      "options": [
+        "aside",
+        "by",
+        "forth",
+        "up"
+      ],
+      "correctIndex": 3
+    }
+  ],
+  "Settle down": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "After spending a decade sailing on cargo ships, the engineer finally decided to settle _____ in his hometown and open a workshop.",
+      "options": [
+        "down",
+        "up",
+        "for",
+        "on"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "It took five minutes for the excited fifth-graders to settle _____ before the science demo could start.",
+      "options": [
+        "for",
+        "up",
+        "down",
+        "on"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "Shake up": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "Following three consecutive defeats, the board decided to shake _____ the coaching staff.",
+      "options": [
+        "out",
+        "down",
+        "up",
+        "in"
+      ],
+      "correctIndex": 2
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Although nobody was injured when the balcony railing collapsed, the loud crash visibly shook _____ everyone in the courtyard.",
+      "options": [
+        "off",
+        "up",
+        "down",
+        "out"
+      ],
+      "correctIndex": 1
+    }
+  ]
+}

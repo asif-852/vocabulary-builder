@@ -1,0 +1,2382 @@
+{
+  "Scale back / down": {
+    "secondExample": "Because ticket sales remained sluggish, the festival organizers decided to scale down the outdoor stage program.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Faced with declining donations, the charity had to _____ its winter outreach budget.",
+      "options": [
+        "scale back",
+        "scale up",
+        "show off",
+        "spin off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Scale up": {
+    "secondExample": "Once the prototype passed safety trials, the manufacturer hired extra engineers to scale up assembly.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Customer orders surged so sharply that the bakery needed to _____ daily bread production.",
+      "options": [
+        "scale down",
+        "scale up",
+        "shut down",
+        "sell off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Scrape by": {
+    "secondExample": "On a modest graduate stipend, he managed to scrape by without borrowing from relatives.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "With soaring rent and irregular freelance work, the retired clerk could barely _____.",
+      "options": [
+        "simmer down",
+        "sleep in",
+        "scrape by",
+        "slip away"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Scrape through": {
+    "secondExample": "Despite missing two weeks with influenza, Nadia scraped through the viva with fifty-two percent.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Although he barely revised the final chapters, he somehow _____ the qualifying exam by one mark.",
+      "options": [
+        "sifted through",
+        "scrolled through",
+        "saw through",
+        "scraped through"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Scratch out": {
+    "secondExample": "Before handing in the ledger, the clerk scratched out two erroneous figures in the margin.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Noticing a misspelled surname on the attendance sheet, the secretary _____ the wrong entry.",
+      "options": [
+        "scratched out",
+        "spelled out",
+        "summed up",
+        "sorted out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Seal off": {
+    "secondExample": "Police sealed off the museum wing immediately after a priceless manuscript went missing.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After a support pillar cracked, highway engineers _____ the bridge to keep commuters safe.",
+      "options": [
+        "showed off",
+        "sealed off",
+        "shook off",
+        "spun off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "See about": {
+    "secondExample": "Before the monsoon arrives, we should see about repairing the leaking veranda roof.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before the visiting scholars land, someone must _____ arranging airport transport.",
+      "options": [
+        "shrink from",
+        "do away with",
+        "see about",
+        "look down on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "See in": {
+    "secondExample": "Older teammates immediately saw in the young wicketkeeper the calm temperament of a future captain.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Hundreds of students gathered at the central square before midnight to _____ the New Year.",
+      "options": [
+        "shut down",
+        "sell off",
+        "set back",
+        "see in"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "See out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "When the committee meeting ended, the host walked the guests to the front gate to _____.",
+      "options": [
+        "see them out",
+        "put them off",
+        "tell them off",
+        "hold them up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "See over": {
+    "secondExample": "Before signing the commercial lease, the bakery owners asked to see over the kitchen and storage room.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Prospective buyers spent an hour _____ the historic townhouse before making a formal offer.",
+      "options": [
+        "seeing off",
+        "seeing over",
+        "seeing out",
+        "seeing through"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "See to": {
+    "secondExample": "The mechanic promised to see to the squeaking brakes before we drove back to Sylhet.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Leave the faulty projector in the seminar hall; the technician will _____ it before noon.",
+      "options": [
+        "see off",
+        "see through",
+        "see to",
+        "see out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "See to it that": {
+    "secondExample": "The invigilator must see to it that every examinee switches off mobile phones before the test begins.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The hostel warden must see _____ it that the main gates are locked promptly at ten.",
+      "options": [
+        "for",
+        "on",
+        "by",
+        "to"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Seek out": {
+    "secondExample": "Whenever he visits a new town, he likes to seek out quiet secondhand bookshops.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "During the career fair, ambitious graduates _____ recruiters from renewable-energy firms.",
+      "options": [
+        "sought out",
+        "ruled out",
+        "crossed out",
+        "handed out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Sell off": {
+    "secondExample": "To pay down emergency hospital bills, the family had to sell off two plots of ancestral farmland.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before relocating abroad, the diplomat decided to _____ his entire collection of antique furniture.",
+      "options": [
+        "show off",
+        "sell off",
+        "send for",
+        "single out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Sell out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Demand for the championship final was so intense that every stadium seat _____ before midday.",
+      "options": [
+        "sat out",
+        "stepped out",
+        "sold out",
+        "spelled out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Send for": {
+    "secondExample": "Because the main lock jammed after midnight, the shopkeeper sent for a locksmith at dawn.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Noticing thick smoke rising from the warehouse basement, the guard immediately _____ the fire brigade.",
+      "options": [
+        "sent out",
+        "sent off",
+        "sent up",
+        "sent for"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Send in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Writers wishing to enter the national essay contest must _____ their manuscripts by Friday.",
+      "options": [
+        "send in",
+        "send for",
+        "send up",
+        "send away"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Send off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "For striking an opponent off the ball, the winger was _____ midway through the second half.",
+      "options": [
+        "signed on",
+        "sent off",
+        "checked in",
+        "picked up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Send out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Two weeks before the annual convocation, the university office _____ formal invitations to all alumni.",
+      "options": [
+        "sent for",
+        "sent in",
+        "sent out",
+        "sent up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Send up": {
+    "secondExample": "Sudden fuel shortages sent up bus fares along almost every intercity route.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Unseasonal frost in the tea valleys _____ retail prices by nearly thirty percent.",
+      "options": [
+        "sent for",
+        "sent off",
+        "sent out",
+        "sent up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Set about": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Armed with fresh paintbrushes and drop cloths, the volunteers _____ restoring the village library.",
+      "options": [
+        "set about",
+        "shrank from",
+        "backed out of",
+        "stayed away from"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Set against": {
+    "secondExample": "Jealous rumors from a former partner eventually set the two siblings against each other.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Fearing severe crop losses, village elders remain strongly _____ any canal plan that cuts irrigation water.",
+      "options": [
+        "keen on",
+        "set against",
+        "grateful for",
+        "proud of"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Set apart": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "His patience and precision in the operating room _____ him from less disciplined surgeons.",
+      "options": [
+        "set back",
+        "set down",
+        "set apart",
+        "set off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Set aside": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The appellate bench chose to _____ the lower court's ruling due to procedural errors.",
+      "options": [
+        "set off",
+        "set up",
+        "set back",
+        "set aside"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Set back": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A weeklong power outage _____ the laboratory's vaccine trials by almost a month.",
+      "options": [
+        "set back",
+        "set aside",
+        "set forth",
+        "set up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Set by": {
+    "secondExample": "Every harvest season, prudent farmers set by enough seed grain for the next planting.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Even on a modest salary, it is wise to _____ a small sum each month for emergencies.",
+      "options": [
+        "set off",
+        "set by",
+        "set up",
+        "set down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Set forth": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "In her opening address, the dean clearly _____ the university's ten-year research vision.",
+      "options": [
+        "set off",
+        "set aside",
+        "set forth",
+        "set back"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Set in": {
+    "secondExample": "Unless the damp roof is waterproofed soon, rot will set in across the wooden beams."
+  },
+  "Set on / upon": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "While crossing the deserted market square at dusk, the merchant was unexpectedly _____ by masked thieves.",
+      "options": [
+        "set aside",
+        "set apart",
+        "set down",
+        "set upon"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Set to": {
+    "secondExample": "As soon as the rain cleared, the ground crew set to and dried the cricket pitch.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Once the power returned, the printing staff _____ with remarkable energy to meet the dawn deadline.",
+      "options": [
+        "set to",
+        "sat back",
+        "slacked off",
+        "stepped down"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Set up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Three former classmates pooled their savings to _____ a community health clinic in Bogura.",
+      "options": [
+        "set aside",
+        "set up",
+        "set off",
+        "set back"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Settle down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "It took five minutes for the excited fifth-graders to _____ before the science demo could start.",
+      "options": [
+        "settle up",
+        "settle for",
+        "settle down",
+        "settle on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Settle for": {
+    "secondExample": "Refusing to settle for second place, the sprinter trained an extra hour every morning.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because the flagship model was out of stock, the buyer had to _____ a simpler phone.",
+      "options": [
+        "settle in",
+        "settle up",
+        "settle down",
+        "settle for"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Settle in": {
+    "secondExample": "Friendly neighbors brought homemade sweets to help the newlyweds settle in on their first evening.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Moving to a new city feels daunting at first, yet most newcomers _____ within a month.",
+      "options": [
+        "settle in",
+        "settle up",
+        "slip up",
+        "show off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Settle on / upon": {
+    "secondExample": "After debating several venues, the debate society settled on the auditorium for the finals.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Having compared six textbooks, the department finally _____ the clearest edition for first-year students.",
+      "options": [
+        "settled for",
+        "settled on",
+        "settled up",
+        "settled down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Settle up": {
+    "secondExample": "Before leaving the hostel for summer break, every student must settle up all mess dues.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Wait here at the counter while I _____ with the pharmacist for these prescriptions.",
+      "options": [
+        "settle in",
+        "settle down",
+        "settle up",
+        "settle on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Shake off": {
+    "secondExample": "A brisk morning walk along the lake helped him shake off his sluggish mood.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Through disciplined rehearsal, the young violinist finally _____ her stage fright.",
+      "options": [
+        "showed off",
+        "shrugged off",
+        "shut off",
+        "shook off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Shake up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Following three consecutive defeats, the board decided to _____ the coaching staff.",
+      "options": [
+        "shake up",
+        "shut up",
+        "show up",
+        "sign up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Shoot down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Senior editors flatly _____ the suggestion to replace investigative features with celebrity rumors.",
+      "options": [
+        "set up",
+        "shot down",
+        "spelled out",
+        "summed up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Shoot up": {
+    "secondExample": "Within three years, the quiet bamboo sapling shot up taller than the garden wall.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After the main bridge closed for repairs, daily ferry fares _____ unexpectedly.",
+      "options": [
+        "slowed down",
+        "stepped down",
+        "shot up",
+        "slipped up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Show around / round": {
+    "secondExample": "Our department chair personally showed the visiting delegation around the botanical greenhouse.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After welcoming us at the museum entrance, the curator kindly offered to _____.",
+      "options": [
+        "turn us down",
+        "put us off",
+        "tell us off",
+        "show us around"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Show off": {
+    "secondExample": "Nobody likes a guest who constantly shows off expensive watches at a modest family dinner.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Instead of quietly solving the puzzle, he tried to _____ in front of the entire class.",
+      "options": [
+        "show off",
+        "shrug off",
+        "seal off",
+        "sell off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Show up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We waited at the café for forty-five minutes, but the guest speaker never _____.",
+      "options": [
+        "shook up",
+        "showed up",
+        "shut up",
+        "signed off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Shrug off": {
+    "secondExample": "Focused on his long-term research, the scientist shrugged off unfair remarks from online critics.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Unfazed by the hostile crowd, the visiting batsman _____ the jeers and scored a century.",
+      "options": [
+        "showed off",
+        "sealed off",
+        "shrugged off",
+        "sold off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Shut down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Unable to meet strict environmental rules, the polluting tannery had to _____ permanently.",
+      "options": [
+        "shut in",
+        "shut out",
+        "shut up",
+        "shut down"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Shut in": {
+    "secondExample": "Fierce winter winds kept elderly residents shut in for days without stepping onto the porch.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because of the sudden hailstorm, the farmers kept the livestock _____ inside the barn.",
+      "options": [
+        "shut in",
+        "shut off",
+        "shut out",
+        "shut down"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Shut off": {
+    "secondExample": "Utility crews had to shut off electricity across two blocks while replacing the damaged transformer.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before unscrewing the kitchen faucet, remember to _____ the main supply valve.",
+      "options": [
+        "shut in",
+        "shut off",
+        "shut out",
+        "shut up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Shut out": {
+    "secondExample": "Double-glazed windows helped shut out the roar of nighttime highway traffic.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Thick velvet drapes were hung across the studio to _____ harsh afternoon sunlight.",
+      "options": [
+        "shut in",
+        "shut off",
+        "shut out",
+        "shut down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Shut up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before departing for a long holiday, careful homeowners _____ the house tightly and secure the gate.",
+      "options": [
+        "shut in",
+        "shut off",
+        "shut out",
+        "shut up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Side with": {
+    "secondExample": "Although the dispute divided the board, the treasurer refused to side with either faction.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A fair mediator listens patiently to both accounts and never _____ one party prematurely.",
+      "options": [
+        "sides with",
+        "stems from",
+        "speaks of",
+        "swears by"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Sign in": {
+    "secondExample": "Staff members must sign in with a two-factor code before opening payroll records.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "All external contractors are required to _____ at the security gate and collect a visitor badge.",
+      "options": [
+        "sign off",
+        "sign in",
+        "sign on",
+        "sign out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Sign off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After thanking listeners for tuning in, the radio presenter _____ with a classic folk tune.",
+      "options": [
+        "signed in",
+        "signed up",
+        "signed off",
+        "signed on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Sign on": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Two experienced marine biologists recently _____ to lead the coastal conservation survey.",
+      "options": [
+        "signed out",
+        "signed off",
+        "signed in",
+        "signed on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Sign out": {
+    "secondExample": "Be sure to sign out of your email account whenever you use a public computer at the cybercafé.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "To protect student privacy, always _____ of the grading portal before leaving the lab.",
+      "options": [
+        "sign out",
+        "sign in",
+        "sign on",
+        "sign up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Sign over": {
+    "secondExample": "Before retiring from the family business, she signed over all controlling shares to her daughter.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "In his will, the aging scholar _____ his rare manuscript archive to the national library.",
+      "options": [
+        "signed in",
+        "signed over",
+        "signed out",
+        "signed off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Sign up (for)": {
+    "secondExample": "Dozens of commuters signed up for the city's new bicycle-sharing program this week.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Students eager to volunteer at the science exhibition should _____ the orientation session early.",
+      "options": [
+        "come down with",
+        "look down on",
+        "sign up for",
+        "put up with"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Simmer down": {
+    "secondExample": "Once the noisy crowd began to simmer down, the announcer read out the winners.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Tempers flared during the heated debate, so the chair called a recess until everyone could _____.",
+      "options": [
+        "show off",
+        "slack off",
+        "sleep in",
+        "simmer down"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Single out": {
+    "secondExample": "Critics singled out the debut novelist's vivid dialogue as the finest feature of the book.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "At the awards ceremony, the coach _____ the goalkeeper for saving two crucial penalties.",
+      "options": [
+        "singled out",
+        "sorted out",
+        "screened out",
+        "struck out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Sink in": {
+    "secondExample": "Only after seeing his name on the final merit list did the truth begin to sink in.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The news of her father's sudden recovery was so unexpected that it took hours to _____.",
+      "options": [
+        "slip up",
+        "sink in",
+        "stay up",
+        "set in"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Sit back": {
+    "secondExample": "After months of intense campaigning, the organizers could finally sit back and enjoy the festival.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Instead of helping clean the flooded courtyard, two lazy onlookers simply _____ with folded arms.",
+      "options": [
+        "sat back",
+        "stepped in",
+        "spoke up",
+        "set out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Sit by": {
+    "secondExample": "Neighbors refused to sit by idly after a sudden fire threatened the corner grocery store.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "No conscientious bystander should _____ while an elderly passenger is cheated at a ticket counter.",
+      "options": [
+        "sit in",
+        "sit up",
+        "sit out",
+        "sit by"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Sit in (for)": {
+    "secondExample": "When the regular anchor lost his voice, a senior producer sat in for him on the evening broadcast.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because Professor Ali is attending a summit in Geneva, Dr. Nadia will _____ him this week.",
+      "options": [
+        "sit in for",
+        "sit out of",
+        "sit up for",
+        "sit back from"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Sit in on": {
+    "secondExample": "Parents were invited to sit in on the music rehearsal to observe the choir's progress.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Three trainee teachers asked permission to _____ our afternoon literature workshop as silent observers.",
+      "options": [
+        "sit in for",
+        "sit in on",
+        "sit out of",
+        "sit back on"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Sit out": {
+    "secondExample": "Heavy thunder forced hikers to sit out the storm inside a stone shelter.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Still recovering from a sprained ankle, the captain decided to _____ the friendly match.",
+      "options": [
+        "sit up",
+        "sit by",
+        "sit out",
+        "sit back"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Sit through": {
+    "secondExample": "Patience is required to sit through a three-hour documentary with slow narration.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Although the committee hearing dragged on past midnight, the journalists _____ the entire session.",
+      "options": [
+        "saw through",
+        "scraped through",
+        "sifted through",
+        "sat through"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Sit up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Anxious about his mother's delayed flight, Tariq _____ past midnight waiting for her call.",
+      "options": [
+        "sat up",
+        "sat by",
+        "sat back",
+        "sat down"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Size up": {
+    "secondExample": "Before bidding on the old house, the contractor walked through every room to size up repair costs.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Taking a quiet moment to _____ the opposition, the boxer noticed his opponent's weak left guard.",
+      "options": [
+        "sum up",
+        "size up",
+        "shake up",
+        "spruce up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Skim through / over": {
+    "secondExample": "During breakfast, she likes to skim over the front-page headlines before heading to work.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "With only five minutes before the meeting, he could barely _____ the twenty-page briefing.",
+      "options": [
+        "scrape through",
+        "sit through",
+        "skim through",
+        "follow through"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Slack off": {
+    "secondExample": "Sales usually slack off in late August before picking up again ahead of the autumn holidays.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The coach warned that any runner who began to _____ during winter drills would miss the relay.",
+      "options": [
+        "show off",
+        "sleep in",
+        "simmer down",
+        "slack off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Sleep in": {
+    "secondExample": "Because Saturday is a holiday, the whole household plans to sleep in until nine o'clock.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After working night shifts all week, the nurse looked forward to a quiet Sunday when she could _____.",
+      "options": [
+        "sleep in",
+        "sleep over",
+        "stay up",
+        "sit up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Sleep on": {
+    "secondExample": "Buying an apartment is a huge commitment, so the broker advised them to sleep on it before signing.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Never rush into a binding partnership; take two days to _____ it calmly before replying.",
+      "options": [
+        "swear by",
+        "sleep on",
+        "stem from",
+        "side with"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Sleep over": {
+    "secondExample": "After the late wedding reception ended in heavy rain, three relatives slept over in our guest room.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because the final ferry had already departed, the visiting debaters had to _____ at the host campus.",
+      "options": [
+        "sleep in",
+        "sleep off",
+        "sleep over",
+        "stay up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Slip away": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Notice how quickly daylight begins to _____ during late December.",
+      "options": [
+        "slip up",
+        "slip in",
+        "slip out",
+        "slip away"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Slip out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before the keynote ended, two reporters quietly _____ through the side exit to file their stories.",
+      "options": [
+        "slipped out",
+        "slipped up",
+        "slipped in",
+        "slipped back"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Slip up": {
+    "secondExample": "Because she double-checked every column of figures, the accountant did not slip up once.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Tired air-traffic controllers cannot afford to _____ even for a fraction of a second.",
+      "options": [
+        "slip away",
+        "slip up",
+        "slip in",
+        "slip out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Slow down": {
+    "secondExample": "Doctors advised the overstretched executive to slow down before stress affected his blood pressure.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Dense river fog forced the cargo barges to _____ to a crawl near the narrow bend.",
+      "options": [
+        "speed up",
+        "step down",
+        "slow down",
+        "settle down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Smooth over": {
+    "secondExample": "The dean intervened tactfully to smooth over tension between the two research teams.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A thoughtful phone call from the director helped _____ the awkward billing dispute.",
+      "options": [
+        "stir up",
+        "spin off",
+        "spark off",
+        "smooth over"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Snap at": {
+    "secondExample": "Feeling overwhelmed by urgent deadlines, she regretted snapping at her younger brother.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Even when customers complain loudly, polite clerks never _____ them in anger.",
+      "options": [
+        "snap at",
+        "side with",
+        "stand by",
+        "swear by"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Snap out of": {
+    "secondExample": "A cold splash of water helped the sleepy driver snap out of his drowsy haze.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Friends urged him to _____ his self-pity and apply for the next fellowship.",
+      "options": [
+        "run out of",
+        "snap out of",
+        "stay out of",
+        "steer clear of"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Snap up": {
+    "secondExample": "Tech firms quickly snapped up the top engineering graduates before convocation day.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Bargain hunters arrived at dawn and _____ all discounted winter coats within an hour.",
+      "options": [
+        "sold off",
+        "swept aside",
+        "snapped up",
+        "set aside"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Sober up": {
+    "secondExample": "News of the sudden audit made the careless committee sober up immediately.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Seeing the steep medical bill quickly made the reckless spender _____ and start budgeting.",
+      "options": [
+        "show off",
+        "slack off",
+        "sleep in",
+        "sober up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Sound out": {
+    "secondExample": "Before announcing the merger, the chair privately sounded out key shareholders.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before tabling the dress-code reform, the principal wisely _____ student representatives first.",
+      "options": [
+        "sounded out",
+        "singled out",
+        "screened out",
+        "sorted out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Spark off": {
+    "secondExample": "A single unverified video sparked off days of heated debate on campus.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The sudden decision to close the neighborhood clinic _____ an immediate wave of protests.",
+      "options": [
+        "smoothed over",
+        "sparked off",
+        "shrugged off",
+        "stamped out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Speak for": {
+    "secondExample": "As class representative, Tariq was chosen to speak for the sophomores during the curriculum review.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Nobody had to defend the craftsman's reputation; his decades of fine woodwork _____ themselves.",
+      "options": [
+        "called for",
+        "stood for",
+        "spoke for",
+        "looked for"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Speak of": {
+    "secondExample": "Old chronicles still speak of a bustling river port that once stood near this quiet village.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The rescued sailors were still too shaken to _____ the terrifying storm they had survived.",
+      "options": [
+        "stand for",
+        "stumble on",
+        "swear by",
+        "speak of"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Speak out (against)": {
+    "secondExample": "Several doctors spoke out against selling antibiotics without a valid prescription.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Conscientious citizens have a duty to _____ unfair practices rather than staying silent.",
+      "options": [
+        "speak out against",
+        "catch up on",
+        "look forward to",
+        "put up with"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Speak up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because the microphone was broken, the lecturer had to _____ so students in the gallery could hear.",
+      "options": [
+        "speak back",
+        "speak up",
+        "step down",
+        "sit back"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Spell out": {
+    "secondExample": "To prevent confusion, the handbook spells out every safety rule in simple steps.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Please _____ the exact eligibility criteria clearly so applicants do not waste their time.",
+      "options": [
+        "scratch out",
+        "single out",
+        "spell out",
+        "screen out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Spin off": {
+    "secondExample": "The popular radio drama was so successful that producers spun off a Saturday morning comedy series.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Following strong demand for its logistics software, the firm _____ a separate delivery subsidiary.",
+      "options": [
+        "sold off",
+        "shook off",
+        "sealed off",
+        "spun off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Split up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "To search the forest trail faster, the rangers decided to _____ into three smaller patrols.",
+      "options": [
+        "split up",
+        "settle up",
+        "shape up",
+        "space out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Spring from": {
+    "secondExample": "Deep mutual respect often springs from years of honest collaboration.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A lifelong love of reading often _____ having patient mentors during primary school.",
+      "options": [
+        "shies away from",
+        "springs from",
+        "shrinks back from",
+        "stays away from"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Spring into (action)": {
+    "secondExample": "When a toddler wandered near the pond, two alert lifeguards sprang into action at once."
+  },
+  "Spring up": {
+    "secondExample": "After the new bridge opened, roadside tea stalls and repair shops sprang up overnight.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Once high-speed fiber reached the town, dozens of small coding academies _____ along the main avenue.",
+      "options": [
+        "stepped up",
+        "shot up",
+        "sprang up",
+        "showed up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Spur on": {
+    "secondExample": "Winning the regional essay prize spurred her on to submit work to national journals.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Encouraging letters from former students _____ the retiring teacher to finish his memoir.",
+      "options": [
+        "slept on",
+        "settled on",
+        "carried on",
+        "spurred on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Square up (to)": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Instead of ignoring mounting debt, the board must _____ the financial crisis honestly.",
+      "options": [
+        "square up to",
+        "look down on",
+        "back out of",
+        "run away from"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Stamp out": {
+    "secondExample": "Coordinated vaccination drives helped stamp out measles across the entire island.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Strict customs checks were introduced to _____ counterfeit medicine entering the market.",
+      "options": [
+        "scratch out",
+        "stamp out",
+        "spell out",
+        "seek out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Stand against": {
+    "secondExample": "Brave journalists stood against intimidation to publish the full investigative report."
+  },
+  "Stand aside": {
+    "secondExample": "Out of respect for the incoming mayor, the outgoing official stood aside during the ribbon-cutting.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Seeing an ambulance approaching with flashing lights, every motorist quickly _____.",
+      "options": [
+        "stood out",
+        "stood up",
+        "stood aside",
+        "stood down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Stand down": {
+    "secondExample": "Facing a conflict-of-interest inquiry, the board member agreed to stand down pending review.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After leading the relief committee for eight years, Mr. Chowdhury chose to _____ and let a successor step in.",
+      "options": [
+        "stand out",
+        "stand by",
+        "stand up",
+        "stand down"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Stand for": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "On official medical charts, the abbreviation BP _____ blood pressure.",
+      "options": [
+        "stands for",
+        "stands by",
+        "stands out",
+        "stands in"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Stand in (for)": {
+    "secondExample": "Because the regular violinist had a fever, a conservatory student stood in for her at the concert.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "When our mathematics teacher went on maternity leave, a retired lecturer _____ her for two months.",
+      "options": [
+        "stood up to",
+        "stood in for",
+        "stood out from",
+        "stood back from"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Stand off": {
+    "secondExample": "During the harbor storm, cargo ships were ordered to stand off three miles beyond the breakwater.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Seeing the unstable cliffside, rescue boats had to _____ at a safe distance from the shore.",
+      "options": [
+        "stand in",
+        "stand up",
+        "stand off",
+        "stand out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Stand out": {
+    "secondExample": "Among dozens of routine resumes, her bilingual editing portfolio stood out immediately.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Painted bright saffron against grey stone walls, the historic doorway _____ from afar.",
+      "options": [
+        "stands up",
+        "stands down",
+        "stands aside",
+        "stands out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Stand over": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Since several committee members were absent, the budget vote had to _____ until next Tuesday.",
+      "options": [
+        "stand over",
+        "stand down",
+        "stand off",
+        "stand out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Stand up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Her bold engineering claim simply does not _____ when checked against actual wind-tunnel data.",
+      "options": [
+        "stand off",
+        "stand up",
+        "stand down",
+        "stand aside"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Stand up for": {
+    "secondExample": "True friends stand up for you even when you are not in the room to defend yourself.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Courageous citizens must always _____ press freedom and the rights of minorities.",
+      "options": [
+        "look down on",
+        "walk out on",
+        "stand up for",
+        "run out of"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Stand up to": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Cheap plastic sandals seldom _____ rough mountain trails for more than a week.",
+      "options": [
+        "stand in for",
+        "stand down from",
+        "stand aside for",
+        "stand up to"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Start off": {
+    "secondExample": "The orchestra started off the evening with a lively classical overture.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before tackling advanced calculus, the tutor _____ with ten minutes of basic algebra review.",
+      "options": [
+        "started off",
+        "started over",
+        "stepped down",
+        "settled down"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Start out": {
+    "secondExample": "Many celebrated authors started out writing short columns for local student magazines.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Though it is now a major hospital, the clinic _____ fifty years ago as a tiny village dispensary.",
+      "options": [
+        "started over",
+        "started out",
+        "stepped down",
+        "slipped away"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Start over": {
+    "secondExample": "When the clay pot cracked in the kiln, the potter calmly wedged fresh clay and started over.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because the early survey used flawed questions, the researchers had to discard the sheet and _____.",
+      "options": [
+        "start out",
+        "start up",
+        "start over",
+        "start off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Start up": {
+    "secondExample": "Turn the ignition key gently to start up the generator during a blackout.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "With a modest grant, three textile designers plan to _____ an eco-friendly dyeing workshop.",
+      "options": [
+        "shut down",
+        "sell off",
+        "scale down",
+        "start up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Stay away (from)": {
+    "secondExample": "Athletes training for finals should stay away from sugary sodas and fried snacks.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Park rangers urged hikers to _____ steep riverbanks after heavy upstream rain.",
+      "options": [
+        "stay away from",
+        "look forward to",
+        "put up with",
+        "catch up with"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Stay in": {
+    "secondExample": "Exhausted after a long bus journey, we decided to stay in and cook a simple meal.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "During the sudden hailstorm, our family chose to _____ and play board games indoors.",
+      "options": [
+        "step out",
+        "stay in",
+        "set off",
+        "slip out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Stay on": {
+    "secondExample": "Even after the conference officially closed, twenty researchers stayed on to compare notes.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Although her fellowship ended in June, the hospital invited Dr. Farhana to _____ as a resident.",
+      "options": [
+        "stay in",
+        "stay out",
+        "stay on",
+        "stay up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Stay out": {
+    "secondExample": "Parents asked the teenagers not to stay out past nine o'clock on school nights.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Even when neighbors argued loudly over the boundary wall, Mr. Rahman chose to _____ their dispute.",
+      "options": [
+        "get out of",
+        "come out of",
+        "drop out of",
+        "stay out of"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Stay over": {
+    "secondExample": "Because the rural road became impassable after dusk, the surveyor stayed over at the guest house.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Since the storm canceled evening trains, my cousin decided to _____ at our place until morning.",
+      "options": [
+        "stay over",
+        "sleep in",
+        "slip away",
+        "step out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Stay up": {
+    "secondExample": "Cricket fans stayed up until three in the morning to watch the final overs live.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Coffee helped the tired archivist _____ until every historical file was cataloged.",
+      "options": [
+        "stay in",
+        "stay up",
+        "stay out",
+        "stay over"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Steer clear of": {
+    "secondExample": "Sensible hikers steer clear of unmarked cliffs when fog rolls across the ridge.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Experienced editors _____ sensational rumors unless independent documents confirm them.",
+      "options": [
+        "look forward to",
+        "catch up with",
+        "steer clear of",
+        "put up with"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Stem from": {
+    "secondExample": "Her deep love of classical poetry stems from evenings spent listening to her grandfather recite.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Many preventable workplace accidents _____ rushing safety inspections before holidays.",
+      "options": [
+        "side with",
+        "swear by",
+        "stick to",
+        "stem from"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Step aside": {
+    "secondExample": "Seeing a parent pushing a stroller, the commuters politely stepped aside on the narrow stairs.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After twenty years as chief editor, she decided to _____ so her deputy could lead the paper.",
+      "options": [
+        "step aside",
+        "step in",
+        "step up",
+        "step out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Step back": {
+    "secondExample": "Whenever negotiations stall, mediators encourage both sides to step back and clarify core priorities.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before rewriting the whole chapter, _____ for an hour and look at your outline calmly.",
+      "options": [
+        "step in",
+        "step back",
+        "step up",
+        "step out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Step down": {
+    "secondExample": "Citing failing eyesight, the veteran orchestra conductor announced he would step down at season's end.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Following audit findings of mismanagement, the club treasurer was forced to _____.",
+      "options": [
+        "step in",
+        "step up",
+        "step down",
+        "step out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Step in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "When rising prices threatened basic food supplies, regulators _____ to curb hoarding.",
+      "options": [
+        "stepped out",
+        "stepped back",
+        "stepped down",
+        "stepped in"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Step out": {
+    "secondExample": "The receptionist stepped out for two minutes to hand a parcel to the courier.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Hold the line please; the manager has just _____ to the courtyard and will be right back.",
+      "options": [
+        "stepped out",
+        "stepped down",
+        "stepped up",
+        "stepped aside"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Step up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "As monsoon floods approached, coastal volunteers _____ their emergency relief preparations.",
+      "options": [
+        "scaled back",
+        "stepped up",
+        "put off",
+        "called off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Stick around": {
+    "secondExample": "Do not rush off right after lunch; stick around for the group photograph in the garden.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Several fans chose to _____ outside the stage door hoping to get the author's autograph.",
+      "options": [
+        "step down",
+        "slip away",
+        "stick around",
+        "start over"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Stick at": {
+    "secondExample": "Learning calligraphy looks awkward at first, yet rewards anyone willing to stick at daily strokes.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Even when progress in learning Arabic seemed slow, she _____ her evening practice.",
+      "options": [
+        "snapped at",
+        "struck at",
+        "shouted at",
+        "stuck at"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Stick by": {
+    "secondExample": "Throughout the unfair legal battle, her former colleagues stuck by her without hesitation.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Grateful for her mentor's trust, she promised to _____ the struggling research center.",
+      "options": [
+        "stick by",
+        "stick out",
+        "step off",
+        "slip by"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Stick out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Wear bright reflective vests at dusk so cyclists _____ clearly to oncoming motorists.",
+      "options": [
+        "stick by",
+        "stick out",
+        "stick around",
+        "stick together"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Stick to": {
+    "secondExample": "If you stick to a realistic study timetable, exam week feels far less frantic.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "To finish the debate on schedule, speakers must _____ their allotted three-minute limit.",
+      "options": [
+        "stick by",
+        "stick up",
+        "stick to",
+        "stick around"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Stick together": {
+    "secondExample": "Facing steep budget cuts, the nurses and technicians vowed to stick together as one team.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Tour guides reminded the schoolchildren to _____ while crossing the crowded bazaar.",
+      "options": [
+        "split up",
+        "slip away",
+        "stand off",
+        "stick together"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Stick up for": {
+    "secondExample": "When a shy intern was blamed unfairly, the senior analyst immediately stuck up for him.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A principled captain will always _____ junior players facing unfair criticism from the press.",
+      "options": [
+        "stick up for",
+        "look down on",
+        "put up with",
+        "run out of"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Stir up": {
+    "secondExample": "Careless headlines can easily stir up panic in an already anxious market.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rather than resolving the dispute, his sarcastic remarks only _____ fresh resentment.",
+      "options": [
+        "smoothed over",
+        "stirred up",
+        "stamped out",
+        "summed up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Stock up (on)": {
+    "secondExample": "Before winter arrives in the hills, villagers stock up on firewood and warm blankets.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "As soon as the storm warning aired, shoppers hurried to _____ candles and dry rations.",
+      "options": [
+        "skimp on",
+        "sleep on",
+        "stock up on",
+        "look down on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Stop by / in": {
+    "secondExample": "Feel free to stop in for a cup of tea whenever your train passes through Rajshahi.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "On her way home from the dentist, Auntie promised to _____ and drop off fresh mangoes.",
+      "options": [
+        "show off",
+        "step down",
+        "slack off",
+        "stop by"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Stop off": {
+    "secondExample": "On the road trip north, we stopped off at a pottery village to buy handmade clay pitchers.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "While driving from Khulna to Dhaka, the travelers _____ in Faridpur to visit an old friend.",
+      "options": [
+        "stopped off",
+        "slipped up",
+        "stood down",
+        "slipped away"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Stop over": {
+    "secondExample": "Because direct flights were sold out, the delegation stopped over in Singapore overnight.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Flying from Tokyo to Zurich, travelers often _____ for a night at Doha Airport.",
+      "options": [
+        "stay in",
+        "stop over",
+        "step down",
+        "sleep in"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Strike back": {
+    "secondExample": "Within an hour of the smear campaign, the candidate struck back with verified tax records.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After losing the opening set heavily, the tennis champion _____ with three unbroken aces.",
+      "options": [
+        "stepped aside",
+        "stood down",
+        "struck back",
+        "slipped away"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Strike down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Declaring the censorship decree unlawful, the high court _____ the order unanimously.",
+      "options": [
+        "struck up",
+        "struck out",
+        "struck off",
+        "struck down"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Strike off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Following proven ethics violations, the disgraced attorney was _____ the bar association's roll.",
+      "options": [
+        "struck off",
+        "struck up",
+        "struck down",
+        "struck back"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Strike out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "To keep the essay within five hundred words, _____ any repetitive anecdotes in the second paragraph.",
+      "options": [
+        "strike up",
+        "strike out",
+        "strike off",
+        "strike down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Strike up": {
+    "secondExample": "Seated beside a retired botanist on the ferry, she struck up an absorbing talk about mangroves.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The brass band _____ a cheerful marching tune as the graduates entered the hall.",
+      "options": [
+        "struck off",
+        "struck out",
+        "struck up",
+        "struck down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "String along": {
+    "secondExample": "Refusing to be strung along by vague promises, the designer demanded a signed contract.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Realizing the promoter had _____ the hopeful singers with empty audition dates, they walked out.",
+      "options": [
+        "stood by",
+        "sided with",
+        "sorted out",
+        "strung along"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Stumble across / on / upon": {
+    "secondExample": "Walking down a quiet side street, we stumbled upon a tiny bakery selling warm cardamom buns.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "While digitizing old university yearbooks, the archivist _____ an unpublished letter by the founder.",
+      "options": [
+        "stumbled across",
+        "stepped across",
+        "spoke against",
+        "sided with"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Sum up": {
+    "secondExample": "With one sharp proverb, the grandmother summed up decades of hard-earned wisdom.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before closing the workshop, the moderator _____ the main action items in three bullet points.",
+      "options": [
+        "sorted out",
+        "summed up",
+        "sized up",
+        "spun off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Swear by": {
+    "secondExample": "Veteran tailors swear by heavy brass shears for cutting thick linen cleanly.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Experienced mountain climbers _____ merino wool socks because they stay warm even when damp.",
+      "options": [
+        "stem from",
+        "side with",
+        "swear by",
+        "sit through"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Swear in": {
+    "secondExample": "A senior judge arrived at parliament to swear in the cabinet ministers at noon.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before giving testimony in the trial, every witness must be formally _____.",
+      "options": [
+        "signed up",
+        "sent away",
+        "shut out",
+        "sworn in"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Sweep aside": {
+    "secondExample": "Confident in her evidence, the prosecutor swept aside the defense's weak technical objections.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Playing with relentless precision, the national squad _____ every challenger in the group stage.",
+      "options": [
+        "swept aside",
+        "set back",
+        "sized up",
+        "singled out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Sweep away": {
+    "secondExample": "Sweeping social reforms gradually swept away centuries-old barriers to girls' schooling.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rising river currents _____ the makeshift bamboo pier before villagers could secure it.",
+      "options": [
+        "swept aside",
+        "swept away",
+        "sealed off",
+        "settled down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Switch on": {
+    "secondExample": "Remember to switch on the exhaust fan before frying spices in the closed kitchen.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "As twilight darkened the studio, the painter walked over to _____ the overhead lights.",
+      "options": [
+        "shut down",
+        "switch off",
+        "switch on",
+        "shut out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Switch over (to)": {
+    "secondExample": "Seeking lower fuel expenses, the delivery fleet decided to switch over to electric vans.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After experiencing repeated outages, the hospital _____ a fully automated solar microgrid.",
+      "options": [
+        "settled for",
+        "stemmed from",
+        "stuck at",
+        "switched over to"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Saddle (sb) with": {
+    "secondExample": "Unchecked borrowing saddled the small municipality with debt that took twenty years to repay.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because two senior clerks resigned abruptly, the intern was _____ preparing the entire annual audit.",
+      "options": [
+        "saddled with",
+        "spared from",
+        "shielded from",
+        "freed from"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Save up (for)": {
+    "secondExample": "Instead of dining out every weekend, the brothers saved up for a sturdy DSLR camera.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "By tutoring younger pupils after school, Rashed managed to _____ his medical school textbooks.",
+      "options": [
+        "shell out",
+        "save up for",
+        "skimp on",
+        "sell off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Scope out": {
+    "secondExample": "Film crews spent three days scoping out rural riverbanks before choosing the shooting location.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before opening a branch in Sylhet, the bookstore chain sent an analyst to _____ busy neighborhoods.",
+      "options": [
+        "screen out",
+        "scratch out",
+        "scope out",
+        "sort out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Scrape together / up": {
+    "secondExample": "With help from alumni, the robotics team scraped up enough parts to build a competition rover.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "By pooling spare coins and odd-job wages, the brothers just _____ the bus fare home.",
+      "options": [
+        "gave away",
+        "turned down",
+        "wrote off",
+        "scraped together"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Screen out": {
+    "secondExample": "Strict airport baggage checks help screen out hazardous materials before boarding.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Initial written aptitude tests are designed to _____ applicants lacking basic numerical fluency.",
+      "options": [
+        "screen out",
+        "seek out",
+        "single out",
+        "spell out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Screw up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Forgetting to attach the supporting receipts can _____ the entire reimbursement claim.",
+      "options": [
+        "smooth out",
+        "screw up",
+        "shape up",
+        "shore up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Scroll through": {
+    "secondExample": "At the bookshop kiosk, customers can scroll through thousands of titles by author or subject.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "It took twenty minutes just to _____ all the unread messages in the group chat.",
+      "options": [
+        "scrape through",
+        "sit through",
+        "scroll through",
+        "see through"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Sell (sb) on (sth)": {
+    "secondExample": "A live demonstration of the water filter quickly sold skeptical villagers on the new design.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After testing the quiet electric bus, the city council was finally _____ replacing diesel coaches.",
+      "options": [
+        "turned against",
+        "shut out of",
+        "barred from",
+        "sold on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Shape up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "With clear deadlines and steady teamwork, the regional science fair is _____ to be our best yet.",
+      "options": [
+        "shaping up",
+        "showing off",
+        "slacking off",
+        "sleeping in"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Shell out": {
+    "secondExample": "When the washing machine broke down, we had to shell out twelve thousand taka for repairs.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Without travel insurance, stranded tourists had to _____ hefty fees for last-minute hotel rooms.",
+      "options": [
+        "set aside",
+        "shell out",
+        "sell off",
+        "scratch out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Shift away (from)": {
+    "secondExample": "Global automakers are gradually shifting away from gasoline engines toward battery power.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "To cut single-use waste, local groceries are _____ thin plastic bags to jute totes.",
+      "options": [
+        "shying away from",
+        "shrinking back from",
+        "shifting away from",
+        "standing up for"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Shop around": {
+    "secondExample": "Rather than accepting the first repair quote, smart homeowners shop around for fair rates.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Since solar panel prices vary widely by vendor, buyers should _____ before signing an order.",
+      "options": [
+        "sell out",
+        "shell out",
+        "stock up",
+        "shop around"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Shore up": {
+    "secondExample": "A timely foreign credit line helped shore up the central bank's dwindling reserves.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Workers drove steel pilings along the riverbank to _____ the weakened bridge foundation.",
+      "options": [
+        "shore up",
+        "shut down",
+        "shake up",
+        "screw up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Short out": {
+    "secondExample": "Chewed insulation caused the old toaster's heating coil to short out with a loud pop.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A frayed extension cord caused the auditorium projector to _____ mid-presentation.",
+      "options": [
+        "switch on",
+        "short out",
+        "speed up",
+        "spread out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Shrink back (from)": {
+    "secondExample": "Even when facing fierce opposition, dedicated nurses did not shrink back from rural immunization drives.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "True pioneers never _____ difficult questions simply because the answers are unpopular.",
+      "options": [
+        "stick up for",
+        "stand up for",
+        "shrink back from",
+        "look forward to"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Sift through": {
+    "secondExample": "Archaeologists carefully sifted through layers of river silt to recover intact pottery shards.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Detectives spent three nights _____ hours of security footage to identify the getaway car.",
+      "options": [
+        "sitting through",
+        "sleeping through",
+        "scraping through",
+        "sifting through"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Skimp on": {
+    "secondExample": "Builders who skimp on steel reinforcement endanger every family living in the building.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Wise travelers may book modest hostels, yet they never _____ sturdy hiking boots.",
+      "options": [
+        "skimp on",
+        "swear by",
+        "stock up on",
+        "settle on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Sleep off": {
+    "secondExample": "After helping organize the marathon since dawn, he went home to sleep off his exhaustion.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The doctor advised the feverish student to drink plenty of fluids and _____ the lingering fatigue.",
+      "options": [
+        "sleep in",
+        "sleep off",
+        "sleep on",
+        "sleep over"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Slim down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "To cut printing costs, the editorial team _____ the annual brochure from forty pages to twelve.",
+      "options": [
+        "shored up",
+        "scaled up",
+        "slimmed down",
+        "spruced up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Slip on": {
+    "secondExample": "Because the morning air turned brisk, she slipped on a woolen shawl before stepping outside.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Hearing the postman knock, Grandfather quickly _____ his spectacles and walked to the gate.",
+      "options": [
+        "slipped out",
+        "slipped up",
+        "slipped away",
+        "slipped on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Smooth out": {
+    "secondExample": "Careful sanding helped smooth out rough edges on the hand-carved teak bookshelf.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before shipping the mobile app, engineers spent two weeks _____ minor checkout bugs.",
+      "options": [
+        "smoothing out",
+        "screwing up",
+        "spinning out",
+        "stacking up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Sneak in": {
+    "secondExample": "The witty columnist managed to sneak in a subtle joke near the end of his serious review.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Trying not to wake the baby, she tiptoed down the hallway to _____ without a sound.",
+      "options": [
+        "sneak out",
+        "sneak in",
+        "show off",
+        "step down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Sneak out": {
+    "secondExample": "During the loud fireworks display, the frightened stray puppy tried to sneak out beneath the gate.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Bored by the endless speeches, two teenagers tried to _____ through the back exit.",
+      "options": [
+        "sneak in",
+        "stay in",
+        "sneak out",
+        "sign in"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Soak in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before rinsing the stained shirt, let the detergent _____ for at least thirty minutes.",
+      "options": [
+        "soak up",
+        "short out",
+        "spill over",
+        "soak in"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Soak up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Place folded newspapers under the leaking flowerpot to _____ excess water.",
+      "options": [
+        "soak up",
+        "seal off",
+        "shut off",
+        "sweep aside"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Space out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Plant the mango saplings at least six meters apart so you _____ their canopies evenly.",
+      "options": [
+        "stack up",
+        "space out",
+        "squeeze in",
+        "sum up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Speed up": {
+    "secondExample": "Adding an extra checkout lane helped speed up service during the evening grocery rush.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Upgrading to solid-state drives will _____ boot times on all classroom computers.",
+      "options": [
+        "slow down",
+        "set back",
+        "speed up",
+        "shut down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Spill over (into)": {
+    "secondExample": "Crowd celebrations after the cup final spilled over into the main boulevard until midnight.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Heavy monsoon runoff caused the drainage canal to _____ nearby rice paddies.",
+      "options": [
+        "sink into",
+        "slip into",
+        "step into",
+        "spill over into"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Spin out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Taking the wet hairpin turn too fast caused the rally car to _____ onto the gravel.",
+      "options": [
+        "spin out",
+        "speed up",
+        "start up",
+        "settle down"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Spruce up": {
+    "secondExample": "Fresh whitewash and bright curtains immediately spruced up the dingy waiting room.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Shopkeepers along the heritage street _____ their wooden storefronts ahead of the spring fair.",
+      "options": [
+        "shut down",
+        "spruced up",
+        "sold off",
+        "slipped up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Stack up (against)": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "With rain delaying flights all morning, unclaimed suitcases began to _____ beside the carousel.",
+      "options": [
+        "settle down",
+        "slip away",
+        "stack up",
+        "step aside"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Stave off": {
+    "secondExample": "Emergency loans helped the small publishing house stave off closure during the slow winter.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Regular brushing and fluoride rinses help _____ tooth decay effectively.",
+      "options": [
+        "stir up",
+        "spark off",
+        "spur on",
+        "stave off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Steam up": {
+    "secondExample": "Boiling a kettle in the tiny kitchen made every windowpane steam up within minutes.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Cold rain outside and warm breath inside quickly made the car windshield _____.",
+      "options": [
+        "steam up",
+        "short out",
+        "slow down",
+        "simmer down"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Stick with": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Rather than switching study methods every fortnight, pick one clear plan and _____ it.",
+      "options": [
+        "shrink from",
+        "stick with",
+        "stray from",
+        "split from"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Straighten out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before filing taxes, the accountant helped _____ three years of messy ledger entries.",
+      "options": [
+        "screw up",
+        "stir up",
+        "straighten out",
+        "spin out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Stress out": {
+    "secondExample": "Unrealistic perfectionism can stress out even the most capable students before finals.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Constant last-minute schedule changes began to _____ the entire stage crew.",
+      "options": [
+        "calm down",
+        "cheer up",
+        "perk up",
+        "stress out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Stretch out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Cramped after a six-hour bus ride, the tired passenger was relieved to find an empty bench and _____.",
+      "options": [
+        "stretch out",
+        "shrink back",
+        "step down",
+        "stand off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Sync up (with)": {
+    "secondExample": "Make sure your phone calendar syncs up with the office server before boarding the plane.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Designers and engineers need to _____ the marketing team before launching the campaign.",
+      "options": [
+        "split up with",
+        "sync up with",
+        "catch up on",
+        "put up with"
+      ],
+      "correctIndex": 1
+    }
+  }
+}

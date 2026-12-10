@@ -1,0 +1,1391 @@
+{
+  "Call at": {
+    "secondExample": "The delivery van will call at the warehouse before heading to the port.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The mail train does not _____ small rural stations during the winter.",
+      "options": [
+        "call up",
+        "call at",
+        "call on",
+        "call off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Call back": {
+    "secondExample": "The director was forced to call back the field team when the storm worsened.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He missed my phone call at noon, so he promised to _____ this evening.",
+      "options": [
+        "call at",
+        "call over",
+        "call back",
+        "call off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Call by": {
+    "secondExample": "I was passing through your neighborhood, so I thought I would call by for ten minutes.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "If you happen to be in this part of town on Friday, please _____ for a cup of tea.",
+      "options": [
+        "call forth",
+        "call by",
+        "call off",
+        "call out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Call for": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Winning the national scholarship _____ years of steady discipline and hard work.",
+      "options": [
+        "calls over",
+        "calls off",
+        "calls for",
+        "calls out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Call forth": {
+    "secondExample": "Her heartfelt farewell poem called forth warm applause from the entire auditorium.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The speaker's bold proposal _____ sharp criticism from several senior members.",
+      "options": [
+        "called forth",
+        "called back",
+        "called off",
+        "called at"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Call out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "When the fire spread rapidly to the upper floor, the mayor _____ additional rescue squads.",
+      "options": [
+        "called off",
+        "called out",
+        "called by",
+        "called at"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Call over": {
+    "secondExample": "Every morning at assembly, the prefect calls over the attendance register."
+  },
+  "Calm down": {
+    "secondExample": "It took half an hour for the frightened child to calm down after the thunderclap.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The coach asked the players to _____ and focus on the final ten minutes of play.",
+      "options": [
+        "cut down",
+        "crack up",
+        "close down",
+        "calm down"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Care for": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She stayed home from work to care _____ her sick grandmother.",
+      "options": [
+        "at",
+        "for",
+        "over",
+        "into"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Carry away": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Do not get _____ by rumors; wait until the official results are published.",
+      "options": [
+        "carried out",
+        "carried over",
+        "carried off",
+        "carried away"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Carry forward": {
+    "secondExample": "The new committee pledged to carry forward the literacy campaign started last year.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Any remaining funds from this quarter's budget will be _____ to the next fiscal period.",
+      "options": [
+        "carried with",
+        "carried away",
+        "carried off",
+        "carried forward"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Carry off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The young debater _____ the first prize at the inter-university tournament.",
+      "options": [
+        "carried over",
+        "carried on",
+        "carried out",
+        "carried off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Carry on": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Despite the sudden power cut, the orchestra _____ playing without missing a beat.",
+      "options": [
+        "carried away",
+        "carried on",
+        "carried off",
+        "carried out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Carry out": {
+    "secondExample": "The laboratory team will carry out water-quality tests across ten rural wells."
+  },
+  "Carry over": {
+    "secondExample": "Good study habits from school often carry over into university life.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Tension from the daytime debate seemed to _____ into the evening reception.",
+      "options": [
+        "carry off",
+        "carry over",
+        "carry out",
+        "carry away"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Carry through": {
+    "secondExample": "Quiet determination helped the small crew carry the rescue mission through.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Her quiet determination will carry her _____ this difficult trial.",
+      "options": [
+        "through",
+        "off",
+        "away",
+        "over"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Carry with": {
+    "secondExample": "By explaining the budget clearly, the principal carried the parents' committee with her.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The reformer's clear logic carried the hesitant voters _____ him.",
+      "options": [
+        "over",
+        "off",
+        "out",
+        "with"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Cash in (on)": {
+    "secondExample": "The bookstore printed extra study guides to cash in on the upcoming admission exams.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Many online retailers hope to _____ the holiday travel surge with special discounts.",
+      "options": [
+        "cash in on",
+        "close in on",
+        "clamp down on",
+        "check up on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Cast about / around (for)": {
+    "secondExample": "Cornered by the reporter's sharp question, the official cast around for a polite excuse.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Facing a sudden shortage of volunteers, the coordinator began to _____ fresh recruits.",
+      "options": [
+        "come down with",
+        "cash in on",
+        "cast about for",
+        "clamp down on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Cast aside": {
+    "secondExample": "Once digital cameras arrived, most families cast aside their old film rolls."
+  },
+  "Cast down": {
+    "secondExample": "The whole town was cast down by the sudden closure of the historic mill.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "He looked visibly _____ after learning that his scholarship application had been rejected.",
+      "options": [
+        "cast off",
+        "cast aside",
+        "cast out",
+        "cast down"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Cast off": {
+    "secondExample": "At daybreak, the fishermen cast off the ropes and steered their boat into the bay."
+  },
+  "Cast out": {
+    "secondExample": "In the old folktale, the greedy merchant was cast out of the village for cheating travelers.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Anyone who broke the ancient guild's oath was promptly _____ from the hall.",
+      "options": [
+        "cast down",
+        "cast out",
+        "cooled down",
+        "clamped down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Catch on": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "At first the new recycling rule seemed odd, but it quickly _____ across every neighborhood.",
+      "options": [
+        "closed down",
+        "caught out",
+        "came off",
+        "caught on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Catch out": {
+    "secondExample": "A surprise audit caught the careless clerk out over several missing receipts.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The examiner included a subtle trick question to _____ students who merely memorized formulas.",
+      "options": [
+        "catch out",
+        "check in",
+        "call off",
+        "catch on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Catch up on": {
+    "secondExample": "After returning from sick leave, Tariq stayed late to catch up on his lab reports.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Now that the semester exams are over, I can finally _____ all the novels on my shelf.",
+      "options": [
+        "clamp down on",
+        "catch up on",
+        "crack down on",
+        "cut down on"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Cave in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After days of peaceful protests, the management finally _____ to the workers' safety demands.",
+      "options": [
+        "caved in",
+        "caught on",
+        "checked out",
+        "closed off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Check in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We arrived at the seaside resort early and waited at the lobby to _____.",
+      "options": [
+        "clock out",
+        "check off",
+        "check in",
+        "clear out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Check off": {
+    "secondExample": "The warehouse clerk checked off every delivered box against the shipping invoice.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The inspector walked down the aisle to _____ each safety measure on her clipboard.",
+      "options": [
+        "check off",
+        "check in",
+        "chill out",
+        "chime in"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Check out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before buying a used laptop, be sure to _____ the battery health and keyboard carefully.",
+      "options": [
+        "close down",
+        "check out",
+        "check in",
+        "clear off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Check up (on)": {
+    "secondExample": "My neighbors kindly check up on my elderly aunt whenever I travel out of town.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The nurse walked through the ward every two hours to _____ the recovering patients.",
+      "options": [
+        "cash in on",
+        "cut back on",
+        "clamp down on",
+        "check up on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Cheer up": {
+    "secondExample": "A handwritten card from her classmates helped cheer up the recovering patient.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Hearing good news from home immediately helped the homesick student _____.",
+      "options": [
+        "crack up",
+        "choke up",
+        "cheer up",
+        "clear off"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Chip in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Each member of the hostel agreed to _____ five hundred taka for the winter blanket drive.",
+      "options": [
+        "chip in",
+        "choke up",
+        "clock in",
+        "check in"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Clamp down (on)": {
+    "secondExample": "Traffic police have promised to clamp down on reckless overtaking along the highway.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The university administration decided to _____ late-night noise inside the dormitories.",
+      "options": [
+        "cash in on",
+        "catch up on",
+        "clamp down on",
+        "count on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Clear away": {
+    "secondExample": "Municipal crews worked overnight to clear away fallen branches after the cyclone.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The volunteers arrived early to _____ the broken chairs from the courtyard.",
+      "options": [
+        "close down",
+        "clear away",
+        "calm down",
+        "carry out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Clear off": {
+    "secondExample": "Stray dogs cleared off down the alley the moment the shopkeeper opened the shutter.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The noisy loiterers _____ as soon as they saw the campus security guard approaching.",
+      "options": [
+        "cleared up",
+        "checked in",
+        "chipped in",
+        "cleared off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Clear out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before moving to a new apartment, we must _____ the dusty attic.",
+      "options": [
+        "call off",
+        "clear off",
+        "close up",
+        "clear out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Clear up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Thick morning fog usually _____ once the sun rises above the river.",
+      "options": [
+        "clears up",
+        "caves in",
+        "chokes up",
+        "closes down"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Close down": {
+    "secondExample": "The textile mill was forced to close down permanently after years of heavy losses.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After fifty years of serving the town, the historic cinema hall had to _____ last month.",
+      "options": [
+        "close down",
+        "close in",
+        "cheer up",
+        "clear up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Close in (on)": {
+    "secondExample": "Thick evening mist began to close in on the mountain trail as the hikers descended.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After tracking the stolen vehicle for hours, police officers _____ the warehouse at dawn.",
+      "options": [
+        "closed in on",
+        "checked up on",
+        "cashed in on",
+        "caught up on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Close off": {
+    "secondExample": "Engineers closed off the damaged bridge until the support pillars could be repaired.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Firefighters _____ the entire block to keep onlookers safe from falling glass.",
+      "options": [
+        "closed down",
+        "carried out",
+        "cleared up",
+        "closed off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Close up": {
+    "secondExample": "The pharmacist began to close up the store just before midnight as the rain started.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "By nine o'clock, most street stalls along the bazaar begin to _____ for the night.",
+      "options": [
+        "catch on",
+        "close up",
+        "clear up",
+        "come out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Come about": {
+    "secondExample": "Significant social reforms rarely come about without sustained public effort."
+  },
+  "Come after": {
+    "secondExample": "Forgetful as ever, I left my umbrella at the cafe, and the waiter kindly came after me.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Two stray dogs _____ the cyclist down the quiet lane.",
+      "options": [
+        "came by",
+        "came across",
+        "came about",
+        "came after"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Come along": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Her watercolor painting is _____ nicely now that she practices every evening.",
+      "options": [
+        "coming apart",
+        "coming off",
+        "coming along",
+        "coming down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Come apart": {
+    "secondExample": "His cheap canvas shoes came apart after walking through a single monsoon puddle.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The fragile wooden crate _____ in the movers' hands because the nails had rusted.",
+      "options": [
+        "came across",
+        "came along",
+        "came about",
+        "came apart"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Come at": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Startled by the lantern light, the wild boar _____ the campers.",
+      "options": [
+        "came at",
+        "came through",
+        "came by",
+        "came of"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Come back": {
+    "secondExample": "Seeing the old school gate made all my childhood memories come back at once.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Once the monsoon floods recede, migratory cranes usually _____ to the marshland.",
+      "options": [
+        "come about",
+        "come back",
+        "come out",
+        "come apart"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Come between": {
+    "secondExample": "A minor dispute over inheritance was allowed to come between the two brothers.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Do not let petty pride _____ you and your closest colleagues.",
+      "options": [
+        "come between",
+        "come across",
+        "come under",
+        "come upon"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Come down": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Consumers hoped fuel prices would _____ before the harvest season began.",
+      "options": [
+        "come apart",
+        "come down",
+        "come out",
+        "come about"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Come down on": {
+    "secondExample": "The referee came down hard on both captains for arguing over the foul.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The court _____ the factory owners for dumping untreated waste into the river.",
+      "options": [
+        "came up with",
+        "came down on",
+        "came down with",
+        "came in for"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Come down with": {
+    "secondExample": "Half the office staff came down with seasonal flu after the sudden cold snap."
+  },
+  "Come forward": {
+    "secondExample": "Local doctors promptly came forward to offer free checkups at the relief camp.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "So far, only three donors have _____ to sponsor the rural school library.",
+      "options": [
+        "come down",
+        "come off",
+        "come forward",
+        "come apart"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Come from": {
+    "secondExample": "Most of the tea served in our neighborhood shops comes from Sylhet.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "These handwoven silk sarees _____ a small artisan cooperative in Tangail.",
+      "options": [
+        "come from",
+        "come into",
+        "come over",
+        "come across"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Come in": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Despite a slow start, our school relay team _____ first in the regional final.",
+      "options": [
+        "came off",
+        "came in",
+        "came by",
+        "came about"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Come in for": {
+    "secondExample": "The referee came in for sharp praise from analysts for handling the tense match fairly.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The committee's delayed budget report _____ intense scrutiny from opposition lawmakers.",
+      "options": [
+        "came in for",
+        "came up with",
+        "came down with",
+        "came up against"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Come into": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The orphan _____ a large estate after his grandfather's will was read.",
+      "options": [
+        "came off",
+        "came down",
+        "came into",
+        "came over"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Come off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The annual prize-giving ceremony will _____ next Thursday in the college auditorium.",
+      "options": [
+        "come after",
+        "come across",
+        "come into",
+        "come off"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Come on": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Remember to switch on the radio before the weather bulletin _____ at seven.",
+      "options": [
+        "comes across",
+        "comes on",
+        "comes off",
+        "comes out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Come over": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "A sudden wave of dizziness _____ him as he stood up in the crowded bus.",
+      "options": [
+        "came across",
+        "came over",
+        "came off",
+        "came about"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Come through": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Everyone cheered when the final grant approval _____ before the deadline.",
+      "options": [
+        "came between",
+        "came apart",
+        "came through",
+        "came across"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Come to": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "With service charges included, the restaurant bill _____ two thousand taka.",
+      "options": [
+        "came off",
+        "came to",
+        "came by",
+        "came over"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Come true": {
+    "secondExample": "Seeing his play staged at the national theater made his lifelong wish come true."
+  },
+  "Come under": {
+    "secondExample": "All public clinics in the district come under the supervision of the civil surgeon."
+  },
+  "Come up against": {
+    "secondExample": "Small startups frequently come up against strict licensing hurdles in their first year.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "In the semifinals, our college chess club _____ the defending national champions.",
+      "options": [
+        "came in for",
+        "came up against",
+        "came down with",
+        "came up with"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Come up to": {
+    "secondExample": "Unfortunately, the sequel did not come up to the high standard of the original novel.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Although the packaging looked attractive, the product's quality failed to _____ our standards.",
+      "options": [
+        "come up to",
+        "come in for",
+        "come up with",
+        "come down on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Come up with": {
+    "secondExample": "The engineers worked all night to come up with a low-cost water filter for rural clinics."
+  },
+  "Come upon": {
+    "secondExample": "While hiking along the ridge, the travelers came upon a hidden waterfall.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Digging near the old courtyard wall, the gardeners _____ a box of vintage coins.",
+      "options": [
+        "came upon",
+        "came of",
+        "came about",
+        "came over"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Count for": {
+    "secondExample": "Practical field experience often counts for more than memorized theory in an interview.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "In a close tournament final, calm nerves _____ a great deal.",
+      "options": [
+        "count in",
+        "close off",
+        "count out",
+        "count for"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Count in": {
+    "secondExample": "We need six volunteers for Saturday's tree-planting drive, so please count my brother in.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "We are forming a weekend reading club; let us know if we should count you _____.",
+      "options": [
+        "in",
+        "down",
+        "back",
+        "for"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Count on / upon": {
+    "secondExample": "Farmers in this delta count upon timely monsoon rains for a healthy rice harvest.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "During an emergency, you can always _____ true friends to stand by you.",
+      "options": [
+        "count in",
+        "call off",
+        "count on",
+        "count out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Count out": {
+    "secondExample": "Never count out an underdog team before the final whistle blows.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because of my sprained ankle, you will have to count me _____ of Saturday's football match.",
+      "options": [
+        "on",
+        "for",
+        "out",
+        "up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Cover up": {
+    "secondExample": "Investigators soon discovered that two clerks had tried to cover up the missing inventory.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Instead of trying to _____ the safety violation, the supervisor reported it immediately.",
+      "options": [
+        "come off",
+        "check in",
+        "cheer up",
+        "cover up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Crack down (on)": {
+    "secondExample": "Tax authorities announced a fresh drive to crack down on fake invoices."
+  },
+  "Crack up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The entire lecture hall _____ when the professor accidentally made a witty pun during calculus.",
+      "options": [
+        "caved in",
+        "cracked up",
+        "cleared off",
+        "clamped down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Crop up": {
+    "secondExample": "Minor software glitches often crop up right after a major system update.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Whenever we prepare to launch a new service, unexpected technical issues tend to _____.",
+      "options": [
+        "clear off",
+        "calm down",
+        "close down",
+        "crop up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Cross out / off": {
+    "secondExample": "As soon as a guest confirmed attendance, she crossed off their name from the reminder list.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Use a pencil to _____ completed tasks from your daily planner.",
+      "options": [
+        "cross off",
+        "calm down",
+        "close off",
+        "clear off"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Cross over": {
+    "secondExample": "Several classical musicians have successfully crossed over into film scoring.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Wait for the pedestrian signal to turn green before you _____ to the opposite pavement.",
+      "options": [
+        "clear away",
+        "come off",
+        "cross over",
+        "carry out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Cry out (for)": {
+    "secondExample": "The overcrowded school building is crying out for new classrooms and proper ventilation.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Decades of neglect have left the historic library _____ urgent restoration.",
+      "options": [
+        "closing in on",
+        "catching up on",
+        "crying out for",
+        "cutting back on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Cut across": {
+    "secondExample": "To save ten minutes on the walk to campus, students often cut across the central park.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Climate resilience is an urgent issue that _____ regional and political boundaries.",
+      "options": [
+        "cuts across",
+        "cuts off",
+        "cuts down",
+        "cuts up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Cut back (on)": {
+    "secondExample": "The factory had to cut back on night shifts when raw material supplies slowed down.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "To keep the company profitable during the slowdown, management decided to _____ non-essential travel.",
+      "options": [
+        "close in on",
+        "check up on",
+        "cash in on",
+        "cut back on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Cut down (on)": {
+    "secondExample": "I am trying to cut down on late-night screen time so I can sleep better."
+  },
+  "Cut out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After experiencing insomnia, he decided to _____ caffeine altogether after lunch.",
+      "options": [
+        "cut in",
+        "cut out",
+        "cut up",
+        "cut off"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Cut short": {
+    "secondExample": "A sudden downpour forced the organizers to cut short the outdoor concert.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The keynote speaker had to _____ her remarks so the afternoon panel could start on time.",
+      "options": [
+        "cut out",
+        "cut off",
+        "cut up",
+        "cut short"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Cut through": {
+    "secondExample": "Her blunt, practical questions helped cut through hours of vague committee debate.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The new digital tax system was designed to _____ unnecessary bureaucratic delays.",
+      "options": [
+        "cut off",
+        "cut down",
+        "cut through",
+        "cut up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Cut up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "She was visibly _____ after hearing that her lifelong friend was moving abroad.",
+      "options": [
+        "cut short",
+        "cut up",
+        "cut off",
+        "cut out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Call around": {
+    "secondExample": "Before booking a moving truck, it pays to call around and compare hourly rates.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "If none of the nearby pharmacies have the medicine in stock, we should _____ to other branches.",
+      "options": [
+        "call over",
+        "call at",
+        "call off",
+        "call around"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Camp out": {
+    "secondExample": "Dedicated fans camped out overnight outside the stadium box office for final-match tickets.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "During the summer scouts' retreat, the troop will _____ beside the forest stream for two nights.",
+      "options": [
+        "clock out",
+        "check out",
+        "camp out",
+        "clear out"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Cater to / for": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The newly opened community library aims to _____ readers of every age group.",
+      "options": [
+        "count on",
+        "call on",
+        "clamp down on",
+        "cater to"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Center on / around": {
+    "secondExample": "Most of the historian's research centers around coastal trade routes of the eighteenth century.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The documentary mainly _____ the daily struggles of river-island farmers.",
+      "options": [
+        "closes in on",
+        "carries on",
+        "centers on",
+        "counts on"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Chalk up (to)": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Having lost only one match all season, the club _____ its twelfth league victory last night.",
+      "options": [
+        "chalked up",
+        "checked off",
+        "chewed over",
+        "choked up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Check over": {
+    "secondExample": "Before buying the second-hand bicycle, he asked a mechanic to check over the brakes and gears.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Please _____ the laboratory report carefully for calculation slips before printing it.",
+      "options": [
+        "check in",
+        "check over",
+        "cheer on",
+        "chill out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Cheer on": {
+    "secondExample": "Parents gathered beside the swimming pool to cheer on their children during the relay.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Loud crowds lined the marathon route to _____ the exhausted runners.",
+      "options": [
+        "clear off",
+        "chew out",
+        "choke up",
+        "cheer on"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Chew out": {
+    "secondExample": "The coach chewed out the defenders after they conceded two careless goals in five minutes.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The strict editor _____ the junior reporter for publishing an unverified quote.",
+      "options": [
+        "chipped in",
+        "cheered on",
+        "checked in",
+        "chewed out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Chew over": {
+    "secondExample": "The board members asked for the weekend to chew over the merger proposal.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "That job offer sounds promising, so take a few days to _____ the contract carefully.",
+      "options": [
+        "chime in",
+        "cross out",
+        "chew out",
+        "chew over"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Chill out": {
+    "secondExample": "After the tense viva exam finished, the students went to the park to chill out.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Stop worrying about tomorrow's minor presentation and _____ for an hour with some music.",
+      "options": [
+        "clock in",
+        "clog up",
+        "chill out",
+        "choke up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Chime in": {
+    "secondExample": "While we were debating where to eat, Sara chimed in with a great suggestion.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Halfway through our discussion on solar power, the visiting engineer _____ with useful cost data.",
+      "options": [
+        "cleared off",
+        "chimed in",
+        "choked up",
+        "clocked out"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Choke up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Overcome with gratitude, the award winner _____ as she thanked her parents on stage.",
+      "options": [
+        "cheered up",
+        "chimed in",
+        "chilled out",
+        "choked up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Chop up": {
+    "secondExample": "We used an axe to chop up the fallen branches into firewood for the winter stove.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Before boiling the soup, _____ the carrots and potatoes into even cubes.",
+      "options": [
+        "chop up",
+        "clog up",
+        "clear up",
+        "cover up"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Circle back (to)": {
+    "secondExample": "Once I verify the shipping rates with the vendor, I will circle back to you this afternoon.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Let us settle the schedule now and _____ the seating plan once the guest count is final.",
+      "options": [
+        "cash in on",
+        "clamp down on",
+        "circle back to",
+        "come up against"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Clean out": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The unexpected hospital bill nearly _____ our family's travel savings.",
+      "options": [
+        "cleaned out",
+        "clogged up",
+        "cleaned up",
+        "cooled down"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Clean up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The new municipal commissioner vowed to _____ corruption in the city's licensing office.",
+      "options": [
+        "clean out",
+        "clean up",
+        "clock in",
+        "clog up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Click through": {
+    "secondExample": "She clicked through twenty photo slides on the website to inspect the apartment.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Most shoppers _____ several product reviews before adding an item to their cart.",
+      "options": [
+        "clear off",
+        "check in",
+        "calm down",
+        "click through"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Cling on (to)": {
+    "secondExample": "During the sudden gust on the ferry deck, passengers had to cling on to the iron railing.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Despite losing the first two sets, the tennis player _____ hope and staged a comeback.",
+      "options": [
+        "checked up on",
+        "clung on to",
+        "caved in to",
+        "came up with"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Clock in": {
+    "secondExample": "Hospital nurses must clock in at the ward terminal before starting their morning shift.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Every assembly-line worker is required to _____ before 7:30 a.m. at the main gate.",
+      "options": [
+        "clock in",
+        "clock out",
+        "check out",
+        "clear out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Clock out": {
+    "secondExample": "Because of an urgent shipment, the warehouse staff did not clock out until nine at night.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Once the evening shift ends at six, employees scan their ID cards to _____.",
+      "options": [
+        "chill out",
+        "clock out",
+        "chime in",
+        "clock in"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Clog up": {
+    "secondExample": "Thousands of automated spam emails began to clog up the customer support inbox.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Dry autumn leaves often _____ the rooftop gutters if they are not swept regularly.",
+      "options": [
+        "clean up",
+        "clog up",
+        "clear out",
+        "close down"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Cloud over": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Although the forecast promised sunshine, the afternoon sky quickly _____ before our picnic.",
+      "options": [
+        "calmed down",
+        "cooled down",
+        "clouded over",
+        "cleared up"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Clue (sb) in (on)": {
+    "secondExample": "Before the client call begins, please clue the new analyst in on the account history.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "I was away on leave all week, so please clue me _____ the new office policy.",
+      "options": [
+        "in on",
+        "out of",
+        "off with",
+        "up to"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Coast through": {
+    "secondExample": "The top-seeded badminton player coasted through the early rounds without dropping a set.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "With years of bilingual practice behind her, she _____ the introductory language exam effortlessly.",
+      "options": [
+        "came apart",
+        "choked up",
+        "coasted through",
+        "cracked down"
+      ],
+      "correctIndex": 2
+    }
+  },
+  "Cool down / off": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After the heated debate, both speakers stepped outside for ten minutes to _____.",
+      "options": [
+        "clog up",
+        "clock in",
+        "crop up",
+        "cool down"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Copy (sb) in (on)": {
+    "secondExample": "Whenever you email the external auditor, remember to copy the finance director in on the thread.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "When sending the revised timetable to the vendors, please copy the operations manager _____ the email.",
+      "options": [
+        "in on",
+        "out of",
+        "back to",
+        "up for"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Cough up": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After receiving a final legal notice, the debtor reluctantly _____ the overdue fee.",
+      "options": [
+        "cranked up",
+        "coughed up",
+        "chewed over",
+        "chalked up"
+      ],
+      "correctIndex": 1
+    }
+  },
+  "Crank out": {
+    "secondExample": "Working under tight deadlines, the content team managed to crank out twelve video scripts in two days.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Automated looms allow the textile plant to _____ thousands of yards of fabric every day.",
+      "options": [
+        "crank up",
+        "creep in",
+        "crack up",
+        "crank out"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Crank up": {
+    "secondExample": "Before the winter rush, the bakery had to crank up oven production to meet holiday orders.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Because the hall was freezing, the caretaker walked over to _____ the heater.",
+      "options": [
+        "clog up",
+        "crank out",
+        "clear out",
+        "crank up"
+      ],
+      "correctIndex": 3
+    }
+  },
+  "Creep in": {
+    "secondExample": "By late November, an evening chill begins to creep in through the wooden window frames.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "If you copy figures hastily by hand, small rounding errors will inevitably _____.",
+      "options": [
+        "creep in",
+        "close off",
+        "crank up",
+        "clock out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Creep up (on)": {
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Without a monthly budget, small online fees quietly _____ you.",
+      "options": [
+        "creep up on",
+        "catch up on",
+        "cash in on",
+        "clamp down on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Curl up": {
+    "secondExample": "The stray kitten loves to curl up beside the warm tea kettle on chilly mornings.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Exhausted from the long train journey, she wanted nothing more than to _____ under a warm blanket.",
+      "options": [
+        "crank up",
+        "clean up",
+        "choke up",
+        "curl up"
+      ],
+      "correctIndex": 3
+    }
+  }
+}

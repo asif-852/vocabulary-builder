@@ -1,0 +1,2917 @@
+{
+  "entries": [
+    {
+      "headword": "Scale back / down",
+      "baseVerb": "scale",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Reduce the size, scope, or spending of an operation",
+          "meaningBn": "কার্যক্রম, পরিসর বা ব্যয় কমিয়ে আনা",
+          "example": "Due to rising raw-material costs, the factory scaled back production by twenty percent."
+        }
+      ]
+    },
+    {
+      "headword": "Scale up",
+      "baseVerb": "scale",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Increase the size, capacity, or output of something substantially",
+          "meaningBn": "উৎপাদন, ক্ষমতা বা পরিসর উল্লেখযোগ্যভাবে বৃদ্ধি করা",
+          "example": "After a successful pilot, the ministry will scale up solar irrigation nationwide."
+        }
+      ]
+    },
+    {
+      "headword": "Scrape by",
+      "baseVerb": "scrape",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Manage to survive or meet basic needs with great difficulty",
+          "meaningBn": "অত্যন্ত কষ্টে ও টানাটানির মধ্যে জীবন চালানো",
+          "example": "Even working two part-time shifts, the family barely scraped by during inflation."
+        }
+      ]
+    },
+    {
+      "headword": "Scrape through",
+      "baseVerb": "scrape",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Barely pass an examination or win by the narrowest margin",
+          "meaningBn": "কোনোমতে টেনেটুনে পরীক্ষায় পাস করা বা অল্প ব্যবধানে উত্তীর্ণ হওয়া",
+          "example": "Having skipped half the semester, he just scraped through the chemistry paper."
+        }
+      ]
+    },
+    {
+      "headword": "Scratch out",
+      "baseVerb": "scratch",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Cross out written words or remove a name from a list",
+          "meaningBn": "আঁচড়ে বা কলম দিয়ে লেখা কেটে দেওয়া",
+          "example": "She scratched out the clumsy opening sentence and wrote a sharper one."
+        }
+      ]
+    },
+    {
+      "headword": "Seal off",
+      "baseVerb": "seal",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Block all entrances to an area for security or safety",
+          "meaningBn": "নিরাপত্তার কারণে কোনো এলাকায় প্রবেশ ও প্রস্থান সম্পূর্ণ বন্ধ করে দেওয়া",
+          "example": "Firefighters sealed off the entire street after detecting a gas leak."
+        }
+      ]
+    },
+    {
+      "headword": "See about",
+      "baseVerb": "see",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make arrangements for or attend to something",
+          "meaningBn": "কোনো বিষয়ের ব্যবস্থা নেওয়া বা খোঁজ নেওয়া",
+          "example": "I must see about booking our train tickets before the holiday rush begins."
+        }
+      ]
+    },
+    {
+      "headword": "See in",
+      "baseVerb": "see",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Notice an attractive quality in someone, or celebrate the arrival of a new year",
+          "meaningBn": "কারও মধ্যে বিশেষ গুণ খুঁজে পাওয়া বা নতুন বছরকে বরণ করা",
+          "example": "Everyone wondered what qualities she saw in such an arrogant partner."
+        }
+      ]
+    },
+    {
+      "headword": "See off",
+      "baseVerb": "see",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Go to a station or airport to say goodbye to someone departing",
+          "meaningBn": "বিদায় জানাতে স্টেশন বা বিমানবন্দরে যাওয়া",
+          "example": "His father went to the railway station to see him off."
+        },
+        {
+          "meaningEn": "Drive away an intruder or defeat an opponent",
+          "meaningBn": "অনুপ্রবেশকারী বা প্রতিপক্ষকে তাড়িয়ে দেওয়া বা পরাজিত করা",
+          "example": "Our bowlers saw off the stubborn partnership before lunch."
+        }
+      ]
+    },
+    {
+      "headword": "See out",
+      "baseVerb": "see",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Accompany a departing guest to the outer door",
+          "meaningBn": "বিদায় নেওয়ার সময় অতিথিকে দরজা পর্যন্ত এগিয়ে দেওয়া",
+          "example": "Do not get up; I can easily see myself out."
+        },
+        {
+          "meaningEn": "Last until the end of a period or contract",
+          "meaningBn": "কোনো মেয়াদ বা সময়ের শেষ পর্যন্ত টিকে থাকা",
+          "example": "The veteran goalkeeper decided to see out the final year of his contract."
+        }
+      ]
+    },
+    {
+      "headword": "See over",
+      "baseVerb": "see",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Inspect a building, house, or factory before buying or renting",
+          "meaningBn": "বাড়ি বা স্থান ঘুরে দেখে পরীক্ষা করা",
+          "example": "We arranged to see over the apartment near the university tomorrow morning."
+        }
+      ]
+    },
+    {
+      "headword": "See through",
+      "baseVerb": "see",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Recognize the truth behind a lie, trick, or false excuse",
+          "meaningBn": "কারও প্রতারণা বা ছলচাতুরি ধরে ফেলা; বুঝিয়া ফেলা",
+          "example": "I quickly saw through his flattering scheme to borrow money."
+        },
+        {
+          "meaningEn": "Continue supporting or working on a project until it finishes",
+          "meaningBn": "কোনো কাজ বা প্রকল্প শেষ না হওয়া পর্যন্ত চালিয়ে যাওয়া",
+          "example": "The dedicated manager has promised to see the community project through."
+        }
+      ]
+    },
+    {
+      "headword": "See to",
+      "baseVerb": "see",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Deal with, repair, or take responsibility for handling something",
+          "meaningBn": "সামলানো, মেরামত করা বা ব্যবস্থাপনা করা",
+          "example": "Do not worry about the arrangements; I will see to everything while you are away."
+        }
+      ]
+    },
+    {
+      "headword": "See to it that",
+      "baseVerb": "see",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Ensure or make certain that something happens",
+          "meaningBn": "নিশ্চিত করা যেন কোনো কাজ যথাযথভাবে সম্পন্ন হয়",
+          "example": "Please see to it that no unauthorized visitor enters the archive."
+        }
+      ]
+    },
+    {
+      "headword": "Seek out",
+      "baseVerb": "seek",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Search carefully until you find a particular person or thing",
+          "meaningBn": "আগ্রহের সাথে খুঁজে বের করা",
+          "example": "New students should seek out experienced seniors for study advice."
+        }
+      ]
+    },
+    {
+      "headword": "Sell off",
+      "baseVerb": "sell",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Sell unwanted stock, assets, or property quickly at a reduced price",
+          "meaningBn": "কম দামে দ্রুত মজুত পণ্য বা সম্পত্তি বিক্রি করে দেওয়া",
+          "example": "The retiring bookseller sold off his remaining inventory at half price."
+        }
+      ]
+    },
+    {
+      "headword": "Sell out",
+      "baseVerb": "sell",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Sell the entire stock or all tickets so none remain",
+          "meaningBn": "সব পণ্য বা টিকিট বিক্রি হয়ে শেষ হয়ে যাওয়া",
+          "example": "Tickets for the charity concert sold out within two hours of release."
+        },
+        {
+          "meaningEn": "Betray one's principles or allies for money or personal gain",
+          "meaningBn": "অর্থ বা স্বার্থের লোভে আদর্শ বা সঙ্গীদের সাথে বিশ্বাসঘাতকতা করা",
+          "example": "Critics accused the former reformer of selling out to corporate lobbyists."
+        }
+      ]
+    },
+    {
+      "headword": "Send for",
+      "baseVerb": "send",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Summon someone to come, or order goods by post/delivery",
+          "meaningBn": "কাউকে ডেকে পাঠানো বা ডাক/অনলাইনে কোনো পণ্য আনানো",
+          "example": "When the patient's fever rose sharply, the family sent for the physician."
+        }
+      ]
+    },
+    {
+      "headword": "Send in",
+      "baseVerb": "send",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Submit an application, entry, or report by mail or online",
+          "meaningBn": "ডাক বা অনলাইনে আবেদনপত্র বা লেখা জমা পাঠানো",
+          "example": "Candidates must send in their applications before October 31."
+        },
+        {
+          "meaningEn": "Dispatch troops or specialists into an area to restore order",
+          "meaningBn": "কোনো এলাকায় বাহিনী বা বিশেষজ্ঞ পাঠানো",
+          "example": "Authorities sent in rescue divers after the ferry capsized."
+        }
+      ]
+    },
+    {
+      "headword": "Send off",
+      "baseVerb": "send",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Mail a letter or parcel, or gather to bid farewell to a traveler",
+          "meaningBn": "চিঠি/পার্সেল পাঠানো বা যাত্রীকে বিদায় জানানো",
+          "example": "I must send off these scholarship transcripts by registered post today."
+        },
+        {
+          "meaningEn": "Order a player off the field for a serious foul (in football)",
+          "meaningBn": "ফাউল করার জন্য খেলোয়াড়কে মাঠ থেকে বহিষ্কার করা",
+          "example": "The referee showed a red card and sent off the defender for a reckless tackle."
+        },
+        {
+          "meaningEn": "Parody or imitate someone humorously",
+          "meaningBn": "ব্যঙ্গাত্মক অনুকরণ করা",
+          "example": "The satirist brilliantly sent off pompous television pundits."
+        }
+      ]
+    },
+    {
+      "headword": "Send out",
+      "baseVerb": "send",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Mail or distribute invitations, notices, or signals to many people",
+          "meaningBn": "অনেকের কাছে চিঠি, আমন্ত্রণপত্র বা সংকেত প্রেরণ করা",
+          "example": "The registrar sent out admission offer letters to selected candidates."
+        },
+        {
+          "meaningEn": "Emit light, heat, sound, or a scent",
+          "meaningBn": "আলো, তাপ বা গন্ধ ছড়ানো",
+          "example": "The coastal lighthouse sends out a steady beam every ten seconds."
+        }
+      ]
+    },
+    {
+      "headword": "Send up",
+      "baseVerb": "send",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Cause prices or temperatures to rise sharply, or mock by imitation",
+          "meaningBn": "দাম বা তাপমাত্রা বাড়িয়ে দেওয়া; ব্যঙ্গাত্মক নকল করা",
+          "example": "Poor harvests sent up grain prices across regional markets."
+        }
+      ]
+    },
+    {
+      "headword": "Set about",
+      "baseVerb": "set",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Begin doing a task or undertaking energetically",
+          "meaningBn": "উদ্যমের সাথে কোনো কাজ আরম্ভ করা",
+          "example": "He set about his morning laboratory tasks early and methodically."
+        },
+        {
+          "meaningEn": "Attack someone violently",
+          "meaningBn": "প্রবলভাবে আক্রমণ করা",
+          "example": "Two stray dogs set about the startled cyclist near the alley."
+        }
+      ]
+    },
+    {
+      "headword": "Set against",
+      "baseVerb": "set",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Turn someone hostile toward another person, or oppose strongly (be set against)",
+          "meaningBn": "বিরুদ্ধে যাওয়া বা দুইজনের মধ্যে শত্রুতা তৈরি করা",
+          "example": "Local residents are firmly set against building a landfill near the river."
+        }
+      ]
+    },
+    {
+      "headword": "Set apart",
+      "baseVerb": "set",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Reserve or keep separate for a particular purpose",
+          "meaningBn": "বিশেষ উদ্দেশ্যে পৃথক করে রাখা",
+          "example": "He set apart a tenth of his annual income for rural education."
+        },
+        {
+          "meaningEn": "Make someone noticeably distinct or superior from others",
+          "meaningBn": "অন্যদের থেকে আলাদা ও অনন্য বৈশিষ্ট্যমণ্ডিত করে তোলা",
+          "example": "Her clarity of thought sets her apart from other candidates."
+        }
+      ]
+    },
+    {
+      "headword": "Set aside",
+      "baseVerb": "set",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Save time, money, or space for a specific use",
+          "meaningBn": "ভবিষ্যতের বা বিশেষ কাজের জন্য আলাদা করে রাখা",
+          "example": "Set aside twenty minutes every morning for active reading."
+        },
+        {
+          "meaningEn": "Ignore, put aside, or annul a legal judgment or formality",
+          "meaningBn": "অগ্রাহ্য করা, সরিয়ে রাখা বা আদালতের রায় বাতিল করা",
+          "example": "Let us set aside all unnecessary formalities and begin the workshop."
+        }
+      ]
+    },
+    {
+      "headword": "Set back",
+      "baseVerb": "set",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Delay progress or hinder development",
+          "meaningBn": "অগ্রগতি পিছিয়ে দেওয়া বা ব্যাহত করা",
+          "example": "Prolonged monsoon flooding set back the highway repair schedule by two months."
+        },
+        {
+          "meaningEn": "Cost someone a large amount of money (informal)",
+          "meaningBn": "কারও বড় অঙ্কের টাকা খরচ করানো",
+          "example": "Replacing the laptop motherboard set me back fifteen thousand taka."
+        }
+      ]
+    },
+    {
+      "headword": "Set by",
+      "baseVerb": "set",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Save money or resources for future needs",
+          "meaningBn": "ভবিষ্যতের প্রয়োজনে সঞ্চয় করে রাখা",
+          "example": "Set something by during your youth for comfortable old age."
+        }
+      ]
+    },
+    {
+      "headword": "Set down",
+      "baseVerb": "set",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Write down, record officially, or establish rules",
+          "meaningBn": "লিখে নেওয়া, নথিভুক্ত করা বা নিয়ম লিপিবদ্ধ করা",
+          "example": "The magistrate carefully set down every objection raised by counsel."
+        },
+        {
+          "meaningEn": "Stop a vehicle to let a passenger alight",
+          "meaningBn": "যাত্রী নামিয়ে দেওয়া",
+          "example": "The bus driver set down passengers at the main intersection."
+        }
+      ]
+    },
+    {
+      "headword": "Set forth",
+      "baseVerb": "set",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Begin a journey or expedition",
+          "meaningBn": "যাত্রা শুরু করা",
+          "example": "The mountaineers set forth early in the morning before sunrise."
+        },
+        {
+          "meaningEn": "Explain or present ideas and arguments clearly in writing or speech",
+          "meaningBn": "সুস্পষ্টভাবে বক্তব্য বা প্রস্তাব উপস্থাপন করা",
+          "example": "The committee set forth its recommendations in a concise twenty-page report."
+        }
+      ]
+    },
+    {
+      "headword": "Set in",
+      "baseVerb": "set",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Begin and seem likely to continue (especially weather, season, or decay)",
+          "meaningBn": "শুরু হওয়া এবং স্থায়ী হওয়ার লক্ষণ দেখা দেওয়া (ঋতু বা আবহাওয়া)",
+          "example": "Winter has set in noticeably early across the northern districts this year."
+        }
+      ]
+    },
+    {
+      "headword": "Set off",
+      "baseVerb": "set",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Start out on a journey",
+          "meaningBn": "কোনো গন্তব্যের উদ্দেশ্যে যাত্রা শুরু করা",
+          "example": "I set off for Chattogram by the morning express train."
+        },
+        {
+          "meaningEn": "Trigger an alarm, explosion, or chain reaction of events",
+          "meaningBn": "অ্যালার্ম বাজিয়ে দেওয়া, বিস্ফোরণ ঘটানো বা ঘটনার সূত্রপাত করা",
+          "example": "Thick kitchen smoke accidentally set off the building's fire alarm."
+        }
+      ]
+    },
+    {
+      "headword": "Set on / upon",
+      "baseVerb": "set",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Attack someone suddenly and violently",
+          "meaningBn": "হঠাৎ আক্রমণ করা বা ঝাঁপিয়ে পড়া",
+          "example": "Walking down the dark lane, the postman was suddenly set upon by stray dogs."
+        },
+        {
+          "meaningEn": "Incite or instigate a person or dog to attack or act badly (set sb on sb)",
+          "meaningBn": "কাউকে প্ররোচিত বা লেলিয়ে দেওয়া",
+          "example": "Who set you on to vandalize the school noticeboard?"
+        }
+      ]
+    },
+    {
+      "headword": "Set out",
+      "baseVerb": "set",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Begin a journey or voyage",
+          "meaningBn": "ভ্রমণ বা যাত্রা শুরু করা",
+          "example": "They set out at dawn hoping to cross the pass before midday."
+        },
+        {
+          "meaningEn": "Begin a task with a definite aim or intention (set out to do)",
+          "meaningBn": "নির্দিষ্ট লক্ষ্য নিয়ে কাজ শুরু করা",
+          "example": "She set out to prove that affordable solar pumps could transform rural farms."
+        },
+        {
+          "meaningEn": "Present ideas clearly in order, or display items neatly",
+          "meaningBn": "বিস্তারিতভাবে উপস্থাপন করা বা গুছিয়ে সাজানো",
+          "example": "She has set out her points clearly and logically in the report."
+        }
+      ]
+    },
+    {
+      "headword": "Set to",
+      "baseVerb": "set",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Start working vigorously and without delay",
+          "meaningBn": "উদ্যমের সাথে তৎক্ষণাৎ কাজে লেগে যাওয়া",
+          "example": "Once the blueprints arrived, the carpenters set to with impressive speed."
+        }
+      ]
+    },
+    {
+      "headword": "Set up",
+      "baseVerb": "set",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Establish or found a school, organization, or business",
+          "meaningBn": "প্রতিষ্ঠা করা বা স্থাপন করা",
+          "example": "The villagers joined together to set up a girls' high school."
+        },
+        {
+          "meaningEn": "Assemble, configure, or prepare equipment or an event",
+          "meaningBn": "যন্ত্রপাতি বা অনুষ্ঠান প্রস্তুত ও স্থাপন করা",
+          "example": "Technicians set up the microphones and projector half an hour early."
+        },
+        {
+          "meaningEn": "Frame or trick an innocent person to make them look guilty",
+          "meaningBn": "নিরপরাধ কাউকে মিথ্যা ফাঁদে ফেলা",
+          "example": "He insisted that a rival had set him up by planting the forged receipt."
+        }
+      ]
+    },
+    {
+      "headword": "Settle down",
+      "baseVerb": "settle",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Adopt a stable, quiet life (often after marriage or travel)",
+          "meaningBn": "স্থায়ীভাবে বসবাস ও সংসার জীবন শুরু করা বা স্থির হওয়া",
+          "example": "After working abroad for eight years, he returned home to settle down."
+        },
+        {
+          "meaningEn": "Become calm and quiet, and begin focusing on work",
+          "meaningBn": "শান্ত হয়ে মনোযোগের সাথে কাজে বসা",
+          "example": "Once the excited students settled down, the lecture began."
+        }
+      ]
+    },
+    {
+      "headword": "Settle for",
+      "baseVerb": "settle",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Accept something less than what one originally wanted",
+          "meaningBn": "কাঙ্ক্ষিত মানের চেয়ে কম কিছুতেই সন্তুষ্ট হয়ে মেনে নেওয়া",
+          "example": "Do not settle for vague summaries when you can master the exact usage."
+        }
+      ]
+    },
+    {
+      "headword": "Settle in",
+      "baseVerb": "settle",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become comfortable and familiar with a new home, job, or school",
+          "meaningBn": "নতুন বাড়ি, চাকরি বা পরিবেশে মানিয়ে নিয়ে স্বাচ্ছন্দ্য বোধ করা",
+          "example": "It took a few weeks for the new freshmen to settle in at the dormitory."
+        }
+      ]
+    },
+    {
+      "headword": "Settle on / upon",
+      "baseVerb": "settle",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Choose or decide firmly after considering alternatives",
+          "meaningBn": "বিচার-বিবেচনার পর কোনো একটি বিষয়ে চূড়ান্ত সিদ্ধান্ত নেওয়া",
+          "example": "After reviewing five designs, the committee settled on the clean monochrome layout."
+        }
+      ]
+    },
+    {
+      "headword": "Settle up",
+      "baseVerb": "settle",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Pay a bill, debt, or shared expense in full",
+          "meaningBn": "সমস্ত পাওনা, বিল বা দেনা মিটিয়ে দেওয়া",
+          "example": "Ask the waiter for the bill so we can settle up before leaving."
+        }
+      ]
+    },
+    {
+      "headword": "Shake off",
+      "baseVerb": "shake",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Get rid of an illness, bad habit, or pursuer",
+          "meaningBn": "রোগ, দুর্বলতা বা পিছু নেওয়া কাউকে ঝেড়ে ফেলা বা মুক্ত হওয়া",
+          "example": "It took nearly two weeks for him to shake off the persistent winter cough."
+        }
+      ]
+    },
+    {
+      "headword": "Shake up",
+      "baseVerb": "shake",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Reorganize an institution drastically to improve efficiency",
+          "meaningBn": "দক্ষতা বাড়াতে কোনো প্রতিষ্ঠান বা ব্যবস্থায় বড় ধরনের রদবদল আনা",
+          "example": "The new CEO shook up senior management to speed up decision-making."
+        },
+        {
+          "meaningEn": "Shock or emotionally upset someone badly",
+          "meaningBn": "প্রচণ্ড মানসিক ধাক্কা বা আতঙ্ক দেওয়া",
+          "example": "The narrow escape from the highway collision left all passengers shaken up."
+        }
+      ]
+    },
+    {
+      "headword": "Shoot down",
+      "baseVerb": "shoot",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Destroy a plane or missile in flight by shooting",
+          "meaningBn": "গুলি করে উড়ন্ত বিমান বা ড্রোন ভূপাতিত করা",
+          "example": "Border defenses shot down an unauthorized surveillance drone."
+        },
+        {
+          "meaningEn": "Reject an idea, proposal, or argument forcefully",
+          "meaningBn": "কোনো প্রস্তাব বা যুক্তি কঠোরভাবে নাকচ করে দেওয়া",
+          "example": "Board members immediately shot down the risky expansion proposal."
+        }
+      ]
+    },
+    {
+      "headword": "Shoot up",
+      "baseVerb": "shoot",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Rise or grow very rapidly (of prices, numbers, or height)",
+          "meaningBn": "দাম, সংখ্যা বা উচ্চতা হঠাৎ দ্রুত বেড়ে যাওয়া",
+          "example": "Fuel prices shot up overnight following the shipping blockade."
+        }
+      ]
+    },
+    {
+      "headword": "Show around / round",
+      "baseVerb": "show",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Guide a newcomer or visitor through a building, campus, or city",
+          "meaningBn": "নতুন আগন্তুককে ভবন, ক্যাম্পাস বা এলাকা ঘুরিয়ে দেখানো",
+          "example": "A senior volunteer showed the new recruits around the research campus."
+        }
+      ]
+    },
+    {
+      "headword": "Show off",
+      "baseVerb": "show",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Boast or display wealth, skill, or knowledge to impress others",
+          "meaningBn": "অন্যকে প্রভাবিত করার জন্য নিজ গুণ, জ্ঞান বা সম্পদের জাহির করা",
+          "example": "True scholars share knowledge humbly instead of showing off."
+        }
+      ]
+    },
+    {
+      "headword": "Show up",
+      "baseVerb": "show",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Arrive at a place or meeting (often late or unexpectedly)",
+          "meaningBn": "কোনো স্থানে বা সভায় উপস্থিত হওয়া বা হাজির হওয়া",
+          "example": "He promised to attend the rehearsal, yet he never showed up."
+        },
+        {
+          "meaningEn": "Become clearly visible or expose someone's faults",
+          "meaningBn": "স্পষ্টভাবে দৃশ্যমান হওয়া বা কারও দুর্বলতা প্রকাশ করে দেওয়া",
+          "example": "Tiny dust marks show up clearly against a pure black surface."
+        },
+        {
+          "meaningEn": "Embarrass someone by doing much better than them",
+          "meaningBn": "কারও সামনে অপ্রস্তুত বা লজ্জাজনক অবস্থায় ফেলা",
+          "example": "The trainee's crisp code showed up the sloppy work of older contractors."
+        }
+      ]
+    },
+    {
+      "headword": "Shrug off",
+      "baseVerb": "shrug",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Treat an insult, criticism, or minor injury as unimportant",
+          "meaningBn": "সমালোচনা, অপমান বা সামান্য চোট গায়ে না মেখে উড়িয়ে দেওয়া",
+          "example": "The veteran goalkeeper shrugged off the minor bruise and finished the match."
+        }
+      ]
+    },
+    {
+      "headword": "Shut down",
+      "baseVerb": "shut",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Close a business, factory, or website permanently or temporarily",
+          "meaningBn": "কারখানা, প্রতিষ্ঠান বা সিস্টেম বন্ধ করে দেওয়া",
+          "example": "Power off all switches before you shut down the main lab server."
+        },
+        {
+          "meaningEn": "Refuse to engage emotionally or reject someone's argument firmly",
+          "meaningBn": "কথা বন্ধ করে দেওয়া বা কারও যুক্তি থামিয়ে দেওয়া",
+          "example": "The moderator firmly shut down off-topic interruptions."
+        }
+      ]
+    },
+    {
+      "headword": "Shut in",
+      "baseVerb": "shut",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Confine a person or animal inside a room or enclosed space",
+          "meaningBn": "ঘরের ভেতর আটকে রাখা বা আবদ্ধ রাখা",
+          "example": "Heavy monsoon rain kept the schoolchildren shut in all afternoon."
+        }
+      ]
+    },
+    {
+      "headword": "Shut off",
+      "baseVerb": "shut",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stop the flow of water, gas, or electricity; isolate oneself",
+          "meaningBn": "পানি, গ্যাস বা বিদ্যুৎ সরবরাহ বন্ধ করা; নিজেকে বিচ্ছিন্ন রাখা",
+          "example": "Shut off the main water valve immediately if a pipe bursts."
+        }
+      ]
+    },
+    {
+      "headword": "Shut out",
+      "baseVerb": "shut",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Block light, noise, or people from entering",
+          "meaningBn": "আলো, শব্দ বা কাউকে ভেতরে ঢুকতে না দেওয়া; বাদ রাখা",
+          "example": "Heavy curtains helped shut out the glare of passing headlights."
+        }
+      ]
+    },
+    {
+      "headword": "Shut up",
+      "baseVerb": "shut",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stop talking or making noise (informal, often impolite)",
+          "meaningBn": "চুপ করা বা কথা বলা বন্ধ করা",
+          "example": "The noisy audience finally shut up when the curtains parted."
+        },
+        {
+          "meaningEn": "Close and lock a shop or house securely",
+          "meaningBn": "দোকান বা ঘর তালাবদ্ধ করে বন্ধ করা",
+          "example": "Every vendor shuts up shop early during the Eid holidays."
+        }
+      ]
+    },
+    {
+      "headword": "Side with",
+      "baseVerb": "side",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Support one person or group against another in a dispute",
+          "meaningBn": "বিবাদে এক পক্ষের সমর্থন নেওয়া বা পক্ষ অবলম্বন করা",
+          "example": "An impartial referee must never side with either team."
+        }
+      ]
+    },
+    {
+      "headword": "Sign in",
+      "baseVerb": "sign",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Write one's name on arrival or enter credentials to access an account",
+          "meaningBn": "উপস্থিতি খাতায় স্বাক্ষর করা বা অনলাইন অ্যাকাউন্টে প্রবেশ করা",
+          "example": "Visitors must sign in at the reception desk before entering the library."
+        }
+      ]
+    },
+    {
+      "headword": "Sign off",
+      "baseVerb": "sign",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Conclude a letter, broadcast, or email",
+          "meaningBn": "চিঠি, অনুষ্ঠান বা বার্তার সমাপ্তি টানা",
+          "example": "The news anchor signed off with the latest weather update."
+        },
+        {
+          "meaningEn": "Give official approval to a plan, budget, or document (sign off on)",
+          "meaningBn": "আনুষ্ঠানিক অনুমোদন ও স্বাক্ষর প্রদান করা",
+          "example": "The chief engineer must sign off on the bridge inspection before traffic resumes."
+        }
+      ]
+    },
+    {
+      "headword": "Sign on",
+      "baseVerb": "sign",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Agree to work for an organization by signing a contract",
+          "meaningBn": "চুক্তিতে স্বাক্ষর করে কাজে বা দলে যোগ দেওয়া",
+          "example": "Three promising young analysts signed on with the research institute."
+        },
+        {
+          "meaningEn": "Begin a radio or television broadcast",
+          "meaningBn": "বেতার বা টেলিভিশন সম্প্রচার শুরু করা",
+          "example": "The educational radio channel signs on every morning at six o'clock."
+        }
+      ]
+    },
+    {
+      "headword": "Sign out",
+      "baseVerb": "sign",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Record one's departure or exit a digital account",
+          "meaningBn": "প্রস্থান নথিভুক্ত করা বা অ্যাকাউন্ট থেকে সাইন আউট করা",
+          "example": "Remember to sign out of the shared terminal when your shift ends."
+        }
+      ]
+    },
+    {
+      "headword": "Sign over",
+      "baseVerb": "sign",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Legally transfer property, money, or rights to someone by signing",
+          "meaningBn": "দলিল স্বাক্ষরের মাধ্যমে সম্পত্তি বা অধিকার অন্যকে হস্তান্তর করা",
+          "example": "The philanthropist signed over two acres of land for the community hospital."
+        }
+      ]
+    },
+    {
+      "headword": "Sign up (for)",
+      "baseVerb": "sign",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Enroll or register for a course, event, or service",
+          "meaningBn": "কোনো কোর্স, অনুষ্ঠান বা সেবায় নাম নিবন্ধন করা",
+          "example": "Over two hundred freshmen signed up for the public speaking workshop."
+        }
+      ]
+    },
+    {
+      "headword": "Simmer down",
+      "baseVerb": "simmer",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become calmer after anger, excitement, or commotion",
+          "meaningBn": "রাগ বা উত্তেজনা কমে শান্ত হওয়া",
+          "example": "Let both sides simmer down for ten minutes before resuming the meeting."
+        }
+      ]
+    },
+    {
+      "headword": "Single out",
+      "baseVerb": "single",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Choose or highlight one person or thing from a group for praise or blame",
+          "meaningBn": "বহুজনের মধ্য থেকে কাউকে বা কোনো কিছুকে বিশেষভাবে বাছাই বা চিহ্নিত করা",
+          "example": "The principal singled out three volunteers for their tireless flood-relief work."
+        }
+      ]
+    },
+    {
+      "headword": "Sink in",
+      "baseVerb": "sink",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Be gradually understood or fully realized emotionally",
+          "meaningBn": "মনের গভীরে গেঁথে যাওয়া বা বাস্তবতা পুরোপুরি উপলব্ধি হওয়া",
+          "example": "It took several hours for the joy of winning the scholarship to sink in."
+        }
+      ]
+    },
+    {
+      "headword": "Sit back",
+      "baseVerb": "sit",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Relax and take no active action while events unfold",
+          "meaningBn": "হাত গুটিয়ে আরামে বসে থাকা এবং কোনো পদক্ষেপ না নেওয়া",
+          "example": "We cannot simply sit back and watch river pollution worsen."
+        }
+      ]
+    },
+    {
+      "headword": "Sit by",
+      "baseVerb": "sit",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Watch something bad happen without intervening to stop it",
+          "meaningBn": "অন্যায় বা বিপদ ঘটতে দেখেও নিষ্ক্রিয়ভাবে পাশে বসে থাকা",
+          "example": "Courageous citizens refuse to sit by while public funds are misused."
+        }
+      ]
+    },
+    {
+      "headword": "Sit in (for)",
+      "baseVerb": "sit",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Temporarily take someone's place at a meeting or duty",
+          "meaningBn": "অনুপস্থিত ব্যক্তির পরিবর্তে সাময়িকভাবে দায়িত্ব বা সভায় অংশ নেওয়া",
+          "example": "The deputy director will sit in for the chief executive during today's briefing."
+        }
+      ]
+    },
+    {
+      "headword": "Sit in on",
+      "baseVerb": "sit",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Attend a class or meeting as a silent observer without participating",
+          "meaningBn": "পর্যবেক্ষক হিসেবে কোনো ক্লাস বা সভায় উপস্থিত থাকা",
+          "example": "Two visiting educators sat in on our morning grammar seminar."
+        }
+      ]
+    },
+    {
+      "headword": "Sit out",
+      "baseVerb": "sit",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Not participate in a game or round, or wait patiently until something ends",
+          "meaningBn": "খেলা বা কার্যক্রমে অংশ না নিয়ে বসে থাকা; কোনো দুর্যোগ শেষ হওয়ার অপেক্ষা করা",
+          "example": "Nursing a sore hamstring, the striker had to sit out the second half."
+        }
+      ]
+    },
+    {
+      "headword": "Sit through",
+      "baseVerb": "sit",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stay seated until the end of a long, dull, or tiring event",
+          "meaningBn": "দীর্ঘ ও বিরক্তিকর অনুষ্ঠান শেষ পর্যন্ত ধৈর্য ধরে বসে থাকা",
+          "example": "Few viewers could sit through a four-hour speech without losing focus."
+        }
+      ]
+    },
+    {
+      "headword": "Sit up",
+      "baseVerb": "sit",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Rise from lying down to a sitting posture, or sit straight",
+          "meaningBn": "শোয়া অবস্থা থেকে উঠে বসা বা সোজা হয়ে বসা",
+          "example": "Sit up straight at your desk so you do not strain your lower back."
+        },
+        {
+          "meaningEn": "Stay awake late at night studying, working, or waiting",
+          "meaningBn": "রাত জেগে পড়াশোনা বা কারও জন্য অপেক্ষা করা",
+          "example": "She sat up until two in the morning polishing her admission essay."
+        }
+      ]
+    },
+    {
+      "headword": "Size up",
+      "baseVerb": "size",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Assess or judge a person, opponent, or situation carefully",
+          "meaningBn": "পরিস্থিতি বা প্রতিপক্ষের শক্তি-দুর্বলতা মেপে দেখা ও মূল্যায়ন করা",
+          "example": "Both chess grandmasters spent the opening minutes sizing each other up."
+        }
+      ]
+    },
+    {
+      "headword": "Skim through / over",
+      "baseVerb": "skim",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Read a book, article, or report quickly to grasp only the main points",
+          "meaningBn": "দ্রুত চোখ বুলিয়ে মূল ভাব বুঝে নেওয়া",
+          "example": "First skim through the entire passage before answering comprehension questions."
+        }
+      ]
+    },
+    {
+      "headword": "Slack off",
+      "baseVerb": "slack",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Put in less effort or become lazy; become less busy",
+          "meaningBn": "কাজে ঢিলেমি দেওয়া বা প্রচেষ্টা কমিয়ে দেওয়া",
+          "example": "Do not slack off after midterms; steady daily practice keeps concepts sharp."
+        }
+      ]
+    },
+    {
+      "headword": "Sleep in",
+      "baseVerb": "sleep",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stay asleep later in the morning than usual",
+          "meaningBn": "সকালে স্বাভাবিক সময়ের চেয়ে দেরি পর্যন্ত ঘুমানো",
+          "example": "After a demanding exam week, I love to sleep in on Friday mornings."
+        }
+      ]
+    },
+    {
+      "headword": "Sleep on",
+      "baseVerb": "sleep",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Delay making an important decision until the next day to think clearly",
+          "meaningBn": "গুরুত্বপূর্ণ সিদ্ধান্ত নেওয়ার আগে এক রাত ভেবে দেখার জন্য সময় নেওয়া",
+          "example": "It is a major career move; sleep on it tonight and tell me tomorrow."
+        }
+      ]
+    },
+    {
+      "headword": "Sleep over",
+      "baseVerb": "sleep",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stay overnight as a guest at someone else's home",
+          "meaningBn": "রাত যাপনের জন্য অন্যের বাসায় থাকা",
+          "example": "Because the storm flooded the roads, my cousin slept over at our apartment."
+        }
+      ]
+    },
+    {
+      "headword": "Slip away",
+      "baseVerb": "slip",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Leave quietly without being noticed",
+          "meaningBn": "নিঃশব্দে সবার অগোচরে সরে পড়া",
+          "example": "He slipped away from the noisy banquet before anyone noticed."
+        },
+        {
+          "meaningEn": "Pass quickly (of time or an opportunity)",
+          "meaningBn": "সময় বা সুযোগ দ্রুত হাতছাড়া হয়ে যাওয়া",
+          "example": "Summer vacations always seem to slip away far too quickly."
+        }
+      ]
+    },
+    {
+      "headword": "Slip out",
+      "baseVerb": "slip",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Leave a room quietly for a short while",
+          "meaningBn": "চুপিসারে কিছুক্ষণের জন্য বাইরে বের হওয়া",
+          "example": "She slipped out of the seminar hall to answer an urgent call."
+        },
+        {
+          "meaningEn": "Be spoken accidentally (of a secret or unguarded remark)",
+          "meaningBn": "অসাবধানতাবশত মুখ ফসকে গোপন কথা বেরিয়ে যাওয়া",
+          "example": "The secret destination slipped out during casual conversation."
+        }
+      ]
+    },
+    {
+      "headword": "Slip up",
+      "baseVerb": "slip",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make a careless mistake or oversight",
+          "meaningBn": "অসাবধানতাবশত ছোট বা বড় ভুল করে বসা",
+          "example": "Even seasoned proofreaders can slip up when working past midnight."
+        }
+      ]
+    },
+    {
+      "headword": "Slow down",
+      "baseVerb": "slow",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Reduce speed, activity, or pace",
+          "meaningBn": "গতি বা কাজের বেগ কমিয়ে আনা",
+          "example": "Slow down when approaching school zones and pedestrian crossings."
+        }
+      ]
+    },
+    {
+      "headword": "Smooth over",
+      "baseVerb": "smooth",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make a disagreement, difficulty, or awkwardness less serious",
+          "meaningBn": "বিরোধ, অস্বস্তি বা সমস্যা মিটিয়ে পরিস্থিতি শান্ত করা",
+          "example": "A sincere apology quickly smoothed over the misunderstanding."
+        }
+      ]
+    },
+    {
+      "headword": "Snap at",
+      "baseVerb": "snap",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Speak sharply and angrily to someone, or try to bite suddenly",
+          "meaningBn": "খিটখিটে বা রাগান্বিত সুরে ঝাঁঝিয়ে ওঠা; কামড়াতে তেড়ে আসা",
+          "example": "Exhausted from lack of sleep, he snapped at his assistant unfairly."
+        }
+      ]
+    },
+    {
+      "headword": "Snap out of",
+      "baseVerb": "snap",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Quickly shake off a bad mood, shock, or daydream",
+          "meaningBn": "হঠাৎ করে মন খারাপ, ঘোর বা আলস্য কাটিয়ে ওঠা",
+          "example": "Snap out of your gloom and start preparing for the next opportunity."
+        }
+      ]
+    },
+    {
+      "headword": "Snap up",
+      "baseVerb": "snap",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Buy or seize a bargain, job, or rare item eagerly and quickly",
+          "meaningBn": "সস্তা বা দুর্লভ সুযোগ তৎক্ষণাৎ লুফে নেওয়া",
+          "example": "Collectors snapped up all signed first-edition copies within minutes."
+        }
+      ]
+    },
+    {
+      "headword": "Sober up",
+      "baseVerb": "sober",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become calm, serious, and clear-headed (or recover from intoxication)",
+          "meaningBn": "নেশা কাটা বা গম্ভীর ও বাস্তববাদী হয়ে ওঠা",
+          "example": "Reading the actual hospital statistics sobered up the entire debate hall."
+        }
+      ]
+    },
+    {
+      "headword": "Sort out",
+      "baseVerb": "sort",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Organize, classify, or separate items into neat order",
+          "meaningBn": "আলাদা করা, গুছিয়ে রাখা বা শ্রেণিবদ্ধ করা",
+          "example": "It took quite a while to sort out all our luggage after the flight."
+        },
+        {
+          "meaningEn": "Resolve a problem, confusion, or dispute successfully",
+          "meaningBn": "জটিলতা বা সমস্যার সমাধান করা",
+          "example": "Let us meet tomorrow morning to sort out the scheduling conflict."
+        }
+      ]
+    },
+    {
+      "headword": "Sound out",
+      "baseVerb": "sound",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Cautiously ask someone's opinion before making a formal proposal",
+          "meaningBn": "আনুষ্ঠানিক প্রস্তাবের আগে কৌশলে কারও মনোভাব যাচাই করে নেওয়া",
+          "example": "The dean sounded out senior faculty before proposing the semester change."
+        }
+      ]
+    },
+    {
+      "headword": "Spark off",
+      "baseVerb": "spark",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Cause a sudden debate, protest, violence, or chain of events",
+          "meaningBn": "তীব্র বিতর্ক, বিক্ষোভ বা ঘটনার স্ফুলিঙ্গ জ্বালিয়ে দেওয়া",
+          "example": "The abrupt fare hike sparked off commuter protests across the city."
+        }
+      ]
+    },
+    {
+      "headword": "Speak for",
+      "baseVerb": "speak",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Represent the views of a group, or provide clear evidence (speak for itself)",
+          "meaningBn": "অন্যদের পক্ষে কথা বলা বা প্রমাণ হয়ে দাঁড়ানো",
+          "example": "Her consistently high grades and research papers speak for themselves."
+        }
+      ]
+    },
+    {
+      "headword": "Speak of",
+      "baseVerb": "speak",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Mention or talk about something, or demonstrate a quality",
+          "meaningBn": "উল্লেখ করা বা কোনো গুণের প্রমাণ দেওয়া",
+          "example": "There was no rain to speak of throughout the entire month of March."
+        }
+      ]
+    },
+    {
+      "headword": "Speak out (against)",
+      "baseVerb": "speak",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Express one's views publicly and courageously, especially in protest",
+          "meaningBn": "নির্ভীকভাবে প্রকাশ্যে মতামত বা প্রতিবাদ জানানো",
+          "example": "Brave journalists spoke out against illegal river encroachment."
+        }
+      ]
+    },
+    {
+      "headword": "Speak up",
+      "baseVerb": "speak",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Speak louder so everyone can hear clearly",
+          "meaningBn": "আরেকটু জোরে ও স্পষ্ট করে কথা বলা",
+          "example": "Could you speak up slightly? Those in the back row cannot hear."
+        },
+        {
+          "meaningEn": "Defend someone or state one's opinion openly (speak up for)",
+          "meaningBn": "কারও পক্ষে কথা বলা বা নির্ভয়ে মত প্রকাশ করা",
+          "example": "Good leaders speak up for vulnerable members of their community."
+        }
+      ]
+    },
+    {
+      "headword": "Spell out",
+      "baseVerb": "spell",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Explain something very clearly and in complete detail",
+          "meaningBn": "খুব স্পষ্টভাবে ও খুঁটিনাটিসহ ব্যাখ্যা করে দেওয়া",
+          "example": "The contract spells out every payment milestone to avoid future disputes."
+        }
+      ]
+    },
+    {
+      "headword": "Spin off",
+      "baseVerb": "spin",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Create a new independent company, product, or show from an existing one",
+          "meaningBn": "বিদ্যমান প্রতিষ্ঠান বা কর্মসূচি থেকে নতুন আলাদা শাখা বা পণ্য সৃষ্টি করা",
+          "example": "The university lab spun off a clean-energy startup after the patent was granted."
+        }
+      ]
+    },
+    {
+      "headword": "Split up",
+      "baseVerb": "split",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Divide a group or territory into smaller parts",
+          "meaningBn": "ছোট ছোট দলে বা অংশে বিভক্ত হওয়া বা করা",
+          "example": "Let us split up into four smaller teams to survey each neighborhood."
+        },
+        {
+          "meaningEn": "End a marriage or romantic relationship",
+          "meaningBn": "বিচ্ছেদ ঘটা বা আলাদা হয়ে যাওয়া",
+          "example": "After years of growing apart, the couple decided to split up amicably."
+        }
+      ]
+    },
+    {
+      "headword": "Spring from",
+      "baseVerb": "spring",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Originate or arise directly from a source or cause",
+          "meaningBn": "কোনো উৎস বা কারণ থেকে উৎপন্ন হওয়া",
+          "example": "Many grammatical mistakes spring from translating idioms word for word."
+        }
+      ]
+    },
+    {
+      "headword": "Spring into (action)",
+      "baseVerb": "spring",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Suddenly start taking decisive, energetic action",
+          "meaningBn": "তাৎক্ষণিকভাবে দ্রুত পদক্ষেপ বা ব্যবস্থা নেওয়া শুরু করা",
+          "example": "As soon as the alarm rang, the emergency response crew sprang into action."
+        }
+      ]
+    },
+    {
+      "headword": "Spring up",
+      "baseVerb": "spring",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Appear or develop suddenly and rapidly in large numbers",
+          "meaningBn": "হঠাৎ ও দ্রুত গজিয়ে ওঠা বা গড়ে ওঠা",
+          "example": "Dozens of neighborhood bookshops sprang up near the metro stations."
+        }
+      ]
+    },
+    {
+      "headword": "Spur on",
+      "baseVerb": "spur",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Encourage or motivate someone to try harder",
+          "meaningBn": "আরও উদ্যম ও প্রচেষ্টা চালাতে অনুপ্রাণিত ও উৎসাহিত করা",
+          "example": "Loud cheers from the home crowd spurred the runners on in the final lap."
+        }
+      ]
+    },
+    {
+      "headword": "Square up (to)",
+      "baseVerb": "square",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Confront a difficult problem or opponent courageously",
+          "meaningBn": "সাহস নিয়ে কঠিন সমস্যা বা প্রতিপক্ষের মুখোমুখি হওয়া",
+          "example": "It is time to square up to the budget deficit rather than deferring it."
+        },
+        {
+          "meaningEn": "Settle a bill or debt between friends",
+          "meaningBn": "পাওনা বা হিসাব চুকিয়ে ফেলা",
+          "example": "Let me square up with you for yesterday's train tickets."
+        }
+      ]
+    },
+    {
+      "headword": "Stamp out",
+      "baseVerb": "stamp",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Eliminate a bad practice, disease, or crime completely",
+          "meaningBn": "ক্ষতিকর প্রথা, রোগ বা অপরাধ সম্পূর্ণভাবে নির্মূল করা",
+          "example": "Strict auditing helped stamp out ghost payroll entries in the department."
+        }
+      ]
+    },
+    {
+      "headword": "Stand against",
+      "baseVerb": "stand",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Oppose or resist someone or a force firmly",
+          "meaningBn": "বিরুদ্ধে দাঁড়ানো বা দৃঢ়ভাবে প্রতিরোধ করা",
+          "example": "United citizens stood firmly against corruption and injustice."
+        }
+      ]
+    },
+    {
+      "headword": "Stand aside",
+      "baseVerb": "stand",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Step out of the way, or resign/decline to interfere so another can act",
+          "meaningBn": "পথ ছেড়ে সরে দাঁড়ানো বা অন্যের জন্য পদ/দায়িত্ব ছেড়ে দেওয়া",
+          "example": "The senior director stood aside so younger leaders could take charge."
+        }
+      ]
+    },
+    {
+      "headword": "Stand by",
+      "baseVerb": "stand",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Support and remain loyal to someone in difficulty",
+          "meaningBn": "বিপদে পাশে থাকা, সাহায্য করা বা সমর্থন করা",
+          "example": "My parents always stand by my honest decisions."
+        },
+        {
+          "meaningEn": "Be ready and waiting to act in an emergency",
+          "meaningBn": "জরুরি প্রয়োজনে সাড়া দিতে প্রস্তুত থাকা",
+          "example": "Medical teams stood by near the stadium throughout the marathon."
+        },
+        {
+          "meaningEn": "Stick to a promise, statement, or principle (stand by one's word)",
+          "meaningBn": "নিজের কথা বা প্রতিশ্রুতিতে অটল থাকা",
+          "example": "Despite fierce criticism, the editor stood by his published findings."
+        },
+        {
+          "meaningEn": "Watch passively without helping",
+          "meaningBn": "হস্তক্ষেপ না করে নীরব দর্শক হয়ে দাঁড়িয়ে থাকা",
+          "example": "How could anyone stand by and watch an elderly traveler struggle alone?"
+        }
+      ]
+    },
+    {
+      "headword": "Stand down",
+      "baseVerb": "stand",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Resign from an official post, withdraw as a candidate, or leave a witness box",
+          "meaningBn": "পদ থেকে সরে দাঁড়ানো বা প্রার্থিতা প্রত্যাহার করা",
+          "example": "After two terms, the club president decided to stand down."
+        }
+      ]
+    },
+    {
+      "headword": "Stand for",
+      "baseVerb": "stand",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Represent or symbolize (of an abbreviation or emblem)",
+          "meaningBn": "প্রতীক বা সংক্ষিপ্ত রূপ হিসেবে কোনো অর্থ প্রকাশ করা",
+          "example": "In postal addresses, P.O. stands for Post Office."
+        },
+        {
+          "meaningEn": "Contest an election as a candidate",
+          "meaningBn": "নির্বাচনে প্রার্থী হিসেবে প্রতিদ্বন্দ্বিতা করা",
+          "example": "She stood for president of the student union and won comfortably."
+        },
+        {
+          "meaningEn": "Tolerate or put up with something unacceptable (usually negative)",
+          "meaningBn": "অন্যায় বা অগ্রহণযোগ্য আচরণ সহ্য করা",
+          "example": "The principal declared he would not stand for bullying on campus."
+        }
+      ]
+    },
+    {
+      "headword": "Stand in (for)",
+      "baseVerb": "stand",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Temporarily replace or substitute for an absent colleague",
+          "meaningBn": "কারও অনুপস্থিতিতে সাময়িকভাবে তাঁর স্থলাভিষিক্ত হয়ে কাজ করা",
+          "example": "Dr. Hasan stood in for the head of department during the medical conference."
+        }
+      ]
+    },
+    {
+      "headword": "Stand off",
+      "baseVerb": "stand",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Keep at a distance or temporarily lay off employees",
+          "meaningBn": "দূরত্ব বজায় রাখা বা সাময়িকভাবে কর্মী অব্যাহতি দেওয়া",
+          "example": "Coast guard vessels stood off half a mile from the shallow reef."
+        }
+      ]
+    },
+    {
+      "headword": "Stand out",
+      "baseVerb": "stand",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Be noticeably prominent, conspicuous, or far better than others",
+          "meaningBn": "বিশিষ্ট হওয়া বা সবার মাঝে আলাদাভাবে চোখে পড়া",
+          "example": "His meticulous research work stands out clearly from that of his peers."
+        }
+      ]
+    },
+    {
+      "headword": "Stand over",
+      "baseVerb": "stand",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Be postponed or held over for consideration at a later meeting",
+          "meaningBn": "পরবর্তী সভার জন্য স্থগিত বা মুলতবি থাকা",
+          "example": "Let this agenda item stand over until our next board meeting."
+        },
+        {
+          "meaningEn": "Watch someone closely while they work",
+          "meaningBn": "কাজ করার সময় মাথার ওপর দাঁড়িয়ে তদারকি করা",
+          "example": "Creative workers dislike having a supervisor stand over them constantly."
+        }
+      ]
+    },
+    {
+      "headword": "Stand to",
+      "baseVerb": "stand",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Stick firmly to a promise or agreement",
+          "meaningBn": "প্রতিশ্রুতি বা চুক্তিতে অটল থাকা",
+          "example": "A person of integrity always stands to his word."
+        },
+        {
+          "meaningEn": "Be logical and obvious (stand to reason)",
+          "meaningBn": "যুক্তিসংগত ও স্পষ্ট হওয়া",
+          "example": "It stands to reason that regular mock tests reduce exam anxiety."
+        },
+        {
+          "meaningEn": "Be likely to win or lose something (stand to gain/lose)",
+          "meaningBn": "লাভ বা ক্ষতির সম্ভাবনায় থাকা",
+          "example": "Local growers stand to gain considerably from lower cold-storage fees."
+        }
+      ]
+    },
+    {
+      "headword": "Stand up",
+      "baseVerb": "stand",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Rise to one's feet from a sitting or lying position",
+          "meaningBn": "উঠে দাঁড়ানো",
+          "example": "All attendees stood up respectfully as the national anthem began."
+        },
+        {
+          "meaningEn": "Remain valid or hold true under scrutiny (stand up in court / under test)",
+          "meaningBn": "যাচাই-বাছাই বা আদালতে টিকে থাকা",
+          "example": "Weak circumstantial rumors rarely stand up in a court of law."
+        },
+        {
+          "meaningEn": "Fail to keep a planned appointment with someone",
+          "meaningBn": "কথা দিয়ে দেখা করতে না এসে কাউকে বসিয়ে রাখা",
+          "example": "He waited forty minutes at the cafe before realizing he had been stood up."
+        }
+      ]
+    },
+    {
+      "headword": "Stand up for",
+      "baseVerb": "stand",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Defend, support, or speak in favor of someone or a principle",
+          "meaningBn": "কারও পক্ষে দৃঢ়ভাবে দাঁড়ানো বা অধিকার রক্ষা করা",
+          "example": "The strong have a moral duty to stand up for the weak."
+        }
+      ]
+    },
+    {
+      "headword": "Stand up to",
+      "baseVerb": "stand",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Resist a bully, authority, or unfair treatment bravely",
+          "meaningBn": "অন্যায় বা শক্তির বিরুদ্ধে বুক চিতিয়ে রুখে দাঁড়ানো",
+          "example": "It takes real courage to stand up to intimidation in the workplace."
+        },
+        {
+          "meaningEn": "Withstand heavy wear, weather, or rough use",
+          "meaningBn": "চাপ, আবহাওয়া বা দীর্ঘ ব্যবহারে টিকে থাকা",
+          "example": "Well-bound hardcover books stand up to years of daily library use."
+        }
+      ]
+    },
+    {
+      "headword": "Start off",
+      "baseVerb": "start",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Begin a journey, speech, or career",
+          "meaningBn": "যাত্রা, বক্তব্য বা কর্মজীবন শুরু করা",
+          "example": "She started off her career as a junior reporter at a daily newspaper."
+        }
+      ]
+    },
+    {
+      "headword": "Start out",
+      "baseVerb": "start",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Begin life, a venture, or a journey with a particular aim",
+          "meaningBn": "প্রাথমিকভাবে যাত্রা বা উদ্যোগ শুরু করা",
+          "example": "The publishing house started out in a single rented room in Dhaka."
+        }
+      ]
+    },
+    {
+      "headword": "Start over",
+      "baseVerb": "start",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Begin something again from the very beginning",
+          "meaningBn": "ভুল বা বাধার পর একেবারে শুরু থেকে নতুন করে আরম্ভ করা",
+          "example": "After losing the unsaved file, he took a breath and started over."
+        }
+      ]
+    },
+    {
+      "headword": "Start up",
+      "baseVerb": "start",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Launch a new business or turn on an engine/machine",
+          "meaningBn": "নতুন ব্যবসা বা প্রতিষ্ঠান চালু করা; ইঞ্জিন বা যন্ত্র চালু করা",
+          "example": "Two engineering graduates pooled their savings to start up a software studio."
+        }
+      ]
+    },
+    {
+      "headword": "Stay away (from)",
+      "baseVerb": "stay",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Avoid going near a place, person, or harmful habit",
+          "meaningBn": "কোনো স্থান, ব্যক্তি বা বদঅভ্যাস থেকে দূরে থাকা",
+          "example": "Doctors warned visitors to stay away from the quarantine ward."
+        }
+      ]
+    },
+    {
+      "headword": "Stay in",
+      "baseVerb": "stay",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Remain indoors at home instead of going out",
+          "meaningBn": "বাইরে না গিয়ে ঘরের ভেতরে থাকা",
+          "example": "Because of the thunderstorm, we decided to stay in and read."
+        }
+      ]
+    },
+    {
+      "headword": "Stay on",
+      "baseVerb": "stay",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Continue working, studying, or staying at a place longer than planned",
+          "meaningBn": "পূর্বনির্ধারিত সময়ের চেয়ে বেশি সময় থেকে যাওয়া",
+          "example": "After completing her internship, she stayed on as a full-time analyst."
+        }
+      ]
+    },
+    {
+      "headword": "Stay out",
+      "baseVerb": "stay",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Remain outside home late, or avoid getting involved in a dispute",
+          "meaningBn": "রাত পর্যন্ত বাইরে থাকা বা ঝামেলার বাইরে থাকা",
+          "example": "Keep a neutral tone and stay out of office gossip."
+        }
+      ]
+    },
+    {
+      "headword": "Stay over",
+      "baseVerb": "stay",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Spend the night at someone else's home or a hotel",
+          "meaningBn": "রাত কাটানোর জন্য কোথাও অবস্থান করা",
+          "example": "Since the last bus had left, we stayed over at my uncle's house."
+        }
+      ]
+    },
+    {
+      "headword": "Stay up",
+      "baseVerb": "stay",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Remain awake past one's usual bedtime",
+          "meaningBn": "ঘুমোতে না গিয়ে রাত জাগা",
+          "example": "Do not stay up too late before tomorrow's morning examination."
+        }
+      ]
+    },
+    {
+      "headword": "Steer clear of",
+      "baseVerb": "steer",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Carefully avoid someone or something troublesome or dangerous",
+          "meaningBn": "ঝুঁকিপূর্ণ বা ঝামেলাপূর্ণ ব্যক্তি ও পরিস্থিতি সচেতনভাবে এড়িয়ে চলা",
+          "example": "Wise investors steer clear of schemes promising unrealistically high returns."
+        }
+      ]
+    },
+    {
+      "headword": "Stem from",
+      "baseVerb": "stem",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Originate from or be caused by something earlier",
+          "meaningBn": "কোনো মূল কারণ বা উৎস থেকে উদ্ভূত হওয়া",
+          "example": "Most urban traffic bottlenecks stem from poor lane discipline and illegal parking."
+        }
+      ]
+    },
+    {
+      "headword": "Step aside",
+      "baseVerb": "step",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Move out of someone's path, or resign from a leadership role",
+          "meaningBn": "সরে দাঁড়িয়ে পথ দেওয়া বা স্বেচ্ছায় পদ থেকে সরে আসা",
+          "example": "The chairperson stepped aside temporarily while the inquiry was underway."
+        }
+      ]
+    },
+    {
+      "headword": "Step back",
+      "baseVerb": "step",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Pause and detach oneself briefly to view a situation objectively",
+          "meaningBn": "একটু পিছিয়ে এসে নিরপেক্ষভাবে পুরো পরিস্থিতি পর্যালোচনা করা",
+          "example": "Sometimes you must step back from daily stress to see the bigger picture."
+        }
+      ]
+    },
+    {
+      "headword": "Step down",
+      "baseVerb": "step",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Resign or retire from an official post or position of authority",
+          "meaningBn": "দায়িত্ব বা পদ থেকে পদত্যাগ করে সরে দাঁড়ানো",
+          "example": "After twelve years of service, the chief justice stepped down gracefully."
+        }
+      ]
+    },
+    {
+      "headword": "Step in",
+      "baseVerb": "step",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Intervene in a dispute or crisis to help resolve it",
+          "meaningBn": "বিবাদ বা সংকটে হস্তক্ষেপ করে এগিয়ে আসা",
+          "example": "The central bank stepped in to stabilize liquidity in smaller lenders."
+        },
+        {
+          "meaningEn": "Act as a replacement when someone drops out",
+          "meaningBn": "কারও জায়গায় স্থলাভিষিক্ত হয়ে দায়িত্ব নেওয়া",
+          "example": "When the lead speaker fell ill, her colleague stepped in at short notice."
+        }
+      ]
+    },
+    {
+      "headword": "Step out",
+      "baseVerb": "step",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Leave a room or office briefly for a short errand",
+          "meaningBn": "অল্প সময়ের জন্য বাইরে বের হওয়া",
+          "example": "Mr. Karim just stepped out for tea and will return in five minutes."
+        }
+      ]
+    },
+    {
+      "headword": "Step up",
+      "baseVerb": "step",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Increase the speed, amount, or intensity of an effort",
+          "meaningBn": "প্রচেষ্টা, গতি বা কার্যক্রম জোরদার করা",
+          "example": "Traffic police stepped up highway patrols ahead of the Eid travel rush."
+        },
+        {
+          "meaningEn": "Come forward willingly to take responsibility in a crisis",
+          "meaningBn": "সংকটের মুহূর্তে দায়িত্ব নিতে এগিয়ে আসা",
+          "example": "Local youth clubs stepped up to distribute emergency rations."
+        }
+      ]
+    },
+    {
+      "headword": "Stick around",
+      "baseVerb": "stick",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Remain in a place waiting for someone or something (informal)",
+          "meaningBn": "কারও বা কোনো কিছুর অপেক্ষায় আশপাশে থেকে যাওয়া",
+          "example": "Stick around after the lecture if you want to ask the guest speaker questions."
+        }
+      ]
+    },
+    {
+      "headword": "Stick at",
+      "baseVerb": "stick",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Keep working hard at something difficult without giving up",
+          "meaningBn": "ধৈর্য ধরে কঠিন কাজে লেগে থাকা",
+          "example": "If you stick at daily reading, your comprehension speed will double."
+        }
+      ]
+    },
+    {
+      "headword": "Stick by",
+      "baseVerb": "stick",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stay loyal and supportive to someone during hard times",
+          "meaningBn": "দুঃসময়ে কারও পাশে অবিচলভাবে থাকা",
+          "example": "True friends stick by you long after applause fades."
+        }
+      ]
+    },
+    {
+      "headword": "Stick out",
+      "baseVerb": "stick",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Protrude beyond a surface or edge",
+          "meaningBn": "বাইরের দিকে বের হয়ে বা উঁচু হয়ে থাকা",
+          "example": "Hammer down that rusty nail sticking out from the wooden bench."
+        },
+        {
+          "meaningEn": "Be easily noticeable or stand out sharply",
+          "meaningBn": "সবার মাঝে স্পষ্টভাবে চোখে পড়া",
+          "example": "A bright red jacket sticks out immediately in a monochrome crowd."
+        }
+      ]
+    },
+    {
+      "headword": "Stick to",
+      "baseVerb": "stick",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Adhere strictly to a promise, schedule, diet, or topic",
+          "meaningBn": "নীতি, পরিকল্পনা, প্রতিশ্রুতি বা বিষয়ে অটল থাকা",
+          "example": "Please stick to the main agenda so we finish before noon."
+        }
+      ]
+    },
+    {
+      "headword": "Stick together",
+      "baseVerb": "stick",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Remain united and support one another in difficulty",
+          "meaningBn": "একসাথে ঐক্যবদ্ধ থাকা ও একে অপরকে সমর্থন করা",
+          "example": "In an unfamiliar city, our travel group made sure to stick together."
+        }
+      ]
+    },
+    {
+      "headword": "Stick up for",
+      "baseVerb": "stick",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Defend or speak in support of someone being unfairly criticized",
+          "meaningBn": "কারও পক্ষ নিয়ে সমর্থন করা বা রক্ষা করা",
+          "example": "Always stick up for classmates who are treated unfairly."
+        }
+      ]
+    },
+    {
+      "headword": "Stir up",
+      "baseVerb": "stir",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Deliberately provoke trouble, anger, or strong emotions",
+          "meaningBn": "উত্তেজনা, অশান্তি বা ক্ষোভ উসকে দেওয়া",
+          "example": "Inflammatory rumors only stir up needless tension in the neighborhood."
+        }
+      ]
+    },
+    {
+      "headword": "Stock up (on)",
+      "baseVerb": "stock",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Buy a large supply of goods for future use",
+          "meaningBn": "ভবিষ্যতের জন্য পর্যাপ্ত সামগ্রী কিনে মজুত করা",
+          "example": "Islanders stocked up on drinking water and batteries ahead of the cyclone."
+        }
+      ]
+    },
+    {
+      "headword": "Stop by / in",
+      "baseVerb": "stop",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make a brief casual visit while on the way somewhere",
+          "meaningBn": "যাওয়ার পথে অল্প সময়ের জন্য দেখা করে যাওয়া",
+          "example": "Stop by my office this afternoon to collect the signed recommendation letter."
+        }
+      ]
+    },
+    {
+      "headword": "Stop off",
+      "baseVerb": "stop",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Break a long journey briefly at an intermediate place",
+          "meaningBn": "দীর্ঘ যাত্রার মাঝে কোনো স্থানে স্বল্প বিরতি নেওয়া",
+          "example": "We stopped off in Cumilla for lunch before driving on to Chattogram."
+        }
+      ]
+    },
+    {
+      "headword": "Stop over",
+      "baseVerb": "stop",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stay at an intermediate city for a night or between connecting flights",
+          "meaningBn": "যাত্রাপথে মধ্যবর্তী কোনো শহরে সাময়িক যাত্রাবিরতি করা",
+          "example": "Our flight to London stopped over in Doha for three hours."
+        }
+      ]
+    },
+    {
+      "headword": "Strike back",
+      "baseVerb": "strike",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Retaliate against an attack or criticism",
+          "meaningBn": "পাল্টা আঘাত করা বা প্রতিশোধ নেওয়া",
+          "example": "After conceding an early goal, the visitors struck back within five minutes."
+        }
+      ]
+    },
+    {
+      "headword": "Strike down",
+      "baseVerb": "strike",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Invalidate or abolish a law or rule (by a court)",
+          "meaningBn": "আদালত কর্তৃক কোনো আইন বা বিধি বাতিল ঘোষণা করা",
+          "example": "The Supreme Court struck down the arbitrary regulation as unconstitutional."
+        },
+        {
+          "meaningEn": "Kill or seriously incapacitate someone suddenly (passive: struck down)",
+          "meaningBn": "হঠাৎ অসুস্থতা বা আঘাতে কাবু হওয়া",
+          "example": "Many rural workers were struck down by severe heatstroke in May."
+        }
+      ]
+    },
+    {
+      "headword": "Strike off",
+      "baseVerb": "strike",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Remove a name officially from a roll, register, or list",
+          "meaningBn": "তালিকা বা নিবন্ধন থেকে নাম কেটে বাদ দেওয়া",
+          "example": "His name has been struck off the membership register for non-payment."
+        },
+        {
+          "meaningEn": "Cut off or sever with a blow",
+          "meaningBn": "আঘাত করে কেটে বিচ্ছিন্ন করা",
+          "example": "In Greek myth, Hercules struck off the Hydra's heads with his club."
+        }
+      ]
+    },
+    {
+      "headword": "Strike out",
+      "baseVerb": "strike",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Cross out written words with a line",
+          "meaningBn": "লেখা কলম দিয়ে কেটে বাদ দেওয়া",
+          "example": "Strike out any redundant adjectives to make your prose sharper."
+        },
+        {
+          "meaningEn": "Set off boldly in a new direction, or fail after three tries",
+          "meaningBn": "নতুন ও স্বাধীন পথে যাত্রা শুরু করা বা প্রচেষ্টায় ব্যর্থ হওয়া",
+          "example": "At twenty-five, she struck out on her own to launch an independent press."
+        }
+      ]
+    },
+    {
+      "headword": "Strike up",
+      "baseVerb": "strike",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Begin a conversation, friendship, or piece of music spontaneously",
+          "meaningBn": "হঠাৎ আলাপ, বন্ধুত্ব বা গান শুরু করা",
+          "example": "While waiting at the platform, he struck up a lively conversation with a poet."
+        }
+      ]
+    },
+    {
+      "headword": "String along",
+      "baseVerb": "string",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Deceive someone over a long period with false promises",
+          "meaningBn": "মিথ্যা আশ্বাস দিয়ে দীর্ঘদিন কাউকে ঘোরানো বা প্রতারণা করা",
+          "example": "The unreliable contractor strung the homeowners along for six months."
+        }
+      ]
+    },
+    {
+      "headword": "Stumble across / on / upon",
+      "baseVerb": "stumble",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Discover something or meet someone purely by accident",
+          "meaningBn": "দৈবক্রমে বা হঠাৎ করে কোনো কিছু খুঁজে পাওয়া",
+          "example": "While reorganizing the basement, I stumbled across my grandfather's diary."
+        }
+      ]
+    },
+    {
+      "headword": "Sum up",
+      "baseVerb": "sum",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Summarize the main points concisely at the end",
+          "meaningBn": "সংক্ষেপে মূল বক্তব্যের সারসংক্ষেপ তুলে ধরা",
+          "example": "In her closing remarks, the chair summed up the three key policy proposals."
+        }
+      ]
+    },
+    {
+      "headword": "Swear by",
+      "baseVerb": "swear",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Have complete faith in the effectiveness or reliability of something",
+          "meaningBn": "কোনো কিছুর কার্যকারিতা বা নির্ভরযোগ্যতার ওপর পূর্ণ আস্থা রাখা",
+          "example": "Many top exam scorers swear by spaced repetition for long-term retention."
+        }
+      ]
+    },
+    {
+      "headword": "Swear in",
+      "baseVerb": "swear",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Administer an official oath of office to someone",
+          "meaningBn": "শপথবাক্য পাঠ করিয়ে আনুষ্ঠানিকভাবে দায়িত্ব অর্পণ করা",
+          "example": "The newly elected members of the council were sworn in yesterday morning."
+        }
+      ]
+    },
+    {
+      "headword": "Sweep aside",
+      "baseVerb": "sweep",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Dismiss objections or defeat opponents effortlessly",
+          "meaningBn": "আপত্তি তুচ্ছ করে উড়িয়ে দেওয়া বা প্রতিপক্ষকে অনায়াসে পরাজিত করা",
+          "example": "The visiting champions swept aside every obstacle on their way to the final."
+        }
+      ]
+    },
+    {
+      "headword": "Sweep away",
+      "baseVerb": "sweep",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Carry away or destroy completely (by flood, wind, or reform)",
+          "meaningBn": "ভাসিয়ে নিয়ে যাওয়া বা পুরোনো প্রথা সম্পূর্ণ মুছে ফেলা",
+          "example": "Flash floods swept away three temporary wooden footbridges overnight."
+        }
+      ]
+    },
+    {
+      "headword": "Switch off",
+      "baseVerb": "switch",
+      "letter": "S",
+      "inMasterEnglish": true,
+      "senses": [
+        {
+          "meaningEn": "Turn off an electrical appliance, light, or engine",
+          "meaningBn": "সুইচ টিপে বৈদ্যুতিক যন্ত্র, আলো বা পাখা বন্ধ করা",
+          "example": "Before leaving the classroom, please switch off all lights and ceiling fans."
+        },
+        {
+          "meaningEn": "Stop paying attention or relax mentally after work",
+          "meaningBn": "মনোযোগ সরিয়ে নেওয়া বা কাজের পর মানসিকভাবে বিশ্রাম নেওয়া",
+          "example": "Halfway through the monotonous lecture, several students switched off."
+        }
+      ]
+    },
+    {
+      "headword": "Switch on",
+      "baseVerb": "switch",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Turn on a light, fan, television, or electrical device",
+          "meaningBn": "সুইচ অন করে আলো বা বৈদ্যুতিক যন্ত্র চালু করা",
+          "example": "Switch on the desk lamp so you do not strain your eyes while reading."
+        }
+      ]
+    },
+    {
+      "headword": "Switch over (to)",
+      "baseVerb": "switch",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Change completely from one system, method, product, or channel to another",
+          "meaningBn": "একটি পদ্ধতি, ব্যবস্থা, পণ্য বা চ্যানেল ছেড়ে সম্পূর্ণভাবে অন্যটিতে স্থানান্তরিত হওয়া",
+          "example": "Many rural schools have switched over to solar power to ensure steady electricity."
+        }
+      ]
+    },
+    {
+      "headword": "Saddle (sb) with",
+      "baseVerb": "saddle",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Burden someone unfairly with a heavy debt, chore, or unpleasant responsibility",
+          "meaningBn": "কারও ঘাড়ে অন্যায়ভাবে বাড়তি ঋণ, কঠিন কাজ বা ঝামেলার বোঝা চাপিয়ে দেওয়া",
+          "example": "Poor planning saddled the incoming team with months of avoidable cleanup."
+        }
+      ]
+    },
+    {
+      "headword": "Save up (for)",
+      "baseVerb": "save",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Put money aside gradually over time to buy something specific",
+          "meaningBn": "নির্দিষ্ট কিছু কেনার জন্য ধীরে ধীরে টাকা জমানো",
+          "example": "She saved up for eight months to buy a reliable laptop for university."
+        }
+      ]
+    },
+    {
+      "headword": "Scope out",
+      "baseVerb": "scope",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Examine or inspect a place, market, or situation beforehand to assess it",
+          "meaningBn": "আগাম পরিস্থিতি, স্থান বা সুযোগ সরেজমিনে পর্যবেক্ষণ করে যাচাই করা",
+          "example": "Let us scope out the conference hall tomorrow to check seating and acoustics."
+        }
+      ]
+    },
+    {
+      "headword": "Scrape together / up",
+      "baseVerb": "scrape",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Manage with difficulty to collect enough money or resources from small sources",
+          "meaningBn": "নানা দিক থেকে কষ্ট করে কোনোমতে টাকা বা রসদ জোগাড় করা",
+          "example": "The student club barely scraped together enough funds to print the magazine."
+        }
+      ]
+    },
+    {
+      "headword": "Screen out",
+      "baseVerb": "screen",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Filter out unsuitable candidates, spam, or harmful interference",
+          "meaningBn": "যাচাই-বাছাই করে অযোগ্য প্রার্থী, স্প্যাম বা ক্ষতিকর উপাদান বাদ দেওয়া",
+          "example": "Automated filters screen out most phishing emails before they reach your inbox."
+        }
+      ]
+    },
+    {
+      "headword": "Screw up",
+      "baseVerb": "screw",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make a bad mistake or mishandle something seriously (informal)",
+          "meaningBn": "বড় ধরনের ভুল করে কাজ পণ্ড করে ফেলা",
+          "example": "One missed decimal point can screw up the entire engineering calculation."
+        },
+        {
+          "meaningEn": "Gather or summon one's courage (screw up one's courage)",
+          "meaningBn": "মনের জোর ও সাহস সঞ্চয় করা",
+          "example": "He finally screwed up the courage to ask the director for constructive feedback."
+        }
+      ]
+    },
+    {
+      "headword": "Scroll through",
+      "baseVerb": "scroll",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Move text, photos, or posts up or down on a screen to read or browse",
+          "meaningBn": "মোবাইল বা কম্পিউটারের পর্দায় লেখা বা পোস্ট ওপর-নিচ করে দেখা",
+          "example": "Do not spend midnight hours scrolling through social feeds before an exam."
+        }
+      ]
+    },
+    {
+      "headword": "Sell (sb) on (sth)",
+      "baseVerb": "sell",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Persuade someone enthusiastically of the value or benefit of an idea or product",
+          "meaningBn": "কারও কাছে কোনো ধারণা বা পরিকল্পনার উপকারিতা তুলে ধরে তাঁকে পুরোপুরি রাজি করানো",
+          "example": "It did not take long to sell the faculty on interactive weekly quizzes."
+        }
+      ]
+    },
+    {
+      "headword": "Shape up",
+      "baseVerb": "shape",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Develop in a promising way toward a positive result",
+          "meaningBn": "ভালো ও আশাব্যঞ্জক রূপ ধারণ করে এগিয়ে চলা",
+          "example": "With two new libraries added, the web platform is shaping up nicely."
+        },
+        {
+          "meaningEn": "Improve one's behavior, work ethic, or physical fitness",
+          "meaningBn": "আচরণ, কাজের মান বা শারীরিক ফিটনেস উন্নত করা",
+          "example": "The coach warned slackers to shape up or lose their starting spots."
+        }
+      ]
+    },
+    {
+      "headword": "Shell out",
+      "baseVerb": "shell",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Pay a large or unwelcome sum of money (informal)",
+          "meaningBn": "বড় অঙ্কের টাকা গুনতে বা খরচ করতে বাধ্য হওয়া",
+          "example": "Commuters had to shell out double fares during the transport strike."
+        }
+      ]
+    },
+    {
+      "headword": "Shift away (from)",
+      "baseVerb": "shift",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Move gradually away from an outdated method, habit, or reliance",
+          "meaningBn": "পুরোনো পদ্ধতি, অভ্যাস বা নির্ভরতা থেকে ধীরে ধীরে সরে আসা",
+          "example": "Modern classrooms are shifting away from rote memorization toward active recall."
+        }
+      ]
+    },
+    {
+      "headword": "Shop around",
+      "baseVerb": "shop",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Compare prices, features, and quality across several sellers before buying",
+          "meaningBn": "কেনার আগে বিভিন্ন দোকান বা বিক্রেতার কাছে দাম ও মান যাচাই করে দেখা",
+          "example": "Always shop around at three or four bookstores before buying costly reference sets."
+        }
+      ]
+    },
+    {
+      "headword": "Shore up",
+      "baseVerb": "shore",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Strengthen or support a weak wall, argument, or financial position",
+          "meaningBn": "দুর্বল কাঠামো, যুক্তি বা অর্থনৈতিক অবস্থাকে ঠেকা দিয়ে মজবুত করা",
+          "example": "Emergency floodwalls were built to shore up the eroding river embankment."
+        }
+      ]
+    },
+    {
+      "headword": "Short out",
+      "baseVerb": "short",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Stop working because of an accidental electrical short circuit",
+          "meaningBn": "বৈদ্যুতিক শর্ট সার্কিটের কারণে যন্ত্র বা লাইন অচল হয়ে যাওয়া",
+          "example": "Rainwater leaking into the junction box caused the corridor lights to short out."
+        }
+      ]
+    },
+    {
+      "headword": "Shrink back (from)",
+      "baseVerb": "shrink",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Pull back instinctively in fear, shyness, or reluctance",
+          "meaningBn": "ভয়, সঙ্কোচ বা অনীহায় পিছিয়ে আসা",
+          "example": "Brave reformers never shrink back from speaking uncomfortable truths."
+        }
+      ]
+    },
+    {
+      "headword": "Sift through",
+      "baseVerb": "sift",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Examine a large pile of documents, clues, or data carefully to find key items",
+          "meaningBn": "বিপুল কাগজপত্র বা তথ্য মনোযোগ দিয়ে ঘেঁটে প্রয়োজনীয় অংশ আলাদা করা",
+          "example": "Editors sifted through four hundred submissions to select the best twenty essays."
+        }
+      ]
+    },
+    {
+      "headword": "Skimp on",
+      "baseVerb": "skimp",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Spend or use too little money, time, or quality material on something important",
+          "meaningBn": "গুরুত্বপূর্ণ কাজে কার্পণ্য করে সময়, অর্থ বা মান কমিয়ে ফেলা",
+          "example": "Never skimp on sleep or safety gear just to save a little time or money."
+        }
+      ]
+    },
+    {
+      "headword": "Sleep off",
+      "baseVerb": "sleep",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Recover from fatigue, a headache, or jet lag by sleeping",
+          "meaningBn": "ঘুমিয়ে ক্লান্তি, মাথাব্যথা বা অবসাদ দূর করা",
+          "example": "After the overnight flight from London, he slept off his jet lag all afternoon."
+        }
+      ]
+    },
+    {
+      "headword": "Slim down",
+      "baseVerb": "slim",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Lose excess body weight through diet and exercise",
+          "meaningBn": "অতিরিক্ত ওজন কমিয়ে শরীর ছিপছিপে করা",
+          "example": "Daily brisk walks helped him slim down steadily over four months."
+        },
+        {
+          "meaningEn": "Make a budget, menu, or organization smaller and more efficient",
+          "meaningBn": "বাজেট, তালিকা বা কাঠামো সংক্ষিপ্ত ও কার্যকর করা",
+          "example": "We slimmed down the cluttered menu so learners find courses in one click."
+        }
+      ]
+    },
+    {
+      "headword": "Slip on",
+      "baseVerb": "slip",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Put on shoes, sandals, or a light jacket quickly and easily",
+          "meaningBn": "ঝটপট ও অনায়াসে স্যান্ডেল, জুতা বা হালকা জ্যাকেট গলিয়ে নেওয়া",
+          "example": "Slip on your sandals and come out to the balcony to watch the rainbow."
+        }
+      ]
+    },
+    {
+      "headword": "Smooth out",
+      "baseVerb": "smooth",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Remove wrinkles or bumps, or fix minor glitches in a process or plan",
+          "meaningBn": "ভাঁজ সমান করা বা কাজের ছোটখাটো ত্রুটি-বিচ্যুতি দূর করে মসৃণ করা",
+          "example": "A quick dry run helped smooth out two timing glitches before the live event."
+        }
+      ]
+    },
+    {
+      "headword": "Sneak in",
+      "baseVerb": "sneak",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Enter a room or event quietly without being noticed, or slip in an extra remark",
+          "meaningBn": "কারও নজরে না পড়ে চুপিসারে ভেতরে ঢোকা বা কৌশলে কিছু যোগ করা",
+          "example": "Latecomers tried to sneak in through the back door without disturbing the speaker."
+        }
+      ]
+    },
+    {
+      "headword": "Sneak out",
+      "baseVerb": "sneak",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Leave a place secretly and quietly so nobody sees",
+          "meaningBn": "সবার অগোচরে নিঃশব্দে বেরিয়ে পড়া",
+          "example": "He managed to sneak out of the long reception before the speeches began."
+        }
+      ]
+    },
+    {
+      "headword": "Soak in",
+      "baseVerb": "soak",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Take time to enjoy, absorb, and appreciate an atmosphere, moment, or lesson",
+          "meaningBn": "মনোযোগ দিয়ে সুন্দর মুহূর্ত, দৃশ্য বা শিক্ষা গভীরভাবে উপলব্ধি ও উপভোগ করা",
+          "example": "Pause at the summit for a minute just to soak in the misty valley view."
+        },
+        {
+          "meaningEn": "Penetrate deeply into a surface or one's mind (of liquid or advice)",
+          "meaningBn": "তরল ভেতরে শুষে নেওয়া বা উপদেশ মনে গেঁথে যাওয়া",
+          "example": "Let the marinade soak in for an hour before grilling."
+        }
+      ]
+    },
+    {
+      "headword": "Soak up",
+      "baseVerb": "soak",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Absorb liquid using a cloth, sponge, or paper towel",
+          "meaningBn": "কাপড় বা স্পঞ্জ দিয়ে পানি বা তরল শুষে নেওয়া",
+          "example": "Use a dry cotton towel to soak up the spilled tea from the table."
+        },
+        {
+          "meaningEn": "Enjoy or absorb sunlight, culture, knowledge, or praise eagerly",
+          "meaningBn": "রোদ, জ্ঞান বা নতুন সংস্কৃতি আগ্রহের সাথে গ্রহণ ও উপভোগ করা",
+          "example": "Curious travelers love to soak up local history at neighborhood museums."
+        }
+      ]
+    },
+    {
+      "headword": "Space out",
+      "baseVerb": "space",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Arrange objects, seats, or study sessions with even intervals between them",
+          "meaningBn": "বস্তু, আসন বা অধ্যয়নের সময়ের মাঝে সমান বিরতি রেখে সাজানো",
+          "example": "Space out your vocabulary reviews over several days instead of cramming at once."
+        },
+        {
+          "meaningEn": "Lose focus and stare blankly for a moment (informal)",
+          "meaningBn": "অন্যমনস্ক হয়ে শূন্যদৃষ্টিতে তাকিয়ে থাকা",
+          "example": "I spaced out briefly during the afternoon commute and almost missed my stop."
+        }
+      ]
+    },
+    {
+      "headword": "Speed up",
+      "baseVerb": "speed",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Move, operate, or make progress at a faster pace",
+          "meaningBn": "গতি বাড়ানো বা কাজ দ্রুততর করা",
+          "example": "Digital filing has sped up passport renewals dramatically."
+        }
+      ]
+    },
+    {
+      "headword": "Spill over (into)",
+      "baseVerb": "spill",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Overflow a container, or spread beyond original limits into other areas or times",
+          "meaningBn": "পাত্র উপচে পড়া বা সীমা ছাড়িয়ে অন্য ক্ষেত্র বা সময়ে ছড়িয়ে পড়া",
+          "example": "Do not let morning work disputes spill over into peaceful family dinners."
+        }
+      ]
+    },
+    {
+      "headword": "Spin out",
+      "baseVerb": "spin",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make a story, meeting, or task last unnecessarily long",
+          "meaningBn": "বক্তব্য বা কাজ অকারণে টেনে লম্বা করা",
+          "example": "There is no need to spin out a ten-minute update into a one-hour call."
+        },
+        {
+          "meaningEn": "Skid and lose directional control on a wet or icy road (of a vehicle)",
+          "meaningBn": "পিচ্ছিল রাস্তায় চাকা পিছলে নিয়ন্ত্রণ হারানো",
+          "example": "A speeding truck spun out on the slick highway bend."
+        }
+      ]
+    },
+    {
+      "headword": "Spruce up",
+      "baseVerb": "spruce",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Make a room, garden, or one's appearance neater, fresher, and more attractive",
+          "meaningBn": "ঘরবাড়ি, বাগান বা সাজসজ্জা ঝেড়েমুছে পরিপাটি ও আকর্ষণীয় করে তোলা",
+          "example": "Students spruced up the campus courtyard with potted plants before convocation."
+        }
+      ]
+    },
+    {
+      "headword": "Stack up (against)",
+      "baseVerb": "stack",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Compare in quality, strength, or value with competitors",
+          "meaningBn": "প্রতিদ্বন্দ্বীদের সাথে মান বা দক্ষতার দিক থেকে তুলনায় দাঁড়ানো",
+          "example": "Let us check how our latest battery life stacks up against last year's model."
+        },
+        {
+          "meaningEn": "Accumulate in piles or waiting queues",
+          "meaningBn": "স্তূপ হয়ে জমে ওঠা বা লাইন দীর্ঘ হওয়া",
+          "example": "Returned parcels began to stack up near the courier desk after the holiday."
+        }
+      ]
+    },
+    {
+      "headword": "Stave off",
+      "baseVerb": "stave",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Prevent or delay something bad (hunger, bankruptcy, defeat, illness) temporarily",
+          "meaningBn": "ক্ষুধা, বিপদ, পরাজয় বা দেউলিয়াপনা সাময়িকভাবে ঠেকিয়ে রাখা",
+          "example": "A handful of almonds helped stave off hunger until late lunch."
+        }
+      ]
+    },
+    {
+      "headword": "Steam up",
+      "baseVerb": "steam",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Become covered with mist or condensation (glasses, mirrors, windows)",
+          "meaningBn": "বাষ্প জমে কাঁচ বা চশমা ঝাপসা হয়ে যাওয়া",
+          "example": "My eyeglasses always steam up when stepping out of an air-conditioned bus."
+        }
+      ]
+    },
+    {
+      "headword": "Stick with",
+      "baseVerb": "stick",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Continue faithfully with a plan, habit, or course despite difficulty",
+          "meaningBn": "বাধা বা একঘেয়েমি সত্ত্বেও কোনো অভ্যাস বা পরিকল্পনায় লেগে থাকা",
+          "example": "Stick with thirty minutes of reading every morning, and results will amaze you."
+        },
+        {
+          "meaningEn": "Stay vividly remembered in someone's mind for a long time",
+          "meaningBn": "দীর্ঘদিন মনে গেঁথে থাকা",
+          "example": "Her calm advice about staying curious stuck with me throughout college."
+        }
+      ]
+    },
+    {
+      "headword": "Straighten out",
+      "baseVerb": "straighten",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Resolve confusion, a dispute, or a financial mess clearly",
+          "meaningBn": "ভুল বোঝাবুঝি, বিবাদ বা জটিলতা মিটিয়ে সোজা পথে আনা",
+          "example": "A quick call with the registrar straightened out the enrollment mix-up."
+        },
+        {
+          "meaningEn": "Make something bent or crooked straight again",
+          "meaningBn": "বাঁকা বা এলোমেলো জিনিস সোজা করা",
+          "example": "Help me straighten out the crooked frame on the hallway wall."
+        }
+      ]
+    },
+    {
+      "headword": "Stress out",
+      "baseVerb": "stress",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Cause someone (or oneself) to feel anxious, overwhelmed, and tense",
+          "meaningBn": "মানসিক চাপে অস্থির ও উদ্বিগ্ন হয়ে পড়া বা করা",
+          "example": "Do not stress out over one tough mock test; use it to spot weak areas."
+        }
+      ]
+    },
+    {
+      "headword": "Stretch out",
+      "baseVerb": "stretch",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Lie down or extend one's arms and legs fully to relax",
+          "meaningBn": "হাত-পা ছড়িয়ে আরাম করে শোয়া বা অঙ্গপ্রত্যঙ্গ প্রসারিত করা",
+          "example": "After sitting on a cramped bus for five hours, it felt wonderful to stretch out."
+        },
+        {
+          "meaningEn": "Make limited money, time, or food last longer by using it carefully",
+          "meaningBn": "সীমিত অর্থ, সময় বা খাবার হিসাব করে বেশি দিন চালানো",
+          "example": "Cooked thoughtfully, modest savings can stretch out across the entire semester."
+        }
+      ]
+    },
+    {
+      "headword": "Sync up (with)",
+      "baseVerb": "sync",
+      "letter": "S",
+      "inMasterEnglish": false,
+      "senses": [
+        {
+          "meaningEn": "Coordinate plans, schedules, or digital files so everyone and everything matches",
+          "meaningBn": "সময়সূচি, পরিকল্পনা বা ডিজিটাল ফাইল মিলিয়ে সমন্বয় করা",
+          "example": "Let us sync up for ten minutes tomorrow morning to align our task lists."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "baseVerb": "set",
+      "letter": "S",
+      "title": "Usage Contrast — Set in vs. Set off vs. Set out vs. Set up",
+      "body": "Set in = begin and continue (weather/season: 'The rains have set in'); Set off / Set out = start a journey ('He set off/out for Dhaka'); Set out = also means present/explain clearly; Set up = establish or found ('set up a school'); Set upon/on = attack or instigate."
+    },
+    {
+      "baseVerb": "stand",
+      "letter": "S",
+      "title": "Exam Focus — 'Stand' Preposition Pairs",
+      "body": "Stand by = support someone or stick to a promise; Stand for = symbolize ('P.O. stands for Post Office') OR contest an election OR tolerate; Stand out = be prominent/distinct; Stand up for = defend/advocate for the weak; Stand up to = resist boldly."
+    }
+  ]
+}

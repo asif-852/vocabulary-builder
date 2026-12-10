@@ -1,6 +1,6 @@
 import React from 'react';
 import { VocabSourceId } from '../data/vocabSchema';
-import { SOURCES_INFO, getForeignSetMeta, getSetWordRange, isPhraseSource, isPrepositionSource } from '../data/catalog';
+import { SOURCES_INFO, getForeignSetMeta, getSetWordRange, isGroupVerbSource, isPhraseSource, isPrepositionSource } from '../data/catalog';
 import { getFavouriteSetSize } from '../data/favourites';
 import { useSetWords } from '../hooks/useSetWords';
 import { useStudyProgress } from '../hooks/useStudyProgress';
@@ -36,6 +36,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
   const sourceInfo = SOURCES_INFO[sourceId];
   const isPhrase = isPhraseSource(sourceId);
   const isPrep = isPrepositionSource(sourceId);
+  const isGroupVerb = isGroupVerbSource(sourceId);
   const favIds = isFavouritesSet ? favourites.getSourceFavouriteIds(sourceId) : undefined;
   const { words: setWords, loading, error, retry } = useSetWords(
     sourceId,
@@ -49,8 +50,8 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
   const displayedWordCount = loading ? expectedWordCount : setWords.length;
   const setProgress = progress.getSetProgress(sourceId, setNumber);
   const backLabel = customBackLabel ?? (isFavouritesSet ? 'Back to Favourites' : 'Back to Set List');
-  const singularNoun = isPhrase ? 'phrase' : isPrep ? 'entry' : 'word';
-  const pluralNoun = isPhrase ? 'phrases' : isPrep ? 'entries' : 'words';
+  const singularNoun = isPhrase ? 'phrase' : isPrep || isGroupVerb ? 'entry' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : isPrep || isGroupVerb ? 'entries' : 'words';
   const foreignMeta = sourceId === 'foreign' ? getForeignSetMeta(setNumber) : undefined;
 
   if (error) {
@@ -134,7 +135,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
           <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
             {isFavouritesSet
               ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} · sorted A–Z`
-              : sourceId === 'idioms' || sourceId === 'prepositions'
+              : sourceId === 'idioms' || sourceId === 'prepositions' || sourceId === 'groupverbs'
               ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} in this set`
               : sourceId === 'foreign'
               ? `${foreignMeta?.rangeLabel ?? `Phrases ${startWordIndex}–${endWordIndex}`} · ${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun}`
@@ -226,6 +227,8 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
                 ? 'Learn phrases one by one with concise meaning, synonyms, and contextual sentences.'
                 : isPrep
                 ? 'Learn appropriate prepositions with active-recall blanks, object cues (sb/sth), meanings, and contextual sentences.'
+                : isGroupVerb
+                ? 'Learn group verbs with primary Bengali and English meanings, demo sentences, and additional usages.'
                 : 'Learn words one by one with pronunciation, concise meaning, synonyms, antonyms, and contextual sentences.'}
             </p>
             <div style={{
@@ -281,7 +284,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
             <p style={{ fontSize: '0.875rem', color: 'var(--practice-desc)', lineHeight: 1.5 }}>
               {isPhrase
                 ? 'Test your mastery of this set with Find the Meaning practice mode.'
-                : isPrep
+                : isPrep || isGroupVerb
                 ? 'Test your mastery of this set with Sentence Completion practice mode.'
                 : 'Test your mastery of this set across 5 exam-style practice modes: Meaning, Sentence Completion, and Synonyms/Antonyms.'}
             </p>
@@ -302,7 +305,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
         {/* Word preview list within set */}
         <div style={{ marginTop: '16px', borderTop: '1px solid #e2e8f0', paddingTop: '16px' }}>
           <div style={{ fontSize: '0.85rem', fontWeight: 600, color: 'var(--text-muted)', marginBottom: '8px' }}>
-            {isPhrase ? 'Phrases' : isPrep ? 'Entries' : 'Words'} in {setLabel} ({displayedWordCount}){isFavouritesSet ? ' · tap ★ to remove' : ''}:
+            {isPhrase ? 'Phrases' : isPrep || isGroupVerb ? 'Entries' : 'Words'} in {setLabel} ({displayedWordCount}){isFavouritesSet ? ' · tap ★ to remove' : ''}:
           </div>
           {loading ? (
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }} aria-hidden="true">

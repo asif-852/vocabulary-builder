@@ -1,6 +1,8 @@
 import React from 'react';
 import { ArrowLeft, CheckCircle2 } from 'lucide-react';
 import {
+  getGroupVerbLetterMeta,
+  getGroupVerbLetterWordIds,
   getIdiomLetterMeta,
   getIdiomLetterWordIds,
   getPrepositionLetterMeta,
@@ -10,7 +12,7 @@ import { prefetchSourceWords } from '../data/index';
 import { useStudyProgress } from '../hooks/useStudyProgress';
 
 interface LetterHubViewProps {
-  sourceId: 'idioms' | 'prepositions';
+  sourceId: 'idioms' | 'prepositions' | 'groupverbs';
   letter: string;
   progress: ReturnType<typeof useStudyProgress>;
   onBackToHome: () => void;
@@ -25,7 +27,12 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
   onSelectSet
 }) => {
   const isPrep = sourceId === 'prepositions';
-  const backLabel = isPrep ? 'Back to Appropriate Preposition' : 'Back to Idioms & Phrases';
+  const isGroupVerb = sourceId === 'groupverbs';
+  const backLabel = isPrep
+    ? 'Back to Appropriate Preposition'
+    : isGroupVerb
+    ? 'Back to Group Verbs'
+    : 'Back to Idioms & Phrases';
 
   if (isPrep) {
     const meta = getPrepositionLetterMeta(letter);
@@ -101,10 +108,11 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
             <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
               {meta.totalWords} {meta.totalWords === 1 ? 'entry' : 'entries'} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
             </p>
-            <p className="prep-legend" style={{ marginTop: '2px' }}>
-              Notice: sb = somebody · sth = something
-            </p>
           </div>
+
+          <p className="prep-legend">
+            Notice: sb = somebody · sth = something
+          </p>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.85rem', fontWeight: 500 }}>
@@ -198,7 +206,9 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
     );
   }
 
-  const meta = getIdiomLetterMeta(letter);
+  const meta = isGroupVerb ? getGroupVerbLetterMeta(letter) : getIdiomLetterMeta(letter);
+  const singular = isGroupVerb ? 'entry' : 'phrase';
+  const plural = isGroupVerb ? 'entries' : 'phrases';
 
   if (!meta) {
     return (
@@ -228,7 +238,7 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
     );
   }
 
-  const letterWordIds = getIdiomLetterWordIds(meta.letter);
+  const letterWordIds = isGroupVerb ? getGroupVerbLetterWordIds(meta.letter) : getIdiomLetterWordIds(meta.letter);
   const letterProg = progress.getIdsProgress(letterWordIds);
 
   return (
@@ -264,20 +274,20 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
             textTransform: 'uppercase',
             letterSpacing: '0.05em'
           }}>
-            Idioms and Phrases
+            {isGroupVerb ? 'Group Verbs' : 'Idioms and Phrases'}
           </div>
           <h2 style={{ fontSize: '1.75rem', fontWeight: 700, color: 'var(--text-primary)', marginTop: '4px' }}>
             Letter {meta.letter}
           </h2>
           <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
-            {meta.totalWords} phrase{meta.totalWords === 1 ? '' : 's'} · {meta.totalTiers} tier{meta.totalTiers === 1 ? '' : 's'} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
+            {meta.totalWords} {meta.totalWords === 1 ? singular : plural} · {meta.totalTiers} tier{meta.totalTiers === 1 ? '' : 's'} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
           </p>
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.85rem', fontWeight: 500 }}>
             <span style={{ color: 'var(--text-secondary)' }}>
-              Letter Progress: <strong>{letterProg.studiedCount}</strong> / {letterProg.totalCount} phrases
+              Letter Progress: <strong>{letterProg.studiedCount}</strong> / {letterProg.totalCount} {plural}
             </span>
             <span style={{ color: 'var(--accent-primary)', fontWeight: 600 }}>
               {letterProg.percentage}%
@@ -312,13 +322,13 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
 
             <div className="home-set-grid">
               {t.sets.map(s => {
-                const setProg = progress.getSetProgress('idioms', s.setNumber);
+                const setProg = progress.getSetProgress(sourceId, s.setNumber);
                 return (
                   <div
                     key={s.setNumber}
                     onClick={() => onSelectSet(s.setNumber)}
-                    onMouseEnter={() => prefetchSourceWords('idioms')}
-                    onTouchStart={() => prefetchSourceWords('idioms')}
+                    onMouseEnter={() => prefetchSourceWords(sourceId)}
+                    onTouchStart={() => prefetchSourceWords(sourceId)}
                     style={{
                       backgroundColor: '#ffffff',
                       border: setProg.status === 'completed'
@@ -352,7 +362,7 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
                     </div>
 
                     <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
-                      {s.wordCount} phrase{s.wordCount === 1 ? '' : 's'}
+                      {s.wordCount} {s.wordCount === 1 ? singular : plural}
                     </div>
 
                     <div>

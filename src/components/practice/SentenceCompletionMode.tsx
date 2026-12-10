@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
-import { VocabWord, VocabSourceId } from '../../data/vocabSchema';
-import { isPrepositionSource } from '../../data/catalog';
+import React, { useMemo, useState } from 'react';
+import { SentenceCompletionQuestion, VocabWord, VocabSourceId } from '../../data/vocabSchema';
+import { getWordSentenceQuestions, isGroupVerbSource, isPrepositionSource } from '../../data/catalog';
 import { useSetWords } from '../../hooks/useSetWords';
 import type { FavouritesApi } from '../../hooks/useFavourites';
 import { DataLoadState } from '../DataLoadState';
@@ -80,16 +80,48 @@ const SentenceCompletionContent: React.FC<{
   words: VocabWord[];
 }> = ({ sourceId, setLabel, favourites, isFavouritesSet, onBackToHub, words }) => {
   const isPrep = isPrepositionSource(sourceId);
+  const isGroupVerb = isGroupVerbSource(sourceId);
+  const isCompactMode = isPrep || isGroupVerb;
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, QuestionState>>({});
 
-  const currentWord = words[currentIndex];
-  const sc = currentWord ? currentWord.sentenceCompletion : null;
+  const questions = useMemo<{ word: VocabWord; sc: SentenceCompletionQuestion }[]>(() => {
+    const perWord = words.map(w => getWordSentenceQuestions(w).map(sc => ({ word: w, sc })));
+    const maxPasses = perWord.reduce((m, list) => Math.max(m, list.length), 0);
+    const ordered: { word: VocabWord; sc: SentenceCompletionQuestion }[] = [];
+    for (let pass = 0; pass < maxPasses; pass++) {
+      for (const list of perWord) {
+        if (pass < list.length) {
+          const item = list[pass];
+          const prev = ordered[ordered.length - 1];
+          if (prev && prev.word.id === item.word.id && words.length >= 2 && ordered.length >= 2) {
+            let insertAt = -1;
+            for (let j = ordered.length - 1; j >= 1; j--) {
+              if (ordered[j - 1].word.id !== item.word.id && ordered[j].word.id !== item.word.id) {
+                insertAt = j;
+                break;
+              }
+            }
+            if (insertAt !== -1) {
+              ordered.splice(insertAt, 0, item);
+              continue;
+            }
+          }
+          ordered.push(item);
+        }
+      }
+    }
+    return ordered;
+  }, [words]);
+
+  const currentItem = questions[currentIndex];
+  const currentWord = currentItem?.word;
+  const sc = currentItem ? currentItem.sc : null;
   const currentState = answers[currentIndex] || { selectedIndex: null, isAnswered: false, isCorrect: false };
 
   const totalAnswered = Object.values(answers).filter(a => a.isAnswered).length;
   const totalCorrect = Object.values(answers).filter(a => a.isCorrect).length;
-  const isComplete = currentIndex >= words.length;
+  const isComplete = currentIndex >= questions.length;
 
   const handleSelectOption = (optIndex: number) => {
     if (!sc || currentState.isAnswered) return;
@@ -106,10 +138,10 @@ const SentenceCompletionContent: React.FC<{
   };
 
   const handleNext = () => {
-    if (currentIndex < words.length - 1) {
+    if (currentIndex < questions.length - 1) {
       setCurrentIndex(prev => prev + 1);
     } else {
-      setCurrentIndex(words.length);
+      setCurrentIndex(questions.length);
     }
   };
 
@@ -125,8 +157,15 @@ const SentenceCompletionContent: React.FC<{
   };
 
   if (isComplete) {
-    const scorePct = Math.round((totalCorrect / words.length) * 100);
-    const missedWords = words.filter((_, i) => answers[i]?.isAnswered && !answers[i].isCorrect);
+    const scorePct = Math.round((totalCorrect / questions.length) * 100);
+    const seenMissed = new Set<string>();
+    const missedWords: VocabWord[] = [];
+    questions.forEach((item, i) => {
+      if (answers[i]?.isAnswered && !answers[i].isCorrect && !seenMissed.has(item.word.id)) {
+        seenMissed.add(item.word.id);
+        missedWords.push(item.word);
+      }
+    });
     return (
       <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
         <div style={{
@@ -160,7 +199,7 @@ const SentenceCompletionContent: React.FC<{
           </h2>
 
           <p style={{ fontSize: '1rem', color: 'var(--text-secondary)' }}>
-            You answered <strong>{totalCorrect}</strong> of <strong>{words.length}</strong> questions correctly.
+            You answered <strong>{totalCorrect}</strong> of <strong>{questions.length}</strong> questions correctly.
           </p>
 
           <div style={{ display: 'flex', gap: '12px', marginTop: '12px' }}>
@@ -185,7 +224,7 @@ const SentenceCompletionContent: React.FC<{
             <MissedWordsPanel
               missedWords={missedWords}
               favourites={favourites}
-              pluralLabel={isPrep ? 'Prepositions' : undefined}
+              pluralLabel={isPrep ? 'Prepositions' : isGroupVerb ? 'Group Verbs' : undefined}
             />
           )}
         </div>
@@ -193,7 +232,7 @@ const SentenceCompletionContent: React.FC<{
     );
   }
 
-  if (!sc) {
+  if (!currentWord || !sc) {
     return null;
   }
 
@@ -222,7 +261,7 @@ const SentenceCompletionContent: React.FC<{
             Score: {totalCorrect}
           </span>
           <span style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>
-            Q {currentIndex + 1} of {words.length}
+            Q {currentIndex + 1} of {questions.length}
           </span>
         </div>
       </div>
@@ -244,6 +283,8 @@ const SentenceCompletionContent: React.FC<{
           <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', textTransform: 'uppercase', fontWeight: 600 }}>
             {isPrep
               ? 'Fill in the blank with the most appropriate preposition:'
+              : isGroupVerb
+              ? 'Fill in the blank with the most appropriate group verb:'
               : 'Fill in the blank with the most appropriate word:'}
           </div>
           <div style={{
@@ -328,7 +369,7 @@ const SentenceCompletionContent: React.FC<{
                 </div>
 
                 {/* Inline Bangla meaning hint if answered (vocab books only) */}
-                {!isPrep && currentState.isAnswered && sc.optionMeaningsBn?.[optIdx] && (
+                {!isCompactMode && currentState.isAnswered && sc.optionMeaningsBn?.[optIdx] && (
                   <span className="bangla-text" style={{ fontSize: '0.85rem', color: '#64748b' }}>
                     ({sc.optionMeaningsBn[optIdx]})
                   </span>
@@ -364,20 +405,27 @@ const SentenceCompletionContent: React.FC<{
               )}
             </div>
 
-            {isPrep ? (
-              <div style={{
-                fontSize: '0.95rem',
-                color: '#0f172a',
-                display: 'flex',
-                flexWrap: 'wrap',
-                gap: '6px',
-                alignItems: 'baseline'
-              }}>
-                <strong>{currentWord.word}</strong>
-                {currentWord.meaningBn && (
-                  <span className="bangla-text" style={{ color: '#475569' }}>
-                    ({currentWord.meaningBn})
-                  </span>
+            {isCompactMode ? (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
+                <div style={{
+                  fontSize: '0.95rem',
+                  color: '#0f172a',
+                  display: 'flex',
+                  flexWrap: 'wrap',
+                  gap: '6px',
+                  alignItems: 'baseline'
+                }}>
+                  <strong>{currentWord.word}</strong>
+                  {(isGroupVerb ? (sc.senseMeaningBn ?? currentWord.meaningBn) : currentWord.meaningBn) && (
+                    <span className="bangla-text" style={{ color: '#475569' }}>
+                      ({isGroupVerb ? (sc.senseMeaningBn ?? currentWord.meaningBn) : currentWord.meaningBn})
+                    </span>
+                  )}
+                </div>
+                {isGroupVerb && (sc.senseMeaningEn ?? currentWord.meaningEn) && (
+                  <div style={{ fontSize: '0.88rem', color: '#334155', lineHeight: 1.45 }}>
+                    {sc.senseMeaningEn ?? currentWord.meaningEn}
+                  </div>
                 )}
               </div>
             ) : (
@@ -420,7 +468,7 @@ const SentenceCompletionContent: React.FC<{
           className="pill-button active"
           style={{ backgroundColor: 'var(--practice-accent)', borderColor: 'var(--practice-accent)' }}
         >
-          <span>{currentIndex === words.length - 1 ? 'Finish Drill' : 'Next'}</span>
+          <span>{currentIndex === questions.length - 1 ? 'Finish Drill' : 'Next'}</span>
           <ArrowRight size={16} />
         </button>
       </div>
