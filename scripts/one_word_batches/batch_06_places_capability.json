@@ -1,0 +1,1508 @@
+{
+  "groups": [
+    {
+      "id": "places_venues",
+      "order": 9,
+      "title": "Places: Dwellings, Storage, Institutions & Venues",
+      "shortTitle": "Places & Venues",
+      "subtitle": "Animal enclosures, workshops, cultural halls, geographic features, and shelters",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Abattoir / Slaughterhouse",
+          "pos": "n.",
+          "definition": "A facility or building where animals are slaughtered for food",
+          "meaningBn": "কসাইখানা বা পশু জবাইয়ের স্থান",
+          "example": "Municipal inspectors visited the newly built abattoir to verify hygiene and refrigeration standards.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Aerie / Eyrie",
+          "pos": "n.",
+          "definition": "A large nest of an eagle or other bird of prey, built high on a cliff or mountaintop",
+          "meaningBn": "পাহাড়ের চূড়ায় বা খাড়া পাথরে ঈগলের বাসা",
+          "example": "Through binoculars we spotted a golden eagle circling back toward its rocky cliffside aerie.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Amphitheatre",
+          "pos": "n.",
+          "definition": "An open-air circular or oval venue with rising tiers of seats around a central stage",
+          "meaningBn": "চারপাশে ধাপে ধাপে আসনবিশিষ্ট মুক্তমঞ্চ বা রঙ্গশালা",
+          "example": "Summer symphony concerts fill the hillside amphitheatre every Friday evening.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Apiary",
+          "pos": "n.",
+          "definition": "A place or yard where beehives and colonies of bees are kept",
+          "meaningBn": "মধুমক্ষীশালা বা মৌমাছি পালনের স্থান",
+          "example": "Rows of painted wooden hives stood neatly inside the orchard apiary.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Aquarium",
+          "pos": "n.",
+          "definition": "A transparent glass tank or public building where live fish and aquatic organisms are kept",
+          "meaningBn": "মৎস্যাধার বা অ্যাকোরিয়াম",
+          "example": "Schoolchildren pressed excitedly against the glass wall of the marine aquarium.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Arboretum",
+          "pos": "n.",
+          "definition": "A botanical garden devoted specifically to planting and studying trees and shrubs",
+          "meaningBn": "নানা প্রজাতির বৃক্ষ ও গুল্মের গবেষণা ও সংরক্ষণ উদ্যান",
+          "example": "The university arboretum preserves over three hundred native timber and fruit species.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Archipelago",
+          "pos": "n.",
+          "definition": "A chain, cluster, or extensive group of islands in a sea or ocean",
+          "meaningBn": "দ্বীপপুঞ্জ বা বহু দ্বীপের সমষ্টি",
+          "example": "Indonesia forms the largest volcanic archipelago in the world.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Archives",
+          "pos": "n.",
+          "definition": "A repository or building where historical public records, charters, and manuscripts are preserved",
+          "meaningBn": "মহাফেজখানা বা ঐতিহাসিক নথিপত্র সংরক্ষণাগার",
+          "example": "Historians consulted nineteenth-century land surveys stored in the national archives.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Arsenal / Armoury",
+          "pos": "n.",
+          "definition": "A secure building or depot where weapons, ammunition, and military equipment are stored or manufactured",
+          "meaningBn": "অস্ত্রাগার বা সামরিক সরঞ্জাম সংরক্ষণের স্থান",
+          "example": "Sentries guarded the perimeter gate of the garrison arsenal around the clock.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Asylum",
+          "pos": "n.",
+          "definition": "A place offering refuge and protection, especially to political refugees, or formerly a mental hospital",
+          "meaningBn": "আশ্রয়স্থল, নিরাপদ আশ্রয় বা মানসিক চিকিৎসাকেন্দ্র",
+          "example": "International law protects the right of persecuted persons to seek political asylum.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Auditorium",
+          "pos": "n.",
+          "definition": "The large hall or part of a theatre or public building where an audience sits",
+          "meaningBn": "মিলনায়তন বা প্রেক্ষাগৃহ",
+          "example": "All eight hundred seats in the college auditorium were filled before the debate began.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Aviary",
+          "pos": "n.",
+          "definition": "A large enclosure or cage in which birds are kept and given space to fly",
+          "meaningBn": "পক্ষীশালা বা পাখি পালনের বড় খাঁচা",
+          "example": "Visitors strolled under netted canopies inside the zoo's tropical walk-through aviary.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bakery",
+          "pos": "n.",
+          "definition": "A place where bread, cakes, biscuits, and pastries are baked and sold",
+          "meaningBn": "বেকারি বা রুটি-বিস্কুট তৈরির কারখানা ও দোকান",
+          "example": "Warm aromas of sourdough and cardamom buns drifted out from the corner bakery at dawn.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Barracks",
+          "pos": "n.",
+          "definition": "A building or group of buildings used to house soldiers",
+          "meaningBn": "সেনানিবাসের সৈন্যদের আবাসিক ভবন বা ব্যারাক",
+          "example": "New recruits marched across the parade square beside the brick barracks.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Boutique",
+          "pos": "n.",
+          "definition": "A small, specialized shop selling fashionable clothing, cosmetics, or curated accessories",
+          "meaningBn": "শৌখিন পোশাক ও প্রসাধনীর ছোট আধুনিক দোকান",
+          "example": "She opened a handloom boutique featuring hand-embroidered jamdani shawls.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Brewery",
+          "pos": "n.",
+          "definition": "A factory or establishment where beer or malt liquor is brewed commercially",
+          "meaningBn": "মদ বা বিয়ার তৈরির কারখানা (ভাটিখানা)",
+          "example": "Copper fermentation vats gleamed inside the historic stone brewery.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Burrow",
+          "pos": "n. / v.",
+          "definition": "An underground tunnel or hole dug by a small animal, such as a rabbit or fox, as a dwelling",
+          "meaningBn": "মাটির নিচে প্রাণীদের তৈরি আশ্রয়ের গর্ত",
+          "example": "Startled by footsteps, the wild rabbit darted straight back into its hillside burrow.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Cantonment",
+          "pos": "n.",
+          "definition": "A permanent military station or town where soldiers are quartered and trained",
+          "meaningBn": "সেনানিবাস বা সামরিক ছাউনি",
+          "example": "Tree-lined avenues and parade grounds characterize the historic cantonment.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Catacombs",
+          "pos": "n.",
+          "definition": "An underground network of galleries and tunnels with recesses for burying the dead",
+          "meaningBn": "ভূগর্ভস্থ সমাধিকক্ষ বা পাতাল-সমাধিক্ষেত্র",
+          "example": "Tourists descended narrow stone stairs into the ancient Roman catacombs.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Cellar",
+          "pos": "n.",
+          "definition": "An underground room or vault beneath a building used for storing wine, food, or fuel",
+          "meaningBn": "ভূগর্ভস্থ ভাঁড়ার ঘর বা সুরক্ষিত মদ-ভাণ্ডার",
+          "example": "Cool temperatures in the stone cellar preserve vintage bottles for decades.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Cemetery",
+          "pos": "n.",
+          "definition": "A large burial ground, especially one not beside a church",
+          "meaningBn": "কবরস্থান বা সমাধিক্ষেত্র",
+          "example": "Tall cypress trees shade the quiet paths of the municipal cemetery.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Cloakroom",
+          "pos": "n.",
+          "definition": "A room in a public building or station where coats, bags, or luggage may be left temporarily",
+          "meaningBn": "রেলস্টেশন বা প্রেক্ষাগৃহে মালামাল ও পোশাক সাময়িক রাখার কক্ষ",
+          "example": "Travellers stored heavy suitcases in the railway cloakroom for a few hours while exploring town.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Cockpit",
+          "pos": "n.",
+          "definition": "The enclosed compartment in an aircraft where the pilot and co-pilot sit and steer",
+          "meaningBn": "বিমানচালকের বসার কক্ষ (পূর্বে মোরগ লড়াইয়ের স্থান)",
+          "example": "Before takeoff, both pilots verified every instrument dial inside the cockpit.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Convent / Monastery",
+          "pos": "n.",
+          "definition": "A residential building and community where nuns (convent) or monks (monastery) live under religious vows",
+          "meaningBn": "সন্ন্যাসিনী বা ভিক্ষুদের মঠ বা আশ্রম",
+          "example": "The quiet hilltop monastery has preserved ancient palm-leaf manuscripts for centuries.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Cowshed / Byre",
+          "pos": "n.",
+          "definition": "A covered shelter or shed where cows and cattle are housed",
+          "meaningBn": "গোয়ালঘর বা গরুর ছাউনি",
+          "example": "Ventilated roofs keep the village cowshed dry and cool throughout the humid monsoon.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Crèche",
+          "pos": "n.",
+          "definition": "A nursery where babies and young children are cared for during working hours",
+          "meaningBn": "কর্মজীবী মা-বাবার শিশুদের দিবাযত্ন কেন্দ্র",
+          "example": "Providing an on-site workplace crèche helped parents return smoothly after leave.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Crematorium",
+          "pos": "n.",
+          "definition": "A building or place equipped with furnaces where dead bodies are cremated",
+          "meaningBn": "শ্মশান বা শবদাহের চুল্লিগৃহ",
+          "example": "Mourners gathered quietly inside the garden courtyard beside the municipal crematorium.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Crypt",
+          "pos": "n.",
+          "definition": "An underground stone vault or chamber beneath a church, often used as a burial place",
+          "meaningBn": "গির্জার নিচে অবস্থিত ভূগর্ভস্থ সমাধি-কক্ষ",
+          "example": "Stone steps behind the choir lead down into the cool medieval crypt.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Dairy",
+          "pos": "n.",
+          "definition": "A building, farm, or plant for producing, processing, and distributing milk, butter, and cheese",
+          "meaningBn": "দুগ্ধশালা বা দোহনশালা",
+          "example": "Fresh chilled milk arrives at the cooperative dairy every morning before six.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Den",
+          "pos": "n.",
+          "definition": "The hidden lair or cave of a wild beast such as a lion, bear, or fox",
+          "meaningBn": "বন্য ও হিংস্র জন্তুর গুহা বা আস্তানা",
+          "example": "The lioness carried her cubs safely back into the rocky hillside den.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Dispensary",
+          "pos": "n.",
+          "definition": "A room or clinic where medicines are prepared and dispensed to patients",
+          "meaningBn": "ওষুধালয় বা দাতব্য চিকিৎসালয়",
+          "example": "The rural charity dispensary supplies free basic antibiotics and oral rehydration packets.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Distillery",
+          "pos": "n.",
+          "definition": "A plant where liquids, especially spirits or essential oils, are purified by distillation",
+          "meaningBn": "শোধন কারখানা বা মদ চোলাইয়ের ভাটি",
+          "example": "The coastal distillery produces fragrant rosewater alongside medicinal spirits.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Dockyard",
+          "pos": "n.",
+          "definition": "An enclosed shoreline area with dry docks and workshops where ships are built or repaired",
+          "meaningBn": "জাহাজ নির্মাণ ও মেরামত কারখানা",
+          "example": "Engineers at the river dockyard inspected the ferry's steel hull during overhaul.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Domicile",
+          "pos": "n.",
+          "definition": "A person's fixed, permanent legal home or country of residence",
+          "meaningBn": "স্থায়ী নিবাস বা বৈধ আবাসস্থল",
+          "example": "Jurisdiction in inheritance disputes often depends on the deceased's legal domicile.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Dormitory",
+          "pos": "n.",
+          "definition": "A large sleeping room or residential hall containing many beds for students or travellers",
+          "meaningBn": "ছাত্রাবাস বা বহু শয্যাবিশিষ্ট শয়নকক্ষ",
+          "example": "Each student dormitory on campus has quiet reading lounges on the ground floor.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Dray",
+          "pos": "n.",
+          "definition": "A squirrel's nest built of twigs high in tree branches (also spelled drey)",
+          "meaningBn": "কাঠবিড়ালির বাসা",
+          "example": "High in the oak fork, we spotted a neat round dray woven from dry twigs and leaves.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Edifice",
+          "pos": "n.",
+          "definition": "A large, imposing building such as a palace, museum, or cathedral",
+          "meaningBn": "বিশাল ও মনোরম অট্টালিকা বা প্রাসাদসম ভবন",
+          "example": "Curzon Hall stands as a majestic brick edifice blending Mughal and European arches.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "El Dorado",
+          "pos": "n.",
+          "definition": "A legendary place of fabulous wealth, gold, and boundless opportunity",
+          "meaningBn": "স্বর্ণনগরী বা কল্পিত ধনৈশ্বর্যময় দেশ",
+          "example": "Sixteenth-century explorers risked perilous jungle expeditions chasing the myth of El Dorado.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Elysium",
+          "pos": "n.",
+          "definition": "In classical myth, a paradise or state of ideal peace and supreme happiness",
+          "meaningBn": "চিরশান্তির স্বর্গীয় স্থান বা আনন্দলোক",
+          "example": "To weary city commuters, the quiet mountain valley felt like an earthly Elysium.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Emporium",
+          "pos": "n.",
+          "definition": "A large commercial store or market hall selling a wide variety of goods",
+          "meaningBn": "বিশাল পণ্যবিপণি বা নানা পণ্যের কেন্দ্রস্থল",
+          "example": "Tourists browsed the silk emporium for woven scarves and brass handicrafts.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Foundry",
+          "pos": "n.",
+          "definition": "A workshop or factory where metals or glass are melted and cast into moulds",
+          "meaningBn": "ধাতু গলিয়ে ঢালাই করার কারখানা",
+          "example": "Sparks showered upward as molten iron was poured inside the industrial foundry.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Garage",
+          "pos": "n.",
+          "definition": "A building or covered space for housing or repairing motor vehicles",
+          "meaningBn": "মোটরগাড়ি রাখার বা মেরামতের স্থান",
+          "example": "We parked the family car inside the garage before the hailstorm arrived.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Granary",
+          "pos": "n.",
+          "definition": "A storehouse built for keeping threshed grain, wheat, or rice dry and safe",
+          "meaningBn": "শস্যভাণ্ডার বা ধানের গোলা",
+          "example": "Elevated brick floors kept rats and dampness out of the community granary.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Greenhouse / Conservatory",
+          "pos": "n.",
+          "definition": "A glass-walled building in which delicate plants are grown under controlled warmth",
+          "meaningBn": "কাঁচের ঘর যেখানে নিয়ন্ত্রিত তাপমাত্রায় গাছপালা চাষ করা হয়",
+          "example": "Rare tropical ferns thrive year-round inside the botanical garden's glass conservatory.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Gymnasium",
+          "pos": "n.",
+          "definition": "A room or building equipped for gymnastics, physical exercise, and indoor sports",
+          "meaningBn": "ব্যায়ামাগার বা শরীরচর্চা কেন্দ্র",
+          "example": "Students gathered in the indoor gymnasium for the inter-college basketball final.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Habitat",
+          "pos": "n.",
+          "definition": "The natural home or ecological environment of an animal, plant, or organism",
+          "meaningBn": "প্রাণী বা উদ্ভিদের স্বাভাবিক বাসস্থান",
+          "example": "Restoring river wetlands safeguards critical breeding habitat for freshwater turtles.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Hangar",
+          "pos": "n.",
+          "definition": "A large covered building with wide doors in which aeroplanes are housed and serviced",
+          "meaningBn": "বিমানাগার বা উড়োজাহাজ রাখার ছাউনি",
+          "example": "Mechanics rolled the twin-propeller aircraft into the hangar for routine engine checks.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Hinterland",
+          "pos": "n.",
+          "definition": "The inland region lying behind a coast, port, or riverbanks; remote rural areas",
+          "meaningBn": "উপকূল বা নদীর তীরবর্তী পশ্চাদ্‌ভূমি বা প্রত্যন্ত অঞ্চল",
+          "example": "Improved rail links connected the deep-water port swiftly with its agricultural hinterland.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Hospice",
+          "pos": "n.",
+          "definition": "A specialized care home providing comfort and dignity for terminally ill patients",
+          "meaningBn": "মুমূর্ষু রোগীদের শান্তিময় সেবা ও পরিচর্যাকেন্দ্র",
+          "example": "Compassionate nurses at the hospice focus on pain relief and family support.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Hutch",
+          "pos": "n.",
+          "definition": "A box-like wooden cage with a wire front used for keeping rabbits or small pets",
+          "meaningBn": "খরগোশ পালনের খাঁচা বা কাঠের কুঠুরি",
+          "example": "The children lined the clean rabbit hutch with fresh dry straw every evening.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Igloo",
+          "pos": "n.",
+          "definition": "A dome-shaped winter shelter built from blocks of packed snow, traditionally by Inuit peoples",
+          "meaningBn": "বরফের ব্লক দিয়ে তৈরি গম্বুজাকৃতির ঘর",
+          "example": "Packed snow traps body heat remarkably well inside an Arctic igloo.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Infirmary",
+          "pos": "n.",
+          "definition": "A small hospital or medical wing inside a school, college, or large institution",
+          "meaningBn": "শিক্ষাপ্রতিষ্ঠান বা সংস্থার নিজস্ব চিকিৎসাকক্ষ বা হাসপাতাল",
+          "example": "A trained nurse tends to feverish boarding students in the school infirmary.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Isthmus",
+          "pos": "n.",
+          "definition": "A narrow strip of land with sea on either side connecting two larger land masses",
+          "meaningBn": "যোজক বা দুটি বৃহৎ ভূখণ্ডকে যুক্ত করা সংকীর্ণ স্থলভাগ",
+          "example": "The narrow Isthmus of Panama links North and South America between two oceans.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Kennel",
+          "pos": "n.",
+          "definition": "A small shelter or boarding house where dogs are kept",
+          "meaningBn": "কুকুরশালা বা কুকুর রাখার ঘর",
+          "example": "We boarded our golden retriever at a clean countryside kennel during our trip.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Kiln",
+          "pos": "n.",
+          "definition": "A high-temperature oven or furnace used for baking bricks, pottery, or lime",
+          "meaningBn": "ইট বা মাটির পাত্র পোড়ানোর ভাটা বা চুল্লি",
+          "example": "The ceramicist unloaded glazed stoneware bowls once the kiln cooled overnight.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Kindergarten",
+          "pos": "n.",
+          "definition": "A preschool or nursery school for infants and young children aged roughly three to six",
+          "meaningBn": "শিশু-বিকাশ বিদ্যালয় বা প্রাক্‌-প্রাথমিক বিদ্যালয়",
+          "example": "Children learn songs, counting, and sharing through play in kindergarten.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Laboratory",
+          "pos": "n.",
+          "definition": "A room or building equipped for conducting scientific experiments, testing, or research",
+          "meaningBn": "গবেষণাগার বা পরীক্ষাগার",
+          "example": "Chemists wore protective coats while titrating solutions inside the analytical laboratory.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Laundry",
+          "pos": "n.",
+          "definition": "A room or commercial establishment where clothes and linens are washed, dried, and ironed",
+          "meaningBn": "ধোপাখানা বা কাপড় কাচা ও ইস্ত্রি করার স্থান",
+          "example": "Hospital linens are sanitized daily in the high-temperature steam laundry.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Lavatory",
+          "pos": "n.",
+          "definition": "A room equipped with toilet and washing facilities; a restroom",
+          "meaningBn": "শৌচাগার বা পায়খানা-প্রস্রাবখানা",
+          "example": "Clean, accessible lavatory facilities are essential at every highway rest stop.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Library",
+          "pos": "n.",
+          "definition": "A building or room containing collections of books, periodicals, and media for reading or borrowing",
+          "meaningBn": "গ্রন্থাগার বা পাঠাগার",
+          "example": "Students spent peaceful afternoon hours studying inside the central university library.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Menagerie",
+          "pos": "n.",
+          "definition": "A collection of wild or exotic animals kept in cages or enclosures for exhibition",
+          "meaningBn": "প্রদর্শনীর জন্য রক্ষিত বন্য প্রাণীর সংগ্রহশালা",
+          "example": "Ancient royal palaces often maintained a private menagerie of rare peacocks and deer.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Mint",
+          "pos": "n. / v.",
+          "definition": "An official facility where coins and currency are manufactured by government authority",
+          "meaningBn": "টাকশাল বা মুদ্রা তৈরির কারখানা",
+          "example": "Commemorative silver coins were struck at the national mint for the independence jubilee.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mortuary / Morgue",
+          "pos": "n.",
+          "definition": "A refrigerated building or room where dead human bodies are kept temporarily before burial or autopsy",
+          "meaningBn": "শবাগার বা মৃতদেহ সংরক্ষণের কক্ষ",
+          "example": "Forensic technicians received the unidentified remains at the city mortuary.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Museum",
+          "pos": "n.",
+          "definition": "A building in which objects of historical, scientific, artistic, or cultural interest are stored and exhibited",
+          "meaningBn": "জাদুঘর বা সংগ্রহশালা",
+          "example": "Weekend visitors admired medieval bronze sculptures in the National Museum.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Observatory",
+          "pos": "n.",
+          "definition": "A building equipped with telescopes and instruments for observing astronomical or weather phenomena",
+          "meaningBn": "মানমন্দির বা মহাকাশ ও আবহাওয়া পর্যবেক্ষণ কেন্দ্র",
+          "example": "Mounted atop an arid mountain ridge, the observatory captures crystal-clear starlight.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Orchard",
+          "pos": "n.",
+          "definition": "A piece of enclosed land planted with fruit or nut trees",
+          "meaningBn": "ফলের বাগান",
+          "example": "Ripe mangoes hung heavily across every row in the family orchard.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Orphanage",
+          "pos": "n.",
+          "definition": "A residential institution for the care and education of children without parents",
+          "meaningBn": "এতিমখানা বা অনাথ আশ্রম",
+          "example": "Community donors supplied new library shelves and sports gear to the local orphanage.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pantry",
+          "pos": "n.",
+          "definition": "A small cool room or cupboard next to a kitchen where dry food, provisions, and tableware are stored",
+          "meaningBn": "ভোজ্যসামগ্রী ও বাসনপত্র রাখার ভাণ্ডার ঘর",
+          "example": "Glass jars of lentils, spices, and tea were lined neatly along the pantry shelves.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pen",
+          "pos": "n.",
+          "definition": "A small fenced enclosure in which farm animals such as sheep, cows, or pigs are confined",
+          "meaningBn": "খোঁয়াড় বা গবাদিপশু আবদ্ধ রাখার বেড়াঘেরা স্থান",
+          "example": "The shepherd guided the flock safely into the wooden pen before dusk.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Peninsula",
+          "pos": "n.",
+          "definition": "A large piece of land surrounded by water on three sides and connected to a mainland",
+          "meaningBn": "উপদ্বীপ বা তিন দিকে জলবেষ্টিত ভূখণ্ড",
+          "example": "The Arabian Peninsula borders the Red Sea, the Persian Gulf, and the Indian Ocean.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Penitentiary",
+          "pos": "n.",
+          "definition": "A high-security prison for persons convicted of serious crimes",
+          "meaningBn": "কেন্দ্রীয় কারাগার বা সংশোধনাগার",
+          "example": "Rehabilitation workshops inside the penitentiary teach carpentry and electrical repair.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pitch",
+          "pos": "n.",
+          "definition": "The marked playing field for cricket, football, or rugby",
+          "meaningBn": "ক্রিকেট বা ফুটবল খেলার মাঠ বা পিচ",
+          "example": "Groundsmen rolled the grass pitch carefully ahead of the Test match.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Planetarium",
+          "pos": "n.",
+          "definition": "A domed theatre where images of stars, planets, and constellations are projected onto the ceiling",
+          "meaningBn": "নভোথিয়েটার বা কৃত্রিম নক্ষত্রমণ্ডল প্রদর্শনী কক্ষ",
+          "example": "As the dome lights dimmed, the planetarium ceiling revealed thousands of sparkling constellations.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Quarry",
+          "pos": "n. / v.",
+          "definition": "An open excavation pit from which stone, slate, limestone, or sand is extracted",
+          "meaningBn": "পাথর বা খনিজ খনন করার উন্মুক্ত গর্ত",
+          "example": "Granite blocks for the coastal breakwater were hauled from an inland quarry.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Quay",
+          "pos": "n.",
+          "definition": "A solid stone or concrete platform lying alongside water where ships dock to load and unload",
+          "meaningBn": "জাহাজ ঘাট বা জেটি",
+          "example": "Cranes along the harbour quay unloaded containers steadily throughout the morning.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Refectory",
+          "pos": "n.",
+          "definition": "A communal dining hall in a college, school, or monastery",
+          "meaningBn": "কলেজ বা মঠের সম্মিলিত ভোজনশালা",
+          "example": "Students gathered at long oak tables in the college refectory for lunch.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Reservoir",
+          "pos": "n.",
+          "definition": "A large natural or artificial lake used as a source and storage of water supply",
+          "meaningBn": "জলাধার বা কৃত্রিম পানির হ্রদ",
+          "example": "Monsoon rainfall refilled the hill reservoir that supplies drinking water to the city.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Resort",
+          "pos": "n.",
+          "definition": "A place frequented by people for relaxation, holidays, or health recovery",
+          "meaningBn": "প্রমোদ উদ্যান বা অবকাশ যাপন কেন্দ্র",
+          "example": "Families travelled to the seaside resort in Cox's Bazar during winter vacation.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sanatorium",
+          "pos": "n.",
+          "definition": "An institution in a healthy climate for the treatment and convalescence of chronic patients",
+          "meaningBn": "দীর্ঘস্থায়ী রোগীদের আরোগ্য নিকেতন বা স্বাস্থ্যনিবাস",
+          "example": "Pine-scented mountain air made the hill sanatorium popular for respiratory recovery.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Sanctuary",
+          "pos": "n.",
+          "definition": "A place of refuge and safety, or a protected reserve where wildlife cannot be hunted",
+          "meaningBn": "অভয়ারণ্য বা নিরাপদ আশ্রয়স্থল",
+          "example": "Hunted for decades, rare hornbills are rebounding inside the forest sanctuary.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Scullery",
+          "pos": "n.",
+          "definition": "A small utility room beside a kitchen where dishes are washed and rough cleaning is done",
+          "meaningBn": "হাঁড়ি-পাতিল ধোয়া ও রান্নার জোগাড়ের পাশের ছোট ঘর",
+          "example": "Waiters carried stacked trays into the scullery behind the banquet kitchen.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Silo",
+          "pos": "n.",
+          "definition": "A tall cylindrical tower or airtight pit on a farm or port used for storing bulk grain or silage",
+          "meaningBn": "শস্য বা পশুখাদ্য সংরক্ষণের উঁচু গোলাকার আধার",
+          "example": "Towering steel grain silos dominate the skyline beside the river terminal.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Stable",
+          "pos": "n.",
+          "definition": "A building set apart and fitted with stalls for keeping horses",
+          "meaningBn": "ঘোড়াশাল বা আস্তাবল",
+          "example": "The groom brushed down the thoroughbreds after leading them back into the stable.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Studio",
+          "pos": "n.",
+          "definition": "A workroom where an artist, sculptor, photographer, or film crew produces work",
+          "meaningBn": "শিল্পী, আলোকচিত্রী বা চলচ্চিত্র নির্মাণের কর্মশালা",
+          "example": "North-facing skylights flooded the painter's studio with soft, even daylight.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sty",
+          "pos": "n.",
+          "definition": "A pen or enclosure where pigs or swine are kept",
+          "meaningBn": "শূকরশালা বা শূকর রাখার খোঁয়াড়",
+          "example": "Clean straw and proper drainage keep a rural pig sty sanitary.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Tannery",
+          "pos": "n.",
+          "definition": "A factory or workshop where animal hides are treated and tanned into leather",
+          "meaningBn": "চামড়া পাকা করার কারখানা বা ট্যানারি",
+          "example": "Effluent treatment plants prevent wastewater from the tannery from polluting nearby rivers.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Treasury",
+          "pos": "n.",
+          "definition": "A place or government department where state funds, revenue, and valuables are kept and managed",
+          "meaningBn": "রাজকোষ বা রাষ্ট্রীয় কোষাগার",
+          "example": "Customs duties flow directly into the national treasury to fund public infrastructure.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Utopia",
+          "pos": "n.",
+          "definition": "An imagined, ideal society or place where laws, justice, and living conditions are perfect",
+          "meaningBn": "স্বপ্নরাজ্য বা কল্পিত আদর্শ রাষ্ট্র",
+          "example": "Thomas More coined the word Utopia to describe a fictional island of ideal civic harmony.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Vineyard",
+          "pos": "n.",
+          "definition": "A plantation of grapevines grown for fruit or winemaking",
+          "meaningBn": "আঙুর বাগান বা দ্রাক্ষাক্ষেত্র",
+          "example": "Workers harvested baskets of ripe purple grapes across the terraced hillside vineyard.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Wardrobe",
+          "pos": "n.",
+          "definition": "A tall cupboard or room where clothes are hung and stored, or a person's entire collection of attire",
+          "meaningBn": "পোশাক রাখার আলমারি বা কাপড়চোপড়ের সংগ্রহ",
+          "example": "She hung freshly pressed linen shirts neatly inside the cedar wardrobe.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Warren",
+          "pos": "n.",
+          "definition": "A connected network of underground burrows where wild rabbits live and breed",
+          "meaningBn": "বন্য খরগোশের ভূগর্ভস্থ গর্তের সমষ্টি",
+          "example": "Dozens of sandy burrow entrances dotted the grassy slope above the rabbit warren.",
+          "isCoreExam": false
+        }
+      ],
+      "notes": [
+        {
+          "title": "Enclosures, Ideal Places & Geographic Pairs",
+          "body": "Apiary (bees) vs Aviary (birds) vs Aquarium (fish) vs Kennel (dogs) vs Hutch (rabbits, domestic) vs Warren (wild rabbits) vs Stable (horses) vs Sty (pigs) vs Pen (cows/sheep) vs Dray (squirrel nest) vs Aerie (eagle nest); Utopia (ideal perfect society) vs Elysium (heavenly paradise) vs El Dorado (fabulous city of gold); Archipelago (island group) vs Peninsula (land bordered by water on 3 sides) vs Isthmus (narrow land bridge between two seas)."
+        }
+      ]
+    },
+    {
+      "id": "capability_adjectives",
+      "order": 11,
+      "title": "Capability, Incapability & Liability Adjectives",
+      "shortTitle": "Capability Adjectives",
+      "subtitle": "Essential -able / -ible and in-/un-/ir- adjectives testing what can or cannot be done",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Audible",
+          "pos": "adj.",
+          "definition": "Capable of being heard clearly",
+          "meaningBn": "শ্রবণযোগ্য বা কানে শোনা যায় এমন",
+          "example": "Even from the back row of the hall, the violinist's softest note remained clearly audible.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Brittle / Fragile",
+          "pos": "adj.",
+          "definition": "Liable to break, shatter, or snap easily under slight pressure",
+          "meaningBn": "ভঙ্গুর বা সহজেই ভেঙে যায় এমন",
+          "example": "Handle the antique porcelain vase gently, as aged glaze grows exceedingly fragile.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Combustible",
+          "pos": "adj.",
+          "definition": "Capable of catching fire and burning easily",
+          "meaningBn": "দাহ্য বা সহজে আগুন ধরে এমন",
+          "example": "Dry autumn leaves and pine needles form a highly combustible carpet on the forest floor.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Contagious",
+          "pos": "adj.",
+          "definition": "Spreading from one person or organism to another by direct or indirect contact",
+          "meaningBn": "সংক্রামক বা স্পর্শে ছড়িয়ে পড়ে এমন",
+          "example": "Measles is highly contagious, so early isolation protects unvaccinated infants.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Credible",
+          "pos": "adj.",
+          "definition": "Capable of being believed; convincing and trustworthy",
+          "meaningBn": "বিশ্বাসযোগ্য বা আস্থাভাজন",
+          "example": "Independent witness logs lent the journalist's investigation credible, verifiable support.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ductile",
+          "pos": "adj.",
+          "definition": "Capable of being drawn out into thin wire or shaped without breaking",
+          "meaningBn": "নমনীয় বা টেনে সরু তারে পরিণত করা যায় এমন",
+          "example": "Copper is prized in electrical engineering because it is both conductive and ductile.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Durable",
+          "pos": "adj.",
+          "definition": "Able to withstand wear, pressure, or damage; capable of lasting a long time",
+          "meaningBn": "টেকসই বা দীর্ঘস্থায়ী",
+          "example": "Canvas hiking boots with stitched soles proved far more durable than cheap glued shoes.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Edible",
+          "pos": "adj.",
+          "definition": "Fit and safe to be eaten as food",
+          "meaningBn": "খাদ্যযোগ্য বা খাওয়ার উপযুক্ত",
+          "example": "Forest guides know which wild berries are nutritious and edible and which are toxic.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Eligible",
+          "pos": "adj.",
+          "definition": "Having the right or qualifications to be chosen, elected, or receive something",
+          "meaningBn": "নির্বাচিত বা মনোনীত হওয়ার যোগ্য",
+          "example": "All full-time undergraduates maintaining good standing are eligible to apply for the stipend.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Feasible",
+          "pos": "adj.",
+          "definition": "Possible and practical to carry out easily or conveniently",
+          "meaningBn": "বাস্তবায়নযোগ্য বা সম্ভবপর",
+          "example": "Engineers concluded that building a pedestrian footbridge across the canal was financially feasible.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Flexible / Malleable",
+          "pos": "adj.",
+          "definition": "Capable of being easily bent, hammered, or shaped into new forms without breaking",
+          "meaningBn": "নমনীয় বা ইচ্ছামতো বাঁকানো ও গড়ে নেওয়া যায় এমন",
+          "example": "Gold is so malleable that artisans can beat a tiny nugget into paper-thin leaf.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Illegible",
+          "pos": "adj.",
+          "definition": "Incapable of being read or deciphered because of poor or faded handwriting",
+          "meaningBn": "দুষ্পাঠ্য বা অস্পষ্ট অক্ষরযুক্ত",
+          "example": "Rainwater smudged the ink on the parcel label until the address became illegible.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Immutable",
+          "pos": "adj.",
+          "definition": "Unchanging over time; unable to be altered or modified",
+          "meaningBn": "অপরিবর্তনীয় বা অটল",
+          "example": "Physical constants such as the speed of light in vacuum remain immutable.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Impassable",
+          "pos": "adj.",
+          "definition": "Impossible to travel along or cross over due to obstruction or terrain",
+          "meaningBn": "অগম্য বা অতিক্রম করা অসম্ভব এমন পথ",
+          "example": "Landslides following the cyclone rendered the mountain highway impassable for three days.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Impeccable",
+          "pos": "adj.",
+          "definition": "Incapable of sin or fault; conforming to the highest standards without flaw",
+          "meaningBn": "ত্রুটিহীন, নিখুঁত বা অনিন্দ্যসুন্দর",
+          "example": "The diplomat handled the tense press conference with impeccable tact and poise.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Impenetrable",
+          "pos": "adj.",
+          "definition": "Incapable of being pierced, entered, or understood",
+          "meaningBn": "অভেদ্য বা ভেদ করা যায় না এমন",
+          "example": "Dense thorny bamboo formed an almost impenetrable barrier around the wildlife reserve.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Imperceptible",
+          "pos": "adj.",
+          "definition": "So slight, gradual, or subtle as to be incapable of being perceived by the senses",
+          "meaningBn": "অবোধগম্য, অদৃশ্য বা ইন্দ্রিয়ের অগোচর সূক্ষ্ম",
+          "example": "Continental plates drift at an almost imperceptible pace of a few centimetres each year.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Imperishable",
+          "pos": "adj.",
+          "definition": "Enduring forever; incapable of decaying, perishing, or being forgotten",
+          "meaningBn": "অক্ষয়, অবিনশ্বর বা নষ্ট হয় না এমন",
+          "example": "Great epics leave an imperishable mark on a culture's shared imagination.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Impermeable",
+          "pos": "adj.",
+          "definition": "Not allowing fluids, gases, or moisture to pass through",
+          "meaningBn": "অভেদ্য বা তরল ও বায়ু প্রবেশ করতে পারে না এমন",
+          "example": "Engineers lined the reservoir floor with impermeable clay to stop water seepage.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Impervious",
+          "pos": "adj.",
+          "definition": "Not allowing fluid to pass through, or unable to be affected or swayed by argument or feeling",
+          "meaningBn": "অপ্রবেশ্য বা কোনো কিছুর দ্বারা প্রভাবিত হয় না এমন",
+          "example": "Granite bedrock is impervious to water, while stubborn critics seemed impervious to facts.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Implausible",
+          "pos": "adj.",
+          "definition": "Not seeming reasonable, probable, or believable",
+          "meaningBn": "অসম্ভবপ্রায় বা বিশ্বাসযোগ্য নয় এমন",
+          "example": "The suspect offered an implausible excuse that crumbled as soon as phone records arrived.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Impossible",
+          "pos": "adj.",
+          "definition": "Incapable of being done, existing, or occurring",
+          "meaningBn": "অসম্ভব",
+          "example": "Without an accurate compass or map, crossing the fogbound glacier would be impossible.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Impracticable",
+          "pos": "adj.",
+          "definition": "Impossible in practice to do or carry out effectively",
+          "meaningBn": "অসম্ভব, অবাস্তব বা কার্যত অপ্রয়োগযোগ্য",
+          "example": "Building a rail tunnel beneath shifting river silt proved technically impracticable.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Inaccessible / Unapproachable",
+          "pos": "adj.",
+          "definition": "Incapable of being reached, entered, or approached",
+          "meaningBn": "অগম্য বা নাগালের বাইরে",
+          "example": "Helicopters delivered medical supplies to remote highland villages cut off and inaccessible by road.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Inadmissible",
+          "pos": "adj.",
+          "definition": "Not valid or incapable of being accepted or admitted, especially as legal evidence",
+          "meaningBn": "অগ্রাহ্য বা গ্রহণযোগ্য নয় এমন",
+          "example": "The judge ruled the unverified hearsay recording inadmissible in court.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Inapplicable",
+          "pos": "adj.",
+          "definition": "Not relevant or incapable of being applied to a particular situation",
+          "meaningBn": "অপ্রযোজ্য",
+          "example": "Industrial factory regulations are inapplicable to small home-based craft workshops.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Inaudible",
+          "pos": "adj.",
+          "definition": "Unable to be heard",
+          "meaningBn": "যা কানে শোনা যায় না বা অশ্রাব্য",
+          "example": "Whispers in the courtyard were completely inaudible over the roar of passing trains.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Incomparable",
+          "pos": "adj.",
+          "definition": "Without an equal in quality or extent; incapable of being compared",
+          "meaningBn": "অতুলনীয় বা অনুপম",
+          "example": "From the summit ridge, travellers beheld a panorama of incomparable majesty.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Incompatible",
+          "pos": "adj.",
+          "definition": "So opposed in character or nature as to be unable to exist or work harmoniously together",
+          "meaningBn": "অসংগতিপূর্ণ বা একত্রে মানানসই নয় এমন",
+          "example": "Secretive dealings are fundamentally incompatible with transparent public governance.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Inconceivable",
+          "pos": "adj.",
+          "definition": "Incapable of being imagined, conceived, or grasped mentally",
+          "meaningBn": "ধারণাতীত বা কল্পনাতীত",
+          "example": "A century ago, instant video calls across oceans would have seemed inconceivable.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Inconsolable",
+          "pos": "adj.",
+          "definition": "So deeply heartbroken or distressed as to be incapable of being comforted",
+          "meaningBn": "সান্ত্বনাতীত বা শোকাতুর",
+          "example": "The family remained inconsolable for days after losing their beloved grandfather.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Incorrigible",
+          "pos": "adj.",
+          "definition": "Not able to be corrected, reformed, or improved",
+          "meaningBn": "অসংশোধনীয় বা সংশোধনের অতীত",
+          "example": "Despite repeated warnings, he remained an incorrigible prankster throughout college.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Incredible / Unbelievable",
+          "pos": "adj.",
+          "definition": "Impossible or extremely difficult to believe; extraordinary",
+          "meaningBn": "অবিশ্বাস্য বা অসাধারণ",
+          "example": "By an incredible stroke of luck, all passengers survived the emergency river landing.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Indefatigable",
+          "pos": "adj.",
+          "definition": "Persisting tirelessly; incapable of being fatigued or worn out",
+          "meaningBn": "অক্লান্ত বা শ্রান্তিহীন",
+          "example": "The indefatigable social worker walked miles every week to register rural schoolchildren.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Indefensible",
+          "pos": "adj.",
+          "definition": "Incapable of being justified, excused, or protected against attack",
+          "meaningBn": "অরক্ষণীয় বা সমর্থন করা যায় না এমন",
+          "example": "Leaving hazardous waste unsealed beside a drinking well is morally indefensible.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Indelible / Ineradicable",
+          "pos": "adj.",
+          "definition": "Incapable of being removed, washed away, erased, or forgotten",
+          "meaningBn": "অমোচনীয়, উচ্ছেদাতীত বা স্থায়ী",
+          "example": "The teacher's quiet encouragement left an indelible impression on her young pupils.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Indescribable",
+          "pos": "adj.",
+          "definition": "Too extreme, intense, or unusual to be adequately described in words",
+          "meaningBn": "বর্ণনাতীত বা ভাষায় প্রকাশ করা যায় না এমন",
+          "example": "Volunteers felt indescribable relief when the missing hikers emerged safely from the mist.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Indestructible",
+          "pos": "adj.",
+          "definition": "Not able to be destroyed or broken down permanently",
+          "meaningBn": "অবিনশ্বর বা ধ্বংস করা যায় না এমন",
+          "example": "No bridge is wholly indestructible, yet reinforced arches endure centuries of floods.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Indispensable",
+          "pos": "adj.",
+          "definition": "Absolutely necessary; impossible to do without",
+          "meaningBn": "অপরিহার্য বা বর্জন করা যায় না এমন",
+          "example": "Clean drinking water is an indispensable prerequisite for public health.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Indisputable",
+          "pos": "adj.",
+          "definition": "Incapable of being disputed, doubted, or challenged; undeniably true",
+          "meaningBn": "অবিসংবাদিত, তর্কাতীত বা নিঃসন্দেহ",
+          "example": "Satellite photographs provided indisputable proof of glacial retreat over forty years.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Indivisible",
+          "pos": "adj.",
+          "definition": "Unable to be divided or separated into smaller parts",
+          "meaningBn": "অবিভাজ্য বা ভাগ করা যায় না এমন",
+          "example": "Fundamental human dignity is universal and indivisible across all communities.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Inedible",
+          "pos": "adj.",
+          "definition": "Not fit, safe, or suitable to be eaten as food",
+          "meaningBn": "অখাদ্য বা খাওয়ার অযোগ্য",
+          "example": "Prolonged salt intrusion rendered the spoiled grain completely inedible.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ineffable",
+          "pos": "adj.",
+          "definition": "Too sacred, sublime, or overwhelming to be expressed in words",
+          "meaningBn": "অবর্ণনীয় বা কথায় প্রকাশের অতীত",
+          "example": "Poets often speak of the ineffable stillness of dawn over a misty river.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ineligible",
+          "pos": "adj.",
+          "definition": "Legally or officially incapable of being elected, chosen, or admitted",
+          "meaningBn": "অযোগ্য বা নির্বাচিত হওয়ার অযোগ্য",
+          "example": "Candidates below the minimum age threshold are ineligible to contest the seat.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Inestimable",
+          "pos": "adj.",
+          "definition": "Too great, precious, or valuable to be calculated or measured",
+          "meaningBn": "অপরিমাপ্য বা অমূল্য",
+          "example": "Her mentorship was of inestimable value to a generation of young researchers.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Inexhaustible",
+          "pos": "adj.",
+          "definition": "Incapable of being used up or exhausted; boundless in supply",
+          "meaningBn": "অফুরন্ত বা নিঃশেষ হয় না এমন",
+          "example": "The grandmother seemed to possess an inexhaustible store of folk tales.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Inexorable",
+          "pos": "adj.",
+          "definition": "Impossible to stop, prevent, or persuade to relent",
+          "meaningBn": "অনমনীয়, অপ্রতিরোধ্য বা যাকে টলানো যায় না",
+          "example": "The inexorable advance of rising sea levels threatens low-lying coastal farmlands.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Inexplicable",
+          "pos": "adj.",
+          "definition": "Unable to be explained or accounted for",
+          "meaningBn": "ব্যাখ্যার অসাধ্য বা ব্যাখ্যাতীত",
+          "example": "Auditors flagged an inexplicable surge in fuel bills during a month when trucks sat idle.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Inexpressible",
+          "pos": "adj.",
+          "definition": "Incapable of being expressed or put adequately into words",
+          "meaningBn": "অবর্ণনীয় বা ভাষায় প্রকাশাতীত",
+          "example": "Survivors wept with inexpressible gratitude upon reuniting with their families.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Inextricable",
+          "pos": "adj.",
+          "definition": "Impossible to disentangle, separate, or escape from",
+          "meaningBn": "অবিচ্ছেদ্য বা জট ছাড়ানো অসম্ভব এমন",
+          "example": "Economic stability and environmental health are bound together in an inextricable partnership.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Infallible",
+          "pos": "adj.",
+          "definition": "Incapable of making mistakes, failing, or being wrong",
+          "meaningBn": "অব্যর্থ, অভ্রান্ত বা ভুল করে না এমন",
+          "example": "No human memory is infallible, so aviation crews always follow written checklists.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Infectious",
+          "pos": "adj.",
+          "definition": "Liable to be transmitted to people, organisms, or the environment through germs in air or water",
+          "meaningBn": "সংক্রামক বা জীবাণু দ্বারা ছড়িয়ে পড়ে এমন",
+          "example": "Good ventilation greatly lowers the spread of airborne infectious illnesses indoors.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Inflammable / Flammable",
+          "pos": "adj.",
+          "definition": "Capable of being easily set on fire and burning rapidly",
+          "meaningBn": "দাহ্য বা সহজেই আগুন ধরে যায় এমন",
+          "example": "Keep inflammable solvents stored far away from open flames and electrical sparks.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Inimitable",
+          "pos": "adj.",
+          "definition": "So uniquely good or distinctive as to be incapable of being imitated",
+          "meaningBn": "অননুকরণীয় বা নকল করা যায় না এমন",
+          "example": "The comedian narrated everyday absurdities with his inimitable timing and dry wit.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Inscrutable",
+          "pos": "adj.",
+          "definition": "Impossible to understand, interpret, or read clearly",
+          "meaningBn": "দুর্বোধ্য বা রহস্যময় যা বোঝা কঠিন",
+          "example": "Throughout the tense chess final, the grandmaster kept an inscrutable expression.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Insoluble",
+          "pos": "adj.",
+          "definition": "Incapable of being dissolved in a liquid, or impossible to solve",
+          "meaningBn": "অদ্রবণীয় বা সমাধানের অযোগ্য",
+          "example": "Sand is insoluble in water, whereas table salt dissolves readily.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Insurmountable / Insuperable",
+          "pos": "adj.",
+          "definition": "Too great to be overcome, passed over, or surmounted",
+          "meaningBn": "অনতিক্রমণীয় বা যা অতিক্রম করা অসম্ভব",
+          "example": "With steady teamwork, obstacles that once looked insurmountable became manageable steps.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Intangible",
+          "pos": "adj.",
+          "definition": "Unable to be touched or grasped physically; not having physical substance",
+          "meaningBn": "অস্পৃশ্য, অশরীরী বা স্পর্শের অতীত",
+          "example": "Public trust is an intangible asset that takes years to earn and moments to lose.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Intractable",
+          "pos": "adj.",
+          "definition": "Stubbornly hard to control, manage, or solve",
+          "meaningBn": "অবাধ্য, দুর্জয় বা সহজে সামলানো যায় না এমন",
+          "example": "Negotiators met privately for weeks to break through the intractable border dispute.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Invincible / Unconquerable / Impregnable",
+          "pos": "adj.",
+          "definition": "Too powerful to be defeated, conquered, or overcome",
+          "meaningBn": "অজেয়, দুর্জয় বা পরাজিত করা যায় না এমন",
+          "example": "Thick granite ramparts above steep cliffs made the hilltop fortress seem impregnable.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Invisible",
+          "pos": "adj.",
+          "definition": "Unable to be seen by the human eye",
+          "meaningBn": "অদৃশ্য বা চোখে দেখা যায় না এমন",
+          "example": "Microscopic spores are completely invisible until viewed under high magnification.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Invulnerable",
+          "pos": "adj.",
+          "definition": "Impossible to harm, wound, or damage",
+          "meaningBn": "অভেদ্য বা যাকে আঘাত বা ক্ষতি করা যায় না",
+          "example": "Even the sturdiest digital network is never entirely invulnerable to human error.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Irreconcilable",
+          "pos": "adj.",
+          "definition": "Impossible to harmonize, settle, or bring into agreement",
+          "meaningBn": "পরস্পরবিরুদ্ধ বা আপস-অযোগ্য",
+          "example": "The partners dissolved the firm amicably after recognizing irreconcilable differences in strategy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Irrecoverable",
+          "pos": "adj.",
+          "definition": "Not able to be recovered, regained, or restored",
+          "meaningBn": "পুনরুদ্ধারের অসাধ্য বা চিরতরে হারানো",
+          "example": "Without cloud backups, files lost on the crushed drive were irrecoverable.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Irrefutable",
+          "pos": "adj.",
+          "definition": "Impossible to deny, disprove, or argue against",
+          "meaningBn": "অখণ্ডনীয় বা খণ্ডন করা যায় না এমন",
+          "example": "DNA matches and timestamped logs formed irrefutable evidence for the prosecution.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Irreparable",
+          "pos": "adj.",
+          "definition": "Impossible to rectify, mend, or repair",
+          "meaningBn": "অপূরণীয় বা মেরামত করা অসম্ভব",
+          "example": "Careless dredging caused irreparable damage to the fragile coral reef.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Irreproachable",
+          "pos": "adj.",
+          "definition": "Beyond criticism; faultless and incapable of being blamed",
+          "meaningBn": "অনিন্দ্য, নিষ্কলঙ্ক বা দোষ ধরা যায় না এমন",
+          "example": "Throughout forty years on the bench, the justice maintained an irreproachable reputation.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Irresistible",
+          "pos": "adj.",
+          "definition": "Too strong, attractive, or persuasive to be resisted",
+          "meaningBn": "অপ্রতিরোধ্য বা প্রতিরোধ করা যায় না এমন",
+          "example": "The aroma of freshly roasted spices from the kitchen was utterly irresistible.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Irretrievable",
+          "pos": "adj.",
+          "definition": "Not able to be retrieved, recovered, or put right",
+          "meaningBn": "অপুনরুদ্ধারযোগ্য বা যা আর ফিরিয়ে আনা যায় না",
+          "example": "Lost childhood years cannot be recovered, for wasted time is irretrievable.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Irrevocable",
+          "pos": "adj.",
+          "definition": "Not able to be changed, reversed, or taken back",
+          "meaningBn": "অপরিবর্তনীয় বা প্রত্যাহার করা যায় না এমন",
+          "example": "Once formally signed and sealed, the property transfer became irrevocable.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Legible",
+          "pos": "adj.",
+          "definition": "Clear enough to be read easily",
+          "meaningBn": "সুপাঠ্য বা সহজে পড়া যায় এমন",
+          "example": "Pharmacists are increasingly adopting printed labels to ensure every prescription stays legible.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Opaque",
+          "pos": "adj.",
+          "definition": "Not able to be seen through; blocking light, or obscure in meaning",
+          "meaningBn": "অস্বচ্ছ বা যার মধ্য দিয়ে দেখা যায় না",
+          "example": "Frosted bathroom glass is translucent, whereas heavy oak shutters are completely opaque.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Palpable",
+          "pos": "adj.",
+          "definition": "So intense as to seem capable of being touched or felt; plain and unmistakable",
+          "meaningBn": "স্পর্শনীয় বা সুস্পষ্টভাবে অনুভূত",
+          "example": "Excitement in the crowded stadium was palpable moments before the kickoff.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Perishable",
+          "pos": "adj.",
+          "definition": "Liable to spoil, decay, or go bad quickly, especially food items",
+          "meaningBn": "পচনশীল বা দ্রুত নষ্ট হয়ে যায় এমন",
+          "example": "Refrigerated trucks transport perishable milk and fresh fish overnight to urban markets.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Permeable",
+          "pos": "adj.",
+          "definition": "Allowing liquids or gases to pass through",
+          "meaningBn": "ভেদ্য বা তরল ও বায়ু প্রবেশযোগ্য",
+          "example": "Sandy topsoil is highly permeable, allowing rainwater to recharge underground aquifers.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Plausible",
+          "pos": "adj.",
+          "definition": "Seeming reasonable, probable, or believable on the surface",
+          "meaningBn": "আপাত-বিশ্বাসযোগ্য বা যুক্তিসংগত মনে হয় এমন",
+          "example": "His explanation sounded plausible enough until the timestamped receipts proved otherwise.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Portable",
+          "pos": "adj.",
+          "definition": "Able to be easily carried or moved from place to place",
+          "meaningBn": "বহনযোগ্য বা সহজে স্থানান্তরযোগ্য",
+          "example": "Field doctors packed a lightweight portable ultrasound scanner for the rural clinic.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Potable",
+          "pos": "adj.",
+          "definition": "Safe and suitable for drinking",
+          "meaningBn": "পানযোগ্য বা পান করার উপযোগী",
+          "example": "Emergency relief trucks delivered thousands of litres of clean potable water after the flood.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Rejected",
+          "pos": "adj.",
+          "definition": "Dismissed as inadequate or unacceptable; excluded from selection (note: 'Ineligible' is the exact term for incapable of being elected)",
+          "meaningBn": "বাতিলকৃত বা প্রত্যাখ্যাত",
+          "example": "The customs office returned the rejected application because two signature pages were missing.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Soluble",
+          "pos": "adj.",
+          "definition": "Able to be dissolved in a liquid, or capable of being solved",
+          "meaningBn": "দ্রবণীয় বা সমাধানযোগ্য",
+          "example": "Sugar is readily soluble in warm tea within seconds of stirring.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Tangible",
+          "pos": "adj.",
+          "definition": "Perceptible by touch; real, concrete, and definite",
+          "meaningBn": "স্পর্শযোগ্য বা বাস্তব রূপে অনুভবযোগ্য",
+          "example": "Clean paved roads and lower clinic wait times offered tangible proof of local reform.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Translucent",
+          "pos": "adj.",
+          "definition": "Allowing light to pass through softly without permitting clear shapes to be seen through",
+          "meaningBn": "আধা-স্বচ্ছ বা ঈষৎ স্বচ্ছ",
+          "example": "Soft morning sunlight glowed gently through the translucent rice-paper screen.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Transparent",
+          "pos": "adj.",
+          "definition": "Allowing light to pass cleanly through so objects behind are clearly visible; open and honest",
+          "meaningBn": "স্বচ্ছ বা যার মধ্য দিয়ে স্পষ্ট দেখা যায়",
+          "example": "Clean mountain spring water was so transparent that every pebble on the stream bed shone.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Unalterable",
+          "pos": "adj.",
+          "definition": "Incapable of being changed, revised, or altered",
+          "meaningBn": "অপরিবর্তনীয় বা বদলানো যায় না এমন",
+          "example": "Once the bronze plaque was cast, the inscribed dates became unalterable.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Unavoidable / Inevitable",
+          "pos": "adj.",
+          "definition": "Certain to happen; incapable of being avoided or prevented",
+          "meaningBn": "অবশ্যম্ভাবী বা এড়ানো যায় না এমন",
+          "example": "Given the severe cyclone forecast, delaying coastal ferry sailings was unavoidable.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Unbearable / Unendurable / Intolerable",
+          "pos": "adj.",
+          "definition": "Incapable of being endured, borne, or tolerated",
+          "meaningBn": "অসহ্য বা সহ্যের অতীত",
+          "example": "Afternoon humidity inside the unventilated attic grew almost unbearable.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Uncontrollable / Incontrollable",
+          "pos": "adj.",
+          "definition": "Incapable of being controlled or restrained",
+          "meaningBn": "অদম্য বা নিয়ন্ত্রণের বাইরে",
+          "example": "Fanned by dry gusts, the hillside brushfire became uncontrollable within minutes.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Unintelligible / Incomprehensible",
+          "pos": "adj.",
+          "definition": "Impossible to understand or make sense of",
+          "meaningBn": "অবোধগম্য বা যা বোঝা যায় না",
+          "example": "Static interference turned the radio pilot's hurried message into an unintelligible crackle.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Unjustifiable",
+          "pos": "adj.",
+          "definition": "Unable to be shown to be right, fair, or reasonable",
+          "meaningBn": "সমর্থন-অযোগ্য বা ন্যায়সংগত নয় এমন",
+          "example": "Discarding edible grain while families go hungry is morally unjustifiable.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Unmanageable",
+          "pos": "adj.",
+          "definition": "Difficult or impossible to manage, handle, or control",
+          "meaningBn": "অবাধ্য বা আয়ত্তের বাইরে",
+          "example": "Without proper indexing, a folder of ten thousand unsorted receipts becomes unmanageable.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Unquestionable",
+          "pos": "adj.",
+          "definition": "Not able to be doubted or disputed; completely certain",
+          "meaningBn": "সন্দেহাতীত বা প্রশ্নাতীত",
+          "example": "The goalkeeper's bravery throughout the penalty shootout was of unquestionable brilliance.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Viable",
+          "pos": "adj.",
+          "definition": "Capable of working successfully, surviving, or developing independently",
+          "meaningBn": "টিকে থাকার সক্ষম বা কার্যকরভাবে বাস্তবায়নযোগ্য",
+          "example": "Solar microgrids offer an economically viable power source for remote river islands.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Vulnerable",
+          "pos": "adj.",
+          "definition": "Exposed to the possibility of being attacked, wounded, or harmed physically or emotionally",
+          "meaningBn": "আক্রান্ত হওয়ার ঝুঁকিপূর্ণ বা অরক্ষিত",
+          "example": "Low-lying coastal embankments remain especially vulnerable during peak monsoon storm surges.",
+          "isCoreExam": true
+        }
+      ],
+      "notes": [
+        {
+          "title": "High-Trap Adjective Pairs",
+          "body": "Transparent (clear to see through) vs Translucent (lets light through, blurs shapes) vs Opaque (blocks all light); Inflammable and Flammable BOTH mean easily set on fire (opposite: non-flammable); Eligible (qualified to be chosen) vs Ineligible (not legally qualified to be elected — traditional exam note: 'Rejected' means dismissed/refused, while 'Ineligible' means incapable of being elected); Legible (readable handwriting) vs Illegible (unreadable); Intelligible (understandable) vs Unintelligible."
+        }
+      ]
+    }
+  ]
+}

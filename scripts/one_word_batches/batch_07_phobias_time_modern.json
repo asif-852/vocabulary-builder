@@ -1,0 +1,1540 @@
+{
+  "groups": [
+    {
+      "id": "phobias_manias",
+      "order": 13,
+      "title": "Phobias, Manias & Psychological States",
+      "shortTitle": "Phobias & Manias",
+      "subtitle": "Irrational fears (-phobia), compulsive obsessions (-mania), and mental conditions",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Acrophobia",
+          "pos": "n.",
+          "definition": "Extreme or irrational fear of high places and heights",
+          "meaningBn": "উচ্চতাভীতি বা উঁচু স্থানে যাওয়ার আতঙ্ক",
+          "example": "Because of mild acrophobia, he avoided looking down from the glass observation bridge.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Agoraphobia",
+          "pos": "n.",
+          "definition": "Extreme or irrational fear of open, crowded, or public places from which escape seems hard",
+          "meaningBn": "উন্মুক্ত স্থান বা জনাকীর্ণ পরিবেশ-ভীতি",
+          "example": "Cognitive therapy gradually helped her overcome severe agoraphobia and resume commuting.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ailurophobia",
+          "pos": "n.",
+          "definition": "Persistent, irrational fear of cats",
+          "meaningBn": "বিড়ালভীতি",
+          "example": "Even gentle kittens startled him because of his lifelong ailurophobia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Algophobia",
+          "pos": "n.",
+          "definition": "An abnormal, overwhelming fear of physical pain",
+          "meaningBn": "যন্ত্রণা বা ব্যথাভীতি",
+          "example": "Patients suffering from dental algophobia benefit greatly from calm, pain-free clinics.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Androphobia",
+          "pos": "n.",
+          "definition": "Abnormal fear of or aversion to adult men",
+          "meaningBn": "পুরুষভীতি",
+          "example": "Counsellors distinguish clinical androphobia from ordinary social shyness.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Anthophobia",
+          "pos": "n.",
+          "definition": "An irrational fear of flowers or blossoms",
+          "meaningBn": "পুষ্পভীতি বা ফুলের প্রতি আতঙ্ক",
+          "example": "Though rare, anthophobia can make strolling through spring botanical gardens distressing.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Anthropophobia",
+          "pos": "n.",
+          "definition": "An irrational fear of human beings or social company",
+          "meaningBn": "মানুষভীতি বা লোকসঙ্গ-ভীতি",
+          "example": "Unlike simple introversion, severe anthropophobia triggers intense panic around strangers.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Arachnophobia",
+          "pos": "n.",
+          "definition": "Extreme or irrational fear of spiders and other arachnids",
+          "meaningBn": "মাকড়সাভীতি",
+          "example": "Arachnophobia is one of the commonest animal phobias reported worldwide.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Astraphobia",
+          "pos": "n.",
+          "definition": "Abnormal fear of thunder and lightning during storms",
+          "meaningBn": "বজ্রপাত ও বিদ্যুৎ চমকানো ভীতি",
+          "example": "Monsoon thunderstorms triggered anxious astraphobia in the frightened puppy.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Autophobia",
+          "pos": "n.",
+          "definition": "Morbid fear of being completely alone or isolated",
+          "meaningBn": "একাকীত্বভীতি বা নিঃসঙ্গ থাকার আতঙ্ক",
+          "example": "Quiet background radio often eases mild evening autophobia for people living alone.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Bibliomania",
+          "pos": "n.",
+          "definition": "An obsessive passion for collecting and hoarding books",
+          "meaningBn": "বই সংগ্রহের অদম্য নেশা বা গ্রন্থোন্মাদনা",
+          "example": "His harmless bibliomania filled every hallway shelf and spare closet with rare editions.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Bibliophobia",
+          "pos": "n.",
+          "definition": "An irrational fear, dread, or hatred of books",
+          "meaningBn": "পুস্তকভীতি বা বইয়ের প্রতি আতঙ্ক",
+          "example": "Exam root charts pair bibliophile (lover of books) against bibliophobia (fear of books).",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Cacophobia",
+          "pos": "n.",
+          "definition": "An irrational fear or aversion toward ugliness or unsightly things",
+          "meaningBn": "কুৎসিত বা অসুন্দর বস্তুর প্রতি ভীতি",
+          "example": "Derived from the Greek root kakos, cacophobia denotes a morbid dread of ugliness.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Chronophobia",
+          "pos": "n.",
+          "definition": "An intense fear or anxiety concerning the passing of time",
+          "meaningBn": "সময় অতিক্রান্ত হওয়ার আতঙ্ক বা কালভীতি",
+          "example": "Counting down months inside confinement can trigger distressing chronophobia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Claustrophobia",
+          "pos": "n.",
+          "definition": "Extreme or irrational fear of being enclosed in small, cramped, or confined spaces",
+          "meaningBn": "আবদ্ধ স্থানভীতি বা সংকীর্ণ জায়গায় আটকা পড়ার ভয়",
+          "example": "Because of claustrophobia, she always took the stairs instead of crowded lifts.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Cynophobia",
+          "pos": "n.",
+          "definition": "An irrational fear of dogs",
+          "meaningBn": "কুকুরভীতি",
+          "example": "A childhood bite often leaves lingering cynophobia well into adulthood.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Dipsomania",
+          "pos": "n.",
+          "definition": "An uncontrollable, recurrent craving for alcoholic drink",
+          "meaningBn": "মদ্যপানের অদম্য নেশা বা আসক্তি",
+          "example": "Medical rehabilitation treats severe dipsomania as a chronic clinical dependency.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ergomania",
+          "pos": "n.",
+          "definition": "An excessive, obsessive compulsion to keep working continuously",
+          "meaningBn": "কাজের প্রতি অতিরিক্ত নেশা বা কর্মোন্মাদনা",
+          "example": "Constant ergomania without proper rest eventually undermines both health and creativity.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ergophobia",
+          "pos": "n.",
+          "definition": "An abnormal, persistent fear or dread of work and workplace tasks",
+          "meaningBn": "কর্মভীতি বা কাজের প্রতি আতঙ্ক",
+          "example": "Unresolved workplace burnout can spiral into severe ergophobia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Gamophobia",
+          "pos": "n.",
+          "definition": "An irrational fear of marriage or long-term commitment",
+          "meaningBn": "বিবাহভীতি",
+          "example": "In word-root drills, gamophobia stands beside misogamy as a fear versus hatred of marriage.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Gerontophobia",
+          "pos": "n.",
+          "definition": "An irrational fear of growing old or aversion toward elderly people",
+          "meaningBn": "বার্ধক্যভীতি বা বৃদ্ধদের প্রতি ভীতি",
+          "example": "Intergenerational community programmes help dispel cultural gerontophobia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Glossophobia",
+          "pos": "n.",
+          "definition": "An intense fear of speaking in public or addressing an audience",
+          "meaningBn": "জনসমক্ষে বক্তৃতা দেওয়ার ভীতি",
+          "example": "Joining a friendly debate society is a proven way to conquer mild glossophobia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Gynophobia",
+          "pos": "n.",
+          "definition": "An irrational fear of women",
+          "meaningBn": "নারীভীতি",
+          "example": "Unlike misogyny (hatred of women), gynophobia specifically refers to fearful avoidance.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Haemophobia",
+          "pos": "n.",
+          "definition": "An irrational fear of blood or bleeding",
+          "meaningBn": "রক্তভীতি",
+          "example": "People with haemophobia sometimes feel dizzy at the mere sight of a small cut.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Hodophobia",
+          "pos": "n.",
+          "definition": "An irrational fear of travelling or long journeys",
+          "meaningBn": "ভ্রমণভীতি",
+          "example": "Gradual short day trips helped soothe his post-accident hodophobia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Hydrophobia",
+          "pos": "n.",
+          "definition": "Extreme fear of water, also historically a classic symptom of rabies",
+          "meaningBn": "জলাতঙ্ক বা পানির প্রতি তীব্র ভীতি",
+          "example": "Timely anti-rabies vaccination prevents fatal viral hydrophobia after animal bites.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Hypochondria",
+          "pos": "n.",
+          "definition": "Chronic, unwarranted anxiety that one is suffering from serious undiagnosed illness",
+          "meaningBn": "নিজের রোগ আছে ভেবে অহেতুক ও অতিরিক্ত দুশ্চিন্তা",
+          "example": "Constantly searching minor symptoms online often worsens clinical hypochondria.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Kleptomania",
+          "pos": "n.",
+          "definition": "A recurrent, irresistible psychological urge to steal items without financial need",
+          "meaningBn": "চুরি করার তীব্র মানসিক ব্যাধি বা চৌর্যোন্মাদনা",
+          "example": "The affluent shopper sought psychiatric help for compulsive kleptomania involving trivial trinkets.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Logomania",
+          "pos": "n.",
+          "definition": "A compulsion to talk incessantly or an obsession with words",
+          "meaningBn": "বিরামহীন কথা বলার বা শব্দের প্রতি প্রবল আসক্তি",
+          "example": "His unstoppable logomania left scarcely a pause for anyone else to reply.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Megalomania",
+          "pos": "n.",
+          "definition": "A delusion of grandeur marked by an exaggerated obsession with one's own power and importance",
+          "meaningBn": "নিজের ক্ষমতা ও মহত্ত্ব সম্পর্কে অতিরঞ্জিত ভ্রান্ত ধারণা",
+          "example": "Unchecked megalomania blinded the ruler to clear warnings from experienced generals.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Melomania",
+          "pos": "n.",
+          "definition": "An excessive obsession with or passion for music",
+          "meaningBn": "সংগীতের প্রতি প্রবল বা অদম্য নেশা",
+          "example": "Visitors marvelled at his harmless melomania, reflected in three rooms full of vinyl records.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Monomania",
+          "pos": "n.",
+          "definition": "An exaggerated, pathological obsession with a single idea, topic, or project",
+          "meaningBn": "একটিমাত্র বিষয় বা ধারণার প্রতি বদ্ধমূল উন্মাদনা",
+          "example": "Captain Ahab's relentless pursuit of the white whale exemplifies tragic monomania.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Mysophobia",
+          "pos": "n.",
+          "definition": "An intense, irrational fear of dirt, germs, and contamination",
+          "meaningBn": "ময়লা, জীবাণু বা দূষণভীতি",
+          "example": "Severe mysophobia compelled him to wash his hands dozens of times every hour.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Mythomania",
+          "pos": "n.",
+          "definition": "A pathological compulsion to invent stories, exaggerate, or tell lies",
+          "meaningBn": "অকারণে মিথ্যা বা কাল্পনিক গল্প বানিয়ে বলার প্রবণতা",
+          "example": "Listeners realized his dramatic travel exploits stemmed from habitual mythomania.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Narcissism",
+          "pos": "n.",
+          "definition": "Excessive self-love and vain preoccupation with admiring one's own appearance or talent",
+          "meaningBn": "আত্মপ্রেম বা নিজের রূপ-গুণের প্রতি অতিরিক্ত মুগ্ধতা",
+          "example": "In Greek myth, Narcissus fell fatally in love with his reflection, giving rise to the term narcissism.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Necrophobia",
+          "pos": "n.",
+          "definition": "An irrational fear of death, corpses, or things associated with funerals",
+          "meaningBn": "মৃত্যু বা মৃতদেহ ভীতি",
+          "example": "Strong necrophobia prevented him from walking past cemeteries after dark.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Neurotic",
+          "pos": "adj. / n.",
+          "definition": "Suffering from excessive anxiety, nervous distress, or obsessive worry",
+          "meaningBn": "স্নায়বিক পীড়াগ্রস্ত বা অতিরিক্ত দুশ্চিন্তাগ্রস্ত",
+          "example": "Relaxation breathing helped calm his neurotic fear of missing routine deadlines.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Nomophobia",
+          "pos": "n.",
+          "definition": "Anxiety or fear caused by being without a working mobile phone or network signal",
+          "meaningBn": "মোবাইল ফোন বা নেটওয়ার্ক ছাড়া থাকার আধুনিক আতঙ্ক",
+          "example": "A weekend digital detox helps students notice how common nomophobia has become.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Nyctophobia",
+          "pos": "n.",
+          "definition": "An extreme or irrational fear of darkness and night",
+          "meaningBn": "অন্ধকার বা রাত্রিভীতি",
+          "example": "A soft bedside lamp gave the young child comfort against lingering nyctophobia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ochlophobia",
+          "pos": "n.",
+          "definition": "An irrational fear of dense crowds or unruly mobs",
+          "meaningBn": "জনসমাগম বা ভিড়ভীতি",
+          "example": "People with ochlophobia prefer quiet early-morning shopping hours to festival rush.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ophidiophobia",
+          "pos": "n.",
+          "definition": "An extreme, irrational fear of snakes",
+          "meaningBn": "সাপভীতি বা সর্পভীতি",
+          "example": "Educational reptile exhibits occasionally help visitors overcome deep-seated ophidiophobia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ornithophobia",
+          "pos": "n.",
+          "definition": "An irrational fear of birds",
+          "meaningBn": "পাখিভীতি বা পক্ষীভীতি",
+          "example": "Flocks of swooping pigeons in the square triggered sudden ornithophobia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Paedophobia",
+          "pos": "n.",
+          "definition": "An irrational fear or strong dislike of infants and young children",
+          "meaningBn": "শিশুভীতি বা শিশুদের প্রতি অহেতুক ভীতি",
+          "example": "Combining paed- (child) and -phobia (fear) yields the clinical term paedophobia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Panophobia",
+          "pos": "n.",
+          "definition": "A vague, persistent dread of everything or of unknown impending evil",
+          "meaningBn": "সর্বভীতি বা অজানা সব কিছু নিয়ে সার্বিক আতঙ্ক",
+          "example": "Persistent panophobia leaves a person perpetually braced for unseen catastrophe.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Paranoia",
+          "pos": "n.",
+          "definition": "A mental state marked by irrational, persistent suspicion that others intend harm or conspiracy",
+          "meaningBn": "অমূলক সন্দেহ ও অন্যের দ্বারা ক্ষতিগ্রস্ত হওয়ার মানসিক ভীতি",
+          "example": "Secrecy inside the court bred widespread paranoia among rival advisers.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Paranoid",
+          "pos": "adj.",
+          "definition": "Unreasonably or obsessively suspicious and fearful of persecution by others",
+          "meaningBn": "সন্দেহগ্রস্ত বা অহেতুক ভীতি-আক্রান্ত",
+          "example": "A paranoid belief that colleagues were plotting against him ruined every team project.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pathophobia",
+          "pos": "n.",
+          "definition": "An intense, irrational fear of disease and falling ill",
+          "meaningBn": "রোগভীতি বা অসুস্থ হয়ে পড়ার আতঙ্ক",
+          "example": "Sensational health rumours on social feeds can easily intensify pathophobia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Phobia",
+          "pos": "n.",
+          "definition": "An extreme, persistent, and irrational fear of a specific object, situation, or activity",
+          "meaningBn": "কোনো বিষয়ের প্রতি অযৌক্তিক ও তীব্র আতঙ্ক",
+          "example": "Gradual exposure therapy can successfully treat almost any specific phobia.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Photophobia",
+          "pos": "n.",
+          "definition": "Extreme sensitivity to or aversion toward bright light",
+          "meaningBn": "আলোকভীতি বা তীব্র আলোর প্রতি অসহিষ্ণুতা",
+          "example": "Migraine attacks frequently bring painful photophobia, making dark quiet rooms essential.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Psychotic",
+          "pos": "adj. / n.",
+          "definition": "Affected by severe mental illness involving loss of contact with objective reality",
+          "meaningBn": "গুরুতর মানসিক বিকারগ্রস্ত বা বাস্তবতাবোধহীন",
+          "example": "Early medical intervention helps stabilize patients experiencing an acute psychotic episode.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pyromania",
+          "pos": "n.",
+          "definition": "An obsessive, irresistible impulse to deliberately set fires",
+          "meaningBn": "আগুন লাগানোর অদম্য মানসিক বিকার বা অগ্ন্যুন্মাদনা",
+          "example": "Fire investigators quickly recognized a pattern linking the warehouse blazes to pyromania.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pyrophobia",
+          "pos": "n.",
+          "definition": "An intense, irrational fear of fire",
+          "meaningBn": "অগ্নিভীতি বা আগুনের প্রতি প্রবল আতঙ্ক",
+          "example": "After surviving a kitchen blaze, she struggled briefly with understandable pyrophobia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Schizophrenia",
+          "pos": "n.",
+          "definition": "A chronic psychiatric disorder affecting thought, perception, emotion, and reality testing",
+          "meaningBn": "বাস্তবতা ও কল্পনার বিভ্রাট সৃষ্টিকারী গুরুতর মানসিক রোগ",
+          "example": "Consistent medication and family support enable many people with schizophrenia to thrive.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Squandermania",
+          "pos": "n.",
+          "definition": "An obsessive, reckless compulsion to spend and waste money extravagantly",
+          "meaningBn": "বেহিসেবি অর্থ অপচয়ের নেশা বা উন্মাদনা",
+          "example": "Fiscal watchdogs criticized the municipal council's squandermania on vanity monuments.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Technophobia",
+          "pos": "n.",
+          "definition": "Fear, distrust, or aversion toward modern technology and complex machines",
+          "meaningBn": "আধুনিক প্রযুক্তিভীতি বা যন্ত্রাতঙ্ক",
+          "example": "Hands-on digital literacy classes quickly cured senior citizens of early technophobia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Thanatophobia",
+          "pos": "n.",
+          "definition": "An extreme fear of death or the process of dying",
+          "meaningBn": "মৃত্যুভীতি",
+          "example": "Philosophical reflection and community support help ease acute thanatophobia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Xenophobia",
+          "pos": "n.",
+          "definition": "Irrational fear, distrust, or hatred of foreigners and unfamiliar cultures",
+          "meaningBn": "বিদেশিদের বা অপরিচিত সংস্কৃতির প্রতি চরম ভীতি ও বিদ্বেষ",
+          "example": "Cultural exchange programmes play a vital role in countering ignorance and xenophobia.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Zoophobia",
+          "pos": "n.",
+          "definition": "An extreme, irrational fear of animals",
+          "meaningBn": "পশুপাখি বা প্রাণীভীতি",
+          "example": "Gentle supervised contact with calm therapy animals can reduce childhood zoophobia.",
+          "isCoreExam": false
+        }
+      ],
+      "notes": [
+        {
+          "title": "High-Yield Phobia & Mania Contrasts",
+          "body": "Agoraphobia (open/public places) vs Claustrophobia (small enclosed spaces); Hydrophobia (water) vs Pyrophobia (fire) vs Nyctophobia (darkness) vs Acrophobia (heights); Bibliophobia (fear of books) vs Bibliomania (obsession with collecting books) vs Bibliophile (lover of books); Kleptomania (urge to steal) vs Pyromania (urge to set fires) vs Dipsomania (craving for alcohol) vs Megalomania (delusion of grand power)."
+        }
+      ]
+    },
+    {
+      "id": "time_numbers_omni",
+      "order": 14,
+      "title": "Time, Periods, Ages, Numbers & Omni- Terms",
+      "shortTitle": "Time, Ages & Omni-",
+      "subtitle": "Chronological intervals, age-decade labels, numerical prefixes, and all-encompassing terms",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Adolescence / Adolescent",
+          "pos": "n. / adj.",
+          "definition": "The transitional stage of life between childhood and adulthood (roughly ages 13–18), or a young person in this stage",
+          "meaningBn": "কৈশোর বা বাল্য ও যৌবনের মধ্যবর্তী বয়ঃসন্ধিকাল",
+          "example": "Secondary schools play a crucial role in guiding pupils through the rapid changes of adolescence.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Anachronism",
+          "pos": "n.",
+          "definition": "A person, custom, or object belonging to a different historical period than the one depicted",
+          "meaningBn": "কালানুক্রমিক অসংগতি বা সেকেলে অপ্রাসঙ্গিক বিষয়",
+          "example": "A wristwatch appearing in an ancient Roman film scene is a classic cinematic anachronism.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Anniversary",
+          "pos": "n.",
+          "definition": "The yearly return or celebration of the date of a notable past event",
+          "meaningBn": "বার্ষিকী বা কোনো ঘটনার বাৎসরিক উদযাপন",
+          "example": "Alumni gathered on campus to celebrate the college's fiftieth founding anniversary.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Annual",
+          "pos": "adj. / n.",
+          "definition": "Occurring, done, or published once every year",
+          "meaningBn": "বার্ষিক বা বছরে একবার অনুষ্ঠিত",
+          "example": "The cooperative publishes its audited annual financial statement every January.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Biannual",
+          "pos": "adj.",
+          "definition": "Occurring twice a year (every six months)",
+          "meaningBn": "ষাণ্মাসিক বা বছরে দুইবার সংঘটিত",
+          "example": "The academic journal releases biannual issues in May and November.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bicameral",
+          "pos": "adj.",
+          "definition": "Describing a legislative body composed of two separate chambers or houses",
+          "meaningBn": "দ্বিকক্ষবিশিষ্ট আইনসভা",
+          "example": "Several federal republics operate a bicameral parliament with an upper and lower house.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bicentennial",
+          "pos": "n. / adj.",
+          "definition": "The two-hundredth anniversary of an event, or occurring every two hundred years",
+          "meaningBn": "দ্বিশতবার্ষিকী বা ২০০ বছর পূর্তি উৎসব",
+          "example": "The museum restored historic manuscripts ahead of the city's bicentennial celebrations.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Biennial",
+          "pos": "adj. / n.",
+          "definition": "Taking place once every two years, or a plant that lives for two years",
+          "meaningBn": "দ্বিবার্ষিক বা প্রতি দুই বছরে একবার সংঘটিত",
+          "example": "Curators from forty countries attend the biennial art exhibition in Dhaka.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bilateral",
+          "pos": "adj.",
+          "definition": "Involving, agreed upon, or affecting two parties, countries, or sides",
+          "meaningBn": "দ্বিপাক্ষিক বা দুই পক্ষের মধ্যে সম্পাদিত",
+          "example": "Ministers signed a bilateral water-sharing and river-dredging agreement.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Bilingual",
+          "pos": "adj. / n.",
+          "definition": "Able to speak and use two languages fluently, or written in two languages",
+          "meaningBn": "দ্বিভাষিক বা দুই ভাষায় দক্ষ",
+          "example": "A bilingual dictionary bridges English and Bengali idioms seamlessly for learners.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Centenarian",
+          "pos": "n. / adj.",
+          "definition": "A person who is one hundred years old or older",
+          "meaningBn": "শতবর্ষী ব্যক্তি বা ১০০ বছর বয়স্ক মানুষ",
+          "example": "Four generations gathered to celebrate the beloved centenarian's hundred-and-first birthday.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Centenary / Centennial",
+          "pos": "n. / adj.",
+          "definition": "The hundredth anniversary of an event, or a period of one hundred years",
+          "meaningBn": "শতবার্ষিকী বা ১০০ বছর পূর্তি উৎসব",
+          "example": "Special commemorative stamps marked the university's centenary.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Chronometer",
+          "pos": "n.",
+          "definition": "An extraordinarily accurate timepiece designed especially for scientific or maritime navigation",
+          "meaningBn": "অত্যন্ত নিখুঁত সময়মাপক যন্ত্র বা ক্রনোমিটার",
+          "example": "Eighteenth-century sailors relied on a marine chronometer to calculate longitude at sea.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Dawn",
+          "pos": "n.",
+          "definition": "The first appearance of daylight in the sky before sunrise",
+          "meaningBn": "ভোর বা ঊষালগ্ন",
+          "example": "Fishermen pushed their wooden boats off the sandbank at the first streak of dawn.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Decade",
+          "pos": "n.",
+          "definition": "A continuous period of ten years",
+          "meaningBn": "দশক বা দশ বছরের সময়কাল",
+          "example": "Over the past decade, solar power costs have fallen dramatically worldwide.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Decennial",
+          "pos": "adj.",
+          "definition": "Recurring every ten years or lasting for ten years",
+          "meaningBn": "দশবার্ষিক বা প্রতি দশ বছর পরপর সংঘটিত",
+          "example": "The national census is a massive decennial survey conducted across every household.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Denarian",
+          "pos": "n.",
+          "definition": "A person whose age is between ten and nineteen years",
+          "meaningBn": "১০ থেকে ১৯ বছর বয়সী ব্যক্তি",
+          "example": "Age-decade terminology begins with denarian for teens and progresses upward by tens.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Dotage",
+          "pos": "n.",
+          "definition": "Extreme old age accompanied by mental feebleness or childish foolishness",
+          "meaningBn": "বার্ধক্যজনিত বুদ্ধিনাশ বা ভীমরতি",
+          "example": "In Shakespeare's tragedy, King Lear's daughters exploit his growing dotage.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Dusk",
+          "pos": "n.",
+          "definition": "The darker stage of twilight right after sunset before full night falls",
+          "meaningBn": "গোধূলি ও রাতের মধ্যবর্তী সন্ধ্যালগ্ন",
+          "example": "Streetlamps flickered on along the promenade as dusk settled over the river.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Eclipse",
+          "pos": "n. / v.",
+          "definition": "An astronomical event in which one celestial body temporarily obscures light from another",
+          "meaningBn": "সূর্যগ্রহণ বা চন্দ্রগ্রহণ",
+          "example": "Crowds wore protective filters to watch the partial solar eclipse across the afternoon sky.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Eon / Aeon",
+          "pos": "n.",
+          "definition": "An immeasurably long, indefinite period of geological or cosmic time",
+          "meaningBn": "অতি দীর্ঘ যুগ বা কল্প",
+          "example": "Mountain ranges erode slowly over geological eons through wind, ice, and rain.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ephemeral",
+          "pos": "adj.",
+          "definition": "Lasting for only a very short, fleeting time; transitory",
+          "meaningBn": "ক্ষণস্থায়ী বা স্বল্পায়ু",
+          "example": "Morning dew and cherry blossoms share a delicate, ephemeral beauty.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Epoch",
+          "pos": "n.",
+          "definition": "A distinctive, memorable period of history or geology marked by major events",
+          "meaningBn": "যুগান্তকারী ঐতিহাসিক বা ভূতাত্ত্বিক কালপর্ব",
+          "example": "The invention of the printing press inaugurated a new epoch in human literacy.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Equinox",
+          "pos": "n.",
+          "definition": "Either of the two dates each year when day and night are of almost equal length everywhere",
+          "meaningBn": "বিষুব বা যে দিনে দিন ও রাত সমান হয়",
+          "example": "The vernal equinox around March 21 signals equal daylight across the globe.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Fortnight",
+          "pos": "n.",
+          "definition": "A period of two consecutive weeks (fourteen nights)",
+          "meaningBn": "পক্ষ বা দুই সপ্তাহ (চৌদ্দ দিন)",
+          "example": "The visiting scholar stayed in Dhaka for a fortnight to deliver four lectures.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Heptagon",
+          "pos": "n.",
+          "definition": "A flat geometric polygon having seven straight sides and seven angles",
+          "meaningBn": "সপ্তভুজ বা সাত বাহুবিশিষ্ট ক্ষেত্র",
+          "example": "Certain commemorative coins are minted in the shape of a seven-sided heptagon.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Infancy",
+          "pos": "n.",
+          "definition": "The earliest period of human childhood (babyhood), or the early developmental stage of anything",
+          "meaningBn": "শৈশব বা প্রাথমিক সূচনাকাল",
+          "example": "Commercial aviation was still in its infancy when transoceanic mail routes began.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Intermittent",
+          "pos": "adj.",
+          "definition": "Occurring at irregular intervals; stopping and starting repeatedly rather than continuous",
+          "meaningBn": "থেমে থেমে ঘটা বা সবিরাম",
+          "example": "Intermittent drizzle throughout the afternoon delayed the start of the cricket match.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Jubilee",
+          "pos": "n.",
+          "definition": "A special milestone anniversary of an event, especially 25th (silver), 50th (golden), or 60th (diamond)",
+          "meaningBn": "জয়ন্তী বা রজত-সুবর্ণ-হীরক পূর্তি উৎসব",
+          "example": "Former students returned from abroad for the school's golden jubilee reunion.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Longevity",
+          "pos": "n.",
+          "definition": "Long duration of individual life, service, or lasting endurance",
+          "meaningBn": "দীর্ঘায়ু বা দীর্ঘস্থায়িত্ব",
+          "example": "Clean water, balanced nutrition, and active walking contribute steadily to human longevity.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Microsecond",
+          "pos": "n.",
+          "definition": "One millionth of a second",
+          "meaningBn": "এক সেকেন্ডের দশ লক্ষ ভাগের এক ভাগ (মাইক্রোসেকেন্ড)",
+          "example": "High-speed camera flashes freeze fast wingbeats in just a few microseconds.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Millennium",
+          "pos": "n.",
+          "definition": "A period of one thousand years",
+          "meaningBn": "সহস্রাব্দ বা হাজার বছর",
+          "example": "Archaeologists uncovered bronze coinage buried beneath the harbour for over a millennium.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Multilateral",
+          "pos": "adj.",
+          "definition": "Agreed upon or participated in by three or more nations, groups, or parties",
+          "meaningBn": "বহুপাক্ষিক বা একাধিক পক্ষ বা রাষ্ট্রের সমন্বিত",
+          "example": "Ocean plastic pollution demands coordinated multilateral action across coastal states.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Nanosecond",
+          "pos": "n.",
+          "definition": "One billionth of a second",
+          "meaningBn": "এক সেকেন্ডের একশ কোটি ভাগের এক ভাগ (ন্যানোসেকেন্ড)",
+          "example": "Modern computer processors execute millions of logic operations every few nanoseconds.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Nonagenarian",
+          "pos": "n. / adj.",
+          "definition": "A person whose age is between ninety and ninety-nine years",
+          "meaningBn": "৯০ থেকে ৯৯ বছর বয়সী ব্যক্তি",
+          "example": "The vigorous nonagenarian still tended her rose garden every morning at ninety-four.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Octagon",
+          "pos": "n.",
+          "definition": "A plane geometric figure with eight straight sides and eight angles",
+          "meaningBn": "অষ্টভুজ বা আট বাহুবিশিষ্ট ক্ষেত্র",
+          "example": "Standard red traffic stop signs are shaped as a bold red octagon for instant recognition.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Octave",
+          "pos": "n.",
+          "definition": "A musical interval of eight notes, or an eight-line stanza in a sonnet",
+          "meaningBn": "সপ্তক বা আট লাইনের স্তবক (অষ্টক)",
+          "example": "The Italian sonnet opens with an eight-line octave presenting a central question.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Octogenarian",
+          "pos": "n. / adj.",
+          "definition": "A person whose age is between eighty and eighty-nine years",
+          "meaningBn": "৮০ থেকে ৮৯ বছর বয়সী অশীতিপর ব্যক্তি",
+          "example": "An energetic octogenarian author completed her twelfth historical volume at eighty-three.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Omnibus",
+          "pos": "n. / adj.",
+          "definition": "A volume containing several previously published works or bills; serving many items together",
+          "meaningBn": "একত্রে সংকলিত বহু রচনার সমগ্র বা সর্বব্যাপক",
+          "example": "The publisher released an omnibus edition collecting all three detective novels in one book.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Omnipotent",
+          "pos": "adj.",
+          "definition": "Having unlimited, total power; all-powerful",
+          "meaningBn": "সর্বশক্তিমান বা অসীম ক্ষমতার অধিকারী",
+          "example": "Even ancient emperors learned that no human ruler is truly omnipotent over nature.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Omnipresent",
+          "pos": "adj.",
+          "definition": "Present everywhere at the same time; ubiquitous",
+          "meaningBn": "সর্বব্যাপী বা সর্বত্র বিরাজমান",
+          "example": "Smartphones have become virtually omnipresent across modern classrooms and city streets.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Omniscient",
+          "pos": "adj.",
+          "definition": "Knowing and seeing everything; having infinite knowledge",
+          "meaningBn": "সর্বজ্ঞ বা সবকিছু জানেন এমন",
+          "example": "An omniscient narrator can reveal the hidden thoughts of every character in a novel.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Omnivorous",
+          "pos": "adj.",
+          "definition": "Eating both animal and plant foods; also eagerly reading or absorbing everything",
+          "meaningBn": "সর্বভুক বা সব ধরনের খাদ্য ও জ্ঞান গ্রহণকারী",
+          "example": "An omnivorous reader enjoys history, poetry, biography, and physics alike.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pentagon",
+          "pos": "n.",
+          "definition": "A flat geometric polygon having five straight sides and five angles",
+          "meaningBn": "পঞ্চভুজ বা পাঁচ বাহুবিশিষ্ট ক্ষেত্র",
+          "example": "Each face of a classic soccer ball stitches together black pentagons and white hexagons.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Perennial",
+          "pos": "adj. / n.",
+          "definition": "Lasting or existing for a long or indefinitely recurring time; plants living more than two years",
+          "meaningBn": "চিরস্থায়ী, বারোমাসি বা বহুবর্ষজীবী",
+          "example": "Traffic congestion remains a perennial headache for fast-growing metropolitan cities.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Perpetual",
+          "pos": "adj.",
+          "definition": "Never ending, everlasting, or occurring repeatedly without interruption",
+          "meaningBn": "চিরন্তন, চিরস্থায়ী বা অবিরাম",
+          "example": "Eternal snows crown the high Himalayan peaks in perpetual winter.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Quadragenarian",
+          "pos": "n. / adj.",
+          "definition": "A person whose age is between forty and forty-nine years",
+          "meaningBn": "৪০ থেকে ৪৯ বছর বয়সী ব্যক্তি",
+          "example": "Several quadragenarian marathoners outperformed runners half their age.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Quadrennial",
+          "pos": "adj.",
+          "definition": "Recurring every four years or lasting for four years",
+          "meaningBn": "চতুর্বার্ষিক বা প্রতি চার বছর পরপর অনুষ্ঠিত",
+          "example": "The Olympic Games and the FIFA World Cup are celebrated quadrennial sporting events.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Quinquagenarian",
+          "pos": "n. / adj.",
+          "definition": "A person whose age is between fifty and fifty-nine years",
+          "meaningBn": "৫০ থেকে ৫৯ বছর বয়সী ব্যক্তি",
+          "example": "Many quinquagenarian professionals mentor younger colleagues while entering peak leadership roles.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Senility",
+          "pos": "n.",
+          "definition": "The state of old age marked by physical frailty or mental decline",
+          "meaningBn": "বার্ধক্য বা জরাগ্রস্ত অবস্থা",
+          "example": "Regular mental stimulation and social engagement help delay age-related senility.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Septuagenarian",
+          "pos": "n. / adj.",
+          "definition": "A person whose age is between seventy and seventy-nine years",
+          "meaningBn": "৭০ থেকে ৭৯ বছর বয়সী সপ্ততিপর ব্যক্তি",
+          "example": "The septuagenarian judge delivered a lucid three-hour lecture on constitutional history.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sexagenarian",
+          "pos": "n. / adj.",
+          "definition": "A person whose age is between sixty and sixty-nine years",
+          "meaningBn": "৬০ থেকে ৬৯ বছর বয়সী ষাটোর্ধ্ব ব্যক্তি",
+          "example": "After retiring at sixty-two, the active sexagenarian launched a neighbourhood book club.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Siesta",
+          "pos": "n.",
+          "definition": "A short afternoon rest or nap taken during the hottest hours of the day",
+          "meaningBn": "মধ্যাহ্নভোজের পর দুপুরের হালকা ঘুম বা বিশ্রাম",
+          "example": "Village shops often close briefly for a quiet siesta under the midday summer sun.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Simultaneous",
+          "pos": "adj.",
+          "definition": "Occurring, operating, or done at the exact same moment in time",
+          "meaningBn": "যুগপৎ বা একই সময়ে সংঘটিত",
+          "example": "Simultaneous interpretation allowed delegates speaking six languages to debate smoothly.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Solstice",
+          "pos": "n.",
+          "definition": "Either of the two days each year when the sun reaches its highest or lowest point (longest or shortest day)",
+          "meaningBn": "অয়নান্ত বা বছরের দীর্ঘতম ও ক্ষুদ্রতম দিন",
+          "example": "In the northern hemisphere, June 21 marks the summer solstice and longest daylight.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Supercentenarian",
+          "pos": "n.",
+          "definition": "A person who has reached the age of one hundred and ten years or older",
+          "meaningBn": "১১০ বছর বা তার বেশি বয়সী ব্যক্তি",
+          "example": "Gerontologists study verified supercentenarians to understand extreme human longevity.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Tertiary",
+          "pos": "adj.",
+          "definition": "Third in order, rank, or importance; higher education following secondary school",
+          "meaningBn": "তৃতীয় পর্যায়ের বা উচ্চতর স্তর-সংক্রান্ত",
+          "example": "Universities and technical institutes constitute the tertiary education sector.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Transient",
+          "pos": "adj.",
+          "definition": "Lasting for only a short time; impermanent and passing",
+          "meaningBn": "ক্ষণস্থায়ী বা অস্থায়ী",
+          "example": "A rainbow after an April shower is a dazzling yet transient spectacle.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Tricenarian",
+          "pos": "n. / adj.",
+          "definition": "A person whose age is between thirty and thirty-nine years",
+          "meaningBn": "৩০ থেকে ৩৯ বছর বয়সী ব্যক্তি",
+          "example": "By their mid-thirties, many tricenarian graduates lead independent research teams.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Triennial",
+          "pos": "adj.",
+          "definition": "Recurring every three years or lasting for three years",
+          "meaningBn": "ত্রিবার্ষিক বা প্রতি তিন বছরে একবার অনুষ্ঠিত",
+          "example": "The library holds a triennial review to update outdated technical reference shelves.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Twilight",
+          "pos": "n.",
+          "definition": "The soft, diffused light in the sky just before sunrise or right after sunset",
+          "meaningBn": "গোধূলি বা সূর্যাস্ত-সূর্যোদয়ের মৃদু আলো",
+          "example": "Fireflies began glowing above the paddy fields during the cool evening twilight.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Unanimous",
+          "pos": "adj.",
+          "definition": "Fully in agreement; supported by everyone present with zero dissent",
+          "meaningBn": "সর্বসম্মত বা সকলের একমত হওয়া",
+          "example": "The jury returned a unanimous verdict after reviewing all forensic records.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Vicenarian",
+          "pos": "n.",
+          "definition": "A person whose age is between twenty and twenty-nine years",
+          "meaningBn": "২০ থেকে ২৯ বছর বয়সী ব্যক্তি",
+          "example": "Career workshops focused on financial planning for young vicenarian professionals.",
+          "isCoreExam": true
+        }
+      ],
+      "notes": [
+        {
+          "title": "Age Decades, Frequency & Omni- Traps",
+          "body": "Age decades: Denarian (10–19), Vicenarian (20–29), Tricenarian (30–39), Quadragenarian (40–49), Quinquagenarian (50–59), Sexagenarian (60–69), Septuagenarian (70–79), Octogenarian (80–89), Nonagenarian (90–99), Centenarian (100+), Supercentenarian (110+); Biannual (twice a year) vs Biennial (every two years); Omnipotent (all-powerful) vs Omniscient (all-knowing) vs Omnipresent (everywhere) vs Omnivorous (eats everything)."
+        }
+      ]
+    },
+    {
+      "id": "modern_economy_tech",
+      "order": 15,
+      "title": "Economy, Finance, Technology & Contemporary Society",
+      "shortTitle": "Economy & Modern Tech",
+      "subtitle": "Banking, markets, digital literacy, cyber security, and climate-era vocabulary",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Algorithm",
+          "pos": "n.",
+          "definition": "A finite, step-by-step set of rules or instructions followed by a computer to solve a problem",
+          "meaningBn": "সমস্যা সমাধানের ধাপে ধাপে গাণিতিক বা কম্পিউটার নির্দেশমালা",
+          "example": "The search engine's ranking algorithm prioritizes authoritative primary sources over clickbait.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Arbitrage",
+          "pos": "n.",
+          "definition": "The simultaneous buying and selling of an asset in different markets to profit from price differences",
+          "meaningBn": "ভিন্ন বাজারে একই পণ্যের দামের পার্থক্য থেকে ঝুঁকিমুক্ত মুনাফা অর্জন",
+          "example": "Currency arbitrage exploits tiny momentary gaps between exchange rates in London and Tokyo.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Artificial Intelligence",
+          "pos": "n.",
+          "definition": "The simulation of human learning, reasoning, and pattern recognition by computer systems",
+          "meaningBn": "কৃত্রিম বুদ্ধিমত্তা",
+          "example": "Doctors increasingly use artificial intelligence tools to help screen retinal scans for early disease.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Automation",
+          "pos": "n.",
+          "definition": "The use of machines, sensors, and software to perform processes with minimal human intervention",
+          "meaningBn": "স্বয়ংক্রিয়করণ বা যান্ত্রিক প্রক্রিয়ায় কাজ সম্পাদন",
+          "example": "Factory automation boosted output precision while requiring workers to retrain for technical roles.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Bankruptcy",
+          "pos": "n.",
+          "definition": "The legal status of a person or firm declared unable to repay outstanding debts to creditors",
+          "meaningBn": "দেউলিয়াত্ব বা ঋণ পরিশোধে আইনি অক্ষমতা",
+          "example": "Rising interest rates forced the over-leveraged airline to file for court-supervised bankruptcy.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Barter",
+          "pos": "n. / v.",
+          "definition": "The direct exchange of goods or services for other goods or services without using money",
+          "meaningBn": "পণ্য বিনিময় প্রথা বা অর্থ ছাড়া দ্রব্যের আদান-প্রদান",
+          "example": "Before coinage emerged, coastal villages relied on barter, trading dried fish for rice and pottery.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Biodegradable",
+          "pos": "adj.",
+          "definition": "Capable of being decomposed naturally by bacteria or living organisms without harming the environment",
+          "meaningBn": "প্রাকৃতিকভাবে পচনশীল ও পরিবেশবান্ধব",
+          "example": "Jute sacks are completely biodegradable, unlike single-use synthetic plastic bags.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Biodiversity",
+          "pos": "n.",
+          "definition": "The variety and variability of plant, animal, and microorganism life within an ecosystem or on earth",
+          "meaningBn": "জীববৈচিত্র্য",
+          "example": "Preserving old-growth forests protects immense biodiversity and stabilizes local rainfall.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Biometrics",
+          "pos": "n.",
+          "definition": "Automated recognition of individuals based on unique biological traits like fingerprints or iris patterns",
+          "meaningBn": "জৈবিক বৈশিষ্ট্য (আঙুলের ছাপ বা চোখের মণি) দিয়ে পরিচয় শনাক্তকরণ প্রযুক্তি",
+          "example": "National identity cards use encrypted biometrics to verify citizens accurately.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Blockchain",
+          "pos": "n.",
+          "definition": "A decentralized, tamper-resistant digital ledger recording transactions across a network of computers",
+          "meaningBn": "বিকেন্দ্রীকৃত ও অপরিবর্তনীয় ডিজিটাল লেনদেন খতিয়ান প্রযুক্তি",
+          "example": "Logistics firms tested blockchain ledgers to verify pharmaceutical supply chains.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Blue Chip",
+          "pos": "n. / adj.",
+          "definition": "Shares of a large, well-established, financially sound company considered a safe, reliable investment",
+          "meaningBn": "নিরাপদ ও নির্ভরযোগ্য শীর্ষস্থানীয় প্রতিষ্ঠানের শেয়ার",
+          "example": "Conservative pension funds keep most of their equity holdings in steady blue-chip firms.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Brainstorming",
+          "pos": "n.",
+          "definition": "A group problem-solving technique where members spontaneously contribute ideas together",
+          "meaningBn": "দলবদ্ধভাবে সমস্যা সমাধানের জন্য একসাথে নতুন ধারণা উদ্ভাবন",
+          "example": "A brief morning brainstorming session produced five practical ways to cut packaging waste.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Carbon Footprint",
+          "pos": "n.",
+          "definition": "The total amount of greenhouse gases generated directly and indirectly by a person, product, or activity",
+          "meaningBn": "কোনো ব্যক্তি বা কর্মকাণ্ড থেকে নির্গত মোট গ্রিনহাউস গ্যাসের পরিমাণ",
+          "example": "Switching commuter fleets to electric buses sharply reduces a city's annual carbon footprint.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Cartel",
+          "pos": "n.",
+          "definition": "An association of independent producers formed to fix prices, limit supply, and restrict competition",
+          "meaningBn": "মূল্য নিয়ন্ত্রণ ও প্রতিযোগিতা রোধে ব্যবসায়ীদের জোট বা সিন্ডিকেট",
+          "example": "Antitrust regulators broke up the shipping cartel for illegally inflating freight charges.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Clickbait",
+          "pos": "n.",
+          "definition": "Sensationalized or misleading online headlines designed solely to attract clicks and ad views",
+          "meaningBn": "ভিজিটর আকৃষ্ট করার জন্য অতিরঞ্জিত ও বিভ্রান্তিকর অনলাইন শিরোনাম",
+          "example": "Serious readers quickly learned to ignore shallow clickbait in favour of verified reporting.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Collateral",
+          "pos": "n. / adj.",
+          "definition": "Property or an asset pledged as security for repayment of a loan, forfeited if the borrower defaults",
+          "meaningBn": "ঋণের বিপরীতে জামানত হিসেবে রাখা সম্পত্তি",
+          "example": "Microcredit schemes help landless artisans borrow small sums without traditional collateral.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Crowdfunding",
+          "pos": "n.",
+          "definition": "Funding a project or venture by raising small contributions from a large number of people online",
+          "meaningBn": "অনলাইনে বহু মানুষের ক্ষুদ্র অনুদানে তহবিল সংগ্রহ",
+          "example": "Independent filmmakers raised their entire post-production budget through community crowdfunding.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Cryptocurrency",
+          "pos": "n.",
+          "definition": "A decentralized digital currency secured by cryptography rather than issued by a central bank",
+          "meaningBn": "কূটলিপি-সুরক্ষিত বিকেন্দ্রীকৃত ডিজিটাল মুদ্রা",
+          "example": "Central banks studied how volatile cryptocurrency trading affects retail investors.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Cyberbullying",
+          "pos": "n.",
+          "definition": "The use of electronic communication, social media, or messages to harass, threaten, or humiliate someone",
+          "meaningBn": "ইন্টারনেট বা ডিজিটাল মাধ্যমে কাউকে হয়রানি ও মানসিক নির্যাতন",
+          "example": "Schools now include workshops on digital empathy to prevent teen cyberbullying.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Deepfake",
+          "pos": "n.",
+          "definition": "A synthetic video, image, or audio recording altered via AI to make someone appear to say or do something false",
+          "meaningBn": "কৃত্রিম বুদ্ধিমত্তা দিয়ে তৈরি প্রতারণামূলক নকল ভিডিও বা কণ্ঠস্বর",
+          "example": "Journalists check cryptographic watermarks to spot a fabricated deepfake before broadcasting.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Deficit",
+          "pos": "n.",
+          "definition": "The amount by which government spending or liabilities exceed revenue or assets",
+          "meaningBn": "বাজেট ঘাটতি বা আয়ের চেয়ে ব্যয় বেশি হওয়া",
+          "example": "Improved tax collection helped narrow the fiscal deficit without cutting school funding.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Deflation",
+          "pos": "n.",
+          "definition": "A general decline in the price level of goods and services, increasing the purchasing power of money",
+          "meaningBn": "মুদ্রাসংকোচন বা পণ্যের সাধারণ মূল্যস্তর হ্রাস",
+          "example": "Prolonged deflation can discourage business investment as consumers delay purchases.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Deforestation",
+          "pos": "n.",
+          "definition": "The widespread clearing or permanent removal of forests for timber, farming, or urban use",
+          "meaningBn": "বন উজাড়ীকরণ বা ব্যাপকভাবে বৃক্ষনিধন",
+          "example": "Reforestation corridors are reversing decades of hillside deforestation.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Desertification",
+          "pos": "n.",
+          "definition": "The process by which fertile land becomes degraded into arid desert due to drought or overuse",
+          "meaningBn": "মরুকরণ বা উর্বর ভূমি মরুভূমিতে পরিণত হওয়া",
+          "example": "Drought-resistant shelterbelts slow down creeping desertification along arid borders.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Devaluation",
+          "pos": "n.",
+          "definition": "A deliberate official reduction in the exchange value of a country's currency relative to foreign currencies",
+          "meaningBn": "মুদ্রার অবমূল্যায়ন",
+          "example": "Currency devaluation can make exports cheaper abroad while raising import bills at home.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Disinformation",
+          "pos": "n.",
+          "definition": "False information created and spread deliberately to deceive the public or manipulate opinion",
+          "meaningBn": "উদ্দেশ্যপ্রণোদিতভাবে ছড়ানো মিথ্যা তথ্য বা বিভ্রান্তি",
+          "example": "Fact-checkers exposed a coordinated disinformation campaign circulating ahead of the vote.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Dividend",
+          "pos": "n.",
+          "definition": "A portion of a company's after-tax profits distributed regularly to its shareholders",
+          "meaningBn": "লভ্যাংশ বা শেয়ারহোল্ডারদের প্রদত্ত মুনাফার অংশ",
+          "example": "The profitable utility declared an annual cash dividend of twelve percent.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Doxxing",
+          "pos": "n.",
+          "definition": "Publishing private or identifying personal details of someone online with malicious intent",
+          "meaningBn": "ক্ষতির উদ্দেশ্যে কারও ব্যক্তিগত ঠিকানা বা তথ্য অনলাইনে ফাঁস করা",
+          "example": "Privacy laws impose heavy penalties for online harassment and malicious doxxing.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Duty",
+          "pos": "n.",
+          "definition": "A government tax levied on imported or exported goods, or a moral or legal obligation",
+          "meaningBn": "আমদানি-রপ্তানি শুল্ক বা নৈতিক দায়িত্ব",
+          "example": "Customs officers assessed import duty on the commercial electronics shipment at the port.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Echo Chamber",
+          "pos": "n.",
+          "definition": "An environment or online feed where a person encounters only opinions reinforcing their existing beliefs",
+          "meaningBn": "এমন পরিবেশ যেখানে কেবল নিজের পূর্বধারনার প্রতিধ্বনিই শোনা যায়",
+          "example": "Reading diverse journalism helps break out of a polarized social-media echo chamber.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Embezzlement",
+          "pos": "n.",
+          "definition": "The fraudulent theft or misappropriation of money entrusted to one's care by an employer or client",
+          "meaningBn": "তহবিল তছরুপ বা আমানতের অর্থ আত্মসাৎ",
+          "example": "A forensic audit uncovered systematic embezzlement disguised inside falsified invoices.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Fintech",
+          "pos": "n.",
+          "definition": "Innovative computer programmes and digital technology used to deliver modern banking and financial services",
+          "meaningBn": "আর্থিক প্রযুক্তি বা ডিজিটাল ব্যাংকিং সেবা",
+          "example": "Mobile fintech wallets enabled millions of rural shopkeepers to accept instant payments.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Fiscal",
+          "pos": "adj.",
+          "definition": "Relating to government revenue, public taxation, budgets, and national expenditure",
+          "meaningBn": "রাজস্ব বা সরকারি বাজেট-সংক্রান্ত",
+          "example": "Prudent fiscal policy keeps public borrowing sustainable during slower growth years.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Foreclosure",
+          "pos": "n.",
+          "definition": "The legal process by which a lender takes possession of mortgaged property after borrower default",
+          "meaningBn": "ঋণখেলাপির কারণে বন্ধকী সম্পত্তি দখলগ্রহণ",
+          "example": "Restructuring the repayment schedule helped the family avoid home foreclosure.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Glocalization",
+          "pos": "n.",
+          "definition": "Adapting globally produced goods or services to suit local cultural tastes and regulations",
+          "meaningBn": "বৈশ্বিক পণ্য বা সেবাকে স্থানীয় রুচি ও চাহিদার উপযোগী করে তোলা",
+          "example": "Adapting spice blends and vegetarian menus for local diners is classic commercial glocalization.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Greenhouse Effect",
+          "pos": "n.",
+          "definition": "The trapping of solar heat in the earth's lower atmosphere by carbon dioxide and other gases",
+          "meaningBn": "গ্রিনহাউস প্রভাব বা বায়ুমণ্ডলে তাপ আটকে পৃথিবী উষ্ণ হওয়া",
+          "example": "Excess fossil-fuel emissions intensify the natural greenhouse effect and warm oceans.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Inflation",
+          "pos": "n.",
+          "definition": "A sustained general rise in prices accompanied by a fall in the purchasing power of money",
+          "meaningBn": "মুদ্রাস্ফীতি বা দ্রব্যমূল্যের ক্রমাগত ঊর্ধ্বগতি",
+          "example": "Food inflation strains household budgets fastest for fixed-income workers.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Insider Trading",
+          "pos": "n.",
+          "definition": "The illegal buying or selling of stocks using confidential, non-public corporate information",
+          "meaningBn": "গোপন অভ্যন্তরীণ তথ্যের ভিত্তিতে অবৈধ শেয়ার লেনদেন",
+          "example": "Securities regulators fined the executive heavily for insider trading ahead of the merger.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Liquidity",
+          "pos": "n.",
+          "definition": "The ease and speed with which an asset can be converted into ready cash without losing value",
+          "meaningBn": "তারল্য বা সম্পদ দ্রুত নগদ অর্থে রূপান্তরের ক্ষমতা",
+          "example": "Banks maintain minimum cash reserves to preserve daily liquidity during peak withdrawals.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Malware",
+          "pos": "n.",
+          "definition": "Malicious software specifically designed to disrupt, damage, or gain unauthorized access to a computer",
+          "meaningBn": "ক্ষতিকর সফটওয়্যার বা কম্পিউটার ভাইরাসজাতীয় প্রোগ্রাম",
+          "example": "Never open suspicious email attachments that could silently install malware.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Metadata",
+          "pos": "n.",
+          "definition": "Structured data that describes and gives information about other data (such as date, author, or format)",
+          "meaningBn": "উপাত্তের উপাত্ত বা কোনো ফাইলের উৎস-সময় সংক্রান্ত তথ্য",
+          "example": "Digital photographs store camera settings and timestamps inside embedded metadata.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Misinformation",
+          "pos": "n.",
+          "definition": "False or inaccurate information spread mistakenly without deliberate intent to deceive",
+          "meaningBn": "অনিচ্ছাকৃতভাবে ছড়ানো ভুল বা অসত্য তথ্য",
+          "example": "Outdated storm maps shared in good faith still spread dangerous misinformation.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Monetary",
+          "pos": "adj.",
+          "definition": "Relating to money, currency supply, central banking, or interest-rate policy",
+          "meaningBn": "মুদ্রা বা অর্থব্যবস্থা-সংক্রান্ত",
+          "example": "Central banks adjust benchmark interest rates as a primary monetary policy tool.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Money Laundering",
+          "pos": "n.",
+          "definition": "Concealing the illegal origins of criminal proceeds by passing them through legitimate businesses",
+          "meaningBn": "অবৈধ অর্থকে বৈধ খাতে দেখিয়ে পাচার বা মানি লন্ডারিং",
+          "example": "Strict know-your-customer checks help banks detect cross-border money laundering.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Monopoly",
+          "pos": "n.",
+          "definition": "Exclusive control of the supply or trade of a commodity or service by a single seller",
+          "meaningBn": "একচেটিয়া ব্যবসা বা একক নিয়ন্ত্রণ",
+          "example": "Without competition laws, a telecom monopoly could charge consumers arbitrary rates.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Mortgage",
+          "pos": "n. / v.",
+          "definition": "A legal loan agreement using real estate or property as security until the debt is repaid",
+          "meaningBn": "বন্ধক বা স্থাবর সম্পত্তি জামানত রেখে ঋণ",
+          "example": "Lower fixed interest rates made it easier for young families to afford a twenty-year mortgage.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Oligopoly",
+          "pos": "n.",
+          "definition": "A market structure dominated and controlled by a small number of large competing firms",
+          "meaningBn": "স্বল্পসংখ্যক বৃহৎ প্রতিষ্ঠানের নিয়ন্ত্রিত বাজারব্যবস্থা",
+          "example": "Commercial jet manufacturing operates largely as a global duopoly or tight oligopoly.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Open-source",
+          "pos": "adj.",
+          "definition": "Denoting software whose source code is made freely available for anyone to inspect, modify, and share",
+          "meaningBn": "উন্মুক্ত উৎস-কোডভিত্তিক সফটওয়্যার যা সবাই ব্যবহার ও উন্নয়ন করতে পারে",
+          "example": "Universities widely adopt open-source statistical tools for transparent research.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Paywall",
+          "pos": "n.",
+          "definition": "An online restriction requiring users to pay a subscription fee before reading full content",
+          "meaningBn": "অনলাইনে অর্থ পরিশোধ ছাড়া বিষয়বস্তু পড়া রোধকারী ডিজিটাল বেষ্টনী",
+          "example": "Public health advisories were kept free outside the newspaper's subscriber paywall.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pecuniary",
+          "pos": "adj.",
+          "definition": "Relating to or consisting of money and financial matters",
+          "meaningBn": "অর্থসংক্রান্ত বা আর্থিক",
+          "example": "The scholarship eased the student's pecuniary worries so he could focus on research.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Phishing",
+          "pos": "n.",
+          "definition": "Sending deceptive messages pretending to be reputable banks or sites to steal passwords or card details",
+          "meaningBn": "ভুয়া বার্তা বা লিংক পাঠিয়ে পাসওয়ার্ড ও ব্যাংক তথ্য চুরির সাইবার প্রতারণা",
+          "example": "Always check the sender's web domain carefully to avoid falling for banking phishing.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Privatization",
+          "pos": "n.",
+          "definition": "The transfer of a state-owned enterprise, industry, or service to private ownership and management",
+          "meaningBn": "বেসরকারিকরণ বা রাষ্ট্রীয় প্রতিষ্ঠান ব্যক্তিমালিকানায় হস্তান্তর",
+          "example": "Economists debated whether port privatization would raise efficiency without hiking fees.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ransomware",
+          "pos": "n.",
+          "definition": "Malicious software that locks or encrypts a victim's files and demands payment to restore access",
+          "meaningBn": "ফাইল লক করে মুক্তিপণ দাবি করা ক্ষতিকর সাইবার সফটওয়্যার",
+          "example": "Offline daily backups protected the hospital network from an attempted ransomware attack.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Recession",
+          "pos": "n.",
+          "definition": "A period of temporary economic decline marked by falling trade, output, and rising unemployment",
+          "meaningBn": "অর্থনৈতিক মন্দা বা প্রবৃদ্ধি হ্রাসের সময়কাল",
+          "example": "Targeted infrastructure investment helped small contractors survive the global recession.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Remittance",
+          "pos": "n.",
+          "definition": "A sum of money sent home, especially by migrant workers abroad to their families",
+          "meaningBn": "প্রবাসী আয় বা বিদেশ থেকে দেশে পাঠানো অর্থ",
+          "example": "Formal banking remittances play a vital role in strengthening foreign currency reserves.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Renewable",
+          "pos": "adj.",
+          "definition": "A natural energy source or resource not depleted by use, such as solar, wind, or hydro power",
+          "meaningBn": "নবায়নযোগ্য বা বারবার ব্যবহারযোগ্য প্রাকৃতিক শক্তি",
+          "example": "Solar and offshore wind turbines are expanding renewable electricity generation worldwide.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Smog",
+          "pos": "n.",
+          "definition": "Dense atmospheric haze caused by smoke and chemical exhaust mixing with fog",
+          "meaningBn": "ধোঁয়াশা বা ধোঁয়া ও কুয়াশার ক্ষতিকর মিশ্রণ",
+          "example": "Cleaner bus fuels significantly reduced winter morning smog across the valley.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Stagflation",
+          "pos": "n.",
+          "definition": "An economic condition combining persistent high inflation with stagnant growth and high unemployment",
+          "meaningBn": "স্থবিরতা ও মূল্যস্ফীতির যুগপৎ অর্থনৈতিক সংকট",
+          "example": "Oil price shocks in the 1970s triggered painful stagflation across major industrial economies.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Subsidy",
+          "pos": "n.",
+          "definition": "Money granted by a government to keep essential goods affordable or support an industry",
+          "meaningBn": "ভর্তুকি বা রাষ্ট্রীয় আর্থিক সহায়তা",
+          "example": "Fertilizer subsidies helped smallholder farmers afford seasonal planting inputs.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Surplus",
+          "pos": "n. / adj.",
+          "definition": "An excess amount remaining after all needs, costs, or quotas have been met",
+          "meaningBn": "উদ্বৃত্ত বা প্রয়োজনের অতিরিক্ত অংশ",
+          "example": "Record boro harvests left rural warehouses with a healthy grain surplus.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Sustainable",
+          "pos": "adj.",
+          "definition": "Able to be maintained at a steady level without exhausting natural resources or harming future generations",
+          "meaningBn": "টেকসই বা পরিবেশের ক্ষতি না করে দীর্ঘমেয়াদে বজায়যোগ্য",
+          "example": "Drip irrigation promotes sustainable agriculture in drought-prone northern districts.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Tariff",
+          "pos": "n.",
+          "definition": "A tax or schedule of duties imposed by a government on imported or exported goods",
+          "meaningBn": "শুল্ক বা আমদানি-রপ্তানি করের তালিকা",
+          "example": "Lowering raw-material tariffs reduced production costs for domestic textile mills.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Venture Capital",
+          "pos": "n.",
+          "definition": "Investment capital provided to innovative early-stage startups with high growth potential and risk",
+          "meaningBn": "নতুন ও ঝুঁকিপূর্ণ উদ্ভাবনী উদ্যোগে বিনিয়োগকৃত মূলধন",
+          "example": "Early-stage venture capital enabled the biotech startup to complete laboratory trials.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Virtual Reality",
+          "pos": "n.",
+          "definition": "A computer-generated three-dimensional environment with which a user can interact via headsets",
+          "meaningBn": "কৃত্রিম ত্রিমাত্রিক বাস্তবতা বা ভার্চুয়াল রিয়েলিটি",
+          "example": "Trainee pilots practise emergency landings safely inside virtual reality simulators.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Windfall",
+          "pos": "n.",
+          "definition": "An unexpected, sudden piece of good fortune or financial gain",
+          "meaningBn": "অপ্রত্যাশিত অর্থপ্রাপ্তি বা হঠাৎ সৌভাগ্য",
+          "example": "The sudden export rebate brought a welcome windfall for small ceramic workshops.",
+          "isCoreExam": true
+        }
+      ],
+      "notes": [
+        {
+          "title": "Modern Economy & Digital Distinctions",
+          "body": "Inflation (rising prices) vs Deflation (falling prices) vs Stagflation (inflation + stagnant growth); Monopoly (one seller) vs Oligopoly (a few dominant sellers) vs Cartel (firms colluding to fix prices); Misinformation (falsehood shared by mistake) vs Disinformation (falsehood spread deliberately to deceive); Phishing (tricking users via fake links) vs Ransomware (locking files for ransom)."
+        }
+      ]
+    }
+  ]
+}

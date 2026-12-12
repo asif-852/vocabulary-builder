@@ -1,5 +1,5 @@
 import { VocabWord, VocabSet, VocabSourceId, PhraseGrammarRole } from './vocabSchema';
-import { SOURCES_INFO, isPhraseSource, isPrepositionSource, isGroupVerbSource } from './catalog';
+import { SOURCES_INFO, isPhraseSource, isPrepositionSource, isGroupVerbSource, isOneWordSource } from './catalog';
 import { FAV_SET_SIZE, sortFavouriteWords } from './favourites';
 import gre333Url from './gre333.json?url';
 import wordsmart1Url from './wordsmart1.json?url';
@@ -8,6 +8,7 @@ import idiomsUrl from './idioms.json?url';
 import foreignUrl from './foreign.json?url';
 import prepositionsUrl from './prepositions.json?url';
 import groupverbsUrl from './groupverbs.json?url';
+import onewordUrl from './oneword.json?url';
 
 export { SOURCES_INFO };
 
@@ -18,10 +19,11 @@ const SOURCE_URLS: Record<VocabSourceId, string> = {
   idioms: idiomsUrl,
   foreign: foreignUrl,
   prepositions: prepositionsUrl,
-  groupverbs: groupverbsUrl
+  groupverbs: groupverbsUrl,
+  oneword: onewordUrl
 };
 
-const ALL_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2', 'idioms', 'foreign', 'prepositions', 'groupverbs'];
+const ALL_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2', 'idioms', 'foreign', 'prepositions', 'groupverbs', 'oneword'];
 const VOCAB_BOOK_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2'];
 
 const sourceCache: Partial<Record<VocabSourceId, VocabWord[]>> = {};
@@ -129,7 +131,7 @@ export function wordsNeedAllCorporaForMeaning(
   setWords: VocabWord[],
   count = 3
 ): boolean {
-  if (isPhraseSource(sourceId) || isPrepositionSource(sourceId) || isGroupVerbSource(sourceId)) return false;
+  if (isPhraseSource(sourceId) || isPrepositionSource(sourceId) || isGroupVerbSource(sourceId) || isOneWordSource(sourceId)) return false;
   const corpus = getSourceWords(sourceId);
   if (corpus.length === 0 || setWords.length === 0) return false;
   return setWords.some(targetWord => {

@@ -1,0 +1,1308 @@
+{
+  "groups": [
+    {
+      "id": "medical_health",
+      "order": 3,
+      "title": "Medical Specialists, Diseases & Treatments",
+      "shortTitle": "Medical & Health",
+      "subtitle": "Clinical specialists, disorders, remedies, and public-health terms",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Abortion",
+          "pos": "n.",
+          "definition": "The deliberate or medical termination of a pregnancy before the fetus can survive independently",
+          "meaningBn": "গর্ভপাত",
+          "example": "The medical ethics board reviewed hospital guidelines on emergency therapeutic abortion.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ailment",
+          "pos": "n.",
+          "definition": "A physical disorder or illness, typically a minor or persistent one",
+          "meaningBn": "অসুস্থতা, রোগ বা শারীরিক পীড়া",
+          "example": "Rest and warm hydration usually relieve a minor seasonal ailment within a few days.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Allergist",
+          "pos": "n.",
+          "definition": "A medical specialist who diagnoses and treats allergies and immune sensitivities",
+          "meaningBn": "অ্যালার্জি রোগ বিশেষজ্ঞ চিকিৎসক",
+          "example": "The allergist ran a series of skin tests to pinpoint the patient's reaction to pollen.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Amnesia",
+          "pos": "n.",
+          "definition": "A partial or total loss of memory caused by injury, shock, or illness",
+          "meaningBn": "স্মৃতিভ্রংশ বা স্মৃতিশক্তি লোপ পাওয়া",
+          "example": "Following the concussion, he experienced temporary amnesia regarding the hours before the crash.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Amputation",
+          "pos": "n.",
+          "definition": "The surgical cutting off of a limb or infected part of a person's body",
+          "meaningBn": "শল্যচিকিৎসায় অঙ্গচ্ছেদ বা প্রত্যঙ্গ বিচ্ছেদ",
+          "example": "Prompt antibiotic therapy saved the injured mountaineer from requiring an amputation.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Anaemia",
+          "pos": "n.",
+          "definition": "A condition marked by a deficiency of red blood cells or haemoglobin in the blood",
+          "meaningBn": "রক্তস্বল্পতা",
+          "example": "Chronic iron deficiency is one of the commonest nutritional causes of anaemia.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Anaesthetic",
+          "pos": "n. / adj.",
+          "definition": "A drug or substance that induces temporary insensibility to pain",
+          "meaningBn": "অনুভূতি-নাশক বা চেতনানাশক ওষুধ",
+          "example": "The dentist applied a local anaesthetic before extracting the fractured molar.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Anaesthetist",
+          "pos": "n.",
+          "definition": "A specialist doctor trained to administer anaesthetics before and during surgery",
+          "meaningBn": "অচেতনকারী বা অজ্ঞান করার বিশেষজ্ঞ চিকিৎসক",
+          "example": "The anaesthetist monitored the patient's breathing and pulse continuously throughout the operation.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Anodyne",
+          "pos": "n. / adj.",
+          "definition": "A medicine or drug that relieves or lessens physical pain",
+          "meaningBn": "বেদনা উপশমকারী ওষুধ",
+          "example": "A mild anodyne eased the severe toothache until the clinic opened in the morning.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Antibiotic",
+          "pos": "n. / adj.",
+          "definition": "A medicine that destroys or inhibits the growth of harmful bacteria",
+          "meaningBn": "জীবাণুনাশক বা ব্যাকটেরিয়া-প্রতিরোধী ওষুধ",
+          "example": "Doctors warn against taking an antibiotic for viral colds, as overuse breeds resistance.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Antidote",
+          "pos": "n.",
+          "definition": "A medicine or substance taken to counteract a particular poison or disease",
+          "meaningBn": "বিষক্রিয়ানাশক বা প্রতিষেধক ওষুধ",
+          "example": "Rural clinics stock specific antivenom as an antidote for venomous snakebites.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Antiseptic",
+          "pos": "n. / adj.",
+          "definition": "A substance that prevents infection by killing or stopping the growth of germs on wounds",
+          "meaningBn": "জীবাণুনাশক বা পচনরোধক পদার্থ",
+          "example": "The nurse cleaned the scraped knee thoroughly with an antiseptic solution.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Cardiologist",
+          "pos": "n.",
+          "definition": "A doctor who specializes in diagnosing and treating heart diseases",
+          "meaningBn": "হৃদরোগ বিশেষজ্ঞ চিকিৎসক",
+          "example": "After reviewing the electrocardiogram, the cardiologist recommended moderate daily exercise.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Chiropodist / Podiatrist",
+          "pos": "n.",
+          "definition": "A medical specialist who treats ailments of the feet and ankles",
+          "meaningBn": "পা ও গোড়ালির রোগ বিশেষজ্ঞ",
+          "example": "Marathon runners often consult a podiatrist to prevent recurring heel and arch injuries.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Convalescent",
+          "pos": "n. / adj.",
+          "definition": "A person recovering gradually in health and strength after an illness or operation",
+          "meaningBn": "রোগমুক্তির পর ধীরে ধীরে সুস্থ হয়ে ওঠা ব্যক্তি",
+          "example": "The quiet coastal ward was designed especially for convalescent surgical patients.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Dentist",
+          "pos": "n.",
+          "definition": "A qualified practitioner who treats diseases and conditions of the teeth and gums",
+          "meaningBn": "দন্তচিকিৎসক বা দাঁতের ডাক্তার",
+          "example": "Regular six-monthly visits to the dentist help catch cavities before they worsen.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Dermatologist",
+          "pos": "n.",
+          "definition": "A doctor who specializes in treating skin, hair, and nail diseases",
+          "meaningBn": "চর্মরোগ বা ত্বক বিশেষজ্ঞ",
+          "example": "The dermatologist prescribed a soothing ointment for the persistent eczema.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Endemic",
+          "pos": "adj. / n.",
+          "definition": "A disease or condition regularly found and restricted to a particular region or population",
+          "meaningBn": "নির্দিষ্ট অঞ্চল বা জনগোষ্ঠীর মধ্যে স্থায়ীভাবে প্রচলিত রোগ",
+          "example": "Public-health teams launched mosquito control in valleys where dengue had become endemic.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Endocrinologist",
+          "pos": "n.",
+          "definition": "A medical specialist who treats disorders of glands and hormones",
+          "meaningBn": "হরমোন ও অন্তঃক্ষরা গ্রন্থি রোগ বিশেষজ্ঞ",
+          "example": "The endocrinologist adjusted her thyroid dosage after reviewing the blood test.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Epidemic",
+          "pos": "n. / adj.",
+          "definition": "A widespread outbreak of an infectious disease affecting many people in a community at once",
+          "meaningBn": "মহামারী বা ব্যাপকভাবে ছড়িয়ে পড়া সংক্রামক রোগ",
+          "example": "Rapid vaccination contained the measles epidemic before it reached neighbouring towns.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Gastroenterologist",
+          "pos": "n.",
+          "definition": "A specialist physician who treats disorders of the stomach, intestines, and digestive tract",
+          "meaningBn": "পরিপাকতন্ত্র ও পাকস্থলী রোগ বিশেষজ্ঞ",
+          "example": "Persistent acid reflux prompted the general physician to refer him to a gastroenterologist.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Geriatrician",
+          "pos": "n.",
+          "definition": "A doctor who specializes in the medical care and diseases of old people",
+          "meaningBn": "বার্ধক্যজনিত রোগ বিশেষজ্ঞ চিকিৎসক",
+          "example": "A geriatrician coordinates medications carefully so elderly patients avoid harmful interactions.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Gynaecologist",
+          "pos": "n.",
+          "definition": "A doctor who studies and treats medical conditions specific to women",
+          "meaningBn": "স্ত্রীরোগ বিশেষজ্ঞ চিকিৎসক",
+          "example": "The gynaecologist held a community seminar on maternal nutrition and preventive screening.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Haematologist",
+          "pos": "n.",
+          "definition": "A specialist doctor who diagnoses and treats diseases of the blood and bone marrow",
+          "meaningBn": "রক্তরোগ বিশেষজ্ঞ চিকিৎসক",
+          "example": "The haematologist confirmed the diagnosis after examining the stained blood smear.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Hypermetropia",
+          "pos": "n.",
+          "definition": "Long-sightedness; a visual defect in which distant objects are seen clearly but close ones blur",
+          "meaningBn": "দীর্ঘদৃষ্টি বা কাছের জিনিস ঝাপসা দেখার ত্রুটি",
+          "example": "Reading small print became effortless once convex lenses corrected his mild hypermetropia.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Immunologist",
+          "pos": "n.",
+          "definition": "A scientist or physician specializing in the immune system and autoimmune disorders",
+          "meaningBn": "রোগপ্রতিরোধ ব্যবস্থা বা অনাক্রম্যতা বিশেষজ্ঞ",
+          "example": "An immunologist explained how booster shots strengthen long-term cellular immunity.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Incurable",
+          "pos": "adj.",
+          "definition": "Unable to be cured or healed by medical treatment",
+          "meaningBn": "অনারোগ্য বা দুরারোগ্য",
+          "example": "Palliative wards focus on easing pain and preserving dignity for patients with incurable illness.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Insomnia",
+          "pos": "n.",
+          "definition": "Habitual sleeplessness or chronic inability to fall or stay asleep",
+          "meaningBn": "অনিদ্রা বা ঘুম না হওয়ার সমস্যা",
+          "example": "Cutting out late-evening caffeine helped him overcome months of stubborn insomnia.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Intern / Interne",
+          "pos": "n.",
+          "definition": "A recent medical graduate serving supervised clinical training in a hospital",
+          "meaningBn": "শিক্ষানবিস চিকিৎসক বা ইন্টার্ন",
+          "example": "During night shifts, the medical intern accompanied senior residents on emergency rounds.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Malignancy",
+          "pos": "n.",
+          "definition": "The state or presence of a dangerous, invasive disease, especially a cancerous tumour",
+          "meaningBn": "মারাত্মক বা প্রাণঘাতী ব্যাধি, বিশেষত ক্যানসারজনিত ক্ষত",
+          "example": "Early biopsy screening detected the malignancy before it could spread to nearby tissue.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Myopia",
+          "pos": "n.",
+          "definition": "Short-sightedness; a visual defect in which distant objects appear blurred",
+          "meaningBn": "ক্ষীণদৃষ্টি বা দূরের জিনিস অস্পষ্ট দেখার ত্রুটি",
+          "example": "Students with uncorrected myopia often squint when reading notes on a distant chalkboard.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Nephrologist",
+          "pos": "n.",
+          "definition": "A medical specialist who diagnoses and treats kidney diseases",
+          "meaningBn": "বৃক্ক বা কিডনি রোগ বিশেষজ্ঞ",
+          "example": "The nephrologist monitored fluid balance and renal function every week.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Neurologist",
+          "pos": "n.",
+          "definition": "A doctor who specializes in disorders of the brain, spinal cord, and nervous system",
+          "meaningBn": "স্নায়ুরোগ বিশেষজ্ঞ চিকিৎসক",
+          "example": "Frequent migraines and nerve tingling led her to consult an experienced neurologist.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Obstetrician",
+          "pos": "n.",
+          "definition": "A physician specializing in pregnancy, childbirth, and postnatal care",
+          "meaningBn": "প্রসূতি ও ধাত্রীবিদ্যা বিশেষজ্ঞ চিকিৎসক",
+          "example": "The obstetrician guided the expectant parents smoothly through delivery at the clinic.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Oculist / Ophthalmologist",
+          "pos": "n.",
+          "definition": "A medical doctor specializing in eye diseases and ocular surgery",
+          "meaningBn": "চক্ষুরোগ বিশেষজ্ঞ বা চক্ষু চিকিৎসক",
+          "example": "The ophthalmologist performed a delicate cataract procedure that restored clear vision.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Oncologist",
+          "pos": "n.",
+          "definition": "A doctor who specializes in diagnosing and treating cancer and tumours",
+          "meaningBn": "ক্যানসার বা টিউমার রোগ বিশেষজ্ঞ",
+          "example": "The oncologist outlined a targeted therapy plan tailored to the tumour profile.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Optician",
+          "pos": "n.",
+          "definition": "A technician or dealer who tests eyesight for lenses and makes or sells spectacles",
+          "meaningBn": "চক্ষু পরীক্ষক ও চশমা বিক্রেতা",
+          "example": "After receiving her eye prescription, she visited the optician to select lightweight frames.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Optometrist",
+          "pos": "n.",
+          "definition": "A healthcare professional who examines eyes for vision defects and prescribes corrective lenses",
+          "meaningBn": "দৃষ্টিশক্তি পরীক্ষক ও চশমা নির্ধারক বিশেষজ্ঞ",
+          "example": "The optometrist measured her refractive error and updated her reading lens strength.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Orthodontist",
+          "pos": "n.",
+          "definition": "A dental specialist who corrects irregularities in teeth alignment and jaw structure",
+          "meaningBn": "আঁকাবাঁকা দাঁত সোজা করার বিশেষজ্ঞ চিকিৎসক",
+          "example": "The orthodontist fitted braces to align the teenager's crowded front teeth.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Orthopaedist / Orthopedist",
+          "pos": "n.",
+          "definition": "A doctor who treats injuries and diseases of the bones, joints, and spine",
+          "meaningBn": "অস্থি ও হাড়-জোড়া রোগ বিশেষজ্ঞ",
+          "example": "The orthopaedist examined the X-ray before setting the fractured collarbone.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Otolaryngologist",
+          "pos": "n.",
+          "definition": "A medical specialist treating diseases of the ear, nose, and throat (ENT)",
+          "meaningBn": "নাক, কান ও গলা রোগ বিশেষজ্ঞ",
+          "example": "For chronic sinus trouble and hearing loss, an otolaryngologist provides specialized care.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Paediatrician",
+          "pos": "n.",
+          "definition": "A doctor who specializes in the medical care and diseases of infants and children",
+          "meaningBn": "শিশুরোগ বিশেষজ্ঞ চিকিৎসক",
+          "example": "The paediatrician checked the toddler's growth chart and routine immunization schedule.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Panacea",
+          "pos": "n.",
+          "definition": "A supposed remedy or cure for all diseases, troubles, or difficulties",
+          "meaningBn": "সর্বরোগহর ঔষধ বা সব সমস্যার মহৌষধ",
+          "example": "No single policy can serve as a panacea for complex economic challenges.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pandemic",
+          "pos": "n. / adj.",
+          "definition": "An outbreak of a disease that spreads across multiple countries or continents globally",
+          "meaningBn": "বৈশ্বিক মহামারী বা অতিমারী",
+          "example": "International health agencies coordinated vaccine distribution during the global pandemic.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pathologist",
+          "pos": "n.",
+          "definition": "A specialist who investigates the causes and nature of diseases using laboratory samples",
+          "meaningBn": "রোগতত্ত্ববিদ বা ল্যাব পরীক্ষাকারী চিকিৎসক",
+          "example": "The pathologist analysed tissue slides under the microscope to confirm the infection.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pharmacist",
+          "pos": "n.",
+          "definition": "A licensed healthcare professional qualified to prepare and dispense medicinal drugs",
+          "meaningBn": "ওষুধ প্রস্তুত ও বিতরণকারী বিশেষজ্ঞ",
+          "example": "The hospital pharmacist checked all prescriptions for possible drug interactions.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Physiotherapist",
+          "pos": "n.",
+          "definition": "A therapist who restores mobility and strength through exercise, massage, and physical methods",
+          "meaningBn": "ব্যায়াম ও ভৌত চিকিৎসা বিশেষজ্ঞ",
+          "example": "Working daily with a physiotherapist helped the athlete regain full knee movement.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Placebo",
+          "pos": "n.",
+          "definition": "A harmless pill or dummy treatment given purely for psychological reassurance or clinical trials",
+          "meaningBn": "রোগীকে সান্ত্বনা বা পরীক্ষায় ব্যবহৃত নিরীহ ঔষধকল্প",
+          "example": "In double-blind trials, half the volunteers receive the active medicine and half receive a placebo.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Psychiatrist",
+          "pos": "n.",
+          "definition": "A medical doctor specializing in mental illnesses and behavioural disorders",
+          "meaningBn": "মানসিক রোগ বিশেষজ্ঞ চিকিৎসক",
+          "example": "The psychiatrist combined supportive counselling with carefully monitored medication.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pulmonologist",
+          "pos": "n.",
+          "definition": "A specialist physician who treats diseases of the lungs and respiratory tract",
+          "meaningBn": "ফুসফুস ও শ্বাসতন্ত্র রোগ বিশেষজ্ঞ",
+          "example": "Patients with severe asthma are regularly evaluated by a pulmonologist.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Quarantine",
+          "pos": "n. / v.",
+          "definition": "Strict isolation imposed on people or animals to prevent the spread of infectious disease",
+          "meaningBn": "সংক্রমণ রোধে নির্দিষ্ট সময়ের জন্য পৃথকীকরণ বা সঙ্গনিরোধ",
+          "example": "Newly imported livestock undergo a two-week quarantine before joining local herds.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Radiologist",
+          "pos": "n.",
+          "definition": "A doctor trained to use X-rays, scans, and medical imaging to diagnose or treat disease",
+          "meaningBn": "রঞ্জনরশ্মি ও চিকিৎসা-প্রতিচ্ছবি বিশেষজ্ঞ চিকিৎসক",
+          "example": "The radiologist examined the MRI scan in the hospital's imaging wing.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Rheumatologist",
+          "pos": "n.",
+          "definition": "A doctor specializing in arthritis and inflammatory disorders of joints and muscles",
+          "meaningBn": "বাত ও অস্থিসন্ধি প্রদাহ রোগ বিশেষজ্ঞ",
+          "example": "Early treatment by a rheumatologist can prevent lasting joint stiffness.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Sedative",
+          "pos": "n. / adj.",
+          "definition": "A drug used to calm an agitated person or animal and induce sleep",
+          "meaningBn": "স্নায়ু শান্তকারী বা ঘুম পাড়ানোর ওষুধ",
+          "example": "The veterinarian administered a mild sedative before dressing the injured animal's wound.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Surgeon",
+          "pos": "n.",
+          "definition": "A medical practitioner qualified to treat injuries or diseases by operative surgery",
+          "meaningBn": "শল্যচিকিৎসক বা অপারেশনকারী ডাক্তার",
+          "example": "The cardiac surgeon completed the delicate bypass procedure in under four hours.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Therapist",
+          "pos": "n.",
+          "definition": "A practitioner trained in a non-surgical branch of physical or psychological healing",
+          "meaningBn": "থেরাপি বা আরোগ্যমূলক পরিচর্যা বিশেষজ্ঞ",
+          "example": "A speech therapist worked patiently with the child to improve pronunciation.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Urologist",
+          "pos": "n.",
+          "definition": "A specialist physician treating disorders of the urinary tract and male reproductive system",
+          "meaningBn": "মূত্রতন্ত্র ও মূত্রাশয় রোগ বিশেষজ্ঞ",
+          "example": "The urologist recommended ultrasound imaging to check for small kidney stones.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Veterinarian",
+          "pos": "n.",
+          "definition": "A doctor qualified to treat diseases and injuries in animals",
+          "meaningBn": "পশুচিকিৎসক",
+          "example": "Every dairy farm schedules regular check-ups with a licensed veterinarian.",
+          "isCoreExam": false
+        }
+      ],
+      "notes": [
+        {
+          "title": "Eye, Mind & Outbreak Contrasts",
+          "body": "Ophthalmologist / Oculist (medical eye doctor & surgeon) vs Optometrist (tests vision & prescribes glasses) vs Optician (fits & sells frames/lenses); Myopia (near-sightedness: far things blur) vs Hypermetropia (far-sightedness: near things blur); Psychiatrist (medical doctor who prescribes drugs) vs Psychologist (non-medical mental scientist); Endemic (always present in a region) vs Epidemic (sudden local/regional outbreak) vs Pandemic (cross-continental outbreak)."
+        }
+      ]
+    },
+    {
+      "id": "killing_death",
+      "order": 7,
+      "title": "Killing, Murder & Death (-cide & Related Terms)",
+      "shortTitle": "Killing & Death",
+      "subtitle": "Root -cide compounds, forensic procedures, and mortality vocabulary",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Assassination",
+          "pos": "n.",
+          "definition": "The deliberate, often politically motivated murder of a prominent public figure",
+          "meaningBn": "গুরুত্বপূর্ণ বা রাজনৈতিক ব্যক্তিকে গুপ্তহত্যা",
+          "example": "The sudden assassination of the reformist leader plunged the capital into crisis.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Autopsy / Post-mortem",
+          "pos": "n.",
+          "definition": "A medical examination of a dead body to determine the exact cause of death",
+          "meaningBn": "ময়নাতদন্ত বা মৃতদেহের শবব্যবচ্ছেদ",
+          "example": "The coroner ordered a formal autopsy to establish how the victim died.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Avicide",
+          "pos": "n.",
+          "definition": "The killing of birds, or a chemical substance designed to kill birds",
+          "meaningBn": "পাখি হত্যা বা পক্ষীনাশক পদার্থ",
+          "example": "Conservationists protested the reckless use of toxic avicide near wetland sanctuaries.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Bactericide",
+          "pos": "n.",
+          "definition": "A chemical agent or substance that destroys bacteria",
+          "meaningBn": "ব্যাকটেরিয়া-নাশক পদার্থ",
+          "example": "Hospitals rely on potent bactericide disinfectants to sterilize surgical instruments.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Carcass",
+          "pos": "n.",
+          "definition": "The dead body of an animal",
+          "meaningBn": "পশুপাখির মৃতদেহ বা শব",
+          "example": "Rangers inspected the carcass to verify whether the deer had been killed by poachers.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Corpse",
+          "pos": "n.",
+          "definition": "The dead body of a human being",
+          "meaningBn": "মানুষের মৃতদেহ বা লাশ",
+          "example": "Rescue divers recovered a drowned corpse downstream from the collapsed bridge.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Cremation",
+          "pos": "n.",
+          "definition": "The disposal of a dead person's body by burning it to ashes",
+          "meaningBn": "শবদাহ বা মৃতদেহ ভস্মীভূতকরণ",
+          "example": "According to his expressed wishes, the family arranged a quiet cremation.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Deicide",
+          "pos": "n.",
+          "definition": "The killing of a god or divine figure",
+          "meaningBn": "ঈশ্বর বা দেবতা হত্যা",
+          "example": "Classical myths occasionally recount tales of cosmic rebellion and deicide.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ecocide",
+          "pos": "n.",
+          "definition": "The deliberate or large-scale destruction of the natural environment",
+          "meaningBn": "ইচ্ছাকৃতভাবে প্রাকৃতিক পরিবেশ ধ্বংস",
+          "example": "Environmental lawyers argue that dumping toxic waste into rivers amounts to ecocide.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ethnocide",
+          "pos": "n.",
+          "definition": "The deliberate destruction of a people's culture, language, and identity without necessarily killing them",
+          "meaningBn": "কোনো জাতিগোষ্ঠীর সংস্কৃতি ও ঐতিহ্য ধ্বংসকরণ",
+          "example": "Forcing indigenous children to abandon their mother tongue has been described as cultural ethnocide.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Euthanasia",
+          "pos": "n.",
+          "definition": "The painless killing of a patient suffering from an incurable and agonizing disease",
+          "meaningBn": "যন্ত্রণা থেকে মুক্তির জন্য নিষ্কণ্টক বা করুণামৃত্যু",
+          "example": "Bioethics committees continue to debate the legal boundaries of voluntary euthanasia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Exhume",
+          "pos": "v.",
+          "definition": "To dig up a buried human corpse from the ground, especially for forensic inquiry",
+          "meaningBn": "কবর খুঁড়ে মৃতদেহ উত্তোলন করা",
+          "example": "Detectives obtained a court order to exhume the remains for fresh DNA testing.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Filicide",
+          "pos": "n.",
+          "definition": "The killing of one's own son or daughter",
+          "meaningBn": "নিজ সন্তান (পুত্র বা কন্যা) হত্যা",
+          "example": "Ancient Greek tragedy explores the horror of filicide in the story of Medea.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Foeticide",
+          "pos": "n.",
+          "definition": "The deliberate destruction or killing of a fetus in the womb",
+          "meaningBn": "ভ্রূণহত্যা",
+          "example": "Strict laws banning prenatal sex selection were enacted to curb female foeticide.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Fratricide",
+          "pos": "n.",
+          "definition": "The murder or murderer of one's own brother",
+          "meaningBn": "ভ্রাতৃহত্যা বা নিজ ভাইয়ের হত্যাকারী",
+          "example": "Succession struggles in medieval empires were frequently stained by royal fratricide.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Fungicide",
+          "pos": "n.",
+          "definition": "A chemical substance used to destroy parasitic fungi and mould on crops",
+          "meaningBn": "ছত্রাকনাশক রাসায়নিক",
+          "example": "Orchard growers sprayed an organic fungicide before monsoon humidity damaged the blossoms.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Genocide",
+          "pos": "n.",
+          "definition": "The deliberate and systematic killing of a whole nation, race, or religious group",
+          "meaningBn": "গণহত্যা বা কোনো জাতিগোষ্ঠীর সমষ্টিগত নিধন",
+          "example": "International tribunals prosecute genocide as the gravest crime against humanity.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Germicide",
+          "pos": "n.",
+          "definition": "An agent or substance that destroys disease-causing germs",
+          "meaningBn": "জীবাণুনাশক পদার্থ",
+          "example": "Water treatment plants use controlled doses of chlorine as an effective germicide.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Hearse",
+          "pos": "n.",
+          "definition": "A vehicle specially built for carrying a coffin or dead body to a funeral",
+          "meaningBn": "শবযান বা মৃতদেহ বহনের গাড়ি",
+          "example": "Mourners followed the flower-draped hearse silently toward the cemetery gates.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Herbicide",
+          "pos": "n.",
+          "definition": "A chemical substance used to destroy unwanted plants and weeds",
+          "meaningBn": "আগাছানাশক রাসায়নিক",
+          "example": "Excessive herbicide runoff can harm beneficial wildflowers growing along field borders.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Holocaust",
+          "pos": "n.",
+          "definition": "Destruction or slaughter on a vast, catastrophic scale, especially by fire or mass violence",
+          "meaningBn": "ব্যাপক হত্যাকাণ্ড, মহাধ্বংসযজ্ঞ বা অগ্নিকাণ্ডে সর্বনাশ",
+          "example": "Treaties on arms control were drafted to avert the nightmare of a nuclear holocaust.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Homicide",
+          "pos": "n.",
+          "definition": "The killing of one human being by another",
+          "meaningBn": "নরহত্যা বা মানবহত্যা",
+          "example": "Investigators classified the suspicious death as a homicide and sealed the apartment.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Infanticide",
+          "pos": "n.",
+          "definition": "The crime of killing a newborn infant or young child",
+          "meaningBn": "শিশুহত্যা বা নবজাতক হত্যা",
+          "example": "Social reformers campaigned tirelessly to abolish cruel customs linked to infanticide.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Insecticide",
+          "pos": "n.",
+          "definition": "A chemical preparation used for killing harmful insects",
+          "meaningBn": "কীটনাশক",
+          "example": "Farmers must apply insecticide carefully so honeybees are not poisoned.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Interment",
+          "pos": "n.",
+          "definition": "The formal burial of a corpse in a grave or tomb",
+          "meaningBn": "সমাধিস্থকরণ বা কবরদান",
+          "example": "A brief military salute preceded the interment at the national memorial grounds.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Larvicide",
+          "pos": "n.",
+          "definition": "An insecticide targeted specifically at killing mosquito or insect larvae",
+          "meaningBn": "লার্ভা বা শুককীটনাশক",
+          "example": "Municipal workers poured eco-safe larvicide into stagnant drains before the rainy season.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Lynching",
+          "pos": "n.",
+          "definition": "The illegal killing of a suspected person by an angry mob without a legal trial",
+          "meaningBn": "বিচার ছাড়াই উত্তেজিত জনতার গণপিটুনিতে হত্যা",
+          "example": "Rule-of-law advocates demanded swift prosecution against every participant in the mob lynching.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Manslaughter",
+          "pos": "n.",
+          "definition": "The unlawful killing of a human being without premeditated malice or intent",
+          "meaningBn": "পূর্বপরিকল্পনাহীন অনিচ্ছাকৃত নরহত্যা",
+          "example": "Because the collision resulted from reckless speeding rather than intent, the charge was manslaughter.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Mariticide",
+          "pos": "n.",
+          "definition": "The murder or murderer of one's own husband",
+          "meaningBn": "পতিহত্যা বা নিজ স্বামীকে হত্যা",
+          "example": "Forensic investigators uncovered a poisoning plot behind the case of mariticide.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Massacre",
+          "pos": "n. / v.",
+          "definition": "The indiscriminate and brutal slaughter of a large number of defenceless people",
+          "meaningBn": "নির্বিচার গণহত্যা বা নিষ্ঠুর হত্যাকাণ্ড",
+          "example": "Memorial plaques honour the unarmed villagers killed in the wartime massacre.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Matricide",
+          "pos": "n.",
+          "definition": "The murder or murderer of one's own mother",
+          "meaningBn": "মাতৃহত্যা বা নিজ মাকে হত্যাকারী",
+          "example": "In classical drama, Orestes is haunted by guilt after committing matricide.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Obituary",
+          "pos": "n.",
+          "definition": "A published notice of a person's death, usually accompanied by a brief biography",
+          "meaningBn": "শোকসংবাদ বা মৃত ব্যক্তির সংক্ষিপ্ত জীবনীসহ মৃত্যুবিজ্ঞপ্তি",
+          "example": "Saturday's newspaper carried a warm obituary celebrating the scholar's sixty years of teaching.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pallbearer",
+          "pos": "n.",
+          "definition": "A person who helps carry or escort the coffin at a funeral",
+          "meaningBn": "শবযাত্রায় কফিন বা খাটিয়া বহনকারী",
+          "example": "Six lifelong friends served as pallbearers at the retired professor's funeral.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Parricide",
+          "pos": "n.",
+          "definition": "The killing or killer of a parent or other close relative",
+          "meaningBn": "পিতৃ-মাতৃ হত্যা বা নিকটাত্মীয় হত্যাকারী",
+          "example": "Roman law imposed uniquely severe punishments on anyone convicted of parricide.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Patricide",
+          "pos": "n.",
+          "definition": "The murder or murderer of one's own father",
+          "meaningBn": "পিতৃহত্যা বা নিজ পিতাকে হত্যাকারী",
+          "example": "The tragedy of Oedipus revolves around unwitting patricide and tragic fate.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pesticide",
+          "pos": "n.",
+          "definition": "A chemical substance used for destroying insects or organisms harmful to crops",
+          "meaningBn": "বালাইনাশক বা ফসলের ক্ষতিকর পোকা-জীবাণু ধ্বংসকারী",
+          "example": "Agricultural extension officers train farmers to avoid excessive pesticide residue on vegetables.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pogrom",
+          "pos": "n.",
+          "definition": "An organized violent attack or massacre aimed at a particular ethnic or religious minority",
+          "meaningBn": "কোনো সংখ্যালঘু গোষ্ঠীর ওপর পরিকল্পিত ধ্বংসযজ্ঞ ও হত্যা",
+          "example": "Refugees fled across the border to escape the state-tolerated pogrom against minorities.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Regicide",
+          "pos": "n.",
+          "definition": "The crime of killing a king or queen, or one who kills a monarch",
+          "meaningBn": "রাজহত্যা বা রাজা-রানির হত্যাকারী",
+          "example": "Macbeth is tormented by nightmares immediately after committing regicide.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Requiem",
+          "pos": "n.",
+          "definition": "A solemn musical composition or religious service for the repose of the dead",
+          "meaningBn": "মৃত ব্যক্তির আত্মার শান্তি কামনায় শোকসংগীত বা প্রার্থনা",
+          "example": "The symphony orchestra performed Mozart's Requiem at the annual memorial concert.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Rodenticide",
+          "pos": "n.",
+          "definition": "A poison or chemical designed to kill rats, mice, and other rodents",
+          "meaningBn": "ইঁদুর জাতীয় প্রাণীনাশক বিষ",
+          "example": "Grain warehouses must lock rodenticide bait stations safely away from pets and children.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Sororicide",
+          "pos": "n.",
+          "definition": "The murder or murderer of one's own sister",
+          "meaningBn": "ভগ্নিহত্যা বা নিজ বোনকে হত্যাকারী",
+          "example": "The detective traced the family inheritance motive behind the rare case of sororicide.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Suicide",
+          "pos": "n.",
+          "definition": "The act of intentionally taking one's own life",
+          "meaningBn": "আত্মহত্যা",
+          "example": "Community helplines provide confidential counselling as part of suicide prevention.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Tyrannicide",
+          "pos": "n.",
+          "definition": "The killing or killer of a cruel, oppressive ruler or tyrant",
+          "meaningBn": "স্বৈরশাসক বা অত্যাচারী শাসক হত্যা",
+          "example": "Classical philosophers debated whether tyrannicide could ever be morally justified.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Uxoricide",
+          "pos": "n.",
+          "definition": "The murder or murderer of one's own wife",
+          "meaningBn": "পত্নীহত্যা বা স্ত্রীহত্যা",
+          "example": "A cold-blooded uxoricide formed the dark premise of the courtroom thriller.",
+          "isCoreExam": true
+        }
+      ],
+      "notes": [
+        {
+          "title": "Quick Root Guide: -cide & Death Terms",
+          "body": "Patricide (father) vs Matricide (mother) vs Parricide (either parent/close kin) vs Fratricide (brother) vs Sororicide (sister) vs Uxoricide (wife) vs Mariticide (husband) vs Filicide (own child) vs Infanticide (infant); Corpse (human dead body) vs Carcass (animal dead body) vs Corpus (collection of written texts) vs Corps (specialized military/official body)."
+        }
+      ]
+    },
+    {
+      "id": "marriage_family",
+      "order": 10,
+      "title": "Marriage, Family, Gender & Relationships",
+      "shortTitle": "Marriage & Family",
+      "subtitle": "Matrimonial customs, kinship ties, inheritance, and gender terminology",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Alimony",
+          "pos": "n.",
+          "definition": "Money ordered by a court to be paid regularly to a divorced spouse for support",
+          "meaningBn": "বিবাহবিচ্ছেদের পর তালাকপ্রাপ্ত স্ত্রী বা স্বামীকে প্রদত্ত খোরপোষ",
+          "example": "The family court calculated monthly alimony based on both spouses' income and needs.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ancestor",
+          "pos": "n.",
+          "definition": "A person in one's family who lived in an earlier generation, especially long ago",
+          "meaningBn": "পূর্বপুরুষ বা পিতৃপুরুষ",
+          "example": "She traced her family records back seven generations to an ancestor from Sylhet.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Androgynous",
+          "pos": "adj.",
+          "definition": "Having both masculine and feminine characteristics in appearance or nature",
+          "meaningBn": "পুরুষ ও নারী উভয় বৈশিষ্ট্যসম্পন্ন",
+          "example": "The designer's collection featured clean, androgynous tailoring suited to any wearer.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Androphile",
+          "pos": "n.",
+          "definition": "One who is fond of, loves, or is attracted to men",
+          "meaningBn": "পুরুষপ্রেমী বা পুরুষ-অনুরাগী",
+          "example": "In vocabulary root drills, androphile pairs directly with philogynist in meaning structure.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bachelor",
+          "pos": "n.",
+          "definition": "A man who has never married",
+          "meaningBn": "অবিবাহিত পুরুষ বা চিরকুমার",
+          "example": "He remained a contented bachelor well into his fifties, devoting himself to research.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Barren",
+          "pos": "adj.",
+          "definition": "Unable to conceive children, or land incapable of producing crops",
+          "meaningBn": "বন্ধ্যা বা অনুর্বর",
+          "example": "Centuries of overgrazing reduced the once-fertile plain to barren scrubland.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bastard / Illegitimate",
+          "pos": "n. / adj.",
+          "definition": "A child born of parents not legally married to each other",
+          "meaningBn": "অবৈধ বা বিবাহ-বহির্ভূত সন্তান",
+          "example": "Modern family statutes protect inheritance rights regardless of whether a child was once termed illegitimate.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Betrothed",
+          "pos": "adj. / n.",
+          "definition": "Formally engaged to be married, or the person one is engaged to marry",
+          "meaningBn": "বাগদত্ত বা বিবাহের জন্য প্রতিশ্রুত",
+          "example": "The betrothed couple invited both extended families to celebrate their engagement.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Bigamy",
+          "pos": "n.",
+          "definition": "The offence of marrying a second person while still legally married to another",
+          "meaningBn": "এক স্বামী বা স্ত্রী বর্তমান থাকতে দ্বিতীয় বিবাহের অপরাধ",
+          "example": "Concealing an existing marriage to wed again is prosecuted as bigamy under civil law.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bride",
+          "pos": "n.",
+          "definition": "A woman on her wedding day or just before and after her marriage",
+          "meaningBn": "বিয়ের কনে বা নববধূ",
+          "example": "The bride walked gracefully into the hall wearing a handwoven crimson silk sari.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bridegroom",
+          "pos": "n.",
+          "definition": "A man on his wedding day or recently married",
+          "meaningBn": "বর বা নববিবাহিত পুরুষ",
+          "example": "The nervous bridegroom smiled warmly as guests greeted him at the entrance.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Celibate",
+          "pos": "adj. / n.",
+          "definition": "Abstaining from marriage and sexual relations, often for religious vows",
+          "meaningBn": "ব্রহ্মচারী বা চিরকুমারত্ব ব্রতধারী",
+          "example": "Monks in the mountain monastery take lifelong vows to remain celibate.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Chaperone",
+          "pos": "n. / v.",
+          "definition": "An older person who accompanies young unmarried people to ensure proper behaviour",
+          "meaningBn": "তরুণ-তরুণীদের তত্ত্বাবধায়ক বা অভিভাবকসুলভ সঙ্গী",
+          "example": "Two faculty members travelled as chaperones for the university debate team.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Cohabitation",
+          "pos": "n.",
+          "definition": "The state of two people living together in a domestic partnership without formal marriage",
+          "meaningBn": "বিবাহ ছাড়াই একত্রে বসবাস",
+          "example": "Family sociologists examined rising rates of long-term cohabitation in European cities.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Conjugal",
+          "pos": "adj.",
+          "definition": "Relating to marriage or the relationship between husband and wife",
+          "meaningBn": "দাম্পত্য বা বিবাহ-সম্পর্কিত",
+          "example": "Mutual respect and patience form the bedrock of lasting conjugal harmony.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Consanguinity",
+          "pos": "n.",
+          "definition": "The relationship of sharing the same blood or descending from a common ancestor",
+          "meaningBn": "রক্তের সম্পর্ক বা একই বংশোদ্ভূত হওয়া",
+          "example": "Legal codes carefully define prohibited degrees of consanguinity in marriage.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Dower",
+          "pos": "n.",
+          "definition": "Money or property settled on a bride by her husband or his family at marriage",
+          "meaningBn": "দেনমোহর বা কনের প্রাপ্য বিবাহ-সম্পদ",
+          "example": "Under the marriage contract, the stipulated dower secures the wife's financial protection.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Dowry",
+          "pos": "n.",
+          "definition": "Money, goods, or property demanded or given by a bride's family to the groom's family at marriage",
+          "meaningBn": "যৌতুক বা পণ",
+          "example": "Strict legislation criminalizes demanding dowry and protects women from coercion.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Elopement",
+          "pos": "n.",
+          "definition": "The act of running away secretly in order to get married without parental consent",
+          "meaningBn": "গোপনে পালিয়ে গিয়ে বিবাহ",
+          "example": "Rumours of the young couple's elopement spread rapidly through the small town.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Endogamy",
+          "pos": "n.",
+          "definition": "The custom of marrying exclusively within one's own clan, caste, or social group",
+          "meaningBn": "নিজ গোত্র বা সম্প্রদায়ের ভেতরেই বিবাহপ্রথা",
+          "example": "Anthropologists studied how traditional endogamy shaped kinship alliances across villages.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Estranged",
+          "pos": "adj.",
+          "definition": "No longer close or affectionate; separated from a spouse or family member by conflict",
+          "meaningBn": "সম্পর্কবিচ্ছিন্ন বা দূরত্ব তৈরি হওয়া",
+          "example": "After a decade of silence, the estranged siblings finally reconciled at their mother's home.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Exogamy",
+          "pos": "n.",
+          "definition": "The custom of marrying outside one's own tribe, clan, or social unit",
+          "meaningBn": "নিজ গোত্র বা সম্প্রদায়ের বাইরে বিবাহপ্রথা",
+          "example": "Village exogamy helped build peaceful trade networks between neighbouring clans.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Fiancé / Fiancée",
+          "pos": "n.",
+          "definition": "A man (fiancé) or woman (fiancée) to whom someone is formally engaged to be married",
+          "meaningBn": "বাগদত্ত পুরুষ বা বাগদত্তা নারী",
+          "example": "She introduced her fiancé to the family at a dinner party last Friday.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Filial",
+          "pos": "adj.",
+          "definition": "Relating to or expected from a son or daughter toward parents",
+          "meaningBn": "সন্তানোচিত বা পিতা-মাতার প্রতি সন্তানের কর্তব্যসংশ্লিষ্ট",
+          "example": "Caring for ageing parents is widely celebrated as an enduring filial duty.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Gynandry",
+          "pos": "n.",
+          "definition": "The condition of possessing both female and male traits",
+          "meaningBn": "নারী ও পুরুষ উভয় যৌনাঙ্গ বা বৈশিষ্ট্যের উপস্থিতি",
+          "example": "Botanists use the term gynandry when male and female parts fuse in certain orchids.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Heir / Heiress",
+          "pos": "n.",
+          "definition": "A person legally entitled to inherit the property, title, or rank of another upon death",
+          "meaningBn": "উত্তরাধিকারী বা উত্তরাধিকারিণী",
+          "example": "Without a written will, the eldest child became the sole legal heir to the estate.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Heterosexual",
+          "pos": "adj. / n.",
+          "definition": "Sexually or romantically attracted to persons of the opposite sex",
+          "meaningBn": "বিপরীতকামী",
+          "example": "The demographic survey recorded household structures across heterosexual and same-sex couples.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Homosexual",
+          "pos": "adj. / n.",
+          "definition": "Sexually or romantically attracted to persons of the same sex",
+          "meaningBn": "সমকামী",
+          "example": "Legal reforms in several countries have expanded civil marriage rights for homosexual couples.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Kindred",
+          "pos": "n. / adj.",
+          "definition": "One's family and relatives by birth or descent; having a similar nature",
+          "meaningBn": "জন্মসূত্রে আত্মীয়তা বা সমভাবাপন্ন",
+          "example": "Though born far apart, the two poets immediately recognized each other as kindred spirits.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Maternity",
+          "pos": "n.",
+          "definition": "Motherhood, or the period during and shortly after pregnancy and childbirth",
+          "meaningBn": "মাতৃত্ব বা প্রসবকালীন অবস্থা",
+          "example": "Paid maternity leave allows new mothers time to recover and care for their newborns.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Matriarch",
+          "pos": "n.",
+          "definition": "A powerful woman who is the head of a family, clan, or social community",
+          "meaningBn": "পরিবার বা সমাজের প্রধান ক্ষমতাধর নারী বা মাতৃতান্ত্রিক নেত্রী",
+          "example": "As the family matriarch, she settled every dispute with quiet wisdom and firmness.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Matrilineal",
+          "pos": "adj.",
+          "definition": "Tracing descent, kinship, or inheritance exclusively through the mother's line",
+          "meaningBn": "মাতৃসূত্রীয় বা মায়ের বংশধারা অনুযায়ী",
+          "example": "Several northeastern communities follow a traditional matrilineal system of property inheritance.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Matrimony",
+          "pos": "n.",
+          "definition": "The state or ceremony of being married",
+          "meaningBn": "বিবাহ বা বিবাহবন্ধন",
+          "example": "They were joined in matrimony before a gathering of close relatives and friends.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Matron",
+          "pos": "n.",
+          "definition": "A dignified married woman, or a senior woman in charge of domestic care in a school or hospital",
+          "meaningBn": "প্রবীণা বিবাহিতা নারী বা প্রতিষ্ঠানের তত্ত্বাবধায়িকা",
+          "example": "The boarding school matron checked that every dormitory room was warm and orderly.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Misandry",
+          "pos": "n.",
+          "definition": "Dislike of, contempt for, or ingrained prejudice against men",
+          "meaningBn": "পুরুষবিদ্বেষ বা পুরুষের প্রতি ঘৃণা",
+          "example": "Fair social analysis rejects both misogyny and misandry in public discourse.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Misogamy",
+          "pos": "n.",
+          "definition": "Hatred or strong aversion toward marriage",
+          "meaningBn": "বিবাহবিদ্বেষ বা বিবাহের প্রতি অনাগ্রহ",
+          "example": "His cynical remarks about wedlock betrayed a lifelong misogamy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Misogyny",
+          "pos": "n.",
+          "definition": "Hatred of, contempt for, or prejudice against women",
+          "meaningBn": "নারীবিদ্বেষ বা নারীর প্রতি ঘৃণা",
+          "example": "Workplace equality codes strictly prohibit misogyny and discriminatory speech.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Monogamy",
+          "pos": "n.",
+          "definition": "The custom or practice of having only one husband or wife at a time",
+          "meaningBn": "একক বিবাহপ্রথা",
+          "example": "Among birds, swans and albatrosses are notable for long-term monogamy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Nuptial",
+          "pos": "adj.",
+          "definition": "Relating to marriage or a wedding ceremony",
+          "meaningBn": "বিবাহসংক্রান্ত বা বিয়ে-সম্পর্কিত",
+          "example": "Traditional flutes played softly throughout the joyful nuptial banquet.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Orphan",
+          "pos": "n. / v.",
+          "definition": "A child whose parents are dead",
+          "meaningBn": "এতিম বা অনাথ শিশু",
+          "example": "A trust fund was established to educate every orphan left without family support.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Paramour",
+          "pos": "n.",
+          "definition": "An illicit lover of a married person",
+          "meaningBn": "পরকীয়া প্রেমিক বা প্রেমিকা",
+          "example": "The Victorian novel centres on the scandal caused by a secretive paramour.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Patrilineal",
+          "pos": "adj.",
+          "definition": "Tracing descent or family inheritance through the father's male line",
+          "meaningBn": "পিতৃসূত্রীয় বা পিতার বংশধারা অনুযায়ী",
+          "example": "Family surnames in many societies follow a patrilineal pattern across generations.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Patrimony",
+          "pos": "n.",
+          "definition": "Property or heritage inherited from one's father or ancestors",
+          "meaningBn": "পৈতৃক সম্পত্তি বা পূর্বপুরুষের উত্তরাধিকার",
+          "example": "Rather than selling the family patrimony, she restored the ancestral farmhouse.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Philogyny",
+          "pos": "n.",
+          "definition": "Fondness for, love of, or admiration toward women",
+          "meaningBn": "নারীপ্রেম বা নারীর প্রতি অনুরাগ",
+          "example": "The poet's respectful tributes to women's resilience reflected genuine philogyny.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Polyandry",
+          "pos": "n.",
+          "definition": "The custom or practice in which a woman has more than one husband at the same time",
+          "meaningBn": "বহুপতি গ্রহণ প্রথা",
+          "example": "Fraternal polyandry was historically documented in a few high-altitude Himalayan societies.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Polygamy",
+          "pos": "n.",
+          "definition": "The practice or custom of having more than one spouse at the same time",
+          "meaningBn": "বহুবিবাহ বা একাধিক স্ত্রী-স্বামী গ্রহণ প্রথা",
+          "example": "Modern civil codes regulate or prohibit polygamy to ensure equal spousal protections.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Posterity",
+          "pos": "n.",
+          "definition": "All future generations of people, or one's descendants",
+          "meaningBn": "উত্তরপুরুষ বা ভাবী বংশধরগণ",
+          "example": "We must preserve clean rivers and forests for the wellbeing of posterity.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Primogeniture",
+          "pos": "n.",
+          "definition": "The feudal custom by which the eldest child, usually the firstborn son, inherits the entire estate",
+          "meaningBn": "জ্যেষ্ঠ সন্তানের একক উত্তরাধিকার প্রথা",
+          "example": "Under strict primogeniture, younger siblings received modest allowances instead of land.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Progeny",
+          "pos": "n.",
+          "definition": "A descendant or the offspring of a person, animal, or plant",
+          "meaningBn": "সন্তানসন্ততি বা বংশধর",
+          "example": "The botanist carefully recorded the hardier progeny produced by cross-pollinated rice.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Sibling",
+          "pos": "n.",
+          "definition": "Each of two or more children having one or both parents in common; a brother or sister",
+          "meaningBn": "সহোদর ভাই বা বোন",
+          "example": "Even though they live in different cities, the three siblings call each other every Sunday.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Spinster",
+          "pos": "n.",
+          "definition": "An unmarried woman, especially one past the conventional age for marrying",
+          "meaningBn": "অবিবাহিতা নারী বা চিরকুমারী",
+          "example": "Older census ledgers routinely listed any unmarried adult woman under the label spinster.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Uxorious",
+          "pos": "adj.",
+          "definition": "Excessively fond of or submissive to one's wife",
+          "meaningBn": "স্ত্রী-অনুরাগী বা স্ত্রীর প্রতি অতিশয় বশীভূত",
+          "example": "Neighbours teased the uxorious husband for never buying a tie without his wife's approval.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Virgin",
+          "pos": "n. / adj.",
+          "definition": "A person who has never had sexual intercourse; pure, untouched, or unspoiled",
+          "meaningBn": "কুমার বা কুমারী, অথবা অস্পৃষ্ট ও বিশুদ্ধ",
+          "example": "Protected inside the national reserve, the virgin rainforest remains untouched by logging.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Widow",
+          "pos": "n.",
+          "definition": "A woman whose husband has died and who has not remarried",
+          "meaningBn": "বিধবা নারী",
+          "example": "Social welfare pensions provide monthly financial relief to impoverished widows.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Widower",
+          "pos": "n.",
+          "definition": "A man whose wife has died and who has not remarried",
+          "meaningBn": "বিপত্নীক পুরুষ",
+          "example": "After his wife passed away, the kindly widower dedicated his weekends to community gardening.",
+          "isCoreExam": true
+        }
+      ],
+      "notes": [
+        {
+          "title": "Marriage & Kinship Distinctions",
+          "body": "Monogamy (one spouse) vs Bigamy (crime of a second marriage while still married) vs Polygamy (multiple spouses/wives) vs Polyandry (multiple husbands); Dowry (from bride's family to groom) vs Dower (settled on bride by groom) vs Alimony (court-ordered maintenance after divorce); Widow (woman whose husband died) vs Widower (man whose wife died); Bachelor (unmarried man) vs Spinster (unmarried woman)."
+        }
+      ]
+    }
+  ]
+}

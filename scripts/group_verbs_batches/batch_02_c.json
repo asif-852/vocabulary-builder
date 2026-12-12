@@ -2060,6 +2060,45 @@
         }
       ],
       "isCoreExam": false
+    },
+    {
+      "headword": "Carry back",
+      "baseVerb": "carry",
+      "letter": "C",
+      "senses": [
+        {
+          "meaningEn": "Remind someone vividly of an earlier time or memory",
+          "meaningBn": "কাউকে অতীতের কোনো সময় বা স্মৃতির কথা গভীরভাবে মনে করিয়ে দেওয়া",
+          "example": "The smell of monsoon rain on dry soil always carries her back to her childhood village."
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
+      "headword": "Carry weight",
+      "baseVerb": "carry",
+      "letter": "C",
+      "senses": [
+        {
+          "meaningEn": "Have serious influence, authority, or persuasive force",
+          "meaningBn": "বিশেষ গুরুত্ব, প্রভাব বা গ্রহণযোগ্যতা থাকা",
+          "example": "Recommendations from veteran researchers usually carry weight with the grant committee."
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
+      "headword": "Come down to",
+      "baseVerb": "come",
+      "letter": "C",
+      "senses": [
+        {
+          "meaningEn": "Depend essentially on or be reduced to the central issue",
+          "meaningBn": "মূল বিষয়ে বা প্রধান শর্তের ওপর এসে দাঁড়ানো",
+          "example": "In the end, choosing between the two job offers comes down to daily commute time."
+        }
+      ],
+      "isCoreExam": false
     }
   ],
   "notes": [

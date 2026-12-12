@@ -2270,6 +2270,19 @@
         }
       ],
       "isCoreExam": false
+    },
+    {
+      "headword": "Fall under",
+      "baseVerb": "fall",
+      "letter": "F",
+      "senses": [
+        {
+          "meaningEn": "Belong to a particular category, authority, or influence",
+          "meaningBn": "কোনো নির্দিষ্ট শ্রেণি, নিয়ম, ক্ষমতা বা প্রভাবের অধীনে পড়া",
+          "example": "Freshwater fisheries research falls under the jurisdiction of the agriculture ministry."
+        }
+      ],
+      "isCoreExam": false
     }
   ],
   "notes": [

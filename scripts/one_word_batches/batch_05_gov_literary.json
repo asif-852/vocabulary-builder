@@ -1,0 +1,1484 @@
+{
+  "groups": [
+    {
+      "id": "government_politics",
+      "order": 6,
+      "title": "Government, Politics, Law & Diplomacy",
+      "shortTitle": "Government & Law",
+      "subtitle": "Systems of rule, constitutional terms, legal procedure, and diplomatic affairs",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Abrogate",
+          "pos": "v.",
+          "definition": "To formally abolish, annul, or repeal a law, treaty, or long-standing custom",
+          "meaningBn": "কোনো আইন বা চুক্তি আনুষ্ঠানিকভাবে বাতিল বা রদ করা",
+          "example": "Parliament voted overwhelmingly to abrogate the outdated colonial emergency decree.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Acquittal",
+          "pos": "n.",
+          "definition": "A formal legal judgment declaring a defendant not guilty of the charged offence",
+          "meaningBn": "আদালত কর্তৃক অভিযোগ থেকে বেকসুর খালাস",
+          "example": "Weak forensic evidence and credible alibi witnesses led swiftly to the defendant's acquittal.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Affidavit",
+          "pos": "n.",
+          "definition": "A written statement confirmed by oath or affirmation for use as evidence in court",
+          "meaningBn": "হলফনামা বা শপথপূর্বক লিখিত বিবৃতি",
+          "example": "The applicant attached a notarized affidavit verifying her permanent residential address.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Alibi",
+          "pos": "n.",
+          "definition": "Evidence or a claim that an accused person was elsewhere when a crime was committed",
+          "meaningBn": "অপরাধের সময় অন্যত্র উপস্থিত থাকার প্রমাণ বা অজুহাত",
+          "example": "Stamped train tickets and station CCTV provided the suspect with an airtight alibi.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Amnesty",
+          "pos": "n.",
+          "definition": "An official general pardon granted by a government, especially for political offenders",
+          "meaningBn": "রাষ্ট্র ঘোষিত সাধারণ ক্ষমা",
+          "example": "As part of the peace accord, the government declared a general amnesty for non-violent detainees.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Anarchy",
+          "pos": "n.",
+          "definition": "A state of disorder and lawlessness resulting from the absence or breakdown of government",
+          "meaningBn": "নৈরাজ্য বা শাসন-শৃঙ্খলার সম্পূর্ণ অভাব",
+          "example": "When police patrols vanished overnight, the port district slid briefly into anarchy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Androcracy",
+          "pos": "n.",
+          "definition": "A social or political system governed and dominated exclusively by men",
+          "meaningBn": "পুরুষশাসিত সমাজব্যবস্থা বা শাসনতন্ত্র",
+          "example": "Historians noted that ancient city-states operated as strict political androcracies.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Aristocracy",
+          "pos": "n.",
+          "definition": "A form of government ruled by a hereditary nobility or privileged upper class",
+          "meaningBn": "অভিজাততন্ত্র বা অভিজাত বর্গের শাসন",
+          "example": "Landed dukes and earls formed the governing aristocracy of eighteenth-century Europe.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Armistice",
+          "pos": "n.",
+          "definition": "A formal agreement made by warring sides to stop fighting while negotiating peace",
+          "meaningBn": "যুদ্ধবিরতির আনুষ্ঠানিক চুক্তি",
+          "example": "Both armies withdrew artillery to agreed lines once the armistice took effect at noon.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Authoritarianism",
+          "pos": "n.",
+          "definition": "A political system demanding strict obedience to centralized authority at the expense of personal freedom",
+          "meaningBn": "কর্তৃত্ববাদ বা একনায়কসুলভ কঠোর শাসনব্যবস্থা",
+          "example": "Independent courts and a free press serve as vital safeguards against creeping authoritarianism.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Autocracy",
+          "pos": "n.",
+          "definition": "A system of government in which one ruler possesses absolute, unlimited power",
+          "meaningBn": "স্বৈরতন্ত্র বা এক ব্যক্তির নিরঙ্কুশ শাসন",
+          "example": "Over decades, constitutional checks replaced royal autocracy with representative democracy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Autonomy",
+          "pos": "n.",
+          "definition": "The right or condition of self-government, especially political or institutional independence",
+          "meaningBn": "স্বায়ত্তশাসন বা স্বশাসনের অধিকার",
+          "example": "Public universities rely on academic autonomy to design curricula without political interference.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bipartisan",
+          "pos": "adj.",
+          "definition": "Involving or supported by two major rival political parties working together",
+          "meaningBn": "দ্বিদলীয় বা উভয় রাজনৈতিক দলের সমর্থিত",
+          "example": "The flood-barrier bill passed rapidly thanks to strong bipartisan backing in parliament.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Blue-book",
+          "pos": "n.",
+          "definition": "An official government report or parliamentary publication traditionally bound in blue covers",
+          "meaningBn": "সরকার বা সংসদ কর্তৃক প্রকাশিত আনুষ্ঠানিক প্রতিবেদন",
+          "example": "Economists cited the latest treasury blue-book on industrial export growth.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bureaucracy",
+          "pos": "n.",
+          "definition": "A system of government administration operated by appointed officials rather than elected leaders",
+          "meaningBn": "আমলাতন্ত্র বা সরকারি কর্মকর্তাদের শাসনব্যবস্থা",
+          "example": "Streamlining permits helped reduce frustrating delays inside the municipal bureaucracy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Capitalism",
+          "pos": "n.",
+          "definition": "An economic and political system in which trade and industry are privately owned for profit",
+          "meaningBn": "পুঁজিবাদ বা ব্যক্তিমালিকানাধীন অর্থনীতি",
+          "example": "Under regulated capitalism, private enterprises compete while public agencies enforce fair rules.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Coalition",
+          "pos": "n.",
+          "definition": "A temporary alliance of distinct political parties or groups to form a government or joint action",
+          "meaningBn": "জোট বা একাধিক দলের সমন্বিত সরকার",
+          "example": "Since no single party won a majority, three smaller groups formed a coalition cabinet.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Communism",
+          "pos": "n.",
+          "definition": "A political theory advocating collective public ownership of all property and classless society",
+          "meaningBn": "সাম্যবাদ বা কমিউনিজম",
+          "example": "Twentieth-century geopolitics was deeply shaped by ideological rivalry between capitalism and communism.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Conservative",
+          "pos": "adj. / n.",
+          "definition": "Averse to rapid change and committed to preserving traditional institutions and values",
+          "meaningBn": "রক্ষণশীল বা পরিবর্তনবিরোধী",
+          "example": "Even conservative lawmakers agreed that the antiquated banking statute needed updating.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Coup / Coup d'état",
+          "pos": "n.",
+          "definition": "A sudden, violent, and unlawful seizure of state power from a government",
+          "meaningBn": "অভ্যুত্থান বা আকস্মিক বলপ্রয়োগে ক্ষমতা দখল",
+          "example": "Regional neighbours imposed sanctions immediately after a faction attempted an armed coup.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Curfew",
+          "pos": "n.",
+          "definition": "An official order requiring residents to remain indoors during specified hours",
+          "meaningBn": "সান্ধ্য আইন বা কারফিউ",
+          "example": "Authorities lifted the night curfew once calm returned to the port neighbourhoods.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Democracy",
+          "pos": "n.",
+          "definition": "A system of government by the people, exercised directly or through elected representatives",
+          "meaningBn": "গণতন্ত্র",
+          "example": "Free elections, an independent judiciary, and open debate sustain a healthy democracy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Despotism",
+          "pos": "n.",
+          "definition": "The exercise of absolute, cruel, and tyrannical power by an unrestricted ruler",
+          "meaningBn": "স্বৈরশাসন বা স্বেচ্ছাচারী নিষ্ঠুর শাসন",
+          "example": "Enlightenment writers argued passionately that liberty cannot survive under unchecked despotism.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Diarchy",
+          "pos": "n.",
+          "definition": "A system of government in which power is shared between two joint rulers or two authorities",
+          "meaningBn": "দ্বৈতশাসন ব্যবস্থা",
+          "example": "Constitutional historians studied the brief experiment with provincial diarchy in South Asia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Dictatorship",
+          "pos": "n.",
+          "definition": "Government by a single all-powerful ruler who suppresses political opposition",
+          "meaningBn": "একনায়কতন্ত্র",
+          "example": "Citizens marched peacefully for months until the military dictatorship agreed to restore elections.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Diplomacy",
+          "pos": "n.",
+          "definition": "The art and practice of conducting international relations and negotiations between states",
+          "meaningBn": "কূটনীতি বা রাষ্ট্রসমূহের মধ্যে আলোচনার কৌশল",
+          "example": "Patient back-channel diplomacy averted an escalation along the disputed river border.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Electorate",
+          "pos": "n.",
+          "definition": "All the citizens in a country or constituency who are legally qualified to vote in an election",
+          "meaningBn": "নির্বাচকমণ্ডলী বা ভোটদানের অধিকারী নাগরিকসমাজ",
+          "example": "Youth voters now make up nearly a third of the national electorate.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Embargo",
+          "pos": "n. / v.",
+          "definition": "An official government ban on trade or commercial shipping with a particular country",
+          "meaningBn": "বাণিজ্যিক নিষেধাজ্ঞা বা অবরোধ",
+          "example": "An arms embargo barred foreign suppliers from exporting military hardware to the conflict zone.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Embassy",
+          "pos": "n.",
+          "definition": "The official residence and diplomatic mission of an ambassador and staff in a foreign country",
+          "meaningBn": "দূতাবাস বা বিদেশে অবস্থিত রাষ্ট্রীয় প্রতিনিধিদলের কার্যালয়",
+          "example": "Stranded travellers contacted their embassy for emergency replacement passports.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Espionage",
+          "pos": "n.",
+          "definition": "The practice of spying or using secret agents to obtain political or military intelligence",
+          "meaningBn": "গুপ্তচরবৃত্তি",
+          "example": "Counter-intelligence agencies foiled an industrial espionage plot targeting defence blueprints.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Extradition",
+          "pos": "n.",
+          "definition": "The legal surrender of an alleged criminal by one country or state to another for trial",
+          "meaningBn": "অপরাধী প্রত্যর্পণ বা এক রাষ্ট্র কর্তৃক অন্য রাষ্ট্রের হাতে আসামি হস্তান্তর",
+          "example": "Under the bilateral treaty, the court approved the suspect's extradition within sixty days.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Fascism",
+          "pos": "n.",
+          "definition": "An authoritarian, ultranationalist political ideology marked by dictatorial control and forcible suppression",
+          "meaningBn": "ফ্যাসিবাদ বা উগ্র একনায়কতান্ত্রিক জাতীয়তাবাদ",
+          "example": "Historians analysed how economic depression enabled the rise of European fascism in the 1930s.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Federalism",
+          "pos": "n.",
+          "definition": "A system of government in which power is constitutionally divided between a central authority and constituent states",
+          "meaningBn": "যুক্তরাষ্ট্রীয় শাসনব্যবস্থা বা কেন্দ্র ও প্রদেশের ক্ষমতার বণ্টন",
+          "example": "Fiscal federalism allows provinces to manage local education budgets while sharing national defence.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Filibuster",
+          "pos": "n. / v.",
+          "definition": "A prolonged speech or procedural tactic used in a legislature to delay or block a vote on a bill",
+          "meaningBn": "সংসদে বিল পাস বিলম্বিত করতে দীর্ঘ বক্তৃতা প্রদানের কৌশল",
+          "example": "Opposition senators staged a fourteen-hour filibuster to force further committee review.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Franchise / Suffrage",
+          "pos": "n.",
+          "definition": "The constitutional right of citizens to vote in public elections",
+          "meaningBn": "ভোটাধিকার বা নাগরিকের ভোটদানের অধিকার",
+          "example": "Early reformers campaigned for decades to extend universal adult suffrage to all citizens.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Gerontocracy",
+          "pos": "n.",
+          "definition": "A state, society, or organization governed predominantly by old people",
+          "meaningBn": "বৃদ্ধতন্ত্র বা প্রবীণদের দ্বারা পরিচালিত শাসনব্যবস্থা",
+          "example": "Younger analysts argued that the rigid gerontocracy resisted urgent digital modernization.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Gerrymandering",
+          "pos": "n.",
+          "definition": "Manipulating electoral constituency boundaries unfairly to give one political party an advantage",
+          "meaningBn": "নির্বাচনী আসনের সীমানা নিজেদের অনুকূলে অন্যায়ভাবে পুনর্গঠন",
+          "example": "Independent boundary commissions were established to prevent partisan gerrymandering.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Gynaecocracy",
+          "pos": "n.",
+          "definition": "A political or social system governed by women",
+          "meaningBn": "নারীতন্ত্র বা নারীদের দ্বারা পরিচালিত শাসনব্যবস্থা",
+          "example": "Classical scholars contrasted mythologies of Amazonian gynaecocracy with patriarchal Athens.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Impeachment",
+          "pos": "n.",
+          "definition": "A formal constitutional charge of serious misconduct brought against a high public official",
+          "meaningBn": "উচ্চপদস্থ রাষ্ট্রকর্মকর্তার বিরুদ্ধে সংসদীয় অভিশংসন",
+          "example": "The parliamentary committee voted to open impeachment proceedings over misuse of state funds.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Imperialism",
+          "pos": "n.",
+          "definition": "A policy of extending a country's power, territory, and economic dominance over other nations",
+          "meaningBn": "সাম্রাজ্যবাদ",
+          "example": "Anti-colonial movements across Asia and Africa challenged nineteenth-century European imperialism.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Insurgency",
+          "pos": "n.",
+          "definition": "An active armed revolt or uprising against an established government or authority",
+          "meaningBn": "সশস্ত্র বিদ্রোহ বা অভ্যুত্থান",
+          "example": "Economic development alongside dialogue helped end the decades-long border insurgency.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Judiciary",
+          "pos": "n.",
+          "definition": "The branch of government comprising judges and courts that interprets and applies the law",
+          "meaningBn": "বিচারবিভাগ",
+          "example": "An independent judiciary safeguards constitutional rights for every citizen equally.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Junta",
+          "pos": "n.",
+          "definition": "A military or political council that rules a country after seizing power by force",
+          "meaningBn": "ক্ষমতা দখলকারী সামরিক জান্তা বা শাসকগোষ্ঠী",
+          "example": "The ruling junta promised a return to civilian elections within eighteen months.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Jurisdiction",
+          "pos": "n.",
+          "definition": "The official legal authority to hear cases, enforce laws, and administer justice within a domain",
+          "meaningBn": "বিচারিক এখতিয়ার বা আইনগত অধিকার",
+          "example": "Because the contract involved maritime trade, the admiralty court claimed clear jurisdiction.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Kakistocracy",
+          "pos": "n.",
+          "definition": "A state or government run by the worst, least qualified, or most unscrupulous citizens",
+          "meaningBn": "অযোগ্য ও নিকৃষ্ট ব্যক্তিদের শাসন",
+          "example": "Columnists warned that rewarding cronyism over competence invites an administrative kakistocracy.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Kleptocracy",
+          "pos": "n.",
+          "definition": "A corrupt government whose rulers enrich themselves by systematically looting national wealth",
+          "meaningBn": "চোরতন্ত্র বা রাষ্ট্রীয় সম্পদ লুণ্ঠনকারী শাসন",
+          "example": "Anti-corruption auditors traced billions siphoned abroad under the fallen kleptocracy.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Legislature",
+          "pos": "n.",
+          "definition": "The deliberative assembly of a state empowered to make, amend, and repeal laws",
+          "meaningBn": "আইনসভা বা আইন প্রণয়নকারী সংস্থা",
+          "example": "Every tax measure must be debated and approved by the national legislature.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Liberal",
+          "pos": "adj. / n.",
+          "definition": "Favouring individual liberty, social reform, open-mindedness, and progressive change",
+          "meaningBn": "উদারপন্থী, প্রগতিশীল বা মুক্তমনা",
+          "example": "Generous scholarships opened university doors through the founder's liberal endowment.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Litigation",
+          "pos": "n.",
+          "definition": "The formal process of taking a legal dispute to a court of law",
+          "meaningBn": "মামলা-মোকদ্দমা বা আইনি লড়াই প্রক্রিয়া",
+          "example": "Both companies opted for mediation to avoid years of costly patent litigation.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Manifesto",
+          "pos": "n.",
+          "definition": "A public written declaration of policies, aims, and intentions issued by a political party or group",
+          "meaningBn": "ইশতেহার বা কর্মসূচির লিখিত প্রকাশ্য ঘোষণা",
+          "example": "Voters scrutinized each party's election manifesto for concrete healthcare pledges.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Martial Law",
+          "pos": "n.",
+          "definition": "Temporary military rule imposed over civilian populations during severe emergency or war",
+          "meaningBn": "সামরিক আইন",
+          "example": "Civilian courts resumed full authority immediately after martial law was lifted.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Meritocracy",
+          "pos": "n.",
+          "definition": "A social or governing system in which advancement depends on talent and effort rather than wealth or birth",
+          "meaningBn": "মেধাতন্ত্র বা যোগ্যতাভিত্তিক শাসনব্যবস্থা",
+          "example": "Transparent competitive exams help preserve meritocracy in public recruitment.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mobocracy / Ochlocracy",
+          "pos": "n.",
+          "definition": "Rule or political intimidation exercised by a disorderly crowd or mob",
+          "meaningBn": "উচ্ছৃঙ্খল জনতার শাসন বা মবতন্ত্র",
+          "example": "Constitutional safeguards exist to ensure democracy never degenerates into mobocracy.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Monarchy",
+          "pos": "n.",
+          "definition": "A form of government with a king, queen, or hereditary sovereign as head of state",
+          "meaningBn": "রাজতন্ত্র",
+          "example": "In a constitutional monarchy, elected ministers govern while the sovereign serves symbolically.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mutiny",
+          "pos": "n. / v.",
+          "definition": "An open rebellion by soldiers or sailors against lawful military or naval authority",
+          "meaningBn": "সিপাহি বিদ্রোহ বা বাহিনীর ভেতরে প্রকাশ্য বিদ্রোহ",
+          "example": "After months without rations or pay, the exhausted crew staged a mutiny aboard the ship.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Oligarchy",
+          "pos": "n.",
+          "definition": "A form of government in which power is concentrated in the hands of a small elite group",
+          "meaningBn": "গোষ্ঠীশাসন বা অল্পসংখ্যক লোকের শাসন",
+          "example": "Ancient Athens briefly fell under an oligarchy known as the Rule of the Thirty.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ordinance",
+          "pos": "n.",
+          "definition": "An authoritative decree or local municipal regulation issued by an executive or council",
+          "meaningBn": "অধ্যাদেশ বা পৌর বিধি",
+          "example": "The city council passed a noise ordinance banning loud construction work after ten at night.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pantisocracy",
+          "pos": "n.",
+          "definition": "A utopian form of social organization in which all members govern and rule equally",
+          "meaningBn": "সর্বতন্ত্র বা সমতন্ত্র যাতে সবাই সমানভাবে শাসন করে",
+          "example": "Young Romantic poets briefly dreamed of founding an egalitarian pantisocracy on a riverbank.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Parole",
+          "pos": "n. / v.",
+          "definition": "The conditional early release of a prisoner before the full sentence ends on promise of good behaviour",
+          "meaningBn": "সদাচরণের শর্তে বন্দির সাময়িক বা আগাম মুক্তি",
+          "example": "After serving six years with an exemplary record, the inmate was granted supervised parole.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Patriarchy",
+          "pos": "n.",
+          "definition": "A social or family system in which men hold primary authority and leadership",
+          "meaningBn": "পিতৃতন্ত্র বা পুরুষপ্রধান সমাজব্যবস্থা",
+          "example": "Girls' education and land-rights reforms have gradually challenged entrenched rural patriarchy.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Perjury",
+          "pos": "n.",
+          "definition": "The criminal offence of wilfully telling a lie under oath in a court of law",
+          "meaningBn": "আদালতে শপথ নিয়ে ইচ্ছাকৃত মিথ্যা সাক্ষ্য দেওয়ার অপরাধ",
+          "example": "Contradictory bank records exposed the witness's testimony as blatant perjury.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Plaintiff",
+          "pos": "n.",
+          "definition": "A person who initiates a civil lawsuit against another party in a court of law",
+          "meaningBn": "বাদী বা দেওয়ানি মামলা দায়েরকারী ব্যক্তি",
+          "example": "The plaintiff sought full compensation for damages caused by the breached delivery contract.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Plebiscite / Referendum",
+          "pos": "n.",
+          "definition": "A direct vote by the entire electorate on a major constitutional or public question",
+          "meaningBn": "গণভোট",
+          "example": "Voters settled the regional autonomy proposal through a nationwide plebiscite.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Plutocracy",
+          "pos": "n.",
+          "definition": "A government or society ruled or controlled by the wealthy class",
+          "meaningBn": "ধনতন্ত্র বা ধনিক শ্রেণির শাসন",
+          "example": "Critics warned that unrestricted campaign donations could turn a republic into a plutocracy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Police State",
+          "pos": "n.",
+          "definition": "A totalitarian country where citizens' freedom is strictly suppressed through secret police surveillance",
+          "meaningBn": "পুলিশি রাষ্ট্র যেখানে গোপন পুলিশের মাধ্যমে স্বাধীনতা দমন করা হয়",
+          "example": "Arbitrary midnight arrests and pervasive censorship turned the regime into a ruthless police state.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Propaganda",
+          "pos": "n.",
+          "definition": "Biased or misleading information systematically spread to promote a political cause or viewpoint",
+          "meaningBn": "উদ্দেশ্যমূলক রাজনৈতিক প্রচারণা বা অপপ্রচার",
+          "example": "Media-literacy workshops teach citizens to distinguish verified journalism from wartime propaganda.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Protocol",
+          "pos": "n.",
+          "definition": "The official code of diplomatic etiquette and precedence, or the preliminary draft of a treaty",
+          "meaningBn": "কূটনৈতিক শিষ্টাচারবিধি বা চুক্তির খসড়া",
+          "example": "Foreign ministry staff followed strict diplomatic protocol when seating visiting heads of state.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Putsch",
+          "pos": "n.",
+          "definition": "A sudden, violently attempted political overthrow of a government by conspirators",
+          "meaningBn": "বলপ্রয়োগে সরকার উৎখাতের আকস্মিক প্রচেষ্টা",
+          "example": "Loyal garrison units quickly suppressed the midnight putsch before dawn.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Quorum",
+          "pos": "n.",
+          "definition": "The minimum number of members required to be present at a meeting to validate its decisions",
+          "meaningBn": "সভার কার্যধারা বৈধ করার জন্য ন্যূনতম উপস্থিত সদস্যসংখ্যা",
+          "example": "The committee adjourned for half an hour until late members arrived to form a quorum.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Radical",
+          "pos": "adj. / n.",
+          "definition": "Advocating thorough, fundamental political or social reform from the root up",
+          "meaningBn": "আমূল সংস্কারপন্থী বা মৌলিক পরিবর্তনকামী",
+          "example": "A radical overhaul of rural healthcare funding doubled clinic coverage within five years.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ratification",
+          "pos": "n.",
+          "definition": "The formal confirmation or approval of a signed treaty or agreement by a legislature",
+          "meaningBn": "চুক্তি বা সনদের আনুষ্ঠানিক অনুমোদন",
+          "example": "The trade pact will enter into force thirty days after parliamentary ratification.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Rebellion",
+          "pos": "n.",
+          "definition": "An act of armed, open resistance against an established government or ruler",
+          "meaningBn": "সশস্ত্র বিদ্রোহ",
+          "example": "Unfair grain taxes sparked a widespread provincial rebellion across the southern valleys.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Red-tapism",
+          "pos": "n.",
+          "definition": "Excessive adherence to rigid official rules and bureaucratic paperwork causing delay",
+          "meaningBn": "লালফিতার দৌরাত্ম্য বা অতিরিক্ত দাপ্তরিক আনুষ্ঠানিকতা",
+          "example": "Online permit portals have eliminated much of the red-tapism that delayed small businesses.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Repeal",
+          "pos": "v. / n.",
+          "definition": "To officially revoke or annul an existing law or parliamentary statute",
+          "meaningBn": "প্রচলিত আইন প্রত্যাহার বা বাতিল করা",
+          "example": "Lawmakers voted to repeal the obsolete censorship clause from the press act.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Republic",
+          "pos": "n.",
+          "definition": "A state in which supreme power rests with the people and their elected head of state rather than a monarch",
+          "meaningBn": "প্রজাতন্ত্র",
+          "example": "The constitution proclaims the nation an independent, sovereign parliamentary republic.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Revolt",
+          "pos": "n. / v.",
+          "definition": "A general popular uprising against oppressive rule or authority",
+          "meaningBn": "গণবিদ্রোহ বা শাসকের বিরুদ্ধে অভ্যুত্থান",
+          "example": "Peasants rose in open revolt against forced labour levies.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sabotage",
+          "pos": "n. / v.",
+          "definition": "Deliberate destruction or obstruction of machinery, infrastructure, or plans for political or hostile ends",
+          "meaningBn": "অন্তর্ঘাত বা নাশকতামূলক ধ্বংসসাধন",
+          "example": "Inspectors confirmed the signalling failure resulted from mechanical wear rather than sabotage.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Secular",
+          "pos": "adj.",
+          "definition": "Not connected with religious matters; a state where all religions are respected equally without state preference",
+          "meaningBn": "ধর্মনিরপেক্ষ বা জাগতিক",
+          "example": "A secular constitution protects citizens of every faith equally under civil law.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sedition",
+          "pos": "n.",
+          "definition": "Speech or conduct inciting rebellion against the lawful authority of a state",
+          "meaningBn": "রাষ্ট্রদ্রোহমূলক উসকানি বা বিদ্রোহে প্ররোচনা",
+          "example": "Courts carefully distinguish protected peaceful dissent from actual incitement to sedition.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Sovereignty",
+          "pos": "n.",
+          "definition": "The supreme, independent authority of a state to govern itself without external control",
+          "meaningBn": "সার্বভৌমত্ব বা রাষ্ট্রের সর্বোচ্চ স্বাধিকার",
+          "example": "International charters affirm the territorial sovereignty and equality of all member states.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Stratocracy",
+          "pos": "n.",
+          "definition": "A form of government headed and controlled by military chiefs",
+          "meaningBn": "সামরিক শাসন বা সেনাপ্রধানদের দ্বারা পরিচালিত রাষ্ট্র",
+          "example": "Political scientists distinguish a temporary junta from an entrenched constitutional stratocracy.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Subpoena",
+          "pos": "n. / v.",
+          "definition": "A formal court writ ordering a person to attend trial as a witness or produce documents",
+          "meaningBn": "আদালতে হাজির হওয়ার বা নথি পেশ করার বাধ্যতামূলক সমন",
+          "example": "The inquiry committee issued a subpoena requiring the contractor to submit ledger records.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Technocracy",
+          "pos": "n.",
+          "definition": "A system of governance or management led by technical experts and scientists",
+          "meaningBn": "প্রযুক্তিবিদ ও বিশেষজ্ঞদের শাসন",
+          "example": "Supporters of technocracy argue that grid and water planning should be led by engineers.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Theocracy",
+          "pos": "n.",
+          "definition": "A system of government in which priests or religious authorities rule in the name of God",
+          "meaningBn": "ধর্মতন্ত্র বা ঈশ্বরতন্ত্র",
+          "example": "In a strict theocracy, clerical councils hold final veto power over civil legislation.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Totalitarianism",
+          "pos": "n.",
+          "definition": "A political system where the state holds total control over public and private life",
+          "meaningBn": "সর্বগ্রাসী একনায়কতন্ত্র বা রাষ্ট্রের পূর্ণ নিয়ন্ত্রণ",
+          "example": "Censorship of private letters and art is a hallmark of twentieth-century totalitarianism.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Treason",
+          "pos": "n.",
+          "definition": "The crime of betraying one's country, especially by aiding an enemy or plotting overthrow",
+          "meaningBn": "রাষ্ট্রদ্রোহিতা বা দেশের সঙ্গে বিশ্বাসঘাতকতা",
+          "example": "Selling naval cipher keys to an adversary during wartime constitutes high treason.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Tribunal",
+          "pos": "n.",
+          "definition": "A special court or judicial panel appointed to adjudicate a specific class of disputes",
+          "meaningBn": "বিশেষ বিচারালয় বা ট্রাইব্যুনাল",
+          "example": "An independent labour tribunal heard wage claims from textile factory workers.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Truce",
+          "pos": "n.",
+          "definition": "A temporary suspension of hostilities agreed upon by opposing forces",
+          "meaningBn": "সাময়িক যুদ্ধবিরতি",
+          "example": "Both sides observed a forty-eight-hour truce to evacuate wounded civilians safely.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Veto",
+          "pos": "n. / v.",
+          "definition": "A constitutional right to reject a decision, bill, or proposal made by a lawmaking body",
+          "meaningBn": "ভেটো বা আইন বা প্রস্তাব বাতিল করার একক ক্ষমতা",
+          "example": "Even one permanent member's veto can block a draft resolution in the security council.",
+          "isCoreExam": false
+        }
+      ],
+      "notes": [
+        {
+          "title": "-cracy / -archy Power Map & Legal Contrasts",
+          "body": "Democracy (people), Monarchy (king/queen), Aristocracy (nobles), Oligarchy (few), Plutocracy (rich), Theocracy (clergy/church), Bureaucracy (officials), Meritocracy (talent/ability), Technocracy (technical experts), Gerontocracy (elders), Kleptocracy (corrupt thieves), Kakistocracy (the worst); Truce (temporary pause) vs Armistice (formal agreement to stop fighting); Repeal / Abrogate (cancel a law) vs Ratify (formally approve)."
+        }
+      ]
+    },
+    {
+      "id": "literary_speech",
+      "order": 8,
+      "title": "Literary, Speech, Writing & Communication Terms",
+      "shortTitle": "Literary & Speech",
+      "subtitle": "Genres, figures of speech, books, records, and rhetorical styles",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Abbreviation",
+          "pos": "n.",
+          "definition": "A shortened form of a word or phrase used to represent the whole",
+          "meaningBn": "শব্দ বা বাক্যাংশের সংক্ষিপ্ত রূপ",
+          "example": "In formal essays, spell out an unfamiliar organization before using its standard abbreviation.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Acronym",
+          "pos": "n.",
+          "definition": "A word formed from the initial letters of other words and pronounced as a single word",
+          "meaningBn": "একাধিক শব্দের আদ্যক্ষরে গঠিত ও উচ্চারিত সংক্ষিপ্ত শব্দ",
+          "example": "RADAR and UNESCO are familiar acronyms formed from longer descriptive phrases.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Agenda",
+          "pos": "n.",
+          "definition": "A formal list of items or topics to be discussed and acted upon at a meeting",
+          "meaningBn": "সভার আলোচ্যসূচি বা কার্যতালিকা",
+          "example": "The chairperson circulated the meeting agenda two days early so members could prepare.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Album",
+          "pos": "n.",
+          "definition": "A book with blank pages for keeping photographs, postage stamps, or autographs",
+          "meaningBn": "ছবি বা ডাকটিকিট সংরক্ষণের খাতা বা অ্যালবাম",
+          "example": "My grandfather kept faded black-and-white family portraits inside a leather-bound album.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Allegory",
+          "pos": "n.",
+          "definition": "A story, poem, or picture that can be interpreted to reveal a hidden moral or political meaning",
+          "meaningBn": "রূপকধর্মী কাহিনি বা নৈতিক তত্ত্ববাহী আখ্যান",
+          "example": "George Orwell's Animal Farm serves as a sharp political allegory of authoritarian betrayal.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Alliteration",
+          "pos": "n.",
+          "definition": "The repetition of the same initial consonant sound in closely connected words",
+          "meaningBn": "অনুপ্রাস বা পাশাপাশি শব্দে একই ব্যঞ্জনধ্বনির পুনরাবৃত্তি",
+          "example": "Poets often use crisp alliteration, such as 'silvery streams softly singing', for musical rhythm.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Almanac",
+          "pos": "n.",
+          "definition": "An annual reference book containing calendars, tides, astronomical tables, and seasonal statistics",
+          "meaningBn": "পঞ্জিকা বা বাৎসরিক বর্ষপঞ্জি ও তথ্যসংকলন",
+          "example": "Coastal fishermen once checked a printed almanac for exact high-tide tables and lunar phases.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Anagram",
+          "pos": "n.",
+          "definition": "A word or phrase formed by rearranging the exact letters of another word or phrase",
+          "meaningBn": "কোনো শব্দের অক্ষর উল্টেপাল্টে গঠিত নতুন শব্দ",
+          "example": "'Listen' and 'silent' form one of the neatest English anagrams.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Anecdote",
+          "pos": "n.",
+          "definition": "A short, amusing or interesting story about a real incident or person",
+          "meaningBn": "সংক্ষিপ্ত রসালো বা শিক্ষামূলক সত্য ঘটনা-গল্প",
+          "example": "The speaker opened her keynote address with a humorous anecdote from her first teaching job.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Anthology",
+          "pos": "n.",
+          "definition": "A published collection of poems, essays, or short stories by various authors",
+          "meaningBn": "বিভিন্ন লেখকের রচনা বা কবিতার সংকলন",
+          "example": "Our literature syllabus features a rich anthology of twentieth-century Bengali short fiction.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Aphorism",
+          "pos": "n.",
+          "definition": "A short, pithy, memorable observation that states a general truth or principle",
+          "meaningBn": "সারগর্ভ সংক্ষিপ্ত নীতিবাক্য বা প্রবচন",
+          "example": "Francis Bacon's essays abound in crisp aphorisms such as 'Knowledge itself is power.'",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Appendix",
+          "pos": "n.",
+          "definition": "A section of supplementary material or tables placed at the end of a book or report",
+          "meaningBn": "গ্রন্থের পরিশিষ্ট বা সংযোজিত অতিরিক্ত অংশ",
+          "example": "Detailed survey questionnaires appear in the technical appendix at the back of the report.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Autobiography",
+          "pos": "n.",
+          "definition": "An account of a person's own life written by that person",
+          "meaningBn": "আত্মজীবনী বা নিজের হাতে লেখা জীবনচরিত",
+          "example": "In her candid autobiography, the scientist recalled studying by kerosene lamp in childhood.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Autograph",
+          "pos": "n. / v.",
+          "definition": "A person's own handwriting, especially a famous person's signature written as a keepsake",
+          "meaningBn": "স্বহস্তাক্ষর বা বিখ্যাত ব্যক্তির স্বাক্ষর",
+          "example": "Young fans waited patiently outside the pavilion hoping for the cricketer's autograph.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ballad",
+          "pos": "n.",
+          "definition": "A narrative poem or song telling a popular dramatic story in short stanzas",
+          "meaningBn": "গাথাকাব্য বা লোককাহিনিমূলক গীতি কবিতা",
+          "example": "Traditional river ballads pass down tales of courage and devotion across generations.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Bibliography",
+          "pos": "n.",
+          "definition": "A systematic list of books, articles, and sources referred to in a scholarly work",
+          "meaningBn": "গ্রন্থপঞ্জি বা সহায়ক গ্রন্থের তালিকা",
+          "example": "Every academic thesis must include an accurate bibliography citing all consulted sources.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Biography",
+          "pos": "n.",
+          "definition": "An account of someone's life written by another person",
+          "meaningBn": "জীবনী বা অন্যের দ্বারা রচিত জীবনচরিত",
+          "example": "The historian spent six years reading personal letters to write an authoritative biography.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Blurb",
+          "pos": "n.",
+          "definition": "A short promotional description printed on the back cover or jacket of a book",
+          "meaningBn": "বইয়ের মলাটের পেছনে মুদ্রিত সংক্ষিপ্ত পরিচিতি ও প্রশস্তি",
+          "example": "Readers glanced at the intriguing blurb on the back cover before buying the mystery novel.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Bowdlerize",
+          "pos": "v.",
+          "definition": "To remove words or passages considered offensive or indelicate from a text or play",
+          "meaningBn": "অশালীন বা আপত্তিকর অংশ বাদ দিয়ে গ্রন্থ সংক্ষেপ বা সম্পাদনা করা",
+          "example": "Victorian editors frequently bowdlerized Shakespeare's plays before printing school editions.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Cacophony",
+          "pos": "n.",
+          "definition": "A harsh, jarring mixture of loud, discordant sounds",
+          "meaningBn": "কর্কশ ও বেসুরো শব্দের মিশ্রণ",
+          "example": "Honking horns and jackhammers created an unbearable cacophony outside the office window.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Catalogue",
+          "pos": "n. / v.",
+          "definition": "A complete, systematically arranged list of books, goods, or museum items",
+          "meaningBn": "বই বা পণ্যের সুবিন্যস্ত তালিকা বা ক্যাটালগ",
+          "example": "Readers can search the library's online catalogue by author, subject, or publication year.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Chronicle",
+          "pos": "n. / v.",
+          "definition": "A factual, written record of important historical events in chronological order",
+          "meaningBn": "ধারাবাহিক ঐতিহাসিক বিবরণী বা কালপঞ্জি",
+          "example": "Medieval monks maintained a careful year-by-year chronicle of harvests, floods, and kings.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Cliché",
+          "pos": "n.",
+          "definition": "A phrase or opinion that is overused to the point of losing originality and force",
+          "meaningBn": "অতিরিক্ত ব্যবহারে জীর্ণ ও গতানুগতিক উক্তি",
+          "example": "Editors advise young journalists to replace tired clichés like 'at the end of the day' with fresh prose.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Compendium",
+          "pos": "n.",
+          "definition": "A concise yet comprehensive collection of detailed information on a particular subject",
+          "meaningBn": "কোনো বিষয়ের সংক্ষিপ্ত অথচ পূর্ণাঙ্গ সারসংগ্রহ",
+          "example": "The handbook serves as a handy compendium of botanical illustrations and Latin names.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Corpus",
+          "pos": "n.",
+          "definition": "A large, structured collection of written or spoken texts compiled for study or reference",
+          "meaningBn": "কোনো বিষয়ের রচনা বা পাঠ্যসামগ্রীর বৃহৎ সংকলন",
+          "example": "Linguists queried a digital corpus of ten million newspaper sentences to study idiom trends.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Corrigendum",
+          "pos": "n.",
+          "definition": "An error in a printed book or document that needs to be corrected, or the correction slip itself",
+          "meaningBn": "শুদ্ধিপত্র বা মুদ্রিত ভুলের সংশোধনী",
+          "example": "The publisher inserted a printed corrigendum slip to fix a misprinted table on page forty.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Dialogue",
+          "pos": "n.",
+          "definition": "A spoken or written conversation between two or more people, or a constructive exchange of views",
+          "meaningBn": "সংলাপ বা দুজন ব্যক্তির কথোপকথন",
+          "example": "Sharp, natural dialogue reveals each character's personality far better than long narration.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Diary",
+          "pos": "n.",
+          "definition": "A daily personal book in which the events, thoughts, and appointments of each day are recorded",
+          "meaningBn": "দিনলিপি বা ব্যক্তিগত রোজনামচা",
+          "example": "Her travel diary recorded vivid sketches of mountain passes and roadside tea stalls.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Diatribe",
+          "pos": "n.",
+          "definition": "A forceful, bitter verbal or written attack against someone or something",
+          "meaningBn": "তীব্র কটূক্তিপূর্ণ সমালোচনা বা ঝাঁঝালো আক্রমণাত্মক বক্তৃতা",
+          "example": "Instead of offering constructive solutions, the pamphlet launched into a fierce diatribe.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Dictionary",
+          "pos": "n.",
+          "definition": "A reference book listing words in alphabetical order with meanings, pronunciations, and usage",
+          "meaningBn": "অভিধান বা শব্দকোষ",
+          "example": "Keeping a reliable dictionary nearby strengthens both reading comprehension and spelling accuracy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Dictum",
+          "pos": "n.",
+          "definition": "A formal pronouncement from an authoritative source, or a widely accepted maxim",
+          "meaningBn": "প্রামাণ্য বাণী, অনুশাসন বা নীতিবাক্য",
+          "example": "Lawyers often quote the judicial dictum that justice delayed is justice denied.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Directory",
+          "pos": "n.",
+          "definition": "A book or database listing people, organizations, addresses, and contact details systematically",
+          "meaningBn": "নাম, ঠিকানা ও তথ্যের নির্দেশিকা বই",
+          "example": "New students consulted the campus directory to locate faculty offices and laboratories.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Dirge",
+          "pos": "n.",
+          "definition": "A mournful song or lament sung for the dead, especially at a funeral",
+          "meaningBn": "মৃতের জন্য রচিত শোকগীতি বা বিলাপসংগীত",
+          "example": "Bagpipes played a slow, solemn dirge as the procession entered the churchyard.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Elegy",
+          "pos": "n.",
+          "definition": "A reflective poem of serious lamentation, typically mourning someone who has died",
+          "meaningBn": "শোকগাথা বা মৃতের স্মরণে রচিত শোককবিতা",
+          "example": "Thomas Gray's famous elegy meditates quietly upon forgotten lives in a country churchyard.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Elocution",
+          "pos": "n.",
+          "definition": "The skill of clear, expressive, and articulate public speaking and pronunciation",
+          "meaningBn": "সুস্পষ্ট ও ভাবগম্ভীর বাচনভঙ্গি ও আবৃত্তি দক্ষতা",
+          "example": "Weekly elocution practice helped shy students project their voices cleanly across the hall.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Encyclopaedia",
+          "pos": "n.",
+          "definition": "A comprehensive reference work containing articles on all branches of knowledge or a full field",
+          "meaningBn": "বিশ্বকোষ বা সর্ববিষয়ের জ্ঞানকোষ",
+          "example": "An authoritative science encyclopaedia summarizes core concepts in plain, accessible articles.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Epigram",
+          "pos": "n.",
+          "definition": "A short, witty, pointed saying or concise poem expressing an idea memorably",
+          "meaningBn": "সরস, তীক্ষ্ণ ও চতুরতাপূর্ণ সংক্ষিপ্ত উক্তি",
+          "example": "Oscar Wilde's plays sparkle with polished epigrams that turn conventional wisdom upside down.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Epigraph",
+          "pos": "n.",
+          "definition": "An inscription on a building or statue, or a short quotation placed at the start of a book",
+          "meaningBn": "ভবনের উৎকীর্ণ লিপি বা গ্রন্থের শুরুতে উদ্ধৃত বাণী",
+          "example": "The novelist chose two lines from Rabindranath Tagore as the opening epigraph.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Epilogue",
+          "pos": "n.",
+          "definition": "A concluding section at the end of a literary work or play that comments on or wraps up the story",
+          "meaningBn": "গ্রন্থ বা নাটকের উপসংহার বা সমাপ্তি অংশ",
+          "example": "The brief epilogue reveals what became of the three sisters ten years after the war.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Episode",
+          "pos": "n.",
+          "definition": "A distinct event or self-contained incident in a longer series of events or story",
+          "meaningBn": "অণুকাহিনি বা ধারাবাহিক ঘটনার একটি অংশ",
+          "example": "That comic shipwreck episode remains the most memorable chapter in the travelogue.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Epitaph",
+          "pos": "n.",
+          "definition": "Words inscribed on a tombstone or monument in memory of the person buried there",
+          "meaningBn": "সমাধিলিপি বা কবরের ফলকে উৎকীর্ণ স্মরণলিপি",
+          "example": "A simple two-line epitaph carved in slate marked the poet's resting place.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Equivocation",
+          "pos": "n.",
+          "definition": "The deliberate use of ambiguous language to conceal the truth or avoid committing oneself",
+          "meaningBn": "দ্ব্যর্থবোধক কথা বা বাগ্‌চাতুরী দিয়ে সত্য এড়িয়ে যাওয়া",
+          "example": "Journalists pressed the minister for a direct answer free of diplomatic equivocation.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Eulogy",
+          "pos": "n.",
+          "definition": "A speech or piece of writing that highly praises someone, especially one who has recently died",
+          "meaningBn": "গুণকীর্তন বা প্রয়াত ব্যক্তির প্রশস্তিমূলক ভাষণ",
+          "example": "Her former student delivered a moving eulogy celebrating the professor's lifelong kindness.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Euphemism",
+          "pos": "n.",
+          "definition": "A mild, indirect word or expression substituted for one considered too harsh or blunt",
+          "meaningBn": "কঠোর কথার পরিবর্তে কোমল বা শালীন শব্দের ব্যবহার",
+          "example": "Saying someone 'passed away' is a gentle euphemism for saying they died.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Extempore / Impromptu",
+          "pos": "adj. / adv.",
+          "definition": "Spoken or performed without previous preparation or written notes",
+          "meaningBn": "পূর্বপ্রস্তুতি ছাড়াই তাৎক্ষণিকভাবে প্রদত্ত বক্তৃতা বা পরিবেশনা",
+          "example": "Contestants in the extempore round had only sixty seconds to think before speaking.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Fable",
+          "pos": "n.",
+          "definition": "A short fictional tale, typically with talking animals as characters, conveying a moral lesson",
+          "meaningBn": "নীতিকথা বা পশুপাখি-ভিত্তিক শিক্ষামূলক উপকথা",
+          "example": "Aesop's fable of the tortoise and the hare teaches patience over overconfidence.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Glossary",
+          "pos": "n.",
+          "definition": "An alphabetical list of technical or specialized terms with brief definitions at the end of a book",
+          "meaningBn": "শব্দকোষ বা পাঠ্যবইয়ের পরিশেষে দেওয়া পরিভাষা-তালিকা",
+          "example": "Consult the biology glossary whenever an unfamiliar anatomical term appears in the chapter.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Graffiti",
+          "pos": "n.",
+          "definition": "Writings or drawings scribbled, scratched, or sprayed illicitly on a wall or public surface",
+          "meaningBn": "দেয়ালে আঁকা বা লেখা জনসমক্ষের চিত্রলিপি",
+          "example": "City youth replaced unsightly graffiti along the underpass with vibrant community murals.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Hyperbole",
+          "pos": "n.",
+          "definition": "Exaggerated statements or claims not meant to be taken literally, used for emphasis",
+          "meaningBn": "অতিশয়োক্তি বা বক্তব্য জোরদার করতে অতিরঞ্জন",
+          "example": "Saying 'I have waited an eternity for the bus' is an everyday example of hyperbole.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Innuendo",
+          "pos": "n.",
+          "definition": "An indirect, sly hint or insinuation about a person, usually critical or improper",
+          "meaningBn": "ইঙ্গিতপূর্ণ ব্যঙ্গোক্তি বা পরোক্ষ কটাক্ষ",
+          "example": "Rather than presenting hard proof, the article relied on partisan rumour and innuendo.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Irony",
+          "pos": "n.",
+          "definition": "The expression of meaning through language signifying the opposite, or a twist opposite to expectation",
+          "meaningBn": "বিদ্রূপ, শ্লেষ বা প্রত্যাশার বিপরীত পরিহাস",
+          "example": "By cruel irony, the fire-safety inspector's own warehouse lacked working alarms.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Jargon",
+          "pos": "n.",
+          "definition": "Specialized technical words or expressions used by a particular profession and hard for outsiders to grasp",
+          "meaningBn": "কোনো নির্দিষ্ট পেশা বা গোষ্ঠীর দুর্বোধ্য পরিভাষা",
+          "example": "Good science writers explain medical breakthroughs clearly without drowning readers in jargon.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ledger",
+          "pos": "n.",
+          "definition": "The principal account book in which financial debits, credits, and balances are recorded",
+          "meaningBn": "হিসাবের প্রধান খাতা বা খতিয়ান",
+          "example": "Every invoice and cash receipt was entered neatly in the shopkeeper's bound ledger.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Maiden Speech",
+          "pos": "n.",
+          "definition": "The first formal speech delivered by a new member in a parliament or public assembly",
+          "meaningBn": "সংসদ বা সভায় প্রদত্ত প্রথম বক্তৃতা",
+          "example": "Older lawmakers listened attentively as the newly elected representative delivered her maiden speech.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Manuscript",
+          "pos": "n.",
+          "definition": "A book, document, or piece of music written by hand rather than typed or printed",
+          "meaningBn": "পাণ্ডুলিপি বা হাতে লেখা গ্রন্থ",
+          "example": "University archivists digitized the poet's ink-stained original manuscript for public viewing.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Memoir",
+          "pos": "n.",
+          "definition": "A historical account or personal biography written from the author's own memories and experiences",
+          "meaningBn": "স্মৃতিকথা বা ব্যক্তিগত অভিজ্ঞতামূলক রচনা",
+          "example": "The retired diplomat published a candid memoir chronicling key post-independence trade talks.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Memorandum",
+          "pos": "n.",
+          "definition": "A written note or brief official message serving as a reminder or policy communication",
+          "meaningBn": "স্মারকলিপি বা দাপ্তরিক স্মারকপত্র",
+          "example": "The department issued a clear memorandum outlining revised safety checks for field staff.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Metaphor",
+          "pos": "n.",
+          "definition": "A figure of speech applying a word or phrase directly to something not literally applicable to imply likeness",
+          "meaningBn": "রূপক অলংকার বা সরাসরি তুলনামূলক প্রকাশ",
+          "example": "Calling an unexplored archive 'a goldmine of history' is a vivid metaphor.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Monograph",
+          "pos": "n.",
+          "definition": "A detailed scholarly book or treatise devoted to a single specialized subject",
+          "meaningBn": "একটি নির্দিষ্ট বিষয়ের ওপর রচিত গবেষণামূলক গ্রন্থ",
+          "example": "She published an illustrated monograph on medieval terracotta mosque architecture.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Monologue",
+          "pos": "n.",
+          "definition": "A long speech delivered by one actor in a play or film, or one person dominating a conversation",
+          "meaningBn": "স্বগতোক্তি বা একক দীর্ঘ ভাষণ",
+          "example": "In the opening scene, the actor delivers a gripping five-minute monologue on memory.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Myth",
+          "pos": "n.",
+          "definition": "A traditional story explaining natural phenomena or early history, or a widely held false belief",
+          "meaningBn": "পৌরাণিক কাহিনি বা প্রচলিত ভ্রান্ত ধারণা",
+          "example": "Controlled experiments soon dispelled the myth that lightning never strikes the same spot twice.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Neologism",
+          "pos": "n.",
+          "definition": "A newly coined word, phrase, or expression entering a language",
+          "meaningBn": "নবসৃষ্ট বা নতুন উদ্ভাবিত শব্দ",
+          "example": "Terms like 'podcast' and 'selfie' began as playful neologisms before entering standard dictionaries.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Officialese",
+          "pos": "n.",
+          "definition": "Wordy, stiff, and obscure language characteristic of government offices and official documents",
+          "meaningBn": "দাপ্তরিক কাগজপত্রে ব্যবহৃত দুর্বোধ্য ও আড়ষ্ট ভাষা",
+          "example": "Plain-language guidelines urge clerks to replace pompous officialese with crisp, direct sentences.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Onomatopoeia",
+          "pos": "n.",
+          "definition": "The formation or use of words that imitate natural sounds associated with objects or actions",
+          "meaningBn": "ধ্বন্যাত্মক শব্দ বা অনুকার শব্দ",
+          "example": "Words such as 'buzz', 'splash', and 'sizzle' are classic examples of onomatopoeia.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Oxymoron",
+          "pos": "n.",
+          "definition": "A figure of speech in which two contradictory terms appear side by side for rhetorical effect",
+          "meaningBn": "বিরোধাভাস বা পরস্পরবিরোধী দুটি শব্দের পাশাপাশি প্রয়োগ",
+          "example": "Phrases such as 'deafening silence' and 'open secret' illustrate an oxymoron.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Palindrome",
+          "pos": "n.",
+          "definition": "A word, number, or phrase that reads the exact same forwards and backwards",
+          "meaningBn": "যে শব্দ বা সংখ্যা সামনে ও পেছন থেকে পড়লে একই থাকে",
+          "example": "The words 'level', 'madam', and 'radar' are simple English palindromes.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Panegyric",
+          "pos": "n.",
+          "definition": "A formal public speech or written composition of elaborate praise",
+          "meaningBn": "উচ্চ প্রশস্তি বা স্তুতিমূলক রচনা ও ভাষণ",
+          "example": "Rather than a critical biography, the pamphlet read like an uncritical panegyric.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Parable",
+          "pos": "n.",
+          "definition": "A simple short story using everyday human situations to illustrate a moral or spiritual truth",
+          "meaningBn": "নীতিকথামূলক উপমা বা দৃষ্টান্তমূলক গল্প",
+          "example": "The teacher shared a brief parable about shared water wells to illustrate community trust.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Paradox",
+          "pos": "n.",
+          "definition": "A seemingly self-contradictory statement that nonetheless expresses a deeper truth upon reflection",
+          "meaningBn": "আপাতবিরোধী কিন্তু গভীর সত্যবাহী উক্তি বা কূটাভাস",
+          "example": "It is a familiar paradox that having too many choices often makes people less satisfied.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Parody",
+          "pos": "n. / v.",
+          "definition": "A humorous imitation of a writer's, artist's, or genre's style with deliberate exaggeration",
+          "meaningBn": "ব্যঙ্গাত্মক অনুকরণ বা প্যারোডি",
+          "example": "The comedy troupe staged a clever parody of pompous television news anchors.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Parse",
+          "pos": "v.",
+          "definition": "To analyse a sentence grammatically by dividing it into parts and describing each word's role",
+          "meaningBn": "বাক্যের প্রতিটি পদ ও অংশের ব্যাকরণগত বিশ্লেষণ করা",
+          "example": "Students learned to parse complex clauses into subjects, predicates, and modifiers.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Plagiarism",
+          "pos": "n.",
+          "definition": "The dishonest act of stealing someone else's words or ideas and passing them off as one's own",
+          "meaningBn": "সাহিত্যচুরি বা কুম্ভীলকবৃত্তি",
+          "example": "Universities penalize plagiarism strictly and train students in proper citation methods.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Platitude",
+          "pos": "n.",
+          "definition": "A dull, trite, commonplace remark uttered as though it were fresh or profound",
+          "meaningBn": "গতানুগতিক, নীরস ও মামুলি মন্তব্য",
+          "example": "Workers tired of hollow management platitudes asked for concrete safety improvements.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Postscript",
+          "pos": "n.",
+          "definition": "An additional message added at the end of a letter after the writer's signature",
+          "meaningBn": "পুনশ্চ বা স্বাক্ষরের পর চিঠির শেষে সংযোজিত বার্তা",
+          "example": "In a brief postscript, she remembered to mention Friday's train arrival time.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Précis",
+          "pos": "n.",
+          "definition": "A concise, accurate summary capturing the essential points of a longer text or speech",
+          "meaningBn": "সারাংশ বা মর্মার্থ সংক্ষেপণ",
+          "example": "Exam candidates were asked to condense the four-page essay into a crisp hundred-word précis.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Prologue",
+          "pos": "n.",
+          "definition": "An introductory section or opening speech that sets the stage for a play, novel, or event",
+          "meaningBn": "প্রস্তাবনা বা নাটক-গ্রন্থের ভূমিকাংশ",
+          "example": "The chorus speaks a concise prologue explaining the feud between the two households.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pseudonym",
+          "pos": "n.",
+          "definition": "A fictitious pen-name assumed by an author to conceal their true identity",
+          "meaningBn": "ছদ্মনাম",
+          "example": "Mary Ann Evans published her celebrated novels under the pseudonym George Eliot.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pun",
+          "pos": "n. / v.",
+          "definition": "A humorous play on words exploiting two meanings of a word or similar-sounding words",
+          "meaningBn": "শ্লেষ বা শব্দের দ্ব্যর্থক ব্যবহারে রসিকতা",
+          "example": "'A boiled egg in the morning is hard to beat' relies on a playful double-meaning pun.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Rhetoric",
+          "pos": "n.",
+          "definition": "The art of effective, persuasive speaking or writing, or impressive yet insincere language",
+          "meaningBn": "বাক্‌পটুতা বা প্রভাবশালী বাগ্মিতার কৌশল",
+          "example": "Classical courses in rhetoric taught citizens how to reason clearly and persuade juries.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Satire",
+          "pos": "n.",
+          "definition": "The use of humour, irony, or ridicule to expose and criticize human folly or social vices",
+          "meaningBn": "ব্যঙ্গরচনা বা বিদ্রূপাত্মক সাহিত্য",
+          "example": "Jonathan Swift used biting satire in Gulliver's Travels to mock political vanity.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Slang",
+          "pos": "n.",
+          "definition": "Informal words and expressions common in everyday speech among particular groups but avoided in formal prose",
+          "meaningBn": "চলতি অপ্রমিত বা সম্প্রদায়গত কথ্য ভাষা",
+          "example": "While vivid in casual conversation, street slang rarely fits an official audit report.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Solecism",
+          "pos": "n.",
+          "definition": "A grammatical mistake in speech or writing, or a minor breach of good manners",
+          "meaningBn": "ব্যাকরণগত ভুল প্রয়োগ বা শিষ্টাচারের ত্রুটি",
+          "example": "Careful copy-editors catch every subject-verb solecism before sending pages to press.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Soliloquy",
+          "pos": "n.",
+          "definition": "A dramatic speech in which a character alone on stage speaks inner thoughts aloud",
+          "meaningBn": "স্বগতোক্তি বা মঞ্চে একাকী চরিত্রের আত্মভাষণ",
+          "example": "Hamlet's 'To be, or not to be' remains the most famous soliloquy in English drama.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Sonnet",
+          "pos": "n.",
+          "definition": "A fourteen-line lyric poem written in a formal rhyme scheme and regular metre",
+          "meaningBn": "চতুর্দশপদী কবিতা বা সনেট",
+          "example": "Michael Madhusudan Dutt pioneered the Bengali sonnet form with rich classical imagery.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Spoonerism",
+          "pos": "n.",
+          "definition": "A comic slip of the tongue in which the initial sounds of two words are accidentally swapped",
+          "meaningBn": "বলার ভুলে দুটি শব্দের আদ্যধ্বনি অদলবদল হওয়া",
+          "example": "Saying 'tease my ears' instead of 'ease my tears' is an amusing spoonerism.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Synopsis",
+          "pos": "n.",
+          "definition": "A brief outline or general survey giving an overview of a book, film, or proposal",
+          "meaningBn": "সারসংক্ষেপ বা সংক্ষিপ্ত রূপরেখা",
+          "example": "Publishers ask authors to submit a one-page synopsis alongside three sample chapters.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Tautology",
+          "pos": "n.",
+          "definition": "The needless repetition of the same idea in different words within a phrase",
+          "meaningBn": "বাহুল্যদোষ বা একই অর্থের অপ্রয়োজনীয় পুনরুক্তি",
+          "example": "Expressions like 'free gift' and 'return back' are common examples of tautology.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Thesaurus",
+          "pos": "n.",
+          "definition": "A reference book or tool in which words are grouped according to similarity of meaning and synonyms",
+          "meaningBn": "সমার্থক ও বিপরীতার্থক শব্দের অভিধান",
+          "example": "Writers consult a thesaurus when searching for a sharper, more exact synonym.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Trilogy",
+          "pos": "n.",
+          "definition": "A series of three closely related literary works, plays, or films",
+          "meaningBn": "ত্রয়ী গ্রন্থ বা তিনটি সম্পর্কিত রচনার মালা",
+          "example": "Satyajit Ray's Apu Trilogy remains a landmark achievement in world cinema.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Verbatim",
+          "pos": "adv. / adj.",
+          "definition": "In the exact same words as were originally used; word for word",
+          "meaningBn": "শব্দে শব্দে বা হুবহু অবিকলভাবে",
+          "example": "The court clerk transcribed the witness's cross-examination verbatim.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Verbose",
+          "pos": "adj.",
+          "definition": "Using or containing more words than are needed; tediously wordy",
+          "meaningBn": "শব্দবহুল বা প্রয়োজনের অতিরিক্ত কথাবহুল",
+          "example": "Trimming verbose paragraphs in half made the policy brief far clearer for readers.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Vernacular",
+          "pos": "n. / adj.",
+          "definition": "The everyday native language spoken by ordinary people of a particular region or country",
+          "meaningBn": "আঞ্চলিক বা স্থানীয় মাতৃভাষা",
+          "example": "Printing folk poetry in the local vernacular widened literacy beyond scholarly elites.",
+          "isCoreExam": false
+        }
+      ],
+      "notes": [
+        {
+          "title": "Writing & Speech Distinctions",
+          "body": "Autobiography (life written by self) vs Biography (written by another) vs Memoir (selected personal recollections); Epitaph (words on a tomb) vs Epigraph (motto at start of book / inscription on building) vs Epigram (witty concise saying); Monologue (long speech by one character to others or audience) vs Soliloquy (inner thoughts spoken alone on stage); Prologue (opening) vs Epilogue (closing)."
+        }
+      ]
+    }
+  ]
+}

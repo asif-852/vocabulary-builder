@@ -1,0 +1,1077 @@
+{
+  "genreId": "persons_roles",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Astronomer",
+        "mcq": {
+          "sentenceWithBlank": "One who studies heavenly bodies is called _____.",
+          "options": [
+            "Astrologer",
+            "Astronomer",
+            "Palmist",
+            "Vintner"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Astrologer",
+        "mcq": {
+          "sentenceWithBlank": "One who claims to foretell human destiny by studying the positions of stars and planets",
+          "options": [
+            "Astrologer",
+            "Astronomer",
+            "Meteorologist",
+            "Geologist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Geologist",
+        "mcq": {
+          "sentenceWithBlank": "A person who studies the formation of the earth",
+          "options": [
+            "Meteorologist",
+            "Anthropologist",
+            "Geologist",
+            "Seismologist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Meteorologist",
+        "mcq": {
+          "sentenceWithBlank": "A person who studies the atmosphere, weather and weather forecasting is known as _____.",
+          "options": [
+            "Sinologist",
+            "Radiologist",
+            "Meteorologist",
+            "Hydrologist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Archaeologist",
+        "mcq": {
+          "sentenceWithBlank": "A person who studies ancient things and relics is a/an _____.",
+          "options": [
+            "Researcher",
+            "Pelican",
+            "Linguist",
+            "Archaeologist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Lexicographer",
+        "mcq": {
+          "sentenceWithBlank": "One who compiles a dictionary is a _____.",
+          "options": [
+            "Playwright",
+            "Novelist",
+            "Dramatist",
+            "Lexicographer"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Cartographer",
+        "mcq": {
+          "sentenceWithBlank": "A person who draws maps is a _____.",
+          "options": [
+            "Painter",
+            "Sculptor",
+            "Cartographer",
+            "Geologist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Linguist",
+        "mcq": {
+          "sentenceWithBlank": "A person who is skilled in foreign languages",
+          "options": [
+            "Rhetorician",
+            "Linguist",
+            "Linguistic",
+            "Prosodist"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Polyglot",
+        "mcq": {
+          "sentenceWithBlank": "A person who knows many languages is a _____.",
+          "options": [
+            "Polymath",
+            "Polytheist",
+            "Bilinguist",
+            "Polyglot"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Graphologist",
+        "mcq": {
+          "sentenceWithBlank": "The _____ analyses handwriting to determine character, personality, or aptitudes.",
+          "options": [
+            "Gerontologist",
+            "Entomologist",
+            "Anthropologist",
+            "Graphologist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Arbitrator",
+        "mcq": {
+          "sentenceWithBlank": "A person who is appointed by two parties to solve a dispute",
+          "options": [
+            "Judge",
+            "Arbitrator",
+            "Advocate",
+            "Barrister"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Mediator",
+        "mcq": {
+          "sentenceWithBlank": "One who intervenes between disputing parties to help them reach a voluntary settlement",
+          "options": [
+            "Invigilator",
+            "Solicitor",
+            "Mediator",
+            "Ombudsman"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ombudsman",
+        "mcq": {
+          "sentenceWithBlank": "An impartial official appointed to investigate citizens' complaints against public authorities",
+          "options": [
+            "Ombudsman",
+            "Psephologist",
+            "Auctioneer",
+            "Actuary"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Psephologist",
+        "mcq": {
+          "sentenceWithBlank": "A political analyst who studies elections, voting patterns, and opinion polls",
+          "options": [
+            "Lexicographer",
+            "Ombudsman",
+            "Psephologist",
+            "Demographer"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Solicitor",
+        "mcq": {
+          "sentenceWithBlank": "A legal practitioner who prepares legal documents and advises clients outside higher courts",
+          "options": [
+            "Solicitor",
+            "Actuary",
+            "Ombudsman",
+            "Arbitrator"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Curator",
+        "mcq": {
+          "sentenceWithBlank": "A person in charge of museum is a _____.",
+          "options": [
+            "Librarian",
+            "Janitor",
+            "Palmist",
+            "Curator"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Numismatist",
+        "mcq": {
+          "sentenceWithBlank": "A person who collects and studies coins, medals, and paper currency",
+          "options": [
+            "Lapidary",
+            "Philatelist",
+            "Curator",
+            "Numismatist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Philatelist",
+        "mcq": {
+          "sentenceWithBlank": "One who collects postage stamps",
+          "options": [
+            "Lexicographer",
+            "Philatelist",
+            "Vendor",
+            "Numismatist"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Anthropologist",
+        "mcq": {
+          "sentenceWithBlank": "One who studies human societies, cultures, and the evolutionary development of humankind",
+          "options": [
+            "Anthropologist",
+            "Archaeologist",
+            "Demographer",
+            "Palaeontologist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Palaeontologist",
+        "mcq": {
+          "sentenceWithBlank": "A scientist who studies fossils to understand prehistoric life on earth",
+          "options": [
+            "Archaeologist",
+            "Palaeontologist",
+            "Anthropologist",
+            "Geologist"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Architect",
+        "mcq": {
+          "sentenceWithBlank": "Someone who designs house is a/an _____.",
+          "options": [
+            "Designer",
+            "Architect",
+            "Builder",
+            "Plumber"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Sculptor",
+        "mcq": {
+          "sentenceWithBlank": "A person who performs the art of making statues using clay",
+          "options": [
+            "Mediator",
+            "Arbitrator",
+            "Sculptor",
+            "Miniature"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Playwright",
+        "mcq": {
+          "sentenceWithBlank": "A person who writes plays is called a _____.",
+          "options": [
+            "Play-write",
+            "Playwright",
+            "Play writer",
+            "Player"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pedagogue",
+        "mcq": {
+          "sentenceWithBlank": "A schoolteacher or educator, especially one strict and formal in methods",
+          "options": [
+            "Pedagogue",
+            "Librarian",
+            "Invigilator",
+            "Lexicographer"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Calligrapher",
+        "mcq": {
+          "sentenceWithBlank": "One who practises decorative handwriting as a refined visual art",
+          "options": [
+            "Compositor",
+            "Stenographer",
+            "Cartographer",
+            "Calligrapher"
+          ],
+          "correctIndex": 3
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Diplomat",
+        "mcq": {
+          "sentenceWithBlank": "An official skilled in international negotiations who represents a state abroad",
+          "options": [
+            "Ombudsman",
+            "Solicitor",
+            "Diplomat",
+            "Arbitrator"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ambassador",
+        "mcq": {
+          "sentenceWithBlank": "A high-ranking accredited envoy sent by one government to reside in and represent it in another",
+          "options": [
+            "Mayor",
+            "Arbitrator",
+            "Ambassador",
+            "Ombudsman"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Plenipotentiary",
+        "mcq": {
+          "sentenceWithBlank": "An envoy invested with full powers to negotiate treaties and make binding decisions",
+          "options": [
+            "Solicitor",
+            "Auctioneer",
+            "Plenipotentiary",
+            "Invigilator"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Spokesman / Spokesperson",
+        "mcq": {
+          "sentenceWithBlank": "A person who speaks for others",
+          "options": [
+            "Spokesman / Spokesperson",
+            "Alien",
+            "Supporter",
+            "Reporter"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Advocate",
+        "mcq": {
+          "sentenceWithBlank": "One who pleads and argues legal cases for clients in a court of law",
+          "options": [
+            "Ombudsman",
+            "Advocate",
+            "Arbitrator",
+            "Witness"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Witness",
+        "mcq": {
+          "sentenceWithBlank": "A _____ is someone who sees a crime being committed.",
+          "options": [
+            "Criminal",
+            "Lawyer",
+            "Witness",
+            "Judge"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Whistleblower",
+        "mcq": {
+          "sentenceWithBlank": "An insider who exposes illegal, dishonest, or unsafe practices within an organization",
+          "options": [
+            "Invigilator",
+            "Ombudsman",
+            "Witness",
+            "Whistleblower"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Invigilator",
+        "mcq": {
+          "sentenceWithBlank": "A person who supervises candidates in an examination hall to prevent cheating",
+          "options": [
+            "Pedagogue",
+            "Curator",
+            "Invigilator",
+            "Arbitrator"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Civil Servant",
+        "mcq": {
+          "sentenceWithBlank": "A career official employed in public administration and government departments",
+          "options": [
+            "Ambassador",
+            "Mayor",
+            "Civil Servant",
+            "Solicitor"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Mayor",
+        "mcq": {
+          "sentenceWithBlank": "The elected head of a city, town council, or municipal corporation",
+          "options": [
+            "Ombudsman",
+            "Ambassador",
+            "Mayor",
+            "Arbitrator"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Demographer",
+        "mcq": {
+          "sentenceWithBlank": "A specialist who studies population statistics, births, deaths, and migration",
+          "options": [
+            "Anthropologist",
+            "Demographer",
+            "Psephologist",
+            "Actuary"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Actuary",
+        "mcq": {
+          "sentenceWithBlank": "A statistician who calculates financial risks and insurance premiums",
+          "options": [
+            "Usurer",
+            "Demographer",
+            "Auctioneer",
+            "Actuary"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Usurer",
+        "mcq": {
+          "sentenceWithBlank": "One who lends money at an unreasonably high or unlawful rate of interest",
+          "options": [
+            "Usurer",
+            "Entrepreneur",
+            "Auctioneer",
+            "Actuary"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Entrepreneur",
+        "mcq": {
+          "sentenceWithBlank": "One who organizes, manages, and assumes the financial risk of a new business venture",
+          "options": [
+            "Usurer",
+            "Auctioneer",
+            "Actuary",
+            "Entrepreneur"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Auctioneer",
+        "mcq": {
+          "sentenceWithBlank": "One who conducts public sales by inviting competitive bids and selling to the highest bidder",
+          "options": [
+            "Entrepreneur",
+            "Hawker",
+            "Auctioneer",
+            "Usurer"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Stenographer",
+        "mcq": {
+          "sentenceWithBlank": "One employed to record spoken words rapidly in shorthand and transcribe them",
+          "options": [
+            "Calligrapher",
+            "Compositor",
+            "Stenographer",
+            "Lexicographer"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Compositor",
+        "mcq": {
+          "sentenceWithBlank": "One who arranges and sets movable type for printing in a press",
+          "options": [
+            "Calligrapher",
+            "Stenographer",
+            "Cartographer",
+            "Compositor"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Librarian",
+        "mcq": {
+          "sentenceWithBlank": "A trained specialist placed in charge of organizing and managing a collection of books",
+          "options": [
+            "Librarian",
+            "Pedagogue",
+            "Lexicographer",
+            "Curator"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Journalist",
+        "mcq": {
+          "sentenceWithBlank": "One who investigates, writes, and reports news for newspapers or broadcast media",
+          "options": [
+            "Playwright",
+            "Stenographer",
+            "Journalist",
+            "Novelist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Colleague",
+        "mcq": {
+          "sentenceWithBlank": "One working in the same place is a _____.",
+          "options": [
+            "Friend",
+            "Colleague",
+            "Leader",
+            "Contemporary"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Choreographer",
+        "mcq": {
+          "sentenceWithBlank": "One who composes and directs the sequence of steps and movements for a dance",
+          "options": [
+            "Ringmaster",
+            "Playwright",
+            "Choreographer",
+            "Puppeteer"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Conjurer",
+        "mcq": {
+          "sentenceWithBlank": "A person who performs tricks with hands is called a _____.",
+          "options": [
+            "Conspirator",
+            "Magician",
+            "Conjurer",
+            "Juggler"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ventriloquist",
+        "mcq": {
+          "sentenceWithBlank": "An entertainer who throws their voice so it seems to come from a dummy or elsewhere",
+          "options": [
+            "Ventriloquist",
+            "Puppeteer",
+            "Conjurer",
+            "Mimic"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Funambulist",
+        "mcq": {
+          "sentenceWithBlank": "An acrobat who walks and performs balancing feats high on a tightrope",
+          "options": [
+            "Funambulist",
+            "Ringmaster",
+            "Conjurer",
+            "Juggler"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Puppeteer",
+        "mcq": {
+          "sentenceWithBlank": "One who entertains audiences by manipulating figures with strings or hands",
+          "options": [
+            "Juggler",
+            "Mimic",
+            "Ventriloquist",
+            "Puppeteer"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Sommelier",
+        "mcq": {
+          "sentenceWithBlank": "A trained restaurant steward who specializes in wines and beverage pairings",
+          "options": [
+            "Vintner",
+            "Druggist",
+            "Sommelier",
+            "Confectioner"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Vintner",
+        "mcq": {
+          "sentenceWithBlank": "A merchant or maker who deals in and produces wine",
+          "options": [
+            "Greengrocer",
+            "Druggist",
+            "Confectioner",
+            "Vintner"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Confectioner",
+        "mcq": {
+          "sentenceWithBlank": "One whose trade is making and selling sweets, chocolates, and pastries",
+          "options": [
+            "Greengrocer",
+            "Vintner",
+            "Butcher",
+            "Confectioner"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Druggist",
+        "mcq": {
+          "sentenceWithBlank": "One who compounds and sells medicinal preparations and pharmaceuticals",
+          "options": [
+            "Florist",
+            "Confectioner",
+            "Vintner",
+            "Druggist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Florist",
+        "mcq": {
+          "sentenceWithBlank": "A person who sells flowers",
+          "options": [
+            "Flowerist",
+            "Florist",
+            "Gardener",
+            "Hawker"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Lapidary",
+        "mcq": {
+          "sentenceWithBlank": "A skilled artisan who cuts, polishes, and engraves precious stones and gems",
+          "options": [
+            "Lapidary",
+            "Sculptor",
+            "Taxidermist",
+            "Numismatist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Taxidermist",
+        "mcq": {
+          "sentenceWithBlank": "One who prepares, stuffs, and mounts the skins of dead animals in lifelike form",
+          "options": [
+            "Undertaker",
+            "Taxidermist",
+            "Tanner",
+            "Lapidary"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Undertaker",
+        "mcq": {
+          "sentenceWithBlank": "A person whose business is arranging funerals and preparing the dead for burial",
+          "options": [
+            "Undertaker",
+            "Janitor",
+            "Taxidermist",
+            "Curator"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Palmist",
+        "mcq": {
+          "sentenceWithBlank": "One who claims to read character or predict the future from lines on the hand",
+          "options": [
+            "Graphologist",
+            "Prophet",
+            "Astrologer",
+            "Palmist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Prophet",
+        "mcq": {
+          "sentenceWithBlank": "An inspired teacher or seer believed to proclaim divine truth or foretell future events",
+          "options": [
+            "Pedagogue",
+            "Prophet",
+            "Astrologer",
+            "Palmist"
+          ],
+          "correctIndex": 1
+        }
+      }
+    ],
+    "3": [
+      {
+        "headword": "Carpenter",
+        "mcq": {
+          "sentenceWithBlank": "One who builds and repairs wooden structures and furniture",
+          "options": [
+            "Carpenter",
+            "Wheelwright",
+            "Plumber",
+            "Potter"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Cobbler",
+        "mcq": {
+          "sentenceWithBlank": "One who mends shoes is a _____.",
+          "options": [
+            "Carpenter",
+            "Butcher",
+            "Cobbler",
+            "Potter"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Potter",
+        "mcq": {
+          "sentenceWithBlank": "A craftsperson who shapes and bakes earthen vessels and bowls from clay",
+          "options": [
+            "Carpenter",
+            "Tanner",
+            "Cobbler",
+            "Potter"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Tanner",
+        "mcq": {
+          "sentenceWithBlank": "One who converts hide into leather is a/an _____.",
+          "options": [
+            "Tanner",
+            "Usurer",
+            "Plumber",
+            "Janitor"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Wheelwright",
+        "mcq": {
+          "sentenceWithBlank": "A craftsman who makes and repairs wooden wheels for carts and carriages",
+          "options": [
+            "Plumber",
+            "Wheelwright",
+            "Carpenter",
+            "Cobbler"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Butcher",
+        "mcq": {
+          "sentenceWithBlank": "One who slaughters animals or cuts and sells meat for food",
+          "options": [
+            "Butcher",
+            "Tanner",
+            "Fishmonger",
+            "Greengrocer"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Fishmonger",
+        "mcq": {
+          "sentenceWithBlank": "A dealer or shopkeeper who sells fish for food",
+          "options": [
+            "Hawker",
+            "Butcher",
+            "Greengrocer",
+            "Fishmonger"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Greengrocer",
+        "mcq": {
+          "sentenceWithBlank": "A person who sells fruits and vegetables is a _____.",
+          "options": [
+            "Greengrocer",
+            "Vegetarian",
+            "Hawker",
+            "Vegetable man"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Hawker",
+        "mcq": {
+          "sentenceWithBlank": "One who travels from street to street shouting wares and selling small goods",
+          "options": [
+            "Florist",
+            "Hawker",
+            "Porter",
+            "Auctioneer"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Porter",
+        "mcq": {
+          "sentenceWithBlank": "A person employed to carry luggage or heavy loads at stations and hotels",
+          "options": [
+            "Porter",
+            "Janitor",
+            "Hawker",
+            "Chauffeur"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Plumber",
+        "mcq": {
+          "sentenceWithBlank": "A tradesperson who fits and repairs water pipes, cisterns, and drainage systems",
+          "options": [
+            "Janitor",
+            "Cobbler",
+            "Plumber",
+            "Carpenter"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Janitor",
+        "mcq": {
+          "sentenceWithBlank": "A caretaker employed to clean, maintain, and guard a building",
+          "options": [
+            "Janitor",
+            "Chauffeur",
+            "Porter",
+            "Plumber"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Chauffeur",
+        "mcq": {
+          "sentenceWithBlank": "A person employed to drive a private or hired motor car",
+          "options": [
+            "Porter",
+            "Pilot",
+            "Chauffeur",
+            "Jockey"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Pilot",
+        "mcq": {
+          "sentenceWithBlank": "One trained and licensed to operate the flying controls of an aircraft",
+          "options": [
+            "Pilot",
+            "Jockey",
+            "Chauffeur",
+            "Archer"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Drover",
+        "mcq": {
+          "sentenceWithBlank": "One who deals in cattle is _____.",
+          "options": [
+            "Drover",
+            "Auctioneer",
+            "Jockey",
+            "Seller"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Juggler",
+        "mcq": {
+          "sentenceWithBlank": "An entertainer who keeps several balls or clubs moving continuously in the air",
+          "options": [
+            "Juggler",
+            "Funambulist",
+            "Conjurer",
+            "Mimic"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Mimic",
+        "mcq": {
+          "sentenceWithBlank": "One who entertains by closely imitating another person's voice and gestures",
+          "options": [
+            "Puppeteer",
+            "Ventriloquist",
+            "Juggler",
+            "Mimic"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Ringmaster",
+        "mcq": {
+          "sentenceWithBlank": "The person in charge of announcing and directing acts inside a circus arena",
+          "options": [
+            "Choreographer",
+            "Conjurer",
+            "Ringmaster",
+            "Juggler"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Jockey",
+        "mcq": {
+          "sentenceWithBlank": "One versed in horsemanship is called _____.",
+          "options": [
+            "Horseman",
+            "Rider",
+            "Jockey",
+            "Lancer"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Archer",
+        "mcq": {
+          "sentenceWithBlank": "One skilled in shooting arrows from a bow",
+          "options": [
+            "Pilot",
+            "Archer",
+            "Jockey",
+            "Drover"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Author",
+        "mcq": {
+          "sentenceWithBlank": "One who writes books, essays, or original literary compositions",
+          "options": [
+            "Journalist",
+            "Author",
+            "Playwright",
+            "Lexicographer"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Novelist",
+        "mcq": {
+          "sentenceWithBlank": "A writer of long prose works of fiction",
+          "options": [
+            "Novelist",
+            "Calligrapher",
+            "Playwright",
+            "Journalist"
+          ],
+          "correctIndex": 0
+        }
+      }
+    ]
+  }
+}

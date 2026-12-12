@@ -38,7 +38,8 @@ export function useFavourites() {
       idioms: [],
       foreign: [],
       prepositions: [],
-      groupverbs: []
+      groupverbs: [],
+      oneword: []
     };
     for (const id of favouriteWordIds) {
       const prefix = id.split('-')[0] as VocabSourceId;

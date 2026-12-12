@@ -197,6 +197,9 @@ def main() -> None:
         if word in seen_words:
             errors.append(f"[{eid}] Duplicate word: {word}")
         seen_words.add(word)
+        bv = row.get("baseVerb", "")
+        if not isinstance(bv, str) or not bv.strip() or bv != bv.strip().lower():
+            errors.append(f"[{eid} {word}] invalid baseVerb: {bv!r}")
 
         if not row.get("meaningBn", "").strip():
             errors.append(f"[{eid} {word}] Empty meaningBn")
@@ -393,9 +396,19 @@ def main() -> None:
 
         single_set_letters = {"E", "I", "J", "N", "O", "Q", "U", "V", "Y", "Z"}
         two_tier_letters = {"A", "K", "M"}
+        rev_by_letter: dict[str, Counter[str]] = {}
+        for row in data:
+            rev_by_letter.setdefault(row["letter"], Counter())[row.get("baseVerb", "")] += 1
         print("Per-letter tier breakdown:")
         for l in letters_meta:
             ltr = l["letter"]
+            fams = {bv: c for bv, c in rev_by_letter.get(ltr, {}).items() if c >= 3}
+            exp_rf = len(fams)
+            exp_rc = sum((c + 4) // 5 for c in fams.values())
+            if l.get("revisionFamilyCount") != exp_rf or l.get("revisionCardCount") != exp_rc:
+                errors.append(
+                    f"Letter {ltr} revision meta ({l.get('revisionFamilyCount')}/{l.get('revisionCardCount')}) != expected ({exp_rf}/{exp_rc})"
+                )
             if ltr in single_set_letters and (l["totalTiers"] != 1 or l["totalSets"] != 1):
                 errors.append(f"Letter {ltr} expected totalTiers=1 totalSets=1, got {l['totalTiers']}/{l['totalSets']}")
             if ltr in two_tier_letters and l["totalTiers"] != 2:

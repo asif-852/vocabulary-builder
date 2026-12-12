@@ -1,12 +1,23 @@
 import React from 'react';
 import { VocabSourceId } from '../data/vocabSchema';
-import { SOURCES_INFO, getForeignSetMeta, getSetWordRange, isGroupVerbSource, isPhraseSource, isPrepositionSource } from '../data/catalog';
+import {
+  SOURCES_INFO,
+  getForeignSetMeta,
+  getGroupVerbLetterMeta,
+  getGroupVerbSetMeta,
+  getSetWordRange,
+  isGroupVerbSource,
+  isOneWordSource,
+  isPhraseSource,
+  isPrepositionSource
+} from '../data/catalog';
+import { prefetchSourceWords } from '../data/index';
 import { getFavouriteSetSize } from '../data/favourites';
 import { useSetWords } from '../hooks/useSetWords';
 import { useStudyProgress } from '../hooks/useStudyProgress';
 import type { FavouritesApi } from '../hooks/useFavourites';
 import { DataLoadState } from './DataLoadState';
-import { ArrowLeft, BookOpen, CheckCircle, GraduationCap, Star } from 'lucide-react';
+import { ArrowLeft, BookOpen, CheckCircle, GraduationCap, Layers, Star } from 'lucide-react';
 
 interface SetHubViewProps {
   sourceId: VocabSourceId;
@@ -17,6 +28,7 @@ interface SetHubViewProps {
   onBackToHome: () => void;
   onStartStudy: () => void;
   onStartPractice: () => void;
+  onOpenRevision?: () => void;
   progress: ReturnType<typeof useStudyProgress>;
   favourites: FavouritesApi;
 }
@@ -30,6 +42,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
   onBackToHome,
   onStartStudy,
   onStartPractice,
+  onOpenRevision,
   progress,
   favourites
 }) => {
@@ -37,6 +50,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
   const isPhrase = isPhraseSource(sourceId);
   const isPrep = isPrepositionSource(sourceId);
   const isGroupVerb = isGroupVerbSource(sourceId);
+  const isOneWord = isOneWordSource(sourceId);
   const favIds = isFavouritesSet ? favourites.getSourceFavouriteIds(sourceId) : undefined;
   const { words: setWords, loading, error, retry } = useSetWords(
     sourceId,
@@ -50,9 +64,12 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
   const displayedWordCount = loading ? expectedWordCount : setWords.length;
   const setProgress = progress.getSetProgress(sourceId, setNumber);
   const backLabel = customBackLabel ?? (isFavouritesSet ? 'Back to Favourites' : 'Back to Set List');
-  const singularNoun = isPhrase ? 'phrase' : isPrep || isGroupVerb ? 'entry' : 'word';
-  const pluralNoun = isPhrase ? 'phrases' : isPrep || isGroupVerb ? 'entries' : 'words';
+  const singularNoun = isPhrase ? 'phrase' : isPrep || isGroupVerb || isOneWord ? 'entry' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : isPrep || isGroupVerb || isOneWord ? 'entries' : 'words';
+  const owsCardCount = Math.ceil(displayedWordCount / 5);
   const foreignMeta = sourceId === 'foreign' ? getForeignSetMeta(setNumber) : undefined;
+  const gvSetMeta = isGroupVerb && !isFavouritesSet ? getGroupVerbSetMeta(setNumber) : undefined;
+  const gvLetterMeta = gvSetMeta ? getGroupVerbLetterMeta(gvSetMeta.letter) : undefined;
 
   if (error) {
     return (
@@ -134,7 +151,11 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
           </h2>
           <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
             {isFavouritesSet
-              ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} · sorted A–Z`
+              ? isOneWord
+                ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} · ${owsCardCount} study ${owsCardCount === 1 ? 'card' : 'cards'} · sorted A–Z`
+                : `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} · sorted A–Z`
+              : isOneWord
+              ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} · ${owsCardCount} study ${owsCardCount === 1 ? 'card' : 'cards'} in this set`
               : sourceId === 'idioms' || sourceId === 'prepositions' || sourceId === 'groupverbs'
               ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} in this set`
               : sourceId === 'foreign'
@@ -228,7 +249,9 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
                 : isPrep
                 ? 'Learn appropriate prepositions with active-recall blanks, object cues (sb/sth), meanings, and contextual sentences.'
                 : isGroupVerb
-                ? 'Learn group verbs with primary Bengali and English meanings, demo sentences, and additional usages.'
+                ? 'Learn phrasal verbs with primary Bengali and English meanings, demo sentences, and additional usages.'
+                : isOneWord
+                ? 'Learn substitutions in clustered 5-entry cards with active-recall word and meaning toggles.'
                 : 'Learn words one by one with pronunciation, concise meaning, synonyms, antonyms, and contextual sentences.'}
             </p>
             <div style={{
@@ -286,6 +309,8 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
                 ? 'Test your mastery of this set with Find the Meaning practice mode.'
                 : isPrep || isGroupVerb
                 ? 'Test your mastery of this set with Sentence Completion practice mode.'
+                : isOneWord
+                ? 'Test your mastery of this set with exam-style One Word Substitution MCQs.'
                 : 'Test your mastery of this set across 5 exam-style practice modes: Meaning, Sentence Completion, and Synonyms/Antonyms.'}
             </p>
             <div style={{
@@ -302,10 +327,63 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
           </div>
         </div>
 
+        {/* Quick Recap tile for single-set Phrasal Verb letters */}
+        {isGroupVerb &&
+          !isFavouritesSet &&
+          onOpenRevision &&
+          gvLetterMeta &&
+          gvLetterMeta.revisionCardCount > 0 && (
+            <div className="home-set-grid" style={{ marginTop: '4px' }}>
+              <div
+                onClick={onOpenRevision}
+                role="button"
+                tabIndex={0}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    onOpenRevision();
+                  }
+                }}
+                style={{
+                  backgroundColor: '#eef2ff',
+                  border: '1px solid #a5b4fc',
+                  borderRadius: 'var(--radius-md)',
+                  padding: '14px 12px',
+                  cursor: 'pointer',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '8px',
+                  transition: 'all 0.15s ease',
+                  boxShadow: 'var(--shadow-sm)'
+                }}
+                onMouseEnter={(e) => {
+                  prefetchSourceWords('groupverbs');
+                  e.currentTarget.style.borderColor = '#4f46e5';
+                  e.currentTarget.style.transform = 'translateY(-1px)';
+                }}
+                onTouchStart={() => prefetchSourceWords('groupverbs')}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.borderColor = '#a5b4fc';
+                  e.currentTarget.style.transform = 'none';
+                }}
+              >
+                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                  <Layers size={15} color="#4f46e5" />
+                  <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#312e81' }}>
+                    Quick Recap
+                  </span>
+                </div>
+                <div style={{ fontSize: '0.78rem', color: '#4338ca' }}>
+                  {gvLetterMeta.revisionFamilyCount} {gvLetterMeta.revisionFamilyCount === 1 ? 'group' : 'groups'}
+                </div>
+              </div>
+            </div>
+          )}
+
         {/* Word preview list within set */}
         <div style={{ marginTop: '16px', borderTop: '1px solid #e2e8f0', paddingTop: '16px' }}>
           <div style={{ fontSize: '0.85rem', fontWeight: 600, color: 'var(--text-muted)', marginBottom: '8px' }}>
-            {isPhrase ? 'Phrases' : isPrep || isGroupVerb ? 'Entries' : 'Words'} in {setLabel} ({displayedWordCount}){isFavouritesSet ? ' · tap ★ to remove' : ''}:
+            {isPhrase ? 'Phrases' : isPrep || isGroupVerb || isOneWord ? 'Entries' : 'Words'} in {setLabel} ({displayedWordCount}){isFavouritesSet ? ' · tap ★ to remove' : ''}:
           </div>
           {loading ? (
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px' }} aria-hidden="true">

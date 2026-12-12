@@ -1,0 +1,158 @@
+{
+  "Ask about": {
+    "secondExample": "At the reception counter, travelers often ask about ferry departures to the southern islands.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Local reporters telephoned the hospital spokesperson to ask _____ the injured climber's progress.",
+      "options": [
+        "about",
+        "in",
+        "along",
+        "down"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Ask along": {
+    "secondExample": "Feel free to ask your younger brother along when we visit the science museum tomorrow.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Since the gallery opening is casual, feel free to ask your roommate _____.",
+      "options": [
+        "along",
+        "of",
+        "for",
+        "at"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Ask back": {
+    "secondExample": "They enjoyed hosting the visiting musicians so much that they asked them back the following weekend.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Whenever candidates give thoughtful initial answers, the panel usually asks them _____ for final interviews.",
+      "options": [
+        "back",
+        "away",
+        "off",
+        "of"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Ask of": {
+    "secondExample": "Consistency and focus are all that any dedicated mentor asks of a committed apprentice.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Honesty and punctuality are the main qualities the coach asks _____ every player on the roster.",
+      "options": [
+        "of",
+        "along",
+        "out",
+        "over"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Break even": {
+    "secondExample": "If ticket sales hold steady through Friday night, the charity concert will comfortably break even.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "With rising paper costs, the small printing shop struggled to break _____ during its second quarter.",
+      "options": [
+        "even",
+        "away",
+        "down",
+        "out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Carry back": {
+    "secondExample": "Hearing that old radio jingle instantly carried my grandfather back to his university days.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Turning the faded pages of the family album carried me _____ to summers spent by the river.",
+      "options": [
+        "back",
+        "on",
+        "off",
+        "through"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Carry weight": {
+    "secondExample": "Even a brief note from the principal engineer carries weight during safety inspections.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Independent clinical data tends to carry _____ among hospital pharmacy reviewers.",
+      "options": [
+        "weight",
+        "away",
+        "over",
+        "out"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Come down to": {
+    "secondExample": "Winning a close championship match often comes down to discipline in the final five minutes.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "After hours of budget debate, the committee's choice came _____ two practical options.",
+      "options": [
+        "down to",
+        "up with",
+        "out of",
+        "across"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Fall under": {
+    "secondExample": "Historical lighthouses along the coast fall under heritage protection statutes.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Electric scooters with higher top speeds now fall _____ stricter licensing rules.",
+      "options": [
+        "under",
+        "behind",
+        "apart",
+        "over"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Give over to": {
+    "secondExample": "Most of the afternoon seminar was given over to hands-on troubleshooting exercises.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Half of the renovated courtyard was given _____ quiet outdoor reading and study tables.",
+      "options": [
+        "over to",
+        "away from",
+        "out of",
+        "up on"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Give rise to": {
+    "secondExample": "Rapid coastal urbanization can give rise to severe drainage challenges during heavy storms.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "The delayed ferry schedule could give rise _____ passenger complaints along the southern route.",
+      "options": [
+        "to",
+        "off",
+        "over",
+        "away"
+      ],
+      "correctIndex": 0
+    }
+  },
+  "Run for": {
+    "secondExample": "Two independent architects announced their intention to run for seats on the neighborhood planning board.",
+    "sentenceCompletion": {
+      "sentenceWithBlank": "Encouraged by civic groups, the retired magistrate decided to run _____ parliament next spring.",
+      "options": [
+        "for",
+        "out",
+        "off",
+        "through"
+      ],
+      "correctIndex": 0
+    }
+  }
+}

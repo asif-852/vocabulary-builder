@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { SentenceCompletionQuestion, VocabWord, VocabSourceId } from '../../data/vocabSchema';
-import { getWordSentenceQuestions, isGroupVerbSource, isPrepositionSource } from '../../data/catalog';
+import { getWordSentenceQuestions, isGroupVerbSource, isOneWordSource, isPrepositionSource } from '../../data/catalog';
 import { useSetWords } from '../../hooks/useSetWords';
 import type { FavouritesApi } from '../../hooks/useFavourites';
 import { DataLoadState } from '../DataLoadState';
@@ -81,7 +81,8 @@ const SentenceCompletionContent: React.FC<{
 }> = ({ sourceId, setLabel, favourites, isFavouritesSet, onBackToHub, words }) => {
   const isPrep = isPrepositionSource(sourceId);
   const isGroupVerb = isGroupVerbSource(sourceId);
-  const isCompactMode = isPrep || isGroupVerb;
+  const isOneWord = isOneWordSource(sourceId);
+  const isCompactMode = isPrep || isGroupVerb || isOneWord;
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, QuestionState>>({});
 
@@ -195,7 +196,7 @@ const SentenceCompletionContent: React.FC<{
           </div>
 
           <h2 style={{ fontSize: '1.5rem', fontWeight: 700, color: 'var(--text-primary)' }}>
-            {setLabel}: Sentence Completion Complete!
+            {setLabel}: {isOneWord ? 'One Word Substitution Complete!' : 'Sentence Completion Complete!'}
           </h2>
 
           <p style={{ fontSize: '1rem', color: 'var(--text-secondary)' }}>
@@ -224,7 +225,7 @@ const SentenceCompletionContent: React.FC<{
             <MissedWordsPanel
               missedWords={missedWords}
               favourites={favourites}
-              pluralLabel={isPrep ? 'Prepositions' : isGroupVerb ? 'Group Verbs' : undefined}
+              pluralLabel={isPrep ? 'Prepositions' : isGroupVerb ? 'Phrasal Verbs' : isOneWord ? 'Substitutions' : undefined}
             />
           )}
         </div>
@@ -253,7 +254,7 @@ const SentenceCompletionContent: React.FC<{
         </button>
 
         <div className="practice-top-title">
-          {setLabel}: Sentence Completion
+          {setLabel}: {isOneWord ? 'One Word Substitution' : 'Sentence Completion'}
         </div>
 
         <div className="practice-top-score">
@@ -284,7 +285,9 @@ const SentenceCompletionContent: React.FC<{
             {isPrep
               ? 'Fill in the blank with the most appropriate preposition:'
               : isGroupVerb
-              ? 'Fill in the blank with the most appropriate group verb:'
+              ? 'Fill in the blank with the most appropriate phrasal verb:'
+              : isOneWord
+              ? 'Choose the word that best substitutes the expression:'
               : 'Fill in the blank with the most appropriate word:'}
           </div>
           <div style={{
@@ -406,28 +409,26 @@ const SentenceCompletionContent: React.FC<{
             </div>
 
             {isCompactMode ? (
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '4px' }}>
-                <div style={{
-                  fontSize: '0.95rem',
-                  color: '#0f172a',
-                  display: 'flex',
-                  flexWrap: 'wrap',
-                  gap: '6px',
-                  alignItems: 'baseline'
-                }}>
-                  <strong>{currentWord.word}</strong>
-                  {(isGroupVerb ? (sc.senseMeaningBn ?? currentWord.meaningBn) : currentWord.meaningBn) && (
-                    <span className="bangla-text" style={{ color: '#475569' }}>
-                      ({isGroupVerb ? (sc.senseMeaningBn ?? currentWord.meaningBn) : currentWord.meaningBn})
-                    </span>
-                  )}
-                </div>
-                {isGroupVerb && (sc.senseMeaningEn ?? currentWord.meaningEn) && (
-                  <div style={{ fontSize: '0.88rem', color: '#334155', lineHeight: 1.45 }}>
-                    {sc.senseMeaningEn ?? currentWord.meaningEn}
+              (() => {
+                const meaningBn = isGroupVerb ? (sc.senseMeaningBn ?? currentWord.meaningBn) : currentWord.meaningBn;
+                return (
+                  <div style={{
+                    fontSize: '0.95rem',
+                    color: '#0f172a',
+                    display: 'flex',
+                    flexWrap: 'wrap',
+                    gap: '6px',
+                    alignItems: 'baseline'
+                  }}>
+                    <strong>{currentWord.word}</strong>
+                    {meaningBn && (
+                      <span className="bangla-text" style={{ color: '#475569' }}>
+                        ({meaningBn})
+                      </span>
+                    )}
                   </div>
-                )}
-              </div>
+                );
+              })()
             ) : (
               <>
                 {/* English Explanation */}

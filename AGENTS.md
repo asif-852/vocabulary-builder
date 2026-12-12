@@ -22,7 +22,7 @@
 ## 3. Architecture & Corpus Registration
 - **Navigation (`src/data/catalog.ts`)**:
   - **Word Libraries**: `gre333`, `wordsmart1`, `wordsmart2`
-  - **Expressions & Usage**: `idioms` (paired with `foreign`), `prepositions`, `groupverbs`
+  - **Expressions & Usage**: `idioms` (paired with `foreign`), `prepositions`, `groupverbs`, `oneword`
 - **Critical ID Invariant**:
   - `VocabSourceId` values must contain **no hyphens** (`src/hooks/useFavourites.ts` groups favourites via `id.split('-')[0]`).
   - Preserve canonical `VocabWord.id` assignments across dataset rebuilds so persisted `localStorage` study progress and favourites remain valid.
@@ -46,6 +46,7 @@
   - Idioms & Foreign: `python scripts/validate_idioms_data.py`
   - Appropriate Preposition: `python scripts/build_prepositions_catalog.py` & `python scripts/validate_prepositions_data.py`
   - Group Verbs: `python scripts/validate_group_verbs.py`, `python scripts/build_group_verbs_catalog.py`, and `python scripts/validate_group_verbs_app.py`
+  - One Word Substitution: `python scripts/validate_one_word.py`, `python scripts/build_one_word_catalog.py`, and `python scripts/validate_one_word_app.py`
   - Every validator must pass with `0` errors before building or committing.
 
 ---
@@ -53,3 +54,4 @@
 ## 5. UI & Mobile Styling Guidelines
 - **Study Card Zero-Jump Stability**: Keep `.study-card` (`min-height: 380px`) and the top-left headword anchored in place when toggling `Explanation on / off` (`Space` or `E`).
 - **Mobile (`<= 640px`) Parity**: Maintain consistent sizing across Expressions & Usage study cards (`.phrase-expression-heading` / `.prep-expression-heading` at `1.38rem`, `.phrase-bangla-inline` / `.prep-bangla-inline` at `1.05rem`, `Meaning:` at `1.05rem`, `.gv-other-item` at `0.95rem`), with zero horizontal overflow or overlap with the top-right favourite button.
+- **No Em Dashes on the App**: Never use em dashes (`U+2014`) on any main UI interface, navigation heading, tier/set label, CSS/TSX string, or practice prompt (use `·`, `:`, `|`, or `_____` for blanks instead). Only rare existing prose dashes inside legacy study-card sentences are acceptable; never introduce em dashes into new app UI or data.

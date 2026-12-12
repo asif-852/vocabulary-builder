@@ -9,7 +9,8 @@ import {
   getWordSentenceQuestions,
   isPhraseSource,
   isPrepositionSource,
-  isGroupVerbSource
+  isGroupVerbSource,
+  isOneWordSource
 } from '../../data/catalog';
 import {
   loadSourceWords,
@@ -46,12 +47,13 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
   const isPhrase = isPhraseSource(sourceId);
   const isPrep = isPrepositionSource(sourceId);
   const isGroupVerb = isGroupVerbSource(sourceId);
+  const isOneWord = isOneWordSource(sourceId);
   const { startWordIndex: startIdx, endWordIndex: endIdx, wordCount } = getSetWordRange(sourceId, setNumber);
   const isFav = favouriteWordCount !== undefined;
   const foreignMeta = sourceId === 'foreign' ? getForeignSetMeta(setNumber) : undefined;
   const gvQuestionCount = isGroupVerb && !isFav ? (getGroupVerbSetMeta(setNumber)?.questionCount ?? wordCount) : wordCount;
-  const singularNoun = isPhrase ? 'phrase' : isPrep || isGroupVerb ? 'entry' : 'word';
-  const pluralNoun = isPhrase ? 'phrases' : isPrep || isGroupVerb ? 'entries' : 'words';
+  const singularNoun = isPhrase ? 'phrase' : isPrep || isGroupVerb || isOneWord ? 'entry' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : isPrep || isGroupVerb || isOneWord ? 'entries' : 'words';
   const [sourceLoadedTick, setSourceLoadedTick] = useState(0);
 
   useEffect(() => {
@@ -91,14 +93,16 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
     },
     {
       id: 'sentence',
-      title: 'Sentence Completion',
+      title: isOneWord ? 'One Word Substitution' : 'Sentence Completion',
       description: isPrep
         ? 'Fill in the blank with the appropriate preposition among 4 options.'
         : isGroupVerb
-        ? 'Fill in the blank with the appropriate group verb among 4 options.'
+        ? 'Fill in the blank with the appropriate phrasal verb among 4 options.'
+        : isOneWord
+        ? 'Choose the single word that best substitutes the given expression among 4 options.'
         : 'Exam-style sentences with blanks and 5 plausible options. Includes full Bangla option breakdowns.',
       icon: <FileText size={20} color="#059669" />,
-      badge: isPrep || isGroupVerb ? '4 Options' : '5 Options'
+      badge: isPrep || isGroupVerb || isOneWord ? '4 Options' : '5 Options'
     },
     {
       id: 'multi_synonym',
@@ -202,6 +206,8 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
               ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with Sentence Completion`
               : isGroupVerb
               ? `${gvQuestionCount} question${gvQuestionCount === 1 ? '' : 's'}${gvQuestionCount !== wordCount ? ` (${wordCount} ${wordCount === 1 ? singularNoun : pluralNoun})` : ''} · Test your mastery with Sentence Completion`
+              : isOneWord
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with One Word Substitution`
               : `Words ${startIdx}-${endIdx} (${wordCount} questions per mode) · Test your mastery with interactive practice drills`}
           </p>
         </div>

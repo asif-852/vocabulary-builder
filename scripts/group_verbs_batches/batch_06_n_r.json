@@ -2659,6 +2659,19 @@
         }
       ],
       "isCoreExam": false
+    },
+    {
+      "headword": "Run for",
+      "baseVerb": "run",
+      "letter": "R",
+      "senses": [
+        {
+          "meaningEn": "Compete as a candidate in an election or race for office",
+          "meaningBn": "কোনো নির্বাচন বা পদের জন্য প্রার্থী হিসেবে প্রতিদ্বন্দ্বিতা করা",
+          "example": "After years on the city council, she decided to run for mayor this autumn."
+        }
+      ],
+      "isCoreExam": false
     }
   ],
   "notes": [

@@ -1,0 +1,1220 @@
+{
+  "genreId": "capability_adjectives",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Illegible",
+        "mcq": {
+          "sentenceWithBlank": "The handwriting that you cannot read is _____.",
+          "options": [
+            "Messy",
+            "Dark",
+            "Illegible",
+            "Spotted"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ineligible",
+        "mcq": {
+          "sentenceWithBlank": "Lacking the legal right or qualifications to be elected or chosen",
+          "options": [
+            "Infallible",
+            "Illegible",
+            "Ineligible",
+            "Incorrigible"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Infallible",
+        "mcq": {
+          "sentenceWithBlank": "Incapable of making mistakes, failing, or being wrong",
+          "options": [
+            "Indelible",
+            "Incorrigible",
+            "Illegible",
+            "Infallible"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Incorrigible",
+        "mcq": {
+          "sentenceWithBlank": "That cannot be corrected or improved",
+          "options": [
+            "Incredible",
+            "Inevitable",
+            "Incorrigible",
+            "Inauspicious"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Indelible / Ineradicable",
+        "mcq": {
+          "sentenceWithBlank": "Incapable of being removed, washed away, erased, or forgotten",
+          "options": [
+            "Illegible",
+            "Indelible / Ineradicable",
+            "Infallible",
+            "Incorrigible"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Immutable",
+        "mcq": {
+          "sentenceWithBlank": "Unchanging over time; unable to be altered or modified",
+          "options": [
+            "Irreproachable",
+            "Irreparable",
+            "Immutable",
+            "Inevitable"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Irrevocable",
+        "mcq": {
+          "sentenceWithBlank": "Decision that cannot be taken back",
+          "options": [
+            "Irrevocable",
+            "Rigid",
+            "Order",
+            "Brief"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Irreparable",
+        "mcq": {
+          "sentenceWithBlank": "Too severe to be mended, rectified, or put right again",
+          "options": [
+            "Irrefutable",
+            "Irrevocable",
+            "Irreparable",
+            "Immutable"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Unavoidable / Inevitable",
+        "mcq": {
+          "sentenceWithBlank": "Certain to happen; incapable of being escaped or prevented",
+          "options": [
+            "Irrevocable",
+            "Incorrigible",
+            "Irreparable",
+            "Unavoidable / Inevitable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Irreproachable",
+        "mcq": {
+          "sentenceWithBlank": "Beyond criticism; completely faultless and incapable of being blamed",
+          "options": [
+            "Irreproachable",
+            "Irrefutable",
+            "Irreparable",
+            "Irrevocable"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Invincible / Unconquerable / Impregnable",
+        "mcq": {
+          "sentenceWithBlank": "Too powerful to be defeated, overcome, or captured by assault",
+          "options": [
+            "Indefatigable",
+            "Invincible / Unconquerable / Impregnable",
+            "Impervious",
+            "Inexorable"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Insurmountable / Insuperable",
+        "mcq": {
+          "sentenceWithBlank": "Too great to be overcome or passed over",
+          "options": [
+            "Indefatigable",
+            "Impervious",
+            "Inexorable",
+            "Insurmountable / Insuperable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Impervious",
+        "mcq": {
+          "sentenceWithBlank": "Not allowing fluid through, or unable to be swayed by argument or feeling",
+          "options": [
+            "Impervious",
+            "Plausible",
+            "Insoluble",
+            "Fragile"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Indefatigable",
+        "mcq": {
+          "sentenceWithBlank": "Persisting tirelessly; incapable of being worn out by effort",
+          "options": [
+            "Incorrigible",
+            "Inexorable",
+            "Indefatigable",
+            "Infallible"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Inexorable",
+        "mcq": {
+          "sentenceWithBlank": "Impossible to stop, prevent, or persuade to relent",
+          "options": [
+            "Inexorable",
+            "Plausible",
+            "Vulnerable",
+            "Fragile"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Opaque",
+        "mcq": {
+          "sentenceWithBlank": "Incapable of being seen through",
+          "options": [
+            "Ductile",
+            "Opaque",
+            "Obsolete",
+            "Potable"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Transparent",
+        "mcq": {
+          "sentenceWithBlank": "Allowing light to pass cleanly through so objects behind are clearly seen",
+          "options": [
+            "Opaque",
+            "Impervious",
+            "Transparent",
+            "Translucent"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Translucent",
+        "mcq": {
+          "sentenceWithBlank": "Allowing light through softly without permitting clear shapes to be seen",
+          "options": [
+            "Transparent",
+            "Opaque",
+            "Translucent",
+            "Impermeable"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Insoluble",
+        "mcq": {
+          "sentenceWithBlank": "Incapable of being dissolved in a liquid, or impossible to solve",
+          "options": [
+            "Potable",
+            "Insoluble",
+            "Portable",
+            "Permeable"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Potable",
+        "mcq": {
+          "sentenceWithBlank": "Clean, safe, and suitable for drinking",
+          "options": [
+            "Edible",
+            "Soluble",
+            "Portable",
+            "Potable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Portable",
+        "mcq": {
+          "sentenceWithBlank": "Light and compact enough to be easily carried from place to place",
+          "options": [
+            "Durable",
+            "Palpable",
+            "Potable",
+            "Portable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Contagious",
+        "mcq": {
+          "sentenceWithBlank": "Spreading from one person to another by direct or indirect touch",
+          "options": [
+            "Hereditary",
+            "Incurable",
+            "Perishable",
+            "Contagious"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Infectious",
+        "mcq": {
+          "sentenceWithBlank": "Disease that spreads by means of germ carried in the atmosphere",
+          "options": [
+            "Hygienic",
+            "Limited",
+            "Harmless",
+            "Infectious"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Vulnerable",
+        "mcq": {
+          "sentenceWithBlank": "Exposed to the risk of being attacked, wounded, or harmed",
+          "options": [
+            "Impervious",
+            "Impregnable",
+            "Infallible",
+            "Vulnerable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Inflammable / Flammable",
+        "mcq": {
+          "sentenceWithBlank": "Capable of catching fire easily and burning rapidly",
+          "options": [
+            "Insoluble",
+            "Inflammable / Flammable",
+            "Fragile",
+            "Perishable"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Plausible",
+        "mcq": {
+          "sentenceWithBlank": "Seeming reasonable, probable, or convincing on the surface",
+          "options": [
+            "Inscrutable",
+            "Fallacious",
+            "Inimitable",
+            "Plausible"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Irrefutable",
+        "mcq": {
+          "sentenceWithBlank": "Impossible to deny, disprove, or argue against",
+          "options": [
+            "Implausible",
+            "Irreproachable",
+            "Inscrutable",
+            "Irrefutable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Inscrutable",
+        "mcq": {
+          "sentenceWithBlank": "Impossible to understand, interpret, or read from outward signs",
+          "options": [
+            "Legible",
+            "Inscrutable",
+            "Transparent",
+            "Plausible"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Inimitable",
+        "mcq": {
+          "sentenceWithBlank": "So uniquely gifted or distinctive as to be impossible to copy",
+          "options": [
+            "Inimitable",
+            "Infallible",
+            "Incorrigible",
+            "Illegible"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Impeccable",
+        "mcq": {
+          "sentenceWithBlank": "Conforming to the highest standards without flaw or sin",
+          "options": [
+            "Implausible",
+            "Impeccable",
+            "Inscrutable",
+            "Incorrigible"
+          ],
+          "correctIndex": 1
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Tangible",
+        "mcq": {
+          "sentenceWithBlank": "Something that is perceptible by touch",
+          "options": [
+            "Contagious",
+            "Tenacious",
+            "Tangible",
+            "Contingent"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Intangible",
+        "mcq": {
+          "sentenceWithBlank": "Unable to be touched or grasped physically; lacking material substance",
+          "options": [
+            "Intangible",
+            "Palpable",
+            "Portable",
+            "Tangible"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Palpable",
+        "mcq": {
+          "sentenceWithBlank": "So intense as to seem capable of being touched; plain and unmistakable",
+          "options": [
+            "Imperceptible",
+            "Palpable",
+            "Inscrutable",
+            "Intangible"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Imperceptible",
+        "mcq": {
+          "sentenceWithBlank": "So slight, gradual, or subtle as to escape notice by the senses",
+          "options": [
+            "Imperceptible",
+            "Palpable",
+            "Tangible",
+            "Audible"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Inconceivable",
+        "mcq": {
+          "sentenceWithBlank": "Incapable of being imagined or grasped mentally",
+          "options": [
+            "Credible",
+            "Plausible",
+            "Inconceivable",
+            "Palpable"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ductile",
+        "mcq": {
+          "sentenceWithBlank": "Capable of being drawn out into thin wire without breaking",
+          "options": [
+            "Brittle",
+            "Insoluble",
+            "Opaque",
+            "Ductile"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Flexible / Malleable",
+        "mcq": {
+          "sentenceWithBlank": "Easy to shape in desired form",
+          "options": [
+            "Flexible / Malleable",
+            "Stiff",
+            "Rigid",
+            "Brittle"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Brittle / Fragile",
+        "mcq": {
+          "sentenceWithBlank": "Liable to snap, shatter, or break easily under slight pressure",
+          "options": [
+            "Durable",
+            "Malleable",
+            "Brittle / Fragile",
+            "Ductile"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Impermeable",
+        "mcq": {
+          "sentenceWithBlank": "Not allowing liquids, gases, or moisture to pass through",
+          "options": [
+            "Impermeable",
+            "Porous",
+            "Permeable",
+            "Soluble"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Permeable",
+        "mcq": {
+          "sentenceWithBlank": "Allowing liquids or gases to pass through",
+          "options": [
+            "Permeable",
+            "Opaque",
+            "Insoluble",
+            "Impermeable"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Inexhaustible",
+        "mcq": {
+          "sentenceWithBlank": "Boundless in supply; incapable of being used up or depleted",
+          "options": [
+            "Insoluble",
+            "Indispensable",
+            "Inexhaustible",
+            "Perishable"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Intractable",
+        "mcq": {
+          "sentenceWithBlank": "Stubbornly hard to control, manage, or solve",
+          "options": [
+            "Tractable",
+            "Feasible",
+            "Intractable",
+            "Pliable"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Inextricable",
+        "mcq": {
+          "sentenceWithBlank": "Impossible to disentangle, separate, or escape from",
+          "options": [
+            "Permeable",
+            "Inextricable",
+            "Indivisible",
+            "Insoluble"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Inaccessible / Unapproachable",
+        "mcq": {
+          "sentenceWithBlank": "Impossible to reach, enter, or get near",
+          "options": [
+            "Inadmissible",
+            "Impassable",
+            "Ineligible",
+            "Inaccessible / Unapproachable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Impenetrable",
+        "mcq": {
+          "sentenceWithBlank": "Incapable of being pierced, entered, or understood",
+          "options": [
+            "Permeable",
+            "Impenetrable",
+            "Translucent",
+            "Transparent"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Irreconcilable",
+        "mcq": {
+          "sentenceWithBlank": "Impossible to harmonize, settle, or bring into agreement",
+          "options": [
+            "Irreconcilable",
+            "Compatible",
+            "Irretrievable",
+            "Irrecoverable"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Irrecoverable",
+        "mcq": {
+          "sentenceWithBlank": "Not able to be regained, restored, or got back",
+          "options": [
+            "Irreconcilable",
+            "Irrecoverable",
+            "Irrefutable",
+            "Irreproachable"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Irretrievable",
+        "mcq": {
+          "sentenceWithBlank": "Lost permanently and impossible to bring back or put right",
+          "options": [
+            "Irreproachable",
+            "Irretrievable",
+            "Irrefutable",
+            "Irreconcilable"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Indisputable",
+        "mcq": {
+          "sentenceWithBlank": "Undeniably true and incapable of being doubted or challenged",
+          "options": [
+            "Inexplicable",
+            "Indisputable",
+            "Implausible",
+            "Inadmissible"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Inadmissible",
+        "mcq": {
+          "sentenceWithBlank": "Not valid or acceptable, especially as evidence in a court of law",
+          "options": [
+            "Indispensable",
+            "Inadmissible",
+            "Indisputable",
+            "Inestimable"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Ineffable",
+        "mcq": {
+          "sentenceWithBlank": "Too sacred, sublime, or overwhelming to be put into words",
+          "options": [
+            "Inexplicable",
+            "Ineffable",
+            "Inaudible",
+            "Infallible"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Inestimable",
+        "mcq": {
+          "sentenceWithBlank": "Too great, precious, or valuable to be measured or calculated",
+          "options": [
+            "Inapplicable",
+            "Inestimable",
+            "Inadmissible",
+            "Inconsolable"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Inexplicable",
+        "mcq": {
+          "sentenceWithBlank": "Unable to be accounted for or made clear by reason",
+          "options": [
+            "Inexplicable",
+            "Plausible",
+            "Legible",
+            "Indisputable"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Indefensible",
+        "mcq": {
+          "sentenceWithBlank": "Incapable of being justified, excused, or protected from criticism",
+          "options": [
+            "Invulnerable",
+            "Indispensable",
+            "Indefensible",
+            "Indisputable"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Inconsolable",
+        "mcq": {
+          "sentenceWithBlank": "So deeply heartbroken or distressed as to be incapable of comfort",
+          "options": [
+            "Indefatigable",
+            "Incorrigible",
+            "Inexorable",
+            "Inconsolable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Indispensable",
+        "mcq": {
+          "sentenceWithBlank": "Absolutely necessary; impossible to do without",
+          "options": [
+            "Inadmissible",
+            "Ineligible",
+            "Indispensable",
+            "Inapplicable"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Impracticable",
+        "mcq": {
+          "sentenceWithBlank": "Impossible in practice to carry out effectively",
+          "options": [
+            "Impracticable",
+            "Feasible",
+            "Plausible",
+            "Viable"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Feasible",
+        "mcq": {
+          "sentenceWithBlank": "Possible and practical to carry out easily or conveniently",
+          "options": [
+            "Insoluble",
+            "Implausible",
+            "Impracticable",
+            "Feasible"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Viable",
+        "mcq": {
+          "sentenceWithBlank": "Capable of working successfully, surviving, or developing independently",
+          "options": [
+            "Viable",
+            "Brittle",
+            "Impracticable",
+            "Perishable"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Imperishable",
+        "mcq": {
+          "sentenceWithBlank": "Enduring forever; incapable of decaying or being forgotten",
+          "options": [
+            "Fragile",
+            "Imperishable",
+            "Perishable",
+            "Potable"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Combustible",
+        "mcq": {
+          "sentenceWithBlank": "Capable of catching fire and burning easily",
+          "options": [
+            "Potable",
+            "Perishable",
+            "Soluble",
+            "Combustible"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Perishable",
+        "mcq": {
+          "sentenceWithBlank": "Liable to spoil, decay, or go bad quickly, especially food",
+          "options": [
+            "Durable",
+            "Potable",
+            "Perishable",
+            "Imperishable"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Invulnerable",
+        "mcq": {
+          "sentenceWithBlank": "Impossible to harm, wound, or damage",
+          "options": [
+            "Invulnerable",
+            "Perishable",
+            "Fragile",
+            "Vulnerable"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Irresistible",
+        "mcq": {
+          "sentenceWithBlank": "Indicate the word that expresses 'cannot be resisted'?",
+          "options": [
+            "Incredible",
+            "Invisible",
+            "Inevitable",
+            "Irresistible"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Indestructible",
+        "mcq": {
+          "sentenceWithBlank": "Not able to be ruined, demolished, or broken down permanently",
+          "options": [
+            "Indestructible",
+            "Fragile",
+            "Brittle",
+            "Perishable"
+          ],
+          "correctIndex": 0
+        }
+      }
+    ],
+    "3": [
+      {
+        "headword": "Audible",
+        "mcq": {
+          "sentenceWithBlank": "Loud and clear enough to be heard",
+          "options": [
+            "Inaudible",
+            "Legible",
+            "Audible",
+            "Tangible"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Inaudible",
+        "mcq": {
+          "sentenceWithBlank": "A sound which cannot be heard",
+          "options": [
+            "Audible",
+            "Inaudible",
+            "Obsolete",
+            "Whisper"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Legible",
+        "mcq": {
+          "sentenceWithBlank": "Clear and neat enough to be read easily",
+          "options": [
+            "Legible",
+            "Illegible",
+            "Edible",
+            "Audible"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Invisible",
+        "mcq": {
+          "sentenceWithBlank": "Unable to be seen by the human eye",
+          "options": [
+            "Inaudible",
+            "Illegible",
+            "Invisible",
+            "Intangible"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Edible",
+        "mcq": {
+          "sentenceWithBlank": "Fit and safe to be eaten as food",
+          "options": [
+            "Edible",
+            "Perishable",
+            "Inedible",
+            "Potable"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Inedible",
+        "mcq": {
+          "sentenceWithBlank": "Not fit or safe to be eaten as food",
+          "options": [
+            "Soluble",
+            "Edible",
+            "Potable",
+            "Inedible"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Soluble",
+        "mcq": {
+          "sentenceWithBlank": "Able to dissolve in a liquid, or capable of being solved",
+          "options": [
+            "Soluble",
+            "Potable",
+            "Portable",
+            "Insoluble"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Durable",
+        "mcq": {
+          "sentenceWithBlank": "Able to withstand wear and last a long time",
+          "options": [
+            "Perishable",
+            "Fragile",
+            "Portable",
+            "Durable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Indivisible",
+        "mcq": {
+          "sentenceWithBlank": "Unable to be split or separated into smaller parts",
+          "options": [
+            "Inaudible",
+            "Insoluble",
+            "Indivisible",
+            "Invisible"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Unalterable",
+        "mcq": {
+          "sentenceWithBlank": "Incapable of being changed, revised, or modified",
+          "options": [
+            "Flexible",
+            "Pliable",
+            "Malleable",
+            "Unalterable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Credible",
+        "mcq": {
+          "sentenceWithBlank": "Convincing, trustworthy, and capable of being believed",
+          "options": [
+            "Implausible",
+            "Inscrutable",
+            "Credible",
+            "Ineligible"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Implausible",
+        "mcq": {
+          "sentenceWithBlank": "Not seeming reasonable, probable, or believable",
+          "options": [
+            "Indisputable",
+            "Credible",
+            "Implausible",
+            "Plausible"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Incredible / Unbelievable",
+        "mcq": {
+          "sentenceWithBlank": "Extraordinary and impossible or very hard to accept as true",
+          "options": [
+            "Audible",
+            "Plausible",
+            "Incredible / Unbelievable",
+            "Legible"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Impossible",
+        "mcq": {
+          "sentenceWithBlank": "Incapable of being done, existing, or occurring",
+          "options": [
+            "Plausible",
+            "Viable",
+            "Impossible",
+            "Feasible"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Incomparable",
+        "mcq": {
+          "sentenceWithBlank": "Without an equal in quality or extent; incapable of being matched",
+          "options": [
+            "Incomparable",
+            "Ineligible",
+            "Inapplicable",
+            "Incompatible"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Eligible",
+        "mcq": {
+          "sentenceWithBlank": "Having the right or qualifications to be chosen or elected",
+          "options": [
+            "Eligible",
+            "Illegible",
+            "Rejected",
+            "Ineligible"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Rejected",
+        "mcq": {
+          "sentenceWithBlank": "Incapable of being elected",
+          "options": [
+            "Worthless",
+            "Defaulter",
+            "Rejected",
+            "Punishment"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Incompatible",
+        "mcq": {
+          "sentenceWithBlank": "So opposed in nature as to be unable to exist or work harmoniously together",
+          "options": [
+            "Insoluble",
+            "Inapplicable",
+            "Incomparable",
+            "Incompatible"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Inapplicable",
+        "mcq": {
+          "sentenceWithBlank": "Not relevant or unable to be applied to a particular situation",
+          "options": [
+            "Infallible",
+            "Indispensable",
+            "Incompatible",
+            "Inapplicable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Unjustifiable",
+        "mcq": {
+          "sentenceWithBlank": "Unable to be shown to be right, fair, or reasonable",
+          "options": [
+            "Indisputable",
+            "Irrefutable",
+            "Irreproachable",
+            "Unjustifiable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Uncontrollable / Incontrollable",
+        "mcq": {
+          "sentenceWithBlank": "Incapable of being restrained or held back",
+          "options": [
+            "Tractable",
+            "Manageable",
+            "Docile",
+            "Uncontrollable / Incontrollable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Unmanageable",
+        "mcq": {
+          "sentenceWithBlank": "Difficult or impossible to handle, control, or direct",
+          "options": [
+            "Malleable",
+            "Unmanageable",
+            "Tractable",
+            "Feasible"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Unbearable / Unendurable / Intolerable",
+        "mcq": {
+          "sentenceWithBlank": "Too painful or harsh to be withstood or put up with",
+          "options": [
+            "Unavoidable",
+            "Inconsolable",
+            "Inexorable",
+            "Unbearable / Unendurable / Intolerable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Indescribable",
+        "mcq": {
+          "sentenceWithBlank": "Too intense or unusual to be adequately captured in words",
+          "options": [
+            "Inaudible",
+            "Illegible",
+            "Indescribable",
+            "Inscrutable"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Inexpressible",
+        "mcq": {
+          "sentenceWithBlank": "Incapable of being conveyed or put adequately into words",
+          "options": [
+            "Inexplicable",
+            "Inexpressible",
+            "Inaudible",
+            "Illegible"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Unintelligible / Incomprehensible",
+        "mcq": {
+          "sentenceWithBlank": "Impossible to understand or make sense of",
+          "options": [
+            "Illegible",
+            "Inaudible",
+            "Infallible",
+            "Unintelligible / Incomprehensible"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Unquestionable",
+        "mcq": {
+          "sentenceWithBlank": "Not able to be doubted or disputed; completely certain",
+          "options": [
+            "Implausible",
+            "Unquestionable",
+            "Inexplicable",
+            "Unjustifiable"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Impassable",
+        "mcq": {
+          "sentenceWithBlank": "Impossible to travel along or cross over due to obstruction",
+          "options": [
+            "Impermeable",
+            "Impassable",
+            "Permeable",
+            "Portable"
+          ],
+          "correctIndex": 1
+        }
+      }
+    ]
+  }
+}

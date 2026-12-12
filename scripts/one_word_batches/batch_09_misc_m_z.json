@@ -1,0 +1,1441 @@
+{
+  "groupExtensions": [
+    {
+      "id": "miscellaneous",
+      "entries": [
+        {
+          "headword": "Magnanimous",
+          "pos": "adj.",
+          "definition": "Generous and forgiving, especially toward a defeated rival or someone less powerful",
+          "meaningBn": "মহানুভব, উদার ও ক্ষমাপরায়ণ",
+          "example": "The tournament champion showed magnanimous grace in praising his young opponent's skill.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Maiden Voyage",
+          "pos": "n.",
+          "definition": "The very first journey made by a newly built ship, aircraft, or spacecraft",
+          "meaningBn": "কোনো জাহাজ বা বিমানের প্রথম যাত্রা",
+          "example": "Hundreds of spectators cheered from the pier as the ferry began its maiden voyage.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Malapropism",
+          "pos": "n.",
+          "definition": "The mistaken, often comic misuse of a word in place of a similar-sounding one",
+          "meaningBn": "শব্দের সমোচ্চারণগত বিভ্রান্তিতে হাস্যকর ভুল প্রয়োগ",
+          "example": "Saying 'allegory on the banks of the Nile' instead of 'alligator' is a famous stage malapropism.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Masochism",
+          "pos": "n.",
+          "definition": "The tendency to derive pleasure or gratification from one's own pain, suffering, or humiliation",
+          "meaningBn": "মর্ষকাম বা নিজ যন্ত্রণা থেকে আনন্দ লাভের প্রবণতা",
+          "example": "Psychology textbooks contrast sadism with masochism when classifying extreme pain-seeking traits.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mausoleum",
+          "pos": "n.",
+          "definition": "A grand, stately stone building erected to house the tomb of an important person or family",
+          "meaningBn": "বিশাল ও মর্যাদাপূর্ণ সমাধিসৌধ",
+          "example": "Visitors stood in quiet reverence inside the white marble mausoleum.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Mayhem",
+          "pos": "n.",
+          "definition": "Violent disorder, chaos, and widespread confusion",
+          "meaningBn": "ভয়াবহ বিশৃঙ্খলা, দাঙ্গা-হাঙ্গামা বা ত্রাস",
+          "example": "Traffic stewards restored order swiftly before the fallen tree caused evening mayhem.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mediocre",
+          "pos": "adj.",
+          "definition": "Of only moderate, average, or undistinguished quality; neither brilliant nor wholly poor",
+          "meaningBn": "মাঝারি মানের বা সাধারণ স্তরের",
+          "example": "Disciplined revision elevated a mediocre first draft into a crisp, persuasive essay.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mellifluous",
+          "pos": "adj.",
+          "definition": "Pleasingly smooth, sweet, and musical to hear",
+          "meaningBn": "মধুর, শ্রুতিমধুর বা সুমিষ্ট ধ্বনিময়",
+          "example": "The narrator's mellifluous voice brought every classic short story to life.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Memento",
+          "pos": "n.",
+          "definition": "An object kept as a reminder or souvenir of a person, place, or past event",
+          "meaningBn": "স্মারকচিহ্ন বা স্মৃতিচিহ্ন",
+          "example": "She framed the stamped mountain train ticket as a cherished memento of the trip.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mendacious",
+          "pos": "adj.",
+          "definition": "Habitually lying, untruthful, and deceptive",
+          "meaningBn": "মিথ্যাবাদী বা অসত্য",
+          "example": "Court documents exposed the witness's mendacious claim about never visiting the warehouse.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Mercurial",
+          "pos": "adj.",
+          "definition": "Subject to sudden, volatile, unpredictable changes of mood or mind; quick-witted",
+          "meaningBn": "চঞ্চল, অস্থিরমতি বা মুহূর্তে মেজাজ বদলায় এমন",
+          "example": "His mercurial temper made it hard for junior staff to predict how he would react.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Metamorphosis",
+          "pos": "n.",
+          "definition": "A profound transformation of form, structure, or character from one stage into another",
+          "meaningBn": "সম্পূর্ণ রূপান্তর বা আকৃতি ও স্বভাবের আমূল পরিবর্তন",
+          "example": "A caterpillar's metamorphosis inside a chrysalis into a butterfly remains one of nature's wonders.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Meticulous",
+          "pos": "adj.",
+          "definition": "Showing extreme care, precision, and attention to every minute detail",
+          "meaningBn": "অত্যন্ত খুঁতখুঁতে, নিখুঁত ও যত্নবান",
+          "example": "Watchmakers require meticulous patience to align microscopic brass gears.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Midas Touch",
+          "pos": "n.",
+          "definition": "An extraordinary ability to turn every enterprise or venture into financial success",
+          "meaningBn": "স্পর্শেই সাফল্য বা অর্থনৈতিক সমৃদ্ধি আনার অসাধারণ ক্ষমতা",
+          "example": "Everything the seasoned restaurateur launched seemed blessed with the Midas touch.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Milieu",
+          "pos": "n.",
+          "definition": "A person's surrounding social, cultural, or physical environment",
+          "meaningBn": "পারিপার্শ্বিক সামাজিক ও সাংস্কৃতিক পরিমণ্ডল",
+          "example": "Growing up in a lively scholarly milieu sparked her lifelong love of history.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Misnomer",
+          "pos": "n.",
+          "definition": "A wrong, misleading, or inaccurate name or designation applied to something",
+          "meaningBn": "ভুল নাম বা অনুপযুক্ত আখ্যা",
+          "example": "Calling a koala a 'koala bear' is a misnomer, since it is a marsupial rather than a bear.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Mitigate",
+          "pos": "v.",
+          "definition": "To make something severe, painful, or harmful less intense or serious",
+          "meaningBn": "তীব্রতা হ্রাস করা বা প্রশমিত করা",
+          "example": "Planting coastal mangrove belts helps mitigate cyclone storm surges.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Mnemonic",
+          "pos": "n. / adj.",
+          "definition": "A memory aid, rhyme, or pattern designed to help remember facts or lists",
+          "meaningBn": "স্মৃতিসহায়ক কৌশল বা মনে রাখার সংকেত",
+          "example": "Students often use the simple mnemonic VIBGYOR to recall the colours of a rainbow.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Modus Operandi",
+          "pos": "n.",
+          "definition": "A particular way or habitual method of operating, working, or committing crimes",
+          "meaningBn": "কাজের নির্দিষ্ট ধরন বা কার্যপ্রণালি",
+          "example": "Detectives linked three burglaries because each shared the exact same modus operandi.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Monotonous",
+          "pos": "adj.",
+          "definition": "Dull, tedious, and repetitious; lacking in variety and interest",
+          "meaningBn": "একঘেয়ে বা বৈচিত্র্যহীন",
+          "example": "Breaking long study blocks with short walks keeps revision from feeling monotonous.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Moratorium",
+          "pos": "n.",
+          "definition": "A temporary official suspension or prohibition of an activity, debt payment, or law",
+          "meaningBn": "সাময়িক স্থগিতাদেশ বা বিরতি ঘোষণা",
+          "example": "Fisheries regulators declared a sixty-day moratorium on hilsa netting during breeding season.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Moribund",
+          "pos": "adj.",
+          "definition": "At the point of death, or in a state of terminal decline and near extinction",
+          "meaningBn": "মুমূর্ষু বা অস্তমিত ও বিলুপ্তপ্রায়",
+          "example": "Microcredit and design training helped revive a moribund handloom craft village.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Munificent",
+          "pos": "adj.",
+          "definition": "Larger or more generous than usual or necessary; lavishly giving",
+          "meaningBn": "অত্যন্ত উদার বা মুক্তহস্ত দাতা",
+          "example": "Thanks to a munificent endowment, the college built a modern science wing.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Musk",
+          "pos": "n.",
+          "definition": "A strong-smelling natural substance obtained from male musk deer and used as a fixative in perfume",
+          "meaningBn": "কস্তূরী বা সুগন্ধি তৈরির শক্তিশালী ঘ্রাণযুক্ত উপাদান",
+          "example": "Perfumers prized small traces of musk for making floral fragrances linger longer.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mutation",
+          "pos": "n.",
+          "definition": "A heritable change in genetic structure producing new traits or forms over generations",
+          "meaningBn": "জিনগত পরিবর্তন বা পরিব্যক্তি",
+          "example": "A single beneficial genetic mutation made the rice strain tolerant to mild soil salinity.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Nadir",
+          "pos": "n.",
+          "definition": "The lowest, most unsuccessful, or most hopeless point in a situation or career",
+          "meaningBn": "সর্বনিম্ন বিন্দু বা চরম অধঃপতনের স্তর",
+          "example": "Public confidence reached its nadir after the third consecutive ferry delay.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Namesake",
+          "pos": "n.",
+          "definition": "A person or thing having the same name as another, often named in their honour",
+          "meaningBn": "একই নামধারী ব্যক্তি বা বস্তু (মিতা)",
+          "example": "The young pianist met her famous namesake backstage after the recital.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Nascent",
+          "pos": "adj.",
+          "definition": "Just coming into existence and beginning to show signs of future potential",
+          "meaningBn": "সদ্যোজাত, অঙ্কুরিত বা বিকাশমান",
+          "example": "Tax incentives helped nurture the country's nascent solar-panel assembly industry.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Nefarious",
+          "pos": "adj.",
+          "definition": "Wicked, criminal, or villainous in character or purpose",
+          "meaningBn": "দুষ্ট, জঘন্য বা অসৎ উদ্দেশ্যপ্রণোদিত",
+          "example": "Investigators uncovered a nefarious scheme to sell expired medicine with altered labels.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Nemesis",
+          "pos": "n.",
+          "definition": "An inescapable agent of downfall, poetic retribution, or long-standing unbeatable rival",
+          "meaningBn": "অবশ্যম্ভাবী প্রতিফল বা অপরাজেয় প্রতিপক্ষ",
+          "example": "Careless overconfidence ultimately proved to be the champion's quiet nemesis.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Nepotism",
+          "pos": "n.",
+          "definition": "Unfair favouritism shown by someone in power to relatives or close friends in jobs and contracts",
+          "meaningBn": "স্বজনপ্রীতি বা ক্ষমতা ব্যবহার করে আত্মীয়স্বজনকে অন্যায় সুবিধা প্রদান",
+          "example": "Blind-graded entrance exams help eliminate nepotism in public hiring.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Nomenclature",
+          "pos": "n.",
+          "definition": "A systematic body or set of names and naming rules used in a science or discipline",
+          "meaningBn": "নামকরণ পদ্ধতি বা বৈজ্ঞানিক পরিভাষা ব্যবস্থা",
+          "example": "Binomial nomenclature gives every plant and animal species a unique two-part Latin name.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Nonchalant",
+          "pos": "adj.",
+          "definition": "Appearing casually calm, relaxed, and unconcerned even under pressure",
+          "meaningBn": "নির্বিকার, উদাসীন বা চাপের মধ্যেও নির্লিপ্ত",
+          "example": "With a nonchalant shrug, the experienced climber stepped smoothly onto the narrow ledge.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Nostalgia",
+          "pos": "n.",
+          "definition": "A sentimental longing or wistful affection for the past, especially happy earlier times",
+          "meaningBn": "অতীতকাতরতা বা গৃহকাতর স্মৃতিমেদুরতা",
+          "example": "The scent of monsoon rain on dry earth filled him with sudden childhood nostalgia.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Notorious",
+          "pos": "adj.",
+          "definition": "Widely known and talked about for some bad quality, crime, or infamy",
+          "meaningBn": "কুখ্যাত বা মন্দ কাজের জন্য সর্বজনপরিচিত",
+          "example": "That sharp mountain hairpin bend was notorious for winter fog accidents until mirrors were fitted.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Obdurate",
+          "pos": "adj.",
+          "definition": "Stubbornly refusing to change one's opinion, course of action, or show pity",
+          "meaningBn": "একগুঁয়ে, অনমনীয় বা পাষাণ",
+          "example": "Even compelling appeals from community elders failed to soften the obdurate landlord.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Obfuscate",
+          "pos": "v.",
+          "definition": "To deliberately render something unclear, confusing, or obscure",
+          "meaningBn": "ইচ্ছাকৃতভাবে বিষয় অস্পষ্ট ও বিভ্রান্তিকর করে তোলা",
+          "example": "Dense technical jargon seemed designed to obfuscate the real cost of the contract.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Obnoxious",
+          "pos": "adj.",
+          "definition": "Extremely unpleasant, offensive, rude, or disagreeable",
+          "meaningBn": "অত্যন্ত অপ্রীতিকর, অসহ্য বা অভদ্র",
+          "example": "Playing loud speakerphone videos in a quiet hospital waiting room is deeply obnoxious.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Obscure",
+          "pos": "adj. / v.",
+          "definition": "Not well-known, uncertain, or hard to see and understand",
+          "meaningBn": "অস্পষ্ট, অখ্যাত বা অল্প পরিচিত",
+          "example": "Archivists rediscovered a brilliant essay buried inside an obscure nineteenth-century journal.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Obsequious",
+          "pos": "adj.",
+          "definition": "Obedient, attentive, or flattering to an excessive, servile degree",
+          "meaningBn": "অতিশয় তোষামোদকারী বা গোলামসুলভ আজ্ঞানুবর্তী",
+          "example": "The director distrusted obsequious aides who praised every suggestion without thinking.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Obsolete",
+          "pos": "adj.",
+          "definition": "No longer produced or used; out of date and replaced by newer things",
+          "meaningBn": "অপ্রচলিত বা সেকেলে হয়ে যাওয়া",
+          "example": "Digital ticketing has rendered handwritten paper punch-cards largely obsolete.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ominous",
+          "pos": "adj.",
+          "definition": "Giving the worrying impression that something bad or threatening is about to happen",
+          "meaningBn": "অশুভ, ভীতিকর বা অমঙ্গলসূচক",
+          "example": "Ominous rumbling from the glacier warned mountaineers to descend immediately.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Onerous",
+          "pos": "adj.",
+          "definition": "Involving a great deal of heavy effort, burden, or responsibility",
+          "meaningBn": "অত্যন্ত গুরুভার, কষ্টসাধ্য বা শ্রমসাধ্য",
+          "example": "Auditing ten years of handwritten ledgers proved an onerous yet rewarding task.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Open Question",
+          "pos": "n.",
+          "definition": "A matter or question not yet decided or settled, allowing varying views",
+          "meaningBn": "অমীমাংসিত প্রশ্ন বা এখনও নিষ্পত্তি হয়নি এমন বিষয়",
+          "example": "Whether winter rains will recharge the northern aquifer remains an open question.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Opulent",
+          "pos": "adj.",
+          "definition": "Ostentatiously rich, luxurious, and abundant",
+          "meaningBn": "ঐশ্বর্যশালী, বিলাসবহুল ও প্রাচুর্যময়",
+          "example": "Chandeliers and inlaid marble floors gave the historic opera house an opulent grandeur.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ostentatious",
+          "pos": "adj.",
+          "definition": "Designed to impress or attract notice through vulgar, pretentious display of wealth",
+          "meaningBn": "আড়ম্বরপূর্ণ বা লোক-দেখানো বিত্তের প্রদর্শনী",
+          "example": "True elegance favours quiet craftsmanship over ostentatious display.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ostracize",
+          "pos": "v.",
+          "definition": "To deliberately exclude or banish a person from a social group or community",
+          "meaningBn": "সামাজিকভাবে একঘরে বা বর্জন করা",
+          "example": "Ancient Athenian citizens could vote to ostracize an ambitious leader for ten years.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Panache",
+          "pos": "n.",
+          "definition": "Flamboyant confidence, dash, and effortless elegance of style or manner",
+          "meaningBn": "সপ্রতিভ আভিজাত্য, জাঁকজমক ও আত্মবিশ্বাসী ভঙ্গি",
+          "example": "The young soloist performed the demanding concerto with remarkable panache.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pandemonium",
+          "pos": "n.",
+          "definition": "Wild, noisy uproar and utter confusion",
+          "meaningBn": "তুমুল হট্টগোল ও চরম বিশৃঙ্খলা",
+          "example": "Pandemonium erupted in the market square when the runaway bull broke loose.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Paradigm",
+          "pos": "n.",
+          "definition": "A typical example, pattern, or fundamental framework of thinking in a discipline",
+          "meaningBn": "আদর্শ দৃষ্টান্ত, প্রতিমান বা মৌলিক চিন্তাকাঠামো",
+          "example": "Preventive vaccination created a new paradigm in global public health.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Paragon",
+          "pos": "n.",
+          "definition": "A person or thing regarded as a flawless model of excellence or virtue",
+          "meaningBn": "গুণের আদর্শ বা অনুপম দৃষ্টান্ত",
+          "example": "Students admired their principal as a paragon of fairness and quiet integrity.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pariah",
+          "pos": "n.",
+          "definition": "A social outcast despised and shunned by mainstream society",
+          "meaningBn": "সমাজচ্যুত, অবহেলিত বা একঘরে ব্যক্তি",
+          "example": "Exposure of illegal toxic dumping turned the company into an industry pariah.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Parochial",
+          "pos": "adj.",
+          "definition": "Having a narrow, limited, or provincial outlook concerned only with local matters",
+          "meaningBn": "সংকীর্ণমনা বা কেবল আঞ্চলিক গণ্ডিতে সীমাবদ্ধ দৃষ্টিভঙ্গি",
+          "example": "Broad university reading widens students' perspective beyond parochial assumptions.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Parsimonious",
+          "pos": "adj.",
+          "definition": "Extremely unwilling to spend money or use resources; stingy",
+          "meaningBn": "কৃপণ, ব্যয়কুণ্ঠ বা অতি-হিসেবি",
+          "example": "A parsimonious approach to laboratory upkeep ended up costing far more in broken equipment.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Paucity",
+          "pos": "n.",
+          "definition": "The presence of something only in very small, insufficient quantities; scarcity",
+          "meaningBn": "স্বল্পতা, ঘাটতি বা অভাব",
+          "example": "A paucity of reliable weather stations once hindered highland rainfall forecasting.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Peccadillo",
+          "pos": "n.",
+          "definition": "A minor, relatively trivial sin, fault, or indiscretion",
+          "meaningBn": "সামান্য দোষ বা লঘু ত্রুটি",
+          "example": "Friends affectionately forgave his harmless peccadillo of arriving five minutes late.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Penury",
+          "pos": "n.",
+          "definition": "Extreme poverty or severe financial destitution",
+          "meaningBn": "চরম দারিদ্র্য বা নিঃস্ব অবস্থা",
+          "example": "Fair crop insurance helps protect smallholder families from falling into sudden penury.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Perfidious",
+          "pos": "adj.",
+          "definition": "Deceitful, treacherous, and untrustworthy; breaking faith",
+          "meaningBn": "বিশ্বাসঘাতক, প্রতারক বা নিমকহারাম",
+          "example": "The perfidious ally secretly sold border maps to the opposing camp.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Perfunctory",
+          "pos": "adj.",
+          "definition": "Carried out with minimum effort, care, or genuine interest merely as routine",
+          "meaningBn": "দায়সারা, আনুষ্ঠানিক বা মনোযোগহীনভাবে কৃত",
+          "example": "Safety inspectors cannot afford a perfunctory check of passenger ferry lifejackets.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pernicious",
+          "pos": "adj.",
+          "definition": "Having a deeply harmful, destructive effect, especially in a gradual or subtle way",
+          "meaningBn": "অত্যন্ত ক্ষতিকর, ধ্বংসাত্মক বা অনিষ্টকর",
+          "example": "Lead paint poses a pernicious long-term hazard to young children's development.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Perspicacious",
+          "pos": "adj.",
+          "definition": "Having a ready, sharp insight into and understanding of complex things",
+          "meaningBn": "তীক্ষ্ণ বুদ্ধিসম্পন্ন, বিচক্ষণ বা দূরদর্শী",
+          "example": "A perspicacious editor spotted the flaw in the argument within seconds.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Petulant",
+          "pos": "adj.",
+          "definition": "Childishly sulky, irritable, or bad-tempered over trivial setbacks",
+          "meaningBn": "খিটখিটে, বদমেজাজি বা শিশুসুলভভাবে অসহিষ্ণু",
+          "example": "When his proposal was tabled, he walked out with a petulant scowl.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pinnacle",
+          "pos": "n.",
+          "definition": "The highest point of achievement, fame, or elevation",
+          "meaningBn": "সর্বোচ্চ চূড়া বা সাফল্যের শীর্ষবিন্দু",
+          "example": "Directing the national symphony orchestra stood as the pinnacle of her musical life.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Placate",
+          "pos": "v.",
+          "definition": "To make someone less angry or hostile; to pacify and soothe",
+          "meaningBn": "শান্ত করা, তুষ্ট করা বা রাগ প্রশমিত করা",
+          "example": "Full refunds and a prompt apology helped placate delayed passengers.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Plethora",
+          "pos": "n.",
+          "definition": "A large or excessive amount of something; an overabundance",
+          "meaningBn": "অতিপ্রাচুর্য বা প্রয়োজনের চেয়ে অতিরিক্ত সম্ভার",
+          "example": "New students face a plethora of online coding tutorials and must choose carefully.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pneumatic",
+          "pos": "adj.",
+          "definition": "Containing, filled with, or operated by compressed air or gas",
+          "meaningBn": "বায়ুচালিত, বায়ুপূর্ণ বা সংকুচিত বাতাসে চালিত",
+          "example": "Pneumatic drills broke through the concrete pavement rapidly during road repair.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Poignant",
+          "pos": "adj.",
+          "definition": "Evoking a keen, deeply touching sense of sadness, sympathy, or regret",
+          "meaningBn": "মর্মস্পর্শী, হৃদয়বিদারক বা তীব্র আবেগজাগানিয়া",
+          "example": "The soldier's handwritten letters from the front remain a poignant museum exhibit.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Posthumous",
+          "pos": "adj.",
+          "definition": "Occurring, awarded, or published after the death of the originator (e.g. a child born after its father's death)",
+          "meaningBn": "মরণোত্তর বা পিতার মৃত্যুর পর জন্মগ্রহণকারী",
+          "example": "The poet's final volume of verse won a prestigious posthumous literary prize.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pragmatic",
+          "pos": "adj.",
+          "definition": "Dealing with matters sensibly and realistically based on practical outcomes rather than theory",
+          "meaningBn": "বাস্তবমুখী, ব্যবহারিক বা প্রায়োগিক",
+          "example": "City planners took a pragmatic approach by testing dedicated bus lanes before buying new fleets.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Precarious",
+          "pos": "adj.",
+          "definition": "Not securely held or in position; dangerously uncertain and likely to collapse",
+          "meaningBn": "অনিশ্চিত, ঝুঁকিপূর্ণ বা নড়বড়ে",
+          "example": "Heavy monsoon currents undermined the bridge pier's already precarious footing.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Precedent",
+          "pos": "n.",
+          "definition": "An earlier event, legal ruling, or action serving as an example or guide for later situations",
+          "meaningBn": "পূর্বদৃষ্টান্ত বা নজির",
+          "example": "The supreme court ruling set a vital precedent protecting riverfront wetlands.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Precocious",
+          "pos": "adj.",
+          "definition": "Having developed certain abilities, talents, or maturity at an unusually early age",
+          "meaningBn": "অকালপক্ক বা বয়সের তুলনায় আগেই প্রতিভাবান",
+          "example": "The precocious nine-year-old defeated three adult masters at the regional chess open.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Premature Judgement",
+          "pos": "n.",
+          "definition": "A verdict or conclusion formed hastily before all relevant facts are known",
+          "meaningBn": "সব তথ্য জানার আগেই তড়িঘড়ি করে দেওয়া অপরিণত রায়",
+          "example": "Fair investigators avoid premature judgement until laboratory tests confirm the evidence.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Prerogative",
+          "pos": "n.",
+          "definition": "An exclusive right, privilege, or power held by a particular person or office",
+          "meaningBn": "বিশেষ অধিকার বা একচেটিয়া প্রাধিকার",
+          "example": "Granting executive clemency remains a constitutional prerogative of the head of state.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pretentious",
+          "pos": "adj.",
+          "definition": "Attempting to impress by claiming greater importance, culture, or talent than is actually possessed",
+          "meaningBn": "আত্মম্ভরী, ভানপূর্ণ বা অতিরঞ্জিত পাণ্ডিত্য-প্রদর্শনকারী",
+          "example": "Simple, honest prose communicates far better than pretentious academic buzzwords.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Prevaricate",
+          "pos": "v.",
+          "definition": "To speak evasively or ambiguously in order to avoid telling the straightforward truth",
+          "meaningBn": "সত্য এড়াতে ঘুরিয়ে-পেঁচিয়ে বা ছলনাপূর্ণ কথা বলা",
+          "example": "When asked directly about the missing funds, the witness began to prevaricate.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pristine",
+          "pos": "adj.",
+          "definition": "In its original, unspoiled condition; spotlessly clean and pure",
+          "meaningBn": "আদিম, অক্ষত, নির্মল বা সম্পূর্ণ নিখুঁত",
+          "example": "Restricted trail permits helped preserve the alpine lake in pristine clarity.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Procrastinate",
+          "pos": "v.",
+          "definition": "To delay or postpone taking action needlessly until later",
+          "meaningBn": "গড়িমসি করা বা অযথা কাজ ফেলে রাখা",
+          "example": "Students who procrastinate until the night before finals rarely retain what they cram.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Prodigal",
+          "pos": "adj. / n.",
+          "definition": "Spending money or resources recklessly and extravagantly",
+          "meaningBn": "অপব্যয়ী বা বেহিসেবিভাবে অর্থনষ্টকারী",
+          "example": "Prodigal energy waste strains national power grids during peak summer afternoons.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Prolific",
+          "pos": "adj.",
+          "definition": "Producing abundant fruit, offspring, works, or results",
+          "meaningBn": "উর্বর, ফলপ্রসূ বা বিপুল সৃজনশীল",
+          "example": "Rabindranath Tagore was an extraordinarily prolific writer across poetry, essays, songs, and drama.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Propensity",
+          "pos": "n.",
+          "definition": "An inclination or natural tendency to behave in a particular way",
+          "meaningBn": "স্বাভাবিক ঝোঁক বা প্রবণতা",
+          "example": "He has an admirable propensity for staying calm when laboratory instruments malfunction.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Prosaic",
+          "pos": "adj.",
+          "definition": "Commonplace, unromantic, and lacking poetic beauty or imagination",
+          "meaningBn": "নীরস, সাদামাটা বা কল্পনাশূন্য",
+          "example": "Behind the romantic legend of pirates lay a harsh, prosaic struggle for survival.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Prudent",
+          "pos": "adj.",
+          "definition": "Acting with or showing care, foresight, and sound judgement for the future",
+          "meaningBn": "বিচক্ষণ, দূরদর্শী ও সতর্ক",
+          "example": "Maintaining an emergency reserve fund is a prudent safeguard against sudden illness.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pugnacious",
+          "pos": "adj.",
+          "definition": "Eager or quick to argue, quarrel, or fight",
+          "meaningBn": "লড়াকু, কলহপ্রিয় বা ঝগড়াটে",
+          "example": "Despite his pugnacious debating style in parliament, he remained gracious over tea afterward.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Punctilious",
+          "pos": "adj.",
+          "definition": "Showing great attention to formal detail, correct behaviour, and punctuality",
+          "meaningBn": "খুঁটিনাটি নিয়ম ও শিষ্টাচার পালনে অতিশয় সতর্ক",
+          "example": "The punctilious host checked every seating card twice before welcoming guests.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pusillanimous",
+          "pos": "adj.",
+          "definition": "Showing a lack of courage or determination; timid and cowardly",
+          "meaningBn": "ভীরু, কাপুরুষোচিত বা দুর্বলচিত্ত",
+          "example": "Critics condemned the committee's pusillanimous refusal to address unsafe factory exits.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Quandary",
+          "pos": "n.",
+          "definition": "A state of perplexity or uncertainty over what to do in a difficult situation",
+          "meaningBn": "কিংকর্তব্যবিমূঢ় অবস্থা বা উভয়সংকট",
+          "example": "Two overlapping fellowship offers put the graduating researcher in a pleasant quandary.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Querulous",
+          "pos": "adj.",
+          "definition": "Habitually complaining in a peevish, whining, or fretful manner",
+          "meaningBn": "খিটখিটে বা সর্বদা অভিযোগকারী স্বভাবের",
+          "example": "The querulous guest found fault with the soup, the lighting, and even the background music.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Quintessence",
+          "pos": "n.",
+          "definition": "The purest, most perfect, and most concentrated example of a quality or class",
+          "meaningBn": "সর্বোৎকৃষ্ট সারবস্তু বা চরম আদর্শ রূপ",
+          "example": "Handwoven muslin was celebrated worldwide as the quintessence of Bengal textile mastery.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Quixotic",
+          "pos": "adj.",
+          "definition": "Exceedingly idealistic, romantic, and impractical in pursuit of noble aims",
+          "meaningBn": "অবাস্তব ও কল্পনাবিলাসী আদর্শবাদী",
+          "example": "Friends admired his quixotic plan to pedal an old bicycle across three continents.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Rancour",
+          "pos": "n.",
+          "definition": "Deep, long-standing bitterness, resentment, or spite",
+          "meaningBn": "দীর্ঘস্থায়ী তিক্ততা, আক্রোশ বা বিদ্বেষ",
+          "example": "Graceful sports rivals shake hands after the final whistle without a trace of rancour.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Rapport",
+          "pos": "n.",
+          "definition": "A close, harmonious relationship marked by mutual understanding and trust",
+          "meaningBn": "আন্তরিক সুসম্পর্ক বা পারস্পরিক বোঝাপড়া",
+          "example": "A warm rapport between teacher and students makes difficult subjects inviting.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Razzmatazz",
+          "pos": "n.",
+          "definition": "Noisy, flashy, extravagant activity intended to attract attention and excitement",
+          "meaningBn": "দৃষ্টি আকর্ষণের জন্য জাঁকজমকপূর্ণ হইচই ও কোলাহল",
+          "example": "Behind all the opening-night razzmatazz, the exhibition showcased serious scientific work.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Recalcitrant",
+          "pos": "adj.",
+          "definition": "Having an obstinately uncooperative attitude toward authority or discipline",
+          "meaningBn": "অবাধ্য, একগুঁয়ে ও নিয়ম মানতে অনিচ্ছুক",
+          "example": "Inspectors issued steep daily fines against recalcitrant factories that ignored emission limits.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Recant",
+          "pos": "v.",
+          "definition": "To publicly renounce or withdraw a previously held belief or statement",
+          "meaningBn": "পূর্ববর্তী মত বা বক্তব্য প্রকাশ্যে প্রত্যাহার করা",
+          "example": "Pressed to recant his astronomical findings, the scholar whispered that the earth still moves.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Recidivist",
+          "pos": "n. / adj.",
+          "definition": "A convicted criminal who repeatedly relapses into committing offences after punishment",
+          "meaningBn": "অভ্যাসগত অপরাধী বা বারবার একই অপরাধে ফিরে যাওয়া ব্যক্তি",
+          "example": "Job placement after release markedly reduces the rate of recidivist theft.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Redundant",
+          "pos": "adj.",
+          "definition": "No longer needed or useful; superfluous and repetitive",
+          "meaningBn": "অপ্রয়োজনীয়, বাহুল্য বা অতিরিক্ত",
+          "example": "Removing redundant adjectives sharpened the essay's clarity at once.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Rendezvous",
+          "pos": "n. / v.",
+          "definition": "A pre-arranged meeting at an appointed time and place, especially for troops or companions",
+          "meaningBn": "পূর্বনির্ধারিত সাক্ষাতের স্থান বা নির্ধারিত মিলনস্থল",
+          "example": "Both patrol boats reached the river island rendezvous exactly at midnight.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Reparation",
+          "pos": "n.",
+          "definition": "The making of amends or compensation for a wrong or injury, especially paid after war",
+          "meaningBn": "ক্ষতিপূরণ বা অন্যায়ের প্রতিকার",
+          "example": "The court ordered full financial reparation to families displaced by illegal dredging.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Rescind",
+          "pos": "v.",
+          "definition": "To officially revoke, cancel, or repeal a law, order, or agreement",
+          "meaningBn": "কোনো আদেশ, আইন বা সিদ্ধান্ত আনুষ্ঠানিকভাবে বাতিল করা",
+          "example": "Following public review, the transit board voted to rescind the fare surcharge.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Resilient",
+          "pos": "adj.",
+          "definition": "Able to recover quickly and bounce back from misfortune, shock, or damage",
+          "meaningBn": "স্থিতিস্থাপক বা বিপর্যয় কাটিয়ে দ্রুত ঘুরে দাঁড়াতে সক্ষম",
+          "example": "Coastal communities built resilient cyclone shelters capable of withstanding severe winds.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Reticence",
+          "pos": "n.",
+          "definition": "The quality of being reserved, restrained, or unwilling to speak freely",
+          "meaningBn": "মিতভাষিতা বা মনের কথা গোপন রাখার প্রবণতা",
+          "example": "Her habitual reticence masked a sharp sense of humour.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Retrospect",
+          "pos": "n.",
+          "definition": "A survey or review of past events and times from a later standpoint",
+          "meaningBn": "অতীত পর্যালোচনা বা পশ্চাদ্‌দৃষ্টি",
+          "example": "In retrospect, delaying the field trip for clearer weather was the wisest decision.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Sadism",
+          "pos": "n.",
+          "definition": "The tendency to derive pleasure from inflicting physical or mental pain on others",
+          "meaningBn": "ধর্ষকাম বা অন্যকে কষ্ট দিয়ে আনন্দ পাওয়ার বিকৃত প্রবণতা",
+          "example": "Civilized legal codes treat deliberate torture and sadism as grave abuses.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sagacious",
+          "pos": "adj.",
+          "definition": "Having keen mental discernment, sound practical judgement, and wisdom",
+          "meaningBn": "বিচক্ষণ, প্রজ্ঞাবান ও দূরদর্শী",
+          "example": "The elder's sagacious counsel prevented a bitter split within the guild.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Salubrious",
+          "pos": "adj.",
+          "definition": "Health-giving, clean, and pleasant to live in",
+          "meaningBn": "স্বাস্থ্যকর বা মনোরম",
+          "example": "Fresh pine breezes made the hillside town a salubrious retreat from summer heat.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Sanctimonious",
+          "pos": "adj.",
+          "definition": "Making an insincere, self-righteous show of being morally superior or pious",
+          "meaningBn": "ভণ্ড ধার্মিকতা বা লোক-দেখানো নীতিবাগীশতা",
+          "example": "Listeners saw right through his sanctimonious lecture about thrift while he wasted public money.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Sanguine",
+          "pos": "adj.",
+          "definition": "Cheerfully optimistic and confident, especially in a difficult situation",
+          "meaningBn": "আশাবাদী, প্রফুল্ল ও আত্মবিশ্বাসী",
+          "example": "Despite tight deadlines, the engineering lead remained sanguine about meeting the launch date.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Sardonic",
+          "pos": "adj.",
+          "definition": "Grimly mocking, cynical, or bitterly sarcastic",
+          "meaningBn": "বিদ্রূপাত্মক, শ্লেষপূর্ণ বা তিক্ত হাস্যকর",
+          "example": "She offered a sardonic smile when the broken elevator posted an 'Out of Order' sign yet again.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Scourge",
+          "pos": "n. / v.",
+          "definition": "A person or thing that causes widespread suffering, ruin, or affliction",
+          "meaningBn": "ভয়াবহ অভিশাপ, দুর্ভোগ বা বিপদের কারণ",
+          "example": "Clean sanitation and vaccination campaigns helped eliminate the ancient scourge of smallpox.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Scrupulous",
+          "pos": "adj.",
+          "definition": "Diligent, thorough, and guided by strict moral honesty and attention to detail",
+          "meaningBn": "অতিশয় সৎ, বিবেকবান ও খুঁতখুঁতে",
+          "example": "Scientists must remain scrupulous when recording raw measurements, never omitting outliers.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Serendipity",
+          "pos": "n.",
+          "definition": "The occurrence of finding valuable, pleasant things unexpectedly by happy chance",
+          "meaningBn": "সৌভাগ্যজনক আকস্মিক প্রাপ্তি বা অপ্রত্যাশিত শুভ আবিষ্কার",
+          "example": "Alexander Fleming's discovery of penicillin is a celebrated triumph of scientific serendipity.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Servile",
+          "pos": "adj.",
+          "definition": "Excessively willing to serve, obey, or flatter others; slavishly submissive",
+          "meaningBn": "দাসসুলভ, আত্মসম্মানহীন বা তোষামুদে",
+          "example": "Independent journalism requires principled inquiry rather than servile praise.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sinecure",
+          "pos": "n.",
+          "definition": "An office or position that pays a comfortable salary yet requires little or no actual work",
+          "meaningBn": "কর্মহীন বেতনভুক্ত আরামের পদ",
+          "example": "Reformers abolished dozens of political sinecures to fund rural clinic nurses instead.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Slander",
+          "pos": "n. / v.",
+          "definition": "The action or crime of making a false spoken statement damaging to a person's reputation",
+          "meaningBn": "মৌখিক মানহানি বা মিথ্যা অপবাদ",
+          "example": "Repeating unverified gossip in public speeches can expose a speaker to slander suits.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Solo",
+          "pos": "n. / adj. / adv.",
+          "definition": "A musical piece or performance sung or played by one person alone; done unaided",
+          "meaningBn": "একক সংগীত বা এককভাবে সম্পন্ন",
+          "example": "The young flutist earned a standing ovation for her opening solo.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sophisticated",
+          "pos": "adj.",
+          "definition": "Worldly-wise, refined, and complex, having broad experience and cultivated taste",
+          "meaningBn": "অভিজ্ঞ, মার্জিত, সূক্ষ্ম ও জটিল প্রযুক্তিসম্পন্ন",
+          "example": "Modern satellites carry sophisticated optical sensors capable of tracking soil moisture.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Soporific",
+          "pos": "adj. / n.",
+          "definition": "Tending to induce drowsiness or sleep",
+          "meaningBn": "নিদ্রা উদ্রেককারী বা ঘুম পাড়ায় এমন",
+          "example": "The lecturer's monotonous drone had a thoroughly soporific effect on the afternoon class.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Spartan",
+          "pos": "adj.",
+          "definition": "Marked by strict simplicity, self-discipline, and deliberate absence of comfort or luxury",
+          "meaningBn": "অতি সাধারণ, আরামহীন ও কঠোর শৃঙ্খলাপরায়ণ",
+          "example": "Mountaineers slept in spartan stone huts along the high alpine pass.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Specious",
+          "pos": "adj.",
+          "definition": "Superficially plausible and seemingly right, yet actually false or misleading",
+          "meaningBn": "আপাতদৃষ্টিতে সত্য মনে হলেও আসলে ভ্রান্ত বা চাতুর্যপূর্ণ",
+          "example": "Fact-checkers dismantled the advertisement's specious claim about instant weight loss.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sporadic",
+          "pos": "adj.",
+          "definition": "Occurring at irregular intervals or only in a few scattered places",
+          "meaningBn": "বিক্ষিপ্ত বা মাঝে মাঝে অনিয়মিতভাবে ঘটা",
+          "example": "After the main squall passed, only sporadic showers lingered over the hills.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Spurious",
+          "pos": "adj.",
+          "definition": "Not genuine, authentic, or true; false and forged",
+          "meaningBn": "ভেজাল, কৃত্রিম, জাল বা ভিত্তিহীন",
+          "example": "Historians rejected the medieval parchment as a spurious nineteenth-century forgery.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Stalemate",
+          "pos": "n.",
+          "definition": "A situation in which neither side can win or make progress; a complete deadlock",
+          "meaningBn": "অচলাবস্থা বা জয়-পরাজয়হীন সমাপ্তি",
+          "example": "Five rounds of negotiations ended in a stalemate until an outside mediator stepped in.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Stigma",
+          "pos": "n.",
+          "definition": "A mark of social disgrace or unfair shame associated with a condition or circumstance",
+          "meaningBn": "সামাজিক কলঙ্ক বা কুসংস্কারজনিত অসম্মান",
+          "example": "Public awareness campaigns help remove unfair social stigma around seeking mental healthcare.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Stoicism",
+          "pos": "n.",
+          "definition": "Calm endurance of pain or hardship without displaying feelings or complaint",
+          "meaningBn": "সুখ-দুঃখে অবিচল ধৈর্য ও সংযম",
+          "example": "She bore months of arduous physical therapy with quiet stoicism.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Stringent",
+          "pos": "adj.",
+          "definition": "Strict, precise, and exacting in rules, regulations, or financial requirements",
+          "meaningBn": "কঠোর, কড়াকড়ি বা অনমনীয়",
+          "example": "Pharmaceutical manufacturers must satisfy stringent sterility inspections before shipping vials.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Stupor",
+          "pos": "n.",
+          "definition": "A state of near-unconsciousness or dazed insensibility caused by shock, fever, or intoxicants",
+          "meaningBn": "তন্দ্রাচ্ছন্ন অসাড় অবস্থা বা সংজ্ঞাহীনতা",
+          "example": "Exhausted from heatstroke, the lost hiker was found sitting in a dazed stupor.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Subterfuge",
+          "pos": "n.",
+          "definition": "Deceit or a clever trick used in order to achieve one's goal or evade something",
+          "meaningBn": "ছলচাতুরী, ছদ্মকৌশল বা প্রতারণা",
+          "example": "No dishonest subterfuge can disguise missing signatures on an official deed.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Succinct",
+          "pos": "adj.",
+          "definition": "Briefly and clearly expressed without wasted words",
+          "meaningBn": "সংক্ষিপ্ত ও সুস্পষ্ট",
+          "example": "A succinct two-paragraph executive summary opens the lengthy engineering report.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Supercilious",
+          "pos": "adj.",
+          "definition": "Behaving or looking as though one thinks oneself superior to others; haughty",
+          "meaningBn": "উদ্ধত, দাম্ভিক বা অন্যকে তুচ্ছজ্ঞানকারী",
+          "example": "The clerk's supercilious sneer discouraged newcomers from asking simple directions.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Superfluous",
+          "pos": "adj.",
+          "definition": "Unnecessary, especially through being more than enough",
+          "meaningBn": "অতিরিক্ত, অপ্রয়োজনীয় বা বাহুল্য",
+          "example": "Good prose trims every superfluous adverb so strong verbs carry the sentence.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Supernatural",
+          "pos": "adj. / n.",
+          "definition": "Attributed to a force beyond scientific understanding or the laws of nature",
+          "meaningBn": "অলৌকিক বা প্রাকৃতিক নিয়মের অতীত",
+          "example": "Gothic tales frequently blend psychological suspense with eerie supernatural motifs.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Surreptitious",
+          "pos": "adj.",
+          "definition": "Kept secret, especially because it would not be approved of; stealthy",
+          "meaningBn": "লুকানো, গোপন বা চুপিচুপি কৃত",
+          "example": "He cast a surreptitious glance at his wristwatch during the long ceremony.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Synergy",
+          "pos": "n.",
+          "definition": "The interaction of two or more agents producing a combined effect greater than the sum of their separate effects",
+          "meaningBn": "সম্মিলিত কর্মশক্তি বা যৌথ প্রচেষ্টায় বাড়তি সুফল",
+          "example": "Close synergy between university labs and local clinics accelerated diagnostic kit testing.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Taboo",
+          "pos": "n. / adj.",
+          "definition": "A social or religious custom prohibiting or restricting a particular practice or topic",
+          "meaningBn": "সামাজিক বা ধর্মীয়ভাবে নিষিদ্ধ বিষয় বা প্রথা",
+          "example": "Open educational workshops help break silence around once-taboo public health topics.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Tacit",
+          "pos": "adj.",
+          "definition": "Understood or implied without being stated openly in words",
+          "meaningBn": "নীরব, অব্যক্ত বা অলিখিতভাবে সম্মত",
+          "example": "By nodding calmly and stepping aside, the senior judge gave tacit approval to proceed.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Tantamount",
+          "pos": "adj.",
+          "definition": "Equivalent in seriousness, effect, or value to something else",
+          "meaningBn": "সমান্তরাল, সমতুল্য বা কার্যত একই রকম",
+          "example": "Remaining silent while witnessing an injustice can feel tantamount to endorsing it.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Telepathy",
+          "pos": "n.",
+          "definition": "The supposed communication of thoughts or feelings directly from one mind to another without speech",
+          "meaningBn": "অন্যের মনের কথা বা অনুভূতি দূর থেকে সরাসরি বুঝে নেওয়ার ক্ষমতা",
+          "example": "Twin sisters joked about telepathy whenever they picked up the phone to call at the exact same second.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Temperate",
+          "pos": "adj.",
+          "definition": "Mild-mannered and self-restrained; or a climate free from extreme heat or cold",
+          "meaningBn": "সংযত, শান্তস্বভাব বা নাতিশীতোষ্ণ",
+          "example": "Measured, temperate debate helps divided committees discover practical common ground.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Tenacious",
+          "pos": "adj.",
+          "definition": "Holding firmly to something; persistent, determined, and slow to give up",
+          "meaningBn": "নাছোড়বান্দা, দৃঢ়প্রতিজ্ঞ বা শক্তভাবে আঁকড়ে থাকা",
+          "example": "Her tenacious memory for historical dates amazed everyone on the quiz team.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Terse",
+          "pos": "adj.",
+          "definition": "Sparing in the use of words; brief, concise, and sometimes brusque",
+          "meaningBn": "অতি সংক্ষিপ্ত ও কাটছাঁট বক্তব্যপূর্ণ",
+          "example": "The captain sent a terse three-word telegram confirming safe arrival at port.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Tirade",
+          "pos": "n.",
+          "definition": "A long, angry speech of sharp criticism or accusation",
+          "meaningBn": "দীর্ঘ ক্রুদ্ধ তিরস্কার বা গালমন্দপূর্ণ বক্তৃতা",
+          "example": "The manager listened patiently through the customer's tirade before resolving the billing mix-up.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Torpor",
+          "pos": "n.",
+          "definition": "A state of physical or mental inactivity, numbness, and sluggish lethargy",
+          "meaningBn": "জড়তা, অসাড়তা বা গভীর আলস্য",
+          "example": "Midday summer heat plunged the quiet afternoon courtyard into drowsy torpor.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Tribute",
+          "pos": "n.",
+          "definition": "An act, statement, or gift intended to show gratitude, respect, or admiration",
+          "meaningBn": "শ্রদ্ধার্ঘ্য বা সম্মানসূচক প্রশংসা",
+          "example": "Former pupils paid heartfelt tribute to the retiring mathematics teacher.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Trite",
+          "pos": "adj.",
+          "definition": "Lacking originality or freshness; dull and overused",
+          "meaningBn": "গতানুগতিক, মামুলি বা অতি-ব্যবহারে জীর্ণ",
+          "example": "Avoid trite opening sentences when writing persuasive scholarship statements.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Truculent",
+          "pos": "adj.",
+          "definition": "Eager or quick to argue or fight; defiantly aggressive",
+          "meaningBn": "কলহপ্রিয়, উগ্র বা আক্রমণাত্মক",
+          "example": "Security staff calmed the truculent spectator before a scuffle could break out.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Turpitude",
+          "pos": "n.",
+          "definition": "Depraved, wicked, or deeply shameful behaviour",
+          "meaningBn": "নীচতা, নৈতিক অধঃপতন বা ঘৃণ্য আচরণ",
+          "example": "Embezzling disaster-relief funds represents a grave act of moral turpitude.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ubiquitous",
+          "pos": "adj.",
+          "definition": "Present, appearing, or found everywhere simultaneously",
+          "meaningBn": "সর্বব্যাপী বা সর্বত্র বিদ্যমান",
+          "example": "QR payment stickers have become ubiquitous across urban tea stalls and bookshops.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ultimatum",
+          "pos": "n.",
+          "definition": "A final demand or statement of terms whose rejection will end negotiations or trigger retaliation",
+          "meaningBn": "চরমপত্র বা চূড়ান্ত সময়সীমাযুক্ত শর্ত",
+          "example": "Management issued an ultimatum requiring strikers to resume talks by Friday noon.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Umbrage",
+          "pos": "n.",
+          "definition": "Offence, annoyance, or resentment taken at a perceived slight",
+          "meaningBn": "অপমানবোধ, ক্ষোভ বা মনঃক্ষুণ্ণতা",
+          "example": "He took undue umbrage at a well-meaning suggestion about shortening his slides.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Unequivocal",
+          "pos": "adj.",
+          "definition": "Leaving no doubt; completely clear, explicit, and unambiguous",
+          "meaningBn": "সুস্পষ্ট, দ্ব্যর্থহীন বা সংশয়মুক্ত",
+          "example": "The safety board issued an unequivocal warning against overloading passenger ferries.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Unprecedented",
+          "pos": "adj.",
+          "definition": "Never done, seen, or known before; having no previous example",
+          "meaningBn": "অভূতপূর্ব বা নজিরবিহীন",
+          "example": "Coordinated solar deployment achieved unprecedented clean-energy output this summer.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Unsociable",
+          "pos": "adj.",
+          "definition": "Not enjoying or seeking the company of other people; aloof",
+          "meaningBn": "অমিশুক বা জনসঙ্গ এড়িয়ে চলা স্বভাবের",
+          "example": "Staying cooped up indoors for weeks made him appear rather unsociable to neighbours.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Unwavering",
+          "pos": "adj.",
+          "definition": "Steady, firm, and resolute; not faltering or weakening",
+          "meaningBn": "অবিচল, দৃঢ়সংকল্প বা দ্বিধাহীন",
+          "example": "Her unwavering dedication to girls' literacy inspired donations from across the district.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Urbane",
+          "pos": "adj.",
+          "definition": "Suave, courteous, polished, and refined in manners",
+          "meaningBn": "নাগরিক ও মার্জিত রুচিসম্পন্ন বা শিষ্টাচারী",
+          "example": "With urbane charm, the host welcomed visiting scholars from twelve countries.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Vacillate",
+          "pos": "v.",
+          "definition": "To waver indecisively between different opinions or courses of action",
+          "meaningBn": "সিদ্ধান্তহীনতায় দোলাচল করা বা ইতস্তত করা",
+          "example": "Leaders who vacillate during emergencies lose public confidence quickly.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Valediction",
+          "pos": "n.",
+          "definition": "The action of saying farewell, or a formal farewell speech or address",
+          "meaningBn": "বিদায়সম্ভাষণ বা বিদায়ী ভাষণ",
+          "example": "The graduating class captain delivered a warm valediction thanking parents and teachers.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Vapid",
+          "pos": "adj.",
+          "definition": "Offering nothing stimulating or challenging; bland, dull, and lifeless",
+          "meaningBn": "নীরস, পানসে বা প্রাণহীন",
+          "example": "Critics panned the sequel for trading sharp dialogue for vapid clichés.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Venal",
+          "pos": "adj.",
+          "definition": "Willing to accept bribes and act corruptly for money or personal gain",
+          "meaningBn": "অর্থলোলুপ বা ঘুষখোর",
+          "example": "Strict procurement audits help root out venal officials from public works.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Venerate",
+          "pos": "v.",
+          "definition": "To regard with deep respect, awe, and reverence",
+          "meaningBn": "গভীর শ্রদ্ধা বা ভক্তি করা",
+          "example": "Scholars across generations venerate the pioneers who preserved folk manuscripts.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Venial",
+          "pos": "adj.",
+          "definition": "Describing a fault or offence that is slight, minor, and easily pardonable",
+          "meaningBn": "ক্ষমার্হ বা সামান্য ও লঘু ত্রুটি",
+          "example": "Forgetting to staple the cover page is a venial oversight compared with falsifying data.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Veracity",
+          "pos": "n.",
+          "definition": "Conformity to facts; habitual truthfulness and accuracy",
+          "meaningBn": "সত্যবাদিতা বা তথ্যের যথার্থতা",
+          "example": "Editors verify primary documents to establish the veracity of every historical quote.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Versatile",
+          "pos": "adj.",
+          "definition": "Able to adapt or be adapted cleanly to many different functions, subjects, or activities",
+          "meaningBn": "বহুমুখী প্রতিভা বা বহুবিধ কাজে সক্ষম",
+          "example": "Bamboo is an extraordinarily versatile material used in housing, bridges, and fine crafts.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Vicarious",
+          "pos": "adj.",
+          "definition": "Experienced secondhand in the imagination through the feelings or actions of another person",
+          "meaningBn": "অন্যের অভিজ্ঞতা বা অনুভূতির মাধ্যমে পরোক্ষভাবে অনুভূত",
+          "example": "Reading travelogues offers a vivid vicarious thrill of sailing across polar seas.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Vicissitude",
+          "pos": "n.",
+          "definition": "A natural change or sudden alteration of circumstances or fortune, typically unwelcome",
+          "meaningBn": "জীবনের উত্থান-পতন বা ভাগ্যের পরিবর্তন",
+          "example": "Strong family ties sustained them through all the economic vicissitudes of a long career.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Vilify",
+          "pos": "v.",
+          "definition": "To speak or write about someone in an abusively disparaging, defamatory manner",
+          "meaningBn": "নিন্দা করা, কুৎসা রটানো বা হেয় প্রতিপন্ন করা",
+          "example": "Healthy civic debate critiques policies without stooping to vilify opponents personally.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Vindicate",
+          "pos": "v.",
+          "definition": "To clear someone of blame or suspicion, or prove a disputed claim right",
+          "meaningBn": "দোষমুক্ত প্রমাণ করা বা নিজের যুক্তি সত্য বলে প্রতিষ্ঠা করা",
+          "example": "Archival weather readings finally vindicated the engineer's early flood warning.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Vindictive",
+          "pos": "adj.",
+          "definition": "Having or showing a strong, unreasoning desire for revenge",
+          "meaningBn": "প্রতিহিংসাপরায়ণ বা প্রতিশোধকামী",
+          "example": "Fair disciplinary boards act objectively without any vindictive bias.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Vitriolic",
+          "pos": "adj.",
+          "definition": "Filled with bitter, scorching malice and cruel criticism",
+          "meaningBn": "বিষাক্ত, তীব্র কটু বা ঝাঁঝালো বিদ্বেষপূর্ণ",
+          "example": "Moderation rules ban vitriolic personal attacks from academic discussion forums.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Vortex",
+          "pos": "n.",
+          "definition": "A whirling mass of fluid or air, especially a whirlpool or whirlwind drawing things inward",
+          "meaningBn": "ঘূর্ণিপাক বা বায়ু-জলের তীব্র ঘূর্ণাবর্ত",
+          "example": "Fallen leaves spiralled upward inside a sudden dusty afternoon vortex.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Wary",
+          "pos": "adj.",
+          "definition": "Feeling or showing caution about possible dangers or hidden traps",
+          "meaningBn": "সতর্ক, সজাগ বা সাবধান",
+          "example": "Experienced hikers stay wary of loose slate along steep monsoon trails.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Watershed",
+          "pos": "n.",
+          "definition": "A critical turning point in history or events; geographically, a ridge dividing river basins",
+          "meaningBn": "গুরুত্বপূর্ণ মোড় বা সন্ধিক্ষণ, অথবা জলবিভাজিকা",
+          "example": "Rural electrification marked a major economic watershed for cottage workshops.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Whimsical",
+          "pos": "adj.",
+          "definition": "Playfully quaint, fanciful, or unpredictable in humour or design",
+          "meaningBn": "খেয়ালি, কৌতুকপূর্ণ বা অদ্ভুত সুন্দর",
+          "example": "Children loved the book's whimsical drawings of teacups sailing across clouds.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Wick",
+          "pos": "n.",
+          "definition": "The braided strip of cotton thread in the centre of a candle or oil lamp that draws up fuel",
+          "meaningBn": "মোমবাতি বা প্রদীপের সলতে",
+          "example": "Trimming a candle wick slightly prevents dark soot and gives a steadier flame.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Wink",
+          "pos": "v. / n.",
+          "definition": "To close and open one eye briefly as a playful signal, greeting, or hint",
+          "meaningBn": "ইশারায় অল্প সময়ের জন্য এক চোখ টিপে বন্ধ করা",
+          "example": "Grandfather gave a quiet wink to let the children know the surprise dessert was ready.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Wistful",
+          "pos": "adj.",
+          "definition": "Having or showing a feeling of quiet, gentle longing or tender regret",
+          "meaningBn": "বিষাদময় আকাঙ্ক্ষা বা মৃদু স্মৃতিকাতর",
+          "example": "She cast a wistful look back at the red-brick college gates before boarding the train.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Zeal",
+          "pos": "n.",
+          "definition": "Great energy, passion, and enthusiastic devotion in pursuit of a cause or objective",
+          "meaningBn": "প্রবল উৎসাহ, উদ্দীপনা বা একাগ্র নিষ্ঠা",
+          "example": "Young volunteers tackled the riverfront cleanup with infectious energy and zeal.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Zenith",
+          "pos": "n.",
+          "definition": "The highest point reached by a celestial body, or the peak of power and success",
+          "meaningBn": "সর্বোচ্চ শিখর, চরম উন্নতি বা মধ্যগগন",
+          "example": "Bengal muslin weaving reached its artistic zenith during the seventeenth century.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Zephyr",
+          "pos": "n.",
+          "definition": "A soft, gentle, mild breeze",
+          "meaningBn": "মৃদু, কোমল ও স্নিগ্ধ বাতাস বা সমীরণ",
+          "example": "A cool evening zephyr stirred the curtains above the quiet river terrace.",
+          "isCoreExam": false
+        }
+      ]
+    }
+  ]
+}

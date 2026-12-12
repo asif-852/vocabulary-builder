@@ -1,0 +1,1350 @@
+{
+  "genreId": "study_science",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Anthropology",
+        "mcq": {
+          "sentenceWithBlank": "The study of mankind",
+          "options": [
+            "Elocution",
+            "Physiology",
+            "Anatomy",
+            "Anthropology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Archaeology",
+        "mcq": {
+          "sentenceWithBlank": "The study of ancient societies",
+          "options": [
+            "Anthropology",
+            "Archaeology",
+            "History",
+            "Ethnology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Ethnology",
+        "mcq": {
+          "sentenceWithBlank": "The comparative study of the cultures and traits of different human peoples",
+          "options": [
+            "Entomology",
+            "Etymology",
+            "Ornithology",
+            "Ethnology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Genealogy",
+        "mcq": {
+          "sentenceWithBlank": "The study and tracing of family ancestries and lineages over generations",
+          "options": [
+            "Genealogy",
+            "Geology",
+            "Chronology",
+            "Demography"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Chronology",
+        "mcq": {
+          "sentenceWithBlank": "A record of the order in which a series of events happened is _____.",
+          "options": [
+            "Cosmology",
+            "Chronology",
+            "Typography",
+            "Chronocity"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Etymology",
+        "mcq": {
+          "sentenceWithBlank": "_____ is the science of the origin and history of words.",
+          "options": [
+            "Etymology",
+            "Phonetics",
+            "Rhetoric",
+            "Prosody"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Philology",
+        "mcq": {
+          "sentenceWithBlank": "Study of language is _____.",
+          "options": [
+            "Philosophy",
+            "Philology",
+            "Theology",
+            "Anthropology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Lexicography",
+        "mcq": {
+          "sentenceWithBlank": "The art and practice of compiling, writing, and editing dictionaries",
+          "options": [
+            "Calligraphy",
+            "Epigraphy",
+            "Lexicography",
+            "Cartography"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Semantics",
+        "mcq": {
+          "sentenceWithBlank": "The branch of linguistics concerned with the meanings of words and sentences",
+          "options": [
+            "Syntax",
+            "Semantics",
+            "Phonetics",
+            "Etymology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pedagogy",
+        "mcq": {
+          "sentenceWithBlank": "The profession of teaching is _____.",
+          "options": [
+            "Pedagogy",
+            "Teachership",
+            "Linguistic",
+            "History"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Horticulture",
+        "mcq": {
+          "sentenceWithBlank": "The study or activity of growing garden plants",
+          "options": [
+            "Agriculture",
+            "Apiculture",
+            "Horticulture",
+            "Viniculture"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Apiculture",
+        "mcq": {
+          "sentenceWithBlank": "The keeping and scientific management of honeybees",
+          "options": [
+            "Aviculture",
+            "Sericulture",
+            "Horticulture",
+            "Apiculture"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Sericulture",
+        "mcq": {
+          "sentenceWithBlank": "The rearing of silkworms for the production of raw silk",
+          "options": [
+            "Apiculture",
+            "Pisciculture",
+            "Viticulture",
+            "Sericulture"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Pisciculture",
+        "mcq": {
+          "sentenceWithBlank": "The words fish, feed and pond all have something to do with _____.",
+          "options": [
+            "Poultry farming",
+            "Horticulture",
+            "Sericulture",
+            "Pisciculture"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Viticulture / Viniculture",
+        "mcq": {
+          "sentenceWithBlank": "The cultivation and harvesting of grapevines, especially for winemaking",
+          "options": [
+            "Horticulture",
+            "Arboriculture",
+            "Agronomy",
+            "Viticulture / Viniculture"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Calligraphy",
+        "mcq": {
+          "sentenceWithBlank": "Pertaining to handwriting as an artistic expression is _____.",
+          "options": [
+            "Cacophony",
+            "Callipygian",
+            "Calligraphy",
+            "Graphology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Cartography",
+        "mcq": {
+          "sentenceWithBlank": "The science and practice of drawing and compiling maps",
+          "options": [
+            "Calligraphy",
+            "Cartography",
+            "Epigraphy",
+            "Lexicography"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Graphology",
+        "mcq": {
+          "sentenceWithBlank": "The study of handwriting, especially as a guide to character or authenticity",
+          "options": [
+            "Graphology",
+            "Calligraphy",
+            "Epigraphy",
+            "Cryptography"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Numismatics",
+        "mcq": {
+          "sentenceWithBlank": "The study or collection of coins, banknotes, and medals",
+          "options": [
+            "Philately",
+            "Numismatics",
+            "Archaeology",
+            "Epigraphy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Philately",
+        "mcq": {
+          "sentenceWithBlank": "The collection and study of postage stamps and postal history",
+          "options": [
+            "Numismatics",
+            "Philately",
+            "Calligraphy",
+            "Chronology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Entomology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of insects",
+          "options": [
+            "Ornithology",
+            "Etymology",
+            "Ichthyology",
+            "Entomology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Ornithology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of birds",
+          "options": [
+            "Entomology",
+            "Herpetology",
+            "Ornithology",
+            "Aviculture"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ecology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of biology studying relationships between organisms and their environment",
+          "options": [
+            "Geology",
+            "Taxonomy",
+            "Ethology",
+            "Ecology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Seismology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of earthquakes and elastic waves through the earth",
+          "options": [
+            "Seismology",
+            "Volcanology",
+            "Meteorology",
+            "Geology"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Meteorology",
+        "mcq": {
+          "sentenceWithBlank": "Study of weather is called _____.",
+          "options": [
+            "Hydrology",
+            "Ecology",
+            "Petrology",
+            "Meteorology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Anatomy",
+        "mcq": {
+          "sentenceWithBlank": "Give one word for science of the structure of animal bodies.",
+          "options": [
+            "Biology",
+            "Psychology",
+            "Physiology",
+            "Anatomy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Physiology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of biology dealing with the normal functions of living organisms",
+          "options": [
+            "Anatomy",
+            "Pathology",
+            "Psychology",
+            "Physiology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Genetics",
+        "mcq": {
+          "sentenceWithBlank": "The science of heredity is _____.",
+          "options": [
+            "Pathology",
+            "Genetics",
+            "Haematology",
+            "Orthopaedics"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Geriatrics",
+        "mcq": {
+          "sentenceWithBlank": "The branch of science which deals with the problems of the old",
+          "options": [
+            "Oncology",
+            "Geriatrics",
+            "Obstetrics",
+            "Endocrinology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Psychiatry",
+        "mcq": {
+          "sentenceWithBlank": "The study and treatment of mental illness",
+          "options": [
+            "Psychology",
+            "Psychosis",
+            "Psychiatry",
+            "Psycholinguistics"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Astronomy",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of celestial bodies, space, and the physical universe",
+          "options": [
+            "Astronomy",
+            "Astrology",
+            "Cosmology",
+            "Meteorology"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Astrology",
+        "mcq": {
+          "sentenceWithBlank": "The study of the supposed influence of stars and planets on human destiny",
+          "options": [
+            "Astronomy",
+            "Cosmology",
+            "Mythology",
+            "Astrology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Theology",
+        "mcq": {
+          "sentenceWithBlank": "The study of religion is _____.",
+          "options": [
+            "Phonology",
+            "Etymology",
+            "Theology",
+            "Morphology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Phrenology",
+        "mcq": {
+          "sentenceWithBlank": "The science of judging a person's character, capabilities etc. from an examination of the shape of his skull.",
+          "options": [
+            "Anthropology",
+            "Physiology",
+            "Phrenology",
+            "Morphology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Kinetics",
+        "mcq": {
+          "sentenceWithBlank": "Science dealing with the behaviour of bodies in motion is called _____.",
+          "options": [
+            "Statics",
+            "Semantics",
+            "Kinetics",
+            "Mnemonics"
+          ],
+          "correctIndex": 2
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Arboriculture",
+        "mcq": {
+          "sentenceWithBlank": "The planting and care of woody plants, especially trees, is known as _____.",
+          "options": [
+            "Arboriculture",
+            "Husbandry",
+            "Pisciculture",
+            "Aquaculture"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Aviculture",
+        "mcq": {
+          "sentenceWithBlank": "The keeping, breeding, and care of birds, especially ornamental species",
+          "options": [
+            "Aviculture",
+            "Apiculture",
+            "Ornithology",
+            "Pisciculture"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Aquaculture",
+        "mcq": {
+          "sentenceWithBlank": "The controlled cultivation of aquatic plants and breeding of shellfish or fish",
+          "options": [
+            "Aquaculture",
+            "Agriculture",
+            "Hydrology",
+            "Oceanography"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Geology",
+        "mcq": {
+          "sentenceWithBlank": "The science dealing with the earth's physical structure, rocks, and history",
+          "options": [
+            "Genealogy",
+            "Geology",
+            "Geography",
+            "Meteorology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Hydrology",
+        "mcq": {
+          "sentenceWithBlank": "The science dealing with the properties and circulation of water on earth",
+          "options": [
+            "Hydrology",
+            "Oceanography",
+            "Meteorology",
+            "Geology"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Palaeontology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of science concerned with fossil animals and plants",
+          "options": [
+            "Archaeology",
+            "Palaeography",
+            "Palaeontology",
+            "Petrology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Petrology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of geology that studies the origin and composition of rocks",
+          "options": [
+            "Palaeontology",
+            "Metallurgy",
+            "Seismology",
+            "Petrology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Oceanography",
+        "mcq": {
+          "sentenceWithBlank": "The science dealing with the physical and biological properties of the seas",
+          "options": [
+            "Hydrology",
+            "Aquaculture",
+            "Oceanography",
+            "Meteorology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Cosmology",
+        "mcq": {
+          "sentenceWithBlank": "The science of the origin, structure, and evolution of the universe",
+          "options": [
+            "Astronomy",
+            "Astrology",
+            "Chronology",
+            "Cosmology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Exobiology",
+        "mcq": {
+          "sentenceWithBlank": "Study of life in outer space is known as _____.",
+          "options": [
+            "Exobiology",
+            "Endobiology",
+            "Enterobiology",
+            "Neobiology"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Epigraphy",
+        "mcq": {
+          "sentenceWithBlank": "The study and interpretation of ancient inscriptions carved on stone or metal",
+          "options": [
+            "Epigraphy",
+            "Palaeography",
+            "Calligraphy",
+            "Cartography"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Palaeography",
+        "mcq": {
+          "sentenceWithBlank": "The study of ancient writing systems and deciphering of historical manuscripts",
+          "options": [
+            "Epigraphy",
+            "Palaeontology",
+            "Palaeography",
+            "Calligraphy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Cryptography",
+        "mcq": {
+          "sentenceWithBlank": "The art and science of writing or solving secret codes",
+          "options": [
+            "Calligraphy",
+            "Graphology",
+            "Cartography",
+            "Cryptography"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Phonetics",
+        "mcq": {
+          "sentenceWithBlank": "The study of the physical sounds produced by the human voice in speech",
+          "options": [
+            "Semantics",
+            "Phonetics",
+            "Syntax",
+            "Etymology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Syntax",
+        "mcq": {
+          "sentenceWithBlank": "In English grammar, _____ deals with formation of sentences.",
+          "options": [
+            "Morphology",
+            "Etymology",
+            "Syntax",
+            "Semantics"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Psychology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of the human mind, emotions, and behaviour",
+          "options": [
+            "Psychiatry",
+            "Psychology",
+            "Physiology",
+            "Sociology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Psychotherapy",
+        "mcq": {
+          "sentenceWithBlank": "What is the general term for psychological treatment?",
+          "options": [
+            "Psychology",
+            "Psychopathy",
+            "Psychotherapy",
+            "Psychoanalysis"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Psychoanalysis",
+        "mcq": {
+          "sentenceWithBlank": "A method of investigating unconscious mental processes and therapy",
+          "options": [
+            "Psychiatry",
+            "Phrenology",
+            "Psychoanalysis",
+            "Pathology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Sociology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of human communities, institutions, and collective behaviour",
+          "options": [
+            "Anthropology",
+            "Sociology",
+            "Demography",
+            "Ethnology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Demography",
+        "mcq": {
+          "sentenceWithBlank": "The statistical study of human populations, births, deaths, and migration",
+          "options": [
+            "Demography",
+            "Sociology",
+            "Ethnology",
+            "Genealogy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Pathology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of the causes, nature, and effects of diseases",
+          "options": [
+            "Pathology",
+            "Pharmacology",
+            "Physiology",
+            "Toxicology"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Oncology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of the treatment of tumors in the body is _____.",
+          "options": [
+            "Oncology",
+            "Cardiology",
+            "Neurology",
+            "Ophthalmology"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Neurology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of medicine dealing with the brain, spinal cord, and nerves",
+          "options": [
+            "Oncology",
+            "Psychiatry",
+            "Haematology",
+            "Neurology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Gynaecology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of medicine dealing with diseases and health specific to women",
+          "options": [
+            "Gynaecology",
+            "Obstetrics",
+            "Paediatrics",
+            "Geriatrics"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Obstetrics",
+        "mcq": {
+          "sentenceWithBlank": "The branch of medicine concerned with pregnancy and childbirth",
+          "options": [
+            "Gynaecology",
+            "Paediatrics",
+            "Anatomy",
+            "Obstetrics"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Paediatrics",
+        "mcq": {
+          "sentenceWithBlank": "The branch of medicine dealing with the health and diseases of children",
+          "options": [
+            "Geriatrics",
+            "Paediatrics",
+            "Obstetrics",
+            "Gynaecology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Orthopaedics",
+        "mcq": {
+          "sentenceWithBlank": "The branch of medicine dealing with injuries and deformities of bones and joints",
+          "options": [
+            "Oncology",
+            "Orthopaedics",
+            "Haematology",
+            "Pathology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Haematology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of blood, blood-forming organs, and blood diseases",
+          "options": [
+            "Immunology",
+            "Endocrinology",
+            "Haematology",
+            "Histology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Endocrinology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of medicine dealing with glands and hormones",
+          "options": [
+            "Endocrinology",
+            "Haematology",
+            "Immunology",
+            "Neurology"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Cytology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of science that studies cells is called _____.",
+          "options": [
+            "Cytology",
+            "Entomology",
+            "Homoplasty",
+            "Hormonology"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Ethics",
+        "mcq": {
+          "sentenceWithBlank": "The branch of philosophy studying moral principles of right and wrong conduct",
+          "options": [
+            "Aesthetics",
+            "Epistemology",
+            "Ethics",
+            "Theology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Aesthetics",
+        "mcq": {
+          "sentenceWithBlank": "The branch of philosophy concerned with beauty and artistic taste",
+          "options": [
+            "Aesthetics",
+            "Ethics",
+            "Epistemology",
+            "Semantics"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Epistemology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of philosophy investigating the nature and limits of human knowledge",
+          "options": [
+            "Ethics",
+            "Aesthetics",
+            "Epistemology",
+            "Theology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Criminology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of unlawful acts, offenders, and law enforcement",
+          "options": [
+            "Criminology",
+            "Penology",
+            "Sociology",
+            "Psychology"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Penology",
+        "mcq": {
+          "sentenceWithBlank": "The study of punishment for crime and the management of prisons",
+          "options": [
+            "Criminology",
+            "Pathology",
+            "Penology",
+            "Phrenology"
+          ],
+          "correctIndex": 2
+        }
+      }
+    ],
+    "3": [
+      {
+        "headword": "Ichthyology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of zoology devoted to the study of fishes",
+          "options": [
+            "Ornithology",
+            "Ichthyology",
+            "Herpetology",
+            "Entomology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Herpetology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of zoology concerned with reptiles and amphibians",
+          "options": [
+            "Ichthyology",
+            "Herpetology",
+            "Ornithology",
+            "Entomology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Mycology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of biology concerned with fungi and mushrooms",
+          "options": [
+            "Botany",
+            "Bacteriology",
+            "Dendrology",
+            "Mycology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Dendrology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of trees and woody plants",
+          "options": [
+            "Mycology",
+            "Dendrology",
+            "Arboriculture",
+            "Botany"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Ethology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of animal behaviour in natural conditions",
+          "options": [
+            "Ecology",
+            "Ethnology",
+            "Zoology",
+            "Ethology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Microbiology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of minute living organisms invisible to the naked eye",
+          "options": [
+            "Immunology",
+            "Toxicology",
+            "Microbiology",
+            "Cytology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Bacteriology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of science dealing with microscopic single-celled germs",
+          "options": [
+            "Bacteriology",
+            "Virology",
+            "Mycology",
+            "Immunology"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Virology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of science dealing with submicroscopic infectious agents",
+          "options": [
+            "Bacteriology",
+            "Virology",
+            "Mycology",
+            "Pathology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Immunology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of biology concerned with the body's defence against disease",
+          "options": [
+            "Pathology",
+            "Haematology",
+            "Immunology",
+            "Pharmacology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Histology",
+        "mcq": {
+          "sentenceWithBlank": "The study of the microscopic structure of animal and plant tissues",
+          "options": [
+            "Histology",
+            "Cytology",
+            "Anatomy",
+            "Embryology"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Pharmacology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of medicine concerned with the uses and effects of medicinal drugs",
+          "options": [
+            "Pathology",
+            "Pharmacology",
+            "Toxicology",
+            "Immunology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Toxicology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of poisons and their harmful effects on living organisms",
+          "options": [
+            "Pharmacology",
+            "Pathology",
+            "Virology",
+            "Toxicology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Embryology",
+        "mcq": {
+          "sentenceWithBlank": "The branch of biology studying the early development of unborn organisms",
+          "options": [
+            "Genetics",
+            "Histology",
+            "Cytology",
+            "Embryology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Taxonomy",
+        "mcq": {
+          "sentenceWithBlank": "The scientific branch concerned with classifying organisms into ordered groups",
+          "options": [
+            "Ecology",
+            "Morphology",
+            "Taxonomy",
+            "Anatomy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Gerontology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of ageing and the social problems of older adults",
+          "options": [
+            "Gerontology",
+            "Geriatrics",
+            "Genealogy",
+            "Demography"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Linguistics",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of language, its structure, sounds, and evolution",
+          "options": [
+            "Linguistics",
+            "Literature",
+            "Lexicography",
+            "Calligraphy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Phonology",
+        "mcq": {
+          "sentenceWithBlank": "The study of the systematic organization of speech sounds in a language",
+          "options": [
+            "Morphology",
+            "Syntax",
+            "Semantics",
+            "Phonology"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Morphology",
+        "mcq": {
+          "sentenceWithBlank": "The study of word formation or the physical form and structure of organisms",
+          "options": [
+            "Morphology",
+            "Syntax",
+            "Phonology",
+            "Semantics"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Mythology",
+        "mcq": {
+          "sentenceWithBlank": "The study of traditional legends about gods, heroes, and origins",
+          "options": [
+            "Theology",
+            "Mythology",
+            "Archaeology",
+            "Astrology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Gastronomy",
+        "mcq": {
+          "sentenceWithBlank": "The art and science of good eating and fine culinary preparation",
+          "options": [
+            "Agronomy",
+            "Gastronomy",
+            "Horticulture",
+            "Ergonomics"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Speleology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study and exploration of caves and underground caverns",
+          "options": [
+            "Speleology",
+            "Volcanology",
+            "Petrology",
+            "Seismology"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Volcanology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of molten rock, lava, and crater eruptions",
+          "options": [
+            "Seismology",
+            "Speleology",
+            "Volcanology",
+            "Petrology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Metrology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of weights, calibration, and measurement standards",
+          "options": [
+            "Horology",
+            "Meteorology",
+            "Metrology",
+            "Cartography"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Horology",
+        "mcq": {
+          "sentenceWithBlank": "The study and measurement of time, or the art of making clocks and watches",
+          "options": [
+            "Metrology",
+            "Chronology",
+            "Horology",
+            "Astronomy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Metallurgy",
+        "mcq": {
+          "sentenceWithBlank": "The science and technology of extracting, refining, and alloying ores",
+          "options": [
+            "Petrology",
+            "Metallurgy",
+            "Geology",
+            "Kinetics"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Acoustics",
+        "mcq": {
+          "sentenceWithBlank": "The branch of physics concerned with the properties and transmission of sound",
+          "options": [
+            "Optics",
+            "Acoustics",
+            "Kinetics",
+            "Phonetics"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Optics",
+        "mcq": {
+          "sentenceWithBlank": "The branch of physics studying the behaviour and properties of light",
+          "options": [
+            "Optics",
+            "Acoustics",
+            "Kinetics",
+            "Astrophysics"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Ergonomics",
+        "mcq": {
+          "sentenceWithBlank": "The study of people's efficiency and physical comfort in their work environment",
+          "options": [
+            "Kinetics",
+            "Physiology",
+            "Sociology",
+            "Ergonomics"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Epidemiology",
+        "mcq": {
+          "sentenceWithBlank": "The study of the distribution and control of diseases across populations",
+          "options": [
+            "Pathology",
+            "Epidemiology",
+            "Demography",
+            "Immunology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Eugenics",
+        "mcq": {
+          "sentenceWithBlank": "The discredited practice of attempting to alter human traits via selective breeding",
+          "options": [
+            "Genetics",
+            "Eugenics",
+            "Genealogy",
+            "Ethnology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Botany",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of plants, their structure, and classification",
+          "options": [
+            "Zoology",
+            "Botany",
+            "Mycology",
+            "Agronomy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Zoology",
+        "mcq": {
+          "sentenceWithBlank": "The scientific study of animals, their physiology, and classification",
+          "options": [
+            "Botany",
+            "Entomology",
+            "Zoology",
+            "Ecology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Agronomy",
+        "mcq": {
+          "sentenceWithBlank": "The science of soil management and field-crop production",
+          "options": [
+            "Horticulture",
+            "Agronomy",
+            "Botany",
+            "Forestry"
+          ],
+          "correctIndex": 1
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1116 @@
+{
+  "groups": [
+    {
+      "id": "persons_character",
+      "order": 2,
+      "title": "Persons: Character, Behaviour, Attitudes & Social Types",
+      "shortTitle": "Character & Social Types",
+      "subtitle": "Personal traits, moral habits, social roles, and behavioural temperaments",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Accomplice",
+          "pos": "n.",
+          "definition": "A partner in crime or a person who knowingly helps someone commit a crime",
+          "meaningBn": "অপকর্ম বা অপরাধের সহযোগী",
+          "example": "Police arrested the getaway driver as an accomplice in the bank robbery.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Alien / Foreigner",
+          "pos": "n.",
+          "definition": "A person residing in a country of which he or she is not a citizen",
+          "meaningBn": "বিদেশি নাগরিক বা ভিনদেশি ব্যক্তি",
+          "example": "A resident alien must renew work authorization papers before they expire.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Altruist",
+          "pos": "n.",
+          "definition": "A person who unselfishly devotes their life and effort to the welfare of others",
+          "meaningBn": "পরোপকারী বা পরহিতৈষী ব্যক্তি",
+          "example": "A true altruist helps struggling neighbours without expecting praise or repayment.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Amateur",
+          "pos": "n. / adj.",
+          "definition": "One who pursues an art, sport, or study for pleasure rather than as a paid profession",
+          "meaningBn": "শৌখিন বা অপেশাদার ব্যক্তি",
+          "example": "Many discoveries in comet astronomy were first spotted by dedicated amateur stargazers.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ambidextrous",
+          "pos": "adj.",
+          "definition": "Able to use both the right hand and the left hand with equal skill and ease",
+          "meaningBn": "সব্যসাচী বা দুই হাতেই সমান দক্ষ ব্যক্তি",
+          "example": "Being ambidextrous, the batsman could switch his grip cleanly to counter spin bowling.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ambivert",
+          "pos": "n.",
+          "definition": "A person whose personality exhibits a balanced blend of extrovert and introvert traits",
+          "meaningBn": "বহির্মুখী ও অন্তর্মুখী উভয় স্বভাবের সমন্বিত ব্যক্তি",
+          "example": "As an ambivert, she enjoys lively team workshops yet needs quiet evenings alone to recharge.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Anarchist",
+          "pos": "n.",
+          "definition": "One who believes laws and governments are unnecessary and advocates abolishing state authority",
+          "meaningBn": "নৈরাজ্যবাদী বা রাষ্ট্রশাসনবিরোধী ব্যক্তি",
+          "example": "The nineteenth-century pamphlet was drafted by a radical anarchist opposing all centralized rule.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Angler",
+          "pos": "n.",
+          "definition": "A person who fishes with a rod and line as a hobby or sport",
+          "meaningBn": "বড়শি দিয়ে শখে মাছ ধরা ব্যক্তি",
+          "example": "At sunrise, a patient angler sat quietly along the riverbank waiting for a bite.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ascetic",
+          "pos": "n. / adj.",
+          "definition": "One who practises strict self-denial and lives simply without worldly luxuries",
+          "meaningBn": "তপস্বী, সন্ন্যাসী বা ভোগবিলাস বর্জনকারী ব্যক্তি",
+          "example": "Despite his vast scholarship, the professor led an almost ascetic life in a modest cottage.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Autocrat",
+          "pos": "n.",
+          "definition": "A ruler who exercises absolute power without consulting others or facing legal checks",
+          "meaningBn": "স্বৈরাচারী শাসক বা একচ্ছত্র ক্ষমতার অধিকারী ব্যক্তি",
+          "example": "No committee could restrain the autocrat once emergency decrees silenced the legislature.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bankrupt / Insolvent",
+          "pos": "adj. / n.",
+          "definition": "A person or business legally declared unable to pay off their debts",
+          "meaningBn": "দেউলিয়া বা ঋণ পরিশোধে অক্ষম ব্যক্তি",
+          "example": "After consecutive crop failures, the heavily indebted merchant was declared insolvent.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Beggar",
+          "pos": "n.",
+          "definition": "A person who lives by asking others for alms, money, or food",
+          "meaningBn": "ভিক্ষুক বা ভিক্ষাজীবী",
+          "example": "Civic shelters aim to offer job training so no elderly citizen is forced to live as a beggar.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bellicose",
+          "pos": "adj.",
+          "definition": "Having a quarrelsome, aggressive disposition; eager to fight or argue",
+          "meaningBn": "ঝগড়াটে, কলহপ্রিয় বা যুদ্ধংদেহী",
+          "example": "His bellicose remarks turned a routine budget debate into a bitter shouting match.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bibliophile",
+          "pos": "n.",
+          "definition": "A person who deeply loves, collects, or treasures books",
+          "meaningBn": "গ্রন্থপ্রেমী বা বই সংগ্রাহক",
+          "example": "Every weekend, the devoted bibliophile browsed dusty secondhand bookshops downtown.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bohemian",
+          "pos": "n. / adj.",
+          "definition": "An artistic or unconventional person who disregards traditional social rules and habits",
+          "meaningBn": "প্রথাবিরোধী ও ভবঘুরে শিল্পীস্বভাবের ব্যক্তি",
+          "example": "Young painters gathered in the bohemian café to recite poetry until midnight.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Bourgeois",
+          "pos": "adj. / n.",
+          "definition": "Relating to the property-owning middle class, often associated with conventional materialism",
+          "meaningBn": "বুর্জোয়া বা সম্পদশালী মধ্যবিত্ত শ্রেণির ব্যক্তি",
+          "example": "In Marxist theory, industrial factory owners formed the dominant bourgeois class.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bully",
+          "pos": "n. / v.",
+          "definition": "One who habitually intimidates, hurts, or coerces smaller or weaker people",
+          "meaningBn": "দুর্বলের পীড়নকারী বা ভয়ভীতি প্রদর্শনকারী",
+          "example": "The school adopted strict anti-harassment rules so no playground bully could intimidate younger pupils.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Charlatan",
+          "pos": "n.",
+          "definition": "A person falsely claiming special knowledge, medical skill, or expertise; a fraud",
+          "meaningBn": "হাতুড়ে ভণ্ড বা প্রতারক পণ্ডিত",
+          "example": "Regulators exposed the miracle-cure seller as an unlicensed charlatan.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Chauvinist",
+          "pos": "n.",
+          "definition": "A person displaying aggressive, blind loyalty to their own country, gender, or group",
+          "meaningBn": "উগ্র ও অন্ধ স্বদেশপ্রেমী বা গোষ্ঠীবিদ্বেষী ব্যক্তি",
+          "example": "An unbiased historian distinguishes healthy civic pride from narrow-minded chauvinist boasting.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Connoisseur",
+          "pos": "n.",
+          "definition": "An expert judge in matters of fine art, music, food, or refined taste",
+          "meaningBn": "রসিক সমঝদার বা গুণগ্রাহী পণ্ডিত",
+          "example": "Even a seasoned connoisseur of classical music praised the young violinist's phrasing.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Contemporary",
+          "pos": "n. / adj.",
+          "definition": "A person living at the same time or belonging to the same age as another",
+          "meaningBn": "সমকালীন বা সমসাময়িক ব্যক্তি",
+          "example": "William Shakespeare and Christopher Marlowe were brilliant literary contemporaries.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Conversationalist",
+          "pos": "n.",
+          "definition": "A person who enjoys and excels at lively, engaging conversation",
+          "meaningBn": "আলাপচারী বা সুবাক্য পটু ব্যক্তি",
+          "example": "As a witty conversationalist, she put every newcomer at ease around the dinner table.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Cosmopolitan",
+          "pos": "adj. / n.",
+          "definition": "A person free from narrow national prejudices who feels at home anywhere in the world",
+          "meaningBn": "বিশ্বনাগরিক বা সর্বত্র মানিয়ে চলা উদারমনস্ক ব্যক্তি",
+          "example": "Having lived in four continents, he developed a genuinely cosmopolitan outlook on culture.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Credulous",
+          "pos": "adj.",
+          "definition": "Too ready to believe things easily without sufficient proof or questioning",
+          "meaningBn": "কানপাতলা বা সহজেই বিশ্বাসপ্রবণ ব্যক্তি",
+          "example": "Online scammers routinely prey on credulous buyers with impossible prize offers.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Cynic",
+          "pos": "n.",
+          "definition": "A person who believes people are motivated purely by selfishness and distrusts sincerity",
+          "meaningBn": "ছিদ্রান্বেষী বা মানুষের সদিচ্ছায় অবিশ্বাসী নিন্দুক",
+          "example": "Even a hardened cynic could not dismiss the volunteers' selfless work after the cyclone.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Dandy",
+          "pos": "n.",
+          "definition": "A man excessively preoccupied with stylish clothes and personal appearance",
+          "meaningBn": "সাজসজ্জা ও পোশাক-আশাকে অতিশয় সচেতন বাবু ব্যক্তি",
+          "example": "Arriving in a tailored velvet coat and silk cravat, the dandy drew everyone's gaze.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Demagogue",
+          "pos": "n.",
+          "definition": "A political leader who gains support by appealing to popular prejudices and emotions rather than reason",
+          "meaningBn": "জনতুষ্টিবাদী ও উসকানিদাতা রাজনীতিক",
+          "example": "Instead of proposing workable reforms, the demagogue inflamed crowd anger with empty slogans.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Die-hard / Stalwart",
+          "pos": "n. / adj.",
+          "definition": "A loyal, uncompromising supporter who refuses to abandon a party, team, or belief",
+          "meaningBn": "নিবেদিতপ্রাণ, গোঁড়া বা বিশ্বস্ত সমর্থক",
+          "example": "Only the die-hard supporters stayed in the stadium until the final whistle in pouring rain.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Dilettante",
+          "pos": "n.",
+          "definition": "One who dabbles in an art or field of knowledge superficially without serious commitment",
+          "meaningBn": "অপেশাদার শখের অনুশীলনকারী বা ভাসা-ভাসা জ্ঞানসম্পন্ন ব্যক্তি",
+          "example": "The curator dismissed the wealthy patron as a mere dilettante who never finished reading his own books.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Eccentric",
+          "pos": "adj. / n.",
+          "definition": "A person with unconventional, peculiar, or odd habits and behaviour",
+          "meaningBn": "খামখেয়ালি বা অদ্ভুত স্বভাবের ব্যক্তি",
+          "example": "The eccentric inventor kept twenty ticking grandfather clocks inside his workshop.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Egocentric",
+          "pos": "adj.",
+          "definition": "Self-centred; viewing everything exclusively in terms of one's own needs and interests",
+          "meaningBn": "আত্মকেন্দ্রিক বা কেবল নিজের স্বার্থ দেখা ব্যক্তি",
+          "example": "An egocentric teammate rarely notices when colleagues are struggling with heavy deadlines.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Egoist",
+          "pos": "n.",
+          "definition": "A self-absorbed person who thinks and talks excessively about themselves",
+          "meaningBn": "স্বার্থপর বা অহংবাদী ব্যক্তি",
+          "example": "The dinner became tedious because the boastful egoist steered every topic back to himself.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Egomaniac",
+          "pos": "n.",
+          "definition": "A person who is obsessively, pathologically self-interested and conceited",
+          "meaningBn": "মাত্রাতিরিক্ত অহংকারী বা আত্মম্ভরী উন্মাদ ব্যক্তি",
+          "example": "Surrounded by flatterers, the egomaniac refused to tolerate even constructive feedback.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Egotist",
+          "pos": "n.",
+          "definition": "A boastful person who incessantly talks about their own achievements and superiority",
+          "meaningBn": "আত্মপ্রচারক বা নিজের গুণগানে মুখর অহংকারী ব্যক্তি",
+          "example": "A loud egotist will turn a colleague's success into a pretext for bragging.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Elite",
+          "pos": "n. / adj.",
+          "definition": "A select group regarded as superior in ability, wealth, privilege, or social standing",
+          "meaningBn": "সর্বোৎকৃষ্ট, অভিজাত বা সমাজের শীর্ষস্থানীয় গোষ্ঠী",
+          "example": "Only an elite cadre of mountaineers attempted the winter ascent without bottled oxygen.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Emigrant / Expatriate",
+          "pos": "n.",
+          "definition": "A person who leaves their native country to settle or live in another country",
+          "meaningBn": "দেশত্যাগী বা প্রবাসী ব্যক্তি",
+          "example": "Many Bangladeshi expatriates send remittances home while building careers abroad.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Epicure / Epicurean",
+          "pos": "n. / adj.",
+          "definition": "One devoted to refined enjoyment of good food, wine, and sensory pleasure",
+          "meaningBn": "ভোগবাদী বা সুখাদ্য ও আরামপ্রিয় ব্যক্তি",
+          "example": "As a true epicure, he travelled across provinces just to taste regional spice blends.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Epigone",
+          "pos": "n.",
+          "definition": "An inferior imitator or follower of a distinguished artist, thinker, or writer",
+          "meaningBn": "কোনো মহৎ শিল্পী বা চিন্তাবিদের অনুকরণকারী অযোগ্য উত্তরসূরি",
+          "example": "Original voices were scarce among the dozens of uninspired epigones copying the master's style.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Escapist",
+          "pos": "n. / adj.",
+          "definition": "One who seeks distraction from unpleasant realities of life through fantasy or daydreaming",
+          "meaningBn": "বাস্তবতা-পলায়নপর ব্যক্তি",
+          "example": "Critics called the glossy melodrama escapist fare offering brief relief from daily worries.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Exile",
+          "pos": "n. / v.",
+          "definition": "A person banished from their own native country, or the state of enforced absence from home",
+          "meaningBn": "নির্বাসিত ব্যক্তি বা দেশান্তর",
+          "example": "The poet wrote his most poignant lyrics during twenty years of political exile.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Extravagant",
+          "pos": "adj.",
+          "definition": "Spending money, resources, or praise lavishly beyond reasonable bounds",
+          "meaningBn": "অমিতব্যয়ী বা বাড়াবাড়ি রকম অপচয়কারী",
+          "example": "Extravagant banquets quickly drained the inherited fortune within three winters.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Extremist",
+          "pos": "n. / adj.",
+          "definition": "A person who holds extreme political or religious views and rejects compromise",
+          "meaningBn": "চরমপন্থী বা উগ্র মতবাদী ব্যক্তি",
+          "example": "Moderate civic leaders worked together to counter extremist propaganda among youth.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Extrovert",
+          "pos": "n.",
+          "definition": "A lively, outgoing person who enjoys social company and openly shares feelings",
+          "meaningBn": "বহির্মুখী, মিশুক ও আমুদে ব্যক্তি",
+          "example": "An energetic extrovert, Tariq makes friends within minutes at every conference.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Fastidious",
+          "pos": "adj.",
+          "definition": "Very hard to please; overly attentive to small details, neatness, or standards",
+          "meaningBn": "খুঁতখুঁতে বা সহজে সন্তুষ্ট হয় না এমন ব্যক্তি",
+          "example": "The fastidious editor verified every comma and historical footnote before clearing the galley proof.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Fatalist",
+          "pos": "n.",
+          "definition": "One who believes all events are predetermined by fate and human effort cannot change them",
+          "meaningBn": "অদৃষ্টবাদী বা ভাগ্যের ওপর সম্পূর্ণ নির্ভরশীল ব্যক্তি",
+          "example": "Refusing to act like a passive fatalist, she trained twice as hard after her setback.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Felon",
+          "pos": "n.",
+          "definition": "A person convicted of a serious criminal offence",
+          "meaningBn": "গুরুতর অপরাধী বা দণ্ডিত দুষ্কৃতকারী",
+          "example": "Under the statute, a convicted felon could not hold public fiduciary office.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Feminist",
+          "pos": "n. / adj.",
+          "definition": "One who advocates equal social, political, and economic rights for women",
+          "meaningBn": "নারীবাদী বা নারীর অধিকার ও কল্যাণকামী ব্যক্তি",
+          "example": "As a pioneering feminist, Begum Rokeya championed girls' formal education.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Fugitive",
+          "pos": "n. / adj.",
+          "definition": "A person who has escaped from custody or is fleeing from justice or danger",
+          "meaningBn": "পলাতক আসামি বা আইন থেকে পালিয়ে থাকা ব্যক্তি",
+          "example": "Customs officers apprehended the fugitive at the border checkpoint using updated watchlists.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Garrulous / Talkative",
+          "pos": "adj.",
+          "definition": "Excessively talkative, especially about trivial matters",
+          "meaningBn": "বাচাল বা অতিরিক্ত কথা বলা স্বভাবের",
+          "example": "Our garrulous fellow passenger recounted his entire family history before the train reached Comilla.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Gastronome",
+          "pos": "n.",
+          "definition": "A person who loves good food and appreciates fine culinary preparation",
+          "meaningBn": "রসিক ভোজনবিলাসী বা খাদ্যরসিক ব্যক্তি",
+          "example": "Every autumn, the travelling gastronome visits coastal towns to sample traditional seafood dishes.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Gourmand",
+          "pos": "n.",
+          "definition": "A person who enjoys eating large quantities of good food, often greedily",
+          "meaningBn": "পেটুক বা অতিভোজী খাদ্যরসিক",
+          "example": "Unlike a selective critic, the hearty gourmand cleared three generous plates at the banquet.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Gourmet",
+          "pos": "n. / adj.",
+          "definition": "A connoisseur of fine food and drink with discriminating culinary taste",
+          "meaningBn": "উন্নত ও সুস্বাদু খাদ্যের সমঝদার",
+          "example": "The tiny bistro quickly earned a loyal following among local gourmets.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Gullible",
+          "pos": "adj.",
+          "definition": "Easily persuaded to believe false claims or tricked by deceit",
+          "meaningBn": "সহজেই প্রতারিত হয় এমন বা অতিসরল",
+          "example": "Even sensible shoppers can appear gullible when pressured by fake countdown timers.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Hedonist",
+          "pos": "n.",
+          "definition": "One who believes that pleasure and personal gratification are the highest good in life",
+          "meaningBn": "সুখবাদী বা ভোগসুখকেই জীবনের চরম লক্ষ্য মানা ব্যক্তি",
+          "example": "The restless hedonist chased luxury holidays while neglecting every civic responsibility.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Henpecked",
+          "pos": "adj.",
+          "definition": "Describing a husband who is constantly nagged and dominated by his wife",
+          "meaningBn": "স্ত্রৈণ বা স্ত্রীর বশীভূত স্বামী",
+          "example": "In classic stage comedies, the henpecked husband agrees meekly to every household whim.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Highbrow",
+          "pos": "adj. / n.",
+          "definition": "Claiming or displaying superior intellectual, literary, and cultural tastes",
+          "meaningBn": "উচ্চবৌদ্ধিক রুচির দাবিদার বা অভিজাত সংস্কৃতিমনস্ক ব্যক্তি",
+          "example": "Some viewers avoided the festival film, fearing it would be too highbrow and obscure.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Hypocrite",
+          "pos": "n.",
+          "definition": "A person who pretends to possess virtues, morals, or beliefs they do not actually practice",
+          "meaningBn": "ভণ্ড বা কপট ব্যক্তি",
+          "example": "Preaching thrift while squandering public funds exposed the official as a shameless hypocrite.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Immigrant",
+          "pos": "n.",
+          "definition": "A person who comes to live permanently in a foreign country from their native land",
+          "meaningBn": "অভিবাসী বা বিদেশে স্থায়ীভাবে বসবাস করতে আসা ব্যক্তি",
+          "example": "Language classes help every newly arrived immigrant integrate into the local workforce.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Impostor / Imposter",
+          "pos": "n.",
+          "definition": "One who pretends to be someone else in order to deceive others",
+          "meaningBn": "ভণ্ড ছদ্মবেশী বা প্রতারক",
+          "example": "Hospital security detained an impostor wearing a stolen doctor's coat in the pharmacy wing.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Intellectual",
+          "pos": "n. / adj.",
+          "definition": "A person of high reasoning power who reads deeply and engages in critical thought",
+          "meaningBn": "বুদ্ধিজীবী বা মননশীল জ্ঞানী ব্যক্তি",
+          "example": "Public lectures give civic intellectuals a forum to debate pressing social questions.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Introvert",
+          "pos": "n.",
+          "definition": "A quiet, reserved person who keeps aloof from crowds and prefers solitary reflection",
+          "meaningBn": "অন্তর্মুখী বা আত্মমগ্ন নির্জনপ্রিয় ব্যক্তি",
+          "example": "Though seen as a shy introvert at parties, she shines in one-on-one mentoring sessions.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Itinerant",
+          "pos": "adj. / n.",
+          "definition": "Travelling regularly from place to place, especially for work or preaching",
+          "meaningBn": "ভ্রমণশীল বা স্থান থেকে স্থানে ঘুরে বেড়ানো ব্যক্তি",
+          "example": "In earlier centuries, an itinerant judge rode on horseback between rural circuit courts.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Libertine",
+          "pos": "n.",
+          "definition": "A person who freely indulges sensual desires without moral restraint",
+          "meaningBn": "লম্পট বা নৈতিক বন্ধনহীন ভোগবিলাসী ব্যক্তি",
+          "example": "Eighteenth-century satires frequently mocked the reckless lifestyle of wealthy aristocrat libertines.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Licentious",
+          "pos": "adj.",
+          "definition": "Disregarding accepted sexual or moral rules; unrestrained and lewd",
+          "meaningBn": "অসংযত, কামুক বা অসচ্চরিত্র",
+          "example": "City elders criticized the play's licentious humour as unsuited for a family audience.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Lunatic",
+          "pos": "n. / adj.",
+          "definition": "A mentally deranged person, or someone behaving with extreme foolishness",
+          "meaningBn": "পাগলাটে, উন্মাদ বা মানসিক ভারসাম্যহীন ব্যক্তি",
+          "example": "Climbing the cliff face without ropes during a gale seemed a truly lunatic risk.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Malcontent",
+          "pos": "n. / adj.",
+          "definition": "A person who is habitually dissatisfied and inclined to rebel against authority",
+          "meaningBn": "চির-অসন্তুষ্ট ও বিদ্রোহী স্বভাবের ব্যক্তি",
+          "example": "A handful of vocal malcontents disrupted the cooperative meeting with baseless accusations.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Malingerer",
+          "pos": "n.",
+          "definition": "One who pretends illness or exaggerates symptoms in order to escape work or duty",
+          "meaningBn": "কাজ বা দায়িত্ব এড়াতে অসুস্থতার ভানকারী (ভানুবাজ)",
+          "example": "The sergeant quickly spotted the malingerer who fell sick only on inspection mornings.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Martyr",
+          "pos": "n.",
+          "definition": "One who makes the supreme sacrifice of life for their country or dies for a noble cause",
+          "meaningBn": "শহীদ বা মহৎ উদ্দেশ্যে আত্মোৎসর্গকারী",
+          "example": "Citizens laid wreaths at the monument in honour of the language movement martyrs.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Maverick",
+          "pos": "n. / adj.",
+          "definition": "An independent-minded person who refuses to conform to orthodox rules or group consensus",
+          "meaningBn": "স্বাধীনচেতা বা প্রথাবিরোধী পথচলা ব্যক্তি",
+          "example": "Often called a maverick within her party, she voted strictly according to her conscience.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mendicant",
+          "pos": "n. / adj.",
+          "definition": "A beggar, or a religious ascetic who lives entirely on charitable alms",
+          "meaningBn": "ভিক্ষুক বা ভিক্ষাবৃত্তিতে জীবিকা নির্বাহকারী সন্ন্যাসী",
+          "example": "A wandering mendicant rested beneath the banyan tree beside the village well.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mercenary",
+          "pos": "n. / adj.",
+          "definition": "A professional soldier hired to serve in a foreign army, or anyone motivated solely by money",
+          "meaningBn": "অর্থলোভী বা অর্থের বিনিময়ে ভাড়াটে সৈনিক",
+          "example": "His mercenary insistence on cash bonuses alienated volunteers working for a charitable cause.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Militant",
+          "pos": "adj. / n.",
+          "definition": "Aggressive and confrontational in advancing a political or social cause, often using force",
+          "meaningBn": "জঙ্গি, সংগ্রামরত বা সশস্ত্র পন্থায় বিশ্বাসী ব্যক্তি",
+          "example": "Security forces dismantled the militant hideout along the forested ridge.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Misandrist",
+          "pos": "n.",
+          "definition": "One who dislikes, despises, or is prejudiced against men",
+          "meaningBn": "পুরুষবিদ্বেষী ব্যক্তি",
+          "example": "Vocabulary comparisons routinely contrast misogynist with its parallel counterpart misandrist.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Misanthrope / Misanthropist",
+          "pos": "n.",
+          "definition": "A person who hates or deeply distrusts humankind and avoids human society",
+          "meaningBn": "মানববিদ্বেষী বা মনুষ্যসমাজ-বিরোধী ব্যক্তি",
+          "example": "Though he lived alone like a gloomy misanthrope, the old watchmaker secretly funded the village school.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Misogamist",
+          "pos": "n.",
+          "definition": "A person who hates or strongly opposes the institution of marriage",
+          "meaningBn": "বিবাহবিদ্বেষী ব্যক্তি",
+          "example": "The confirmed misogamist politely declined every invitation to discuss matchmaking.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Misogynist",
+          "pos": "n.",
+          "definition": "A person who hates, despises, or holds ingrained prejudice against women",
+          "meaningBn": "নারীবিদ্বেষী ব্যক্তি",
+          "example": "Listeners immediately challenged the speaker's thinly disguised misogynist remarks.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Misologist",
+          "pos": "n.",
+          "definition": "A hater of knowledge, learning, logical argument, or reasoned debate",
+          "meaningBn": "জ্ঞান, বিদ্যা বা যুক্তিবিদ্বেষী ব্যক্তি",
+          "example": "Socrates warned against becoming a misologist simply because one encounter with an argument disappoints.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mountebank",
+          "pos": "n.",
+          "definition": "A boastful charlatan or trickster who deceives people for money",
+          "meaningBn": "ভণ্ড প্রতারক বা হাতুড়ে লোকঠকানো ব্যক্তি",
+          "example": "Town records describe a travelling mountebank selling coloured water as an elixir.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Narcissist",
+          "pos": "n.",
+          "definition": "A person with excessive, vain admiration for their own appearance or importance",
+          "meaningBn": "আত্মপ্রেমী বা নিজের রূপ-গুণে মোহাবিষ্ট ব্যক্তি",
+          "example": "A vain narcissist measures every friendship solely by how much flattery it supplies.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Neophyte",
+          "pos": "n.",
+          "definition": "A person who is completely new to a subject, skill, belief, or activity; a beginner",
+          "meaningBn": "নবীন শিক্ষার্থী বা নতুন দীক্ষিত ব্যক্তি",
+          "example": "Even a coding neophyte can build a clean webpage after following the starter guide.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Netizen",
+          "pos": "n.",
+          "definition": "A habitual or active user of the internet and online civic spaces",
+          "meaningBn": "ইন্টারনেটের সক্রিয় নাগরিক বা ব্যবহারকারী",
+          "example": "Responsible netizens verify news sources before sharing alarming posts on social media.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Noctambulist",
+          "pos": "n.",
+          "definition": "One who walks about while asleep at night; a sleepwalker",
+          "meaningBn": "নিশাচর বা ঘুমের মধ্যে হাঁটা ব্যক্তি",
+          "example": "Parents locked the balcony latch carefully after realizing their son was a noctambulist.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Nomad",
+          "pos": "n.",
+          "definition": "A member of a people having no permanent home who move continually in search of pasture or livelihood",
+          "meaningBn": "যাযাবর বা স্থায়ী আবাসহীন ভ্রাম্যমাণ ব্যক্তি",
+          "example": "For generations, desert nomads navigated seasonal routes by memory and starlight.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Novice",
+          "pos": "n.",
+          "definition": "A person new to and inexperienced in a job, field, or situation",
+          "meaningBn": "শিক্ষানবিস বা অনভিজ্ঞ নবাগত",
+          "example": "The chess club pairs each novice with a tournament regular during practice evenings.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Optimist",
+          "pos": "n.",
+          "definition": "A person who habitually looks on the bright side of life and expects favourable outcomes",
+          "meaningBn": "আশাবাদী ব্যক্তি",
+          "example": "An incurable optimist, she treated every rejected draft as a stepping stone to a better story.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Orator",
+          "pos": "n.",
+          "definition": "A public speaker, especially one eloquent, persuasive, and skilled in formal address",
+          "meaningBn": "সুবক্তা বা বাগ্মী ব্যক্তি",
+          "example": "The gifted orator held the packed auditorium spellbound without glancing at a single note.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pacifist",
+          "pos": "n. / adj.",
+          "definition": "One who believes war and violence are morally unjustifiable and advocates peaceful resolution",
+          "meaningBn": "শান্তিবাদী বা যুদ্ধবিরোধী ব্যক্তি",
+          "example": "As a lifelong pacifist, he championed international arbitration over armed escalation.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Parvenu",
+          "pos": "n.",
+          "definition": "A person who has suddenly gained wealth, power, or status but lacks refined manners",
+          "meaningBn": "ভুঁইফোঁড় বা হঠাৎ বড়লোক হওয়া অমায়িকতাহীন ব্যক্তি",
+          "example": "Old aristocratic families looked down nervously on the ostentatious railway parvenu.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Patriot",
+          "pos": "n.",
+          "definition": "One who deeply loves, supports, and defends their country",
+          "meaningBn": "দেশপ্রেমিক",
+          "example": "A true patriot serves the nation's public good honestly rather than boasting loudly.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pedant",
+          "pos": "n.",
+          "definition": "One who makes an excessive display of minor academic rules, trivial details, or book learning",
+          "meaningBn": "শুষ্ক পুঁথিগত নিয়মকানুন নিয়ে বাড়াবাড়ি করা পণ্ডিতম্মন্য ব্যক্তি",
+          "example": "Only an irritating pedant would interrupt a heartfelt speech to correct a split infinitive.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pedestrian",
+          "pos": "n. / adj.",
+          "definition": "One who walks on foot; also dull, unimaginative, or commonplace",
+          "meaningBn": "পথচারী বা পায়ে হাঁটা ব্যক্তি, অথবা নীরস ও সাদামাটা",
+          "example": "Wider shaded pavements make busy market streets much safer for every pedestrian.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pessimist",
+          "pos": "n.",
+          "definition": "A person who habitually looks on the dark side of life and expects the worst",
+          "meaningBn": "নিরাশাবাদী বা হতাশাপ্রবণ ব্যক্তি",
+          "example": "The gloomy pessimist predicted rain and failure even under a clear April sky.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Philanderer",
+          "pos": "n.",
+          "definition": "A man who readily engages in insincere romantic affairs with many women",
+          "meaningBn": "নারীলোভী ভ্রমর বা ছলনাময় প্রেমিক",
+          "example": "Friends warned her that the charming philanderer never kept a promise for long.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Philanthropist",
+          "pos": "n.",
+          "definition": "One who loves mankind and actively promotes human welfare through charity and good deeds",
+          "meaningBn": "মানবপ্রেমিক বা দানশীল পরোপকারী ব্যক্তি",
+          "example": "The quiet philanthropist endowed free rural clinics and secondary schools across ten districts.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Philistine",
+          "pos": "n. / adj.",
+          "definition": "A person indifferent or hostile to art, culture, and intellectual pursuits",
+          "meaningBn": "সংস্কৃতিবর্জিত, বেরসিক বা শিল্প-সাহিত্যবিমুখ ব্যক্তি",
+          "example": "Demolishing a historic theatre for another parking lot struck architects as the act of a philistine.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Philogynist",
+          "pos": "n.",
+          "definition": "One who loves, admires, or is fond of women",
+          "meaningBn": "নারীপ্রেমী বা নারীর প্রতি শ্রদ্ধাশীল ব্যক্তি",
+          "example": "In root-word tests, philogynist stands directly opposite misogynist.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Phlegmatic",
+          "pos": "adj.",
+          "definition": "Calm, unemotional, and not easily excited or ruffled by crises",
+          "meaningBn": "শান্তস্বভাব, ধীরস্থির বা সহজে উত্তেজিত হয় না এমন",
+          "example": "Even during turbulent air pockets, the phlegmatic captain spoke with reassuring steadiness.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Polymath",
+          "pos": "n.",
+          "definition": "A person of wide-ranging, deep knowledge spanning many distinct fields of learning",
+          "meaningBn": "বহুশাস্ত্রজ্ঞ বা সর্ববিষয়ে সুপণ্ডিত ব্যক্তি",
+          "example": "Renowned as a modern polymath, he published groundbreaking papers in mathematics, music, and botany.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pragmatist",
+          "pos": "n.",
+          "definition": "A person guided by practical consequences and realistic results rather than rigid theories",
+          "meaningBn": "বাস্তববাদী বা ব্যবহারিক ফলাফলনির্ভর ব্যক্তি",
+          "example": "As a seasoned pragmatist, the mayor tested pilot bus lanes before overhauling the entire network.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Predecessor",
+          "pos": "n.",
+          "definition": "A person who held a job, office, or position before the current holder",
+          "meaningBn": "পূর্বসূরি বা পূর্ববর্তী পদাধিকারী",
+          "example": "The incoming director thanked her predecessor for leaving clear financial records.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Prodigy",
+          "pos": "n.",
+          "definition": "A young person endowed with extraordinary talent or intellectual genius beyond their years",
+          "meaningBn": "অসাধারণ প্রতিভাবান কিশোর বা বিস্ময়বালক",
+          "example": "At twelve, the mathematical prodigy solved university-level Olympiad problems effortlessly.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Profiteer",
+          "pos": "n. / v.",
+          "definition": "One who makes unfair, excessive profits by exploiting scarcity, war, or emergency",
+          "meaningBn": "মুনাফাখোর বা সংকটের সুযোগে অতিরিক্ত মুনাফালোভী",
+          "example": "Inspectors fined the grain profiteer for hoarding rice during the flood emergency.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Prostitute",
+          "pos": "n.",
+          "definition": "A person who engages in sexual activity in exchange for payment",
+          "meaningBn": "দেহপসারিণী বা পতিতা",
+          "example": "Rehabilitation programmes offer vocational training and legal protection to exploited women.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Protagonist",
+          "pos": "n.",
+          "definition": "The leading character in a story, drama, or real-life cause",
+          "meaningBn": "নায়ক, কেন্দ্রীয় চরিত্র বা আন্দোলনের মুখ্য প্রবক্তা",
+          "example": "Throughout the novel, the young protagonist struggles to balance duty with personal freedom.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Psychopath",
+          "pos": "n.",
+          "definition": "A person suffering from severe personality disorder marked by antisocial acts without guilt or remorse",
+          "meaningBn": "বিবেকবোধহীন ও সমাজবিরোধী মানসিক বিকারগ্রস্ত ব্যক্তি",
+          "example": "Forensic psychologists study how a cold-blooded psychopath manipulates victims without empathy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Quack",
+          "pos": "n.",
+          "definition": "A fraudulent, unqualified person who falsely claims medical skill and prescribes bogus remedies",
+          "meaningBn": "হাতুড়ে ডাক্তার বা ভুয়া চিকিৎসক",
+          "example": "Health authorities shut down the clinic run by an unqualified quack.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Raconteur",
+          "pos": "n.",
+          "definition": "A person who tells anecdotes and stories in an engaging, witty, and skilful way",
+          "meaningBn": "মজাদার গল্প বলিয়ে বা সরস কথক",
+          "example": "Everyone gathered around the fireplace whenever Uncle Anwar, a natural raconteur, began speaking.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Recluse / Hermit",
+          "pos": "n.",
+          "definition": "A person who lives a solitary life apart from society, often for spiritual or quiet reflection",
+          "meaningBn": "নির্জনবাসী, একাকী বা সংসারত্যাগী সন্ন্যাসী",
+          "example": "The poet became a near-recluse in her later years, communicating only through letters.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Refugee",
+          "pos": "n.",
+          "definition": "One who has been forced to flee their home country to escape war, persecution, or disaster",
+          "meaningBn": "শরণার্থী বা উদ্বাস্তু",
+          "example": "Relief agencies set up temporary schools and clinics inside the refugee settlement.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Reticent",
+          "pos": "adj.",
+          "definition": "Reserved in speech; reluctant to reveal one's thoughts or feelings openly",
+          "meaningBn": "স্বল্পভাষী, মিতভাষী বা চাপা স্বভাবের",
+          "example": "Though normally reticent about her achievements, she spoke passionately when asked about her students.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ringleader",
+          "pos": "n.",
+          "definition": "A person who initiates and leads others in an unlawful plot, mischief, or crime",
+          "meaningBn": "অপরাধ বা ষড়যন্ত্রের মূল হোতা বা দলনেতা",
+          "example": "Investigators identified the ringleader behind the counterfeit currency operation.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Saboteur",
+          "pos": "n.",
+          "definition": "A person who deliberately destroys or damages property, equipment, or plans to obstruct an effort",
+          "meaningBn": "অন্তর্ঘাতকারী বা গোপনে ক্ষতিকারী ব্যক্তি",
+          "example": "Guards patrolled the power substation to protect cables from any covert saboteur.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sadist",
+          "pos": "n.",
+          "definition": "One who derives pleasure or gratification from inflicting physical or emotional pain on others",
+          "meaningBn": "পরপীড়নকামী বা অন্যকে কষ্ট দিয়ে আনন্দ পাওয়া ব্যক্তি",
+          "example": "The tyrant ruled like a cruel sadist, delighting in public humiliations.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Samaritan",
+          "pos": "n.",
+          "definition": "A charitable, compassionate person who readily helps strangers in distress",
+          "meaningBn": "বিপদগ্রস্ত অপরিচিতের পরোপকারী সাহায্যকারী ব্যক্তি",
+          "example": "A passing good Samaritan stopped to rescue the injured cyclist and call an ambulance.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Scapegoat",
+          "pos": "n.",
+          "definition": "A person unfairly blamed and punished for the mistakes or wrongdoings of others",
+          "meaningBn": "বলির পাঁঠা বা অন্যের দোষের দায়ভার বহনকারী ব্যক্তি",
+          "example": "Senior executives refused to let a junior clerk become the scapegoat for systemic failures.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Scavenger",
+          "pos": "n.",
+          "definition": "A person or animal that searches through discarded waste or carrion for food or usable items",
+          "meaningBn": "আবর্জনা ঘেঁটে জীবিকা নির্বাহকারী বা মৃতভোজী প্রাণী",
+          "example": "Hyenas and vultures act as natural scavengers that keep savanna ecosystems clean.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sceptic / Skeptic",
+          "pos": "n.",
+          "definition": "A person inclined to question or doubt accepted opinions, claims, or beliefs",
+          "meaningBn": "সংশয়বাদী বা সহজে বিশ্বাস না করা ব্যক্তি",
+          "example": "As a healthy sceptic, she demanded peer-reviewed data before endorsing the new device.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Shoplifter",
+          "pos": "n.",
+          "definition": "A thief who steals goods from a shop while pretending to be an ordinary customer",
+          "meaningBn": "ক্রেতার ছদ্মবেশে দোকান থেকে চোর",
+          "example": "Closed-circuit cameras caught the shoplifter slipping luxury watches into a coat pocket.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Snob",
+          "pos": "n.",
+          "definition": "A person who looks down on people of lower social status while flattering the wealthy",
+          "meaningBn": "দরিদ্রকে অবজ্ঞাকারী ও বিত্তশালীর স্তাবক দম্ভী ব্যক্তি",
+          "example": "An intellectual snob dismisses anyone who did not attend an elite university.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Somnambulist",
+          "pos": "n.",
+          "definition": "One who walks about while asleep",
+          "meaningBn": "স্বপ্নচারী বা নিদ্রাচর ব্যক্তি",
+          "example": "In opera and drama, the figure of the somnambulist often reveals hidden inner anxiety.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sot",
+          "pos": "n.",
+          "definition": "A habitual, heavy drinker; a confirmed drunkard",
+          "meaningBn": "মদে আচ্ছন্ন মাতাল ব্যক্তি",
+          "example": "Once a respected craftsman, he gradually became a penniless sot in the tavern.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Spendthrift",
+          "pos": "n. / adj.",
+          "definition": "One who spends money recklessly and wastefully",
+          "meaningBn": "অপব্যয়ী বা বেহিসেবি খরচকারী ব্যক্তি",
+          "example": "His frugal parents worried that their spendthrift nephew would squander the family farm.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Stickler",
+          "pos": "n.",
+          "definition": "A person who insists rigidly on a particular rule, standard, or quality",
+          "meaningBn": "নিয়মকানুন বা খুঁটিনাটি বিষয়ে অনমনীয় ও কঠোর ব্যক্তি",
+          "example": "Our lab supervisor is a stickler for wearing safety goggles at all times.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Stoic",
+          "pos": "n. / adj.",
+          "definition": "One who endures pain, hardship, or pleasure calmly without showing emotion or complaint",
+          "meaningBn": "সুখ-দুঃখে নির্বিকার ও ধৈর্যশীল ব্যক্তি",
+          "example": "With stoic dignity, the seasoned mountaineer waited out the blizzard inside the snow shelter.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Successor",
+          "pos": "n.",
+          "definition": "A person or thing that follows and takes the place of another",
+          "meaningBn": "উত্তরসূরি বা পরবর্তী পদাধিকারী",
+          "example": "Before retiring, the chief engineer trained her successor for six full months.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sycophant",
+          "pos": "n.",
+          "definition": "A servile flatterer who praises powerful people insincerely to gain personal advantage",
+          "meaningBn": "চাটুকার বা তোষামোদকারী ব্যক্তি",
+          "example": "Wise leaders surround themselves with candid advisers rather than flattering sycophants.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Taciturn",
+          "pos": "adj.",
+          "definition": "Habitually silent, uncommunicative, or speaking very little",
+          "meaningBn": "অল্পভাষী বা স্বভাবতই নীরব ব্যক্তি",
+          "example": "The taciturn lighthouse keeper rarely spoke more than a few quiet sentences each day.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Teetotaler / Teetotaller",
+          "pos": "n.",
+          "definition": "A person who abstains completely from all alcoholic drinks",
+          "meaningBn": "মদবিদ্বেষী বা সম্পূর্ণ মদ্যপান-বিরত ব্যক্তি",
+          "example": "As a strict teetotaler, he raised a glass of sparkling lime juice for the wedding toast.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Terrorist",
+          "pos": "n.",
+          "definition": "One who uses unlawful violence and intimidation against civilians to achieve political aims",
+          "meaningBn": "সন্ত্রাসবাদী বা ভীতি প্রদর্শনকারী",
+          "example": "International treaties strengthen cooperation to freeze terrorist financing networks.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Tout",
+          "pos": "n. / v.",
+          "definition": "One who aggressively solicits customers or sells tickets and illicit services for commission",
+          "meaningBn": "দালাল বা খদ্দের জোগাড়কারী ব্যক্তি",
+          "example": "Railway police cleared unauthorized ticket touts away from the booking counter.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Traitor",
+          "pos": "n.",
+          "definition": "A person who betrays their country, friends, or trust",
+          "meaningBn": "দেশদ্রোহী বা বিশ্বাসঘাতক",
+          "example": "Leaking classified defence plans to a hostile power branded the officer a traitor.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Truant",
+          "pos": "n. / adj.",
+          "definition": "A student who stays away from school without permission or good reason",
+          "meaningBn": "স্কুল পালানো ছাত্র বা বিনা অনুমতিতে অনুপস্থিত শিক্ষার্থী",
+          "example": "Counsellors meet with persistent truants and their families to address root problems early.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Turncoat",
+          "pos": "n.",
+          "definition": "A person who deserts one political party, principle, or side to join an opposing one",
+          "meaningBn": "দলবদলু বা স্বার্থের জন্য পক্ষ ত্যাগকারী ব্যক্তি",
+          "example": "Voters distrusted the brazen turncoat who switched allegiances after every election.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Vegetarian",
+          "pos": "n. / adj.",
+          "definition": "A person who does not eat meat, poultry, or fish",
+          "meaningBn": "নিরামিষভোজী ব্যক্তি",
+          "example": "The catering menu offered generous plant-based dishes for vegetarian guests.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Veteran",
+          "pos": "n. / adj.",
+          "definition": "A person with long experience in an occupation, skill, or military service",
+          "meaningBn": "দীর্ঘ অভিজ্ঞতাসম্পন্ন প্রবীণ ব্যক্তি বা সেনানী",
+          "example": "Young reporters eagerly sought editing tips from the veteran newsroom correspondent.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Virtuoso",
+          "pos": "n. / adj.",
+          "definition": "A person highly skilled and dazzlingly accomplished in music or another fine art",
+          "meaningBn": "সংগীত বা চারুকলায় অসাধারণ দক্ষ ওস্তাদ শিল্পী",
+          "example": "A sitar virtuoso can weave intricate ragas effortlessly for hours.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Zealot",
+          "pos": "n.",
+          "definition": "A person who is fanatically and uncompromisingly devoted to a religious or political ideal",
+          "meaningBn": "গোঁড়া ও উগ্র উৎসাহী সমর্থক বা ধর্মান্ধ ব্যক্তি",
+          "example": "Reasoned debate cannot flourish when every question is shouted down by an uncompromising zealot.",
+          "isCoreExam": false
+        }
+      ],
+      "notes": [
+        {
+          "title": "High-Frequency Character & Attitude Contrasts",
+          "body": "Egoist (self-centred / selfish) vs Egotist (constantly boasts 'I') vs Egomaniac (pathologically obsessed with self); Emigrant (leaves native country: E = Exit) vs Immigrant (enters new country: I = In) vs Alien (non-citizen resident); Gourmet / Connoisseur (refined judge of taste) vs Gourmand (heavy eater); Reticent / Taciturn (quiet) vs Garrulous (excessively talkative); Amateur (for love/pleasure) vs Veteran (long professional experience)."
+        }
+      ]
+    }
+  ]
+}

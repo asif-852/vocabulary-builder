@@ -1,0 +1,1168 @@
+{
+  "genreId": "government_politics",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Democracy",
+        "mcq": {
+          "sentenceWithBlank": "A government of the people, by the people and for the people is called _____.",
+          "options": [
+            "Democracy",
+            "Monarchy",
+            "Autocracy",
+            "Rebellion"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Autocracy",
+        "mcq": {
+          "sentenceWithBlank": "A government by one man is _____.",
+          "options": [
+            "Oligarchy",
+            "Autocracy",
+            "Plutocracy",
+            "Aristocracy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Monarchy",
+        "mcq": {
+          "sentenceWithBlank": "A form of government with a king or queen as head of state",
+          "options": [
+            "Republic",
+            "Oligarchy",
+            "Monarchy",
+            "Anarchy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Aristocracy",
+        "mcq": {
+          "sentenceWithBlank": "A government by the nobles",
+          "options": [
+            "Democracy",
+            "Bureaucracy",
+            "Autocracy",
+            "Aristocracy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Oligarchy",
+        "mcq": {
+          "sentenceWithBlank": "State in which the few govern the many",
+          "options": [
+            "Monarchy",
+            "Plutocracy",
+            "Oligarchy",
+            "Autocracy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Plutocracy",
+        "mcq": {
+          "sentenceWithBlank": "When we want to mean a government by the richest class we use term",
+          "options": [
+            "Aristocracy",
+            "Oligarchy",
+            "Plutocracy",
+            "Cryptocracy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Theocracy",
+        "mcq": {
+          "sentenceWithBlank": "A system of government in which priests rule in the name of God",
+          "options": [
+            "Autocracy",
+            "Plutocracy",
+            "Aristocracy",
+            "Theocracy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Bureaucracy",
+        "mcq": {
+          "sentenceWithBlank": "A system of administration run by appointed officials rather than elected leaders",
+          "options": [
+            "Democracy",
+            "Autocracy",
+            "Bureaucracy",
+            "Meritocracy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Meritocracy",
+        "mcq": {
+          "sentenceWithBlank": "A governing system in which advancement depends on talent and ability rather than wealth or birth",
+          "options": [
+            "Aristocracy",
+            "Meritocracy",
+            "Nepotism",
+            "Plutocracy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Anarchy",
+        "mcq": {
+          "sentenceWithBlank": "A state of disorder and lawlessness due to the absence of government",
+          "options": [
+            "Autocracy",
+            "Anarchy",
+            "Sovereignty",
+            "Monarchy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Legislature",
+        "mcq": {
+          "sentenceWithBlank": "The part of the government which is concerned with making of rules",
+          "options": [
+            "Court",
+            "Legislature",
+            "Tribunal",
+            "Bar"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Judiciary",
+        "mcq": {
+          "sentenceWithBlank": "The branch of government comprising judges and courts that interprets the law",
+          "options": [
+            "Judiciary",
+            "Cabinet",
+            "Legislature",
+            "Executive"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Sovereignty",
+        "mcq": {
+          "sentenceWithBlank": "Supreme and independent authority of a state to govern itself without external control",
+          "options": [
+            "Jurisdiction",
+            "Coalition",
+            "Sovereignty",
+            "Diplomacy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Jurisdiction",
+        "mcq": {
+          "sentenceWithBlank": "The right and power to apply the law",
+          "options": [
+            "Nugatory",
+            "Jurisdiction",
+            "Lawrence",
+            "Judiciary"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Secular",
+        "mcq": {
+          "sentenceWithBlank": "A state where all religions are respected is in nature",
+          "options": [
+            "Democratic",
+            "Secular",
+            "Holy State",
+            "Socialist"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Plebiscite / Referendum",
+        "mcq": {
+          "sentenceWithBlank": "A direct vote by the entire electorate on a major constitutional or public question",
+          "options": [
+            "Electorate",
+            "Ordinance",
+            "Plebiscite / Referendum",
+            "Manifesto"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Veto",
+        "mcq": {
+          "sentenceWithBlank": "A constitutional power to reject a bill or decision passed by a lawmaking body",
+          "options": [
+            "Veto",
+            "Ratification",
+            "Quorum",
+            "Amnesty"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Abrogate",
+        "mcq": {
+          "sentenceWithBlank": "To do away with a rule",
+          "options": [
+            "Cancel",
+            "Ratify",
+            "Obliterate",
+            "Abrogate"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Amnesty",
+        "mcq": {
+          "sentenceWithBlank": "A general pardon granted by the government to political offenders",
+          "options": [
+            "Pardon",
+            "Excuse",
+            "Honesty",
+            "Amnesty"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Red-tapism",
+        "mcq": {
+          "sentenceWithBlank": "A process involving too much official formality",
+          "options": [
+            "Nepotism",
+            "Diplomacy",
+            "Red-tapism",
+            "Bureaucracy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Diplomacy",
+        "mcq": {
+          "sentenceWithBlank": "A statesman practices the art of _____.",
+          "options": [
+            "Bureaucracy",
+            "Plutocracy",
+            "Theocracy",
+            "Diplomacy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Protocol",
+        "mcq": {
+          "sentenceWithBlank": "Code of diplomatic etiquette and precedence",
+          "options": [
+            "Formalism",
+            "Statesmanship",
+            "Hierarchy",
+            "Protocol"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Armistice",
+        "mcq": {
+          "sentenceWithBlank": "Cessation of arms before a formal treaty signed during war",
+          "options": [
+            "Truce",
+            "Accord",
+            "Armistice",
+            "Retreat"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Embargo",
+        "mcq": {
+          "sentenceWithBlank": "An official government ban on trade or shipping with a particular country",
+          "options": [
+            "Embargo",
+            "Armistice",
+            "Protocol",
+            "Tariff"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Imperialism",
+        "mcq": {
+          "sentenceWithBlank": "The policy of extending a country's empire and influence",
+          "options": [
+            "Communism",
+            "Capitalism",
+            "Imperialism",
+            "Internationalism"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Coup / Coup d'état",
+        "mcq": {
+          "sentenceWithBlank": "A sudden, unlawful seizure of state power from an existing government",
+          "options": [
+            "Mutiny",
+            "Coup / Coup d'état",
+            "Truce",
+            "Embargo"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Espionage",
+        "mcq": {
+          "sentenceWithBlank": "The act of spying",
+          "options": [
+            "Espionage",
+            "Intelligent",
+            "Investigation",
+            "All of these"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Sabotage",
+        "mcq": {
+          "sentenceWithBlank": "The act of doing deliberate damage to something is called _____.",
+          "options": [
+            "Sabotage",
+            "Sabbath",
+            "Saboteur",
+            "Subpar"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Perjury",
+        "mcq": {
+          "sentenceWithBlank": "The crime of wilfully telling a lie under oath in a court of law",
+          "options": [
+            "Sedition",
+            "Treason",
+            "Perjury",
+            "Forgery"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Conservative",
+        "mcq": {
+          "sentenceWithBlank": "A man who is averse to change and progress is said to be _____.",
+          "options": [
+            "Liberal",
+            "Democratic",
+            "Conservative",
+            "Radical"
+          ],
+          "correctIndex": 2
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Republic",
+        "mcq": {
+          "sentenceWithBlank": "A state where supreme power rests with elected citizens rather than a hereditary ruler",
+          "options": [
+            "Republic",
+            "Theocracy",
+            "Aristocracy",
+            "Monarchy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Dictatorship",
+        "mcq": {
+          "sentenceWithBlank": "Government by a single all-powerful ruler who suppresses political opposition",
+          "options": [
+            "Democracy",
+            "Federalism",
+            "Dictatorship",
+            "Republic"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Autonomy",
+        "mcq": {
+          "sentenceWithBlank": "The right or condition of self-government and internal political independence",
+          "options": [
+            "Autonomy",
+            "Anarchy",
+            "Subjugation",
+            "Imperialism"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Federalism",
+        "mcq": {
+          "sentenceWithBlank": "A system of government dividing power constitutionally between a central authority and states",
+          "options": [
+            "Autocracy",
+            "Federalism",
+            "Monarchy",
+            "Despotism"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Totalitarianism",
+        "mcq": {
+          "sentenceWithBlank": "A political system in which the state exercises complete control over public and private life",
+          "options": [
+            "Anarchy",
+            "Federalism",
+            "Liberalism",
+            "Totalitarianism"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Capitalism",
+        "mcq": {
+          "sentenceWithBlank": "An economic and political system based on private ownership of trade and industry for profit",
+          "options": [
+            "Socialism",
+            "Communism",
+            "Capitalism",
+            "Feudalism"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Communism",
+        "mcq": {
+          "sentenceWithBlank": "A political theory advocating collective public ownership of property and a classless society",
+          "options": [
+            "Federalism",
+            "Capitalism",
+            "Imperialism",
+            "Communism"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Fascism",
+        "mcq": {
+          "sentenceWithBlank": "An authoritarian, ultranationalist ideology marked by dictatorial control and forcible suppression",
+          "options": [
+            "Liberalism",
+            "Fascism",
+            "Democracy",
+            "Anarchy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Authoritarianism",
+        "mcq": {
+          "sentenceWithBlank": "A political system demanding strict obedience to centralized power at the cost of personal freedom",
+          "options": [
+            "Authoritarianism",
+            "Pluralism",
+            "Pantisocracy",
+            "Federalism"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Despotism",
+        "mcq": {
+          "sentenceWithBlank": "The exercise of absolute, cruel, and tyrannical power by an unrestricted ruler",
+          "options": [
+            "Democracy",
+            "Meritocracy",
+            "Despotism",
+            "Federalism"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Liberal",
+        "mcq": {
+          "sentenceWithBlank": "Favouring personal freedom, social reform, and progressive change",
+          "options": [
+            "Conservative",
+            "Reactionary",
+            "Liberal",
+            "Despotic"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Radical",
+        "mcq": {
+          "sentenceWithBlank": "Advocating thorough, fundamental political or social reform from the root up",
+          "options": [
+            "Complacent",
+            "Conservative",
+            "Moderate",
+            "Radical"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Bipartisan",
+        "mcq": {
+          "sentenceWithBlank": "Supported by or involving two major rival political parties working together",
+          "options": [
+            "Unilateral",
+            "Factional",
+            "Partisan",
+            "Bipartisan"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Coalition",
+        "mcq": {
+          "sentenceWithBlank": "A temporary alliance of distinct political parties to form a government",
+          "options": [
+            "Opposition",
+            "Schism",
+            "Coalition",
+            "Secession"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Manifesto",
+        "mcq": {
+          "sentenceWithBlank": "A public written declaration of policies and aims issued by a political party",
+          "options": [
+            "Affidavit",
+            "Manifesto",
+            "Ordinance",
+            "Subpoena"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Electorate",
+        "mcq": {
+          "sentenceWithBlank": "All citizens in a country or constituency who are legally qualified to vote",
+          "options": [
+            "Legislature",
+            "Bureaucracy",
+            "Judiciary",
+            "Electorate"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Franchise / Suffrage",
+        "mcq": {
+          "sentenceWithBlank": "The constitutional right of citizens to vote in public elections",
+          "options": [
+            "Amnesty",
+            "Franchise / Suffrage",
+            "Quorum",
+            "Veto"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Quorum",
+        "mcq": {
+          "sentenceWithBlank": "The minimum number of members required at a meeting to make its proceedings valid",
+          "options": [
+            "Quorum",
+            "Agenda",
+            "Electorate",
+            "Coalition"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Impeachment",
+        "mcq": {
+          "sentenceWithBlank": "A formal constitutional charge of serious misconduct brought against a high public official",
+          "options": [
+            "Amnesty",
+            "Acquittal",
+            "Impeachment",
+            "Ratification"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ordinance",
+        "mcq": {
+          "sentenceWithBlank": "An authoritative decree issued by an executive or municipal council",
+          "options": [
+            "Manifesto",
+            "Petition",
+            "Ordinance",
+            "Alibi"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Repeal",
+        "mcq": {
+          "sentenceWithBlank": "To officially revoke or annul an existing law or parliamentary statute",
+          "options": [
+            "Enact",
+            "Ratify",
+            "Repeal",
+            "Promulgate"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ratification",
+        "mcq": {
+          "sentenceWithBlank": "The formal confirmation or approval of a signed treaty by a legislature",
+          "options": [
+            "Abrogation",
+            "Rejection",
+            "Ratification",
+            "Nullification"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Embassy",
+        "mcq": {
+          "sentenceWithBlank": "The official diplomatic mission and residence of an ambassador in a foreign country",
+          "options": [
+            "Tribunal",
+            "Legislature",
+            "Consul",
+            "Embassy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Propaganda",
+        "mcq": {
+          "sentenceWithBlank": "Biased or misleading information spread systematically to promote a political cause",
+          "options": [
+            "Jurisdiction",
+            "Protocol",
+            "Amnesty",
+            "Propaganda"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Curfew",
+        "mcq": {
+          "sentenceWithBlank": "An official order requiring residents to stay indoors during specified hours",
+          "options": [
+            "Embargo",
+            "Truce",
+            "Parole",
+            "Curfew"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Rebellion",
+        "mcq": {
+          "sentenceWithBlank": "An act of armed, open resistance against an established government or ruler",
+          "options": [
+            "Armistice",
+            "Allegiance",
+            "Rebellion",
+            "Compliance"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Revolt",
+        "mcq": {
+          "sentenceWithBlank": "A widespread popular uprising against oppressive rule or authority",
+          "options": [
+            "Submission",
+            "Ratification",
+            "Revolt",
+            "Amnesty"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Insurgency",
+        "mcq": {
+          "sentenceWithBlank": "An active armed uprising carried out against a constituted government",
+          "options": [
+            "Insurgency",
+            "Diplomacy",
+            "Sovereignty",
+            "Protocol"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Mutiny",
+        "mcq": {
+          "sentenceWithBlank": "An open rebellion by soldiers or sailors against lawful military or naval officers",
+          "options": [
+            "Armistice",
+            "Mutiny",
+            "Espionage",
+            "Parole"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Truce",
+        "mcq": {
+          "sentenceWithBlank": "A temporary suspension of hostilities agreed upon by opposing forces",
+          "options": [
+            "Embargo",
+            "Sabotage",
+            "Insurgency",
+            "Truce"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Treason",
+        "mcq": {
+          "sentenceWithBlank": "The crime of betraying one's country by aiding an enemy or plotting overthrow",
+          "options": [
+            "Amnesty",
+            "Treason",
+            "Allegiance",
+            "Patriotism"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Sedition",
+        "mcq": {
+          "sentenceWithBlank": "Speech or conduct inciting rebellion against the lawful authority of a state",
+          "options": [
+            "Sedition",
+            "Ratification",
+            "Acquittal",
+            "Protocol"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Tribunal",
+        "mcq": {
+          "sentenceWithBlank": "A special court or judicial panel appointed to adjudicate specific disputes",
+          "options": [
+            "Legislature",
+            "Tribunal",
+            "Cabinet",
+            "Embassy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Extradition",
+        "mcq": {
+          "sentenceWithBlank": "The legal surrender of an alleged criminal by one state to another for trial",
+          "options": [
+            "Parole",
+            "Asylum",
+            "Acquittal",
+            "Extradition"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Parole",
+        "mcq": {
+          "sentenceWithBlank": "The conditional early release of a prisoner before the full sentence expires",
+          "options": [
+            "Detention",
+            "Subpoena",
+            "Impeachment",
+            "Parole"
+          ],
+          "correctIndex": 3
+        }
+      }
+    ],
+    "3": [
+      {
+        "headword": "Androcracy",
+        "mcq": {
+          "sentenceWithBlank": "A social or political system governed exclusively by men",
+          "options": [
+            "Gynaecocracy",
+            "Gerontocracy",
+            "Androcracy",
+            "Plutocracy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Gynaecocracy",
+        "mcq": {
+          "sentenceWithBlank": "A political or social system governed by women",
+          "options": [
+            "Gynaecocracy",
+            "Androcracy",
+            "Patriarchy",
+            "Stratocracy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Patriarchy",
+        "mcq": {
+          "sentenceWithBlank": "A social or family system in which men hold primary authority",
+          "options": [
+            "Meritocracy",
+            "Theocracy",
+            "Matriarchy",
+            "Patriarchy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Gerontocracy",
+        "mcq": {
+          "sentenceWithBlank": "A state or organization governed predominantly by old people",
+          "options": [
+            "Technocracy",
+            "Kleptocracy",
+            "Meritocracy",
+            "Gerontocracy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Diarchy",
+        "mcq": {
+          "sentenceWithBlank": "A system of government in which power is shared between two joint authorities",
+          "options": [
+            "Monarchy",
+            "Anarchy",
+            "Diarchy",
+            "Autocracy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Kakistocracy",
+        "mcq": {
+          "sentenceWithBlank": "A state or government run by the worst or least qualified citizens",
+          "options": [
+            "Aristocracy",
+            "Kakistocracy",
+            "Technocracy",
+            "Meritocracy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Kleptocracy",
+        "mcq": {
+          "sentenceWithBlank": "A corrupt government whose rulers enrich themselves by looting national wealth",
+          "options": [
+            "Meritocracy",
+            "Kleptocracy",
+            "Pantisocracy",
+            "Theocracy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Mobocracy / Ochlocracy",
+        "mcq": {
+          "sentenceWithBlank": "Rule or political intimidation exercised by a disorderly crowd",
+          "options": [
+            "Technocracy",
+            "Mobocracy / Ochlocracy",
+            "Bureaucracy",
+            "Aristocracy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Stratocracy",
+        "mcq": {
+          "sentenceWithBlank": "A form of government headed and controlled by military chiefs",
+          "options": [
+            "Plutocracy",
+            "Stratocracy",
+            "Theocracy",
+            "Gerontocracy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pantisocracy",
+        "mcq": {
+          "sentenceWithBlank": "A utopian form of social organization in which all members rule equally",
+          "options": [
+            "Oligarchy",
+            "Kakistocracy",
+            "Autocracy",
+            "Pantisocracy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Technocracy",
+        "mcq": {
+          "sentenceWithBlank": "A system of governance led by engineers, scientists, and specialized experts",
+          "options": [
+            "Technocracy",
+            "Plutocracy",
+            "Theocracy",
+            "Stratocracy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Police State",
+        "mcq": {
+          "sentenceWithBlank": "A totalitarian country where citizens' freedom is suppressed through secret surveillance and state force",
+          "options": [
+            "Democracy",
+            "Republic",
+            "Pantisocracy",
+            "Police State"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Martial Law",
+        "mcq": {
+          "sentenceWithBlank": "Temporary military rule imposed over civilian populations during war or emergency",
+          "options": [
+            "Parole",
+            "Ordinance",
+            "Amnesty",
+            "Martial Law"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Junta",
+        "mcq": {
+          "sentenceWithBlank": "A military or political council ruling a country after seizing power by force",
+          "options": [
+            "Judiciary",
+            "Electorate",
+            "Legislature",
+            "Junta"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Putsch",
+        "mcq": {
+          "sentenceWithBlank": "A sudden, violently attempted political overthrow of a government by conspirators",
+          "options": [
+            "Putsch",
+            "Armistice",
+            "Referendum",
+            "Protocol"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Acquittal",
+        "mcq": {
+          "sentenceWithBlank": "A formal legal judgment declaring a defendant not guilty of the charged offence",
+          "options": [
+            "Indictment",
+            "Conviction",
+            "Acquittal",
+            "Impeachment"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Affidavit",
+        "mcq": {
+          "sentenceWithBlank": "A written statement confirmed by oath for use as evidence in court",
+          "options": [
+            "Affidavit",
+            "Verdict",
+            "Alibi",
+            "Subpoena"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Alibi",
+        "mcq": {
+          "sentenceWithBlank": "A claim or evidence that an accused person was elsewhere when a crime occurred",
+          "options": [
+            "Alibi",
+            "Perjury",
+            "Treason",
+            "Subpoena"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Plaintiff",
+        "mcq": {
+          "sentenceWithBlank": "A person who initiates a civil lawsuit against another party in court",
+          "options": [
+            "Witness",
+            "Plaintiff",
+            "Defendant",
+            "Arbitrator"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Subpoena",
+        "mcq": {
+          "sentenceWithBlank": "A formal court writ ordering a person to attend trial or produce documents",
+          "options": [
+            "Parole",
+            "Amnesty",
+            "Acquittal",
+            "Subpoena"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Litigation",
+        "mcq": {
+          "sentenceWithBlank": "The formal process of taking a legal dispute to a court of law",
+          "options": [
+            "Litigation",
+            "Ratification",
+            "Arbitration",
+            "Diplomacy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Filibuster",
+        "mcq": {
+          "sentenceWithBlank": "A prolonged speech used in a legislature to delay or block a vote on a bill",
+          "options": [
+            "Impeachment",
+            "Repeal",
+            "Filibuster",
+            "Quorum"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Gerrymandering",
+        "mcq": {
+          "sentenceWithBlank": "Manipulating electoral district boundaries unfairly to favour one political party",
+          "options": [
+            "Filibuster",
+            "Abrogation",
+            "Ratification",
+            "Gerrymandering"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Blue-book",
+        "mcq": {
+          "sentenceWithBlank": "An official government report or parliamentary publication traditionally bound in blue covers",
+          "options": [
+            "Manifesto",
+            "Subpoena",
+            "Affidavit",
+            "Blue-book"
+          ],
+          "correctIndex": 3
+        }
+      }
+    ]
+  }
+}

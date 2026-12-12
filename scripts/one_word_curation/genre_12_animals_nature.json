@@ -1,0 +1,659 @@
+{
+  "genreId": "animals_nature",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Herbivore / Herbivorous",
+        "mcq": {
+          "sentenceWithBlank": "A vegetarian animal is called a _____.",
+          "options": [
+            "Herbivore / Herbivorous",
+            "Carnivore",
+            "Vegetarian",
+            "Omnivore"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Carnivore / Carnivorous",
+        "mcq": {
+          "sentenceWithBlank": "Animal that eats flesh of other animals",
+          "options": [
+            "Carnivore / Carnivorous",
+            "Benevolent",
+            "Insectivorous",
+            "Omnivorous"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Omnivore",
+        "mcq": {
+          "sentenceWithBlank": "An animal or person that eats both plant and animal foods",
+          "options": [
+            "Herbivore",
+            "Carnivore",
+            "Cannibal",
+            "Omnivore"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Cannibal",
+        "mcq": {
+          "sentenceWithBlank": "A person who eats human flesh is a _____.",
+          "options": [
+            "Carnivore",
+            "Cobbler",
+            "Cannibal",
+            "Cartographer"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ruminant",
+        "mcq": {
+          "sentenceWithBlank": "A hoofed mammal that chews cud regurgitated from its stomach",
+          "options": [
+            "Ruminant",
+            "Rodent",
+            "Marsupial",
+            "Predator"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Predator",
+        "mcq": {
+          "sentenceWithBlank": "An animal that naturally hunts and preys on other animals for food",
+          "options": [
+            "Predator",
+            "Parasite",
+            "Herbivore",
+            "Ruminant"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Parasite",
+        "mcq": {
+          "sentenceWithBlank": "An organism that lives in or on another host and feeds at its expense",
+          "options": [
+            "Predator",
+            "Symbiosis",
+            "Parasite",
+            "Cannibal"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Camouflage",
+        "mcq": {
+          "sentenceWithBlank": "The disguising of animals or soldiers to blend in with their surroundings",
+          "options": [
+            "Hibernation",
+            "Camouflage",
+            "Symbiosis",
+            "Migration"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Nocturnal",
+        "mcq": {
+          "sentenceWithBlank": "Active mainly during the night and resting during the day",
+          "options": [
+            "Diurnal",
+            "Arboreal",
+            "Migratory",
+            "Nocturnal"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Gregarious",
+        "mcq": {
+          "sentenceWithBlank": "Living naturally in flocks or herds; fond of company and sociable",
+          "options": [
+            "Feral",
+            "Nocturnal",
+            "Gregarious",
+            "Solitary"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Flora",
+        "mcq": {
+          "sentenceWithBlank": "The plants and vegetation of a region",
+          "options": [
+            "Fauna",
+            "Flora",
+            "Landscape",
+            "Climate"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Fauna",
+        "mcq": {
+          "sentenceWithBlank": "All the animal life characteristic of a particular region or period",
+          "options": [
+            "Flora",
+            "Ecosystem",
+            "Topiary",
+            "Fauna"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Ecosystem",
+        "mcq": {
+          "sentenceWithBlank": "A biological community of interacting organisms and their physical environment",
+          "options": [
+            "Symbiosis",
+            "Flora",
+            "Ecosystem",
+            "Hibernation"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Endangered",
+        "mcq": {
+          "sentenceWithBlank": "At serious risk of becoming completely wiped out in the near future",
+          "options": [
+            "Endangered",
+            "Extinct",
+            "Feral",
+            "Migratory"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Amphibian / Amphibious",
+        "mcq": {
+          "sentenceWithBlank": "Animals that can live on land and water are _____.",
+          "options": [
+            "Insectivorous",
+            "Dinosaurs",
+            "Amphibian / Amphibious",
+            "Reptiles"
+          ],
+          "correctIndex": 2
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Canine",
+        "mcq": {
+          "sentenceWithBlank": "Relating to or resembling dogs, wolves, or foxes",
+          "options": [
+            "Feline",
+            "Canine",
+            "Bovine",
+            "Equine"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Feline",
+        "mcq": {
+          "sentenceWithBlank": "Relating to, belonging to, or resembling the cat family",
+          "options": [
+            "Canine",
+            "Vulpine",
+            "Porcine",
+            "Feline"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Bovine",
+        "mcq": {
+          "sentenceWithBlank": "Relating to or resembling cattle, oxen, or cows",
+          "options": [
+            "Equine",
+            "Bovine",
+            "Porcine",
+            "Leonine"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Equine",
+        "mcq": {
+          "sentenceWithBlank": "Relating to or resembling horses",
+          "options": [
+            "Bovine",
+            "Canine",
+            "Equine",
+            "Avian"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Porcine",
+        "mcq": {
+          "sentenceWithBlank": "Relating to, affecting, or resembling pigs and swine",
+          "options": [
+            "Bovine",
+            "Porcine",
+            "Vulpine",
+            "Feline"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Leonine",
+        "mcq": {
+          "sentenceWithBlank": "Relating to, characteristic of, or resembling a lion",
+          "options": [
+            "Vulpine",
+            "Canine",
+            "Leonine",
+            "Bovine"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Vulpine",
+        "mcq": {
+          "sentenceWithBlank": "Relating to or resembling a fox; sly and cunning",
+          "options": [
+            "Leonine",
+            "Feline",
+            "Vulpine",
+            "Equine"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Avian",
+        "mcq": {
+          "sentenceWithBlank": "Relating to or characteristic of birds",
+          "options": [
+            "Aquatic",
+            "Avian",
+            "Arboreal",
+            "Canine"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Mammal",
+        "mcq": {
+          "sentenceWithBlank": "A warm-blooded animal that nourishes its young with milk",
+          "options": [
+            "Reptile",
+            "Mammal",
+            "Amphibian",
+            "Invertebrate"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Reptile",
+        "mcq": {
+          "sentenceWithBlank": "A cold-blooded animal covered in scales, such as a snake or lizard",
+          "options": [
+            "Mammal",
+            "Reptile",
+            "Marsupial",
+            "Rodent"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Vertebrate",
+        "mcq": {
+          "sentenceWithBlank": "An animal possessing a backbone or spinal column",
+          "options": [
+            "Vertebrate",
+            "Invertebrate",
+            "Marsupial",
+            "Quadruped"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Invertebrate",
+        "mcq": {
+          "sentenceWithBlank": "An animal lacking a backbone, such as an insect, worm, or octopus",
+          "options": [
+            "Invertebrate",
+            "Vertebrate",
+            "Mammal",
+            "Reptile"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Quadruped",
+        "mcq": {
+          "sentenceWithBlank": "An animal that walks on four feet",
+          "options": [
+            "Marsupial",
+            "Biped",
+            "Quadruped",
+            "Invertebrate"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Marsupial",
+        "mcq": {
+          "sentenceWithBlank": "A mammal whose females carry and nurse young in an abdominal pouch",
+          "options": [
+            "Rodent",
+            "Marsupial",
+            "Ruminant",
+            "Reptile"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Rodent",
+        "mcq": {
+          "sentenceWithBlank": "A small gnawing mammal with growing front teeth, such as a rat or squirrel",
+          "options": [
+            "Marsupial",
+            "Rodent",
+            "Ruminant",
+            "Reptile"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Graminivorous",
+        "mcq": {
+          "sentenceWithBlank": "Feeding chiefly on grass and cereal grains",
+          "options": [
+            "Frugivorous",
+            "Insectivorous",
+            "Graminivorous",
+            "Piscivorous"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Frugivorous",
+        "mcq": {
+          "sentenceWithBlank": "Feeding mainly or exclusively on fruit",
+          "options": [
+            "Graminivorous",
+            "Insectivorous",
+            "Piscivorous",
+            "Frugivorous"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Insectivorous",
+        "mcq": {
+          "sentenceWithBlank": "Feeding primarily on insects",
+          "options": [
+            "Piscivorous",
+            "Frugivorous",
+            "Insectivorous",
+            "Graminivorous"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Piscivorous",
+        "mcq": {
+          "sentenceWithBlank": "Feeding chiefly or exclusively on fish",
+          "options": [
+            "Insectivorous",
+            "Piscivorous",
+            "Frugivorous",
+            "Graminivorous"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Symbiosis",
+        "mcq": {
+          "sentenceWithBlank": "A close, prolonged biological interaction between two different species",
+          "options": [
+            "Camouflage",
+            "Hibernation",
+            "Symbiosis",
+            "Ecosystem"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Aquatic",
+        "mcq": {
+          "sentenceWithBlank": "Living, growing, or taking place in water",
+          "options": [
+            "Terrestrial",
+            "Aquatic",
+            "Arboreal",
+            "Avian"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Terrestrial",
+        "mcq": {
+          "sentenceWithBlank": "Living on or relating to the earth and dry land rather than water or air",
+          "options": [
+            "Aquatic",
+            "Terrestrial",
+            "Arboreal",
+            "Avian"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Arboreal",
+        "mcq": {
+          "sentenceWithBlank": "Living in, adapted to, or chiefly inhabiting trees",
+          "options": [
+            "Aquatic",
+            "Terrestrial",
+            "Nocturnal",
+            "Arboreal"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Diurnal",
+        "mcq": {
+          "sentenceWithBlank": "Active during the daytime rather than at night",
+          "options": [
+            "Nocturnal",
+            "Diurnal",
+            "Migratory",
+            "Arboreal"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Migratory",
+        "mcq": {
+          "sentenceWithBlank": "Moving regularly from one region to another according to seasons",
+          "options": [
+            "Gregarious",
+            "Nocturnal",
+            "Migratory",
+            "Feral"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Oviparous",
+        "mcq": {
+          "sentenceWithBlank": "Producing young by means of eggs hatched outside the body",
+          "options": [
+            "Oviparous",
+            "Viviparous",
+            "Mammal",
+            "Neuter"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Viviparous",
+        "mcq": {
+          "sentenceWithBlank": "Giving birth to live young developed inside the mother's body",
+          "options": [
+            "Viviparous",
+            "Oviparous",
+            "Reptile",
+            "Neuter"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Neuter",
+        "mcq": {
+          "sentenceWithBlank": "To sterilize an animal by removing reproductive organs; having no gender",
+          "options": [
+            "Feral",
+            "Neuter",
+            "Oviparous",
+            "Viviparous"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Hibernation",
+        "mcq": {
+          "sentenceWithBlank": "A prolonged dormant sleep in which some animals pass the winter",
+          "options": [
+            "Camouflage",
+            "Hibernation",
+            "Symbiosis",
+            "Migration"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Feral",
+        "mcq": {
+          "sentenceWithBlank": "Existing in a wild, untamed state after escaping domestication",
+          "options": [
+            "Gregarious",
+            "Feral",
+            "Endangered",
+            "Migratory"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Deciduous",
+        "mcq": {
+          "sentenceWithBlank": "Describing trees that shed all their leaves annually in autumn",
+          "options": [
+            "Deciduous",
+            "Topiary",
+            "Bonsai",
+            "Arboreal"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Bonsai",
+        "mcq": {
+          "sentenceWithBlank": "A dwarfed ornamental tree or shrub grown in a tray or shallow pot",
+          "options": [
+            "Topiary",
+            "Fabrication",
+            "Gardening",
+            "Bonsai"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Topiary",
+        "mcq": {
+          "sentenceWithBlank": "The art of clipping living shrubs into decorative geometric or animal shapes",
+          "options": [
+            "Topiary",
+            "Bonsai",
+            "Deciduous",
+            "Flora"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Extinct",
+        "mcq": {
+          "sentenceWithBlank": "Having no living members left anywhere on earth",
+          "options": [
+            "Endangered",
+            "Feral",
+            "Extinct",
+            "Zoonotic"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Zoonotic",
+        "mcq": {
+          "sentenceWithBlank": "Describing a disease naturally transmissible from animals to humans",
+          "options": [
+            "Endangered",
+            "Parasitic",
+            "Zoonotic",
+            "Gregarious"
+          ],
+          "correctIndex": 2
+        }
+      }
+    ]
+  }
+}

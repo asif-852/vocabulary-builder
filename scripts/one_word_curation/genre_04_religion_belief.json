@@ -1,0 +1,659 @@
+{
+  "genreId": "religion_belief",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Theist",
+        "mcq": {
+          "sentenceWithBlank": "One who believes in the existence of God or a creator",
+          "options": [
+            "Atheist",
+            "Agnostic",
+            "Infidel",
+            "Theist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Atheist",
+        "mcq": {
+          "sentenceWithBlank": "One who does not believe in the existence of God or deities",
+          "options": [
+            "Theist",
+            "Atheist",
+            "Agnostic",
+            "Pantheist"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Agnostic",
+        "mcq": {
+          "sentenceWithBlank": "One who holds that the existence of God cannot be known with certainty",
+          "options": [
+            "Agnostic",
+            "Atheist",
+            "Theist",
+            "Bigot"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Monotheist",
+        "mcq": {
+          "sentenceWithBlank": "The person who believes in one God is called _____.",
+          "options": [
+            "Theist",
+            "Theologist",
+            "Pantheist",
+            "Monotheist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Polytheist",
+        "mcq": {
+          "sentenceWithBlank": "One who believes in or worships many gods and goddesses",
+          "options": [
+            "Monotheist",
+            "Polytheist",
+            "Atheist",
+            "Pantheist"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pantheist",
+        "mcq": {
+          "sentenceWithBlank": "One who believes that God is identical with nature and the universe",
+          "options": [
+            "Monotheist",
+            "Polytheist",
+            "Pantheist",
+            "Atheist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Apostate",
+        "mcq": {
+          "sentenceWithBlank": "One who abandons his religious faith is called _____.",
+          "options": [
+            "Agnostic",
+            "Prostate",
+            "Profane",
+            "Apostate"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Renegade",
+        "mcq": {
+          "sentenceWithBlank": "One who deserts and betrays a faith, party, or set of principles",
+          "options": [
+            "Renegade",
+            "Pilgrim",
+            "Mystic",
+            "Evangelist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Heretic",
+        "mcq": {
+          "sentenceWithBlank": "A person holding religious opinions contrary to established orthodoxy",
+          "options": [
+            "Bigot",
+            "Pilgrim",
+            "Heretic",
+            "Monotheist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Infidel",
+        "mcq": {
+          "sentenceWithBlank": "One who rejects or disbelieves in an accepted religious faith",
+          "options": [
+            "Infidel",
+            "Theist",
+            "Pilgrim",
+            "Evangelist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Bigot",
+        "mcq": {
+          "sentenceWithBlank": "A person who is obstinately and intolerantly devoted to their own opinions",
+          "options": [
+            "Bigot",
+            "Agnostic",
+            "Mystic",
+            "Apostate"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Iconoclast",
+        "mcq": {
+          "sentenceWithBlank": "One who breaks images is called _____.",
+          "options": [
+            "Imposter",
+            "Iconoclast",
+            "Cannibal",
+            "Aviary"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Blasphemy",
+        "mcq": {
+          "sentenceWithBlank": "Talking disrespectfully of sacred things is called _____.",
+          "options": [
+            "Blasphemy",
+            "Heresy",
+            "Atheism",
+            "Apostasy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Sacrilege",
+        "mcq": {
+          "sentenceWithBlank": "The violation or disrespectful misuse of something regarded as sacred",
+          "options": [
+            "Benediction",
+            "Liturgy",
+            "Sacrilege",
+            "Asceticism"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Heresy",
+        "mcq": {
+          "sentenceWithBlank": "Belief or opinion contrary to what is generally accepted",
+          "options": [
+            "Unbelief",
+            "Superstition",
+            "Heresy",
+            "Nonconformity"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Idolater",
+        "mcq": {
+          "sentenceWithBlank": "One who worships physical images or statues as gods",
+          "options": [
+            "Idolater",
+            "Iconoclast",
+            "Atheist",
+            "Agnostic"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Idolatry",
+        "mcq": {
+          "sentenceWithBlank": "The worship of physical statues or blind adoration of an object",
+          "options": [
+            "Iconoclasm",
+            "Blasphemy",
+            "Idolatry",
+            "Monotheism"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Mystic",
+        "mcq": {
+          "sentenceWithBlank": "Someone who attempts to be united with God through prayer",
+          "options": [
+            "Pious",
+            "Saint",
+            "Honorary",
+            "Mystic"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Pilgrim",
+        "mcq": {
+          "sentenceWithBlank": "One who journeys to a sacred place as an act of religious devotion",
+          "options": [
+            "Apostate",
+            "Renegade",
+            "Heretic",
+            "Pilgrim"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Asceticism",
+        "mcq": {
+          "sentenceWithBlank": "Severe self-discipline and abstention from physical pleasure for spiritual ends",
+          "options": [
+            "Asceticism",
+            "Hedonism",
+            "Idolatry",
+            "Bigotry"
+          ],
+          "correctIndex": 0
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Monotheism",
+        "mcq": {
+          "sentenceWithBlank": "The religious doctrine or belief that there is only a single God",
+          "options": [
+            "Polytheism",
+            "Monotheism",
+            "Pantheism",
+            "Atheism"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Polytheism",
+        "mcq": {
+          "sentenceWithBlank": "The belief in or worship of many deities",
+          "options": [
+            "Monotheism",
+            "Deism",
+            "Nihilism",
+            "Polytheism"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Pantheism",
+        "mcq": {
+          "sentenceWithBlank": "The belief that the divine pervades all nature and the entire universe",
+          "options": [
+            "Monotheism",
+            "Pantheism",
+            "Polytheism",
+            "Nihilism"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Deism",
+        "mcq": {
+          "sentenceWithBlank": "Belief in a creator who made the universe but does not intervene in its laws",
+          "options": [
+            "Polytheism",
+            "Deism",
+            "Nihilism",
+            "Pantheism"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Nihilism",
+        "mcq": {
+          "sentenceWithBlank": "The philosophical rejection of all religious and moral values as meaningless",
+          "options": [
+            "Nihilism",
+            "Theism",
+            "Deism",
+            "Asceticism"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Creed",
+        "mcq": {
+          "sentenceWithBlank": "A formal statement or system of religious belief",
+          "options": [
+            "Creed",
+            "Sermon",
+            "Heresy",
+            "Sacrilege"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Dogma",
+        "mcq": {
+          "sentenceWithBlank": "A principle laid down by a religious authority as incontrovertibly true",
+          "options": [
+            "Dogma",
+            "Heresy",
+            "Blasphemy",
+            "Superstition"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Bigotry / Fanaticism",
+        "mcq": {
+          "sentenceWithBlank": "Obstinate intolerance or uncritical, extreme religious zealotry",
+          "options": [
+            "Agnosticism",
+            "Asceticism",
+            "Bigotry / Fanaticism",
+            "Ecumenism"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Iconoclasm",
+        "mcq": {
+          "sentenceWithBlank": "The destruction of religious images or the attacking of cherished traditions",
+          "options": [
+            "Idolatry",
+            "Iconoclasm",
+            "Orthodoxy",
+            "Benediction"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Superstition",
+        "mcq": {
+          "sentenceWithBlank": "An irrational belief in omens, charms, or magical luck",
+          "options": [
+            "Scripture",
+            "Liturgy",
+            "Superstition",
+            "Theology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Scripture",
+        "mcq": {
+          "sentenceWithBlank": "The sacred writings or holy books of a religion",
+          "options": [
+            "Scripture",
+            "Sermon",
+            "Liturgy",
+            "Blasphemy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Sermon",
+        "mcq": {
+          "sentenceWithBlank": "A religious discourse",
+          "options": [
+            "Preach",
+            "Stanza",
+            "Sanctorium",
+            "Sermon"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Liturgy",
+        "mcq": {
+          "sentenceWithBlank": "A prescribed form or fixed order of public religious worship",
+          "options": [
+            "Heresy",
+            "Sacrilege",
+            "Superstition",
+            "Liturgy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Benediction",
+        "mcq": {
+          "sentenceWithBlank": "The utterance of a formal blessing at the close of a religious service",
+          "options": [
+            "Blasphemy",
+            "Sacrilege",
+            "Benediction",
+            "Excommunication"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Profane",
+        "mcq": {
+          "sentenceWithBlank": "Irreverent toward sacred things, or purely secular rather than religious",
+          "options": [
+            "Pious",
+            "Devout",
+            "Profane",
+            "Orthodox"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Pious",
+        "mcq": {
+          "sentenceWithBlank": "Deeply religious, dutiful, and reverent in conduct",
+          "options": [
+            "Profane",
+            "Heretical",
+            "Agnostic",
+            "Pious"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Devout",
+        "mcq": {
+          "sentenceWithBlank": "Having or showing deep, sincere religious commitment",
+          "options": [
+            "Profane",
+            "Secular",
+            "Devout",
+            "Sceptical"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Orthodox",
+        "mcq": {
+          "sentenceWithBlank": "Conforming strictly to established traditional beliefs or accepted doctrine",
+          "options": [
+            "Heretical",
+            "Profane",
+            "Orthodox",
+            "Iconoclastic"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ecumenical",
+        "mcq": {
+          "sentenceWithBlank": "Promoting unity and cooperation among different Christian churches or faiths",
+          "options": [
+            "Sectarian",
+            "Profane",
+            "Ecumenical",
+            "Heretical"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Evangelist",
+        "mcq": {
+          "sentenceWithBlank": "One who zealously preaches and seeks to convert others to a faith",
+          "options": [
+            "Evangelist",
+            "Apostate",
+            "Agnostic",
+            "Infidel"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Proselytize",
+        "mcq": {
+          "sentenceWithBlank": "To attempt to convert someone from one religion or belief to another",
+          "options": [
+            "Excommunicate",
+            "Proselytize",
+            "Canonize",
+            "Blaspheme"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Canonize",
+        "mcq": {
+          "sentenceWithBlank": "To officially declare a deceased person to be a saint",
+          "options": [
+            "Excommunicate",
+            "Proselytize",
+            "Canonize",
+            "Desecrate"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Excommunicate",
+        "mcq": {
+          "sentenceWithBlank": "To officially exclude a member from participation in a religious community",
+          "options": [
+            "Excommunicate",
+            "Canonize",
+            "Proselytize",
+            "Baptize"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Altar",
+        "mcq": {
+          "sentenceWithBlank": "A raised table or platform in a temple or church for sacred offerings",
+          "options": [
+            "Aisle",
+            "Cassock",
+            "Cloister",
+            "Altar"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Pulpit",
+        "mcq": {
+          "sentenceWithBlank": "A raised enclosed platform in a church from which a sermon is delivered",
+          "options": [
+            "Aisle",
+            "Cassock",
+            "Sanctum",
+            "Pulpit"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Aisle",
+        "mcq": {
+          "sentenceWithBlank": "A narrow passage between rows of seats in a church or auditorium",
+          "options": [
+            "Altar",
+            "Aisle",
+            "Pulpit",
+            "Cloister"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Sanctum",
+        "mcq": {
+          "sentenceWithBlank": "A sacred inner chamber or private place free from intrusion",
+          "options": [
+            "Pulpit",
+            "Aisle",
+            "Sanctum",
+            "Cassock"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Shrine",
+        "mcq": {
+          "sentenceWithBlank": "A place regarded as holy through its association with a saint or relic",
+          "options": [
+            "Shrine",
+            "Cassock",
+            "Pulpit",
+            "Liturgy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Cloister",
+        "mcq": {
+          "sentenceWithBlank": "A covered walkway around a monastery courtyard, or secluded monastic life",
+          "options": [
+            "Altar",
+            "Cassock",
+            "Pulpit",
+            "Cloister"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Cassock",
+        "mcq": {
+          "sentenceWithBlank": "A long, close-fitting ankle-length garment worn by clergy",
+          "options": [
+            "Altar",
+            "Pulpit",
+            "Cassock",
+            "Shrine"
+          ],
+          "correctIndex": 2
+        }
+      }
+    ]
+  }
+}

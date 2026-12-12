@@ -1,4 +1,4 @@
-export type VocabSourceId = 'gre333' | 'wordsmart1' | 'wordsmart2' | 'idioms' | 'foreign' | 'prepositions' | 'groupverbs';
+export type VocabSourceId = 'gre333' | 'wordsmart1' | 'wordsmart2' | 'idioms' | 'foreign' | 'prepositions' | 'groupverbs' | 'oneword';
 
 export type PracticeModeId = 'meaning' | 'sentence' | 'multi_synonym' | 'single_synonym' | 'single_antonym';
 
@@ -38,26 +38,28 @@ export interface MultiSynonymData {
 }
 
 export interface VocabWord {
-  id: string;                 // e.g., "gre333-006", "idioms-0001", "foreign-001", "prepositions-0001", "groupverbs-0001"
-  source: VocabSourceId;      // "gre333" | "wordsmart1" | "wordsmart2" | "idioms" | "foreign" | "prepositions" | "groupverbs"
+  id: string;                 // e.g., "gre333-006", "idioms-0001", "foreign-001", "prepositions-0001", "groupverbs-0001", "oneword-0001"
+  source: VocabSourceId;      // "gre333" | "wordsmart1" | "wordsmart2" | "idioms" | "foreign" | "prepositions" | "groupverbs" | "oneword"
   setNumber: number;          // 1-based set index
   indexInSource: number;      // 1-based index within the source
   word: string;               // e.g., "Admonish", "At daggers drawn", "Prima facie", "Accuse (sb) of (sth)"
-  partOfSpeech?: string;      // e.g., "verb" | "noun" | "adjective" (omitted for idioms/foreign)
+  baseVerb?: string;          // Root verb in lowercase for phrasal verbs, e.g., "break"
+  partOfSpeech?: string;      // e.g., "verb" | "noun" | "adjective" (omitted for idioms/foreign/oneword)
   grammarRole?: PhraseGrammarRole; // Internal-only grammatical bucket for phrase Mode 1 distractor matching (never displayed in UI)
   pronunciationEn?: string;   // e.g., "ad-MON-ish" (omitted for idioms/foreign/prepositions)
   pronunciationBn?: string;   // e.g., "অ্যাড-মনিশ" (omitted for idioms/foreign/prepositions)
   origin?: string;            // e.g., "Latin" | "French" (for foreign phrases)
+  genreId?: string;           // e.g., "persons_roles" .. "miscellaneous" (for oneword)
   letter?: string;            // e.g., "A" .. "Z" (for idioms) or "A" .. "T", "U-Z" (for prepositions)
-  tier?: IdiomTier;           // 1 | 2 | 3 (for idioms & groupverbs)
-  tierSetNumber?: number;     // 1-based set index within letter tier (for idioms & groupverbs)
+  tier?: IdiomTier;           // 1 | 2 | 3 (for idioms, groupverbs & oneword)
+  tierSetNumber?: number;     // 1-based set index within letter/genre tier
   letterSetNumber?: number;   // 1-based set index within letter group (for prepositions)
   pattern?: string;           // e.g., "Accuse (sb) {{of}} (sth)" (for prepositions)
   disambiguator?: string;     // Optional short cue shown in Explanation OFF when headword+slot collide
   relatedForms?: string[];    // Optional 1-line notes, e.g. ["Compare: Abhorrent to (sb) (adj.)"]
   meaningBn: string;          // e.g., "সতর্ক করা বা মৃদু তিরস্কার করা"
   meaningEn: string;          // Concise source meaning
-  otherMeanings?: GroupVerbSecondaryMeaning[]; // Additional senses (English + Bangla) for multi-meaning group verbs
+  otherMeanings?: GroupVerbSecondaryMeaning[]; // Additional senses (English + Bangla) for multi-meaning phrasal verbs
   synonyms: string[];         // 3-4 for vocab books; 0+ for idioms/foreign/prepositions/groupverbs
   antonyms?: string[];        // 3-4 for vocab books; omitted for idioms/foreign/prepositions/groupverbs
   examples: ExampleSentence[]; // 2 contextual demo sentences (1 primary for multi-meaning group verbs)

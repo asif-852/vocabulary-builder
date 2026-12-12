@@ -1,0 +1,1792 @@
+{
+  "genreId": "persons_character",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Altruist",
+        "mcq": {
+          "sentenceWithBlank": "A person who unselfishly devotes their life and effort to the welfare of others",
+          "options": [
+            "Cynic",
+            "Egoist",
+            "Altruist",
+            "Misanthrope"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Philanthropist",
+        "mcq": {
+          "sentenceWithBlank": "One who tries to do good to mankind is a _____.",
+          "options": [
+            "Misogynist",
+            "Misanthropist",
+            "Cosmopolitan",
+            "Philanthropist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Misanthrope / Misanthropist",
+        "mcq": {
+          "sentenceWithBlank": "One who hates mankind is a/an _____.",
+          "options": [
+            "Misanthrope / Misanthropist",
+            "Sadist",
+            "Philanthropist",
+            "Atheist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Misogynist",
+        "mcq": {
+          "sentenceWithBlank": "One who is the hater of women is a/an _____.",
+          "options": [
+            "Somnambulist",
+            "Imposter",
+            "Misogynist",
+            "Pilgrim"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Misogamist",
+        "mcq": {
+          "sentenceWithBlank": "A person who hates or strongly opposes the institution of marriage",
+          "options": [
+            "Misanthrope",
+            "Misogynist",
+            "Misogamist",
+            "Ascetic"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Optimist",
+        "mcq": {
+          "sentenceWithBlank": "A person who habitually looks on the bright side of life and expects favourable outcomes",
+          "options": [
+            "Pessimist",
+            "Optimist",
+            "Fatalist",
+            "Cynic"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pessimist",
+        "mcq": {
+          "sentenceWithBlank": "One looking only to the dark side of things",
+          "options": [
+            "Optimist",
+            "Pessimist",
+            "Theist",
+            "Atheist"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Fatalist",
+        "mcq": {
+          "sentenceWithBlank": "One who believes that all things and events in life are predetermined",
+          "options": [
+            "Egoist",
+            "Puritan",
+            "Tyrant",
+            "Fatalist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Stoic",
+        "mcq": {
+          "sentenceWithBlank": "Person who is indifferent to both pleasure and pain",
+          "options": [
+            "Saint",
+            "Ascetic",
+            "Stoic",
+            "Hermit"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Sceptic / Skeptic",
+        "mcq": {
+          "sentenceWithBlank": "A person who always doubts is called a/an _____.",
+          "options": [
+            "Anarchist",
+            "Stoic",
+            "Sceptic / Skeptic",
+            "Pessimist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Egoist",
+        "mcq": {
+          "sentenceWithBlank": "A person who thinks and talks too much about himself is called a/an _____.",
+          "options": [
+            "Selfish",
+            "Egocentric",
+            "Egotism",
+            "Egoist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Egotist",
+        "mcq": {
+          "sentenceWithBlank": "A boastful person who talks incessantly about their own achievements and superiority",
+          "options": [
+            "Egotist",
+            "Sycophant",
+            "Introvert",
+            "Altruist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Narcissist",
+        "mcq": {
+          "sentenceWithBlank": "A person with excessive, vain admiration for their own appearance and importance",
+          "options": [
+            "Ascetic",
+            "Altruist",
+            "Samaritan",
+            "Narcissist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Sycophant",
+        "mcq": {
+          "sentenceWithBlank": "A servile flatterer who praises powerful people insincerely to gain personal advantage",
+          "options": [
+            "Stoic",
+            "Maverick",
+            "Cynic",
+            "Sycophant"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Hypocrite",
+        "mcq": {
+          "sentenceWithBlank": "A person who pretends to uphold moral virtues or beliefs they do not actually practise",
+          "options": [
+            "Zealot",
+            "Hypocrite",
+            "Ascetic",
+            "Stoic"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Impostor / Imposter",
+        "mcq": {
+          "sentenceWithBlank": "A person pretending to be somebody he is not",
+          "options": [
+            "Magician",
+            "Rogue",
+            "Liar",
+            "Impostor / Imposter"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Charlatan",
+        "mcq": {
+          "sentenceWithBlank": "A person who falsely claims special knowledge or medical expertise to deceive others",
+          "options": [
+            "Polymath",
+            "Charlatan",
+            "Virtuoso",
+            "Connoisseur"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Malingerer",
+        "mcq": {
+          "sentenceWithBlank": "One who pretends illness to escape duty",
+          "options": [
+            "Truant",
+            "Malingerer",
+            "Hypocrite",
+            "Concubine"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Gullible",
+        "mcq": {
+          "sentenceWithBlank": "Too ready to swallow false claims or be tricked by deceit",
+          "options": [
+            "Fastidious",
+            "Sceptical",
+            "Reticent",
+            "Gullible"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Credulous",
+        "mcq": {
+          "sentenceWithBlank": "A person who believes easily is said to be _____.",
+          "options": [
+            "Simple",
+            "Innocent",
+            "Credulous",
+            "Faithful"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Garrulous / Talkative",
+        "mcq": {
+          "sentenceWithBlank": "Excessively chatty and wordy, especially about trivial matters",
+          "options": [
+            "Garrulous / Talkative",
+            "Phlegmatic",
+            "Reticent",
+            "Taciturn"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Taciturn",
+        "mcq": {
+          "sentenceWithBlank": "Habitually silent or talking little",
+          "options": [
+            "Taciturn",
+            "Servile",
+            "Unequivocal",
+            "Synoptic"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Reticent",
+        "mcq": {
+          "sentenceWithBlank": "Reserved in speech and reluctant to reveal one's thoughts openly",
+          "options": [
+            "Reticent",
+            "Bellicose",
+            "Garrulous",
+            "Extravagant"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Orator",
+        "mcq": {
+          "sentenceWithBlank": "An eloquent, persuasive public speaker skilled in formal address",
+          "options": [
+            "Introvert",
+            "Malingerer",
+            "Pedant",
+            "Orator"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Raconteur",
+        "mcq": {
+          "sentenceWithBlank": "The ability to tell interesting stories makes one a/an _____.",
+          "options": [
+            "Entrepreneur",
+            "Connoisseur",
+            "Raconteur",
+            "Dandy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Introvert",
+        "mcq": {
+          "sentenceWithBlank": "A quiet, reserved person who prefers solitary reflection over noisy crowds",
+          "options": [
+            "Orator",
+            "Extrovert",
+            "Raconteur",
+            "Introvert"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Extrovert",
+        "mcq": {
+          "sentenceWithBlank": "A lively, outgoing person who thrives on social company and openly shares feelings",
+          "options": [
+            "Introvert",
+            "Extrovert",
+            "Recluse",
+            "Ascetic"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Recluse / Hermit",
+        "mcq": {
+          "sentenceWithBlank": "One who withdraws from human society to live in quiet solitude",
+          "options": [
+            "Raconteur",
+            "Cosmopolitan",
+            "Extrovert",
+            "Recluse / Hermit"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Somnambulist",
+        "mcq": {
+          "sentenceWithBlank": "One who rises and walks about while fast asleep",
+          "options": [
+            "Teetotaler",
+            "Malingerer",
+            "Fatalist",
+            "Somnambulist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Noctambulist",
+        "mcq": {
+          "sentenceWithBlank": "One who habitually walks about at night while in a state of sleep",
+          "options": [
+            "Itinerant",
+            "Recluse",
+            "Ascetic",
+            "Noctambulist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Connoisseur",
+        "mcq": {
+          "sentenceWithBlank": "An expert judge with discerning taste in fine art, music, or cuisine",
+          "options": [
+            "Novice",
+            "Dilettante",
+            "Philistine",
+            "Connoisseur"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Bibliophile",
+        "mcq": {
+          "sentenceWithBlank": "A person who deeply loves, studies, and collects books",
+          "options": [
+            "Misologist",
+            "Pedant",
+            "Philistine",
+            "Bibliophile"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Fastidious",
+        "mcq": {
+          "sentenceWithBlank": "One who is not easily pleased by anything",
+          "options": [
+            "Maiden",
+            "Mediaeval",
+            "Precarious",
+            "Fastidious"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Dilettante",
+        "mcq": {
+          "sentenceWithBlank": "One who dabbles in an art or field of knowledge superficially without serious commitment",
+          "options": [
+            "Polymath",
+            "Virtuoso",
+            "Connoisseur",
+            "Dilettante"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Virtuoso",
+        "mcq": {
+          "sentenceWithBlank": "A performer dazzlingly accomplished and highly skilled in music or a fine art",
+          "options": [
+            "Novice",
+            "Dilettante",
+            "Amateur",
+            "Virtuoso"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Teetotaler / Teetotaller",
+        "mcq": {
+          "sentenceWithBlank": "A person who abstains completely from all alcoholic beverages",
+          "options": [
+            "Teetotaler / Teetotaller",
+            "Libertine",
+            "Sot",
+            "Hedonist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Hedonist",
+        "mcq": {
+          "sentenceWithBlank": "A person who believes that pleasure is the chief good",
+          "options": [
+            "Stoic",
+            "Hedonist",
+            "Epicure",
+            "Sensual"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Epicure / Epicurean",
+        "mcq": {
+          "sentenceWithBlank": "One whose attitude is: 'eat, drink, and be merry'",
+          "options": [
+            "Epicure / Epicurean",
+            "Cynic",
+            "Materialistic",
+            "Stoic"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Gourmet",
+        "mcq": {
+          "sentenceWithBlank": "A discriminating judge and lover of finely prepared food and drink",
+          "options": [
+            "Gourmet",
+            "Philistine",
+            "Ascetic",
+            "Glutton"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Ascetic",
+        "mcq": {
+          "sentenceWithBlank": "One who practises strict self-denial and lives simply without worldly luxuries",
+          "options": [
+            "Ascetic",
+            "Hedonist",
+            "Libertine",
+            "Gourmand"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Emigrant / Expatriate",
+        "mcq": {
+          "sentenceWithBlank": "A person who leaves his or her country to settle in another country",
+          "options": [
+            "Emigrant / Expatriate",
+            "Immigrant",
+            "Foreigner",
+            "Traveller"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Immigrant",
+        "mcq": {
+          "sentenceWithBlank": "A person who has come to live permanently in a country from his own is called a/an _____.",
+          "options": [
+            "Immigrant",
+            "Emigrant",
+            "Foreigner",
+            "Traveler"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Alien / Foreigner",
+        "mcq": {
+          "sentenceWithBlank": "One who resides in a country of which he is not a citizen",
+          "options": [
+            "Alien / Foreigner",
+            "Native",
+            "Immigrant",
+            "Prodigal"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Refugee",
+        "mcq": {
+          "sentenceWithBlank": "One forced to flee their home country to escape war, persecution, or disaster",
+          "options": [
+            "Native",
+            "Tourist",
+            "Refugee",
+            "Cosmopolitan"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Cosmopolitan",
+        "mcq": {
+          "sentenceWithBlank": "A person who has lived in and knows about many different parts of the world is a _____.",
+          "options": [
+            "Philanthropist",
+            "Cosmopolitan",
+            "Tourist",
+            "Urbanite"
+          ],
+          "correctIndex": 1
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Anarchist",
+        "mcq": {
+          "sentenceWithBlank": "One who promotes the idea of absence of government of any kind, when every man should be a law unto himself",
+          "options": [
+            "Anarchist",
+            "Belligerent",
+            "Iconoclast",
+            "Agnostic"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Autocrat",
+        "mcq": {
+          "sentenceWithBlank": "A person who rules without consulting others",
+          "options": [
+            "Democrat",
+            "Bureaucrat",
+            "Autocrat",
+            "Fanatic"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Pacifist",
+        "mcq": {
+          "sentenceWithBlank": "One who opposes war and violence on moral grounds and advocates peaceful resolution",
+          "options": [
+            "Militant",
+            "Bellicose",
+            "Mercenary",
+            "Pacifist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Demagogue",
+        "mcq": {
+          "sentenceWithBlank": "A political leader who wins support by inflaming popular prejudices rather than reason",
+          "options": [
+            "Demagogue",
+            "Stoic",
+            "Ombudsman",
+            "Pacifist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Zealot",
+        "mcq": {
+          "sentenceWithBlank": "A person fanatically and uncompromisingly devoted to a religious or political cause",
+          "options": [
+            "Zealot",
+            "Pragmatist",
+            "Dilettante",
+            "Sceptic"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Samaritan",
+        "mcq": {
+          "sentenceWithBlank": "A compassionate person who readily helps strangers in distress",
+          "options": [
+            "Samaritan",
+            "Misanthrope",
+            "Cynic",
+            "Scapegoat"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Misandrist",
+        "mcq": {
+          "sentenceWithBlank": "One who hates, despises, or harbours ingrained prejudice against men",
+          "options": [
+            "Misogamist",
+            "Misogynist",
+            "Misandrist",
+            "Philanthropist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Philogynist",
+        "mcq": {
+          "sentenceWithBlank": "One who admires, respects, and is warmly fond of women",
+          "options": [
+            "Misandrist",
+            "Misogamist",
+            "Misogynist",
+            "Philogynist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Misologist",
+        "mcq": {
+          "sentenceWithBlank": "A hater of knowledge and learning is _____.",
+          "options": [
+            "Bibliophile",
+            "Philologist",
+            "Misogynist",
+            "Misologist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Chauvinist",
+        "mcq": {
+          "sentenceWithBlank": "A person showing aggressive, blind loyalty to their own country, gender, or group",
+          "options": [
+            "Pacifist",
+            "Chauvinist",
+            "Altruist",
+            "Cosmopolitan"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Egocentric",
+        "mcq": {
+          "sentenceWithBlank": "Viewing everything exclusively in terms of one's own personal needs and interests",
+          "options": [
+            "Egocentric",
+            "Phlegmatic",
+            "Reticent",
+            "Altruistic"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Egomaniac",
+        "mcq": {
+          "sentenceWithBlank": "One who is pathologically self-interested is called _____.",
+          "options": [
+            "Egomaniac",
+            "Psychopath",
+            "Psychotic",
+            "Taxidermist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Cynic",
+        "mcq": {
+          "sentenceWithBlank": "One who distrusts human sincerity and believes people act purely from selfishness",
+          "options": [
+            "Cynic",
+            "Optimist",
+            "Altruist",
+            "Samaritan"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Pragmatist",
+        "mcq": {
+          "sentenceWithBlank": "A person guided by practical consequences and realistic results rather than rigid theories",
+          "options": [
+            "Pragmatist",
+            "Zealot",
+            "Fatalist",
+            "Escapist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Phlegmatic",
+        "mcq": {
+          "sentenceWithBlank": "Calm, unemotional, and not easily ruffled or excited by crises",
+          "options": [
+            "Extravagant",
+            "Garrulous",
+            "Bellicose",
+            "Phlegmatic"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Polymath",
+        "mcq": {
+          "sentenceWithBlank": "A scholar of wide-ranging, deep knowledge spanning many distinct fields of learning",
+          "options": [
+            "Novice",
+            "Philistine",
+            "Dilettante",
+            "Polymath"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Pedant",
+        "mcq": {
+          "sentenceWithBlank": "One who makes an excessive display of minor academic rules and bookish trivia",
+          "options": [
+            "Polymath",
+            "Pedant",
+            "Bohemian",
+            "Raconteur"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Philistine",
+        "mcq": {
+          "sentenceWithBlank": "A person indifferent or hostile to fine art, literature, and intellectual culture",
+          "options": [
+            "Philistine",
+            "Connoisseur",
+            "Highbrow",
+            "Bibliophile"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Highbrow",
+        "mcq": {
+          "sentenceWithBlank": "A person claiming to be superior in culture and intellect to others",
+          "options": [
+            "Highbrow",
+            "Elite",
+            "Aristocrat",
+            "Intellectual"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Intellectual",
+        "mcq": {
+          "sentenceWithBlank": "A person who thinks and reads a lot is a/an _____.",
+          "options": [
+            "Spiritual person",
+            "Intellectual",
+            "Humorous person",
+            "Ignorant person"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Amateur",
+        "mcq": {
+          "sentenceWithBlank": "One who plays a game for pleasure and not professionally",
+          "options": [
+            "Veteran",
+            "Player",
+            "Connoisseur",
+            "Amateur"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Veteran",
+        "mcq": {
+          "sentenceWithBlank": "A person with a long experience of any occupation",
+          "options": [
+            "Veteran",
+            "Genius",
+            "Seasoned",
+            "Ambidextrous"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Prodigy",
+        "mcq": {
+          "sentenceWithBlank": "A young person endowed with extraordinary talent or genius far beyond their years",
+          "options": [
+            "Prodigy",
+            "Epigone",
+            "Novice",
+            "Veteran"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Novice",
+        "mcq": {
+          "sentenceWithBlank": "A person completely new to and inexperienced in a trade, job, or skill",
+          "options": [
+            "Veteran",
+            "Novice",
+            "Virtuoso",
+            "Polymath"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Neophyte",
+        "mcq": {
+          "sentenceWithBlank": "A recent convert or beginner newly initiated into a belief, order, or field",
+          "options": [
+            "Polymath",
+            "Veteran",
+            "Neophyte",
+            "Mentor"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Maverick",
+        "mcq": {
+          "sentenceWithBlank": "An independent-minded person who refuses to conform to orthodox group rules",
+          "options": [
+            "Pedant",
+            "Conformist",
+            "Maverick",
+            "Sycophant"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Bohemian",
+        "mcq": {
+          "sentenceWithBlank": "An unconventional, artistic person who lives freely outside traditional social norms",
+          "options": [
+            "Bohemian",
+            "Pedant",
+            "Bourgeois",
+            "Stickler"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Eccentric",
+        "mcq": {
+          "sentenceWithBlank": "A person with noticeably odd, whimsical, or unconventional habits and behaviour",
+          "options": [
+            "Pragmatist",
+            "Phlegmatic",
+            "Eccentric",
+            "Bourgeois"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Conversationalist",
+        "mcq": {
+          "sentenceWithBlank": "Someone who enjoys or is good at talking with people",
+          "options": [
+            "Commentator",
+            "Loudmouth",
+            "Orator",
+            "Conversationalist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Stickler",
+        "mcq": {
+          "sentenceWithBlank": "A person who insists on something is _____.",
+          "options": [
+            "Disciplinarian",
+            "Stickler",
+            "Instantaneous",
+            "Boaster"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Bankrupt / Insolvent",
+        "mcq": {
+          "sentenceWithBlank": "A person unable to pay his debts",
+          "options": [
+            "Destitute",
+            "Solvent",
+            "Miser",
+            "Bankrupt / Insolvent"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Spendthrift",
+        "mcq": {
+          "sentenceWithBlank": "One who spends money recklessly and wastefully without thought for tomorrow",
+          "options": [
+            "Spendthrift",
+            "Pragmatist",
+            "Ascetic",
+            "Miser"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Extravagant",
+        "mcq": {
+          "sentenceWithBlank": "Spending money, resources, or praise lavishly far beyond reasonable limits",
+          "options": [
+            "Reticent",
+            "Ascetic",
+            "Extravagant",
+            "Frugal"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Mercenary",
+        "mcq": {
+          "sentenceWithBlank": "A soldier hired into a foreign army, or anyone motivated solely by monetary gain",
+          "options": [
+            "Mercenary",
+            "Patriot",
+            "Altruist",
+            "Martyr"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Profiteer",
+        "mcq": {
+          "sentenceWithBlank": "One who makes unfair, excessive profits by exploiting scarcity, war, or crisis",
+          "options": [
+            "Profiteer",
+            "Altruist",
+            "Samaritan",
+            "Philanthropist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Parvenu",
+        "mcq": {
+          "sentenceWithBlank": "One who has suddenly gained new wealth, power or prestige",
+          "options": [
+            "Aristocrat",
+            "Affluent",
+            "Maverick",
+            "Parvenu"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Snob",
+        "mcq": {
+          "sentenceWithBlank": "One who looks down on social inferiors while fawning over wealth and rank",
+          "options": [
+            "Samaritan",
+            "Snob",
+            "Altruist",
+            "Bohemian"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Dandy",
+        "mcq": {
+          "sentenceWithBlank": "A man who pays too much attention to his clothes and personal appearance",
+          "options": [
+            "Snob",
+            "Duffer",
+            "Dandy",
+            "Licentious"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Gourmand",
+        "mcq": {
+          "sentenceWithBlank": "A person who enjoys eating large, rich quantities of good food, often greedily",
+          "options": [
+            "Vegetarian",
+            "Stoic",
+            "Gourmand",
+            "Ascetic"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Gastronome",
+        "mcq": {
+          "sentenceWithBlank": "A connoisseur devoted to the art and science of refined cooking and good eating",
+          "options": [
+            "Gastronome",
+            "Philistine",
+            "Ascetic",
+            "Sot"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Itinerant",
+        "mcq": {
+          "sentenceWithBlank": "One who travels from place to place",
+          "options": [
+            "Itinerant",
+            "Mendicant",
+            "Journeyman",
+            "Tramp"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Nomad",
+        "mcq": {
+          "sentenceWithBlank": "A member of a wandering people with no permanent home who move for pasture or livelihood",
+          "options": [
+            "Recluse",
+            "Nomad",
+            "Bourgeois",
+            "Urbanite"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Exile",
+        "mcq": {
+          "sentenceWithBlank": "A person banished from their native land for political or punitive reasons",
+          "options": [
+            "Exile",
+            "Immigrant",
+            "Patriot",
+            "Tourist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Fugitive",
+        "mcq": {
+          "sentenceWithBlank": "One who has escaped from custody and is fleeing from justice or capture",
+          "options": [
+            "Arbitrator",
+            "Warden",
+            "Fugitive",
+            "Witness"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Escapist",
+        "mcq": {
+          "sentenceWithBlank": "A person who does not want to see the realities of life and tries to escape",
+          "options": [
+            "Escapist",
+            "Hovel",
+            "Plunderer",
+            "Scavenger"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Malcontent",
+        "mcq": {
+          "sentenceWithBlank": "A person who is always dissatisfied",
+          "options": [
+            "Heretic",
+            "Felon",
+            "Malcontent",
+            "Surrogate"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Turncoat",
+        "mcq": {
+          "sentenceWithBlank": "One who deserts their political party or principles to join the opposing camp",
+          "options": [
+            "Martyr",
+            "Stalwart",
+            "Patriot",
+            "Turncoat"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Saboteur",
+        "mcq": {
+          "sentenceWithBlank": "One who deliberately damages equipment or plans to obstruct an organization or effort",
+          "options": [
+            "Saboteur",
+            "Samaritan",
+            "Patriot",
+            "Accomplice"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Martyr",
+        "mcq": {
+          "sentenceWithBlank": "One who sacrifices his life for a noble cause",
+          "options": [
+            "Revolutionary",
+            "Martyr",
+            "Patriot",
+            "Soldier"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Accomplice",
+        "mcq": {
+          "sentenceWithBlank": "A partner in crime is a/an _____.",
+          "options": [
+            "Accomplice",
+            "Patricide",
+            "Atheist",
+            "Parricide"
+          ],
+          "correctIndex": 0
+        }
+      }
+    ],
+    "3": [
+      {
+        "headword": "Ambidextrous",
+        "mcq": {
+          "sentenceWithBlank": "Equally skilful with both the right hand and the left hand",
+          "options": [
+            "Phlegmatic",
+            "Ambidextrous",
+            "Reticent",
+            "Fastidious"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Ambivert",
+        "mcq": {
+          "sentenceWithBlank": "A person whose personality shows a balanced blend of outgoing and inward-looking traits",
+          "options": [
+            "Misanthrope",
+            "Narcissist",
+            "Ambivert",
+            "Recluse"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Truant",
+        "mcq": {
+          "sentenceWithBlank": "A student who stays away from school without permission or valid excuse",
+          "options": [
+            "Neophyte",
+            "Truant",
+            "Pedant",
+            "Prodigy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Scapegoat",
+        "mcq": {
+          "sentenceWithBlank": "A person unfairly blamed and punished for the mistakes or wrongdoings of others",
+          "options": [
+            "Scapegoat",
+            "Accomplice",
+            "Arbitrator",
+            "Ringleader"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Henpecked",
+        "mcq": {
+          "sentenceWithBlank": "He was very fond of his wife, so his friends called him",
+          "options": [
+            "Henpecked",
+            "Unmanly",
+            "Effeminate",
+            "Social"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Quack",
+        "mcq": {
+          "sentenceWithBlank": "An unqualified fraud who falsely claims medical skill and sells bogus remedies",
+          "options": [
+            "Polymath",
+            "Virtuoso",
+            "Surgeon",
+            "Quack"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Mountebank",
+        "mcq": {
+          "sentenceWithBlank": "A boastful trickster or charlatan who sells sham remedies or deceives crowds for money",
+          "options": [
+            "Mountebank",
+            "Virtuoso",
+            "Samaritan",
+            "Altruist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Felon",
+        "mcq": {
+          "sentenceWithBlank": "A person legally convicted of a grave criminal offence",
+          "options": [
+            "Felon",
+            "Samaritan",
+            "Witness",
+            "Victim"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Ringleader",
+        "mcq": {
+          "sentenceWithBlank": "The person who initiates and leads others in an unlawful plot or disturbance",
+          "options": [
+            "Ringleader",
+            "Scapegoat",
+            "Victim",
+            "Bystander"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Shoplifter",
+        "mcq": {
+          "sentenceWithBlank": "A thief who steals merchandise from a retail store while posing as a customer",
+          "options": [
+            "Tout",
+            "Profiteer",
+            "Shoplifter",
+            "Hawker"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Psychopath",
+        "mcq": {
+          "sentenceWithBlank": "One who commits antisocial acts without guilt or pangs of conscience is called _____.",
+          "options": [
+            "Psychotic",
+            "Egomaniac",
+            "Psychopath",
+            "Taxidermist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Sadist",
+        "mcq": {
+          "sentenceWithBlank": "One who derives cruel pleasure from inflicting physical or emotional pain on others",
+          "options": [
+            "Samaritan",
+            "Altruist",
+            "Sadist",
+            "Pacifist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Bully",
+        "mcq": {
+          "sentenceWithBlank": "A child who hits smaller or weaker children is called a _____.",
+          "options": [
+            "Rascal",
+            "Tyrant",
+            "Bully",
+            "Vagrant"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Bellicose",
+        "mcq": {
+          "sentenceWithBlank": "Having a quarrelsome, aggressive temperament; eager to fight or pick quarrels",
+          "options": [
+            "Phlegmatic",
+            "Gullible",
+            "Reticent",
+            "Bellicose"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Lunatic",
+        "mcq": {
+          "sentenceWithBlank": "A mentally deranged person, or someone acting with extreme folly",
+          "options": [
+            "Polymath",
+            "Stoic",
+            "Lunatic",
+            "Pragmatist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Extremist",
+        "mcq": {
+          "sentenceWithBlank": "One who holds radical political or religious views and rejects compromise",
+          "options": [
+            "Extremist",
+            "Pacifist",
+            "Sceptic",
+            "Pragmatist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Militant",
+        "mcq": {
+          "sentenceWithBlank": "Aggressive and confrontational in advancing a cause, often advocating force",
+          "options": [
+            "Militant",
+            "Pacifist",
+            "Stoic",
+            "Phlegmatic"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Terrorist",
+        "mcq": {
+          "sentenceWithBlank": "One who creates fear as a weapon for power is a _____.",
+          "options": [
+            "Terrorist",
+            "Militant",
+            "Extremist",
+            "Anarchist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Patriot",
+        "mcq": {
+          "sentenceWithBlank": "One who deeply loves, supports, and defends their homeland",
+          "options": [
+            "Traitor",
+            "Turncoat",
+            "Patriot",
+            "Saboteur"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Traitor",
+        "mcq": {
+          "sentenceWithBlank": "A person who betrays their country, friends, or sacred trust",
+          "options": [
+            "Martyr",
+            "Patriot",
+            "Traitor",
+            "Samaritan"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Die-hard / Stalwart",
+        "mcq": {
+          "sentenceWithBlank": "A fiercely loyal, uncompromising supporter who refuses to abandon a party or cause",
+          "options": [
+            "Sceptic",
+            "Die-hard / Stalwart",
+            "Dilettante",
+            "Turncoat"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Feminist",
+        "mcq": {
+          "sentenceWithBlank": "One who advocates equal social, political, and economic rights for women",
+          "options": [
+            "Autocrat",
+            "Misogynist",
+            "Feminist",
+            "Chauvinist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Netizen",
+        "mcq": {
+          "sentenceWithBlank": "An active, habitual participant in the civic and social life of the internet",
+          "options": [
+            "Itinerant",
+            "Nomad",
+            "Netizen",
+            "Recluse"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Bourgeois",
+        "mcq": {
+          "sentenceWithBlank": "A member of the property-owning middle class attached to conventional comforts",
+          "options": [
+            "Nomad",
+            "Bohemian",
+            "Mendicant",
+            "Bourgeois"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Elite",
+        "mcq": {
+          "sentenceWithBlank": "A select group regarded as superior in wealth, rank, privilege, or ability",
+          "options": [
+            "Parvenu",
+            "Elite",
+            "Scavenger",
+            "Mendicant"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Mendicant",
+        "mcq": {
+          "sentenceWithBlank": "A religious ascetic or wanderer who subsists entirely on charitable alms",
+          "options": [
+            "Profiteer",
+            "Hedonist",
+            "Mendicant",
+            "Bourgeois"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Beggar",
+        "mcq": {
+          "sentenceWithBlank": "A destitute person who lives by asking passers-by for alms, money, or food",
+          "options": [
+            "Profiteer",
+            "Parvenu",
+            "Beggar",
+            "Spendthrift"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Scavenger",
+        "mcq": {
+          "sentenceWithBlank": "One who searches through discarded waste or refuse for usable items or food",
+          "options": [
+            "Scavenger",
+            "Dandy",
+            "Connoisseur",
+            "Gourmet"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Tout",
+        "mcq": {
+          "sentenceWithBlank": "One who aggressively solicits customers or resells tickets and services for a cut",
+          "options": [
+            "Tout",
+            "Altruist",
+            "Samaritan",
+            "Arbitrator"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Pedestrian",
+        "mcq": {
+          "sentenceWithBlank": "One who walks on foot",
+          "options": [
+            "Traveller",
+            "Pedestrian",
+            "Rider",
+            "Omnipotent"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Libertine",
+        "mcq": {
+          "sentenceWithBlank": "A person who freely indulges sensual appetites without moral restraint",
+          "options": [
+            "Teetotaler",
+            "Stoic",
+            "Ascetic",
+            "Libertine"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Licentious",
+        "mcq": {
+          "sentenceWithBlank": "Disregarding accepted moral or sexual restraint; unbridled and lewd",
+          "options": [
+            "Reticent",
+            "Licentious",
+            "Phlegmatic",
+            "Fastidious"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Philanderer",
+        "mcq": {
+          "sentenceWithBlank": "A man who readily engages in insincere romantic affairs with many women",
+          "options": [
+            "Ascetic",
+            "Philanderer",
+            "Stoic",
+            "Misogamist"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Prostitute",
+        "mcq": {
+          "sentenceWithBlank": "A person who engages in sexual acts in exchange for payment",
+          "options": [
+            "Ascetic",
+            "Recluse",
+            "Mendicant",
+            "Prostitute"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Sot",
+        "mcq": {
+          "sentenceWithBlank": "A habitual, heavy drinker; a confirmed drunkard",
+          "options": [
+            "Teetotaler",
+            "Sot",
+            "Ascetic",
+            "Stoic"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Contemporary",
+        "mcq": {
+          "sentenceWithBlank": "A person living at the same time or belonging to the same historical period as another",
+          "options": [
+            "Ancestor",
+            "Predecessor",
+            "Contemporary",
+            "Successor"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Predecessor",
+        "mcq": {
+          "sentenceWithBlank": "A person who was before another refers to _____.",
+          "options": [
+            "Predecessor",
+            "Contemporary",
+            "Superior",
+            "Successor"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Successor",
+        "mcq": {
+          "sentenceWithBlank": "A person who follows and takes over an office, title, or role from another",
+          "options": [
+            "Founder",
+            "Predecessor",
+            "Successor",
+            "Contemporary"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Protagonist",
+        "mcq": {
+          "sentenceWithBlank": "The leading central character in a drama, story, or public movement",
+          "options": [
+            "Epigone",
+            "Rival",
+            "Bystander",
+            "Protagonist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Epigone",
+        "mcq": {
+          "sentenceWithBlank": "An inferior imitator or lesser follower of a distinguished artist or thinker",
+          "options": [
+            "Virtuoso",
+            "Polymath",
+            "Epigone",
+            "Protagonist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Vegetarian",
+        "mcq": {
+          "sentenceWithBlank": "A person who abstains from eating meat, poultry, or fish",
+          "options": [
+            "Epicure",
+            "Vegetarian",
+            "Sot",
+            "Gourmand"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Angler",
+        "mcq": {
+          "sentenceWithBlank": "A man who catches fish as a hobby is called a/an _____.",
+          "options": [
+            "Fisherman",
+            "Angler",
+            "Hunter",
+            "Fishmonger"
+          ],
+          "correctIndex": 1
+        }
+      }
+    ]
+  }
+}

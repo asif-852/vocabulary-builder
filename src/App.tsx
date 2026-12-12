@@ -6,6 +6,8 @@ import {
   getGroupVerbSetMeta,
   getIdiomLetterMeta,
   getIdiomSetMeta,
+  getOneWordGenreMeta,
+  getOneWordSetMeta,
   getPrepositionLetterMeta,
   getPrepositionSetMeta
 } from './data/catalog';
@@ -18,6 +20,7 @@ import { LetterHubView } from './components/LetterHubView';
 import { FavouritesHubView } from './components/FavouritesHubView';
 import { SetHubView } from './components/SetHubView';
 import { StudyView } from './components/StudyView';
+import { PhrasalRevisionView } from './components/PhrasalRevisionView';
 import { PracticeHub } from './components/practice/PracticeHub';
 import { FindMeaningMode } from './components/practice/FindMeaningMode';
 import { SentenceCompletionMode } from './components/practice/SentenceCompletionMode';
@@ -28,10 +31,11 @@ import { scheduleBackgroundWarmup, warmSourceNow } from './warmup';
 
 type AppView =
   | { type: 'home' }
-  | { type: 'letter_hub'; sourceId: 'idioms' | 'prepositions' | 'groupverbs'; letter: string }
+  | { type: 'letter_hub'; sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword'; letter: string }
   | { type: 'fav_hub'; sourceId: VocabSourceId }
   | { type: 'set_hub'; sourceId: VocabSourceId; setNumber: number; fav?: boolean }
   | { type: 'study'; sourceId: VocabSourceId; setNumber: number; fav?: boolean }
+  | { type: 'phrasal_revision'; letter: string }
   | { type: 'practice_hub'; sourceId: VocabSourceId; setNumber: number; fav?: boolean }
   | { type: 'practice_drill'; sourceId: VocabSourceId; setNumber: number; mode: PracticeModeId; fav?: boolean };
 
@@ -68,6 +72,8 @@ function getViewKey(v: AppView, source: VocabSourceId): string {
       return `${v.fav ? 'fav_' : ''}set_hub_${v.sourceId}_${v.setNumber}`;
     case 'study':
       return `${v.fav ? 'fav_' : ''}study_${v.sourceId}_${v.setNumber}`;
+    case 'phrasal_revision':
+      return `phrasal_revision_${v.letter}`;
     case 'practice_hub':
       return `${v.fav ? 'fav_' : ''}practice_hub_${v.sourceId}_${v.setNumber}`;
     case 'practice_drill':
@@ -87,7 +93,8 @@ export const App: React.FC = () => {
         saved === 'wordsmart2' ||
         saved === 'idioms' ||
         saved === 'prepositions' ||
-        saved === 'groupverbs'
+        saved === 'groupverbs' ||
+        saved === 'oneword'
       ) {
         return saved as VocabSourceId;
       }
@@ -203,7 +210,7 @@ export const App: React.FC = () => {
     navigateTo({ type: 'set_hub', sourceId, setNumber, fav });
   };
 
-  const handleSelectLetter = (sourceId: 'idioms' | 'prepositions' | 'groupverbs', letter: string) => {
+  const handleSelectLetter = (sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword', letter: string) => {
     if (sourceId === 'idioms') {
       const meta = getIdiomLetterMeta(letter);
       if (!meta || !meta.ready) return;
@@ -225,6 +232,14 @@ export const App: React.FC = () => {
       } else {
         navigateTo({ type: 'letter_hub', sourceId: 'groupverbs', letter: meta.letter });
       }
+      return;
+    }
+
+    if (sourceId === 'oneword') {
+      const meta = getOneWordGenreMeta(letter);
+      if (!meta || meta.totalSets === 0) return;
+      handleSelectSource('oneword');
+      navigateTo({ type: 'letter_hub', sourceId: 'oneword', letter: meta.genreId });
       return;
     }
 
@@ -291,6 +306,11 @@ export const App: React.FC = () => {
                     handleGoHome();
                   }}
                   onSelectSet={(setNumber) => handleSelectSet(view.sourceId, setNumber)}
+                  onOpenRevision={
+                    view.sourceId === 'groupverbs'
+                      ? (ltr) => navigateTo({ type: 'phrasal_revision', letter: ltr })
+                      : undefined
+                  }
                 />
               </div>
             )}
@@ -318,6 +338,8 @@ export const App: React.FC = () => {
               const gvSetMeta = view.sourceId === 'groupverbs' && !view.fav ? getGroupVerbSetMeta(view.setNumber) : undefined;
               const gvLetterMeta = gvSetMeta ? getGroupVerbLetterMeta(gvSetMeta.letter) : undefined;
               const isMultiSetGvLetter = Boolean(gvLetterMeta && gvLetterMeta.totalSets > 1);
+              const owsSetMeta = view.sourceId === 'oneword' && !view.fav ? getOneWordSetMeta(view.setNumber) : undefined;
+              const owsGenreMeta = owsSetMeta ? getOneWordGenreMeta(owsSetMeta.genreId) : undefined;
               const setHubBackLabel = view.fav
                 ? 'Back to Favourites'
                 : isMultiSetIdiomLetter && idiomLetterMeta
@@ -326,12 +348,16 @@ export const App: React.FC = () => {
                 ? `Back to ${prepLetterMeta.displayLabel}`
                 : isMultiSetGvLetter && gvLetterMeta
                 ? `Back to Letter ${gvLetterMeta.letter}`
+                : owsGenreMeta
+                ? `Back to ${owsGenreMeta.shortTitle}`
                 : view.sourceId === 'idioms' || view.sourceId === 'foreign'
                 ? 'Back to Idioms & Phrases'
                 : view.sourceId === 'prepositions'
                 ? 'Back to Appropriate Preposition'
                 : view.sourceId === 'groupverbs'
-                ? 'Back to Group Verbs'
+                ? 'Back to Phrasal Verbs'
+                : view.sourceId === 'oneword'
+                ? 'Back to One Word Substitution'
                 : 'Back to Set List';
 
               return (
@@ -351,6 +377,8 @@ export const App: React.FC = () => {
                         navigateTo({ type: 'letter_hub', sourceId: 'prepositions', letter: prepLetterMeta.letter });
                       } else if (isMultiSetGvLetter && gvLetterMeta) {
                         navigateTo({ type: 'letter_hub', sourceId: 'groupverbs', letter: gvLetterMeta.letter });
+                      } else if (owsGenreMeta) {
+                        navigateTo({ type: 'letter_hub', sourceId: 'oneword', letter: owsGenreMeta.genreId });
                       } else {
                         handleSelectSource(view.sourceId === 'foreign' ? 'idioms' : view.sourceId);
                         handleGoHome();
@@ -358,6 +386,15 @@ export const App: React.FC = () => {
                     }}
                     onStartStudy={() => handleStartStudy(view.sourceId, view.setNumber, view.fav)}
                     onStartPractice={() => handleStartPractice(view.sourceId, view.setNumber, view.fav)}
+                    onOpenRevision={
+                      view.sourceId === 'groupverbs' &&
+                      !view.fav &&
+                      !isMultiSetGvLetter &&
+                      gvLetterMeta &&
+                      gvLetterMeta.revisionCardCount > 0
+                        ? () => navigateTo({ type: 'phrasal_revision', letter: gvLetterMeta.letter })
+                        : undefined
+                    }
                     progress={progress}
                     favourites={favourites}
                   />
@@ -379,6 +416,26 @@ export const App: React.FC = () => {
                 favourites={favourites}
               />
             )}
+
+            {view.type === 'phrasal_revision' && (() => {
+              const revMeta = getGroupVerbLetterMeta(view.letter);
+              const isMultiSet = Boolean(revMeta && revMeta.totalSets > 1);
+              const singleSetNum = revMeta?.tiers[0]?.sets[0]?.setNumber;
+              return (
+                <PhrasalRevisionView
+                  key={`phrasal_revision_${view.letter}`}
+                  letter={view.letter}
+                  backLabel={isMultiSet ? `Back to Letter ${view.letter}` : 'Back to Set'}
+                  onBack={() => {
+                    if (isMultiSet || !singleSetNum) {
+                      navigateTo({ type: 'letter_hub', sourceId: 'groupverbs', letter: view.letter });
+                    } else {
+                      navigateTo({ type: 'set_hub', sourceId: 'groupverbs', setNumber: singleSetNum });
+                    }
+                  }}
+                />
+              );
+            })()}
 
             {view.type === 'practice_hub' && (
               <div className="inner-hub-wrap">

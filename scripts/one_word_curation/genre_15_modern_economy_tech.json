@@ -1,0 +1,856 @@
+{
+  "genreId": "modern_economy_tech",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Inflation",
+        "mcq": {
+          "sentenceWithBlank": "A sustained general rise in prices accompanied by falling purchasing power",
+          "options": [
+            "Inflation",
+            "Deflation",
+            "Recession",
+            "Surplus"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Deflation",
+        "mcq": {
+          "sentenceWithBlank": "A general decline in price levels that raises the purchasing power of money",
+          "options": [
+            "Inflation",
+            "Stagflation",
+            "Devaluation",
+            "Deflation"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Stagflation",
+        "mcq": {
+          "sentenceWithBlank": "An economic crisis combining persistent high price rises with stagnant growth",
+          "options": [
+            "Deflation",
+            "Surplus",
+            "Stagflation",
+            "Devaluation"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Recession",
+        "mcq": {
+          "sentenceWithBlank": "A period of temporary economic decline with falling trade and rising joblessness",
+          "options": [
+            "Inflation",
+            "Surplus",
+            "Recession",
+            "Monopoly"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Devaluation",
+        "mcq": {
+          "sentenceWithBlank": "An official reduction in the exchange value of a country's currency",
+          "options": [
+            "Devaluation",
+            "Inflation",
+            "Subsidy",
+            "Tariff"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Monopoly",
+        "mcq": {
+          "sentenceWithBlank": "Exclusive control of the supply or trade of a good by a single seller",
+          "options": [
+            "Oligopoly",
+            "Cartel",
+            "Subsidy",
+            "Monopoly"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Tariff",
+        "mcq": {
+          "sentenceWithBlank": "A government tax or schedule of charges imposed on imported or exported goods",
+          "options": [
+            "Tariff",
+            "Subsidy",
+            "Dividend",
+            "Collateral"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Subsidy",
+        "mcq": {
+          "sentenceWithBlank": "Money granted by a government to support an industry or lower essential prices",
+          "options": [
+            "Tariff",
+            "Deficit",
+            "Bankruptcy",
+            "Subsidy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Duty",
+        "mcq": {
+          "sentenceWithBlank": "A tax paid to the government, especially on things you import into a country, is a _____.",
+          "options": [
+            "Fare",
+            "Duty",
+            "Fees",
+            "Penalty"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Fiscal",
+        "mcq": {
+          "sentenceWithBlank": "Relating to government revenue, public taxation, and national budgets",
+          "options": [
+            "Monetary",
+            "Pecuniary",
+            "Sustainable",
+            "Fiscal"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Pecuniary",
+        "mcq": {
+          "sentenceWithBlank": "Relating to/pertaining to money or involving money is _____.",
+          "options": [
+            "Pecuniary",
+            "Capitalistic",
+            "Currency",
+            "Ignominy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Bankruptcy",
+        "mcq": {
+          "sentenceWithBlank": "The legal status of a firm or person declared unable to repay debts",
+          "options": [
+            "Foreclosure",
+            "Liquidity",
+            "Windfall",
+            "Bankruptcy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Mortgage",
+        "mcq": {
+          "sentenceWithBlank": "A loan agreement using real estate as security until the debt is repaid",
+          "options": [
+            "Mortgage",
+            "Dividend",
+            "Subsidy",
+            "Tariff"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Glocalization",
+        "mcq": {
+          "sentenceWithBlank": "The tailoring of globally produced products to make them suitable to local tastes and needs",
+          "options": [
+            "Globalization",
+            "Glocalization",
+            "Localization",
+            "Commoditization"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Remittance",
+        "mcq": {
+          "sentenceWithBlank": "Money sent home, especially by migrant workers abroad to their families",
+          "options": [
+            "Dividend",
+            "Subsidy",
+            "Tariff",
+            "Remittance"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Artificial Intelligence",
+        "mcq": {
+          "sentenceWithBlank": "The simulation of human learning and reasoning by computer systems",
+          "options": [
+            "Artificial Intelligence",
+            "Blockchain",
+            "Virtual Reality",
+            "Biometrics"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Automation",
+        "mcq": {
+          "sentenceWithBlank": "Using machines and software to perform tasks with minimal human intervention",
+          "options": [
+            "Privatization",
+            "Barter",
+            "Arbitrage",
+            "Automation"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Algorithm",
+        "mcq": {
+          "sentenceWithBlank": "A finite, step-by-step set of rules followed by a computer to solve a problem",
+          "options": [
+            "Metadata",
+            "Blockchain",
+            "Malware",
+            "Algorithm"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Cryptocurrency",
+        "mcq": {
+          "sentenceWithBlank": "A decentralized digital medium of exchange secured by encryption rather than a central bank",
+          "options": [
+            "Remittance",
+            "Collateral",
+            "Dividend",
+            "Cryptocurrency"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Blockchain",
+        "mcq": {
+          "sentenceWithBlank": "A decentralized, tamper-resistant digital ledger recording transactions across nodes",
+          "options": [
+            "Algorithm",
+            "Phishing",
+            "Blockchain",
+            "Paywall"
+          ],
+          "correctIndex": 2
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Oligopoly",
+        "mcq": {
+          "sentenceWithBlank": "A market structure dominated by a small number of large competing firms",
+          "options": [
+            "Monopoly",
+            "Oligopoly",
+            "Barter",
+            "Recession"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Cartel",
+        "mcq": {
+          "sentenceWithBlank": "An alliance of independent producers formed to fix prices and limit supply",
+          "options": [
+            "Cartel",
+            "Monopoly",
+            "Blue Chip",
+            "Venture Capital"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Deficit",
+        "mcq": {
+          "sentenceWithBlank": "The amount by which spending or liabilities exceed revenue or assets",
+          "options": [
+            "Deficit",
+            "Surplus",
+            "Dividend",
+            "Collateral"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Surplus",
+        "mcq": {
+          "sentenceWithBlank": "An excess amount remaining after all needs or costs have been met",
+          "options": [
+            "Deficit",
+            "Recession",
+            "Tariff",
+            "Surplus"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Monetary",
+        "mcq": {
+          "sentenceWithBlank": "Relating to currency supply, central banking, or interest-rate policy",
+          "options": [
+            "Fiscal",
+            "Renewable",
+            "Monetary",
+            "Biodegradable"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Liquidity",
+        "mcq": {
+          "sentenceWithBlank": "The ease and speed with which an asset can be converted into ready cash",
+          "options": [
+            "Bankruptcy",
+            "Liquidity",
+            "Deficit",
+            "Foreclosure"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Collateral",
+        "mcq": {
+          "sentenceWithBlank": "Property or an asset pledged as security for repayment of a loan",
+          "options": [
+            "Dividend",
+            "Subsidy",
+            "Surplus",
+            "Collateral"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Foreclosure",
+        "mcq": {
+          "sentenceWithBlank": "The legal process where a lender seizes pledged property after loan default",
+          "options": [
+            "Privatization",
+            "Arbitrage",
+            "Liquidity",
+            "Foreclosure"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Dividend",
+        "mcq": {
+          "sentenceWithBlank": "A portion of a company's profits distributed regularly to shareholders",
+          "options": [
+            "Dividend",
+            "Tariff",
+            "Collateral",
+            "Deficit"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Blue Chip",
+        "mcq": {
+          "sentenceWithBlank": "Shares of a large, well-established, financially sound company",
+          "options": [
+            "Venture Capital",
+            "Blue Chip",
+            "Cryptocurrency",
+            "Collateral"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Barter",
+        "mcq": {
+          "sentenceWithBlank": "The direct exchange of goods or services without using money",
+          "options": [
+            "Arbitrage",
+            "Barter",
+            "Remittance",
+            "Tariff"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Privatization",
+        "mcq": {
+          "sentenceWithBlank": "The transfer of a state-owned enterprise to corporate or individual ownership",
+          "options": [
+            "Automation",
+            "Bankruptcy",
+            "Devaluation",
+            "Privatization"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Windfall",
+        "mcq": {
+          "sentenceWithBlank": "An unexpected piece of good fortune",
+          "options": [
+            "Turnstile",
+            "Windfall",
+            "Philanthropy",
+            "Benevolence"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Embezzlement",
+        "mcq": {
+          "sentenceWithBlank": "The fraudulent theft of money entrusted to one's care by an employer",
+          "options": [
+            "Insider Trading",
+            "Embezzlement",
+            "Phishing",
+            "Arbitrage"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Money Laundering",
+        "mcq": {
+          "sentenceWithBlank": "Concealing illegal criminal proceeds by passing them through legitimate firms",
+          "options": [
+            "Embezzlement",
+            "Insider Trading",
+            "Crowdfunding",
+            "Money Laundering"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Phishing",
+        "mcq": {
+          "sentenceWithBlank": "Sending deceptive messages posing as banks to steal passwords or card details",
+          "options": [
+            "Phishing",
+            "Ransomware",
+            "Doxxing",
+            "Clickbait"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Malware",
+        "mcq": {
+          "sentenceWithBlank": "Software designed to disrupt, damage, or gain unauthorized computer access",
+          "options": [
+            "Metadata",
+            "Malware",
+            "Algorithm",
+            "Blockchain"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Ransomware",
+        "mcq": {
+          "sentenceWithBlank": "Malicious software that locks a victim's files and demands payment to unlock them",
+          "options": [
+            "Ransomware",
+            "Phishing",
+            "Doxxing",
+            "Clickbait"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Disinformation",
+        "mcq": {
+          "sentenceWithBlank": "False information created and spread deliberately to deceive the public",
+          "options": [
+            "Disinformation",
+            "Misinformation",
+            "Clickbait",
+            "Echo Chamber"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Misinformation",
+        "mcq": {
+          "sentenceWithBlank": "Inaccurate information spread mistakenly without deliberate intent to deceive",
+          "options": [
+            "Disinformation",
+            "Misinformation",
+            "Phishing",
+            "Doxxing"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Biodiversity",
+        "mcq": {
+          "sentenceWithBlank": "The variety of plant, animal, and microorganism life within an ecosystem",
+          "options": [
+            "Deforestation",
+            "Desertification",
+            "Biodiversity",
+            "Smog"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Renewable",
+        "mcq": {
+          "sentenceWithBlank": "A natural energy source not depleted by use, such as solar or wind power",
+          "options": [
+            "Biodegradable",
+            "Renewable",
+            "Fiscal",
+            "Monetary"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Sustainable",
+        "mcq": {
+          "sentenceWithBlank": "Able to be maintained long-term without exhausting natural resources",
+          "options": [
+            "Renewable",
+            "Pecuniary",
+            "Monetary",
+            "Sustainable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Deforestation",
+        "mcq": {
+          "sentenceWithBlank": "The widespread clearing or permanent removal of forests for timber or farming",
+          "options": [
+            "Desertification",
+            "Deforestation",
+            "Biodiversity",
+            "Smog"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Greenhouse Effect",
+        "mcq": {
+          "sentenceWithBlank": "The trapping of solar heat in the lower atmosphere by atmospheric gases",
+          "options": [
+            "Carbon Footprint",
+            "Greenhouse Effect",
+            "Smog",
+            "Desertification"
+          ],
+          "correctIndex": 1
+        }
+      }
+    ],
+    "3": [
+      {
+        "headword": "Arbitrage",
+        "mcq": {
+          "sentenceWithBlank": "Simultaneously buying and selling an asset in different markets to profit from price gaps",
+          "options": [
+            "Barter",
+            "Remittance",
+            "Crowdfunding",
+            "Arbitrage"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Venture Capital",
+        "mcq": {
+          "sentenceWithBlank": "Funding invested in innovative early-stage startups with high growth risk",
+          "options": [
+            "Blue Chip",
+            "Collateral",
+            "Subsidy",
+            "Venture Capital"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Crowdfunding",
+        "mcq": {
+          "sentenceWithBlank": "Financing a project by raising small sums from many people online",
+          "options": [
+            "Arbitrage",
+            "Remittance",
+            "Privatization",
+            "Crowdfunding"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Fintech",
+        "mcq": {
+          "sentenceWithBlank": "Innovative software and digital tools used to deliver modern banking services",
+          "options": [
+            "Biometrics",
+            "Fintech",
+            "Metadata",
+            "Virtual Reality"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Insider Trading",
+        "mcq": {
+          "sentenceWithBlank": "Illegal buying or selling of stocks using confidential corporate information",
+          "options": [
+            "Embezzlement",
+            "Insider Trading",
+            "Money Laundering",
+            "Arbitrage"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Biometrics",
+        "mcq": {
+          "sentenceWithBlank": "Automated identification using unique physical traits like fingerprints or iris scans",
+          "options": [
+            "Biometrics",
+            "Metadata",
+            "Algorithm",
+            "Blockchain"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Open-source",
+        "mcq": {
+          "sentenceWithBlank": "Denoting software whose code is freely available to inspect, modify, and share",
+          "options": [
+            "Paywall",
+            "Malware",
+            "Open-source",
+            "Ransomware"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Metadata",
+        "mcq": {
+          "sentenceWithBlank": "Structured information that describes other data, such as date, author, or format",
+          "options": [
+            "Algorithm",
+            "Blockchain",
+            "Biometrics",
+            "Metadata"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Virtual Reality",
+        "mcq": {
+          "sentenceWithBlank": "A computer-generated three-dimensional environment experienced via headsets",
+          "options": [
+            "Artificial Intelligence",
+            "Blockchain",
+            "Fintech",
+            "Virtual Reality"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Paywall",
+        "mcq": {
+          "sentenceWithBlank": "An online restriction requiring a paid fee before reading full content",
+          "options": [
+            "Clickbait",
+            "Paywall",
+            "Echo Chamber",
+            "Open-source"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Deepfake",
+        "mcq": {
+          "sentenceWithBlank": "A synthetic video or audio clip altered to make someone appear to say something false",
+          "options": [
+            "Clickbait",
+            "Deepfake",
+            "Doxxing",
+            "Phishing"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Cyberbullying",
+        "mcq": {
+          "sentenceWithBlank": "Using digital messages or social media to harass, threaten, or humiliate someone",
+          "options": [
+            "Doxxing",
+            "Phishing",
+            "Cyberbullying",
+            "Clickbait"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Doxxing",
+        "mcq": {
+          "sentenceWithBlank": "Publishing private identifying details of someone online with malicious intent",
+          "options": [
+            "Phishing",
+            "Cyberbullying",
+            "Doxxing",
+            "Ransomware"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Clickbait",
+        "mcq": {
+          "sentenceWithBlank": "Sensationalized online headlines designed solely to attract traffic and ad views",
+          "options": [
+            "Paywall",
+            "Echo Chamber",
+            "Clickbait",
+            "Deepfake"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Echo Chamber",
+        "mcq": {
+          "sentenceWithBlank": "An online feed where users encounter only opinions reinforcing their own beliefs",
+          "options": [
+            "Echo Chamber",
+            "Paywall",
+            "Clickbait",
+            "Glocalization"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Biodegradable",
+        "mcq": {
+          "sentenceWithBlank": "Capable of being decomposed naturally by bacteria without harming nature",
+          "options": [
+            "Biodegradable",
+            "Renewable",
+            "Sustainable",
+            "Monetary"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Desertification",
+        "mcq": {
+          "sentenceWithBlank": "The process by which fertile land turns into arid wasteland from drought or overuse",
+          "options": [
+            "Deforestation",
+            "Biodiversity",
+            "Smog",
+            "Desertification"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Carbon Footprint",
+        "mcq": {
+          "sentenceWithBlank": "The total greenhouse gases generated directly and indirectly by an activity",
+          "options": [
+            "Greenhouse Effect",
+            "Smog",
+            "Carbon Footprint",
+            "Desertification"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Smog",
+        "mcq": {
+          "sentenceWithBlank": "Dense atmospheric haze formed when smoke and exhaust mix with fog",
+          "options": [
+            "Deforestation",
+            "Smog",
+            "Desertification",
+            "Carbon Footprint"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Brainstorming",
+        "mcq": {
+          "sentenceWithBlank": "A way of making a group of people all think about something at the same time to solve a problem is known as _____.",
+          "options": [
+            "Cooperation",
+            "Instruction",
+            "Collaborating",
+            "Brainstorming"
+          ],
+          "correctIndex": 3
+        }
+      }
+    ]
+  }
+}

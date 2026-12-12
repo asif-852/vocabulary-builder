@@ -1,0 +1,581 @@
+{
+  "genreId": "killing_death",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Homicide",
+        "mcq": {
+          "sentenceWithBlank": "The killing of one human being by another",
+          "options": [
+            "Homicide",
+            "Suicide",
+            "Genocide",
+            "Regicide"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Suicide",
+        "mcq": {
+          "sentenceWithBlank": "The act of intentionally taking one's own life",
+          "options": [
+            "Suicide",
+            "Homicide",
+            "Euthanasia",
+            "Parricide"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Genocide",
+        "mcq": {
+          "sentenceWithBlank": "Systematic killing of a racial or cultural group",
+          "options": [
+            "Regicide",
+            "Patricide",
+            "Genocide",
+            "Homicide"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Regicide",
+        "mcq": {
+          "sentenceWithBlank": "The murder of the king is called a _____.",
+          "options": [
+            "Homicide",
+            "Matricide",
+            "Patricide",
+            "Regicide"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Infanticide",
+        "mcq": {
+          "sentenceWithBlank": "The crime of killing a newborn child",
+          "options": [
+            "Fratricide",
+            "Infanticide",
+            "Patricide",
+            "Matricide"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Patricide",
+        "mcq": {
+          "sentenceWithBlank": "The murder or murderer of one's own father",
+          "options": [
+            "Matricide",
+            "Fratricide",
+            "Patricide",
+            "Uxoricide"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Matricide",
+        "mcq": {
+          "sentenceWithBlank": "The murder or murderer of one's own mother",
+          "options": [
+            "Patricide",
+            "Matricide",
+            "Sororicide",
+            "Filicide"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Fratricide",
+        "mcq": {
+          "sentenceWithBlank": "Murder or murderer of one's brother",
+          "options": [
+            "Homicide",
+            "Parricide",
+            "Matricide",
+            "Fratricide"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Sororicide",
+        "mcq": {
+          "sentenceWithBlank": "The murder or murderer of one's own sister",
+          "options": [
+            "Uxoricide",
+            "Sororicide",
+            "Fratricide",
+            "Matricide"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Uxoricide",
+        "mcq": {
+          "sentenceWithBlank": "The murder or murderer of one's own wife",
+          "options": [
+            "Patricide",
+            "Uxoricide",
+            "Mariticide",
+            "Sororicide"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Autopsy / Post-mortem",
+        "mcq": {
+          "sentenceWithBlank": "A medical examination of a dead body to determine the cause of death",
+          "options": [
+            "Euthanasia",
+            "Cremation",
+            "Interment",
+            "Autopsy / Post-mortem"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Exhume",
+        "mcq": {
+          "sentenceWithBlank": "To dig up a buried corpse from the ground for inquiry",
+          "options": [
+            "Cremate",
+            "Exhume",
+            "Embalm",
+            "Inter"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Euthanasia",
+        "mcq": {
+          "sentenceWithBlank": "The painless killing of a patient suffering from an incurable and agonizing disease",
+          "options": [
+            "Suicide",
+            "Euthanasia",
+            "Manslaughter",
+            "Autopsy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Obituary",
+        "mcq": {
+          "sentenceWithBlank": "A published notice of someone's death, usually with a brief biography",
+          "options": [
+            "Obituary",
+            "Requiem",
+            "Elegy",
+            "Epitaph"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Hearse",
+        "mcq": {
+          "sentenceWithBlank": "A vehicle specially built for carrying a coffin to a funeral",
+          "options": [
+            "Wagon",
+            "Carriage",
+            "Ambulance",
+            "Hearse"
+          ],
+          "correctIndex": 3
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Parricide",
+        "mcq": {
+          "sentenceWithBlank": "The killing or killer of a parent or close relative",
+          "options": [
+            "Infanticide",
+            "Genocide",
+            "Parricide",
+            "Regicide"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Filicide",
+        "mcq": {
+          "sentenceWithBlank": "The killing of one's own son or daughter",
+          "options": [
+            "Patricide",
+            "Filicide",
+            "Fratricide",
+            "Matricide"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Mariticide",
+        "mcq": {
+          "sentenceWithBlank": "The murder or murderer of one's own husband",
+          "options": [
+            "Sororicide",
+            "Mariticide",
+            "Patricide",
+            "Uxoricide"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Foeticide",
+        "mcq": {
+          "sentenceWithBlank": "The deliberate destruction of an unborn child in the womb",
+          "options": [
+            "Foeticide",
+            "Infanticide",
+            "Filicide",
+            "Homicide"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Tyrannicide",
+        "mcq": {
+          "sentenceWithBlank": "The killing or killer of a cruel, oppressive ruler",
+          "options": [
+            "Tyrannicide",
+            "Deicide",
+            "Fratricide",
+            "Patricide"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Assassination",
+        "mcq": {
+          "sentenceWithBlank": "The deliberate, politically motivated murder of a prominent public figure",
+          "options": [
+            "Manslaughter",
+            "Cremation",
+            "Assassination",
+            "Lynching"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Manslaughter",
+        "mcq": {
+          "sentenceWithBlank": "The unlawful killing of a human being without premeditated intent",
+          "options": [
+            "Suicide",
+            "Genocide",
+            "Manslaughter",
+            "Assassination"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Massacre",
+        "mcq": {
+          "sentenceWithBlank": "The indiscriminate and brutal slaughter of a large number of defenceless people",
+          "options": [
+            "Autopsy",
+            "Massacre",
+            "Interment",
+            "Exhumation"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Holocaust",
+        "mcq": {
+          "sentenceWithBlank": "An act of mass destruction and loss of life",
+          "options": [
+            "Oregon",
+            "Cannibal",
+            "Holocaust",
+            "Homicide"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Pogrom",
+        "mcq": {
+          "sentenceWithBlank": "An organized violent attack or slaughter aimed at an ethnic or religious minority",
+          "options": [
+            "Lynching",
+            "Requiem",
+            "Cremation",
+            "Pogrom"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Lynching",
+        "mcq": {
+          "sentenceWithBlank": "The illegal killing of a suspected person by an angry mob without trial",
+          "options": [
+            "Assassination",
+            "Interment",
+            "Euthanasia",
+            "Lynching"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Ethnocide",
+        "mcq": {
+          "sentenceWithBlank": "The deliberate destruction of a people's culture and identity without necessarily killing them",
+          "options": [
+            "Ethnocide",
+            "Genocide",
+            "Ecocide",
+            "Deicide"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Deicide",
+        "mcq": {
+          "sentenceWithBlank": "The killing of a god or divine figure",
+          "options": [
+            "Deicide",
+            "Homicide",
+            "Regicide",
+            "Tyrannicide"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Ecocide",
+        "mcq": {
+          "sentenceWithBlank": "The deliberate destruction of the natural environment is _____.",
+          "options": [
+            "Herbicide",
+            "Pesticide",
+            "Insecticide",
+            "Ecocide"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Avicide",
+        "mcq": {
+          "sentenceWithBlank": "The killing of birds, or a chemical substance designed to kill birds",
+          "options": [
+            "Herbicide",
+            "Rodenticide",
+            "Avicide",
+            "Insecticide"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Pesticide",
+        "mcq": {
+          "sentenceWithBlank": "A chemical substance used for destroying organisms harmful to crops",
+          "options": [
+            "Avicide",
+            "Germicide",
+            "Pesticide",
+            "Bactericide"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Insecticide",
+        "mcq": {
+          "sentenceWithBlank": "A chemical preparation used for killing harmful insects",
+          "options": [
+            "Rodenticide",
+            "Insecticide",
+            "Herbicide",
+            "Fungicide"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Herbicide",
+        "mcq": {
+          "sentenceWithBlank": "A chemical substance used to destroy unwanted plants and weeds",
+          "options": [
+            "Fungicide",
+            "Insecticide",
+            "Herbicide",
+            "Rodenticide"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Fungicide",
+        "mcq": {
+          "sentenceWithBlank": "A chemical substance used to destroy parasitic fungi and mould on crops",
+          "options": [
+            "Herbicide",
+            "Rodenticide",
+            "Fungicide",
+            "Insecticide"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Rodenticide",
+        "mcq": {
+          "sentenceWithBlank": "A poison designed to kill rats and mice",
+          "options": [
+            "Herbicide",
+            "Avicide",
+            "Fungicide",
+            "Rodenticide"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Bactericide",
+        "mcq": {
+          "sentenceWithBlank": "A chemical agent that specifically destroys bacteria",
+          "options": [
+            "Bactericide",
+            "Herbicide",
+            "Insecticide",
+            "Fungicide"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Germicide",
+        "mcq": {
+          "sentenceWithBlank": "A substance that destroys disease-causing germs",
+          "options": [
+            "Germicide",
+            "Avicide",
+            "Herbicide",
+            "Rodenticide"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Larvicide",
+        "mcq": {
+          "sentenceWithBlank": "A chemical agent targeted at killing mosquito or insect larvae",
+          "options": [
+            "Herbicide",
+            "Rodenticide",
+            "Fungicide",
+            "Larvicide"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Corpse",
+        "mcq": {
+          "sentenceWithBlank": "The dead body of a human being",
+          "options": [
+            "Corpse",
+            "Carcass",
+            "Mummy",
+            "Skeleton"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Carcass",
+        "mcq": {
+          "sentenceWithBlank": "The dead body of an animal",
+          "options": [
+            "Relic",
+            "Carcass",
+            "Corpse",
+            "Fossil"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Cremation",
+        "mcq": {
+          "sentenceWithBlank": "The disposal of a dead body by burning it to ashes",
+          "options": [
+            "Interment",
+            "Exhumation",
+            "Cremation",
+            "Autopsy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Interment",
+        "mcq": {
+          "sentenceWithBlank": "The formal burial of a dead body in a grave or tomb",
+          "options": [
+            "Autopsy",
+            "Interment",
+            "Exhumation",
+            "Cremation"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pallbearer",
+        "mcq": {
+          "sentenceWithBlank": "A person who carries a coffin at a funeral is called a _____.",
+          "options": [
+            "Undertaker",
+            "Supporter",
+            "Pallbearer",
+            "Mourner"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Requiem",
+        "mcq": {
+          "sentenceWithBlank": "A solemn musical composition or service for the repose of the dead",
+          "options": [
+            "Epitaph",
+            "Obituary",
+            "Cremation",
+            "Requiem"
+          ],
+          "correctIndex": 3
+        }
+      }
+    ]
+  }
+}

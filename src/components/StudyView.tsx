@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { VocabWord, VocabSourceId } from '../data/vocabSchema';
-import { isGroupVerbSource, isPhraseSource, isPrepositionSource } from '../data/catalog';
+import { isGroupVerbSource, isOneWordSource, isPhraseSource, isPrepositionSource } from '../data/catalog';
 import {
   formatPrepositionDisplay,
   getSlotTooltip,
@@ -44,7 +44,499 @@ export const StudyView: React.FC<StudyViewProps> = (props) => {
     );
   }
 
+  if (isOneWordSource(props.sourceId)) {
+    return <OneWordStudyViewContent {...props} words={words} />;
+  }
+
   return <StudyViewContent {...props} words={words} />;
+};
+
+const OWS_CARD_SIZE = 5;
+type OwsRecallMode = 'exam' | 'meaning';
+
+const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
+  sourceId,
+  setNumber,
+  isFavouritesSet = false,
+  setLabel,
+  onBackToSet,
+  progress,
+  favourites,
+  words
+}) => {
+  const cards = React.useMemo<VocabWord[][]>(() => {
+    const out: VocabWord[][] = [];
+    for (let i = 0; i < words.length; i += OWS_CARD_SIZE) {
+      out.push(words.slice(i, i + OWS_CARD_SIZE));
+    }
+    return out;
+  }, [words]);
+
+  const getInitialCardIndex = (): number => {
+    if (cards.length === 0 || isFavouritesSet) return 0;
+    try {
+      const saved = localStorage.getItem(`vocab_builder_study_idx_${sourceId}_${setNumber}`);
+      if (saved !== null) {
+        const parsed = parseInt(saved, 10);
+        if (!isNaN(parsed) && parsed >= 0 && parsed < words.length) {
+          return Math.floor(parsed / OWS_CARD_SIZE);
+        }
+      }
+    } catch {
+      // ignore
+    }
+    const firstUnstudied = words.findIndex(w => !progress.isWordStudied(w.id));
+    return firstUnstudied >= 0 ? Math.floor(firstUnstudied / OWS_CARD_SIZE) : 0;
+  };
+
+  const [cardIndex, setCardIndex] = useState<number>(getInitialCardIndex);
+  const [recallMode, setRecallMode] = useState<OwsRecallMode>(() => {
+    try {
+      const saved = localStorage.getItem('vocab_builder_ows_recall_mode');
+      return saved === 'meaning' ? 'meaning' : 'exam';
+    } catch {
+      return 'exam';
+    }
+  });
+  const [explanationOn, setExplanationOn] = useState<boolean>(() => {
+    try {
+      const saved = localStorage.getItem('vocab_builder_explanation_pref');
+      return saved !== null ? JSON.parse(saved) : true;
+    } catch {
+      return true;
+    }
+  });
+  const [revealedRowIds, setRevealedRowIds] = useState<Set<string>>(() => new Set());
+  const [toast, setToast] = useState<string | null>(null);
+  const toastTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (toastTimerRef.current !== null) {
+        window.clearTimeout(toastTimerRef.current);
+      }
+    };
+  }, []);
+
+  useEffect(() => {
+    if (cardIndex >= cards.length && cards.length > 0) {
+      setCardIndex(cards.length - 1);
+    }
+  }, [cardIndex, cards.length]);
+
+  useEffect(() => {
+    if (isFavouritesSet || cards.length === 0) return;
+    try {
+      localStorage.setItem(
+        `vocab_builder_study_idx_${sourceId}_${setNumber}`,
+        String(cardIndex * OWS_CARD_SIZE)
+      );
+    } catch {
+      // ignore
+    }
+  }, [sourceId, setNumber, cardIndex, cards.length, isFavouritesSet]);
+
+  const cardWords: VocabWord[] = cards[cardIndex] ?? [];
+
+  const persistExplanationPref = useCallback((val: boolean) => {
+    try {
+      localStorage.setItem('vocab_builder_explanation_pref', JSON.stringify(val));
+    } catch {
+      // ignore
+    }
+  }, []);
+
+  const toggleExplanation = useCallback(() => {
+    setExplanationOn(prev => {
+      const next = !prev;
+      persistExplanationPref(next);
+      return next;
+    });
+    setRevealedRowIds(new Set());
+  }, [persistExplanationPref]);
+
+  const handleChangeRecallMode = useCallback((mode: OwsRecallMode) => {
+    setRecallMode(mode);
+    setRevealedRowIds(new Set());
+    try {
+      localStorage.setItem('vocab_builder_ows_recall_mode', mode);
+    } catch {
+      // ignore
+    }
+  }, []);
+
+  const handleToggleRowReveal = useCallback(
+    (wordId: string) => {
+      if (cardWords.length === 0) return;
+      if (explanationOn) {
+        // Flip master switch off and keep every other row on this card revealed
+        const others = new Set(cardWords.filter(w => w.id !== wordId).map(w => w.id));
+        setExplanationOn(false);
+        persistExplanationPref(false);
+        setRevealedRowIds(others);
+        return;
+      }
+
+      setRevealedRowIds(prev => {
+        const next = new Set(prev);
+        if (next.has(wordId)) {
+          next.delete(wordId);
+          return next;
+        }
+        next.add(wordId);
+        if (cardWords.every(w => next.has(w.id))) {
+          setExplanationOn(true);
+          persistExplanationPref(true);
+          return new Set();
+        }
+        return next;
+      });
+    },
+    [cardWords, explanationOn, persistExplanationPref]
+  );
+
+  const handleToggleRowFavourite = useCallback(
+    (wordId: string) => {
+      const wasFav = favourites.isFavourite(wordId);
+      favourites.toggleFavourite(wordId);
+      setToast(wasFav ? 'Removed from Favourites' : 'Added to Favourites');
+      if (toastTimerRef.current !== null) {
+        window.clearTimeout(toastTimerRef.current);
+      }
+      toastTimerRef.current = window.setTimeout(() => setToast(null), 1500);
+    },
+    [favourites]
+  );
+
+  const handleNext = useCallback(() => {
+    if (cardWords.length > 0 && !isFavouritesSet) {
+      progress.markMultipleWordsStudied(cardWords.map(w => w.id), true);
+    }
+    setRevealedRowIds(new Set());
+    if (cardIndex < cards.length - 1) {
+      setCardIndex(prev => prev + 1);
+    } else {
+      if (!isFavouritesSet) {
+        try {
+          localStorage.setItem(`vocab_builder_study_idx_${sourceId}_${setNumber}`, '0');
+        } catch {
+          // ignore
+        }
+      }
+      onBackToSet();
+    }
+  }, [cardWords, cardIndex, cards.length, progress, onBackToSet, sourceId, setNumber, isFavouritesSet]);
+
+  const handlePrev = useCallback(() => {
+    if (cardIndex > 0) {
+      setRevealedRowIds(new Set());
+      setCardIndex(prev => prev - 1);
+    }
+  }, [cardIndex]);
+
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
+        return;
+      }
+      if (e.key === ' ' || e.key === 'e' || e.key === 'E') {
+        e.preventDefault();
+        toggleExplanation();
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        handleNext();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        handlePrev();
+      } else if (!e.ctrlKey && !e.metaKey && !e.altKey && e.key >= '1' && e.key <= '5') {
+        const idx = parseInt(e.key, 10) - 1;
+        if (idx < cardWords.length) {
+          e.preventDefault();
+          handleToggleRowReveal(cardWords[idx].id);
+        }
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [toggleExplanation, handleNext, handlePrev, handleToggleRowReveal, cardWords]);
+
+  if (words.length === 0 || cardWords.length === 0) {
+    return (
+      <div style={{ padding: '24px', textAlign: 'center' }}>
+        <p>No entries found for this set.</p>
+        <button onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
+          Back to Set
+        </button>
+      </div>
+    );
+  }
+
+  const startEntryNum = cardIndex * OWS_CARD_SIZE + 1;
+  const endEntryNum = startEntryNum + cardWords.length - 1;
+  const cardWordIds = cardWords.map(w => w.id);
+  const isCardStudied = cardWordIds.every(id => progress.isWordStudied(id));
+
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '760px', margin: '0 auto', width: '100%' }}>
+      {/* Top Control Bar */}
+      <div className="study-top-bar">
+        <button
+          onClick={onBackToSet}
+          className="pill-button study-top-back"
+          style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+        >
+          <ArrowLeft size={16} />
+          <span>Back to Set</span>
+        </button>
+
+        <div className="study-top-info">
+          {setLabel} · Card {cardIndex + 1} of {cards.length}
+        </div>
+
+        <button
+          onClick={toggleExplanation}
+          className={`pill-button study-top-toggle ${explanationOn ? 'active' : ''}`}
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: '6px',
+            backgroundColor: explanationOn ? '#0f172a' : '#ffffff',
+            color: explanationOn ? '#ffffff' : '#0f172a',
+            borderColor: '#0f172a'
+          }}
+          title="Toggle Explanation (Shortcut: Space or E)"
+        >
+          {explanationOn ? <Eye size={15} /> : <EyeOff size={15} />}
+          <span>{explanationOn ? 'Explanation on' : 'Explanation off'}</span>
+        </button>
+      </div>
+
+      {/* 5-Entry Batch Study Card */}
+      <div className="study-card ows-study-card">
+        {/* Card Header: Entry Range & Study Direction Switch */}
+        <div className="ows-card-toolbar">
+          <span className="ows-toolbar-label">
+            Entries {startEntryNum}–{endEntryNum} of {words.length}
+          </span>
+          <div className="ows-mode-switch" role="group" aria-label="Study direction">
+            <button
+              type="button"
+              className={`ows-mode-btn ${recallMode === 'exam' ? 'active' : ''}`}
+              aria-pressed={recallMode === 'exam'}
+              onClick={() => handleChangeRecallMode('exam')}
+            >
+              Explanation → Word
+            </button>
+            <button
+              type="button"
+              className={`ows-mode-btn ${recallMode === 'meaning' ? 'active' : ''}`}
+              aria-pressed={recallMode === 'meaning'}
+              onClick={() => handleChangeRecallMode('meaning')}
+            >
+              Word → Meaning
+            </button>
+          </div>
+        </div>
+
+        {/* 1-5 Numbered Rows */}
+        <div className="ows-row-list">
+          {cardWords.map((w, idx) => {
+            const revealed = explanationOn || revealedRowIds.has(w.id);
+            const isFav = favourites.isFavourite(w.id);
+
+            return (
+              <div
+                key={w.id}
+                className={`ows-row ${!revealed ? 'is-clickable' : ''}`}
+                onClick={!revealed ? () => handleToggleRowReveal(w.id) : undefined}
+              >
+                <span className="ows-num" aria-hidden="true">
+                  {idx + 1}
+                </span>
+
+                <div className="ows-row-main">
+                  {/* Line 1: Core Word + (Bangla meaning) */}
+                  {recallMode === 'exam' ? (
+                    <div className="ows-reveal-slot">
+                      <div
+                        className={`ows-head-line ows-reveal-content ${!revealed ? 'is-hidden' : ''}`}
+                        aria-hidden={!revealed}
+                      >
+                        <span className="ows-word">{w.word}</span>
+                        {w.meaningBn && (
+                          <span className="bangla-text ows-bn">({w.meaningBn})</span>
+                        )}
+                      </div>
+                      <div
+                        className={`ows-reveal-mask ${revealed ? 'is-hidden' : ''}`}
+                        aria-hidden={revealed}
+                      >
+                        <Eye size={13} />
+                        <span>Hidden · tap eye to reveal word</span>
+                      </div>
+                    </div>
+                  ) : (
+                    <div className="ows-head-line">
+                      <span className="ows-word">{w.word}</span>
+                      {w.meaningBn && (
+                        <span
+                          className={`bangla-text ows-bn ${!revealed ? 'ows-inline-hidden' : ''}`}
+                          aria-hidden={!revealed}
+                        >
+                          ({w.meaningBn})
+                        </span>
+                      )}
+                    </div>
+                  )}
+
+                  {/* Line 2: Detailed Explanation */}
+                  {recallMode === 'exam' ? (
+                    <div className="ows-def">{w.meaningEn}</div>
+                  ) : (
+                    <div className="ows-reveal-slot">
+                      <div
+                        className={`ows-def ows-reveal-content ${!revealed ? 'is-hidden' : ''}`}
+                        aria-hidden={!revealed}
+                      >
+                        {w.meaningEn}
+                      </div>
+                      <div
+                        className={`ows-reveal-mask ${revealed ? 'is-hidden' : ''}`}
+                        aria-hidden={revealed}
+                      >
+                        <Eye size={13} />
+                        <span>Hidden · tap eye to reveal meaning</span>
+                      </div>
+                    </div>
+                  )}
+                </div>
+
+                <div className="ows-row-actions">
+                  <button
+                    type="button"
+                    className={`ows-eye-btn ${revealed ? 'revealed' : ''}`}
+                    aria-pressed={revealed}
+                    aria-label={revealed ? `Hide ${w.word}` : `Reveal entry ${idx + 1}`}
+                    title={revealed ? `Hide row (${idx + 1})` : `Reveal row (${idx + 1})`}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      handleToggleRowReveal(w.id);
+                    }}
+                  >
+                    {revealed ? <Eye size={15} /> : <EyeOff size={15} />}
+                  </button>
+
+                  <button
+                    type="button"
+                    className={`ows-star-btn ${isFav ? 'starred' : ''}`}
+                    aria-pressed={isFav}
+                    aria-label={isFav ? `Remove ${w.word} from favourites` : `Add ${w.word} to favourites`}
+                    title={isFav ? 'Remove from favourites' : 'Add to favourites'}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      handleToggleRowFavourite(w.id);
+                    }}
+                  >
+                    <Star size={15} color={isFav ? '#f59e0b' : '#94a3b8'} fill={isFav ? '#f59e0b' : 'none'} />
+                  </button>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* Bottom Navigation & Card Studied Toggle */}
+      <div className="study-bottom-nav">
+        <button
+          onClick={handlePrev}
+          disabled={cardIndex === 0}
+          className="pill-button study-nav-prev"
+          style={{
+            opacity: cardIndex === 0 ? 0.4 : 1,
+            cursor: cardIndex === 0 ? 'not-allowed' : 'pointer'
+          }}
+        >
+          <ArrowLeft size={16} />
+          <span>Previous</span>
+        </button>
+
+        {isFavouritesSet ? (
+          <div aria-hidden="true" />
+        ) : (
+          <button
+            onClick={() => progress.markMultipleWordsStudied(cardWordIds, !isCardStudied)}
+            className="pill-button study-nav-studied"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              borderRadius: 'var(--radius-full)',
+              fontWeight: 500,
+              border: isCardStudied ? '1px solid #86efac' : '1px solid var(--border-color)',
+              backgroundColor: isCardStudied ? '#f0fdf4' : '#ffffff',
+              color: isCardStudied ? '#15803d' : 'var(--text-secondary)',
+              cursor: 'pointer'
+            }}
+          >
+            <div style={{
+              width: '14px',
+              height: '14px',
+              borderRadius: '3px',
+              border: isCardStudied ? '1px solid #16a34a' : '1px solid #94a3b8',
+              backgroundColor: isCardStudied ? '#16a34a' : '#ffffff',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              color: '#ffffff'
+            }}>
+              {isCardStudied && <Check size={10} strokeWidth={3} />}
+            </div>
+            <span>{isCardStudied ? 'Card studied' : 'Mark card as studied'}</span>
+          </button>
+        )}
+
+        <button
+          onClick={handleNext}
+          className="pill-button active study-nav-next"
+          style={{
+            backgroundColor: '#2563eb',
+            borderColor: '#2563eb',
+            color: '#ffffff',
+            fontWeight: 600,
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: '6px'
+          }}
+        >
+          <span>{cardIndex === cards.length - 1 ? 'Finish Set' : 'Next'}</span>
+          {cardIndex === cards.length - 1 ? <Check size={16} /> : <ArrowRight size={16} />}
+        </button>
+      </div>
+
+      {toast && (
+        <div
+          role="status"
+          style={{
+            position: 'fixed',
+            bottom: '24px',
+            left: '50%',
+            transform: 'translateX(-50%)',
+            backgroundColor: '#0f172a',
+            color: '#ffffff',
+            padding: '8px 16px',
+            borderRadius: 'var(--radius-full)',
+            fontSize: '0.85rem',
+            boxShadow: 'var(--shadow-md)',
+            zIndex: 50
+          }}
+        >
+          {toast}
+        </div>
+      )}
+    </div>
+  );
 };
 
 const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({

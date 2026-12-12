@@ -27,23 +27,27 @@ export interface GroupVerbLetterMeta {
   totalWords: number;
   totalTiers: number;
   totalSets: number;
+  revisionFamilyCount: number;
+  revisionCardCount: number;
   tiers: GroupVerbTierMeta[];
 }
 
-export const GROUPVERBS_TOTAL_WORDS = 1266;
+export const GROUPVERBS_TOTAL_WORDS = 1279;
 
 export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
   {
     "letter": "A",
     "displayLabel": "Letter A",
-    "totalWords": 26,
+    "totalWords": 30,
     "totalTiers": 2,
     "totalSets": 2,
+    "revisionFamilyCount": 4,
+    "revisionCardCount": 6,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 14,
         "sets": [
           {
@@ -77,18 +81,18 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
-        "totalWords": 12,
+        "description": "Frequently tested and useful phrasal verbs",
+        "totalWords": 16,
         "sets": [
           {
             "setNumber": 2,
             "letter": "A",
             "tier": 2,
             "tierSetNumber": 1,
-            "wordCount": 12,
-            "questionCount": 14,
+            "wordCount": 16,
+            "questionCount": 18,
             "startWordIndex": 15,
-            "endWordIndex": 26,
+            "endWordIndex": 30,
             "wordIds": [
               "groupverbs-0006",
               "groupverbs-0007",
@@ -98,8 +102,12 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
               "groupverbs-0016",
               "groupverbs-0017",
               "groupverbs-0019",
+              "groupverbs-1267",
               "groupverbs-0020",
+              "groupverbs-1268",
+              "groupverbs-1269",
               "groupverbs-0023",
+              "groupverbs-1270",
               "groupverbs-0025",
               "groupverbs-0026"
             ]
@@ -111,14 +119,16 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
   {
     "letter": "B",
     "displayLabel": "Letter B",
-    "totalWords": 89,
+    "totalWords": 90,
     "totalTiers": 3,
     "totalSets": 6,
+    "revisionFamilyCount": 10,
+    "revisionCardCount": 16,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 29,
         "sets": [
           {
@@ -128,8 +138,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "tierSetNumber": 1,
             "wordCount": 15,
             "questionCount": 30,
-            "startWordIndex": 27,
-            "endWordIndex": 41,
+            "startWordIndex": 31,
+            "endWordIndex": 45,
             "wordIds": [
               "groupverbs-0028",
               "groupverbs-0029",
@@ -155,8 +165,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "tierSetNumber": 2,
             "wordCount": 14,
             "questionCount": 30,
-            "startWordIndex": 42,
-            "endWordIndex": 55,
+            "startWordIndex": 46,
+            "endWordIndex": 59,
             "wordIds": [
               "groupverbs-0078",
               "groupverbs-0080",
@@ -179,8 +189,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
-        "totalWords": 31,
+        "description": "Frequently tested and useful phrasal verbs",
+        "totalWords": 32,
         "sets": [
           {
             "setNumber": 5,
@@ -189,8 +199,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "tierSetNumber": 1,
             "wordCount": 16,
             "questionCount": 23,
-            "startWordIndex": 56,
-            "endWordIndex": 71,
+            "startWordIndex": 60,
+            "endWordIndex": 75,
             "wordIds": [
               "groupverbs-0027",
               "groupverbs-0035",
@@ -215,12 +225,13 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "letter": "B",
             "tier": 2,
             "tierSetNumber": 2,
-            "wordCount": 15,
-            "questionCount": 20,
-            "startWordIndex": 72,
-            "endWordIndex": 86,
+            "wordCount": 16,
+            "questionCount": 21,
+            "startWordIndex": 76,
+            "endWordIndex": 91,
             "wordIds": [
               "groupverbs-0074",
+              "groupverbs-1271",
               "groupverbs-0079",
               "groupverbs-0083",
               "groupverbs-0089",
@@ -252,8 +263,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "tierSetNumber": 1,
             "wordCount": 15,
             "questionCount": 17,
-            "startWordIndex": 87,
-            "endWordIndex": 101,
+            "startWordIndex": 92,
+            "endWordIndex": 106,
             "wordIds": [
               "groupverbs-0033",
               "groupverbs-0036",
@@ -279,8 +290,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "tierSetNumber": 2,
             "wordCount": 14,
             "questionCount": 15,
-            "startWordIndex": 102,
-            "endWordIndex": 115,
+            "startWordIndex": 107,
+            "endWordIndex": 120,
             "wordIds": [
               "groupverbs-0069",
               "groupverbs-0070",
@@ -305,25 +316,27 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
   {
     "letter": "C",
     "displayLabel": "Letter C",
-    "totalWords": 132,
+    "totalWords": 135,
     "totalTiers": 3,
     "totalSets": 6,
+    "revisionFamilyCount": 10,
+    "revisionCardCount": 20,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
-        "totalWords": 46,
+        "description": "High-frequency exam and core phrasal verbs",
+        "totalWords": 47,
         "sets": [
           {
             "setNumber": 9,
             "letter": "C",
             "tier": 1,
             "tierSetNumber": 1,
-            "wordCount": 23,
-            "questionCount": 49,
-            "startWordIndex": 116,
-            "endWordIndex": 138,
+            "wordCount": 24,
+            "questionCount": 50,
+            "startWordIndex": 121,
+            "endWordIndex": 144,
             "wordIds": [
               "groupverbs-0118",
               "groupverbs-0120",
@@ -347,7 +360,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
               "groupverbs-0180",
               "groupverbs-0187",
               "groupverbs-0188",
-              "groupverbs-0190"
+              "groupverbs-0190",
+              "groupverbs-0193"
             ]
           },
           {
@@ -357,12 +371,12 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "tierSetNumber": 2,
             "wordCount": 23,
             "questionCount": 42,
-            "startWordIndex": 139,
-            "endWordIndex": 161,
+            "startWordIndex": 145,
+            "endWordIndex": 167,
             "wordIds": [
-              "groupverbs-0193",
               "groupverbs-0195",
               "groupverbs-0196",
+              "groupverbs-1274",
               "groupverbs-0198",
               "groupverbs-0199",
               "groupverbs-0203",
@@ -390,25 +404,27 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
-        "totalWords": 45,
+        "description": "Frequently tested and useful phrasal verbs",
+        "totalWords": 47,
         "sets": [
           {
             "setNumber": 11,
             "letter": "C",
             "tier": 2,
             "tierSetNumber": 1,
-            "wordCount": 23,
+            "wordCount": 24,
             "questionCount": 32,
-            "startWordIndex": 162,
-            "endWordIndex": 184,
+            "startWordIndex": 168,
+            "endWordIndex": 191,
             "wordIds": [
               "groupverbs-0117",
               "groupverbs-0126",
               "groupverbs-0131",
+              "groupverbs-1272",
               "groupverbs-0133",
               "groupverbs-0136",
               "groupverbs-0137",
+              "groupverbs-1273",
               "groupverbs-0139",
               "groupverbs-0141",
               "groupverbs-0143",
@@ -424,8 +440,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
               "groupverbs-0173",
               "groupverbs-0176",
               "groupverbs-0181",
-              "groupverbs-0191",
-              "groupverbs-0192"
+              "groupverbs-0191"
             ]
           },
           {
@@ -433,11 +448,12 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "letter": "C",
             "tier": 2,
             "tierSetNumber": 2,
-            "wordCount": 22,
-            "questionCount": 30,
-            "startWordIndex": 185,
-            "endWordIndex": 206,
+            "wordCount": 23,
+            "questionCount": 32,
+            "startWordIndex": 192,
+            "endWordIndex": 214,
             "wordIds": [
+              "groupverbs-0192",
               "groupverbs-0194",
               "groupverbs-0197",
               "groupverbs-0200",
@@ -477,8 +493,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "tierSetNumber": 1,
             "wordCount": 21,
             "questionCount": 24,
-            "startWordIndex": 207,
-            "endWordIndex": 227,
+            "startWordIndex": 215,
+            "endWordIndex": 235,
             "wordIds": [
               "groupverbs-0116",
               "groupverbs-0119",
@@ -510,8 +526,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "tierSetNumber": 2,
             "wordCount": 20,
             "questionCount": 24,
-            "startWordIndex": 228,
-            "endWordIndex": 247,
+            "startWordIndex": 236,
+            "endWordIndex": 255,
             "wordIds": [
               "groupverbs-0175",
               "groupverbs-0177",
@@ -545,11 +561,13 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 69,
     "totalTiers": 3,
     "totalSets": 3,
+    "revisionFamilyCount": 9,
+    "revisionCardCount": 13,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 22,
         "sets": [
           {
@@ -559,8 +577,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "tierSetNumber": 1,
             "wordCount": 22,
             "questionCount": 32,
-            "startWordIndex": 248,
-            "endWordIndex": 269,
+            "startWordIndex": 256,
+            "endWordIndex": 277,
             "wordIds": [
               "groupverbs-0249",
               "groupverbs-0250",
@@ -591,7 +609,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
+        "description": "Frequently tested and useful phrasal verbs",
         "totalWords": 23,
         "sets": [
           {
@@ -601,8 +619,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "tierSetNumber": 1,
             "wordCount": 23,
             "questionCount": 30,
-            "startWordIndex": 270,
-            "endWordIndex": 292,
+            "startWordIndex": 278,
+            "endWordIndex": 300,
             "wordIds": [
               "groupverbs-0259",
               "groupverbs-0266",
@@ -644,8 +662,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "tierSetNumber": 1,
             "wordCount": 24,
             "questionCount": 29,
-            "startWordIndex": 293,
-            "endWordIndex": 316,
+            "startWordIndex": 301,
+            "endWordIndex": 324,
             "wordIds": [
               "groupverbs-0248",
               "groupverbs-0251",
@@ -683,11 +701,13 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 17,
     "totalTiers": 1,
     "totalSets": 1,
+    "revisionFamilyCount": 1,
+    "revisionCardCount": 1,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 17,
         "sets": [
           {
@@ -697,8 +717,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "tierSetNumber": 1,
             "wordCount": 17,
             "questionCount": 19,
-            "startWordIndex": 317,
-            "endWordIndex": 333,
+            "startWordIndex": 325,
+            "endWordIndex": 341,
             "wordIds": [
               "groupverbs-0317",
               "groupverbs-0318",
@@ -726,14 +746,16 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
   {
     "letter": "F",
     "displayLabel": "Letter F",
-    "totalWords": 71,
+    "totalWords": 72,
     "totalTiers": 3,
     "totalSets": 3,
+    "revisionFamilyCount": 4,
+    "revisionCardCount": 8,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 22,
         "sets": [
           {
@@ -743,8 +765,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "tierSetNumber": 1,
             "wordCount": 22,
             "questionCount": 35,
-            "startWordIndex": 334,
-            "endWordIndex": 355,
+            "startWordIndex": 342,
+            "endWordIndex": 363,
             "wordIds": [
               "groupverbs-0334",
               "groupverbs-0336",
@@ -775,18 +797,18 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
-        "totalWords": 24,
+        "description": "Frequently tested and useful phrasal verbs",
+        "totalWords": 25,
         "sets": [
           {
             "setNumber": 20,
             "letter": "F",
             "tier": 2,
             "tierSetNumber": 1,
-            "wordCount": 24,
-            "questionCount": 29,
-            "startWordIndex": 356,
-            "endWordIndex": 379,
+            "wordCount": 25,
+            "questionCount": 30,
+            "startWordIndex": 364,
+            "endWordIndex": 388,
             "wordIds": [
               "groupverbs-0335",
               "groupverbs-0341",
@@ -797,6 +819,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
               "groupverbs-0350",
               "groupverbs-0352",
               "groupverbs-0355",
+              "groupverbs-1275",
               "groupverbs-0360",
               "groupverbs-0361",
               "groupverbs-0362",
@@ -829,8 +852,8 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             "tierSetNumber": 1,
             "wordCount": 25,
             "questionCount": 29,
-            "startWordIndex": 380,
-            "endWordIndex": 404,
+            "startWordIndex": 389,
+            "endWordIndex": 413,
             "wordIds": [
               "groupverbs-0337",
               "groupverbs-0339",
@@ -866,25 +889,27 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
   {
     "letter": "G",
     "displayLabel": "Letter G",
-    "totalWords": 80,
+    "totalWords": 83,
     "totalTiers": 3,
-    "totalSets": 3,
+    "totalSets": 4,
+    "revisionFamilyCount": 4,
+    "revisionCardCount": 17,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
-        "totalWords": 26,
+        "description": "High-frequency exam and core phrasal verbs",
+        "totalWords": 27,
         "sets": [
           {
             "setNumber": 22,
             "letter": "G",
             "tier": 1,
             "tierSetNumber": 1,
-            "wordCount": 26,
-            "questionCount": 58,
-            "startWordIndex": 405,
-            "endWordIndex": 430,
+            "wordCount": 27,
+            "questionCount": 59,
+            "startWordIndex": 414,
+            "endWordIndex": 440,
             "wordIds": [
               "groupverbs-0409",
               "groupverbs-0411",
@@ -903,6 +928,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
               "groupverbs-0441",
               "groupverbs-0442",
               "groupverbs-0443",
+              "groupverbs-1278",
               "groupverbs-0445",
               "groupverbs-0452",
               "groupverbs-0456",
@@ -919,18 +945,18 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
-        "totalWords": 28,
+        "description": "Frequently tested and useful phrasal verbs",
+        "totalWords": 30,
         "sets": [
           {
             "setNumber": 23,
             "letter": "G",
             "tier": 2,
             "tierSetNumber": 1,
-            "wordCount": 28,
-            "questionCount": 53,
-            "startWordIndex": 431,
-            "endWordIndex": 458,
+            "wordCount": 15,
+            "questionCount": 27,
+            "startWordIndex": 441,
+            "endWordIndex": 455,
             "wordIds": [
               "groupverbs-0406",
               "groupverbs-0410",
@@ -944,7 +970,21 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
               "groupverbs-0424",
               "groupverbs-0426",
               "groupverbs-0432",
+              "groupverbs-1276",
               "groupverbs-0444",
+              "groupverbs-1277"
+            ]
+          },
+          {
+            "setNumber": 24,
+            "letter": "G",
+            "tier": 2,
+            "tierSetNumber": 2,
+            "wordCount": 15,
+            "questionCount": 29,
+            "startWordIndex": 456,
+            "endWordIndex": 470,
+            "wordIds": [
               "groupverbs-0446",
               "groupverbs-0449",
               "groupverbs-0450",
@@ -971,14 +1011,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
         "totalWords": 26,
         "sets": [
           {
-            "setNumber": 24,
+            "setNumber": 25,
             "letter": "G",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 26,
             "questionCount": 36,
-            "startWordIndex": 459,
-            "endWordIndex": 484,
+            "startWordIndex": 471,
+            "endWordIndex": 496,
             "wordIds": [
               "groupverbs-0405",
               "groupverbs-0407",
@@ -1018,22 +1058,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 57,
     "totalTiers": 3,
     "totalSets": 3,
+    "revisionFamilyCount": 6,
+    "revisionCardCount": 10,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 18,
         "sets": [
           {
-            "setNumber": 25,
+            "setNumber": 26,
             "letter": "H",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 18,
             "questionCount": 25,
-            "startWordIndex": 485,
-            "endWordIndex": 502,
+            "startWordIndex": 497,
+            "endWordIndex": 514,
             "wordIds": [
               "groupverbs-0489",
               "groupverbs-0492",
@@ -1060,18 +1102,18 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
+        "description": "Frequently tested and useful phrasal verbs",
         "totalWords": 20,
         "sets": [
           {
-            "setNumber": 26,
+            "setNumber": 27,
             "letter": "H",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 20,
             "questionCount": 28,
-            "startWordIndex": 503,
-            "endWordIndex": 522,
+            "startWordIndex": 515,
+            "endWordIndex": 534,
             "wordIds": [
               "groupverbs-0485",
               "groupverbs-0486",
@@ -1104,14 +1146,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
         "totalWords": 19,
         "sets": [
           {
-            "setNumber": 27,
+            "setNumber": 28,
             "letter": "H",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 19,
             "questionCount": 20,
-            "startWordIndex": 523,
-            "endWordIndex": 541,
+            "startWordIndex": 535,
+            "endWordIndex": 553,
             "wordIds": [
               "groupverbs-0490",
               "groupverbs-0491",
@@ -1144,22 +1186,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 7,
     "totalTiers": 1,
     "totalSets": 1,
+    "revisionFamilyCount": 0,
+    "revisionCardCount": 0,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 7,
         "sets": [
           {
-            "setNumber": 28,
+            "setNumber": 29,
             "letter": "I",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 7,
             "questionCount": 7,
-            "startWordIndex": 542,
-            "endWordIndex": 548,
+            "startWordIndex": 554,
+            "endWordIndex": 560,
             "wordIds": [
               "groupverbs-0542",
               "groupverbs-0543",
@@ -1180,22 +1224,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 9,
     "totalTiers": 1,
     "totalSets": 1,
+    "revisionFamilyCount": 1,
+    "revisionCardCount": 1,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 9,
         "sets": [
           {
-            "setNumber": 29,
+            "setNumber": 30,
             "letter": "J",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 9,
             "questionCount": 10,
-            "startWordIndex": 549,
-            "endWordIndex": 557,
+            "startWordIndex": 561,
+            "endWordIndex": 569,
             "wordIds": [
               "groupverbs-0549",
               "groupverbs-0550",
@@ -1218,22 +1264,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 26,
     "totalTiers": 2,
     "totalSets": 2,
+    "revisionFamilyCount": 3,
+    "revisionCardCount": 5,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 14,
         "sets": [
           {
-            "setNumber": 30,
+            "setNumber": 31,
             "letter": "K",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 14,
             "questionCount": 23,
-            "startWordIndex": 558,
-            "endWordIndex": 571,
+            "startWordIndex": 570,
+            "endWordIndex": 583,
             "wordIds": [
               "groupverbs-0558",
               "groupverbs-0560",
@@ -1256,18 +1304,18 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
+        "description": "Frequently tested and useful phrasal verbs",
         "totalWords": 12,
         "sets": [
           {
-            "setNumber": 31,
+            "setNumber": 32,
             "letter": "K",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 12,
             "questionCount": 18,
-            "startWordIndex": 572,
-            "endWordIndex": 583,
+            "startWordIndex": 584,
+            "endWordIndex": 595,
             "wordIds": [
               "groupverbs-0559",
               "groupverbs-0562",
@@ -1293,22 +1341,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 81,
     "totalTiers": 3,
     "totalSets": 4,
+    "revisionFamilyCount": 7,
+    "revisionCardCount": 13,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 25,
         "sets": [
           {
-            "setNumber": 32,
+            "setNumber": 33,
             "letter": "L",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 25,
             "questionCount": 39,
-            "startWordIndex": 584,
-            "endWordIndex": 608,
+            "startWordIndex": 596,
+            "endWordIndex": 620,
             "wordIds": [
               "groupverbs-0593",
               "groupverbs-0596",
@@ -1342,18 +1392,18 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
+        "description": "Frequently tested and useful phrasal verbs",
         "totalWords": 29,
         "sets": [
           {
-            "setNumber": 33,
+            "setNumber": 34,
             "letter": "L",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 15,
             "questionCount": 19,
-            "startWordIndex": 609,
-            "endWordIndex": 623,
+            "startWordIndex": 621,
+            "endWordIndex": 635,
             "wordIds": [
               "groupverbs-0585",
               "groupverbs-0588",
@@ -1373,14 +1423,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             ]
           },
           {
-            "setNumber": 34,
+            "setNumber": 35,
             "letter": "L",
             "tier": 2,
             "tierSetNumber": 2,
             "wordCount": 14,
             "questionCount": 19,
-            "startWordIndex": 624,
-            "endWordIndex": 637,
+            "startWordIndex": 636,
+            "endWordIndex": 649,
             "wordIds": [
               "groupverbs-0628",
               "groupverbs-0630",
@@ -1407,14 +1457,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
         "totalWords": 27,
         "sets": [
           {
-            "setNumber": 35,
+            "setNumber": 36,
             "letter": "L",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 27,
             "questionCount": 30,
-            "startWordIndex": 638,
-            "endWordIndex": 664,
+            "startWordIndex": 650,
+            "endWordIndex": 676,
             "wordIds": [
               "groupverbs-0584",
               "groupverbs-0586",
@@ -1455,22 +1505,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 41,
     "totalTiers": 2,
     "totalSets": 2,
+    "revisionFamilyCount": 4,
+    "revisionCardCount": 7,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 21,
         "sets": [
           {
-            "setNumber": 36,
+            "setNumber": 37,
             "letter": "M",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 21,
             "questionCount": 30,
-            "startWordIndex": 665,
-            "endWordIndex": 685,
+            "startWordIndex": 677,
+            "endWordIndex": 697,
             "wordIds": [
               "groupverbs-0665",
               "groupverbs-0668",
@@ -1500,18 +1552,18 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
+        "description": "Frequently tested and useful phrasal verbs",
         "totalWords": 20,
         "sets": [
           {
-            "setNumber": 37,
+            "setNumber": 38,
             "letter": "M",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 20,
             "questionCount": 27,
-            "startWordIndex": 686,
-            "endWordIndex": 705,
+            "startWordIndex": 698,
+            "endWordIndex": 717,
             "wordIds": [
               "groupverbs-0666",
               "groupverbs-0667",
@@ -1545,22 +1597,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 6,
     "totalTiers": 1,
     "totalSets": 1,
+    "revisionFamilyCount": 0,
+    "revisionCardCount": 0,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 6,
         "sets": [
           {
-            "setNumber": 38,
+            "setNumber": 39,
             "letter": "N",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 6,
             "questionCount": 6,
-            "startWordIndex": 706,
-            "endWordIndex": 711,
+            "startWordIndex": 718,
+            "endWordIndex": 723,
             "wordIds": [
               "groupverbs-0706",
               "groupverbs-0707",
@@ -1580,22 +1634,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 7,
     "totalTiers": 1,
     "totalSets": 1,
+    "revisionFamilyCount": 0,
+    "revisionCardCount": 0,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 7,
         "sets": [
           {
-            "setNumber": 39,
+            "setNumber": 40,
             "letter": "O",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 7,
             "questionCount": 9,
-            "startWordIndex": 712,
-            "endWordIndex": 718,
+            "startWordIndex": 724,
+            "endWordIndex": 730,
             "wordIds": [
               "groupverbs-0712",
               "groupverbs-0713",
@@ -1616,22 +1672,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 98,
     "totalTiers": 3,
     "totalSets": 6,
+    "revisionFamilyCount": 8,
+    "revisionCardCount": 15,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 31,
         "sets": [
           {
-            "setNumber": 40,
+            "setNumber": 41,
             "letter": "P",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 16,
             "questionCount": 31,
-            "startWordIndex": 719,
-            "endWordIndex": 734,
+            "startWordIndex": 731,
+            "endWordIndex": 746,
             "wordIds": [
               "groupverbs-0725",
               "groupverbs-0731",
@@ -1652,14 +1710,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             ]
           },
           {
-            "setNumber": 41,
+            "setNumber": 42,
             "letter": "P",
             "tier": 1,
             "tierSetNumber": 2,
             "wordCount": 15,
             "questionCount": 35,
-            "startWordIndex": 735,
-            "endWordIndex": 749,
+            "startWordIndex": 747,
+            "endWordIndex": 761,
             "wordIds": [
               "groupverbs-0790",
               "groupverbs-0791",
@@ -1683,18 +1741,18 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
+        "description": "Frequently tested and useful phrasal verbs",
         "totalWords": 37,
         "sets": [
           {
-            "setNumber": 42,
+            "setNumber": 43,
             "letter": "P",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 19,
             "questionCount": 23,
-            "startWordIndex": 750,
-            "endWordIndex": 768,
+            "startWordIndex": 762,
+            "endWordIndex": 780,
             "wordIds": [
               "groupverbs-0720",
               "groupverbs-0726",
@@ -1718,14 +1776,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             ]
           },
           {
-            "setNumber": 43,
+            "setNumber": 44,
             "letter": "P",
             "tier": 2,
             "tierSetNumber": 2,
             "wordCount": 18,
             "questionCount": 29,
-            "startWordIndex": 769,
-            "endWordIndex": 786,
+            "startWordIndex": 781,
+            "endWordIndex": 798,
             "wordIds": [
               "groupverbs-0777",
               "groupverbs-0778",
@@ -1756,14 +1814,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
         "totalWords": 30,
         "sets": [
           {
-            "setNumber": 44,
+            "setNumber": 45,
             "letter": "P",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 15,
             "questionCount": 18,
-            "startWordIndex": 787,
-            "endWordIndex": 801,
+            "startWordIndex": 799,
+            "endWordIndex": 813,
             "wordIds": [
               "groupverbs-0719",
               "groupverbs-0721",
@@ -1783,14 +1841,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             ]
           },
           {
-            "setNumber": 45,
+            "setNumber": 46,
             "letter": "P",
             "tier": 3,
             "tierSetNumber": 2,
             "wordCount": 15,
             "questionCount": 17,
-            "startWordIndex": 802,
-            "endWordIndex": 816,
+            "startWordIndex": 814,
+            "endWordIndex": 828,
             "wordIds": [
               "groupverbs-0758",
               "groupverbs-0760",
@@ -1819,22 +1877,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 1,
     "totalTiers": 1,
     "totalSets": 1,
+    "revisionFamilyCount": 0,
+    "revisionCardCount": 0,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 1,
         "sets": [
           {
-            "setNumber": 46,
+            "setNumber": 47,
             "letter": "Q",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 1,
             "questionCount": 1,
-            "startWordIndex": 817,
-            "endWordIndex": 817,
+            "startWordIndex": 829,
+            "endWordIndex": 829,
             "wordIds": [
               "groupverbs-0817"
             ]
@@ -1846,25 +1906,27 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
   {
     "letter": "R",
     "displayLabel": "Letter R",
-    "totalWords": 63,
+    "totalWords": 64,
     "totalTiers": 3,
     "totalSets": 3,
+    "revisionFamilyCount": 7,
+    "revisionCardCount": 10,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
-        "totalWords": 20,
+        "description": "High-frequency exam and core phrasal verbs",
+        "totalWords": 21,
         "sets": [
           {
-            "setNumber": 47,
+            "setNumber": 48,
             "letter": "R",
             "tier": 1,
             "tierSetNumber": 1,
-            "wordCount": 20,
-            "questionCount": 32,
-            "startWordIndex": 818,
-            "endWordIndex": 837,
+            "wordCount": 21,
+            "questionCount": 33,
+            "startWordIndex": 830,
+            "endWordIndex": 850,
             "wordIds": [
               "groupverbs-0822",
               "groupverbs-0824",
@@ -1880,6 +1942,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
               "groupverbs-0863",
               "groupverbs-0867",
               "groupverbs-0869",
+              "groupverbs-1279",
               "groupverbs-0870",
               "groupverbs-0871",
               "groupverbs-0874",
@@ -1893,18 +1956,18 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
+        "description": "Frequently tested and useful phrasal verbs",
         "totalWords": 21,
         "sets": [
           {
-            "setNumber": 48,
+            "setNumber": 49,
             "letter": "R",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 21,
             "questionCount": 26,
-            "startWordIndex": 838,
-            "endWordIndex": 858,
+            "startWordIndex": 851,
+            "endWordIndex": 871,
             "wordIds": [
               "groupverbs-0818",
               "groupverbs-0820",
@@ -1938,14 +2001,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
         "totalWords": 22,
         "sets": [
           {
-            "setNumber": 49,
+            "setNumber": 50,
             "letter": "R",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 22,
             "questionCount": 25,
-            "startWordIndex": 859,
-            "endWordIndex": 880,
+            "startWordIndex": 872,
+            "endWordIndex": 893,
             "wordIds": [
               "groupverbs-0819",
               "groupverbs-0821",
@@ -1981,22 +2044,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 198,
     "totalTiers": 3,
     "totalSets": 9,
+    "revisionFamilyCount": 23,
+    "revisionCardCount": 33,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 60,
         "sets": [
           {
-            "setNumber": 50,
+            "setNumber": 51,
             "letter": "S",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 20,
             "questionCount": 35,
-            "startWordIndex": 881,
-            "endWordIndex": 900,
+            "startWordIndex": 894,
+            "endWordIndex": 913,
             "wordIds": [
               "groupverbs-0882",
               "groupverbs-0883",
@@ -2021,14 +2086,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             ]
           },
           {
-            "setNumber": 51,
+            "setNumber": 52,
             "letter": "S",
             "tier": 1,
             "tierSetNumber": 2,
             "wordCount": 20,
             "questionCount": 32,
-            "startWordIndex": 901,
-            "endWordIndex": 920,
+            "startWordIndex": 914,
+            "endWordIndex": 933,
             "wordIds": [
               "groupverbs-0945",
               "groupverbs-0947",
@@ -2053,14 +2118,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             ]
           },
           {
-            "setNumber": 52,
+            "setNumber": 53,
             "letter": "S",
             "tier": 1,
             "tierSetNumber": 3,
             "wordCount": 20,
             "questionCount": 25,
-            "startWordIndex": 921,
-            "endWordIndex": 940,
+            "startWordIndex": 934,
+            "endWordIndex": 953,
             "wordIds": [
               "groupverbs-1027",
               "groupverbs-1029",
@@ -2089,18 +2154,18 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
+        "description": "Frequently tested and useful phrasal verbs",
         "totalWords": 74,
         "sets": [
           {
-            "setNumber": 53,
+            "setNumber": 54,
             "letter": "S",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 25,
             "questionCount": 34,
-            "startWordIndex": 941,
-            "endWordIndex": 965,
+            "startWordIndex": 954,
+            "endWordIndex": 978,
             "wordIds": [
               "groupverbs-0884",
               "groupverbs-0886",
@@ -2130,14 +2195,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             ]
           },
           {
-            "setNumber": 54,
+            "setNumber": 55,
             "letter": "S",
             "tier": 2,
             "tierSetNumber": 2,
             "wordCount": 25,
             "questionCount": 31,
-            "startWordIndex": 966,
-            "endWordIndex": 990,
+            "startWordIndex": 979,
+            "endWordIndex": 1003,
             "wordIds": [
               "groupverbs-0944",
               "groupverbs-0948",
@@ -2167,14 +2232,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             ]
           },
           {
-            "setNumber": 55,
+            "setNumber": 56,
             "letter": "S",
             "tier": 2,
             "tierSetNumber": 3,
             "wordCount": 24,
             "questionCount": 29,
-            "startWordIndex": 991,
-            "endWordIndex": 1014,
+            "startWordIndex": 1004,
+            "endWordIndex": 1027,
             "wordIds": [
               "groupverbs-1014",
               "groupverbs-1015",
@@ -2211,14 +2276,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
         "totalWords": 64,
         "sets": [
           {
-            "setNumber": 56,
+            "setNumber": 57,
             "letter": "S",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 22,
             "questionCount": 25,
-            "startWordIndex": 1015,
-            "endWordIndex": 1036,
+            "startWordIndex": 1028,
+            "endWordIndex": 1049,
             "wordIds": [
               "groupverbs-0881",
               "groupverbs-0885",
@@ -2245,14 +2310,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             ]
           },
           {
-            "setNumber": 57,
+            "setNumber": 58,
             "letter": "S",
             "tier": 3,
             "tierSetNumber": 2,
             "wordCount": 21,
             "questionCount": 24,
-            "startWordIndex": 1037,
-            "endWordIndex": 1057,
+            "startWordIndex": 1050,
+            "endWordIndex": 1070,
             "wordIds": [
               "groupverbs-0962",
               "groupverbs-0963",
@@ -2278,14 +2343,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             ]
           },
           {
-            "setNumber": 58,
+            "setNumber": 59,
             "letter": "S",
             "tier": 3,
             "tierSetNumber": 3,
             "wordCount": 21,
             "questionCount": 28,
-            "startWordIndex": 1058,
-            "endWordIndex": 1078,
+            "startWordIndex": 1071,
+            "endWordIndex": 1091,
             "wordIds": [
               "groupverbs-1004",
               "groupverbs-1006",
@@ -2320,22 +2385,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 106,
     "totalTiers": 3,
     "totalSets": 6,
+    "revisionFamilyCount": 10,
+    "revisionCardCount": 19,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 36,
         "sets": [
           {
-            "setNumber": 59,
+            "setNumber": 60,
             "letter": "T",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 18,
             "questionCount": 43,
-            "startWordIndex": 1079,
-            "endWordIndex": 1096,
+            "startWordIndex": 1092,
+            "endWordIndex": 1109,
             "wordIds": [
               "groupverbs-1082",
               "groupverbs-1085",
@@ -2358,14 +2425,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             ]
           },
           {
-            "setNumber": 60,
+            "setNumber": 61,
             "letter": "T",
             "tier": 1,
             "tierSetNumber": 2,
             "wordCount": 18,
             "questionCount": 38,
-            "startWordIndex": 1097,
-            "endWordIndex": 1114,
+            "startWordIndex": 1110,
+            "endWordIndex": 1127,
             "wordIds": [
               "groupverbs-1125",
               "groupverbs-1127",
@@ -2392,18 +2459,18 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
+        "description": "Frequently tested and useful phrasal verbs",
         "totalWords": 37,
         "sets": [
           {
-            "setNumber": 61,
+            "setNumber": 62,
             "letter": "T",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 19,
             "questionCount": 27,
-            "startWordIndex": 1115,
-            "endWordIndex": 1133,
+            "startWordIndex": 1128,
+            "endWordIndex": 1146,
             "wordIds": [
               "groupverbs-1081",
               "groupverbs-1083",
@@ -2427,14 +2494,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             ]
           },
           {
-            "setNumber": 62,
+            "setNumber": 63,
             "letter": "T",
             "tier": 2,
             "tierSetNumber": 2,
             "wordCount": 18,
             "questionCount": 23,
-            "startWordIndex": 1134,
-            "endWordIndex": 1151,
+            "startWordIndex": 1147,
+            "endWordIndex": 1164,
             "wordIds": [
               "groupverbs-1142",
               "groupverbs-1143",
@@ -2465,14 +2532,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
         "totalWords": 33,
         "sets": [
           {
-            "setNumber": 63,
+            "setNumber": 64,
             "letter": "T",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 17,
             "questionCount": 21,
-            "startWordIndex": 1152,
-            "endWordIndex": 1168,
+            "startWordIndex": 1165,
+            "endWordIndex": 1181,
             "wordIds": [
               "groupverbs-1079",
               "groupverbs-1080",
@@ -2494,14 +2561,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
             ]
           },
           {
-            "setNumber": 64,
+            "setNumber": 65,
             "letter": "T",
             "tier": 3,
             "tierSetNumber": 2,
             "wordCount": 16,
             "questionCount": 18,
-            "startWordIndex": 1169,
-            "endWordIndex": 1184,
+            "startWordIndex": 1182,
+            "endWordIndex": 1197,
             "wordIds": [
               "groupverbs-1134",
               "groupverbs-1136",
@@ -2531,22 +2598,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 3,
     "totalTiers": 1,
     "totalSets": 1,
+    "revisionFamilyCount": 0,
+    "revisionCardCount": 0,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 3,
         "sets": [
           {
-            "setNumber": 65,
+            "setNumber": 66,
             "letter": "U",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 3,
             "questionCount": 3,
-            "startWordIndex": 1185,
-            "endWordIndex": 1187,
+            "startWordIndex": 1198,
+            "endWordIndex": 1200,
             "wordIds": [
               "groupverbs-1185",
               "groupverbs-1186",
@@ -2563,22 +2632,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 3,
     "totalTiers": 1,
     "totalSets": 1,
+    "revisionFamilyCount": 0,
+    "revisionCardCount": 0,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 3,
         "sets": [
           {
-            "setNumber": 66,
+            "setNumber": 67,
             "letter": "V",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 3,
             "questionCount": 4,
-            "startWordIndex": 1188,
-            "endWordIndex": 1190,
+            "startWordIndex": 1201,
+            "endWordIndex": 1203,
             "wordIds": [
               "groupverbs-1188",
               "groupverbs-1189",
@@ -2595,22 +2666,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 69,
     "totalTiers": 3,
     "totalSets": 3,
+    "revisionFamilyCount": 8,
+    "revisionCardCount": 11,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 22,
         "sets": [
           {
-            "setNumber": 67,
+            "setNumber": 68,
             "letter": "W",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 22,
             "questionCount": 39,
-            "startWordIndex": 1191,
-            "endWordIndex": 1212,
+            "startWordIndex": 1204,
+            "endWordIndex": 1225,
             "wordIds": [
               "groupverbs-1197",
               "groupverbs-1199",
@@ -2641,18 +2714,18 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful group verbs",
+        "description": "Frequently tested and useful phrasal verbs",
         "totalWords": 23,
         "sets": [
           {
-            "setNumber": 68,
+            "setNumber": 69,
             "letter": "W",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 23,
             "questionCount": 27,
-            "startWordIndex": 1213,
-            "endWordIndex": 1235,
+            "startWordIndex": 1226,
+            "endWordIndex": 1248,
             "wordIds": [
               "groupverbs-1193",
               "groupverbs-1194",
@@ -2688,14 +2761,14 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
         "totalWords": 24,
         "sets": [
           {
-            "setNumber": 69,
+            "setNumber": 70,
             "letter": "W",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 24,
             "questionCount": 30,
-            "startWordIndex": 1236,
-            "endWordIndex": 1259,
+            "startWordIndex": 1249,
+            "endWordIndex": 1272,
             "wordIds": [
               "groupverbs-1191",
               "groupverbs-1192",
@@ -2733,22 +2806,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 1,
     "totalTiers": 1,
     "totalSets": 1,
+    "revisionFamilyCount": 0,
+    "revisionCardCount": 0,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 1,
         "sets": [
           {
-            "setNumber": 70,
+            "setNumber": 71,
             "letter": "Y",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 1,
             "questionCount": 1,
-            "startWordIndex": 1260,
-            "endWordIndex": 1260,
+            "startWordIndex": 1273,
+            "endWordIndex": 1273,
             "wordIds": [
               "groupverbs-1260"
             ]
@@ -2763,22 +2838,24 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
     "totalWords": 6,
     "totalTiers": 1,
     "totalSets": 1,
+    "revisionFamilyCount": 1,
+    "revisionCardCount": 1,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core group verbs",
+        "description": "High-frequency exam and core phrasal verbs",
         "totalWords": 6,
         "sets": [
           {
-            "setNumber": 71,
+            "setNumber": 72,
             "letter": "Z",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 6,
             "questionCount": 6,
-            "startWordIndex": 1261,
-            "endWordIndex": 1266,
+            "startWordIndex": 1274,
+            "endWordIndex": 1279,
             "wordIds": [
               "groupverbs-1261",
               "groupverbs-1262",
@@ -2826,10 +2903,10 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "letter": "A",
     "tier": 2,
     "tierSetNumber": 1,
-    "wordCount": 12,
-    "questionCount": 14,
+    "wordCount": 16,
+    "questionCount": 18,
     "startWordIndex": 15,
-    "endWordIndex": 26,
+    "endWordIndex": 30,
     "wordIds": [
       "groupverbs-0006",
       "groupverbs-0007",
@@ -2839,8 +2916,12 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
       "groupverbs-0016",
       "groupverbs-0017",
       "groupverbs-0019",
+      "groupverbs-1267",
       "groupverbs-0020",
+      "groupverbs-1268",
+      "groupverbs-1269",
       "groupverbs-0023",
+      "groupverbs-1270",
       "groupverbs-0025",
       "groupverbs-0026"
     ]
@@ -2852,8 +2933,8 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "tierSetNumber": 1,
     "wordCount": 15,
     "questionCount": 30,
-    "startWordIndex": 27,
-    "endWordIndex": 41,
+    "startWordIndex": 31,
+    "endWordIndex": 45,
     "wordIds": [
       "groupverbs-0028",
       "groupverbs-0029",
@@ -2879,8 +2960,8 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "tierSetNumber": 2,
     "wordCount": 14,
     "questionCount": 30,
-    "startWordIndex": 42,
-    "endWordIndex": 55,
+    "startWordIndex": 46,
+    "endWordIndex": 59,
     "wordIds": [
       "groupverbs-0078",
       "groupverbs-0080",
@@ -2905,8 +2986,8 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "tierSetNumber": 1,
     "wordCount": 16,
     "questionCount": 23,
-    "startWordIndex": 56,
-    "endWordIndex": 71,
+    "startWordIndex": 60,
+    "endWordIndex": 75,
     "wordIds": [
       "groupverbs-0027",
       "groupverbs-0035",
@@ -2931,12 +3012,13 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "letter": "B",
     "tier": 2,
     "tierSetNumber": 2,
-    "wordCount": 15,
-    "questionCount": 20,
-    "startWordIndex": 72,
-    "endWordIndex": 86,
+    "wordCount": 16,
+    "questionCount": 21,
+    "startWordIndex": 76,
+    "endWordIndex": 91,
     "wordIds": [
       "groupverbs-0074",
+      "groupverbs-1271",
       "groupverbs-0079",
       "groupverbs-0083",
       "groupverbs-0089",
@@ -2960,8 +3042,8 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "tierSetNumber": 1,
     "wordCount": 15,
     "questionCount": 17,
-    "startWordIndex": 87,
-    "endWordIndex": 101,
+    "startWordIndex": 92,
+    "endWordIndex": 106,
     "wordIds": [
       "groupverbs-0033",
       "groupverbs-0036",
@@ -2987,8 +3069,8 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "tierSetNumber": 2,
     "wordCount": 14,
     "questionCount": 15,
-    "startWordIndex": 102,
-    "endWordIndex": 115,
+    "startWordIndex": 107,
+    "endWordIndex": 120,
     "wordIds": [
       "groupverbs-0069",
       "groupverbs-0070",
@@ -3011,10 +3093,10 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "letter": "C",
     "tier": 1,
     "tierSetNumber": 1,
-    "wordCount": 23,
-    "questionCount": 49,
-    "startWordIndex": 116,
-    "endWordIndex": 138,
+    "wordCount": 24,
+    "questionCount": 50,
+    "startWordIndex": 121,
+    "endWordIndex": 144,
     "wordIds": [
       "groupverbs-0118",
       "groupverbs-0120",
@@ -3038,7 +3120,8 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
       "groupverbs-0180",
       "groupverbs-0187",
       "groupverbs-0188",
-      "groupverbs-0190"
+      "groupverbs-0190",
+      "groupverbs-0193"
     ]
   },
   {
@@ -3048,12 +3131,12 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "tierSetNumber": 2,
     "wordCount": 23,
     "questionCount": 42,
-    "startWordIndex": 139,
-    "endWordIndex": 161,
+    "startWordIndex": 145,
+    "endWordIndex": 167,
     "wordIds": [
-      "groupverbs-0193",
       "groupverbs-0195",
       "groupverbs-0196",
+      "groupverbs-1274",
       "groupverbs-0198",
       "groupverbs-0199",
       "groupverbs-0203",
@@ -3081,17 +3164,19 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "letter": "C",
     "tier": 2,
     "tierSetNumber": 1,
-    "wordCount": 23,
+    "wordCount": 24,
     "questionCount": 32,
-    "startWordIndex": 162,
-    "endWordIndex": 184,
+    "startWordIndex": 168,
+    "endWordIndex": 191,
     "wordIds": [
       "groupverbs-0117",
       "groupverbs-0126",
       "groupverbs-0131",
+      "groupverbs-1272",
       "groupverbs-0133",
       "groupverbs-0136",
       "groupverbs-0137",
+      "groupverbs-1273",
       "groupverbs-0139",
       "groupverbs-0141",
       "groupverbs-0143",
@@ -3107,8 +3192,7 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
       "groupverbs-0173",
       "groupverbs-0176",
       "groupverbs-0181",
-      "groupverbs-0191",
-      "groupverbs-0192"
+      "groupverbs-0191"
     ]
   },
   {
@@ -3116,11 +3200,12 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "letter": "C",
     "tier": 2,
     "tierSetNumber": 2,
-    "wordCount": 22,
-    "questionCount": 30,
-    "startWordIndex": 185,
-    "endWordIndex": 206,
+    "wordCount": 23,
+    "questionCount": 32,
+    "startWordIndex": 192,
+    "endWordIndex": 214,
     "wordIds": [
+      "groupverbs-0192",
       "groupverbs-0194",
       "groupverbs-0197",
       "groupverbs-0200",
@@ -3152,8 +3237,8 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "tierSetNumber": 1,
     "wordCount": 21,
     "questionCount": 24,
-    "startWordIndex": 207,
-    "endWordIndex": 227,
+    "startWordIndex": 215,
+    "endWordIndex": 235,
     "wordIds": [
       "groupverbs-0116",
       "groupverbs-0119",
@@ -3185,8 +3270,8 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "tierSetNumber": 2,
     "wordCount": 20,
     "questionCount": 24,
-    "startWordIndex": 228,
-    "endWordIndex": 247,
+    "startWordIndex": 236,
+    "endWordIndex": 255,
     "wordIds": [
       "groupverbs-0175",
       "groupverbs-0177",
@@ -3217,8 +3302,8 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "tierSetNumber": 1,
     "wordCount": 22,
     "questionCount": 32,
-    "startWordIndex": 248,
-    "endWordIndex": 269,
+    "startWordIndex": 256,
+    "endWordIndex": 277,
     "wordIds": [
       "groupverbs-0249",
       "groupverbs-0250",
@@ -3251,8 +3336,8 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "tierSetNumber": 1,
     "wordCount": 23,
     "questionCount": 30,
-    "startWordIndex": 270,
-    "endWordIndex": 292,
+    "startWordIndex": 278,
+    "endWordIndex": 300,
     "wordIds": [
       "groupverbs-0259",
       "groupverbs-0266",
@@ -3286,8 +3371,8 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "tierSetNumber": 1,
     "wordCount": 24,
     "questionCount": 29,
-    "startWordIndex": 293,
-    "endWordIndex": 316,
+    "startWordIndex": 301,
+    "endWordIndex": 324,
     "wordIds": [
       "groupverbs-0248",
       "groupverbs-0251",
@@ -3322,8 +3407,8 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "tierSetNumber": 1,
     "wordCount": 17,
     "questionCount": 19,
-    "startWordIndex": 317,
-    "endWordIndex": 333,
+    "startWordIndex": 325,
+    "endWordIndex": 341,
     "wordIds": [
       "groupverbs-0317",
       "groupverbs-0318",
@@ -3351,8 +3436,8 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "tierSetNumber": 1,
     "wordCount": 22,
     "questionCount": 35,
-    "startWordIndex": 334,
-    "endWordIndex": 355,
+    "startWordIndex": 342,
+    "endWordIndex": 363,
     "wordIds": [
       "groupverbs-0334",
       "groupverbs-0336",
@@ -3383,10 +3468,10 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "letter": "F",
     "tier": 2,
     "tierSetNumber": 1,
-    "wordCount": 24,
-    "questionCount": 29,
-    "startWordIndex": 356,
-    "endWordIndex": 379,
+    "wordCount": 25,
+    "questionCount": 30,
+    "startWordIndex": 364,
+    "endWordIndex": 388,
     "wordIds": [
       "groupverbs-0335",
       "groupverbs-0341",
@@ -3397,6 +3482,7 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
       "groupverbs-0350",
       "groupverbs-0352",
       "groupverbs-0355",
+      "groupverbs-1275",
       "groupverbs-0360",
       "groupverbs-0361",
       "groupverbs-0362",
@@ -3421,8 +3507,8 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "tierSetNumber": 1,
     "wordCount": 25,
     "questionCount": 29,
-    "startWordIndex": 380,
-    "endWordIndex": 404,
+    "startWordIndex": 389,
+    "endWordIndex": 413,
     "wordIds": [
       "groupverbs-0337",
       "groupverbs-0339",
@@ -3456,10 +3542,10 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "letter": "G",
     "tier": 1,
     "tierSetNumber": 1,
-    "wordCount": 26,
-    "questionCount": 58,
-    "startWordIndex": 405,
-    "endWordIndex": 430,
+    "wordCount": 27,
+    "questionCount": 59,
+    "startWordIndex": 414,
+    "endWordIndex": 440,
     "wordIds": [
       "groupverbs-0409",
       "groupverbs-0411",
@@ -3478,6 +3564,7 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
       "groupverbs-0441",
       "groupverbs-0442",
       "groupverbs-0443",
+      "groupverbs-1278",
       "groupverbs-0445",
       "groupverbs-0452",
       "groupverbs-0456",
@@ -3494,10 +3581,10 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     "letter": "G",
     "tier": 2,
     "tierSetNumber": 1,
-    "wordCount": 28,
-    "questionCount": 53,
-    "startWordIndex": 431,
-    "endWordIndex": 458,
+    "wordCount": 15,
+    "questionCount": 27,
+    "startWordIndex": 441,
+    "endWordIndex": 455,
     "wordIds": [
       "groupverbs-0406",
       "groupverbs-0410",
@@ -3511,7 +3598,21 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
       "groupverbs-0424",
       "groupverbs-0426",
       "groupverbs-0432",
+      "groupverbs-1276",
       "groupverbs-0444",
+      "groupverbs-1277"
+    ]
+  },
+  {
+    "setNumber": 24,
+    "letter": "G",
+    "tier": 2,
+    "tierSetNumber": 2,
+    "wordCount": 15,
+    "questionCount": 29,
+    "startWordIndex": 456,
+    "endWordIndex": 470,
+    "wordIds": [
       "groupverbs-0446",
       "groupverbs-0449",
       "groupverbs-0450",
@@ -3530,14 +3631,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 24,
+    "setNumber": 25,
     "letter": "G",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 26,
     "questionCount": 36,
-    "startWordIndex": 459,
-    "endWordIndex": 484,
+    "startWordIndex": 471,
+    "endWordIndex": 496,
     "wordIds": [
       "groupverbs-0405",
       "groupverbs-0407",
@@ -3568,14 +3669,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 25,
+    "setNumber": 26,
     "letter": "H",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 18,
     "questionCount": 25,
-    "startWordIndex": 485,
-    "endWordIndex": 502,
+    "startWordIndex": 497,
+    "endWordIndex": 514,
     "wordIds": [
       "groupverbs-0489",
       "groupverbs-0492",
@@ -3598,14 +3699,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 26,
+    "setNumber": 27,
     "letter": "H",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 20,
     "questionCount": 28,
-    "startWordIndex": 503,
-    "endWordIndex": 522,
+    "startWordIndex": 515,
+    "endWordIndex": 534,
     "wordIds": [
       "groupverbs-0485",
       "groupverbs-0486",
@@ -3630,14 +3731,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 27,
+    "setNumber": 28,
     "letter": "H",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 19,
     "questionCount": 20,
-    "startWordIndex": 523,
-    "endWordIndex": 541,
+    "startWordIndex": 535,
+    "endWordIndex": 553,
     "wordIds": [
       "groupverbs-0490",
       "groupverbs-0491",
@@ -3661,14 +3762,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 28,
+    "setNumber": 29,
     "letter": "I",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 7,
     "questionCount": 7,
-    "startWordIndex": 542,
-    "endWordIndex": 548,
+    "startWordIndex": 554,
+    "endWordIndex": 560,
     "wordIds": [
       "groupverbs-0542",
       "groupverbs-0543",
@@ -3680,14 +3781,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 29,
+    "setNumber": 30,
     "letter": "J",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 9,
     "questionCount": 10,
-    "startWordIndex": 549,
-    "endWordIndex": 557,
+    "startWordIndex": 561,
+    "endWordIndex": 569,
     "wordIds": [
       "groupverbs-0549",
       "groupverbs-0550",
@@ -3701,14 +3802,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 30,
+    "setNumber": 31,
     "letter": "K",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 14,
     "questionCount": 23,
-    "startWordIndex": 558,
-    "endWordIndex": 571,
+    "startWordIndex": 570,
+    "endWordIndex": 583,
     "wordIds": [
       "groupverbs-0558",
       "groupverbs-0560",
@@ -3727,14 +3828,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 31,
+    "setNumber": 32,
     "letter": "K",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 12,
     "questionCount": 18,
-    "startWordIndex": 572,
-    "endWordIndex": 583,
+    "startWordIndex": 584,
+    "endWordIndex": 595,
     "wordIds": [
       "groupverbs-0559",
       "groupverbs-0562",
@@ -3751,14 +3852,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 32,
+    "setNumber": 33,
     "letter": "L",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 25,
     "questionCount": 39,
-    "startWordIndex": 584,
-    "endWordIndex": 608,
+    "startWordIndex": 596,
+    "endWordIndex": 620,
     "wordIds": [
       "groupverbs-0593",
       "groupverbs-0596",
@@ -3788,14 +3889,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 33,
+    "setNumber": 34,
     "letter": "L",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 15,
     "questionCount": 19,
-    "startWordIndex": 609,
-    "endWordIndex": 623,
+    "startWordIndex": 621,
+    "endWordIndex": 635,
     "wordIds": [
       "groupverbs-0585",
       "groupverbs-0588",
@@ -3815,14 +3916,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 34,
+    "setNumber": 35,
     "letter": "L",
     "tier": 2,
     "tierSetNumber": 2,
     "wordCount": 14,
     "questionCount": 19,
-    "startWordIndex": 624,
-    "endWordIndex": 637,
+    "startWordIndex": 636,
+    "endWordIndex": 649,
     "wordIds": [
       "groupverbs-0628",
       "groupverbs-0630",
@@ -3841,14 +3942,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 35,
+    "setNumber": 36,
     "letter": "L",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 27,
     "questionCount": 30,
-    "startWordIndex": 638,
-    "endWordIndex": 664,
+    "startWordIndex": 650,
+    "endWordIndex": 676,
     "wordIds": [
       "groupverbs-0584",
       "groupverbs-0586",
@@ -3880,14 +3981,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 36,
+    "setNumber": 37,
     "letter": "M",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 21,
     "questionCount": 30,
-    "startWordIndex": 665,
-    "endWordIndex": 685,
+    "startWordIndex": 677,
+    "endWordIndex": 697,
     "wordIds": [
       "groupverbs-0665",
       "groupverbs-0668",
@@ -3913,14 +4014,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 37,
+    "setNumber": 38,
     "letter": "M",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 20,
     "questionCount": 27,
-    "startWordIndex": 686,
-    "endWordIndex": 705,
+    "startWordIndex": 698,
+    "endWordIndex": 717,
     "wordIds": [
       "groupverbs-0666",
       "groupverbs-0667",
@@ -3945,14 +4046,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 38,
+    "setNumber": 39,
     "letter": "N",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 6,
     "questionCount": 6,
-    "startWordIndex": 706,
-    "endWordIndex": 711,
+    "startWordIndex": 718,
+    "endWordIndex": 723,
     "wordIds": [
       "groupverbs-0706",
       "groupverbs-0707",
@@ -3963,14 +4064,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 39,
+    "setNumber": 40,
     "letter": "O",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 7,
     "questionCount": 9,
-    "startWordIndex": 712,
-    "endWordIndex": 718,
+    "startWordIndex": 724,
+    "endWordIndex": 730,
     "wordIds": [
       "groupverbs-0712",
       "groupverbs-0713",
@@ -3982,14 +4083,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 40,
+    "setNumber": 41,
     "letter": "P",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 16,
     "questionCount": 31,
-    "startWordIndex": 719,
-    "endWordIndex": 734,
+    "startWordIndex": 731,
+    "endWordIndex": 746,
     "wordIds": [
       "groupverbs-0725",
       "groupverbs-0731",
@@ -4010,14 +4111,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 41,
+    "setNumber": 42,
     "letter": "P",
     "tier": 1,
     "tierSetNumber": 2,
     "wordCount": 15,
     "questionCount": 35,
-    "startWordIndex": 735,
-    "endWordIndex": 749,
+    "startWordIndex": 747,
+    "endWordIndex": 761,
     "wordIds": [
       "groupverbs-0790",
       "groupverbs-0791",
@@ -4037,14 +4138,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 42,
+    "setNumber": 43,
     "letter": "P",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 19,
     "questionCount": 23,
-    "startWordIndex": 750,
-    "endWordIndex": 768,
+    "startWordIndex": 762,
+    "endWordIndex": 780,
     "wordIds": [
       "groupverbs-0720",
       "groupverbs-0726",
@@ -4068,14 +4169,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 43,
+    "setNumber": 44,
     "letter": "P",
     "tier": 2,
     "tierSetNumber": 2,
     "wordCount": 18,
     "questionCount": 29,
-    "startWordIndex": 769,
-    "endWordIndex": 786,
+    "startWordIndex": 781,
+    "endWordIndex": 798,
     "wordIds": [
       "groupverbs-0777",
       "groupverbs-0778",
@@ -4098,14 +4199,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 44,
+    "setNumber": 45,
     "letter": "P",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 15,
     "questionCount": 18,
-    "startWordIndex": 787,
-    "endWordIndex": 801,
+    "startWordIndex": 799,
+    "endWordIndex": 813,
     "wordIds": [
       "groupverbs-0719",
       "groupverbs-0721",
@@ -4125,14 +4226,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 45,
+    "setNumber": 46,
     "letter": "P",
     "tier": 3,
     "tierSetNumber": 2,
     "wordCount": 15,
     "questionCount": 17,
-    "startWordIndex": 802,
-    "endWordIndex": 816,
+    "startWordIndex": 814,
+    "endWordIndex": 828,
     "wordIds": [
       "groupverbs-0758",
       "groupverbs-0760",
@@ -4152,27 +4253,27 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 46,
+    "setNumber": 47,
     "letter": "Q",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 1,
     "questionCount": 1,
-    "startWordIndex": 817,
-    "endWordIndex": 817,
+    "startWordIndex": 829,
+    "endWordIndex": 829,
     "wordIds": [
       "groupverbs-0817"
     ]
   },
   {
-    "setNumber": 47,
+    "setNumber": 48,
     "letter": "R",
     "tier": 1,
     "tierSetNumber": 1,
-    "wordCount": 20,
-    "questionCount": 32,
-    "startWordIndex": 818,
-    "endWordIndex": 837,
+    "wordCount": 21,
+    "questionCount": 33,
+    "startWordIndex": 830,
+    "endWordIndex": 850,
     "wordIds": [
       "groupverbs-0822",
       "groupverbs-0824",
@@ -4188,6 +4289,7 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
       "groupverbs-0863",
       "groupverbs-0867",
       "groupverbs-0869",
+      "groupverbs-1279",
       "groupverbs-0870",
       "groupverbs-0871",
       "groupverbs-0874",
@@ -4197,14 +4299,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 48,
+    "setNumber": 49,
     "letter": "R",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 21,
     "questionCount": 26,
-    "startWordIndex": 838,
-    "endWordIndex": 858,
+    "startWordIndex": 851,
+    "endWordIndex": 871,
     "wordIds": [
       "groupverbs-0818",
       "groupverbs-0820",
@@ -4230,14 +4332,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 49,
+    "setNumber": 50,
     "letter": "R",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 22,
     "questionCount": 25,
-    "startWordIndex": 859,
-    "endWordIndex": 880,
+    "startWordIndex": 872,
+    "endWordIndex": 893,
     "wordIds": [
       "groupverbs-0819",
       "groupverbs-0821",
@@ -4264,14 +4366,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 50,
+    "setNumber": 51,
     "letter": "S",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 20,
     "questionCount": 35,
-    "startWordIndex": 881,
-    "endWordIndex": 900,
+    "startWordIndex": 894,
+    "endWordIndex": 913,
     "wordIds": [
       "groupverbs-0882",
       "groupverbs-0883",
@@ -4296,14 +4398,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 51,
+    "setNumber": 52,
     "letter": "S",
     "tier": 1,
     "tierSetNumber": 2,
     "wordCount": 20,
     "questionCount": 32,
-    "startWordIndex": 901,
-    "endWordIndex": 920,
+    "startWordIndex": 914,
+    "endWordIndex": 933,
     "wordIds": [
       "groupverbs-0945",
       "groupverbs-0947",
@@ -4328,14 +4430,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 52,
+    "setNumber": 53,
     "letter": "S",
     "tier": 1,
     "tierSetNumber": 3,
     "wordCount": 20,
     "questionCount": 25,
-    "startWordIndex": 921,
-    "endWordIndex": 940,
+    "startWordIndex": 934,
+    "endWordIndex": 953,
     "wordIds": [
       "groupverbs-1027",
       "groupverbs-1029",
@@ -4360,14 +4462,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 53,
+    "setNumber": 54,
     "letter": "S",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 25,
     "questionCount": 34,
-    "startWordIndex": 941,
-    "endWordIndex": 965,
+    "startWordIndex": 954,
+    "endWordIndex": 978,
     "wordIds": [
       "groupverbs-0884",
       "groupverbs-0886",
@@ -4397,14 +4499,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 54,
+    "setNumber": 55,
     "letter": "S",
     "tier": 2,
     "tierSetNumber": 2,
     "wordCount": 25,
     "questionCount": 31,
-    "startWordIndex": 966,
-    "endWordIndex": 990,
+    "startWordIndex": 979,
+    "endWordIndex": 1003,
     "wordIds": [
       "groupverbs-0944",
       "groupverbs-0948",
@@ -4434,14 +4536,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 55,
+    "setNumber": 56,
     "letter": "S",
     "tier": 2,
     "tierSetNumber": 3,
     "wordCount": 24,
     "questionCount": 29,
-    "startWordIndex": 991,
-    "endWordIndex": 1014,
+    "startWordIndex": 1004,
+    "endWordIndex": 1027,
     "wordIds": [
       "groupverbs-1014",
       "groupverbs-1015",
@@ -4470,14 +4572,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 56,
+    "setNumber": 57,
     "letter": "S",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 22,
     "questionCount": 25,
-    "startWordIndex": 1015,
-    "endWordIndex": 1036,
+    "startWordIndex": 1028,
+    "endWordIndex": 1049,
     "wordIds": [
       "groupverbs-0881",
       "groupverbs-0885",
@@ -4504,14 +4606,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 57,
+    "setNumber": 58,
     "letter": "S",
     "tier": 3,
     "tierSetNumber": 2,
     "wordCount": 21,
     "questionCount": 24,
-    "startWordIndex": 1037,
-    "endWordIndex": 1057,
+    "startWordIndex": 1050,
+    "endWordIndex": 1070,
     "wordIds": [
       "groupverbs-0962",
       "groupverbs-0963",
@@ -4537,14 +4639,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 58,
+    "setNumber": 59,
     "letter": "S",
     "tier": 3,
     "tierSetNumber": 3,
     "wordCount": 21,
     "questionCount": 28,
-    "startWordIndex": 1058,
-    "endWordIndex": 1078,
+    "startWordIndex": 1071,
+    "endWordIndex": 1091,
     "wordIds": [
       "groupverbs-1004",
       "groupverbs-1006",
@@ -4570,14 +4672,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 59,
+    "setNumber": 60,
     "letter": "T",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 18,
     "questionCount": 43,
-    "startWordIndex": 1079,
-    "endWordIndex": 1096,
+    "startWordIndex": 1092,
+    "endWordIndex": 1109,
     "wordIds": [
       "groupverbs-1082",
       "groupverbs-1085",
@@ -4600,14 +4702,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 60,
+    "setNumber": 61,
     "letter": "T",
     "tier": 1,
     "tierSetNumber": 2,
     "wordCount": 18,
     "questionCount": 38,
-    "startWordIndex": 1097,
-    "endWordIndex": 1114,
+    "startWordIndex": 1110,
+    "endWordIndex": 1127,
     "wordIds": [
       "groupverbs-1125",
       "groupverbs-1127",
@@ -4630,14 +4732,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 61,
+    "setNumber": 62,
     "letter": "T",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 19,
     "questionCount": 27,
-    "startWordIndex": 1115,
-    "endWordIndex": 1133,
+    "startWordIndex": 1128,
+    "endWordIndex": 1146,
     "wordIds": [
       "groupverbs-1081",
       "groupverbs-1083",
@@ -4661,14 +4763,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 62,
+    "setNumber": 63,
     "letter": "T",
     "tier": 2,
     "tierSetNumber": 2,
     "wordCount": 18,
     "questionCount": 23,
-    "startWordIndex": 1134,
-    "endWordIndex": 1151,
+    "startWordIndex": 1147,
+    "endWordIndex": 1164,
     "wordIds": [
       "groupverbs-1142",
       "groupverbs-1143",
@@ -4691,14 +4793,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 63,
+    "setNumber": 64,
     "letter": "T",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 17,
     "questionCount": 21,
-    "startWordIndex": 1152,
-    "endWordIndex": 1168,
+    "startWordIndex": 1165,
+    "endWordIndex": 1181,
     "wordIds": [
       "groupverbs-1079",
       "groupverbs-1080",
@@ -4720,14 +4822,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 64,
+    "setNumber": 65,
     "letter": "T",
     "tier": 3,
     "tierSetNumber": 2,
     "wordCount": 16,
     "questionCount": 18,
-    "startWordIndex": 1169,
-    "endWordIndex": 1184,
+    "startWordIndex": 1182,
+    "endWordIndex": 1197,
     "wordIds": [
       "groupverbs-1134",
       "groupverbs-1136",
@@ -4748,14 +4850,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 65,
+    "setNumber": 66,
     "letter": "U",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 3,
     "questionCount": 3,
-    "startWordIndex": 1185,
-    "endWordIndex": 1187,
+    "startWordIndex": 1198,
+    "endWordIndex": 1200,
     "wordIds": [
       "groupverbs-1185",
       "groupverbs-1186",
@@ -4763,14 +4865,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 66,
+    "setNumber": 67,
     "letter": "V",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 3,
     "questionCount": 4,
-    "startWordIndex": 1188,
-    "endWordIndex": 1190,
+    "startWordIndex": 1201,
+    "endWordIndex": 1203,
     "wordIds": [
       "groupverbs-1188",
       "groupverbs-1189",
@@ -4778,14 +4880,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 67,
+    "setNumber": 68,
     "letter": "W",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 22,
     "questionCount": 39,
-    "startWordIndex": 1191,
-    "endWordIndex": 1212,
+    "startWordIndex": 1204,
+    "endWordIndex": 1225,
     "wordIds": [
       "groupverbs-1197",
       "groupverbs-1199",
@@ -4812,14 +4914,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 68,
+    "setNumber": 69,
     "letter": "W",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 23,
     "questionCount": 27,
-    "startWordIndex": 1213,
-    "endWordIndex": 1235,
+    "startWordIndex": 1226,
+    "endWordIndex": 1248,
     "wordIds": [
       "groupverbs-1193",
       "groupverbs-1194",
@@ -4847,14 +4949,14 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 69,
+    "setNumber": 70,
     "letter": "W",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 24,
     "questionCount": 30,
-    "startWordIndex": 1236,
-    "endWordIndex": 1259,
+    "startWordIndex": 1249,
+    "endWordIndex": 1272,
     "wordIds": [
       "groupverbs-1191",
       "groupverbs-1192",
@@ -4883,27 +4985,27 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = [
     ]
   },
   {
-    "setNumber": 70,
+    "setNumber": 71,
     "letter": "Y",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 1,
     "questionCount": 1,
-    "startWordIndex": 1260,
-    "endWordIndex": 1260,
+    "startWordIndex": 1273,
+    "endWordIndex": 1273,
     "wordIds": [
       "groupverbs-1260"
     ]
   },
   {
-    "setNumber": 71,
+    "setNumber": 72,
     "letter": "Z",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 6,
     "questionCount": 6,
-    "startWordIndex": 1261,
-    "endWordIndex": 1266,
+    "startWordIndex": 1274,
+    "endWordIndex": 1279,
     "wordIds": [
       "groupverbs-1261",
       "groupverbs-1262",

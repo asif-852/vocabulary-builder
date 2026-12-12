@@ -1764,6 +1764,71 @@
         }
       ],
       "isCoreExam": false
+    },
+    {
+      "headword": "Ask about",
+      "baseVerb": "ask",
+      "letter": "A",
+      "senses": [
+        {
+          "meaningEn": "Inquire about someone's health, news, or a particular topic",
+          "meaningBn": "কারও কুশল বা কোনো নির্দিষ্ট বিষয়ে খোঁজখবর নেওয়া",
+          "example": "Several relatives called to ask about my grandmother's recovery after surgery."
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
+      "headword": "Ask along",
+      "baseVerb": "ask",
+      "letter": "A",
+      "senses": [
+        {
+          "meaningEn": "Invite someone to come with you to an event or place",
+          "meaningBn": "কাউকে নিজের সাথে কোনো অনুষ্ঠান বা জায়গায় যাওয়ার আমন্ত্রণ জানানো",
+          "example": "We decided to ask our new neighbor along to the community picnic on Saturday."
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
+      "headword": "Ask back",
+      "baseVerb": "ask",
+      "letter": "A",
+      "senses": [
+        {
+          "meaningEn": "Invite someone to return to a home, office, or second interview",
+          "meaningBn": "কাউকে পুনরায় বাড়িতে, দপ্তরে বা দ্বিতীয় সাক্ষাৎকারে ফিরে আসার আমন্ত্রণ জানানো",
+          "example": "The hiring panel was impressed enough to ask three finalists back for a second interview."
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
+      "headword": "Ask of",
+      "baseVerb": "ask",
+      "letter": "A",
+      "senses": [
+        {
+          "meaningEn": "Expect or request something, such as effort or help, from someone",
+          "meaningBn": "কারও কাছ থেকে কোনো সাহায্য, দায়িত্ব বা প্রচেষ্টা প্রত্যাশা বা দাবি করা",
+          "example": "She felt the board was asking too much of the small volunteer team."
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
+      "headword": "Break even",
+      "baseVerb": "break",
+      "letter": "B",
+      "senses": [
+        {
+          "meaningEn": "Neither make a financial profit nor suffer a loss",
+          "meaningBn": "লাভ বা লোকসান কোনোটিই না হয়ে আয়-ব্যয় সমান হওয়া",
+          "example": "Most new neighborhood cafes take at least eighteen months just to break even."
+        }
+      ],
+      "isCoreExam": false
     }
   ],
   "notes": [

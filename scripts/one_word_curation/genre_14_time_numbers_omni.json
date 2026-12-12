@@ -1,0 +1,830 @@
+{
+  "genreId": "time_numbers_omni",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Omnipotent",
+        "mcq": {
+          "sentenceWithBlank": "Which one means 'unlimited power'?",
+          "options": [
+            "Omnipresent",
+            "Omniscient",
+            "Omnipotent",
+            "Omnibus"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Omniscient",
+        "mcq": {
+          "sentenceWithBlank": "Possessing complete, infinite knowledge of everything",
+          "options": [
+            "Omnipotent",
+            "Omnipresent",
+            "Omniscient",
+            "Omnivorous"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Omnipresent",
+        "mcq": {
+          "sentenceWithBlank": "Existing in every place at the exact same time",
+          "options": [
+            "Omnipotent",
+            "Omniscient",
+            "Omnibus",
+            "Omnipresent"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Omnivorous",
+        "mcq": {
+          "sentenceWithBlank": "One who eats everything is called _____.",
+          "options": [
+            "Omniscient",
+            "Omnipresent",
+            "Omnipotent",
+            "Omnivorous"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Omnibus",
+        "mcq": {
+          "sentenceWithBlank": "A single volume containing several previously published works together",
+          "options": [
+            "Omnipotent",
+            "Omniscient",
+            "Anachronism",
+            "Omnibus"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Annual",
+        "mcq": {
+          "sentenceWithBlank": "Occurring, done, or published once every year",
+          "options": [
+            "Biannual",
+            "Annual",
+            "Biennial",
+            "Decennial"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Biannual",
+        "mcq": {
+          "sentenceWithBlank": "Occurring twice a year, or every six months",
+          "options": [
+            "Biennial",
+            "Annual",
+            "Triennial",
+            "Biannual"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Biennial",
+        "mcq": {
+          "sentenceWithBlank": "Taking place once every two years",
+          "options": [
+            "Biannual",
+            "Annual",
+            "Quadrennial",
+            "Biennial"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Perennial",
+        "mcq": {
+          "sentenceWithBlank": "Lasting indefinitely, or a plant that lives for more than two years",
+          "options": [
+            "Annual",
+            "Biennial",
+            "Perennial",
+            "Ephemeral"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Anniversary",
+        "mcq": {
+          "sentenceWithBlank": "Yearly celebration of a date or an event",
+          "options": [
+            "Anniversary",
+            "Birthday",
+            "Jubilee",
+            "Centenary"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Decade",
+        "mcq": {
+          "sentenceWithBlank": "A continuous period of ten years",
+          "options": [
+            "Decade",
+            "Millennium",
+            "Fortnight",
+            "Centenary / Centennial"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Centenary / Centennial",
+        "mcq": {
+          "sentenceWithBlank": "The hundredth anniversary of an event, or a span of one hundred years",
+          "options": [
+            "Decade",
+            "Millennium",
+            "Centenary / Centennial",
+            "Bicentennial"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Millennium",
+        "mcq": {
+          "sentenceWithBlank": "A period of one thousand years",
+          "options": [
+            "Decade",
+            "Centenary / Centennial",
+            "Millennium",
+            "Epoch"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Jubilee",
+        "mcq": {
+          "sentenceWithBlank": "A milestone anniversary, especially the 25th, 50th, or 60th",
+          "options": [
+            "Centenarian",
+            "Decade",
+            "Jubilee",
+            "Fortnight"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Centenarian",
+        "mcq": {
+          "sentenceWithBlank": "A person who is one hundred years old or older",
+          "options": [
+            "Nonagenarian",
+            "Centenarian",
+            "Octogenarian",
+            "Septuagenarian"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Ephemeral",
+        "mcq": {
+          "sentenceWithBlank": "Lasting for only a very brief, fleeting span of time",
+          "options": [
+            "Perpetual",
+            "Simultaneous",
+            "Ephemeral",
+            "Anachronism"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Transient",
+        "mcq": {
+          "sentenceWithBlank": "Something that lasts only for a while",
+          "options": [
+            "Perpetual",
+            "Vivid",
+            "Venal",
+            "Transient"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Perpetual",
+        "mcq": {
+          "sentenceWithBlank": "Continuing forever or recurring endlessly without interruption",
+          "options": [
+            "Ephemeral",
+            "Intermittent",
+            "Simultaneous",
+            "Perpetual"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Simultaneous",
+        "mcq": {
+          "sentenceWithBlank": "Occurring, operating, or done at the exact same moment",
+          "options": [
+            "Simultaneous",
+            "Intermittent",
+            "Perpetual",
+            "Ephemeral"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Anachronism",
+        "mcq": {
+          "sentenceWithBlank": "A person, custom, or object placed in the wrong historical period",
+          "options": [
+            "Epoch",
+            "Millennium",
+            "Chronometer",
+            "Anachronism"
+          ],
+          "correctIndex": 3
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Sexagenarian",
+        "mcq": {
+          "sentenceWithBlank": "A person whose age is in the sixties is called a/an _____.",
+          "options": [
+            "Octogenarian",
+            "Eightish",
+            "80-year-old",
+            "Sexagenarian"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Septuagenarian",
+        "mcq": {
+          "sentenceWithBlank": "A person whose age is between seventy and seventy-nine years",
+          "options": [
+            "Sexagenarian",
+            "Octogenarian",
+            "Septuagenarian",
+            "Nonagenarian"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Octogenarian",
+        "mcq": {
+          "sentenceWithBlank": "A person whose age is in the eighties is called _____.",
+          "options": [
+            "Octogenarian",
+            "Sixtish",
+            "60-year-old",
+            "Quadragenarian"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Nonagenarian",
+        "mcq": {
+          "sentenceWithBlank": "A person whose age is between ninety and ninety-nine years",
+          "options": [
+            "Octogenarian",
+            "Nonagenarian",
+            "Septuagenarian",
+            "Centenarian"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Supercentenarian",
+        "mcq": {
+          "sentenceWithBlank": "A person who has reached the age of 110 years or older",
+          "options": [
+            "Centenarian",
+            "Nonagenarian",
+            "Supercentenarian",
+            "Octogenarian"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Infancy",
+        "mcq": {
+          "sentenceWithBlank": "The earliest period of human babyhood, or the beginning stage of anything",
+          "options": [
+            "Adolescence",
+            "Infancy",
+            "Senility",
+            "Longevity"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Adolescence / Adolescent",
+        "mcq": {
+          "sentenceWithBlank": "Stage of growth between boyhood and youth",
+          "options": [
+            "Infancy",
+            "Teenage",
+            "Adolescence / Adolescent",
+            "Old age"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Longevity",
+        "mcq": {
+          "sentenceWithBlank": "Long duration of individual life or lasting endurance",
+          "options": [
+            "Senility",
+            "Infancy",
+            "Dotage",
+            "Longevity"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Senility",
+        "mcq": {
+          "sentenceWithBlank": "Physical frailty or mental decline associated with extreme old age",
+          "options": [
+            "Infancy",
+            "Longevity",
+            "Senility",
+            "Adolescence"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Dotage",
+        "mcq": {
+          "sentenceWithBlank": "Extreme old age when a man behaves like a fool",
+          "options": [
+            "Imbecility",
+            "Senility",
+            "Dotage",
+            "Superannuation"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Dawn",
+        "mcq": {
+          "sentenceWithBlank": "The first appearance of daylight in the sky before sunrise",
+          "options": [
+            "Dusk",
+            "Eclipse",
+            "Solstice",
+            "Dawn"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Dusk",
+        "mcq": {
+          "sentenceWithBlank": "Time after twilight and before night",
+          "options": [
+            "Evening",
+            "Dawn",
+            "Dusk",
+            "Eclipse"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Twilight",
+        "mcq": {
+          "sentenceWithBlank": "The soft diffused light just before sunrise or right after sunset",
+          "options": [
+            "Twilight",
+            "Eclipse",
+            "Equinox",
+            "Solstice"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Siesta",
+        "mcq": {
+          "sentenceWithBlank": "A short afternoon nap taken during the hottest hours of the day",
+          "options": [
+            "Dawn",
+            "Twilight",
+            "Siesta",
+            "Fortnight"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Eclipse",
+        "mcq": {
+          "sentenceWithBlank": "An event in which one celestial body temporarily blocks light from another",
+          "options": [
+            "Equinox",
+            "Solstice",
+            "Twilight",
+            "Eclipse"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Unanimous",
+        "mcq": {
+          "sentenceWithBlank": "Fully agreed upon by everyone present with zero dissent",
+          "options": [
+            "Bilateral",
+            "Multilateral",
+            "Unanimous",
+            "Bicameral"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Bilateral",
+        "mcq": {
+          "sentenceWithBlank": "Involving, agreed upon, or affecting two parties or countries",
+          "options": [
+            "Bilateral",
+            "Multilateral",
+            "Unanimous",
+            "Bicameral"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Multilateral",
+        "mcq": {
+          "sentenceWithBlank": "Participated in or agreed upon by three or more nations or groups",
+          "options": [
+            "Bilateral",
+            "Multilateral",
+            "Unanimous",
+            "Bilingual"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Bicameral",
+        "mcq": {
+          "sentenceWithBlank": "Describing a legislature divided into two separate chambers or houses",
+          "options": [
+            "Bilateral",
+            "Bicameral",
+            "Bilingual",
+            "Multilateral"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Bilingual",
+        "mcq": {
+          "sentenceWithBlank": "Able to speak and use two languages fluently",
+          "options": [
+            "Bicameral",
+            "Bilateral",
+            "Bilingual",
+            "Unanimous"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Fortnight",
+        "mcq": {
+          "sentenceWithBlank": "A continuous period of two weeks",
+          "options": [
+            "Decade",
+            "Fortnight",
+            "Siesta",
+            "Epoch"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Intermittent",
+        "mcq": {
+          "sentenceWithBlank": "Stopping and starting repeatedly rather than occurring continuously",
+          "options": [
+            "Intermittent",
+            "Perpetual",
+            "Simultaneous",
+            "Perennial"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Epoch",
+        "mcq": {
+          "sentenceWithBlank": "A distinctive, memorable period of history or geology marked by major shifts",
+          "options": [
+            "Fortnight",
+            "Anachronism",
+            "Equinox",
+            "Epoch"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Microsecond",
+        "mcq": {
+          "sentenceWithBlank": "One millionth of a second is called _____.",
+          "options": [
+            "Nanosecond",
+            "Microsecond",
+            "Minisecond",
+            "Millisecond"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Nanosecond",
+        "mcq": {
+          "sentenceWithBlank": "One billionth of a second",
+          "options": [
+            "Microsecond",
+            "Millisecond",
+            "Chronometer",
+            "Nanosecond"
+          ],
+          "correctIndex": 3
+        }
+      }
+    ],
+    "3": [
+      {
+        "headword": "Denarian",
+        "mcq": {
+          "sentenceWithBlank": "A person whose age is between ten and nineteen years",
+          "options": [
+            "Vicenarian",
+            "Denarian",
+            "Tricenarian",
+            "Quadragenarian"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Vicenarian",
+        "mcq": {
+          "sentenceWithBlank": "A person whose age is between twenty and twenty-nine years",
+          "options": [
+            "Denarian",
+            "Tricenarian",
+            "Vicenarian",
+            "Quinquagenarian"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Tricenarian",
+        "mcq": {
+          "sentenceWithBlank": "A person whose age is between thirty and thirty-nine years",
+          "options": [
+            "Vicenarian",
+            "Quadragenarian",
+            "Quinquagenarian",
+            "Tricenarian"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Quadragenarian",
+        "mcq": {
+          "sentenceWithBlank": "A person whose age is between forty and forty-nine years",
+          "options": [
+            "Tricenarian",
+            "Quadragenarian",
+            "Quinquagenarian",
+            "Sexagenarian"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Quinquagenarian",
+        "mcq": {
+          "sentenceWithBlank": "A person whose age is between fifty and fifty-nine years",
+          "options": [
+            "Quadragenarian",
+            "Sexagenarian",
+            "Quinquagenarian",
+            "Septuagenarian"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Triennial",
+        "mcq": {
+          "sentenceWithBlank": "Recurring every three years or lasting for three years",
+          "options": [
+            "Biennial",
+            "Quadrennial",
+            "Triennial",
+            "Decennial"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Quadrennial",
+        "mcq": {
+          "sentenceWithBlank": "Recurring every four years or lasting for four years",
+          "options": [
+            "Triennial",
+            "Biennial",
+            "Decennial",
+            "Quadrennial"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Decennial",
+        "mcq": {
+          "sentenceWithBlank": "Recurring every ten years or lasting for ten years",
+          "options": [
+            "Biennial",
+            "Triennial",
+            "Decennial",
+            "Bicentennial"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Bicentennial",
+        "mcq": {
+          "sentenceWithBlank": "The two-hundredth anniversary of an event",
+          "options": [
+            "Centenary",
+            "Decennial",
+            "Bicentennial",
+            "Millennium"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Eon / Aeon",
+        "mcq": {
+          "sentenceWithBlank": "An immeasurably long, indefinite stretch of geological or cosmic time",
+          "options": [
+            "Fortnight",
+            "Eon / Aeon",
+            "Decade",
+            "Nanosecond"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pentagon",
+        "mcq": {
+          "sentenceWithBlank": "A flat geometric polygon with five straight sides and five angles",
+          "options": [
+            "Heptagon",
+            "Octagon",
+            "Octave",
+            "Pentagon"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Heptagon",
+        "mcq": {
+          "sentenceWithBlank": "A flat geometric polygon with seven straight sides and seven angles",
+          "options": [
+            "Pentagon",
+            "Octagon",
+            "Octave",
+            "Heptagon"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Octagon",
+        "mcq": {
+          "sentenceWithBlank": "A flat geometric figure with eight straight sides and eight angles",
+          "options": [
+            "Octagon",
+            "Heptagon",
+            "Pentagon",
+            "Octave"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Octave",
+        "mcq": {
+          "sentenceWithBlank": "A musical interval of eight notes, or an eight-line stanza",
+          "options": [
+            "Octagon",
+            "Octave",
+            "Heptagon",
+            "Tertiary"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Tertiary",
+        "mcq": {
+          "sentenceWithBlank": "Third in order, rank, or importance; higher education after secondary school",
+          "options": [
+            "Bicameral",
+            "Tertiary",
+            "Bilateral",
+            "Octave"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Chronometer",
+        "mcq": {
+          "sentenceWithBlank": "An extraordinarily accurate timepiece used in scientific or sea navigation",
+          "options": [
+            "Anachronism",
+            "Equinox",
+            "Nanosecond",
+            "Chronometer"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Equinox",
+        "mcq": {
+          "sentenceWithBlank": "Either of the two dates each year when day and night are nearly equal",
+          "options": [
+            "Equinox",
+            "Solstice",
+            "Eclipse",
+            "Twilight"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Solstice",
+        "mcq": {
+          "sentenceWithBlank": "Either of the two days each year marking the longest or shortest daylight",
+          "options": [
+            "Equinox",
+            "Eclipse",
+            "Dawn",
+            "Solstice"
+          ],
+          "correctIndex": 3
+        }
+      }
+    ]
+  }
+}

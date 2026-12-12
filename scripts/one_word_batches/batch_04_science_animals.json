@@ -1,0 +1,1260 @@
+{
+  "groups": [
+    {
+      "id": "study_science",
+      "order": 5,
+      "title": "Study, Science & Fields of Knowledge",
+      "shortTitle": "Study & Science",
+      "subtitle": "Academic disciplines, -logy/-graphy fields, and cultivation sciences",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Acoustics",
+          "pos": "n.",
+          "definition": "The branch of physics concerned with the properties, transmission, and control of sound",
+          "meaningBn": "শব্দবিজ্ঞান বা ধ্বনিবিদ্যা",
+          "example": "Engineers carefully calculated the hall's acoustics so an unamplified violin could carry clearly.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Aesthetics",
+          "pos": "n.",
+          "definition": "The branch of philosophy concerned with beauty, artistic taste, and sensory appreciation",
+          "meaningBn": "নন্দনতত্ত্ব বা সৌন্দর্যবিদ্যা",
+          "example": "Architectural aesthetics blends structural balance with harmony in light and proportion.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Agronomy",
+          "pos": "n.",
+          "definition": "The science of soil management and field-crop production",
+          "meaningBn": "কৃষিতত্ত্ব বা শস্য উৎপাদন বিজ্ঞান",
+          "example": "Advances in agronomy have helped farmers conserve topsoil moisture during dry winters.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Anatomy",
+          "pos": "n.",
+          "definition": "The scientific study of the physical structure of human, animal, and plant bodies",
+          "meaningBn": "অঙ্গব্যবচ্ছেদবিদ্যা বা দেহগঠনবিদ্যা",
+          "example": "First-year medical students spend months studying human anatomy in the dissection lab.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Anthropology",
+          "pos": "n.",
+          "definition": "The study of human beings, their origins, cultures, and social development",
+          "meaningBn": "নৃবিজ্ঞান বা মানবজাতি-সংক্রান্ত বিদ্যা",
+          "example": "Cultural anthropology explores how language, kinship, and ritual evolve across societies.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Apiculture",
+          "pos": "n.",
+          "definition": "The keeping and scientific management of honeybees for honey and pollination",
+          "meaningBn": "মৌমাছি পালন বিদ্যা",
+          "example": "Rural cooperatives adopted modern apiculture to boost both mustard pollination and honey income.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Aquaculture",
+          "pos": "n.",
+          "definition": "The controlled cultivation of aquatic plants and breeding of fish or shellfish in water",
+          "meaningBn": "জলজ প্রাণী ও উদ্ভিদ চাষাবাদ বিদ্যা",
+          "example": "Sustainable aquaculture supplies fresh protein while reducing pressure on wild ocean stocks.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Arboriculture",
+          "pos": "n.",
+          "definition": "The cultivation, planting, and care of individual trees and woody shrubs",
+          "meaningBn": "বৃক্ষরোপণ ও পরিচর্যা বিদ্যা",
+          "example": "City parks departments rely on urban arboriculture to keep avenue shade trees healthy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Archaeology",
+          "pos": "n.",
+          "definition": "The study of ancient human history and societies through excavation of sites and artefacts",
+          "meaningBn": "প্রত্নতত্ত্ব",
+          "example": "Underwater archaeology has revealed sunken merchant vessels dating back two millennia.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Astrology",
+          "pos": "n.",
+          "definition": "The study of the supposed influence of stars and planets on human affairs and destiny",
+          "meaningBn": "জ্যোতিষশাস্ত্র বা ভাগ্যগণনা বিদ্যা",
+          "example": "While ancient calendars blended astronomy with astrology, modern science treats them separately.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Astronomy",
+          "pos": "n.",
+          "definition": "The scientific study of celestial objects, space, and the physical universe",
+          "meaningBn": "জ্যোতির্বিজ্ঞান বা মহাকাশবিজ্ঞান",
+          "example": "Radio astronomy allows scientists to observe distant galaxies obscured by cosmic dust.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Aviculture",
+          "pos": "n.",
+          "definition": "The keeping, breeding, and care of birds, especially rare or ornamental species",
+          "meaningBn": "পক্ষীপালন বিদ্যা",
+          "example": "Specialized aviculture programmes helped rescue several endangered island songbirds from extinction.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bacteriology",
+          "pos": "n.",
+          "definition": "The branch of microbiology dealing with the study of bacteria and their effects",
+          "meaningBn": "ব্যাকটেরিয়া-বিদ্যা বা জীবাণুবিজ্ঞান",
+          "example": "Nineteenth-century breakthroughs in bacteriology transformed surgical hygiene forever.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Botany",
+          "pos": "n.",
+          "definition": "The scientific study of plants, including their physiology, structure, and classification",
+          "meaningBn": "উদ্ভিদবিজ্ঞান",
+          "example": "Students in the botany course pressed fifty local medicinal leaves for their herbarium.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Calligraphy",
+          "pos": "n.",
+          "definition": "The art of producing decorative, graceful handwriting or lettering by hand",
+          "meaningBn": "চারুলিপি বা সুন্দর হস্তলিখন বিদ্যা",
+          "example": "Traditional ink calligraphy requires steady breath control and balanced brush pressure.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Cartography",
+          "pos": "n.",
+          "definition": "The science and practice of drawing and compiling maps",
+          "meaningBn": "মানচিত্র অঙ্কন বিদ্যা",
+          "example": "Satellite laser scanning has revolutionized coastal cartography and flood mapping.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Chronology",
+          "pos": "n.",
+          "definition": "The arrangement of events or dates in the exact order of their occurrence in time",
+          "meaningBn": "কালানুক্রমিক বিবরণ বা কালনির্ঘণ্ট",
+          "example": "Historians established a clear chronology of inscriptions carved on the stone pillar.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Cosmology",
+          "pos": "n.",
+          "definition": "The science of the origin, large-scale structure, and evolution of the universe",
+          "meaningBn": "বিশ্বতত্ত্ব বা মহাবিশ্বের উৎপত্তি ও বিবর্তন বিদ্যা",
+          "example": "Observational cosmology investigates how cosmic expansion unfolded after the Big Bang.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Criminology",
+          "pos": "n.",
+          "definition": "The scientific study of crime, criminal behaviour, and law enforcement",
+          "meaningBn": "অপরাধবিজ্ঞান",
+          "example": "Researchers in criminology examine how community policing reduces neighbourhood theft.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Cryptography",
+          "pos": "n.",
+          "definition": "The art and science of writing or solving secret codes and encrypted messages",
+          "meaningBn": "গুপ্তসংকেত লিখন ও পাঠোদ্ধার বিদ্যা",
+          "example": "Modern banking security relies on mathematical cryptography to protect every online transfer.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Cytology",
+          "pos": "n.",
+          "definition": "The branch of biology concerned with the structure and function of living cells",
+          "meaningBn": "কোষবিদ্যা",
+          "example": "Advances in cytology enabled laboratories to spot cellular abnormalities far earlier.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Demography",
+          "pos": "n.",
+          "definition": "The statistical study of human populations, births, deaths, and migration patterns",
+          "meaningBn": "জনসংখ্যাতত্ত্ব",
+          "example": "Planners consult national demography figures before forecasting school and hospital demand.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Dendrology",
+          "pos": "n.",
+          "definition": "The scientific study of trees and woody plants",
+          "meaningBn": "বৃক্ষবিজ্ঞান বা গাছপালা বিষয়ক অধ্যয়ন",
+          "example": "Fieldwork in dendrology teaches foresters to identify timber species by bark and leaf.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ecology",
+          "pos": "n.",
+          "definition": "The branch of biology studying relationships between living organisms and their environment",
+          "meaningBn": "বাস্তুবিদ্যা বা পরিবেশ-সম্পর্কিত জীববিজ্ঞান",
+          "example": "River ecology examines how seasonal silt nourishes wetlands and freshwater fisheries.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Embryology",
+          "pos": "n.",
+          "definition": "The branch of biology studying the formation and early development of embryos",
+          "meaningBn": "ভ্রূণতত্ত্ব বা ভ্রূণবিজ্ঞান",
+          "example": "Comparative embryology reveals striking developmental similarities across vertebrate species.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Endocrinology",
+          "pos": "n.",
+          "definition": "The branch of physiology and medicine dealing with endocrine glands and hormones",
+          "meaningBn": "অন্তঃক্ষরা গ্রন্থি ও হরমোনবিজ্ঞান",
+          "example": "Research in endocrinology clarified how insulin regulates blood glucose levels.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Entomology",
+          "pos": "n.",
+          "definition": "The scientific study of insects",
+          "meaningBn": "কীটতত্ত্ব বা পতঙ্গবিজ্ঞান",
+          "example": "Agricultural entomology helps farmers protect grain crops without harming pollinators.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Epidemiology",
+          "pos": "n.",
+          "definition": "The branch of medicine studying the distribution, patterns, and control of diseases in populations",
+          "meaningBn": "মহামারী-তত্ত্ব বা জনগোষ্ঠীতে রোগবিস্তার বিজ্ঞান",
+          "example": "Field epidemiology traced the waterborne outbreak back to a single contaminated pump.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Epigraphy",
+          "pos": "n.",
+          "definition": "The study and interpretation of ancient inscriptions carved on stone, metal, or tablets",
+          "meaningBn": "শিলালিপি ও প্রাচীন লিপি পাঠোদ্ধার বিদ্যা",
+          "example": "Scholars of epigraphy deciphered royal land grants engraved on copper plates.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Epistemology",
+          "pos": "n.",
+          "definition": "The branch of philosophy investigating the nature, sources, and limits of human knowledge",
+          "meaningBn": "জ্ঞানতত্ত্ব বা জ্ঞানের উৎস ও সত্যতা বিষয়ক দর্শন",
+          "example": "Questions about how sensory experience justifies belief lie at the heart of epistemology.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ergonomics",
+          "pos": "n.",
+          "definition": "The study of people's efficiency and physical comfort in their working environment",
+          "meaningBn": "কর্মপরিবেশ ও যন্ত্রপাতির আরামদায়ক নকশা-বিজ্ঞান",
+          "example": "Good office ergonomics prevents neck strain by aligning monitor height with eye level.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ethics",
+          "pos": "n.",
+          "definition": "The branch of philosophy studying moral principles that govern right and wrong conduct",
+          "meaningBn": "নীতিবিদ্যা বা নৈতিক দর্শন",
+          "example": "Courses in medical ethics train doctors to weigh patient autonomy alongside clinical duty.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ethnology",
+          "pos": "n.",
+          "definition": "The comparative study of the characteristics, cultures, and relationships of different peoples",
+          "meaningBn": "নৃগোষ্ঠী-বিজ্ঞান বা মানবগোষ্ঠীর তুলনামূলক অধ্যয়ন",
+          "example": "Museum collections in ethnology illustrate weaving patterns shared across mountain communities.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ethology",
+          "pos": "n.",
+          "definition": "The scientific and objective study of animal behaviour in natural conditions",
+          "meaningBn": "প্রাণী-আচরণ বিজ্ঞান",
+          "example": "Pioneers in ethology discovered how honeybees signal nectar distance through figure-eight dances.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Etymology",
+          "pos": "n.",
+          "definition": "The science of the origin, history, and changing meanings of words",
+          "meaningBn": "শব্দ-ব্যুৎপত্তি বা শব্দের উৎপত্তি ও ইতিহাস বিজ্ঞান",
+          "example": "Looking up the etymology of a word often makes its spelling and root meaning unforgettable.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Eugenics",
+          "pos": "n.",
+          "definition": "The discredited study or practice of attempting to improve human genetic traits by selective breeding",
+          "meaningBn": "নির্বাচিত প্রজননের মাধ্যমে মানববংশোন্নয়ন-তত্ত্ব",
+          "example": "Twentieth-century bioethics thoroughly condemned state-enforced eugenics programmes.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Exobiology",
+          "pos": "n.",
+          "definition": "The branch of science searching for and studying the possibility of life in outer space",
+          "meaningBn": "মহাজাগতিক জীববিজ্ঞান বা বহির্বিশ্বের প্রাণের অনুসন্ধান",
+          "example": "Instruments designed for exobiology test Martian soil samples for organic molecules.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Gastronomy",
+          "pos": "n.",
+          "definition": "The art and science of good eating and fine culinary preparation",
+          "meaningBn": "রন্ধনশিল্প ও উত্তম আহারবিদ্যা",
+          "example": "Regional gastronomy reflects centuries of local spices, climate, and agricultural trade.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Genealogy",
+          "pos": "n.",
+          "definition": "The study and tracing of family ancestries, lineages, and descent over generations",
+          "meaningBn": "বংশলতিকা বা কুলজী শাস্ত্র",
+          "example": "Parish registers and maritime passenger lists are essential tools in family genealogy.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Genetics",
+          "pos": "n.",
+          "definition": "The scientific study of heredity and the variation of inherited characteristics",
+          "meaningBn": "বংশগতিবিজ্ঞান বা জিনতত্ত্ব",
+          "example": "Modern plant genetics helped develop flood-tolerant rice varieties for coastal deltas.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Geology",
+          "pos": "n.",
+          "definition": "The science dealing with the earth's physical structure, rocks, and history",
+          "meaningBn": "ভূতত্ত্ব বা ভূবিজ্ঞান",
+          "example": "Sedimentary layers studied in geology preserve a vivid record of ancient sea levels.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Geriatrics",
+          "pos": "n.",
+          "definition": "The branch of medicine concerned with the health, care, and diseases of old people",
+          "meaningBn": "বৃদ্ধদের চিকিৎসাবিজ্ঞান বা জরাচিকিৎসা",
+          "example": "As life expectancy rises, hospitals are expanding specialized clinics in geriatrics.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Gerontology",
+          "pos": "n.",
+          "definition": "The scientific study of old age, the process of ageing, and the problems of older adults",
+          "meaningBn": "বার্ধক্যবিজ্ঞান বা বয়স বৃদ্ধির প্রক্রিয়া অধ্যয়ন",
+          "example": "Social gerontology examines how pension design and walkable cities support active ageing.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Graphology",
+          "pos": "n.",
+          "definition": "The study of handwriting, especially as a supposed guide to character or authenticity",
+          "meaningBn": "হস্তাক্ষর বিশ্লেষণ বিদ্যা",
+          "example": "Students compared forensic document verification with popular claims of personality graphology.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Gynaecology",
+          "pos": "n.",
+          "definition": "The branch of medicine dealing with diseases and health specific to women",
+          "meaningBn": "স্ত্রীরোগ বিজ্ঞান",
+          "example": "Preventive obstetrics and gynaecology clinics have greatly lowered maternal mortality rates.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Haematology",
+          "pos": "n.",
+          "definition": "The scientific study of blood, blood-forming organs, and blood diseases",
+          "meaningBn": "রক্তবিজ্ঞান",
+          "example": "The hospital's haematology lab screens donor units safely before every transfusion.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Herpetology",
+          "pos": "n.",
+          "definition": "The branch of zoology concerned with the study of reptiles and amphibians",
+          "meaningBn": "সরীসৃপ ও উভচর প্রাণীবিজ্ঞান",
+          "example": "Researchers in herpetology documented three rare frog species in the monsoon forest.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Histology",
+          "pos": "n.",
+          "definition": "The study of the microscopic structure of animal and plant tissues",
+          "meaningBn": "কলাস্থানবিদ্যা বা দেহকোষ-স্তরের আণুবীক্ষণিক বিজ্ঞান",
+          "example": "Medical students learn to distinguish healthy muscle from damaged tissue in histology lab.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Horology",
+          "pos": "n.",
+          "definition": "The study and measurement of time, or the art of making clocks and watches",
+          "meaningBn": "সময় পরিমাপ ও ঘড়ি নির্মাণ বিদ্যা",
+          "example": "Precision mechanical horology made accurate maritime navigation across oceans possible.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Horticulture",
+          "pos": "n.",
+          "definition": "The art and science of garden cultivation, growing fruits, flowers, and vegetables",
+          "meaningBn": "উদ্যানবিদ্যা বা ফল-ফুল-সবজি চাষ বিজ্ঞান",
+          "example": "Greenhouse horticulture allows growers to cultivate delicate orchids year-round.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Hydrology",
+          "pos": "n.",
+          "definition": "The science dealing with the properties, distribution, and circulation of water on earth",
+          "meaningBn": "জলবিজ্ঞান বা ভূ-পৃষ্ঠ ও ভূগর্ভস্থ পানির বিজ্ঞান",
+          "example": "Watershed hydrology helps engineers forecast seasonal river discharge accurately.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ichthyology",
+          "pos": "n.",
+          "definition": "The branch of zoology devoted to the study of fishes",
+          "meaningBn": "মৎস্যবিজ্ঞান",
+          "example": "Students of ichthyology catalogued more than eighty native freshwater species in the haor basin.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Immunology",
+          "pos": "n.",
+          "definition": "The branch of medicine and biology concerned with immunity and defence against disease",
+          "meaningBn": "অনাক্রম্যতাবিজ্ঞান বা রোগপ্রতিরোধ ব্যবস্থা বিদ্যা",
+          "example": "Breakthroughs in immunology paved the way for safe mRNA vaccines.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Kinetics",
+          "pos": "n.",
+          "definition": "The branch of mechanics dealing with bodies in motion and the forces acting on them",
+          "meaningBn": "গতিবিদ্যা",
+          "example": "Chemical kinetics measures how temperature speeds up or slows down a reaction.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Lexicography",
+          "pos": "n.",
+          "definition": "The practice and principles of compiling, writing, and editing dictionaries",
+          "meaningBn": "অভিধান প্রণয়ন ও সংকলন বিদ্যা",
+          "example": "Digital corpus tools have transformed modern lexicography by tracking live word usage.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Linguistics",
+          "pos": "n.",
+          "definition": "The scientific study of language, its structure, sounds, meaning, and historical evolution",
+          "meaningBn": "ভাষাবিজ্ঞান",
+          "example": "Applied linguistics investigates effective methods for teaching second languages.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Metallurgy",
+          "pos": "n.",
+          "definition": "The branch of science and technology concerned with extracting, refining, and alloying metals",
+          "meaningBn": "ধাতুবিদ্যা",
+          "example": "Advances in metallurgy produced lighter, corrosion-resistant alloys for bridge cables.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Meteorology",
+          "pos": "n.",
+          "definition": "The scientific study of the earth's atmosphere, weather processes, and forecasting",
+          "meaningBn": "আবহাওয়াবিজ্ঞান",
+          "example": "Doppler radar data plays a crucial role in tropical cyclone meteorology.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Metrology",
+          "pos": "n.",
+          "definition": "The scientific study of measurement, weights, and calibration standards",
+          "meaningBn": "পরিমাপবিজ্ঞান বা ওজন ও মাপের মানদণ্ড বিদ্যা",
+          "example": "National metrology institutes maintain the reference standards for kilograms and metres.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Microbiology",
+          "pos": "n.",
+          "definition": "The scientific study of microscopic organisms such as bacteria, viruses, and fungi",
+          "meaningBn": "অণুজীববিজ্ঞান",
+          "example": "Food safety laboratories rely on microbiology to detect contamination before products ship.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Morphology",
+          "pos": "n.",
+          "definition": "The study of word forms and formation in linguistics, or of the form and structure of organisms",
+          "meaningBn": "শব্দরূপতত্ত্ব বা জীবের অঙ্গসংস্থানবিদ্যা",
+          "example": "In English morphology, adding the prefix 'un-' reverses the meaning of an adjective.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mycology",
+          "pos": "n.",
+          "definition": "The branch of biology concerned with the study of fungi and mushrooms",
+          "meaningBn": "ছত্রাকবিজ্ঞান",
+          "example": "Medical mycology led to the discovery of penicillin from Penicillium mould.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Mythology",
+          "pos": "n.",
+          "definition": "A body of traditional myths, or the study of stories about gods, heroes, and origins",
+          "meaningBn": "পুরাণতত্ত্ব বা পৌরাণিক কাহিনি সম্ভার",
+          "example": "Classical mythology explains natural phenomena like thunder and seasons through symbolic tales.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Neurology",
+          "pos": "n.",
+          "definition": "The branch of medical science dealing with the nervous system and its disorders",
+          "meaningBn": "স্নায়ুবিজ্ঞান",
+          "example": "Rapid imaging in neurology helps doctors treat strokes within the critical first hours.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Numismatics",
+          "pos": "n.",
+          "definition": "The study or collection of coins, banknotes, and medals",
+          "meaningBn": "মুদ্রাতত্ত্ব বা প্রাচীন মুদ্রাবিজ্ঞান",
+          "example": "Coins uncovered at archaeological digs provide invaluable dates for historians in numismatics.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Obstetrics",
+          "pos": "n.",
+          "definition": "The branch of medicine and surgery concerned with pregnancy and childbirth",
+          "meaningBn": "ধাত্রীবিদ্যা বা প্রসবসংক্রান্ত চিকিৎসাবিজ্ঞান",
+          "example": "Skilled training in emergency obstetrics saves lives across rural maternity centres.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Oceanography",
+          "pos": "n.",
+          "definition": "The branch of science dealing with the physical, chemical, and biological properties of the oceans",
+          "meaningBn": "সমুদ্রবিজ্ঞান",
+          "example": "Deep-sea buoys used in oceanography transmit real-time current and temperature readings.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Oncology",
+          "pos": "n.",
+          "definition": "The branch of medicine concerned with the study, diagnosis, and treatment of cancer and tumours",
+          "meaningBn": "ক্যানসার বা অর্বুদ-চিকিৎসাবিজ্ঞান",
+          "example": "Immunotherapy represents one of the fastest-advancing frontiers in modern oncology.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Optics",
+          "pos": "n.",
+          "definition": "The branch of physics studying the behaviour, properties, and transmission of light",
+          "meaningBn": "আলোকবিজ্ঞান",
+          "example": "Fibre optics carries vast streams of internet data across oceans as pulses of light.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ornithology",
+          "pos": "n.",
+          "definition": "The scientific study of birds",
+          "meaningBn": "পক্ষীবিজ্ঞান",
+          "example": "Ringing migratory ducks helps researchers in ornithology map winter flyways.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Orthopaedics",
+          "pos": "n.",
+          "definition": "The branch of medicine dealing with injuries and deformities of bones, joints, and muscles",
+          "meaningBn": "অস্থি-চিকিৎসাবিজ্ঞান",
+          "example": "Advances in orthopaedics have made joint-replacement surgeries far less invasive.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Paediatrics",
+          "pos": "n.",
+          "definition": "The branch of medicine dealing with the health and diseases of infants and children",
+          "meaningBn": "শিশুরোগ চিকিৎসাবিজ্ঞান",
+          "example": "Preventive paediatrics emphasizes early childhood nutrition and routine immunization.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Palaeography",
+          "pos": "n.",
+          "definition": "The study of ancient writing systems and the deciphering of historical manuscripts",
+          "meaningBn": "প্রাচীন লিপি ও পাণ্ডুলিপি পাঠোদ্ধার বিদ্যা",
+          "example": "Expertise in palaeography allows historians to date medieval charters by letter shapes.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Palaeontology",
+          "pos": "n.",
+          "definition": "The branch of science concerned with fossil animals and plants",
+          "meaningBn": "জীবাশ্মবিজ্ঞান",
+          "example": "Discoveries in palaeontology trace how ancient whales evolved from land-dwelling mammals.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pathology",
+          "pos": "n.",
+          "definition": "The scientific study of the causes, nature, and effects of diseases",
+          "meaningBn": "রোগবিদ্যা বা রোগনির্ণয় শাস্ত্র",
+          "example": "Forensic pathology assists investigators by identifying the precise medical cause of death.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pedagogy",
+          "pos": "n.",
+          "definition": "The method, theory, and practice of teaching",
+          "meaningBn": "শিক্ষণবিজ্ঞান বা শিক্ষাদান পদ্ধতি বিদ্যা",
+          "example": "Interactive pedagogy encourages students to solve real problems rather than memorize mechanically.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Penology",
+          "pos": "n.",
+          "definition": "The study of punishment for crime and the management of prisons and rehabilitation",
+          "meaningBn": "দণ্ডবিজ্ঞান বা কারাব্যবস্থা ও শাস্তি সংক্রান্ত বিদ্যা",
+          "example": "Modern penology debates how vocational training inside prisons lowers repeat offences.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Petrology",
+          "pos": "n.",
+          "definition": "The branch of geology that studies the origin, composition, and structure of rocks",
+          "meaningBn": "শিলাতত্ত্ব বা পাথরবিজ্ঞান",
+          "example": "Thin-section microscopy in petrology reveals volcanic minerals invisible to the naked eye.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pharmacology",
+          "pos": "n.",
+          "definition": "The branch of medicine concerned with the uses, effects, and actions of drugs",
+          "meaningBn": "ওষুধবিজ্ঞান বা ভেষজবিদ্যা",
+          "example": "Clinical pharmacology determines safe dosage limits for children and older adults.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Philately",
+          "pos": "n.",
+          "definition": "The collection and study of postage stamps and postal history",
+          "meaningBn": "ডাকটিকিট সংগ্রহ ও অধ্যয়ন বিদ্যা",
+          "example": "Exhibitions in philately showcase rare nineteenth-century overprints and cancellation marks.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Philology",
+          "pos": "n.",
+          "definition": "The study of language in written historical sources, combining linguistics and literature",
+          "meaningBn": "ভাষাতত্ত্ব বা ঐতিহাসিক ভাষাবিজ্ঞান",
+          "example": "Comparative philology demonstrated common ancestral roots linking Sanskrit, Latin, and Greek.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Phonetics",
+          "pos": "n.",
+          "definition": "The study of the physical sounds produced by the human voice in speech",
+          "meaningBn": "ধ্বনিতত্ত্ব বা বাগ্‌ধ্বনি উচ্চারণ বিজ্ঞান",
+          "example": "Acoustic phonetics measures tongue position and airflow during vowel pronunciation.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Phonology",
+          "pos": "n.",
+          "definition": "The study of the systematic organization and patterns of speech sounds in a language",
+          "meaningBn": "ধ্বনিরূপতত্ত্ব বা ভাষার ধ্বনিবিন্যাস বিজ্ঞান",
+          "example": "Bengali phonology distinguishes aspirated consonants from unaspirated ones systematically.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Phrenology",
+          "pos": "n.",
+          "definition": "An obsolete pseudoscience claiming to judge character and mental traits from skull shape",
+          "meaningBn": "করোটি বা মাথার খুলির আকৃতি দেখে চরিত্র বিচারের প্রাচীন শাস্ত্র",
+          "example": "Modern neuroscience long ago debunked nineteenth-century claims of skull-reading phrenology.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Physiology",
+          "pos": "n.",
+          "definition": "The branch of biology dealing with the normal functions of living organisms and their organs",
+          "meaningBn": "শারীরবিজ্ঞান বা দেহক্রিয়াতত্ত্ব",
+          "example": "Exercise physiology explains how aerobic training enlarges lung and capillary capacity.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pisciculture",
+          "pos": "n.",
+          "definition": "The controlled breeding, rearing, and transplantation of fish by artificial means",
+          "meaningBn": "মৎস্যচাষ বা বৈজ্ঞানিক উপায়ে মাছ চাষ",
+          "example": "Pond pisciculture provides steady rural employment across flooded deltaic plains.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Psychiatry",
+          "pos": "n.",
+          "definition": "The branch of medicine devoted to the diagnosis, treatment, and prevention of mental disorders",
+          "meaningBn": "মনোরোগ চিকিৎসাবিজ্ঞান",
+          "example": "Community psychiatry helps integrate mental healthcare into primary neighbourhood clinics.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Psychoanalysis",
+          "pos": "n.",
+          "definition": "A system of psychological theory and therapy investigating unconscious mental processes",
+          "meaningBn": "মনঃসমীক্ষণ বা অবচেতন মন বিশ্লেষণ পদ্ধতি",
+          "example": "Early twentieth-century literary criticism drew heavily on concepts from psychoanalysis.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Psychology",
+          "pos": "n.",
+          "definition": "The scientific study of the human mind, emotions, cognition, and behaviour",
+          "meaningBn": "মনোবিজ্ঞান",
+          "example": "Cognitive psychology studies how attention and sleep shape long-term memory.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Psychotherapy",
+          "pos": "n.",
+          "definition": "The treatment of mental and emotional disorders by psychological methods rather than drugs",
+          "meaningBn": "মনস্তাত্ত্বিক চিকিৎসা বা আলাপ-ভিত্তিক মানসিক চিকিৎসা",
+          "example": "Weekly psychotherapy sessions helped him process grief and rebuild daily routines.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Seismology",
+          "pos": "n.",
+          "definition": "The scientific study of earthquakes and the propagation of elastic waves through the earth",
+          "meaningBn": "ভূকম্পনবিজ্ঞান",
+          "example": "Monitoring stations in seismology issue rapid alerts within seconds of a fault rupture.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Semantics",
+          "pos": "n.",
+          "definition": "The branch of linguistics and logic concerned with the meanings of words and sentences",
+          "meaningBn": "শব্দার্থবিজ্ঞান বা অর্থতত্ত্ব",
+          "example": "In legal drafting, subtle differences in semantics can alter an entire contract clause.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sericulture",
+          "pos": "n.",
+          "definition": "The rearing of silkworms for the production of raw silk",
+          "meaningBn": "রেশমচাষ বা গুটিপোকা পালন বিদ্যা",
+          "example": "Mulberry orchards in Rajshahi have supported traditional sericulture for generations.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sociology",
+          "pos": "n.",
+          "definition": "The scientific study of the development, structure, and functioning of human society",
+          "meaningBn": "সমাজবিজ্ঞান",
+          "example": "Urban sociology investigates how rapid city growth reshapes family networks.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Speleology",
+          "pos": "n.",
+          "definition": "The scientific study and exploration of caves and underground limestone systems",
+          "meaningBn": "গুহাবিজ্ঞান বা ভূগর্ভস্থ গুহা অধ্যয়ন",
+          "example": "Teams specializing in speleology mapped subterranean rivers beneath the karst hills.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Syntax",
+          "pos": "n.",
+          "definition": "The grammatical arrangement of words and phrases to form well-structured sentences",
+          "meaningBn": "বাক্যতত্ত্ব বা বাক্য গঠনের নিয়মাবলি",
+          "example": "Clear syntax prevents ambiguity by keeping modifiers close to the words they describe.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Taxonomy",
+          "pos": "n.",
+          "definition": "The scientific branch concerned with classifying organisms into ordered groups",
+          "meaningBn": "শ্রেণিবিন্যাসবিদ্যা",
+          "example": "DNA sequencing has refined plant taxonomy by uncovering unexpected evolutionary links.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Theology",
+          "pos": "n.",
+          "definition": "The systematic study of religious faith, divine nature, and sacred doctrine",
+          "meaningBn": "ধর্মতত্ত্ব",
+          "example": "Seminary students study comparative theology alongside classical languages.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Toxicology",
+          "pos": "n.",
+          "definition": "The scientific study of poisons, toxins, and their harmful effects on living organisms",
+          "meaningBn": "বিষবিদ্যা বা বিষক্রিয়া অধ্যয়ন",
+          "example": "Forensic toxicology screens blood samples for traces of banned narcotics or heavy metals.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Virology",
+          "pos": "n.",
+          "definition": "The branch of science dealing with the study of viruses and viral diseases",
+          "meaningBn": "ভাইরাসবিজ্ঞান",
+          "example": "Surveillance in virology tracks seasonal influenza mutations before vaccine strains are chosen.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Viticulture / Viniculture",
+          "pos": "n.",
+          "definition": "The cultivation and harvesting of grapevines, especially for winemaking",
+          "meaningBn": "আঙুর চাষ বিদ্যা",
+          "example": "Sunlit chalk slopes provide ideal drainage and warmth for sustainable viticulture.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Volcanology",
+          "pos": "n.",
+          "definition": "The scientific study of volcanoes, lava, magma, and volcanic eruptions",
+          "meaningBn": "আগ্নেয়গিরিবিজ্ঞান",
+          "example": "Gas sensors used in volcanology help warn nearby towns before an eruption intensifies.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Zoology",
+          "pos": "n.",
+          "definition": "The scientific study of the behaviour, structure, physiology, and classification of animals",
+          "meaningBn": "প্রাণিবিজ্ঞান",
+          "example": "Field zoology students observed mangrove wildlife along the Sundarbans estuaries.",
+          "isCoreExam": false
+        }
+      ],
+      "notes": [
+        {
+          "title": "Linguistics, Cultivation & Bio-Sciences at a Glance",
+          "body": "Phonetics (physical speech sounds) vs Phonology (sound patterns in a language) vs Morphology (word formation / organism form) vs Syntax (sentence structure) vs Semantics (word/sentence meaning) vs Etymology (word origins); Apiculture (bees) vs Aviculture (birds) vs Pisciculture (fish) vs Sericulture (silkworms) vs Horticulture (gardens) vs Arboriculture (trees) vs Viticulture (grapes); Geriatrics (medical care of elders) vs Gerontology (scientific study of ageing)."
+        }
+      ]
+    },
+    {
+      "id": "animals_nature",
+      "order": 12,
+      "title": "Animals, Plants & Natural World",
+      "shortTitle": "Animals & Nature",
+      "subtitle": "Feeding habits, biological traits, habitats, and ecological classifications",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Amphibian / Amphibious",
+          "pos": "n. / adj.",
+          "definition": "An animal or vehicle capable of living or operating both on land and in water",
+          "meaningBn": "উভচর প্রাণী বা জল-স্থল উভয় স্থানে বিচরণক্ষম",
+          "example": "Frogs and salamanders begin life breathing through gills in water before adapting as amphibians on land.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Aquatic",
+          "pos": "adj.",
+          "definition": "Living, growing, or taking place in water",
+          "meaningBn": "জলজ বা পানিতে বসবাসকারী",
+          "example": "Water lilies and river dolphins are characteristic aquatic species of tropical wetlands.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Arboreal",
+          "pos": "adj.",
+          "definition": "Living in, adapted to, or chiefly inhabiting trees",
+          "meaningBn": "বৃক্ষবাসী বা গাছে বসবাসকারী",
+          "example": "Gibbons and koalas are agile arboreal mammals that rarely descend to the forest floor.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Avian",
+          "pos": "adj.",
+          "definition": "Relating to or characteristic of birds",
+          "meaningBn": "পাখি-সম্পর্কিত বা পক্ষীসুলভ",
+          "example": "Wetland sanctuaries monitor migratory flocks carefully for signs of avian influenza.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Bonsai",
+          "pos": "n.",
+          "definition": "A dwarfed ornamental tree or shrub grown and shaped in a shallow tray or pot",
+          "meaningBn": "টবে লাগানো বামনাকৃতির শোভাবর্ধক গাছ",
+          "example": "With patient pruning over twenty years, the gardener shaped a miniature pine bonsai.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bovine",
+          "pos": "adj.",
+          "definition": "Relating to or resembling cattle, oxen, or cows; also dull and sluggish",
+          "meaningBn": "গো-জাতীয় বা গবাদিপশু-সম্পর্কিত",
+          "example": "Veterinary teams vaccinated local cattle against contagious bovine diseases.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Camouflage",
+          "pos": "n. / v.",
+          "definition": "The disguising of animals, plants, or soldiers so they blend seamlessly with their surroundings",
+          "meaningBn": "পরিবেশের সাথে মিশে আত্মরক্ষার ছদ্মবেশ",
+          "example": "The leaf insect's veined green wings provide nearly flawless camouflage among forest foliage.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Canine",
+          "pos": "adj. / n.",
+          "definition": "Relating to or resembling dogs, wolves, or foxes",
+          "meaningBn": "কুকুর-জাতীয় বা সারমেয়-সংক্রান্ত",
+          "example": "Rescue squads deploy specially trained canine units to locate survivors beneath rubble.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Cannibal",
+          "pos": "n. / adj.",
+          "definition": "A person who eats human flesh, or an animal that feeds on the flesh of its own species",
+          "meaningBn": "নরমাংসভোজী বা স্বজাতি-ভক্ষক",
+          "example": "Certain spiders and praying mantises behave as cannibals when prey is scarce.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Carnivore / Carnivorous",
+          "pos": "n. / adj.",
+          "definition": "An animal that feeds exclusively or chiefly on the flesh of other animals",
+          "meaningBn": "মাংসাশী প্রাণী",
+          "example": "Sharp canine teeth and keen night vision equip tigers as apex carnivorous predators.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Deciduous",
+          "pos": "adj.",
+          "definition": "Describing trees and shrubs that shed all their leaves annually in autumn or dry season",
+          "meaningBn": "পর্ণমোচী বা পাতাঝরা বৃক্ষ",
+          "example": "Golden leaves carpeted the trail beneath the tall deciduous forest in November.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Diurnal",
+          "pos": "adj.",
+          "definition": "Active during the daytime rather than at night; occurring daily",
+          "meaningBn": "দিবাকালীন বা দিনের বেলায় সক্রিয়",
+          "example": "Unlike owls, hawks and honeybees are strictly diurnal creatures.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ecosystem",
+          "pos": "n.",
+          "definition": "A biological community of interacting organisms and their physical environment",
+          "meaningBn": "বাস্তুসংস্থান বা পরিবেশতন্ত্র",
+          "example": "Mangrove roots anchor coastal soil and shelter an extraordinarily rich estuarine ecosystem.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Endangered",
+          "pos": "adj.",
+          "definition": "At serious risk of becoming completely extinct in the near future",
+          "meaningBn": "বিপন্ন বা বিলুপ্তির ঝুঁকিতে থাকা",
+          "example": "Protected wildlife corridors help endangered Bengal tigers move safely between forest blocks.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Equine",
+          "pos": "adj.",
+          "definition": "Relating to or resembling horses",
+          "meaningBn": "অশ্ব-জাতীয় বা ঘোড়া-সম্পর্কিত",
+          "example": "The mounted police division maintains an equine care stable outside the city.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Extinct",
+          "pos": "adj.",
+          "definition": "Having no living members left anywhere on earth; no longer in existence",
+          "meaningBn": "বিলুপ্ত বা চিরতরে নিশ্চিহ্ন",
+          "example": "Overhunting and habitat loss rendered the dodo completely extinct within a century.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Fauna",
+          "pos": "n.",
+          "definition": "All the animal life characteristic of a particular region, habitat, or geological period",
+          "meaningBn": "কোনো অঞ্চলের সামগ্রিক প্রাণিকুল",
+          "example": "Naturalists recorded rich bird and mammal fauna throughout the northeastern hill tracts.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Feline",
+          "pos": "adj. / n.",
+          "definition": "Relating to, belonging to, or resembling the cat family",
+          "meaningBn": "বিড়াল-জাতীয় বা মার্জারসুলভ",
+          "example": "Leopards and domestic tabbies share the same silent, agile feline grace.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Feral",
+          "pos": "adj.",
+          "definition": "Existing in a wild, untamed state, especially after escaping from domestication",
+          "meaningBn": "বন্য হয়ে যাওয়া বা পোষ না মানা",
+          "example": "Feral goats introduced onto remote islands quickly stripped native hillside vegetation.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Flora",
+          "pos": "n.",
+          "definition": "All the plant life occurring naturally in a particular region or period",
+          "meaningBn": "কোনো অঞ্চলের সামগ্রিক উদ্ভিদকুল",
+          "example": "Botanists published an illustrated guide to the alpine flora of the eastern Himalayas.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Frugivorous",
+          "pos": "adj.",
+          "definition": "Feeding mainly or exclusively on fruit",
+          "meaningBn": "ফলভোজী বা ফল খেয়ে বেঁচে থাকা",
+          "example": "Frugivorous bats play a vital role in dispersing fig and mango seeds across forests.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Graminivorous",
+          "pos": "adj.",
+          "definition": "Feeding chiefly on grass and cereal grains",
+          "meaningBn": "তৃণভোজী বা ঘাস খেয়ে বাঁচা",
+          "example": "Wild horses and antelopes are classic graminivorous grazers of open grasslands.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Gregarious",
+          "pos": "adj.",
+          "definition": "Animals living naturally in flocks or herds; people fond of company and sociable",
+          "meaningBn": "যূথচর, দলবদ্ধভাবে বসবাসকারী বা মিশুক",
+          "example": "Flamingos are highly gregarious birds that gather in vast pink colonies along shallow lagoons.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Herbivore / Herbivorous",
+          "pos": "n. / adj.",
+          "definition": "An animal that feeds solely on plants, leaves, herbs, and grass",
+          "meaningBn": "শাকাহারী বা উদ্ভিদভোজী প্রাণী",
+          "example": "Elephants are massive herbivores that consume hundreds of pounds of leaves and bark daily.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Hibernation",
+          "pos": "n.",
+          "definition": "A state of prolonged dormant sleep in which some animals pass the winter to conserve energy",
+          "meaningBn": "শীতনিদ্রা বা শীতকালে প্রাণীদের দীর্ঘ সুপ্তাবস্থা",
+          "example": "Bears build thick fat reserves before entering winter hibernation in sheltered dens.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Insectivorous",
+          "pos": "adj.",
+          "definition": "Feeding primarily on insects",
+          "meaningBn": "কীটভোজী বা পোকামাকড়-খেকো",
+          "example": "Pitcher plants and swifts are both fascinating examples of insectivorous organisms.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Invertebrate",
+          "pos": "n. / adj.",
+          "definition": "An animal lacking a backbone or spinal column, such as insects, worms, or octopuses",
+          "meaningBn": "অমেরুদণ্ডী প্রাণী",
+          "example": "Over ninety-five percent of known animal species on earth are invertebrates.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Leonine",
+          "pos": "adj.",
+          "definition": "Relating to, characteristic of, or resembling a lion",
+          "meaningBn": "সিংহ-সম্পর্কিত বা সিংহসদৃশ",
+          "example": "The aging conductor shook his thick mane of silver hair with a leonine gesture.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Mammal",
+          "pos": "n.",
+          "definition": "A warm-blooded vertebrate animal that nourishes its young with milk from mammary glands",
+          "meaningBn": "স্তন্যপায়ী প্রাণী",
+          "example": "Though whales and bats live in very different habitats, both are warm-blooded mammals.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Marsupial",
+          "pos": "n. / adj.",
+          "definition": "A mammal whose females carry and nurse prematurely born young in an abdominal pouch",
+          "meaningBn": "থলিযুক্ত স্তন্যপায়ী প্রাণী যেমন ক্যাঙ্গারু",
+          "example": "Kangaroos and wombats are iconic marsupials native to the Australian continent.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Migratory",
+          "pos": "adj.",
+          "definition": "Moving regularly from one region or habitat to another according to seasons",
+          "meaningBn": "পরিযায়ী বা ঋতুভেদে স্থানান্তরিত হওয়া",
+          "example": "Every winter, thousands of migratory waterbirds descend on Tanguar Haor.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Neuter",
+          "pos": "v. / adj.",
+          "definition": "To sterilize or doctor an animal by removing reproductive organs; having no gender",
+          "meaningBn": "প্রজননক্ষমতা রহিত করা বা ক্লীবলিঙ্গ",
+          "example": "Veterinary drives neuter stray dogs humanely to control urban population growth.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Nocturnal",
+          "pos": "adj.",
+          "definition": "Active primarily during the night and resting during the day",
+          "meaningBn": "নিশাচর বা রাত্রিকালীন",
+          "example": "Enlarged eyes and silent feathers help nocturnal owls hunt mice in near-total darkness.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Omnivore",
+          "pos": "n.",
+          "definition": "An animal or person that eats both plant and animal foods",
+          "meaningBn": "সর্বভুক প্রাণী",
+          "example": "Bears and crows thrive across varied habitats because they are adaptable omnivores.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Oviparous",
+          "pos": "adj.",
+          "definition": "Producing young by means of eggs hatched after being laid outside the body",
+          "meaningBn": "ডিম্বজ বা ডিম পাড়ে এমন প্রাণী",
+          "example": "Birds, turtles, and nearly all amphibians are oviparous creatures.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Parasite",
+          "pos": "n.",
+          "definition": "An organism that lives in or on another living host and feeds at the host's expense",
+          "meaningBn": "পরজীবী বা অন্যের ওপর নির্ভরশীল জীব",
+          "example": "Mistletoe is a partial plant parasite that draws water from host tree branches.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Piscivorous",
+          "pos": "adj.",
+          "definition": "Feeding chiefly or exclusively on fish",
+          "meaningBn": "মৎস্যভোজী বা মাছ খেয়ে বেঁচে থাকা",
+          "example": "Kingfishers and otters are agile piscivorous hunters along clear freshwater streams.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Porcine",
+          "pos": "adj.",
+          "definition": "Relating to, affecting, or resembling pigs and swine",
+          "meaningBn": "শূকর-জাতীয় বা শূকরসুলভ",
+          "example": "Agricultural researchers studied porcine immunity to prevent herd infections.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Predator",
+          "pos": "n.",
+          "definition": "An animal that naturally preys on and hunts other animals for food",
+          "meaningBn": "শিকারি প্রাণী",
+          "example": "Without an apex predator, deer populations can quickly overbrowse young forest saplings.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Quadruped",
+          "pos": "n. / adj.",
+          "definition": "An animal that walks on four feet",
+          "meaningBn": "চতুষ্পদ প্রাণী",
+          "example": "Horses, elephants, and antelopes are fast-moving terrestrial quadrupeds.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Reptile",
+          "pos": "n.",
+          "definition": "A cold-blooded vertebrate animal covered in scales or scutes, such as a snake, lizard, or crocodile",
+          "meaningBn": "সরীসৃপ প্রাণী",
+          "example": "Because a crocodile is a cold-blooded reptile, it basks on riverbanks to warm up.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Rodent",
+          "pos": "n.",
+          "definition": "A small gnawing mammal with continuously growing front incisors, such as a mouse, rat, or squirrel",
+          "meaningBn": "তীক্ষ্ণ দাঁতবিশিষ্ট কুটুর-কাটা প্রাণী যেমন ইঁদুর",
+          "example": "Squirrels and porcupines belong to the remarkably adaptable rodent order.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ruminant",
+          "pos": "n. / adj.",
+          "definition": "An even-toed hoofed mammal that chews cud regurgitated from its stomach, such as a cow or sheep",
+          "meaningBn": "জাবরকাটা প্রাণী যেমন গরু, ভেড়া বা হরিণ",
+          "example": "Multi-chambered stomachs allow ruminants to digest tough fibrous grasses efficiently.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Symbiosis",
+          "pos": "n.",
+          "definition": "A close, prolonged biological interaction between two different species, often mutually beneficial",
+          "meaningBn": "মিথোজীবিতা বা দুটি ভিন্ন প্রজাতির পারস্পরিক সহাবস্থান",
+          "example": "Clownfish and sea anemones illustrate classic marine symbiosis by protecting each other.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Terrestrial",
+          "pos": "adj.",
+          "definition": "Living on or relating to the earth and dry land rather than water or air",
+          "meaningBn": "স্থলজ বা ভূমি-সংক্রান্ত",
+          "example": "African elephants remain the largest living terrestrial mammals.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Topiary",
+          "pos": "n. / adj.",
+          "definition": "The art of clipping or trimming living shrubs and trees into decorative geometric or animal shapes",
+          "meaningBn": "লতাগুল্ম ও গাছ ছেঁটে শৈল্পিক আকৃতি দেওয়ার বিদ্যা",
+          "example": "The palace garden featured crisp boxwood topiary hedges shaped like chess pieces.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Vertebrate",
+          "pos": "n. / adj.",
+          "definition": "An animal possessing a backbone or spinal column",
+          "meaningBn": "মেরুদণ্ডী প্রাণী",
+          "example": "Fish, birds, reptiles, amphibians, and mammals form the five major vertebrate classes.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Viviparous",
+          "pos": "adj.",
+          "definition": "Bringing forth live young that have developed inside the mother's body rather than hatching from laid eggs",
+          "meaningBn": "জরায়ুজ বা সরাসরি জীবিত সন্তান প্রসবকারী প্রাণী",
+          "example": "Almost all mammals, from bats to blue whales, are viviparous.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Vulpine",
+          "pos": "adj.",
+          "definition": "Relating to or resembling a fox; sly and cunning",
+          "meaningBn": "শিয়াল-সংক্রান্ত বা ধূর্ত ও চালাক",
+          "example": "The clever merchant watched his rival with a sharp, vulpine grin.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Zoonotic",
+          "pos": "adj.",
+          "definition": "Describing a disease naturally transmissible from vertebrate animals to human beings",
+          "meaningBn": "পশুপাখি থেকে মানুষের দেহে সংক্রমিত হওয়া রোগ-সংক্রান্ত",
+          "example": "Rabies and avian flu are closely monitored because they are dangerous zoonotic infections.",
+          "isCoreExam": true
+        }
+      ],
+      "notes": [
+        {
+          "title": "Animal Adjective & Diet Quick Map",
+          "body": "Animal adjectives: Avian (bird), Bovine (cow/ox), Canine (dog), Equine (horse), Feline (cat), Leonine (lion), Porcine (pig), Vulpine (fox). Diets: Herbivore (plants), Graminivore (grass/grain), Carnivore (meat), Omnivore (all foods), Frugivore (fruit), Piscivore (fish), Insectivore (insects), Cannibal (own species)."
+        }
+      ]
+    }
+  ]
+}

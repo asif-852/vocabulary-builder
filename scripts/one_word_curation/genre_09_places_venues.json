@@ -1,0 +1,1194 @@
+{
+  "genreId": "places_venues",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Apiary",
+        "mcq": {
+          "sentenceWithBlank": "A place for keeping bees is _____.",
+          "options": [
+            "Apiary",
+            "Nest",
+            "Den",
+            "Aerie"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Aviary",
+        "mcq": {
+          "sentenceWithBlank": "A large enclosure or cage in which birds are kept and given space to fly",
+          "options": [
+            "Apiary",
+            "Aquarium",
+            "Aviary",
+            "Menagerie"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Aquarium",
+        "mcq": {
+          "sentenceWithBlank": "A tank in which fish are kept is called an _____.",
+          "options": [
+            "Aquacade",
+            "Aquarium",
+            "Aquatint",
+            "Aquatone"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Menagerie",
+        "mcq": {
+          "sentenceWithBlank": "A collection of wild or exotic animals kept in enclosures for exhibition",
+          "options": [
+            "Aquarium",
+            "Aviary",
+            "Menagerie",
+            "Apiary"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Kennel",
+        "mcq": {
+          "sentenceWithBlank": "A place for keeping dogs is known as _____.",
+          "options": [
+            "Hutch",
+            "Kennel",
+            "Sty",
+            "Stable"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Hutch",
+        "mcq": {
+          "sentenceWithBlank": "A place for keeping rabbits is _____.",
+          "options": [
+            "Hutch",
+            "Stable",
+            "Sty",
+            "Kennel"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Stable",
+        "mcq": {
+          "sentenceWithBlank": "A building fitted with stalls where horses are kept and fed",
+          "options": [
+            "Stable",
+            "Sty",
+            "Kennel",
+            "Hutch"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Sty",
+        "mcq": {
+          "sentenceWithBlank": "A fenced pen or enclosure where pigs are kept",
+          "options": [
+            "Hutch",
+            "Kennel",
+            "Sty",
+            "Stable"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Cowshed / Byre",
+        "mcq": {
+          "sentenceWithBlank": "A covered shelter or farm building where cattle are housed",
+          "options": [
+            "Cowshed / Byre",
+            "Stable",
+            "Sty",
+            "Kennel"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Den",
+        "mcq": {
+          "sentenceWithBlank": "The lying place of the wild beasts is called _____.",
+          "options": [
+            "Igloo",
+            "Burrow",
+            "Aviary",
+            "Den"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Orchard",
+        "mcq": {
+          "sentenceWithBlank": "A piece of enclosed land planted with fruit or nut trees",
+          "options": [
+            "Granary",
+            "Vineyard",
+            "Arboretum",
+            "Orchard"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Vineyard",
+        "mcq": {
+          "sentenceWithBlank": "A plantation of grapevines grown for fruit or winemaking",
+          "options": [
+            "Orchard",
+            "Granary",
+            "Vineyard",
+            "Nursery"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Granary",
+        "mcq": {
+          "sentenceWithBlank": "A place to keep grains",
+          "options": [
+            "Store room",
+            "Storage",
+            "Granary",
+            "Pantry"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Abattoir / Slaughterhouse",
+        "mcq": {
+          "sentenceWithBlank": "A facility or building where animals are killed for meat",
+          "options": [
+            "Foundry",
+            "Crematorium",
+            "Tannery",
+            "Abattoir / Slaughterhouse"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Mint",
+        "mcq": {
+          "sentenceWithBlank": "The place where money is coined is _____.",
+          "options": [
+            "Pen",
+            "Quarry",
+            "Mint",
+            "Laboratory"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Observatory",
+        "mcq": {
+          "sentenceWithBlank": "A building equipped with telescopes for studying stars and weather",
+          "options": [
+            "Archives",
+            "Planetarium",
+            "Observatory",
+            "Laboratory"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Planetarium",
+        "mcq": {
+          "sentenceWithBlank": "A domed theatre where images of stars and celestial bodies are projected overhead",
+          "options": [
+            "Amphitheatre",
+            "Planetarium",
+            "Auditorium",
+            "Observatory"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Archives",
+        "mcq": {
+          "sentenceWithBlank": "A repository where historical public records and manuscripts are preserved",
+          "options": [
+            "Archives",
+            "Treasury",
+            "Museum",
+            "Library"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Sanatorium",
+        "mcq": {
+          "sentenceWithBlank": "An institution in a healthy climate for treating chronic patients",
+          "options": [
+            "Hospice",
+            "Infirmary",
+            "Dispensary",
+            "Sanatorium"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Sanctuary",
+        "mcq": {
+          "sentenceWithBlank": "A protected reserve where wildlife cannot be hunted, or a place of safety",
+          "options": [
+            "Menagerie",
+            "Penitentiary",
+            "Cantonment",
+            "Sanctuary"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Cemetery",
+        "mcq": {
+          "sentenceWithBlank": "A large burial ground for the dead, especially apart from a church",
+          "options": [
+            "Mortuary",
+            "Cemetery",
+            "Crematorium",
+            "Catacombs"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Mortuary / Morgue",
+        "mcq": {
+          "sentenceWithBlank": "A refrigerated building or room where dead bodies are kept before burial",
+          "options": [
+            "Crypt",
+            "Crematorium",
+            "Mortuary / Morgue",
+            "Cemetery"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Crematorium",
+        "mcq": {
+          "sentenceWithBlank": "A building equipped with furnaces where dead bodies are reduced to ashes",
+          "options": [
+            "Cemetery",
+            "Crematorium",
+            "Morgue",
+            "Crypt"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Crypt",
+        "mcq": {
+          "sentenceWithBlank": "An underground stone vault beneath a church used as a burial chamber",
+          "options": [
+            "Crypt",
+            "Morgue",
+            "Crematorium",
+            "Cellar"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Catacombs",
+        "mcq": {
+          "sentenceWithBlank": "An underground network of tunnels and galleries used for burying the dead",
+          "options": [
+            "Catacombs",
+            "Burrow",
+            "Warren",
+            "Cellar"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Arsenal / Armoury",
+        "mcq": {
+          "sentenceWithBlank": "A secure depot where weapons and ammunition are stored or made",
+          "options": [
+            "Dockyard",
+            "Arsenal / Armoury",
+            "Barracks",
+            "Cantonment"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Hangar",
+        "mcq": {
+          "sentenceWithBlank": "A place for keeping aeroplanes is called _____.",
+          "options": [
+            "Hangar",
+            "Terminal",
+            "Harbour",
+            "Stable"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Asylum",
+        "mcq": {
+          "sentenceWithBlank": "A place that provides refuge",
+          "options": [
+            "Asylum",
+            "Sanatorium",
+            "Shelter",
+            "Orphanage"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Utopia",
+        "mcq": {
+          "sentenceWithBlank": "A place where everything is perfect",
+          "options": [
+            "Platoon",
+            "Cosmos",
+            "Utopia",
+            "Utilitarian"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Elysium",
+        "mcq": {
+          "sentenceWithBlank": "A place of ideal peace and happiness",
+          "options": [
+            "Asylum",
+            "Utopia",
+            "El Dorado",
+            "Elysium"
+          ],
+          "correctIndex": 3
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Aerie / Eyrie",
+        "mcq": {
+          "sentenceWithBlank": "A large nest of an eagle or bird of prey built high on a cliff",
+          "options": [
+            "Aerie / Eyrie",
+            "Aviary",
+            "Burrow",
+            "Dray"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Dray",
+        "mcq": {
+          "sentenceWithBlank": "A squirrel's nest built of twigs high in tree branches",
+          "options": [
+            "Dray",
+            "Hutch",
+            "Aerie",
+            "Burrow"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Burrow",
+        "mcq": {
+          "sentenceWithBlank": "An underground tunnel dug by a rabbit or fox as a dwelling",
+          "options": [
+            "Sty",
+            "Den",
+            "Dray",
+            "Burrow"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Warren",
+        "mcq": {
+          "sentenceWithBlank": "A connected network of underground tunnels where wild rabbits breed",
+          "options": [
+            "Kennel",
+            "Aerie",
+            "Pen",
+            "Warren"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Pen",
+        "mcq": {
+          "sentenceWithBlank": "A small fenced enclosure in which sheep or farm animals are confined",
+          "options": [
+            "Pen",
+            "Aerie",
+            "Dray",
+            "Hutch"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Tannery",
+        "mcq": {
+          "sentenceWithBlank": "A workshop where animal hides are treated and converted into leather",
+          "options": [
+            "Tannery",
+            "Foundry",
+            "Distillery",
+            "Quarry"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Foundry",
+        "mcq": {
+          "sentenceWithBlank": "A factory where metals or glass are melted and cast into moulds",
+          "options": [
+            "Foundry",
+            "Kiln",
+            "Tannery",
+            "Brewery"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Distillery",
+        "mcq": {
+          "sentenceWithBlank": "A plant where alcoholic spirits or essences are purified by heating and condensation",
+          "options": [
+            "Tannery",
+            "Foundry",
+            "Brewery",
+            "Distillery"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Brewery",
+        "mcq": {
+          "sentenceWithBlank": "A commercial establishment where beer and malt liquor are fermented and made",
+          "options": [
+            "Bakery",
+            "Dairy",
+            "Distillery",
+            "Brewery"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Kiln",
+        "mcq": {
+          "sentenceWithBlank": "A high-temperature oven used for baking bricks, pottery, or lime",
+          "options": [
+            "Quarry",
+            "Kiln",
+            "Silo",
+            "Foundry"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Quay",
+        "mcq": {
+          "sentenceWithBlank": "A solid stone or concrete platform beside water where ships load and unload",
+          "options": [
+            "Quay",
+            "Reservoir",
+            "Quarry",
+            "Hangar"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Dockyard",
+        "mcq": {
+          "sentenceWithBlank": "An enclosed shoreline area with dry docks where ships are built and repaired",
+          "options": [
+            "Arsenal",
+            "Hangar",
+            "Dockyard",
+            "Foundry"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Quarry",
+        "mcq": {
+          "sentenceWithBlank": "An open excavation pit from which stone, slate, or sand is extracted",
+          "options": [
+            "Quay",
+            "Kiln",
+            "Cellar",
+            "Quarry"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Silo",
+        "mcq": {
+          "sentenceWithBlank": "A tall cylindrical tower on a farm used for storing bulk grain or silage",
+          "options": [
+            "Kiln",
+            "Silo",
+            "Pantry",
+            "Cellar"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Arboretum",
+        "mcq": {
+          "sentenceWithBlank": "A botanical garden devoted specifically to planting and studying trees",
+          "options": [
+            "Nursery",
+            "Arboretum",
+            "Orchard",
+            "Vineyard"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Archipelago",
+        "mcq": {
+          "sentenceWithBlank": "Many islands make up a/an _____.",
+          "options": [
+            "Isle",
+            "Archipelago",
+            "Peninsula",
+            "Continent"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Isthmus",
+        "mcq": {
+          "sentenceWithBlank": "A narrow strip of land with sea on both sides connecting two larger landmasses",
+          "options": [
+            "Archipelago",
+            "Isthmus",
+            "Hinterland",
+            "Peninsula"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Peninsula",
+        "mcq": {
+          "sentenceWithBlank": "A large piece of land surrounded by water on three sides",
+          "options": [
+            "Peninsula",
+            "Island",
+            "Isthmus",
+            "Archipelago"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Hinterland",
+        "mcq": {
+          "sentenceWithBlank": "Parts of a country behind the coast or a river's banks",
+          "options": [
+            "Swamps",
+            "Archipelago",
+            "Hinterland",
+            "Isthmus"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "El Dorado",
+        "mcq": {
+          "sentenceWithBlank": "A legendary place of fabulous gold, wealth, and boundless opportunity",
+          "options": [
+            "Hinterland",
+            "Utopia",
+            "Elysium",
+            "El Dorado"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Cantonment",
+        "mcq": {
+          "sentenceWithBlank": "A permanent military station where troops are quartered and trained",
+          "options": [
+            "Monastery",
+            "Sanatorium",
+            "Penitentiary",
+            "Cantonment"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Barracks",
+        "mcq": {
+          "sentenceWithBlank": "A building or complex used specifically to house soldiers",
+          "options": [
+            "Barracks",
+            "Dormitory",
+            "Penitentiary",
+            "Refectory"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Convent / Monastery",
+        "mcq": {
+          "sentenceWithBlank": "A residential community where nuns or monks live under religious vows",
+          "options": [
+            "Cantonment",
+            "Convent / Monastery",
+            "Orphanage",
+            "Infirmary"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Penitentiary",
+        "mcq": {
+          "sentenceWithBlank": "A high-security prison for persons convicted of serious crimes",
+          "options": [
+            "Asylum",
+            "Infirmary",
+            "Penitentiary",
+            "Cantonment"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Refectory",
+        "mcq": {
+          "sentenceWithBlank": "A communal dining hall in a college, school, or monastery",
+          "options": [
+            "Refectory",
+            "Pantry",
+            "Dormitory",
+            "Auditorium"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Hospice",
+        "mcq": {
+          "sentenceWithBlank": "A specialized care home providing comfort for terminally ill patients",
+          "options": [
+            "Crèche",
+            "Dispensary",
+            "Orphanage",
+            "Hospice"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Infirmary",
+        "mcq": {
+          "sentenceWithBlank": "A small hospital or medical wing inside a school or large institution",
+          "options": [
+            "Infirmary",
+            "Dormitory",
+            "Dispensary",
+            "Refectory"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Dispensary",
+        "mcq": {
+          "sentenceWithBlank": "A room or clinic where medicines are prepared and given to patients",
+          "options": [
+            "Laboratory",
+            "Dispensary",
+            "Dormitory",
+            "Pantry"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Crèche",
+        "mcq": {
+          "sentenceWithBlank": "A daytime nursery where babies and young children are cared for",
+          "options": [
+            "Orphanage",
+            "Infirmary",
+            "Crèche",
+            "Dormitory"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Domicile",
+        "mcq": {
+          "sentenceWithBlank": "A person's fixed, permanent legal home or country of residence",
+          "options": [
+            "Hinterland",
+            "Edifice",
+            "Domicile",
+            "Dormitory"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Amphitheatre",
+        "mcq": {
+          "sentenceWithBlank": "An open-air circular venue with rising tiers of seats around a central stage",
+          "options": [
+            "Gymnasium",
+            "Amphitheatre",
+            "Auditorium",
+            "Planetarium"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Edifice",
+        "mcq": {
+          "sentenceWithBlank": "A large, imposing building such as a palace, museum, or cathedral",
+          "options": [
+            "Emporium",
+            "Domicile",
+            "Arsenal",
+            "Edifice"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Treasury",
+        "mcq": {
+          "sentenceWithBlank": "A government department or vault where state funds and revenue are kept",
+          "options": [
+            "Mint",
+            "Archives",
+            "Treasury",
+            "Emporium"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Emporium",
+        "mcq": {
+          "sentenceWithBlank": "A large commercial store or market hall selling a wide variety of goods",
+          "options": [
+            "Warehouse",
+            "Boutique",
+            "Granary",
+            "Emporium"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Greenhouse / Conservatory",
+        "mcq": {
+          "sentenceWithBlank": "A glass-walled structure where delicate plants are grown in controlled warmth",
+          "options": [
+            "Orchard",
+            "Arboretum",
+            "Greenhouse / Conservatory",
+            "Vineyard"
+          ],
+          "correctIndex": 2
+        }
+      }
+    ],
+    "3": [
+      {
+        "headword": "Bakery",
+        "mcq": {
+          "sentenceWithBlank": "A place where bread, cakes, and pastries are made and sold",
+          "options": [
+            "Pantry",
+            "Bakery",
+            "Brewery",
+            "Dairy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Dairy",
+        "mcq": {
+          "sentenceWithBlank": "A building or farm for processing milk, butter, and cheese",
+          "options": [
+            "Granary",
+            "Pantry",
+            "Dairy",
+            "Bakery"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Pantry",
+        "mcq": {
+          "sentenceWithBlank": "A small cool room beside a kitchen where dry food and provisions are stored",
+          "options": [
+            "Pantry",
+            "Wardrobe",
+            "Cellar",
+            "Scullery"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Scullery",
+        "mcq": {
+          "sentenceWithBlank": "A small utility room beside a kitchen where dishes are washed",
+          "options": [
+            "Laundry",
+            "Scullery",
+            "Cellar",
+            "Pantry"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Cellar",
+        "mcq": {
+          "sentenceWithBlank": "An underground room beneath a building used for storing wine or supplies",
+          "options": [
+            "Pantry",
+            "Scullery",
+            "Cellar",
+            "Crypt"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Garage",
+        "mcq": {
+          "sentenceWithBlank": "A building or covered space for parking or repairing motor vehicles",
+          "options": [
+            "Depot",
+            "Garage",
+            "Dockyard",
+            "Hangar"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Laundry",
+        "mcq": {
+          "sentenceWithBlank": "A room or commercial shop where clothes and linens are washed and ironed",
+          "options": [
+            "Cloakroom",
+            "Wardrobe",
+            "Scullery",
+            "Laundry"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Cloakroom",
+        "mcq": {
+          "sentenceWithBlank": "A room in a station or theatre where coats and bags may be left temporarily",
+          "options": [
+            "Pantry",
+            "Lavatory",
+            "Wardrobe",
+            "Cloakroom"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Wardrobe",
+        "mcq": {
+          "sentenceWithBlank": "A tall cupboard or room where clothes are hung and stored",
+          "options": [
+            "Pantry",
+            "Wardrobe",
+            "Cloakroom",
+            "Cellar"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Lavatory",
+        "mcq": {
+          "sentenceWithBlank": "A room equipped with toilet and washing facilities",
+          "options": [
+            "Lavatory",
+            "Scullery",
+            "Laundry",
+            "Cloakroom"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Library",
+        "mcq": {
+          "sentenceWithBlank": "A building or room containing collections of books for reading or borrowing",
+          "options": [
+            "Library",
+            "Museum",
+            "Archives",
+            "Bookstore"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Museum",
+        "mcq": {
+          "sentenceWithBlank": "A building where historical, scientific, or artistic objects are exhibited",
+          "options": [
+            "Observatory",
+            "Museum",
+            "Library",
+            "Archives"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Laboratory",
+        "mcq": {
+          "sentenceWithBlank": "A room or building equipped for scientific experiments and testing",
+          "options": [
+            "Observatory",
+            "Studio",
+            "Laboratory",
+            "Dispensary"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Auditorium",
+        "mcq": {
+          "sentenceWithBlank": "The large hall of a theatre or public building where an audience sits",
+          "options": [
+            "Amphitheatre",
+            "Gymnasium",
+            "Refectory",
+            "Auditorium"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Studio",
+        "mcq": {
+          "sentenceWithBlank": "A workroom where an artist, photographer, or film crew produces work",
+          "options": [
+            "Laboratory",
+            "Gallery",
+            "Studio",
+            "Foundry"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Kindergarten",
+        "mcq": {
+          "sentenceWithBlank": "A preschool for young children aged roughly three to six",
+          "options": [
+            "Orphanage",
+            "Infirmary",
+            "Kindergarten",
+            "Dormitory"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Dormitory",
+        "mcq": {
+          "sentenceWithBlank": "A residential hall containing many beds for students or travellers",
+          "options": [
+            "Infirmary",
+            "Refectory",
+            "Dormitory",
+            "Barracks"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Orphanage",
+        "mcq": {
+          "sentenceWithBlank": "A residential institution for the care and schooling of parentless children",
+          "options": [
+            "Asylum",
+            "Sanatorium",
+            "Orphanage",
+            "Kindergarten"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Gymnasium",
+        "mcq": {
+          "sentenceWithBlank": "A hall equipped for physical exercise, athletics, and indoor sports",
+          "options": [
+            "Pitch",
+            "Gymnasium",
+            "Stadium",
+            "Auditorium"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pitch",
+        "mcq": {
+          "sentenceWithBlank": "The marked grassy playing field for cricket, football, or rugby",
+          "options": [
+            "Gymnasium",
+            "Court",
+            "Pitch",
+            "Arena"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Boutique",
+        "mcq": {
+          "sentenceWithBlank": "A small shop that sells fashionable clothes, cosmetics etc.",
+          "options": [
+            "Stall",
+            "Store",
+            "Boutique",
+            "Booth"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Resort",
+        "mcq": {
+          "sentenceWithBlank": "A place frequented by people for holidays, relaxation, or health recovery",
+          "options": [
+            "Sanatorium",
+            "Refuge",
+            "Asylum",
+            "Resort"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Cockpit",
+        "mcq": {
+          "sentenceWithBlank": "The enclosed compartment in an aircraft where the pilot sits and steers",
+          "options": [
+            "Hangar",
+            "Deck",
+            "Cabin",
+            "Cockpit"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Reservoir",
+        "mcq": {
+          "sentenceWithBlank": "A large natural or artificial lake used to store water supply",
+          "options": [
+            "Quarry",
+            "Estuary",
+            "Reservoir",
+            "Aquarium"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Habitat",
+        "mcq": {
+          "sentenceWithBlank": "The natural home or ecological environment of an animal or plant",
+          "options": [
+            "Arboretum",
+            "Menagerie",
+            "Sanctuary",
+            "Habitat"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Igloo",
+        "mcq": {
+          "sentenceWithBlank": "A dome-shaped winter shelter built from blocks of packed snow",
+          "options": [
+            "Burrow",
+            "Hutch",
+            "Igloo",
+            "Cabin"
+          ],
+          "correctIndex": 2
+        }
+      }
+    ]
+  }
+}

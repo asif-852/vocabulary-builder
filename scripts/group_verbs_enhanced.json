@@ -1,11 +1,11 @@
 {
   "metadata": {
     "title": "Group Verbs & Phrasal Verbs — Enhanced Edition",
-    "totalEntries": 1266,
-    "totalSenses": 1810,
-    "multiSenseEntries": 406,
+    "totalEntries": 1279,
+    "totalSenses": 1824,
+    "multiSenseEntries": 407,
     "coreExamEntries": 300,
-    "newlyAddedEntries": 966,
+    "newlyAddedEntries": 979,
     "majorVerbFamilies": 120
   },
   "entries": [
@@ -292,6 +292,19 @@
       "isCoreExam": false
     },
     {
+      "headword": "Ask about",
+      "baseVerb": "ask",
+      "letter": "A",
+      "senses": [
+        {
+          "meaningEn": "Inquire about someone's health, news, or a particular topic",
+          "meaningBn": "কারও কুশল বা কোনো নির্দিষ্ট বিষয়ে খোঁজখবর নেওয়া",
+          "example": "Several relatives called to ask about my grandmother's recovery after surgery."
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
       "headword": "Ask after",
       "baseVerb": "ask",
       "letter": "A",
@@ -305,6 +318,19 @@
       "isCoreExam": false
     },
     {
+      "headword": "Ask along",
+      "baseVerb": "ask",
+      "letter": "A",
+      "senses": [
+        {
+          "meaningEn": "Invite someone to come with you to an event or place",
+          "meaningBn": "কাউকে নিজের সাথে কোনো অনুষ্ঠান বা জায়গায় যাওয়ার আমন্ত্রণ জানানো",
+          "example": "We decided to ask our new neighbor along to the community picnic on Saturday."
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
       "headword": "Ask around",
       "baseVerb": "ask",
       "letter": "A",
@@ -313,6 +339,19 @@
           "meaningEn": "Ask several people to find information, help, or recommendations",
           "meaningBn": "তথ্য বা পরামর্শ পাওয়ার জন্য আশপাশের কয়েকজনের কাছে খোঁজখবর নেওয়া",
           "example": "I will ask around at work to see if anyone knows a reliable electrician."
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
+      "headword": "Ask back",
+      "baseVerb": "ask",
+      "letter": "A",
+      "senses": [
+        {
+          "meaningEn": "Invite someone to return to a home, office, or second interview",
+          "meaningBn": "কাউকে পুনরায় বাড়িতে, দপ্তরে বা দ্বিতীয় সাক্ষাৎকারে ফিরে আসার আমন্ত্রণ জানানো",
+          "example": "The hiring panel was impressed enough to ask three finalists back for a second interview."
         }
       ],
       "isCoreExam": false
@@ -344,6 +383,19 @@
           "meaningEn": "Invite someone standing at the door to come inside",
           "meaningBn": "দরজায় দাঁড়ানো কাউকে ঘরের ভেতরে আসতে অনুরোধ করা",
           "example": "Do not leave the courier waiting in the rain; ask him in for a moment."
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
+      "headword": "Ask of",
+      "baseVerb": "ask",
+      "letter": "A",
+      "senses": [
+        {
+          "meaningEn": "Expect or request something, such as effort or help, from someone",
+          "meaningBn": "কারও কাছ থেকে কোনো সাহায্য, দায়িত্ব বা প্রচেষ্টা প্রত্যাশা বা দাবি করা",
+          "example": "She felt the board was asking too much of the small volunteer team."
         }
       ],
       "isCoreExam": false
@@ -1133,6 +1185,19 @@
         }
       ],
       "isCoreExam": true
+    },
+    {
+      "headword": "Break even",
+      "baseVerb": "break",
+      "letter": "B",
+      "senses": [
+        {
+          "meaningEn": "Neither make a financial profit nor suffer a loss",
+          "meaningBn": "লাভ বা লোকসান কোনোটিই না হয়ে আয়-ব্যয় সমান হওয়া",
+          "example": "Most new neighborhood cafes take at least eighteen months just to break even."
+        }
+      ],
+      "isCoreExam": false
     },
     {
       "headword": "Break forth",
@@ -2048,6 +2113,19 @@
       "isCoreExam": true
     },
     {
+      "headword": "Carry back",
+      "baseVerb": "carry",
+      "letter": "C",
+      "senses": [
+        {
+          "meaningEn": "Remind someone vividly of an earlier time or memory",
+          "meaningBn": "কাউকে অতীতের কোনো সময় বা স্মৃতির কথা গভীরভাবে মনে করিয়ে দেওয়া",
+          "example": "The smell of monsoon rain on dry soil always carries her back to her childhood village."
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
       "headword": "Carry forward",
       "baseVerb": "carry",
       "letter": "C",
@@ -2144,6 +2222,19 @@
         }
       ],
       "isCoreExam": true
+    },
+    {
+      "headword": "Carry weight",
+      "baseVerb": "carry",
+      "letter": "C",
+      "senses": [
+        {
+          "meaningEn": "Have serious influence, authority, or persuasive force",
+          "meaningBn": "বিশেষ গুরুত্ব, প্রভাব বা গ্রহণযোগ্যতা থাকা",
+          "example": "Recommendations from veteran researchers usually carry weight with the grant committee."
+        }
+      ],
+      "isCoreExam": false
     },
     {
       "headword": "Carry with",
@@ -3044,6 +3135,19 @@
         }
       ],
       "isCoreExam": true
+    },
+    {
+      "headword": "Come down to",
+      "baseVerb": "come",
+      "letter": "C",
+      "senses": [
+        {
+          "meaningEn": "Depend essentially on or be reduced to the central issue",
+          "meaningBn": "মূল বিষয়ে বা প্রধান শর্তের ওপর এসে দাঁড়ানো",
+          "example": "In the end, choosing between the two job offers comes down to daily commute time."
+        }
+      ],
+      "isCoreExam": false
     },
     {
       "headword": "Come down with",
@@ -5431,6 +5535,19 @@
       "isCoreExam": true
     },
     {
+      "headword": "Fall under",
+      "baseVerb": "fall",
+      "letter": "F",
+      "senses": [
+        {
+          "meaningEn": "Belong to a particular category, authority, or influence",
+          "meaningBn": "কোনো নির্দিষ্ট শ্রেণি, নিয়ম, ক্ষমতা বা প্রভাবের অধীনে পড়া",
+          "example": "Freshwater fisheries research falls under the jurisdiction of the agriculture ministry."
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
       "headword": "Fan out",
       "baseVerb": "fan",
       "letter": "F",
@@ -6671,6 +6788,24 @@
       "isCoreExam": true
     },
     {
+      "headword": "Get up to",
+      "baseVerb": "get",
+      "letter": "G",
+      "senses": [
+        {
+          "meaningEn": "Do something, especially something mischievous, secret, or busy",
+          "meaningBn": "(সাধারণত দুষ্টুমি, গোপন বা ব্যস্ত) কোনো কাজ করা বা ঘটানো",
+          "example": "Parents always wonder what their quiet children get up to in the attic."
+        },
+        {
+          "meaningEn": "Reach a particular page, stage, level, or point in an activity",
+          "meaningBn": "কোনো বই, কাজ বা কার্যক্রমের নির্দিষ্ট পৃষ্ঠা, পর্যায় বা স্তরে পৌঁছানো",
+          "example": "How far did the history class get up to before the midterm break?"
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
       "headword": "Give away",
       "baseVerb": "give",
       "letter": "G",
@@ -6800,6 +6935,32 @@
         }
       ],
       "isCoreExam": true
+    },
+    {
+      "headword": "Give over to",
+      "baseVerb": "give",
+      "letter": "G",
+      "senses": [
+        {
+          "meaningEn": "Devote or dedicate time, space, or effort to a particular purpose",
+          "meaningBn": "কোনো নির্দিষ্ট কাজে বা উদ্দেশ্যে সময়, স্থান বা মনোযোগ উৎসর্গ করা",
+          "example": "The entire top floor of the museum is given over to medieval manuscripts."
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
+      "headword": "Give rise to",
+      "baseVerb": "give",
+      "letter": "G",
+      "senses": [
+        {
+          "meaningEn": "Cause something to happen, emerge, or exist",
+          "meaningBn": "কোনো ঘটনা, পরিস্থিতি বা ধারণার উদ্ভব বা সৃষ্টি ঘটানো",
+          "example": "Unclear communication from management gave rise to rumors of imminent layoffs."
+        }
+      ],
+      "isCoreExam": false
     },
     {
       "headword": "Give up",
@@ -13190,6 +13351,19 @@
         }
       ],
       "isCoreExam": true
+    },
+    {
+      "headword": "Run for",
+      "baseVerb": "run",
+      "letter": "R",
+      "senses": [
+        {
+          "meaningEn": "Compete as a candidate in an election or race for office",
+          "meaningBn": "কোনো নির্বাচন বা পদের জন্য প্রার্থী হিসেবে প্রতিদ্বন্দ্বিতা করা",
+          "example": "After years on the city council, she decided to run for mayor this autumn."
+        }
+      ],
+      "isCoreExam": false
     },
     {
       "headword": "Run into",

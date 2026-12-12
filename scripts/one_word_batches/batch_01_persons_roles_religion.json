@@ -1,0 +1,1092 @@
+{
+  "groups": [
+    {
+      "id": "persons_roles",
+      "order": 1,
+      "title": "Persons: Professions, Occupations & Specialists",
+      "shortTitle": "Professions & Specialists",
+      "subtitle": "Trades, academic callings, civic roles, and skilled practitioners",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Actuary",
+          "pos": "n.",
+          "definition": "A statistician who calculates financial risks and insurance premiums",
+          "meaningBn": "বীমা ও আর্থিক ঝুঁকি বিশ্লেষক বা গণনাকারী",
+          "example": "The insurance firm hired an experienced actuary to revise its pension tables.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Advocate",
+          "pos": "n.",
+          "definition": "One who takes up the legal profession or pleads cases for others in court",
+          "meaningBn": "উকিল বা আইনজীবী",
+          "example": "The senior advocate presented compelling evidence before the appellate bench.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ambassador",
+          "pos": "n.",
+          "definition": "A high-ranking diplomat sent by a government to represent it in another country",
+          "meaningBn": "রাষ্ট্রদূত বা কূটনৈতিক প্রতিনিধি",
+          "example": "The newly appointed ambassador presented her credentials to the foreign ministry.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Anthropologist",
+          "pos": "n.",
+          "definition": "One who studies human societies, cultures, and the evolution of mankind",
+          "meaningBn": "নৃবিজ্ঞানী",
+          "example": "The anthropologist spent three years documenting oral traditions in the highlands.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Arbitrator",
+          "pos": "n.",
+          "definition": "An independent person chosen by two disputing parties to settle a disagreement",
+          "meaningBn": "দুই পক্ষের বিরোধ নিষ্পত্তিকারী বা সালিশকারী",
+          "example": "Both the union and management agreed to abide by the arbitrator's final ruling.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Archaeologist",
+          "pos": "n.",
+          "definition": "One who studies ancient societies by excavating buildings, tools, and relics",
+          "meaningBn": "প্রত্নতত্ত্ববিদ",
+          "example": "The archaeologist uncovered fourth-century pottery beneath the ruined temple wall.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Archer",
+          "pos": "n.",
+          "definition": "One who shoots with a bow and arrows",
+          "meaningBn": "ধনুর্বিদ বা তীরন্দাজ",
+          "example": "The skilled archer hit the centre of the target despite the strong crosswind.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Architect",
+          "pos": "n.",
+          "definition": "One who plans and draws the designs of buildings and oversees construction",
+          "meaningBn": "স্থপতি",
+          "example": "The architect designed a sunlit library powered entirely by rooftop solar panels.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Astrologer",
+          "pos": "n.",
+          "definition": "One who claims to foretell events or human destiny by the positions of stars and planets",
+          "meaningBn": "জ্যোতিষী বা ভাগ্যগণনাকারী",
+          "example": "In ancient royal courts, the astrologer was consulted before setting dates for expeditions.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Astronomer",
+          "pos": "n.",
+          "definition": "A scientist who studies stars, planets, and other heavenly bodies",
+          "meaningBn": "জ্যোতির্বিদ বা মহাকাশবিজ্ঞানী",
+          "example": "Using the observatory telescope, the astronomer tracked the comet across the northern sky.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Auctioneer",
+          "pos": "n.",
+          "definition": "One who conducts public sales by inviting bids and selling to the highest bidder",
+          "meaningBn": "নিলামকারী",
+          "example": "The auctioneer brought down his gavel after the rare manuscript reached its record bid.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Author",
+          "pos": "n.",
+          "definition": "One who writes books, articles, or literary works",
+          "meaningBn": "লেখক বা গ্রন্থকার",
+          "example": "The author signed copies of her historical novel for readers after the lecture.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Butcher",
+          "pos": "n.",
+          "definition": "One who slaughters animals or prepares and sells meat",
+          "meaningBn": "কসাই বা মাংস বিক্রেতা",
+          "example": "We stopped by the neighbourhood butcher to buy fresh cuts for the weekend feast.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Calligrapher",
+          "pos": "n.",
+          "definition": "One who practises decorative handwriting as a refined visual art",
+          "meaningBn": "চারুলিপিকার বা সুন্দর হস্তাক্ষরশিল্পী",
+          "example": "The master calligrapher inscribed the ceremonial certificate with a reed pen.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Carpenter",
+          "pos": "n.",
+          "definition": "One who makes and repairs wooden structures and furniture",
+          "meaningBn": "ছুতার মিস্ত্রি বা কাঠমিস্ত্রি",
+          "example": "The carpenter fitted custom teak bookshelves along the entire study wall.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Cartographer",
+          "pos": "n.",
+          "definition": "One who draws or produces maps and charts",
+          "meaningBn": "মানচিত্রকর",
+          "example": "Early maritime cartographers relied on compass bearings and sailors' logs to chart coastlines.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Chauffeur",
+          "pos": "n.",
+          "definition": "A person employed to drive a private or hired motor car",
+          "meaningBn": "বেতনভুক্ত ব্যক্তিগত গাড়িচালক",
+          "example": "The diplomat's chauffeur waited outside the summit hall until the talks concluded.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Choreographer",
+          "pos": "n.",
+          "definition": "One who composes and directs the sequence of steps and movements for a dance",
+          "meaningBn": "নৃত্যপরিচালক বা নৃত্যরচয়িতা",
+          "example": "The choreographer rehearsed the ensemble for weeks ahead of the festival premiere.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Civil Servant",
+          "pos": "n.",
+          "definition": "A person employed in the public administration or government departments",
+          "meaningBn": "সরকারি কর্মকর্তা বা প্রজাতন্ত্রের কর্মচারী",
+          "example": "As a career civil servant, she administered rural infrastructure grants across three districts.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Cobbler",
+          "pos": "n.",
+          "definition": "One who mends and repairs shoes",
+          "meaningBn": "মুচি বা জুতা মেরামতকারী",
+          "example": "The cobbler replaced the worn leather heels on my boots within twenty minutes.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Colleague",
+          "pos": "n.",
+          "definition": "A person with whom one works in the same profession or workplace",
+          "meaningBn": "সহকর্মী",
+          "example": "I consulted a senior colleague before submitting the revised audit report.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Compositor",
+          "pos": "n.",
+          "definition": "One who arranges and sets type for printing in a press",
+          "meaningBn": "মুদ্রণযন্ত্রে অক্ষরবিন্যাসকারী বা কম্পোজিটর",
+          "example": "Before digital typesetting, every newspaper relied on a skilled compositor to lay out pages.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Confectioner",
+          "pos": "n.",
+          "definition": "One who makes and sells sweets, chocolates, and pastries",
+          "meaningBn": "মিষ্টদ্রব্য নির্মাতা বা বিক্রেতা",
+          "example": "The town confectioner is famous for hand-rolled almond pastries during festive seasons.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Conjurer",
+          "pos": "n.",
+          "definition": "A performer who entertains audiences with magic tricks and sleight of hand",
+          "meaningBn": "জাদুকর বা ভেল্কিবাজ",
+          "example": "The children watched in amazement as the conjurer pulled ribbons from an empty hat.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Curator",
+          "pos": "n.",
+          "definition": "A person in charge of a museum, gallery, or special collection",
+          "meaningBn": "জাদুঘর বা সংগ্রহশালার তত্ত্বাবধায়ক",
+          "example": "The museum curator organized a new exhibition featuring medieval terracotta plaques.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Demographer",
+          "pos": "n.",
+          "definition": "A specialist who studies population statistics, births, deaths, and migration",
+          "meaningBn": "জনসংখ্যাতত্ত্ববিদ",
+          "example": "The demographer warned that rapid urban migration would strain municipal water supplies.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Diplomat",
+          "pos": "n.",
+          "definition": "An official representing a country abroad, skilled in international negotiations and tact",
+          "meaningBn": "কূটনৈতিক বা রাষ্ট্রের প্রতিনিধি",
+          "example": "It took a seasoned diplomat to resolve the border trade dispute peacefully.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Drover",
+          "pos": "n.",
+          "definition": "One who deals in cattle or drives herds of livestock from place to place",
+          "meaningBn": "গবাদিপশু ব্যবসায়ী বা পশুপাল চালক",
+          "example": "At dawn the drover guided the herd across the shallow river toward the market.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Druggist",
+          "pos": "n.",
+          "definition": "One who sells medicinal drugs and pharmaceutical preparations",
+          "meaningBn": "ওষুধ বিক্রেতা বা ঔষধব্যবসায়ী",
+          "example": "The local druggist verified the dosage instructions before handing over the prescription.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Entrepreneur",
+          "pos": "n.",
+          "definition": "One who organizes, manages, and assumes the financial risk of a business venture",
+          "meaningBn": "উদ্যোক্তা বা ব্যবসায়িক সংগঠক",
+          "example": "The young entrepreneur launched a logistics platform connecting rural farmers directly with buyers.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Fishmonger",
+          "pos": "n.",
+          "definition": "One who deals in or sells fish for food",
+          "meaningBn": "মৎস্য ব্যবসায়ী বা মাছ বিক্রেতা",
+          "example": "The fishmonger packed fresh river hilsa in crushed ice before opening the stall.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Florist",
+          "pos": "n.",
+          "definition": "One who sells and arranges cut flowers and ornamental plants",
+          "meaningBn": "ফুল বিক্রেতা বা পুষ্পবিক্রেতা",
+          "example": "We ordered a seasonal bouquet of lilies and roses from the corner florist.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Funambulist",
+          "pos": "n.",
+          "definition": "An acrobat who walks or performs tricks on a tightrope",
+          "meaningBn": "দড়িবাজ বা রজ্জু-নর্তক",
+          "example": "Holding a long balancing pole, the funambulist stepped calmly onto the high wire.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Geologist",
+          "pos": "n.",
+          "definition": "A scientist who studies rocks, soil, and the physical formation of the earth",
+          "meaningBn": "ভূতত্ত্ববিদ",
+          "example": "The geologist examined core samples to trace mineral deposits beneath the valley.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Graphologist",
+          "pos": "n.",
+          "definition": "One who analyses handwriting to infer character, personality, or authenticity",
+          "meaningBn": "হস্তাক্ষর বিশ্লেষক বা লিপিবিশারদ",
+          "example": "The court consulted a forensic graphologist to verify whether the signature was genuine.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Greengrocer",
+          "pos": "n.",
+          "definition": "A retailer who sells fresh fruits and vegetables",
+          "meaningBn": "ফলমূল ও শাকসবজি বিক্রেতা",
+          "example": "Our neighbourhood greengrocer always sets aside the ripest mangoes for regular customers.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Hawker",
+          "pos": "n.",
+          "definition": "One who travels about from place to place selling small goods or shouting wares",
+          "meaningBn": "ফেরিওয়ালা",
+          "example": "Every morning a hawker cycles down the lane calling out fresh seasonal fruits.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Invigilator",
+          "pos": "n.",
+          "definition": "A person who supervises candidates during an examination to prevent cheating",
+          "meaningBn": "পরীক্ষাকেন্দ্রের পরিদর্শক বা পর্যবেক্ষক",
+          "example": "The invigilator reminded all candidates to switch off their mobile phones before papers were distributed.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Janitor",
+          "pos": "n.",
+          "definition": "A caretaker employed to look after, clean, and guard a building",
+          "meaningBn": "দারোয়ান বা ভবনের তত্ত্বাবধায়ক",
+          "example": "The school janitor unlocked the main gate an hour before the first bell rang.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Jockey",
+          "pos": "n.",
+          "definition": "A professional rider who rides horses in races",
+          "meaningBn": "ঘোড়দৌড়ের অশ্বারোহী বা জকি",
+          "example": "The veteran jockey timed his final sprint perfectly to win by half a length.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Journalist",
+          "pos": "n.",
+          "definition": "One who investigates, writes, or broadcasts news for newspapers, magazines, or media",
+          "meaningBn": "সাংবাদিক",
+          "example": "The investigative journalist spent months verifying public procurement records.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Juggler",
+          "pos": "n.",
+          "definition": "An entertainer who keeps several objects in motion in the air at the same time",
+          "meaningBn": "হাতের কৌশলে ক্রীড়া প্রদর্শনকারী বা বাজিকর",
+          "example": "The street juggler tossed five brightly painted clubs without dropping a single one.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Lapidary",
+          "pos": "n.",
+          "definition": "A skilled artisan who cuts, polishes, or engraves precious stones and gems",
+          "meaningBn": "রত্নপাথর কাটা ও পালিশের কারিগর",
+          "example": "The lapidary shaped the rough emerald into a luminous oval pendant.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Lexicographer",
+          "pos": "n.",
+          "definition": "A person who writes, compiles, or edits a dictionary",
+          "meaningBn": "অভিধান রচয়িতা বা সংকলক",
+          "example": "Each new edition requires the lexicographer to document evolving usage and fresh loanwords.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Librarian",
+          "pos": "n.",
+          "definition": "A person trained and placed in charge of a library",
+          "meaningBn": "গ্রন্থাগারিক",
+          "example": "The reference librarian helped the researchers locate archival periodicals from the 1950s.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Linguist",
+          "pos": "n.",
+          "definition": "A person skilled in several foreign languages or who studies language scientifically",
+          "meaningBn": "ভাষাবিজ্ঞানী বা বহুভাষাবিদ",
+          "example": "As a trained linguist, he compared grammatical structures across five South Asian languages.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mayor",
+          "pos": "n.",
+          "definition": "The elected head of a city, town council, or municipal corporation",
+          "meaningBn": "পৌরপিতা বা নগরপ্রধান",
+          "example": "The mayor inaugurated the restored riverside promenade at a brief civic ceremony.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mediator",
+          "pos": "n.",
+          "definition": "One who intervenes between disputing sides to help them reach a voluntary agreement",
+          "meaningBn": "মধ্যস্থতাকারী বা সমঝোতাকারী",
+          "example": "With the help of an impartial mediator, the neighbours resolved the boundary issue amicably.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Meteorologist",
+          "pos": "n.",
+          "definition": "A scientist who studies the atmosphere, weather patterns, and weather forecasting",
+          "meaningBn": "আবহাওয়াবিদ",
+          "example": "The chief meteorologist issued an early coastal advisory ahead of the advancing depression.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mimic",
+          "pos": "n.",
+          "definition": "One who imitates the voice, gestures, or mannerisms of another person, often for humour",
+          "meaningBn": "অনুকরণকারী বা ভাঁড়",
+          "example": "He was such a talented mimic that everyone laughed the moment he copied the principal's tone.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Novelist",
+          "pos": "n.",
+          "definition": "One who writes works of long prose fiction or novels",
+          "meaningBn": "ঔপন্যাসিক",
+          "example": "The acclaimed novelist spent a decade researching maritime history for her trilogy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Numismatist",
+          "pos": "n.",
+          "definition": "A person who studies or collects coins, medals, and paper currency",
+          "meaningBn": "মুদ্রাতাত্ত্বিক বা প্রাচীন মুদ্রা সংগ্রাহক",
+          "example": "A keen numismatist can identify a dynasty simply from the mint mark on a silver coin.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ombudsman",
+          "pos": "n.",
+          "definition": "An impartial official appointed to investigate citizens' complaints against public authorities",
+          "meaningBn": "ন্যায়পাল বা প্রশাসনিক অনিয়ম তদন্তকারী কর্মকর্তা",
+          "example": "Citizens may petition the ombudsman when a government agency delays resolving a grievance.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Palaeontologist",
+          "pos": "n.",
+          "definition": "A scientist who studies fossils to understand prehistoric life on earth",
+          "meaningBn": "জীবাশ্মবিজ্ঞানী",
+          "example": "The palaeontologist carefully brushed limestone dust away from the fossilized jawbone.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Palmist",
+          "pos": "n.",
+          "definition": "One who claims to read character or predict the future from lines on the palm",
+          "meaningBn": "হস্তরেখাবিশারদ",
+          "example": "Curious fairgoers lined up outside the tent to have the palmist inspect their hands.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pedagogue",
+          "pos": "n.",
+          "definition": "A teacher or educator, especially one strict or formal in methods",
+          "meaningBn": "শিক্ষক বা শিক্ষাবিদ",
+          "example": "Though strict in grammar drills, the veteran pedagogue inspired deep curiosity in his pupils.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Philatelist",
+          "pos": "n.",
+          "definition": "One who collects and studies postage stamps",
+          "meaningBn": "ডাকটিকিট সংগ্রাহক",
+          "example": "The philatelist stored commemorative stamps from sixty countries inside archival albums.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pilot",
+          "pos": "n.",
+          "definition": "One who operates the flying controls of an aircraft",
+          "meaningBn": "বিমানচালক",
+          "example": "The experienced pilot landed the aircraft smoothly despite dense coastal fog.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Playwright",
+          "pos": "n.",
+          "definition": "One who writes plays for the theatre, radio, or stage",
+          "meaningBn": "নাট্যকার",
+          "example": "The playwright revised the final act after watching the cast's first dress rehearsal.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Plenipotentiary",
+          "pos": "n. / adj.",
+          "definition": "A diplomat or representative invested with full powers to make binding decisions",
+          "meaningBn": "পূর্ণক্ষমতাপ্রাপ্ত কূটনৈতিক প্রতিনিধি",
+          "example": "The treaty was signed by an envoy plenipotentiary empowered to negotiate final terms.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Plumber",
+          "pos": "n.",
+          "definition": "One who fits and repairs water pipes, tanks, and drainage systems",
+          "meaningBn": "কলের মিস্ত্রি বা পাইপ মেরামতকারী",
+          "example": "We called the plumber immediately when the kitchen sink pipe began leaking.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Polyglot",
+          "pos": "n. / adj.",
+          "definition": "A person who knows, speaks, or writes many languages",
+          "meaningBn": "বহুভাষাভাষী বা বহুভাষিক ব্যক্তি",
+          "example": "Working at the international summit required a polyglot fluent in five official languages.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Porter",
+          "pos": "n.",
+          "definition": "One employed to carry luggage or heavy burdens for hire at stations or hotels",
+          "meaningBn": "কুলি বা মালবাহক",
+          "example": "A station porter helped the elderly passengers lift their trunks onto the coach.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Potter",
+          "pos": "n.",
+          "definition": "One who makes earthen pots, bowls, and ceramic vessels from clay",
+          "meaningBn": "কুমোর বা মৃৎশিল্পী",
+          "example": "The village potter shaped wet river clay on a spinning wheel before firing the jars.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Prophet",
+          "pos": "n.",
+          "definition": "One regarded as an inspired teacher or who foretells future events",
+          "meaningBn": "ভবিষ্যদ্বক্তা বা প্রবক্তা",
+          "example": "History later vindicated the economist as a quiet prophet of the banking crisis.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Psephologist",
+          "pos": "n.",
+          "definition": "A political analyst who studies elections, voting patterns, and opinion polls",
+          "meaningBn": "নির্বাচনবিশ্লেষক বা ভোটতত্ত্ববিদ",
+          "example": "The psephologist compared turnout shifts across suburban constituencies over four decades.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Puppeteer",
+          "pos": "n.",
+          "definition": "One who performs with puppets by controlling them with strings or hands",
+          "meaningBn": "পুতুলনাচের শিল্পী বা পুতুল চালনাকারী",
+          "example": "From behind the velvet curtain, the puppeteer brought twelve wooden figures to life.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ringmaster",
+          "pos": "n.",
+          "definition": "A person in charge of directing performances inside a circus ring",
+          "meaningBn": "সার্কাস পরিচালনাকারী",
+          "example": "Wearing a scarlet coat, the ringmaster introduced the trapeze artists to thunderous applause.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sculptor",
+          "pos": "n.",
+          "definition": "An artist who carves stone or wood, or models clay and metal into statues",
+          "meaningBn": "ভাস্কর",
+          "example": "The sculptor spent eight months carving the memorial figure from a single marble block.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Solicitor",
+          "pos": "n.",
+          "definition": "A legal practitioner trained to prepare legal documents and advise clients outside higher courts",
+          "meaningBn": "আইন-পরামর্শদাতা বা মামলা প্রস্তুতকারী আইনজীবী",
+          "example": "You should ask your family solicitor to review the property deed before signing.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sommelier",
+          "pos": "n.",
+          "definition": "A trained beverage steward in a fine restaurant who specializes in wines and pairings",
+          "meaningBn": "রেস্তোরাঁয় পানীয় পরিবেশন ও বাছাই বিশেষজ্ঞ",
+          "example": "The sommelier recommended a light vintage that complemented the grilled sea bass.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Spokesman / Spokesperson",
+          "pos": "n.",
+          "definition": "A person appointed to speak officially on behalf of others or an organization",
+          "meaningBn": "মুখপাত্র",
+          "example": "The ministry spokesperson briefed reporters on the newly approved flood-relief package.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Stenographer",
+          "pos": "n.",
+          "definition": "One employed to write speech rapidly in shorthand and transcribe it",
+          "meaningBn": "সাঁটলিপিকার বা স্টেনোগ্রাফার",
+          "example": "A court stenographer records every question and answer verbatim during the hearing.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Tanner",
+          "pos": "n.",
+          "definition": "One who converts raw animal hides into finished leather",
+          "meaningBn": "চর্মসংস্কারক বা চামড়া পাকা করার কারিগর",
+          "example": "Working with oak bark extracts, the tanner cured the hides until they were supple.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Taxidermist",
+          "pos": "n.",
+          "definition": "One who prepares, stuffs, and mounts the skins of dead animals in lifelike form",
+          "meaningBn": "মৃত প্রাণীর চামড়া সংরক্ষণ ও জীবন্ত রূপদানকারী",
+          "example": "The natural history museum commissioned a taxidermist to restore its antique bird specimens.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Undertaker",
+          "pos": "n.",
+          "definition": "A person whose business is arranging funerals and preparing the dead for burial or cremation",
+          "meaningBn": "অন্ত্যেষ্টিক্রিয়া বা দাফন-সৎকারের ব্যবস্থাপক",
+          "example": "The undertaker coordinated the hearse and floral tributes quietly with the grieving family.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Usurer",
+          "pos": "n.",
+          "definition": "One who lends money at an unreasonably high or illegal rate of interest",
+          "meaningBn": "সুদখোর বা অত্যধিক সুদে ঋণদাতা",
+          "example": "Struggling farmers often fell into ruin after borrowing from an unscrupulous usurer.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Ventriloquist",
+          "pos": "n.",
+          "definition": "An entertainer who can throw their voice so it appears to come from a dummy or elsewhere",
+          "meaningBn": "পেট থেকে বা মুখ না নেড়ে কথা বলার কৌশলী শিল্পী",
+          "example": "The audience could barely see the ventriloquist's lips move while the wooden puppet sang.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Vintner",
+          "pos": "n.",
+          "definition": "One who deals in or makes wine",
+          "meaningBn": "মদ ব্যবসায়ী বা ওয়াইন প্রস্তুতকারক",
+          "example": "The family has worked as respected vintners in the valley for four generations.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Wheelwright",
+          "pos": "n.",
+          "definition": "A craftsman who makes and repairs wooden wheels for carriages and carts",
+          "meaningBn": "চক্রনির্মাতা বা গাড়ির চাকার কারিগর",
+          "example": "Before automobiles arrived, every rural market town needed a skilled wheelwright.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Whistleblower",
+          "pos": "n.",
+          "definition": "An insider who exposes illegal, dishonest, or unsafe activity within an organization",
+          "meaningBn": "প্রতিষ্ঠানের ভেতরের দুর্নীতি বা অনিয়ম ফাঁসকারী",
+          "example": "Stronger legal safeguards were enacted to protect the whistleblower from workplace retaliation.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Witness",
+          "pos": "n.",
+          "definition": "One who sees an event or crime taking place, or gives sworn testimony in court",
+          "meaningBn": "সাক্ষী বা প্রত্যক্ষদর্শী",
+          "example": "An eyewitness stepped forward to confirm the exact colour and licence plate of the car.",
+          "isCoreExam": true
+        }
+      ],
+      "notes": [
+        {
+          "title": "Frequently Confused Pairs: Occupations & Specialists",
+          "body": "Astrologer (predicts fate via stars) vs Astronomer (scientifically studies celestial bodies); Linguist (studies language scientifically or knows several languages) vs Polyglot (speaks many languages); Arbitrator (gives a binding decision) vs Mediator (facilitates voluntary compromise); Philatelist (collects stamps) vs Numismatist (collects coins); Playwright (writes plays — not 'play-write')."
+        }
+      ]
+    },
+    {
+      "id": "religion_belief",
+      "order": 4,
+      "title": "Religious, Philosophical & Belief Terms",
+      "shortTitle": "Religion & Belief",
+      "subtitle": "Concepts of faith, disbelief, sacred spaces, and doctrinal attitudes",
+      "layout": "standard",
+      "entries": [
+        {
+          "headword": "Agnostic",
+          "pos": "n. / adj.",
+          "definition": "One who holds that the existence of God cannot be known or proved with certainty",
+          "meaningBn": "অজ্ঞেয়বাদী বা ঈশ্বরের অস্তিত্ব সম্পর্কে অনিশ্চিত ব্যক্তি",
+          "example": "Unlike a convinced atheist, an agnostic neither affirms nor denies the existence of a deity.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Aisle",
+          "pos": "n.",
+          "definition": "A narrow passage between rows of seats in a church, auditorium, or aircraft",
+          "meaningBn": "গির্জা বা সভাকক্ষের আসনের মাঝখানের সংকীর্ণ পথ",
+          "example": "Guests rose respectfully as the procession moved slowly down the central church aisle.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Altar",
+          "pos": "n.",
+          "definition": "A raised table or platform in a temple or church where sacred offerings or idols are placed",
+          "meaningBn": "বেদি বা উপাসনালয়ের পবিত্র মঞ্চ",
+          "example": "Fresh marigolds and brass oil lamps were arranged neatly upon the stone altar.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Apostate",
+          "pos": "n.",
+          "definition": "One who abandons or renounces their religious faith, principles, or political allegiance",
+          "meaningBn": "স্বধর্মত্যাগী বা মতাদর্শ ত্যাগকারী ব্যক্তি",
+          "example": "Former comrades denounced him as an apostate after he publicly disavowed the movement's creed.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Asceticism",
+          "pos": "n.",
+          "definition": "Severe self-discipline and avoidance of all forms of physical indulgence for spiritual reasons",
+          "meaningBn": "কঠোর সংযম, তপস্যা বা ভোগবিলাস বর্জন",
+          "example": "Monastic asceticism emphasizes simplicity, fasting, and quiet contemplation over material comfort.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Atheist",
+          "pos": "n.",
+          "definition": "One who does not believe in the existence of God or deities",
+          "meaningBn": "নাস্তিক বা ঈশ্বরের অস্তিত্বে অবিশ্বাসী",
+          "example": "As a committed atheist, he grounded his moral philosophy solely in human empathy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Benediction",
+          "pos": "n.",
+          "definition": "The utterance of a formal blessing, especially at the close of a religious service",
+          "meaningBn": "ধর্মীয় আশীর্বাদ বা মঙ্গলকামনা",
+          "example": "The congregation bowed their heads quietly as the elder offered the closing benediction.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Bigot",
+          "pos": "n.",
+          "definition": "One who has narrow, intolerant views and is obstinately devoted to prejudice",
+          "meaningBn": "গোঁড়া ধর্মবিশ্বাসী বা ধর্মান্ধ ও অসহিষ্ণু ব্যক্তি",
+          "example": "No reasonable dialogue is possible with a bigot who refuses to listen to opposing views.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Bigotry / Fanaticism",
+          "pos": "n.",
+          "definition": "Obstinate religious intolerance or uncritical, extreme zealotry",
+          "meaningBn": "ধর্মান্ধতা বা চরম অসহিষ্ণুতা",
+          "example": "Civic education remains one of the surest antidotes to sectarian bigotry and hatred.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Blasphemy",
+          "pos": "n.",
+          "definition": "Irreverent, disrespectful, or abusive speech against God or sacred things",
+          "meaningBn": "ঈশ্বরনিন্দা বা ধর্মবিরোধী অবমাননাকর উক্তি",
+          "example": "The ancient statute prescribed harsh penalties for what authorities deemed public blasphemy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Canonize",
+          "pos": "v.",
+          "definition": "To officially declare a deceased person a saint or admit a work into an authoritative body",
+          "meaningBn": "সাধু বা সন্ত হিসেবে স্বীকৃতি দেওয়া বা প্রামাণ্য হিসেবে গ্রহণ করা",
+          "example": "Centuries after her death, the church voted to canonize the healer for her devotion.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Cassock",
+          "pos": "n.",
+          "definition": "A long, close-fitting ankle-length garment worn by Christian clergy and priests",
+          "meaningBn": "যাজকদের লম্বা আলখিল্লা বা পোশাক",
+          "example": "The parish priest walked across the courtyard in a plain black cassock.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Cloister",
+          "pos": "n.",
+          "definition": "A covered walkway around a monastery courtyard, or secluded monastic life",
+          "meaningBn": "মঠের আচ্ছাদিত বারান্দা বা নির্জন সন্ন্যাসজীবন",
+          "example": "Scholars copied illuminated manuscripts in the quiet stone cloister beside the abbey.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Creed",
+          "pos": "n.",
+          "definition": "A formal system of religious belief or a guiding set of principles",
+          "meaningBn": "ধর্মমত, বিশ্বাস বা মূলনীতি",
+          "example": "The constitution guarantees equal protection to citizens of every faith and creed.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Deism",
+          "pos": "n.",
+          "definition": "Belief in a creator God who made the universe but does not intervene in its natural laws",
+          "meaningBn": "প্রাকৃতিক ঈশ্বরবাদ বা যুক্তিনির্ভর সৃষ্টিতত্ত্ব",
+          "example": "Several Enlightenment thinkers embraced deism, viewing the cosmos like a self-running clock.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Devout",
+          "pos": "adj.",
+          "definition": "Having or showing deep, sincere religious feeling and commitment",
+          "meaningBn": "গভীরভাবে ধার্মিক, ভক্তিপরায়ণ বা একনিষ্ঠ",
+          "example": "Her devout grandmother began every morning with quiet prayer before sunrise.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Dogma",
+          "pos": "n.",
+          "definition": "A principle or set of principles laid down by an authority as incontrovertibly true",
+          "meaningBn": "অপরিবর্তনীয় ধর্মীয় মতবাদ বা গোঁড়া তত্ত্ব",
+          "example": "Scientific inquiry requires testing hypotheses with evidence rather than accepting dogma.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Ecumenical",
+          "pos": "adj.",
+          "definition": "Promoting unity and cooperation among different religious churches or denominations",
+          "meaningBn": "সর্বধর্মীয় বা বিভিন্ন সম্প্রদায়ের ঐক্যকামী",
+          "example": "Leaders from twelve denominations gathered at the annual ecumenical peace service.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Evangelist",
+          "pos": "n.",
+          "definition": "A person who zealously preaches and seeks to convert others to a faith or cause",
+          "meaningBn": "ধর্মপ্রচারক বা কোনো মতের উৎসাহী প্রচারক",
+          "example": "The travelling evangelist addressed large open-air gatherings throughout the region.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Excommunicate",
+          "pos": "v.",
+          "definition": "To officially exclude someone from participation in a religious community",
+          "meaningBn": "ধর্মীয় সমাজ থেকে বহিষ্কার বা সমাজচ্যুত করা",
+          "example": "Medieval councils used the threat to excommunicate rebellious monarchs as political leverage.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Heresy",
+          "pos": "n.",
+          "definition": "Belief or opinion profoundly contrary to orthodox religious doctrine or accepted dogma",
+          "meaningBn": "প্রচলিত ধর্মমতের বিরুদ্ধ বিশ্বাস বা উপধর্ম",
+          "example": "Astronomers who placed the sun at the centre of the system were once accused of heresy.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Heretic",
+          "pos": "n.",
+          "definition": "A person holding religious or doctrinal opinions at odds with established orthodoxy",
+          "meaningBn": "প্রচলিত ধর্মমতবিরোধী বা অপ্রথাগত মতাবলম্বী ব্যক্তি",
+          "example": "The reformer was branded a heretic for translating sacred texts into everyday speech.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Iconoclasm",
+          "pos": "n.",
+          "definition": "The breaking of religious images or the attacking of cherished beliefs and institutions",
+          "meaningBn": "প্রতিমাভঞ্জন বা প্রচলিত প্রথা ও বিশ্বাসের বিরোধিতা",
+          "example": "Critics praised the essay's intellectual iconoclasm for challenging outdated academic myths.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Iconoclast",
+          "pos": "n.",
+          "definition": "One who destroys religious images or boldly challenges traditional beliefs",
+          "meaningBn": "প্রতিমাভঙ্গকারী বা প্রথাভাঙা সংস্কারক",
+          "example": "A fearless iconoclast, the playwright mocked social hypocrisy on stage.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Idolater",
+          "pos": "n.",
+          "definition": "One who worships idols or physical images as gods",
+          "meaningBn": "মূর্তিপূজারী",
+          "example": "Ancient travellers documented the varied rituals practiced by local idolaters.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Idolatry",
+          "pos": "n.",
+          "definition": "The worship of idols or blind, excessive admiration of someone or something",
+          "meaningBn": "মূর্তিপূজা বা অন্ধ ভক্তি",
+          "example": "The philosopher cautioned that blind hero worship can easily slide into modern idolatry.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Infidel",
+          "pos": "n.",
+          "definition": "A disbeliever in religion or one who rejects a particular accepted faith",
+          "meaningBn": "ধর্মে অবিশ্বাসী বা নাস্তিক",
+          "example": "Rival chroniclers routinely dismissed outsiders to their faith as dangerous infidels.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Liturgy",
+          "pos": "n.",
+          "definition": "A prescribed form or set order of public religious worship and rituals",
+          "meaningBn": "উপাসনার নির্ধারিত আচার-অনুষ্ঠান বা স্তোত্রবিধি",
+          "example": "Choral hymns formed a central part of the cathedral's Sunday liturgy.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Monotheism",
+          "pos": "n.",
+          "definition": "The doctrine or belief that there is only one God",
+          "meaningBn": "একেশ্বরবাদ",
+          "example": "Scholars trace the rise of strict monotheism across ancient Near Eastern civilizations.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Monotheist",
+          "pos": "n.",
+          "definition": "One who believes in the existence of a single God",
+          "meaningBn": "একেশ্বরবাদী",
+          "example": "As a devout monotheist, he rejected all forms of polytheistic worship.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Mystic",
+          "pos": "n. / adj.",
+          "definition": "One who seeks direct spiritual union with God through contemplation and prayer",
+          "meaningBn": "মরমী সাধক বা আধ্যাত্মিক মিলনপ্রত্যাশী",
+          "example": "The medieval mystic composed devotional verses celebrating inner light and humility.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Nihilism",
+          "pos": "n.",
+          "definition": "The philosophical rejection of all religious, moral, and traditional values as meaningless",
+          "meaningBn": "শূন্যবাদ বা সকল নৈতিক ও প্রথাগত মূল্যবোধের অস্বীকৃতি",
+          "example": "Post-war literature frequently wrestled with themes of alienation and existential nihilism.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Orthodox",
+          "pos": "adj.",
+          "definition": "Conforming strictly to established, traditional beliefs or accepted doctrine",
+          "meaningBn": "রক্ষণশীল, শাস্ত্রনিষ্ঠ বা প্রচলিত মতানুসারী",
+          "example": "Her bold economic proposals clashed sharply with orthodox treasury policy.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pantheism",
+          "pos": "n.",
+          "definition": "The belief that God is present in all natural things and identical with the universe",
+          "meaningBn": "সর্বেশ্বরবাদ",
+          "example": "Romantic poets often expressed a quiet pantheism, sensing the divine within forests and mountains.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pantheist",
+          "pos": "n.",
+          "definition": "One who believes in all gods or that God exists throughout nature",
+          "meaningBn": "সর্বেশ্বরবাদী",
+          "example": "To a pantheist, every river, star, and living creature reflects a single sacred reality.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pilgrim",
+          "pos": "n.",
+          "definition": "One who undertakes a journey to a holy place for religious devotion",
+          "meaningBn": "তীর্থযাত্রী",
+          "example": "Thousands of weary pilgrims arrived at the shrine before dawn.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Pious",
+          "pos": "adj.",
+          "definition": "Deeply religious and dutiful, or outwardly making a show of virtue",
+          "meaningBn": "ধার্মিক, ধর্মপরায়ণ বা ভক্ত",
+          "example": "Known for her pious character, she quietly funded scholarships for orphaned students.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Polytheism",
+          "pos": "n.",
+          "definition": "The belief in or worship of many gods",
+          "meaningBn": "বহু-ঈশ্বরবাদ বা দেববাদ",
+          "example": "Classical Greek mythology reflects a vivid tradition of ancient polytheism.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Polytheist",
+          "pos": "n.",
+          "definition": "One who believes in or worships many gods and goddesses",
+          "meaningBn": "বহু-ঈশ্বরবাদী বা বহুদেবতায় বিশ্বাসী",
+          "example": "Ancient Roman temples were built by polytheists honouring deities of war, harvest, and sea.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Profane",
+          "pos": "adj. / v.",
+          "definition": "Secular or irreverent toward sacred things; to treat something holy with disrespect",
+          "meaningBn": "অপবিত্র, ধর্মহীন বা পবিত্র বিষয়ের অবমাননাকারী",
+          "example": "Loud commercial stalls outside the monument seemed to profane the solemn atmosphere.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Proselytize",
+          "pos": "v.",
+          "definition": "To attempt to convert someone from one religious faith or belief to another",
+          "meaningBn": "ধর্মান্তরিত করার চেষ্টা করা বা স্বমত প্রচার করা",
+          "example": "Charity volunteers were instructed to assist every flood victim without trying to proselytize.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Pulpit",
+          "pos": "n.",
+          "definition": "A raised enclosed platform in a church from which a preacher delivers a sermon",
+          "meaningBn": "গির্জায় ধর্মোপদেশ দেওয়ার উঁচু মঞ্চ বা প্রচারবেদি",
+          "example": "The minister stepped up to the oak pulpit and spoke on compassion and civic duty.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Renegade",
+          "pos": "n. / adj.",
+          "definition": "One who deserts and betrays a religious faith, party, or set of principles",
+          "meaningBn": "স্বধর্ম বা স্বপক্ষ ত্যাগকারী ও বিশ্বাসঘাতক",
+          "example": "Once a loyal lieutenant, the renegade commander joined the rival faction overnight.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sacrilege",
+          "pos": "n.",
+          "definition": "The violation, theft, or disrespectful misuse of something regarded as sacred",
+          "meaningBn": "পবিত্র বস্তু বা স্থানের অবমাননা বা অপবিত্রকরণ",
+          "example": "Vandalizing centuries-old temple carvings was condemned by the community as utter sacrilege.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Sanctum",
+          "pos": "n.",
+          "definition": "A sacred inner chamber or a private place where one is free from intrusion",
+          "meaningBn": "গর্ভগৃহ, পবিত্র অন্তঃপুর বা একান্ত নিভৃত কক্ষ",
+          "example": "Only senior archivists were permitted inside the inner sanctum housing rare manuscripts.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Scripture",
+          "pos": "n.",
+          "definition": "The sacred writings or holy books of a religion",
+          "meaningBn": "ধর্মগ্রন্থ বা পবিত্র শাস্ত্র",
+          "example": "Philosophers across generations have interpreted ancient scripture in light of ethics and law.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Sermon",
+          "pos": "n.",
+          "definition": "A religious discourse or moral address delivered during worship",
+          "meaningBn": "ধর্মোপদেশ বা নৈতিক ভাষণ",
+          "example": "The Friday sermon urged neighbours to look after elderly residents living alone.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Shrine",
+          "pos": "n.",
+          "definition": "A place regarded as holy because of its associations with a deity, saint, or relic",
+          "meaningBn": "মাজার, পুণ্যস্থান বা পবিত্র স্মৃতিসৌধ",
+          "example": "Travellers left lanterns along the stone steps leading up to the hillside shrine.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Superstition",
+          "pos": "n.",
+          "definition": "An irrational belief in supernatural omens, charms, or luck not based on reason",
+          "meaningBn": "কুসংস্কার বা অযৌক্তিক বিশ্বাস",
+          "example": "Refusing to travel on a particular weekday is merely a lingering superstition.",
+          "isCoreExam": true
+        },
+        {
+          "headword": "Theist",
+          "pos": "n.",
+          "definition": "One who believes in the existence of God or a creator",
+          "meaningBn": "আস্তিক বা ঈশ্বরবিশ্বাসী",
+          "example": "Whether monotheist or polytheist, every theist affirms the reality of divine existence.",
+          "isCoreExam": true
+        }
+      ],
+      "notes": [
+        {
+          "title": "Belief Suffixes & Contrasts",
+          "body": "Theist (believes in God) vs Atheist (rejects God's existence) vs Agnostic (holds God's existence is unknown/unknowable); Monotheist (one God) vs Polytheist (many gods) vs Pantheist (God is in all nature); Apostate / Renegade (abandons faith) vs Heretic (holds unorthodox belief within a faith); Blasphemy (irreverent speech) vs Sacrilege (violating sacred objects or places)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2452 @@
+{
+  "Emigrant / Expatriate": {
+    "sentenceWithBlank": "A person who leaves his or her country to settle in another country",
+    "options": [
+      "Emigrant / Expatriate",
+      "Immigrant",
+      "Foreigner",
+      "Traveller"
+    ],
+    "correctIndex": 0
+  },
+  "Immigrant": {
+    "sentenceWithBlank": "A person who has come to live permanently in a country from his own is called a/an _____.",
+    "options": [
+      "Immigrant",
+      "Emigrant",
+      "Foreigner",
+      "Traveler"
+    ],
+    "correctIndex": 0
+  },
+  "Alien / Foreigner": {
+    "sentenceWithBlank": "One who resides in a country of which he is not a citizen",
+    "options": [
+      "Alien / Foreigner",
+      "Native",
+      "Immigrant",
+      "Prodigal"
+    ],
+    "correctIndex": 0
+  },
+  "Tanner": {
+    "sentenceWithBlank": "One who converts hide into leather is a/an _____.",
+    "options": [
+      "Tanner",
+      "Usurer",
+      "Plumber",
+      "Janitor"
+    ],
+    "correctIndex": 0
+  },
+  "Pedestrian": {
+    "sentenceWithBlank": "One who walks on foot",
+    "options": [
+      "Traveller",
+      "Pedestrian",
+      "Rider",
+      "Omnipotent"
+    ],
+    "correctIndex": 1
+  },
+  "Cobbler": {
+    "sentenceWithBlank": "One who mends shoes is a _____.",
+    "options": [
+      "Carpenter",
+      "Butcher",
+      "Cobbler",
+      "Potter"
+    ],
+    "correctIndex": 2
+  },
+  "Archaeologist": {
+    "sentenceWithBlank": "A person who studies ancient things and relics is a/an _____.",
+    "options": [
+      "Researcher",
+      "Pelican",
+      "Linguist",
+      "Archaeologist"
+    ],
+    "correctIndex": 3
+  },
+  "Florist": {
+    "sentenceWithBlank": "A person who sells flowers",
+    "options": [
+      "Flowerist",
+      "Florist",
+      "Gardener",
+      "Hawker"
+    ],
+    "correctIndex": 1
+  },
+  "Martyr": {
+    "sentenceWithBlank": "One who sacrifices his life for a noble cause",
+    "options": [
+      "Revolutionary",
+      "Martyr",
+      "Patriot",
+      "Soldier"
+    ],
+    "correctIndex": 1
+  },
+  "Misogynist": {
+    "sentenceWithBlank": "One who is the hater of women is a/an _____.",
+    "options": [
+      "Somnambulist",
+      "Imposter",
+      "Misogynist",
+      "Pilgrim"
+    ],
+    "correctIndex": 2
+  },
+  "Astronomer": {
+    "sentenceWithBlank": "One who studies heavenly bodies is called _____.",
+    "options": [
+      "Astrologer",
+      "Astronomer",
+      "Palmist",
+      "Vintner"
+    ],
+    "correctIndex": 1
+  },
+  "Cannibal": {
+    "sentenceWithBlank": "A person who eats human flesh is a _____.",
+    "options": [
+      "Carnivore",
+      "Cobbler",
+      "Cannibal",
+      "Cartographer"
+    ],
+    "correctIndex": 2
+  },
+  "Philanthropist": {
+    "sentenceWithBlank": "One who tries to do good to mankind is a _____.",
+    "options": [
+      "Misogynist",
+      "Misanthropist",
+      "Cosmopolitan",
+      "Philanthropist"
+    ],
+    "correctIndex": 3
+  },
+  "Misanthrope / Misanthropist": {
+    "sentenceWithBlank": "One who hates mankind is a/an _____.",
+    "options": [
+      "Misanthrope / Misanthropist",
+      "Sadist",
+      "Philanthropist",
+      "Atheist"
+    ],
+    "correctIndex": 0
+  },
+  "Iconoclast": {
+    "sentenceWithBlank": "One who breaks images is called _____.",
+    "options": [
+      "Imposter",
+      "Iconoclast",
+      "Cannibal",
+      "Aviary"
+    ],
+    "correctIndex": 1
+  },
+  "Impostor / Imposter": {
+    "sentenceWithBlank": "A person pretending to be somebody he is not",
+    "options": [
+      "Magician",
+      "Rogue",
+      "Liar",
+      "Impostor / Imposter"
+    ],
+    "correctIndex": 3
+  },
+  "Colleague": {
+    "sentenceWithBlank": "One working in the same place is a _____.",
+    "options": [
+      "Friend",
+      "Colleague",
+      "Leader",
+      "Contemporary"
+    ],
+    "correctIndex": 1
+  },
+  "Predecessor": {
+    "sentenceWithBlank": "A person who was before another refers to _____.",
+    "options": [
+      "Predecessor",
+      "Contemporary",
+      "Superior",
+      "Successor"
+    ],
+    "correctIndex": 0
+  },
+  "Bankrupt / Insolvent": {
+    "sentenceWithBlank": "A person unable to pay his debts",
+    "options": [
+      "Destitute",
+      "Solvent",
+      "Miser",
+      "Bankrupt / Insolvent"
+    ],
+    "correctIndex": 3
+  },
+  "Drover": {
+    "sentenceWithBlank": "One who deals in cattle is _____.",
+    "options": [
+      "Drover",
+      "Auctioneer",
+      "Jockey",
+      "Seller"
+    ],
+    "correctIndex": 0
+  },
+  "Jockey": {
+    "sentenceWithBlank": "One versed in horsemanship is called _____.",
+    "options": [
+      "Horseman",
+      "Rider",
+      "Jockey",
+      "Lancer"
+    ],
+    "correctIndex": 2
+  },
+  "Philatelist": {
+    "sentenceWithBlank": "One who collects postage stamps",
+    "options": [
+      "Lexicographer",
+      "Philatelist",
+      "Vendor",
+      "Numismatist"
+    ],
+    "correctIndex": 1
+  },
+  "Stickler": {
+    "sentenceWithBlank": "A person who insists on something is _____.",
+    "options": [
+      "Disciplinarian",
+      "Stickler",
+      "Instantaneous",
+      "Boaster"
+    ],
+    "correctIndex": 1
+  },
+  "Cartographer": {
+    "sentenceWithBlank": "A person who draws maps is a _____.",
+    "options": [
+      "Painter",
+      "Sculptor",
+      "Cartographer",
+      "Geologist"
+    ],
+    "correctIndex": 2
+  },
+  "Polyglot": {
+    "sentenceWithBlank": "A person who knows many languages is a _____.",
+    "options": [
+      "Polymath",
+      "Polytheist",
+      "Bilinguist",
+      "Polyglot"
+    ],
+    "correctIndex": 3
+  },
+  "Architect": {
+    "sentenceWithBlank": "Someone who designs house is a/an _____.",
+    "options": [
+      "Designer",
+      "Architect",
+      "Builder",
+      "Plumber"
+    ],
+    "correctIndex": 1
+  },
+  "Linguist": {
+    "sentenceWithBlank": "A person who is skilled in foreign languages",
+    "options": [
+      "Rhetorician",
+      "Linguist",
+      "Linguistic",
+      "Prosodist"
+    ],
+    "correctIndex": 1
+  },
+  "Playwright": {
+    "sentenceWithBlank": "A person who writes plays is called a _____.",
+    "options": [
+      "Play-write",
+      "Playwright",
+      "Play writer",
+      "Player"
+    ],
+    "correctIndex": 1
+  },
+  "Lexicographer": {
+    "sentenceWithBlank": "One who compiles a dictionary is a _____.",
+    "options": [
+      "Playwright",
+      "Novelist",
+      "Dramatist",
+      "Lexicographer"
+    ],
+    "correctIndex": 3
+  },
+  "Greengrocer": {
+    "sentenceWithBlank": "A person who sells fruits and vegetables is a _____.",
+    "options": [
+      "Greengrocer",
+      "Vegetarian",
+      "Hawker",
+      "Vegetable man"
+    ],
+    "correctIndex": 0
+  },
+  "Geologist": {
+    "sentenceWithBlank": "A person who studies the formation of the earth",
+    "options": [
+      "Meteorologist",
+      "Anthropologist",
+      "Geologist",
+      "Seismologist"
+    ],
+    "correctIndex": 2
+  },
+  "Meteorologist": {
+    "sentenceWithBlank": "A person who studies the atmosphere, weather and weather forecasting is known as _____.",
+    "options": [
+      "Sinologist",
+      "Radiologist",
+      "Meteorologist",
+      "Hydrologist"
+    ],
+    "correctIndex": 2
+  },
+  "Curator": {
+    "sentenceWithBlank": "A person in charge of museum is a _____.",
+    "options": [
+      "Librarian",
+      "Janitor",
+      "Palmist",
+      "Curator"
+    ],
+    "correctIndex": 3
+  },
+  "Cosmopolitan": {
+    "sentenceWithBlank": "A person who has lived in and knows about many different parts of the world is a _____.",
+    "options": [
+      "Philanthropist",
+      "Cosmopolitan",
+      "Tourist",
+      "Urbanite"
+    ],
+    "correctIndex": 1
+  },
+  "Accomplice": {
+    "sentenceWithBlank": "A partner in crime is a/an _____.",
+    "options": [
+      "Accomplice",
+      "Patricide",
+      "Atheist",
+      "Parricide"
+    ],
+    "correctIndex": 0
+  },
+  "Henpecked": {
+    "sentenceWithBlank": "He was very fond of his wife, so his friends called him",
+    "options": [
+      "Henpecked",
+      "Unmanly",
+      "Effeminate",
+      "Social"
+    ],
+    "correctIndex": 0
+  },
+  "Spokesman / Spokesperson": {
+    "sentenceWithBlank": "A person who speaks for others",
+    "options": [
+      "Spokesman / Spokesperson",
+      "Alien",
+      "Supporter",
+      "Reporter"
+    ],
+    "correctIndex": 0
+  },
+  "Fatalist": {
+    "sentenceWithBlank": "One who believes that all things and events in life are predetermined",
+    "options": [
+      "Egoist",
+      "Puritan",
+      "Tyrant",
+      "Fatalist"
+    ],
+    "correctIndex": 3
+  },
+  "Malingerer": {
+    "sentenceWithBlank": "One who pretends illness to escape duty",
+    "options": [
+      "Truant",
+      "Malingerer",
+      "Hypocrite",
+      "Concubine"
+    ],
+    "correctIndex": 1
+  },
+  "Epicure / Epicurean": {
+    "sentenceWithBlank": "One whose attitude is: 'eat, drink, and be merry'",
+    "options": [
+      "Epicure / Epicurean",
+      "Cynic",
+      "Materialistic",
+      "Stoic"
+    ],
+    "correctIndex": 0
+  },
+  "Stoic": {
+    "sentenceWithBlank": "Person who is indifferent to both pleasure and pain",
+    "options": [
+      "Saint",
+      "Ascetic",
+      "Stoic",
+      "Hermit"
+    ],
+    "correctIndex": 2
+  },
+  "Blasphemy": {
+    "sentenceWithBlank": "Talking disrespectfully of sacred things is called _____.",
+    "options": [
+      "Blasphemy",
+      "Heresy",
+      "Atheism",
+      "Apostasy"
+    ],
+    "correctIndex": 0
+  },
+  "Monotheist": {
+    "sentenceWithBlank": "The person who believes in one God is called _____.",
+    "options": [
+      "Theist",
+      "Theologist",
+      "Pantheist",
+      "Monotheist"
+    ],
+    "correctIndex": 3
+  },
+  "Sermon": {
+    "sentenceWithBlank": "A religious discourse",
+    "options": [
+      "Preach",
+      "Stanza",
+      "Sanctorium",
+      "Sermon"
+    ],
+    "correctIndex": 3
+  },
+  "Apostate": {
+    "sentenceWithBlank": "One who abandons his religious faith is called _____.",
+    "options": [
+      "Agnostic",
+      "Prostate",
+      "Profane",
+      "Apostate"
+    ],
+    "correctIndex": 3
+  },
+  "Psychiatrist": {
+    "sentenceWithBlank": "A person who treats mental illness is called a _____.",
+    "options": [
+      "Psychiatrist",
+      "Psychologist",
+      "Therapist",
+      "Psychoanalyst"
+    ],
+    "correctIndex": 0
+  },
+  "Oculist / Ophthalmologist": {
+    "sentenceWithBlank": "One who studies and treats the diseases of the eye is a/an _____.",
+    "options": [
+      "Orthodontist",
+      "Radiologist",
+      "Neurologist",
+      "Oculist / Ophthalmologist"
+    ],
+    "correctIndex": 3
+  },
+  "Gynaecologist": {
+    "sentenceWithBlank": "A doctor who studies and treats the medical condition of women is a/an _____.",
+    "options": [
+      "Gynaecologist",
+      "Neurologist",
+      "Oncologist",
+      "Orthopaedic Surgeon"
+    ],
+    "correctIndex": 0
+  },
+  "Cardiologist": {
+    "sentenceWithBlank": "One who is a specialist in heart and its diseases is called a/an _____.",
+    "options": [
+      "Pharmacologist",
+      "Neurologist",
+      "Cardiologist",
+      "Ophthalmologist"
+    ],
+    "correctIndex": 2
+  },
+  "Neurologist": {
+    "sentenceWithBlank": "A doctor who studies and treats disease of the nerve is a/an _____.",
+    "options": [
+      "Paediatrician",
+      "Oncologist",
+      "Nephrologist",
+      "Neurologist"
+    ],
+    "correctIndex": 3
+  },
+  "Dermatologist": {
+    "sentenceWithBlank": "A doctor who treats skin diseases",
+    "options": [
+      "Ophthalmologist",
+      "Dermatologist",
+      "Paediatrician",
+      "Cardiologist"
+    ],
+    "correctIndex": 1
+  },
+  "Omnipotent": {
+    "sentenceWithBlank": "Which one means 'unlimited power'?",
+    "options": [
+      "Omnipresent",
+      "Omniscient",
+      "Omnipotent",
+      "Omnibus"
+    ],
+    "correctIndex": 2
+  },
+  "Omnivorous": {
+    "sentenceWithBlank": "One who eats everything is called _____.",
+    "options": [
+      "Omniscient",
+      "Omnipresent",
+      "Omnipotent",
+      "Omnivorous"
+    ],
+    "correctIndex": 3
+  },
+  "Amphibian / Amphibious": {
+    "sentenceWithBlank": "Animals that can live on land and water are _____.",
+    "options": [
+      "Insectivorous",
+      "Dinosaurs",
+      "Amphibian / Amphibious",
+      "Reptiles"
+    ],
+    "correctIndex": 2
+  },
+  "Herbivore / Herbivorous": {
+    "sentenceWithBlank": "A vegetarian animal is called a _____.",
+    "options": [
+      "Herbivore / Herbivorous",
+      "Carnivore",
+      "Vegetarian",
+      "Omnivore"
+    ],
+    "correctIndex": 0
+  },
+  "Carnivore / Carnivorous": {
+    "sentenceWithBlank": "Animal that eats flesh of other animals",
+    "options": [
+      "Carnivore / Carnivorous",
+      "Benevolent",
+      "Insectivorous",
+      "Omnivorous"
+    ],
+    "correctIndex": 0
+  },
+  "Autobiography": {
+    "sentenceWithBlank": "A person who writes about his own life writes a/an _____.",
+    "options": [
+      "Diary",
+      "Biography",
+      "Chronicle",
+      "Autobiography"
+    ],
+    "correctIndex": 3
+  },
+  "Biography": {
+    "sentenceWithBlank": "The history of a man written by others",
+    "options": [
+      "Biography",
+      "History",
+      "Manuscript",
+      "Autobiography"
+    ],
+    "correctIndex": 0
+  },
+  "Agenda": {
+    "sentenceWithBlank": "List of the business or subjects to be considered at a meeting",
+    "options": [
+      "Schedule",
+      "Timetable",
+      "Agenda",
+      "Plan"
+    ],
+    "correctIndex": 2
+  },
+  "Epitaph": {
+    "sentenceWithBlank": "An inscription on a tomb or a monument is _____.",
+    "options": [
+      "Epitome",
+      "Epithet",
+      "Epitaph",
+      "Episode"
+    ],
+    "correctIndex": 2
+  },
+  "Verbose": {
+    "sentenceWithBlank": "A speech full of too many words is _____.",
+    "options": [
+      "Unimportant",
+      "Big",
+      "Maiden Speech",
+      "Verbose"
+    ],
+    "correctIndex": 3
+  },
+  "Extempore / Impromptu": {
+    "sentenceWithBlank": "Select the right word for 'A speech made without previous preparation'",
+    "options": [
+      "Extempore / Impromptu",
+      "Memorised",
+      "Instant",
+      "Composed"
+    ],
+    "correctIndex": 0
+  },
+  "Encyclopaedia": {
+    "sentenceWithBlank": "A book containing information on all subjects",
+    "options": [
+      "Dictionary",
+      "Appendix",
+      "Informatics",
+      "Encyclopaedia"
+    ],
+    "correctIndex": 3
+  },
+  "Regicide": {
+    "sentenceWithBlank": "The murder of the king is called a _____.",
+    "options": [
+      "Homicide",
+      "Matricide",
+      "Patricide",
+      "Regicide"
+    ],
+    "correctIndex": 3
+  },
+  "Genocide": {
+    "sentenceWithBlank": "Systematic killing of a racial or cultural group",
+    "options": [
+      "Regicide",
+      "Patricide",
+      "Genocide",
+      "Homicide"
+    ],
+    "correctIndex": 2
+  },
+  "Fratricide": {
+    "sentenceWithBlank": "Murder or murderer of one's brother",
+    "options": [
+      "Homicide",
+      "Parricide",
+      "Matricide",
+      "Fratricide"
+    ],
+    "correctIndex": 3
+  },
+  "Bachelor": {
+    "sentenceWithBlank": "Single word for 'the man who is not married' is _____.",
+    "options": [
+      "Spinster",
+      "Virgin",
+      "Bachelor",
+      "Non-married"
+    ],
+    "correctIndex": 2
+  },
+  "Polygamy": {
+    "sentenceWithBlank": "The custom of having many wives is called _____.",
+    "options": [
+      "Polygamy",
+      "Bigamy",
+      "Matrimony",
+      "Pigmy"
+    ],
+    "correctIndex": 0
+  },
+  "Monogamy": {
+    "sentenceWithBlank": "The practice of keeping one wife or husband is called _____.",
+    "options": [
+      "Monogamy",
+      "Polygamy",
+      "Polyandry",
+      "Paramour"
+    ],
+    "correctIndex": 0
+  },
+  "Spinster": {
+    "sentenceWithBlank": "An unmarried woman is called _____.",
+    "options": [
+      "Seamstress",
+      "Bachelor",
+      "Nurse",
+      "Spinster"
+    ],
+    "correctIndex": 3
+  },
+  "Widower": {
+    "sentenceWithBlank": "A man who has not remarried after his wife's death is called _____.",
+    "options": [
+      "Widow",
+      "Wifeless",
+      "Divorced",
+      "Widower"
+    ],
+    "correctIndex": 3
+  },
+  "Apiary": {
+    "sentenceWithBlank": "A place for keeping bees is _____.",
+    "options": [
+      "Apiary",
+      "Nest",
+      "Den",
+      "Aerie"
+    ],
+    "correctIndex": 0
+  },
+  "Kennel": {
+    "sentenceWithBlank": "A place for keeping dogs is known as _____.",
+    "options": [
+      "Hutch",
+      "Kennel",
+      "Sty",
+      "Stable"
+    ],
+    "correctIndex": 1
+  },
+  "Mint": {
+    "sentenceWithBlank": "The place where money is coined is _____.",
+    "options": [
+      "Pen",
+      "Quarry",
+      "Mint",
+      "Laboratory"
+    ],
+    "correctIndex": 2
+  },
+  "Hangar": {
+    "sentenceWithBlank": "A place for keeping aeroplanes is called _____.",
+    "options": [
+      "Hangar",
+      "Terminal",
+      "Harbour",
+      "Stable"
+    ],
+    "correctIndex": 0
+  },
+  "Hutch": {
+    "sentenceWithBlank": "A place for keeping rabbits is _____.",
+    "options": [
+      "Hutch",
+      "Stable",
+      "Sty",
+      "Kennel"
+    ],
+    "correctIndex": 0
+  },
+  "Granary": {
+    "sentenceWithBlank": "A place to keep grains",
+    "options": [
+      "Store room",
+      "Storage",
+      "Granary",
+      "Pantry"
+    ],
+    "correctIndex": 2
+  },
+  "Den": {
+    "sentenceWithBlank": "The lying place of the wild beasts is called _____.",
+    "options": [
+      "Igloo",
+      "Burrow",
+      "Aviary",
+      "Den"
+    ],
+    "correctIndex": 3
+  },
+  "Supernatural": {
+    "sentenceWithBlank": "Something beyond scientific explanation is called _____.",
+    "options": [
+      "International",
+      "Traditional",
+      "Ceremonial",
+      "Supernatural"
+    ],
+    "correctIndex": 3
+  },
+  "Sinecure": {
+    "sentenceWithBlank": "An office or post with no work but high pay",
+    "options": [
+      "Honorary",
+      "Sinecure",
+      "Gratis",
+      "Ex-officio"
+    ],
+    "correctIndex": 1
+  },
+  "Honorary": {
+    "sentenceWithBlank": "Work for which no regular salary is paid",
+    "options": [
+      "Honorable",
+      "Honorary",
+      "Temporary",
+      "Ad-hoc"
+    ],
+    "correctIndex": 1
+  },
+  "Panacea": {
+    "sentenceWithBlank": "A remedy for all diseases",
+    "options": [
+      "Cure",
+      "Panacea",
+      "Panorama",
+      "Polyglot"
+    ],
+    "correctIndex": 1
+  },
+  "Incorrigible": {
+    "sentenceWithBlank": "That cannot be corrected or improved",
+    "options": [
+      "Incredible",
+      "Inevitable",
+      "Incorrigible",
+      "Inauspicious"
+    ],
+    "correctIndex": 2
+  },
+  "Rejected": {
+    "sentenceWithBlank": "Incapable of being elected",
+    "options": [
+      "Worthless",
+      "Defaulter",
+      "Rejected",
+      "Punishment"
+    ],
+    "correctIndex": 2
+  },
+  "Irrevocable": {
+    "sentenceWithBlank": "Decision that cannot be taken back",
+    "options": [
+      "Irrevocable",
+      "Rigid",
+      "Order",
+      "Brief"
+    ],
+    "correctIndex": 0
+  },
+  "Inaudible": {
+    "sentenceWithBlank": "A sound which cannot be heard",
+    "options": [
+      "Audible",
+      "Inaudible",
+      "Obsolete",
+      "Whisper"
+    ],
+    "correctIndex": 1
+  },
+  "Irresistible": {
+    "sentenceWithBlank": "Indicate the word that expresses 'cannot be resisted'?",
+    "options": [
+      "Incredible",
+      "Invisible",
+      "Inevitable",
+      "Irresistible"
+    ],
+    "correctIndex": 3
+  },
+  "Opaque": {
+    "sentenceWithBlank": "Incapable of being seen through",
+    "options": [
+      "Ductile",
+      "Opaque",
+      "Obsolete",
+      "Potable"
+    ],
+    "correctIndex": 1
+  },
+  "Illegible": {
+    "sentenceWithBlank": "The handwriting that you cannot read is _____.",
+    "options": [
+      "Messy",
+      "Dark",
+      "Illegible",
+      "Spotted"
+    ],
+    "correctIndex": 2
+  },
+  "Exobiology": {
+    "sentenceWithBlank": "Study of life in outer space is known as _____.",
+    "options": [
+      "Exobiology",
+      "Endobiology",
+      "Enterobiology",
+      "Neobiology"
+    ],
+    "correctIndex": 0
+  },
+  "Anthropology": {
+    "sentenceWithBlank": "The study of mankind",
+    "options": [
+      "Elocution",
+      "Physiology",
+      "Anatomy",
+      "Anthropology"
+    ],
+    "correctIndex": 3
+  },
+  "Archaeology": {
+    "sentenceWithBlank": "The study of ancient societies",
+    "options": [
+      "Anthropology",
+      "Archaeology",
+      "History",
+      "Ethnology"
+    ],
+    "correctIndex": 1
+  },
+  "Genetics": {
+    "sentenceWithBlank": "The science of heredity is _____.",
+    "options": [
+      "Pathology",
+      "Genetics",
+      "Haematology",
+      "Orthopaedics"
+    ],
+    "correctIndex": 1
+  },
+  "Theology": {
+    "sentenceWithBlank": "The study of religion is _____.",
+    "options": [
+      "Phonology",
+      "Etymology",
+      "Theology",
+      "Morphology"
+    ],
+    "correctIndex": 2
+  },
+  "Etymology": {
+    "sentenceWithBlank": "_____ is the science of the origin and history of words.",
+    "options": [
+      "Etymology",
+      "Phonetics",
+      "Rhetoric",
+      "Prosody"
+    ],
+    "correctIndex": 0
+  },
+  "Anatomy": {
+    "sentenceWithBlank": "Give one word for science of the structure of animal bodies.",
+    "options": [
+      "Biology",
+      "Psychology",
+      "Physiology",
+      "Anatomy"
+    ],
+    "correctIndex": 3
+  },
+  "Meteorology": {
+    "sentenceWithBlank": "Study of weather is called _____.",
+    "options": [
+      "Hydrology",
+      "Ecology",
+      "Petrology",
+      "Meteorology"
+    ],
+    "correctIndex": 3
+  },
+  "Phrenology": {
+    "sentenceWithBlank": "The science of judging a person's character, capabilities etc. from an examination of the shape of his skull.",
+    "options": [
+      "Anthropology",
+      "Physiology",
+      "Phrenology",
+      "Morphology"
+    ],
+    "correctIndex": 2
+  },
+  "Kinetics": {
+    "sentenceWithBlank": "Science dealing with the behaviour of bodies in motion is called _____.",
+    "options": [
+      "Statics",
+      "Semantics",
+      "Kinetics",
+      "Mnemonics"
+    ],
+    "correctIndex": 2
+  },
+  "Philology": {
+    "sentenceWithBlank": "Study of language is _____.",
+    "options": [
+      "Philosophy",
+      "Philology",
+      "Theology",
+      "Anthropology"
+    ],
+    "correctIndex": 1
+  },
+  "Syntax": {
+    "sentenceWithBlank": "In English grammar, _____ deals with formation of sentences.",
+    "options": [
+      "Morphology",
+      "Etymology",
+      "Syntax",
+      "Semantics"
+    ],
+    "correctIndex": 2
+  },
+  "Secular": {
+    "sentenceWithBlank": "A state where all religions are respected is in nature",
+    "options": [
+      "Democratic",
+      "Secular",
+      "Holy State",
+      "Socialist"
+    ],
+    "correctIndex": 1
+  },
+  "Autocracy": {
+    "sentenceWithBlank": "A government by one man is _____.",
+    "options": [
+      "Oligarchy",
+      "Autocracy",
+      "Plutocracy",
+      "Aristocracy"
+    ],
+    "correctIndex": 1
+  },
+  "Democracy": {
+    "sentenceWithBlank": "A government of the people, by the people and for the people is called _____.",
+    "options": [
+      "Democracy",
+      "Monarchy",
+      "Autocracy",
+      "Rebellion"
+    ],
+    "correctIndex": 0
+  },
+  "Oligarchy": {
+    "sentenceWithBlank": "State in which the few govern the many",
+    "options": [
+      "Monarchy",
+      "Plutocracy",
+      "Oligarchy",
+      "Autocracy"
+    ],
+    "correctIndex": 2
+  },
+  "Diplomacy": {
+    "sentenceWithBlank": "A statesman practices the art of _____.",
+    "options": [
+      "Bureaucracy",
+      "Plutocracy",
+      "Theocracy",
+      "Diplomacy"
+    ],
+    "correctIndex": 3
+  },
+  "Asylum": {
+    "sentenceWithBlank": "A place that provides refuge",
+    "options": [
+      "Asylum",
+      "Sanatorium",
+      "Shelter",
+      "Orphanage"
+    ],
+    "correctIndex": 0
+  },
+  "Amnesty": {
+    "sentenceWithBlank": "A general pardon granted by the government to political offenders",
+    "options": [
+      "Pardon",
+      "Excuse",
+      "Honesty",
+      "Amnesty"
+    ],
+    "correctIndex": 3
+  },
+  "Ambiguous": {
+    "sentenceWithBlank": "A word which can be interpreted in more than one way is _____.",
+    "options": [
+      "Anachronistic",
+      "Confusing",
+      "Ambiguous",
+      "Foolish"
+    ],
+    "correctIndex": 2
+  },
+  "Chronology": {
+    "sentenceWithBlank": "A record of the order in which a series of events happened is _____.",
+    "options": [
+      "Cosmology",
+      "Chronology",
+      "Typography",
+      "Chronocity"
+    ],
+    "correctIndex": 1
+  },
+  "Archipelago": {
+    "sentenceWithBlank": "Many islands make up a/an _____.",
+    "options": [
+      "Isle",
+      "Archipelago",
+      "Peninsula",
+      "Continent"
+    ],
+    "correctIndex": 1
+  },
+  "Pallbearer": {
+    "sentenceWithBlank": "A person who carries a coffin at a funeral is called a _____.",
+    "options": [
+      "Undertaker",
+      "Supporter",
+      "Pallbearer",
+      "Mourner"
+    ],
+    "correctIndex": 2
+  },
+  "Dusk": {
+    "sentenceWithBlank": "Time after twilight and before night",
+    "options": [
+      "Evening",
+      "Dawn",
+      "Dusk",
+      "Eclipse"
+    ],
+    "correctIndex": 2
+  },
+  "Solo": {
+    "sentenceWithBlank": "A piece of music played or sung by one person",
+    "options": [
+      "Mono",
+      "Lone",
+      "Solo",
+      "Melodious"
+    ],
+    "correctIndex": 2
+  },
+  "Duet": {
+    "sentenceWithBlank": "The word which means two people singing together is a _____.",
+    "options": [
+      "Duet",
+      "Duo",
+      "Twosome",
+      "Due"
+    ],
+    "correctIndex": 0
+  },
+  "Credulous": {
+    "sentenceWithBlank": "A person who believes easily is said to be _____.",
+    "options": [
+      "Simple",
+      "Innocent",
+      "Credulous",
+      "Faithful"
+    ],
+    "correctIndex": 2
+  },
+  "Neurotic": {
+    "sentenceWithBlank": "A person suffering from nervous breakdown is called _____.",
+    "options": [
+      "Lunatic",
+      "Nervous",
+      "Neurotic",
+      "Lunate"
+    ],
+    "correctIndex": 2
+  },
+  "League": {
+    "sentenceWithBlank": "An association of sports teams is called a _____.",
+    "options": [
+      "Group",
+      "School",
+      "League",
+      "Game"
+    ],
+    "correctIndex": 2
+  },
+  "Matriarch": {
+    "sentenceWithBlank": "Powerful mother figure in a ruling position is called _____.",
+    "options": [
+      "Matrimony",
+      "Maternity",
+      "Matriarch",
+      "Matron"
+    ],
+    "correctIndex": 2
+  },
+  "Disparity": {
+    "sentenceWithBlank": "Lack of equality means _____.",
+    "options": [
+      "Disparagement",
+      "Equivocal",
+      "Disparate",
+      "Disparity"
+    ],
+    "correctIndex": 3
+  },
+  "Versatile": {
+    "sentenceWithBlank": "A person who is able to do many different things is called _____.",
+    "options": [
+      "Exceptional",
+      "Talented",
+      "Brilliant",
+      "Versatile"
+    ],
+    "correctIndex": 3
+  },
+  "Bully": {
+    "sentenceWithBlank": "A child who hits smaller or weaker children is called a _____.",
+    "options": [
+      "Rascal",
+      "Tyrant",
+      "Bully",
+      "Vagrant"
+    ],
+    "correctIndex": 2
+  },
+  "Parse": {
+    "sentenceWithBlank": "What is the grammatical term of \"dividing a sentence into parts and describing the grammar of each word or part\"?",
+    "options": [
+      "Parse",
+      "Parsee",
+      "Deictic",
+      "Deep Structure"
+    ],
+    "correctIndex": 0
+  },
+  "Solecism": {
+    "sentenceWithBlank": "The violation of correct grammatical structure is called _____.",
+    "options": [
+      "Slang",
+      "Colloquiation",
+      "Jargon",
+      "Solecism"
+    ],
+    "correctIndex": 3
+  },
+  "Pedagogy": {
+    "sentenceWithBlank": "The profession of teaching is _____.",
+    "options": [
+      "Pedagogy",
+      "Teachership",
+      "Linguistic",
+      "History"
+    ],
+    "correctIndex": 0
+  },
+  "Armistice": {
+    "sentenceWithBlank": "Cessation of arms before a formal treaty signed during war",
+    "options": [
+      "Truce",
+      "Accord",
+      "Armistice",
+      "Retreat"
+    ],
+    "correctIndex": 2
+  },
+  "Kleptomania": {
+    "sentenceWithBlank": "'A mental illness in which somebody has a strong desire, which they cannot control to steal things' is expressed by _____.",
+    "options": [
+      "Insomnia",
+      "Kleptomania",
+      "Anemia",
+      "Amnesia"
+    ],
+    "correctIndex": 1
+  },
+  "Witness": {
+    "sentenceWithBlank": "A _____ is someone who sees a crime being committed.",
+    "options": [
+      "Criminal",
+      "Lawyer",
+      "Witness",
+      "Judge"
+    ],
+    "correctIndex": 2
+  },
+  "Horizon": {
+    "sentenceWithBlank": "A place where earth and sky seem to meet",
+    "options": [
+      "Admiral",
+      "Vortex",
+      "Horizon",
+      "Rainbow"
+    ],
+    "correctIndex": 2
+  },
+  "Pecuniary": {
+    "sentenceWithBlank": "Relating to/pertaining to money or involving money is _____.",
+    "options": [
+      "Pecuniary",
+      "Capitalistic",
+      "Currency",
+      "Ignominy"
+    ],
+    "correctIndex": 0
+  },
+  "Psychopath": {
+    "sentenceWithBlank": "One who commits antisocial acts without guilt or pangs of conscience is called _____.",
+    "options": [
+      "Psychotic",
+      "Egomaniac",
+      "Psychopath",
+      "Taxidermist"
+    ],
+    "correctIndex": 2
+  },
+  "Egomaniac": {
+    "sentenceWithBlank": "One who is pathologically self-interested is called _____.",
+    "options": [
+      "Egomaniac",
+      "Psychopath",
+      "Psychotic",
+      "Taxidermist"
+    ],
+    "correctIndex": 0
+  },
+  "Autocrat": {
+    "sentenceWithBlank": "A person who rules without consulting others",
+    "options": [
+      "Democrat",
+      "Bureaucrat",
+      "Autocrat",
+      "Fanatic"
+    ],
+    "correctIndex": 2
+  },
+  "Raconteur": {
+    "sentenceWithBlank": "The ability to tell interesting stories makes one a/an _____.",
+    "options": [
+      "Entrepreneur",
+      "Connoisseur",
+      "Raconteur",
+      "Dandy"
+    ],
+    "correctIndex": 2
+  },
+  "Claustrophobia": {
+    "sentenceWithBlank": "Fear of being enclosed in a small closed space",
+    "options": [
+      "Agoraphobia",
+      "Claustrophobia",
+      "Xenophobia",
+      "Paranoia"
+    ],
+    "correctIndex": 1
+  },
+  "Chivalrous": {
+    "sentenceWithBlank": "Courteous and attentive to women means _____.",
+    "options": [
+      "Querulous",
+      "Chivalrous",
+      "Supercilious",
+      "Dolorous"
+    ],
+    "correctIndex": 1
+  },
+  "Specious": {
+    "sentenceWithBlank": "Choose the right word with meaning \"seeming right or true but actually wrong or false\"",
+    "options": [
+      "Deceptive",
+      "Specious",
+      "Illusory",
+      "Pretentious"
+    ],
+    "correctIndex": 1
+  },
+  "Duty": {
+    "sentenceWithBlank": "A tax paid to the government, especially on things you import into a country, is a _____.",
+    "options": [
+      "Fare",
+      "Duty",
+      "Fees",
+      "Penalty"
+    ],
+    "correctIndex": 1
+  },
+  "Calligraphy": {
+    "sentenceWithBlank": "Pertaining to handwriting as an artistic expression is _____.",
+    "options": [
+      "Cacophony",
+      "Callipygian",
+      "Calligraphy",
+      "Graphology"
+    ],
+    "correctIndex": 2
+  },
+  "Terrorist": {
+    "sentenceWithBlank": "One who creates fear as a weapon for power is a _____.",
+    "options": [
+      "Terrorist",
+      "Militant",
+      "Extremist",
+      "Anarchist"
+    ],
+    "correctIndex": 0
+  },
+  "Intellectual": {
+    "sentenceWithBlank": "A person who thinks and reads a lot is a/an _____.",
+    "options": [
+      "Spiritual person",
+      "Intellectual",
+      "Humorous person",
+      "Ignorant person"
+    ],
+    "correctIndex": 1
+  },
+  "Plagiarism": {
+    "sentenceWithBlank": "Stating someone else's ideas as one's own without acknowledging the source can be termed as _____.",
+    "options": [
+      "Plagiarism",
+      "Aphorism",
+      "Nepotism",
+      "Pasting"
+    ],
+    "correctIndex": 0
+  },
+  "Flora": {
+    "sentenceWithBlank": "The plants and vegetation of a region",
+    "options": [
+      "Fauna",
+      "Flora",
+      "Landscape",
+      "Climate"
+    ],
+    "correctIndex": 1
+  },
+  "Sexagenarian": {
+    "sentenceWithBlank": "A person whose age is in the sixties is called a/an _____.",
+    "options": [
+      "Octogenarian",
+      "Eightish",
+      "80-year-old",
+      "Sexagenarian"
+    ],
+    "correctIndex": 3
+  },
+  "Octogenarian": {
+    "sentenceWithBlank": "A person whose age is in the eighties is called _____.",
+    "options": [
+      "Octogenarian",
+      "Sixtish",
+      "60-year-old",
+      "Quadragenarian"
+    ],
+    "correctIndex": 0
+  },
+  "Conscientious": {
+    "sentenceWithBlank": "A person who works seriously and with care",
+    "options": [
+      "Conscious",
+      "Conscientious",
+      "Conscience",
+      "Consciousness"
+    ],
+    "correctIndex": 1
+  },
+  "Premature Judgement": {
+    "sentenceWithBlank": "A judgement made before all the facts are known must be called _____.",
+    "options": [
+      "Harsh",
+      "Deliberate",
+      "Sensible",
+      "Premature Judgement"
+    ],
+    "correctIndex": 3
+  },
+  "Arbitrator": {
+    "sentenceWithBlank": "A person who is appointed by two parties to solve a dispute",
+    "options": [
+      "Judge",
+      "Arbitrator",
+      "Advocate",
+      "Barrister"
+    ],
+    "correctIndex": 1
+  },
+  "Dotage": {
+    "sentenceWithBlank": "Extreme old age when a man behaves like a fool",
+    "options": [
+      "Imbecility",
+      "Senility",
+      "Dotage",
+      "Superannuation"
+    ],
+    "correctIndex": 2
+  },
+  "Myopia": {
+    "sentenceWithBlank": "What is the single word for the inability to see things clearly when they are far away?",
+    "options": [
+      "Myopia",
+      "Myeloma",
+      "Myalgia",
+      "Anemia"
+    ],
+    "correctIndex": 0
+  },
+  "Elysium": {
+    "sentenceWithBlank": "A place of ideal peace and happiness",
+    "options": [
+      "Asylum",
+      "Utopia",
+      "El Dorado",
+      "Elysium"
+    ],
+    "correctIndex": 3
+  },
+  "Stupor": {
+    "sentenceWithBlank": "A heavy unnatural slumber",
+    "options": [
+      "Nap",
+      "Insomnia",
+      "Coma",
+      "Stupor"
+    ],
+    "correctIndex": 3
+  },
+  "Hinterland": {
+    "sentenceWithBlank": "Parts of a country behind the coast or a river's banks",
+    "options": [
+      "Swamps",
+      "Archipelago",
+      "Hinterland",
+      "Isthmus"
+    ],
+    "correctIndex": 2
+  },
+  "Anarchist": {
+    "sentenceWithBlank": "One who promotes the idea of absence of government of any kind, when every man should be a law unto himself",
+    "options": [
+      "Anarchist",
+      "Belligerent",
+      "Iconoclast",
+      "Agnostic"
+    ],
+    "correctIndex": 0
+  },
+  "Dandy": {
+    "sentenceWithBlank": "A man who pays too much attention to his clothes and personal appearance",
+    "options": [
+      "Snob",
+      "Duffer",
+      "Dandy",
+      "Licentious"
+    ],
+    "correctIndex": 2
+  },
+  "Wick": {
+    "sentenceWithBlank": "The piece of string in the centre of a candle",
+    "options": [
+      "Yoke",
+      "Wick",
+      "Vane",
+      "Tenor"
+    ],
+    "correctIndex": 1
+  },
+  "Bonsai": {
+    "sentenceWithBlank": "A dwarfed ornamental tree or shrub grown in a tray or shallow pot",
+    "options": [
+      "Topiary",
+      "Fabrication",
+      "Gardening",
+      "Bonsai"
+    ],
+    "correctIndex": 3
+  },
+  "Transient": {
+    "sentenceWithBlank": "Something that lasts only for a while",
+    "options": [
+      "Perpetual",
+      "Vivid",
+      "Venal",
+      "Transient"
+    ],
+    "correctIndex": 3
+  },
+  "Conversationalist": {
+    "sentenceWithBlank": "Someone who enjoys or is good at talking with people",
+    "options": [
+      "Commentator",
+      "Loudmouth",
+      "Orator",
+      "Conversationalist"
+    ],
+    "correctIndex": 3
+  },
+  "Mystic": {
+    "sentenceWithBlank": "Someone who attempts to be united with God through prayer",
+    "options": [
+      "Pious",
+      "Saint",
+      "Honorary",
+      "Mystic"
+    ],
+    "correctIndex": 3
+  },
+  "Postscript": {
+    "sentenceWithBlank": "Anything written in a letter after it is signed",
+    "options": [
+      "Posterity",
+      "Post diction",
+      "Postscript",
+      "Corrigendum"
+    ],
+    "correctIndex": 2
+  },
+  "Hedonist": {
+    "sentenceWithBlank": "A person who believes that pleasure is the chief good",
+    "options": [
+      "Stoic",
+      "Hedonist",
+      "Epicure",
+      "Sensual"
+    ],
+    "correctIndex": 1
+  },
+  "Glocalization": {
+    "sentenceWithBlank": "The tailoring of globally produced products to make them suitable to local tastes and needs",
+    "options": [
+      "Globalization",
+      "Glocalization",
+      "Localization",
+      "Commoditization"
+    ],
+    "correctIndex": 1
+  },
+  "Heresy": {
+    "sentenceWithBlank": "Belief or opinion contrary to what is generally accepted",
+    "options": [
+      "Unbelief",
+      "Superstition",
+      "Heresy",
+      "Nonconformity"
+    ],
+    "correctIndex": 2
+  },
+  "Anodyne": {
+    "sentenceWithBlank": "Medicine which lessens pain",
+    "options": [
+      "Balm",
+      "Panacea",
+      "Anodyne",
+      "Antibiotic"
+    ],
+    "correctIndex": 2
+  },
+  "Nostalgia": {
+    "sentenceWithBlank": "Longing for something past",
+    "options": [
+      "Heuristic",
+      "Nostalgia",
+      "Outdated",
+      "Radical"
+    ],
+    "correctIndex": 1
+  },
+  "Benevolence": {
+    "sentenceWithBlank": "An inclination to do kind or charitable acts",
+    "options": [
+      "Deference",
+      "Besmirch",
+      "Honorary",
+      "Benevolence"
+    ],
+    "correctIndex": 3
+  },
+  "Flamboyant": {
+    "sentenceWithBlank": "Very confident in behaviour, or intended to be noticed, especially by being brightly coloured",
+    "options": [
+      "Flamboyant",
+      "Charlatan",
+      "Exhibitionist",
+      "Novice"
+    ],
+    "correctIndex": 0
+  },
+  "Sadism": {
+    "sentenceWithBlank": "Deriving pleasure from inflicting pain on others",
+    "options": [
+      "Sadism",
+      "Malevolence",
+      "Bigotry",
+      "Masochism"
+    ],
+    "correctIndex": 0
+  },
+  "Tangible": {
+    "sentenceWithBlank": "Something that is perceptible by touch",
+    "options": [
+      "Contagious",
+      "Tenacious",
+      "Tangible",
+      "Contingent"
+    ],
+    "correctIndex": 2
+  },
+  "Legislature": {
+    "sentenceWithBlank": "The part of the government which is concerned with making of rules",
+    "options": [
+      "Court",
+      "Legislature",
+      "Tribunal",
+      "Bar"
+    ],
+    "correctIndex": 1
+  },
+  "Imperialism": {
+    "sentenceWithBlank": "The policy of extending a country's empire and influence",
+    "options": [
+      "Communism",
+      "Capitalism",
+      "Imperialism",
+      "Internationalism"
+    ],
+    "correctIndex": 2
+  },
+  "Alluring": {
+    "sentenceWithBlank": "Highly attractive and able to arouse hope or desire",
+    "options": [
+      "Alluring",
+      "Elusiveness",
+      "Tenacity",
+      "Knotty"
+    ],
+    "correctIndex": 0
+  },
+  "Dowry": {
+    "sentenceWithBlank": "Money or property brought by a woman to her husband at marriage",
+    "options": [
+      "Ornament",
+      "Honorary",
+      "Adornment",
+      "Dowry"
+    ],
+    "correctIndex": 3
+  },
+  "Holocaust": {
+    "sentenceWithBlank": "An act of mass destruction and loss of life",
+    "options": [
+      "Oregon",
+      "Cannibal",
+      "Holocaust",
+      "Homicide"
+    ],
+    "correctIndex": 2
+  },
+  "Jurisdiction": {
+    "sentenceWithBlank": "The right and power to apply the law",
+    "options": [
+      "Nugatory",
+      "Jurisdiction",
+      "Lawrence",
+      "Judiciary"
+    ],
+    "correctIndex": 1
+  },
+  "Platitude": {
+    "sentenceWithBlank": "A commonplace remark",
+    "options": [
+      "Dialogue",
+      "Platitude",
+      "Epigram",
+      "Statement"
+    ],
+    "correctIndex": 1
+  },
+  "Malcontent": {
+    "sentenceWithBlank": "A person who is always dissatisfied",
+    "options": [
+      "Heretic",
+      "Felon",
+      "Malcontent",
+      "Surrogate"
+    ],
+    "correctIndex": 2
+  },
+  "Parvenu": {
+    "sentenceWithBlank": "One who has suddenly gained new wealth, power or prestige",
+    "options": [
+      "Aristocrat",
+      "Affluent",
+      "Maverick",
+      "Parvenu"
+    ],
+    "correctIndex": 3
+  },
+  "Abrogate": {
+    "sentenceWithBlank": "To do away with a rule",
+    "options": [
+      "Cancel",
+      "Ratify",
+      "Obliterate",
+      "Abrogate"
+    ],
+    "correctIndex": 3
+  },
+  "Pseudonym": {
+    "sentenceWithBlank": "A name adopted by an author in his writings",
+    "options": [
+      "Pseudonym",
+      "Nickname",
+      "Title",
+      "Nomenclature"
+    ],
+    "correctIndex": 0
+  },
+  "Namesake": {
+    "sentenceWithBlank": "A person with the same name as another",
+    "options": [
+      "Nickname",
+      "Namesake",
+      "Anonymous",
+      "Pseudonym"
+    ],
+    "correctIndex": 1
+  },
+  "Adjourn": {
+    "sentenceWithBlank": "To break off proceedings of a meeting for a time",
+    "options": [
+      "Convene",
+      "Terminate",
+      "Adjourn",
+      "Procrastinate"
+    ],
+    "correctIndex": 2
+  },
+  "Mediocre": {
+    "sentenceWithBlank": "One who is neither intelligent nor dull",
+    "options": [
+      "Tolerable",
+      "Commoner",
+      "Mediocre",
+      "Diligent"
+    ],
+    "correctIndex": 2
+  },
+  "Highbrow": {
+    "sentenceWithBlank": "A person claiming to be superior in culture and intellect to others",
+    "options": [
+      "Highbrow",
+      "Elite",
+      "Aristocrat",
+      "Intellectual"
+    ],
+    "correctIndex": 0
+  },
+  "Memento": {
+    "sentenceWithBlank": "A thing kept in the memory of a person",
+    "options": [
+      "Memento",
+      "Epitaph",
+      "Elegy",
+      "Emblem"
+    ],
+    "correctIndex": 0
+  },
+  "Utopia": {
+    "sentenceWithBlank": "A place where everything is perfect",
+    "options": [
+      "Platoon",
+      "Cosmos",
+      "Utopia",
+      "Utilitarian"
+    ],
+    "correctIndex": 2
+  },
+  "Veteran": {
+    "sentenceWithBlank": "A person with a long experience of any occupation",
+    "options": [
+      "Veteran",
+      "Genius",
+      "Seasoned",
+      "Ambidextrous"
+    ],
+    "correctIndex": 0
+  },
+  "Amateur": {
+    "sentenceWithBlank": "One who plays a game for pleasure and not professionally",
+    "options": [
+      "Veteran",
+      "Player",
+      "Connoisseur",
+      "Amateur"
+    ],
+    "correctIndex": 3
+  },
+  "Fastidious": {
+    "sentenceWithBlank": "One who is not easily pleased by anything",
+    "options": [
+      "Maiden",
+      "Mediaeval",
+      "Precarious",
+      "Fastidious"
+    ],
+    "correctIndex": 3
+  },
+  "Geriatrics": {
+    "sentenceWithBlank": "The branch of science which deals with the problems of the old",
+    "options": [
+      "Oncology",
+      "Geriatrics",
+      "Obstetrics",
+      "Endocrinology"
+    ],
+    "correctIndex": 1
+  },
+  "Espionage": {
+    "sentenceWithBlank": "The act of spying",
+    "options": [
+      "Espionage",
+      "Intelligent",
+      "Investigation",
+      "All of these"
+    ],
+    "correctIndex": 0
+  },
+  "Itinerant": {
+    "sentenceWithBlank": "One who travels from place to place",
+    "options": [
+      "Itinerant",
+      "Mendicant",
+      "Journeyman",
+      "Tramp"
+    ],
+    "correctIndex": 0
+  },
+  "Exodus": {
+    "sentenceWithBlank": "Large scale departure of people",
+    "options": [
+      "Emigration",
+      "Migration",
+      "Immigration",
+      "Exodus"
+    ],
+    "correctIndex": 3
+  },
+  "Aristocracy": {
+    "sentenceWithBlank": "A government by the nobles",
+    "options": [
+      "Democracy",
+      "Bureaucracy",
+      "Autocracy",
+      "Aristocracy"
+    ],
+    "correctIndex": 3
+  },
+  "Tribute": {
+    "sentenceWithBlank": "Something given or done as an expression of esteem",
+    "options": [
+      "Stampede",
+      "Tribute",
+      "Verbatim",
+      "Lullaby"
+    ],
+    "correctIndex": 1
+  },
+  "Ecocide": {
+    "sentenceWithBlank": "The deliberate destruction of the natural environment is _____.",
+    "options": [
+      "Herbicide",
+      "Pesticide",
+      "Insecticide",
+      "Ecocide"
+    ],
+    "correctIndex": 3
+  },
+  "Telepathy": {
+    "sentenceWithBlank": "The power of reading the thoughts of others",
+    "options": [
+      "Psychopathy",
+      "Psychology",
+      "Telepathy",
+      "Telecommunication"
+    ],
+    "correctIndex": 2
+  },
+  "Unsociable": {
+    "sentenceWithBlank": "A person who hates the company of others is _____.",
+    "options": [
+      "Unknown",
+      "Gregarious",
+      "Antisocial",
+      "Unsociable"
+    ],
+    "correctIndex": 3
+  },
+  "Centrifugal": {
+    "sentenceWithBlank": "Tending to move away from the center or axis",
+    "options": [
+      "Centrifugal",
+      "Centripetal",
+      "Axiomatic",
+      "Awry"
+    ],
+    "correctIndex": 0
+  },
+  "Arboriculture": {
+    "sentenceWithBlank": "The planting and care of woody plants, especially trees, is known as _____.",
+    "options": [
+      "Arboriculture",
+      "Husbandry",
+      "Pisciculture",
+      "Aquaculture"
+    ],
+    "correctIndex": 0
+  },
+  "Pisciculture": {
+    "sentenceWithBlank": "The words fish, feed and pond all have something to do with _____.",
+    "options": [
+      "Poultry farming",
+      "Horticulture",
+      "Sericulture",
+      "Pisciculture"
+    ],
+    "correctIndex": 3
+  },
+  "Horticulture": {
+    "sentenceWithBlank": "The study or activity of growing garden plants",
+    "options": [
+      "Agriculture",
+      "Apiculture",
+      "Horticulture",
+      "Viniculture"
+    ],
+    "correctIndex": 2
+  },
+  "Escapist": {
+    "sentenceWithBlank": "A person who does not want to see the realities of life and tries to escape",
+    "options": [
+      "Escapist",
+      "Hovel",
+      "Plunderer",
+      "Scavenger"
+    ],
+    "correctIndex": 0
+  },
+  "Red-tapism": {
+    "sentenceWithBlank": "A process involving too much official formality",
+    "options": [
+      "Nepotism",
+      "Diplomacy",
+      "Red-tapism",
+      "Bureaucracy"
+    ],
+    "correctIndex": 2
+  },
+  "Sculptor": {
+    "sentenceWithBlank": "A person who performs the art of making statues using clay",
+    "options": [
+      "Mediator",
+      "Arbitrator",
+      "Sculptor",
+      "Miniature"
+    ],
+    "correctIndex": 2
+  },
+  "Hypothetical": {
+    "sentenceWithBlank": "A statement based on supposition is said to be _____.",
+    "options": [
+      "Erroneous",
+      "Hypothetical",
+      "Ambiguous",
+      "Distorted"
+    ],
+    "correctIndex": 1
+  },
+  "Conservative": {
+    "sentenceWithBlank": "A man who is averse to change and progress is said to be _____.",
+    "options": [
+      "Liberal",
+      "Democratic",
+      "Conservative",
+      "Radical"
+    ],
+    "correctIndex": 2
+  },
+  "Déjà vu": {
+    "sentenceWithBlank": "The feeling of having seen or experienced before is called _____.",
+    "options": [
+      "Déjà vu",
+      "Surreal",
+      "Bon voyage",
+      "Hallucination"
+    ],
+    "correctIndex": 0
+  },
+  "Flexible / Malleable": {
+    "sentenceWithBlank": "Easy to shape in desired form",
+    "options": [
+      "Flexible / Malleable",
+      "Stiff",
+      "Rigid",
+      "Brittle"
+    ],
+    "correctIndex": 0
+  },
+  "Infectious": {
+    "sentenceWithBlank": "Disease that spreads by means of germ carried in the atmosphere",
+    "options": [
+      "Hygienic",
+      "Limited",
+      "Harmless",
+      "Infectious"
+    ],
+    "correctIndex": 3
+  },
+  "Nepotism": {
+    "sentenceWithBlank": "Giving undue favour to one's own kith and kin",
+    "options": [
+      "Nepotism",
+      "Favouritism",
+      "Worldliness",
+      "Corruption"
+    ],
+    "correctIndex": 0
+  },
+  "Protocol": {
+    "sentenceWithBlank": "Code of diplomatic etiquette and precedence",
+    "options": [
+      "Formalism",
+      "Statesmanship",
+      "Hierarchy",
+      "Protocol"
+    ],
+    "correctIndex": 3
+  },
+  "Pessimist": {
+    "sentenceWithBlank": "One looking only to the dark side of things",
+    "options": [
+      "Optimist",
+      "Pessimist",
+      "Theist",
+      "Atheist"
+    ],
+    "correctIndex": 1
+  },
+  "Windfall": {
+    "sentenceWithBlank": "An unexpected piece of good fortune",
+    "options": [
+      "Turnstile",
+      "Windfall",
+      "Philanthropy",
+      "Benevolence"
+    ],
+    "correctIndex": 1
+  },
+  "Boutique": {
+    "sentenceWithBlank": "A small shop that sells fashionable clothes, cosmetics etc.",
+    "options": [
+      "Stall",
+      "Store",
+      "Boutique",
+      "Booth"
+    ],
+    "correctIndex": 2
+  },
+  "Taciturn": {
+    "sentenceWithBlank": "Habitually silent or talking little",
+    "options": [
+      "Taciturn",
+      "Servile",
+      "Unequivocal",
+      "Synoptic"
+    ],
+    "correctIndex": 0
+  },
+  "Bargain": {
+    "sentenceWithBlank": "Something bought cheaply or for less than the usual price is called a/an _____.",
+    "options": [
+      "Bargain",
+      "Inheritance",
+      "Reward",
+      "Refund"
+    ],
+    "correctIndex": 0
+  },
+  "Obscure": {
+    "sentenceWithBlank": "An area or individual that is not well-known is _____.",
+    "options": [
+      "Unknown",
+      "Common",
+      "Obvious",
+      "Obscure"
+    ],
+    "correctIndex": 3
+  },
+  "Adolescence / Adolescent": {
+    "sentenceWithBlank": "Stage of growth between boyhood and youth",
+    "options": [
+      "Infancy",
+      "Teenage",
+      "Adolescence / Adolescent",
+      "Old age"
+    ],
+    "correctIndex": 2
+  },
+  "Brainstorming": {
+    "sentenceWithBlank": "A way of making a group of people all think about something at the same time to solve a problem is known as _____.",
+    "options": [
+      "Cooperation",
+      "Instruction",
+      "Collaborating",
+      "Brainstorming"
+    ],
+    "correctIndex": 3
+  },
+  "Amputation": {
+    "sentenceWithBlank": "An organ of body cut off by surgery",
+    "options": [
+      "Imitation",
+      "Amputation",
+      "Adaptation",
+      "Impartial"
+    ],
+    "correctIndex": 1
+  },
+  "Anniversary": {
+    "sentenceWithBlank": "Yearly celebration of a date or an event",
+    "options": [
+      "Anniversary",
+      "Birthday",
+      "Jubilee",
+      "Centenary"
+    ],
+    "correctIndex": 0
+  },
+  "Cytology": {
+    "sentenceWithBlank": "The branch of science that studies cells is called _____.",
+    "options": [
+      "Cytology",
+      "Entomology",
+      "Homoplasty",
+      "Hormonology"
+    ],
+    "correctIndex": 0
+  },
+  "Sabotage": {
+    "sentenceWithBlank": "The act of doing deliberate damage to something is called _____.",
+    "options": [
+      "Sabotage",
+      "Sabbath",
+      "Saboteur",
+      "Subpar"
+    ],
+    "correctIndex": 0
+  },
+  "Aquarium": {
+    "sentenceWithBlank": "A tank in which fish are kept is called an _____.",
+    "options": [
+      "Aquacade",
+      "Aquarium",
+      "Aquatint",
+      "Aquatone"
+    ],
+    "correctIndex": 1
+  },
+  "Conjurer": {
+    "sentenceWithBlank": "A person who performs tricks with hands is called a _____.",
+    "options": [
+      "Conspirator",
+      "Magician",
+      "Conjurer",
+      "Juggler"
+    ],
+    "correctIndex": 2
+  },
+  "Bride": {
+    "sentenceWithBlank": "A girl who is going to be married is _____.",
+    "options": [
+      "Wife",
+      "Bride",
+      "Bridegroom",
+      "Beloved"
+    ],
+    "correctIndex": 1
+  },
+  "Antidote": {
+    "sentenceWithBlank": "A medicine or substance that controls the effects of a poison or disease is called a/an _____.",
+    "options": [
+      "Anaesthesia",
+      "Panacea",
+      "Placebo",
+      "Antidote"
+    ],
+    "correctIndex": 3
+  },
+  "Plutocracy": {
+    "sentenceWithBlank": "When we want to mean a government by the richest class we use term",
+    "options": [
+      "Aristocracy",
+      "Oligarchy",
+      "Plutocracy",
+      "Cryptocracy"
+    ],
+    "correctIndex": 2
+  },
+  "Sceptic / Skeptic": {
+    "sentenceWithBlank": "A person who always doubts is called a/an _____.",
+    "options": [
+      "Anarchist",
+      "Stoic",
+      "Sceptic / Skeptic",
+      "Pessimist"
+    ],
+    "correctIndex": 2
+  },
+  "Angler": {
+    "sentenceWithBlank": "A man who catches fish as a hobby is called a/an _____.",
+    "options": [
+      "Fisherman",
+      "Angler",
+      "Hunter",
+      "Fishmonger"
+    ],
+    "correctIndex": 1
+  },
+  "Microsecond": {
+    "sentenceWithBlank": "One millionth of a second is called _____.",
+    "options": [
+      "Nanosecond",
+      "Microsecond",
+      "Minisecond",
+      "Millisecond"
+    ],
+    "correctIndex": 1
+  },
+  "Graffiti": {
+    "sentenceWithBlank": "Drawing or writing on a wall, etc., in a public place is called _____.",
+    "options": [
+      "Graffiti",
+      "Painting",
+      "Wall writing",
+      "Chika mara"
+    ],
+    "correctIndex": 0
+  },
+  "Nephrologist": {
+    "sentenceWithBlank": "The doctor who treats kidney patients is called a/an _____.",
+    "options": [
+      "Pathologist",
+      "Neurologist",
+      "Nephrologist",
+      "Cardiologist"
+    ],
+    "correctIndex": 2
+  },
+  "Oncologist": {
+    "sentenceWithBlank": "One who treats cancer patients is called a/an _____.",
+    "options": [
+      "Pathologist",
+      "Neurologist",
+      "Oncologist",
+      "Cardiologist"
+    ],
+    "correctIndex": 2
+  },
+  "Oncology": {
+    "sentenceWithBlank": "The scientific study of the treatment of tumors in the body is _____.",
+    "options": [
+      "Oncology",
+      "Cardiology",
+      "Neurology",
+      "Ophthalmology"
+    ],
+    "correctIndex": 0
+  },
+  "Milieu": {
+    "sentenceWithBlank": "The social environment in which people work or live is called _____.",
+    "options": [
+      "Workplace",
+      "Work setting",
+      "Context",
+      "Milieu"
+    ],
+    "correctIndex": 3
+  },
+  "Egoist": {
+    "sentenceWithBlank": "A person who thinks and talks too much about himself is called a/an _____.",
+    "options": [
+      "Selfish",
+      "Egocentric",
+      "Egotism",
+      "Egoist"
+    ],
+    "correctIndex": 3
+  },
+  "Ancestor": {
+    "sentenceWithBlank": "A person in a family who lived a long time ago is called _____.",
+    "options": [
+      "Ancestor",
+      "Follower",
+      "Relative",
+      "Successor"
+    ],
+    "correctIndex": 0
+  },
+  "Psychiatry": {
+    "sentenceWithBlank": "The study and treatment of mental illness",
+    "options": [
+      "Psychology",
+      "Psychosis",
+      "Psychiatry",
+      "Psycholinguistics"
+    ],
+    "correctIndex": 2
+  },
+  "Epilogue": {
+    "sentenceWithBlank": "The concluding part of a literary work is called _____.",
+    "options": [
+      "Epigraph",
+      "Epitaph",
+      "Conclusion",
+      "Epilogue"
+    ],
+    "correctIndex": 3
+  },
+  "Misologist": {
+    "sentenceWithBlank": "A hater of knowledge and learning is _____.",
+    "options": [
+      "Bibliophile",
+      "Philologist",
+      "Misogynist",
+      "Misologist"
+    ],
+    "correctIndex": 3
+  },
+  "Psychotherapy": {
+    "sentenceWithBlank": "What is the general term for psychological treatment?",
+    "options": [
+      "Psychology",
+      "Psychopathy",
+      "Psychotherapy",
+      "Psychoanalysis"
+    ],
+    "correctIndex": 2
+  },
+  "Graphologist": {
+    "sentenceWithBlank": "The _____ analyses handwriting to determine character, personality, or aptitudes.",
+    "options": [
+      "Gerontologist",
+      "Entomologist",
+      "Anthropologist",
+      "Graphologist"
+    ],
+    "correctIndex": 3
+  }
+}

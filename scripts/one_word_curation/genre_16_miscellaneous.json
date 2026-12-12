@@ -1,0 +1,6012 @@
+{
+  "genreId": "miscellaneous",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Clandestine",
+        "pos": "adj.",
+        "definition": "Kept secret or carried out covertly, especially because illicit or unauthorized",
+        "meaningBn": "গোপন বা লুকানো",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Kept secret or done covertly because it is illicit or unauthorized",
+          "options": [
+            "Conspicuous",
+            "Blatant",
+            "Clandestine",
+            "Candid"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Surreptitious",
+        "pos": "adj.",
+        "definition": "Kept secret, especially because it would not be approved of; stealthy",
+        "meaningBn": "লুকানো, গোপন বা চুপিচুপি কৃত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Performed stealthily and without drawing notice in order to avoid disapproval",
+          "options": [
+            "Surreptitious",
+            "Flamboyant",
+            "Ostentatious",
+            "Unequivocal"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Incognito",
+        "pos": "adv. / adj.",
+        "definition": "Having one's true identity concealed under an assumed name or disguise",
+        "meaningBn": "ছদ্মনামে বা পরিচয় গোপন রেখে",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "With one's true identity concealed under an assumed name or disguise",
+          "options": [
+            "Verbatim",
+            "Gratis",
+            "Extempore",
+            "Incognito"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Facade",
+        "pos": "n.",
+        "definition": "The principal front of a building, or a deceptive outward appearance hiding reality",
+        "meaningBn": "ভবনের সম্মুখভাগ বা বাইরের কৃত্রিম আবরণ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A deceptive outward appearance maintained to hide an unpleasant reality",
+          "options": [
+            "Substance",
+            "Veracity",
+            "Facade",
+            "Epitome"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Subterfuge",
+        "pos": "n.",
+        "definition": "Deceit or a clever trick used in order to achieve one's goal or evade something",
+        "meaningBn": "ছলচাতুরী, ছদ্মকৌশল বা প্রতারণা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Deceit or a clever trick used to evade a rule or achieve an end",
+          "options": [
+            "Subterfuge",
+            "Candour",
+            "Integrity",
+            "Clemency"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Candour",
+        "pos": "n.",
+        "definition": "The quality of being open, frank, and honest in expression",
+        "meaningBn": "অকপটতা, সরলতা বা স্পষ্টবাদিতা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The quality of being completely open, frank, and honest in speech",
+          "options": [
+            "Candour",
+            "Subterfuge",
+            "Calumny",
+            "Equivocation"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Veracity",
+        "pos": "n.",
+        "definition": "Conformity to facts; habitual truthfulness and accuracy",
+        "meaningBn": "সত্যবাদিতা বা তথ্যের যথার্থতা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Habitual truthfulness and strict conformity to facts",
+          "options": [
+            "Fallacy",
+            "Slander",
+            "Hyperbole",
+            "Veracity"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Specious",
+        "pos": "adj.",
+        "definition": "Superficially plausible and seemingly right, yet actually false or misleading",
+        "meaningBn": "আপাতদৃষ্টিতে সত্য মনে হলেও আসলে ভ্রান্ত বা চাতুর্যপূর্ণ",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Choose the right word with meaning \"seeming right or true but actually wrong or false\"",
+          "options": [
+            "Deceptive",
+            "Specious",
+            "Illusory",
+            "Pretentious"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Spurious",
+        "pos": "adj.",
+        "definition": "Not genuine, authentic, or true; false and forged",
+        "meaningBn": "ভেজাল, কৃত্রিম, জাল বা ভিত্তিহীন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Not genuine or authentic; false and forged to deceive",
+          "options": [
+            "Spurious",
+            "Bona fide",
+            "Empirical",
+            "Pristine"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Fallacy",
+        "pos": "n.",
+        "definition": "A mistaken belief, especially one based on unsound or deceptive reasoning",
+        "meaningBn": "ভ্রান্ত যুক্তি বা মিথ্যা ধারণা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A mistaken belief based on unsound or deceptive reasoning",
+          "options": [
+            "Axiom",
+            "Consensus",
+            "Fallacy",
+            "Precedent"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Exonerate",
+        "pos": "v.",
+        "definition": "To absolve someone officially from blame, fault, or criminal suspicion",
+        "meaningBn": "অভিযোগ বা দোষ থেকে সম্পূর্ণ অব্যাহতি দেওয়া",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To clear someone officially from blame, fault, or criminal suspicion",
+          "options": [
+            "Exonerate",
+            "Incriminate",
+            "Censure",
+            "Vilify"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Vindicate",
+        "pos": "v.",
+        "definition": "To clear someone of blame or suspicion, or prove a disputed claim right",
+        "meaningBn": "দোষমুক্ত প্রমাণ করা বা নিজের যুক্তি সত্য বলে প্রতিষ্ঠা করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To prove a disputed claim right or clear someone of suspicion after doubt",
+          "options": [
+            "Impugn",
+            "Vindicate",
+            "Ostracize",
+            "Abdicate"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Impunity",
+        "pos": "n.",
+        "definition": "Exemption from punishment, legal penalty, or injurious consequences",
+        "meaningBn": "শাস্তি থেকে অব্যাহতি বা দায়মুক্তি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Exemption from punishment or freedom from the injurious consequences of an act",
+          "options": [
+            "Retribution",
+            "Censure",
+            "Impunity",
+            "Reparation"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Nepotism",
+        "pos": "n.",
+        "definition": "Unfair favouritism shown by someone in power to relatives or close friends in jobs and contracts",
+        "meaningBn": "স্বজনপ্রীতি বা ক্ষমতা ব্যবহার করে আত্মীয়স্বজনকে অন্যায় সুবিধা প্রদান",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Giving undue favour to one's own kith and kin",
+          "options": [
+            "Nepotism",
+            "Favouritism",
+            "Worldliness",
+            "Corruption"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Prerogative",
+        "pos": "n.",
+        "definition": "An exclusive right, privilege, or power held by a particular person or office",
+        "meaningBn": "বিশেষ অধিকার বা একচেটিয়া প্রাধিকার",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "An exclusive right or privilege held by a particular person or office",
+          "options": [
+            "Obligation",
+            "Caveat",
+            "Prerogative",
+            "Impasse"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Laconic",
+        "pos": "adj.",
+        "definition": "Using very few words; brief, concise, and pithy to the point of seeming abrupt",
+        "meaningBn": "অল্পকথার বা সংক্ষিপ্ত ও অর্থপূর্ণ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Using very few words in a brief, pithy, and sometimes abrupt manner",
+          "options": [
+            "Laconic",
+            "Verbose",
+            "Garrulous",
+            "Loquacious"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Terse",
+        "pos": "adj.",
+        "definition": "Sparing in the use of words; brief, concise, and sometimes brusque",
+        "meaningBn": "অতি সংক্ষিপ্ত ও কাটছাঁট বক্তব্যপূর্ণ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Sparing in the use of words and briskly concise without wasted phrasing",
+          "options": [
+            "Prolix",
+            "Terse",
+            "Rambling",
+            "Redundant"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Lucid",
+        "pos": "adj.",
+        "definition": "Expressed clearly and easy to understand; rational and clear-headed",
+        "meaningBn": "স্বচ্ছ, প্রাঞ্জল ও সহজবোধ্য",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Expressed clearly and easily understood; rational and clear-headed",
+          "options": [
+            "Obscure",
+            "Lucid",
+            "Cryptic",
+            "Ambiguous"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Ambiguous",
+        "pos": "adj.",
+        "definition": "Open to more than one interpretation; unclear and having two or more possible meanings",
+        "meaningBn": "দ্ব্যর্থবোধক বা অস্পষ্ট",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A word which can be interpreted in more than one way is _____.",
+          "options": [
+            "Anachronistic",
+            "Confusing",
+            "Ambiguous",
+            "Foolish"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Reticence",
+        "pos": "n.",
+        "definition": "The quality of being reserved, restrained, or unwilling to speak freely",
+        "meaningBn": "মিতভাষিতা বা মনের কথা গোপন রাখার প্রবণতা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The habit of being reserved, restrained, and unwilling to speak freely",
+          "options": [
+            "Eloquence",
+            "Loquacity",
+            "Reticence",
+            "Candour"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Benevolence",
+        "pos": "n.",
+        "definition": "The quality of being well-meaning, kind, and inclined to perform charitable acts",
+        "meaningBn": "পরোপকারের ইচ্ছা, দয়া বা বদান্যতা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "An inclination to do kind or charitable acts",
+          "options": [
+            "Deference",
+            "Besmirch",
+            "Honorary",
+            "Benevolence"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Magnanimous",
+        "pos": "adj.",
+        "definition": "Generous and forgiving, especially toward a defeated rival or someone less powerful",
+        "meaningBn": "মহানুভব, উদার ও ক্ষমাপরায়ণ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Generous and forgiving, especially toward a defeated rival or someone weaker",
+          "options": [
+            "Vindictive",
+            "Petulant",
+            "Callous",
+            "Magnanimous"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Clemency",
+        "pos": "n.",
+        "definition": "Mercy, leniency, or willingness to spare someone harsh punishment",
+        "meaningBn": "ক্ষমাশীলতা, দয়া বা লঘু দণ্ডদান",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Mercy or leniency shown in sparing someone from harsh punishment",
+          "options": [
+            "Severity",
+            "Clemency",
+            "Acrimony",
+            "Turpitude"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Mitigate",
+        "pos": "v.",
+        "definition": "To make something severe, painful, or harmful less intense or serious",
+        "meaningBn": "তীব্রতা হ্রাস করা বা প্রশমিত করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To make something severe, painful, or harmful less intense or serious",
+          "options": [
+            "Exacerbate",
+            "Aggravate",
+            "Mitigate",
+            "Instigate"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Innocuous",
+        "pos": "adj.",
+        "definition": "Not harmful, poisonous, or offensive; completely harmless",
+        "meaningBn": "নিরীহ, নির্দোষ বা ক্ষতিকর নয় এমন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Completely harmless and unlikely to cause offence or injury",
+          "options": [
+            "Pernicious",
+            "Deleterious",
+            "Virulent",
+            "Innocuous"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Frugal",
+        "pos": "adj.",
+        "definition": "Sparing, economical, and careful in using money or food without waste",
+        "meaningBn": "মিতব্যয়ী বা হিসেবি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Careful and economical in using money or resources without waste",
+          "options": [
+            "Extravagant",
+            "Prodigal",
+            "Opulent",
+            "Frugal"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Parsimonious",
+        "pos": "adj.",
+        "definition": "Extremely unwilling to spend money or use resources; stingy",
+        "meaningBn": "কৃপণ, ব্যয়কুণ্ঠ বা অতি-হিসেবি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Extremely unwilling to spend money or part with resources; excessively stingy",
+          "options": [
+            "Parsimonious",
+            "Munificent",
+            "Prodigal",
+            "Lavish"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Prodigal",
+        "pos": "adj. / n.",
+        "definition": "Spending money or resources recklessly and extravagantly",
+        "meaningBn": "অপব্যয়ী বা বেহিসেবিভাবে অর্থনষ্টকারী",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Spending money, time, or resources recklessly and extravagantly",
+          "options": [
+            "Thrifty",
+            "Parsimonious",
+            "Prodigal",
+            "Prudent"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Opulent",
+        "pos": "adj.",
+        "definition": "Ostentatiously rich, luxurious, and abundant",
+        "meaningBn": "ঐশ্বর্যশালী, বিলাসবহুল ও প্রাচুর্যময়",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Marked by lavish wealth, luxury, and great material abundance",
+          "options": [
+            "Impecunious",
+            "Spartan",
+            "Opulent",
+            "Austere"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ostentatious",
+        "pos": "adj.",
+        "definition": "Designed to impress or attract notice through vulgar, pretentious display of wealth",
+        "meaningBn": "আড়ম্বরপূর্ণ বা লোক-দেখানো বিত্তের প্রদর্শনী",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Designed to impress or attract notice through a showy display of wealth",
+          "options": [
+            "Modest",
+            "Unassuming",
+            "Ostentatious",
+            "Clandestine"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Redundant",
+        "pos": "adj.",
+        "definition": "No longer needed or useful; superfluous and repetitive",
+        "meaningBn": "অপ্রয়োজনীয়, বাহুল্য বা অতিরিক্ত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "No longer needed or useful because repetitive or excessive",
+          "options": [
+            "Indispensable",
+            "Redundant",
+            "Succinct",
+            "Pithy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Superfluous",
+        "pos": "adj.",
+        "definition": "Unnecessary, especially through being more than enough",
+        "meaningBn": "অতিরিক্ত, অপ্রয়োজনীয় বা বাহুল্য",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Exceeding what is sufficient or necessary; uncalled-for",
+          "options": [
+            "Superfluous",
+            "Essential",
+            "Deficient",
+            "Vital"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Frivolous",
+        "pos": "adj.",
+        "definition": "Not having any serious purpose or value; carefree and trivial",
+        "meaningBn": "তুচ্ছ, হালকা মেজাজের বা গুরুত্বহীন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Lacking any serious purpose, weight, or value; carefree and trivial",
+          "options": [
+            "Frivolous",
+            "Solemn",
+            "Earnest",
+            "Momentous"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Perfunctory",
+        "pos": "adj.",
+        "definition": "Carried out with minimum effort, care, or genuine interest merely as routine",
+        "meaningBn": "দায়সারা, আনুষ্ঠানিক বা মনোযোগহীনভাবে কৃত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Carried out with minimum effort or genuine interest merely as a routine duty",
+          "options": [
+            "Meticulous",
+            "Perfunctory",
+            "Diligent",
+            "Scrupulous"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Obsolete",
+        "pos": "adj.",
+        "definition": "No longer produced or used; out of date and replaced by newer things",
+        "meaningBn": "অপ্রচলিত বা সেকেলে হয়ে যাওয়া",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "No longer produced or used because out of date and replaced by newer forms",
+          "options": [
+            "Novel",
+            "Contemporary",
+            "Extant",
+            "Obsolete"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Dilemma",
+        "pos": "n.",
+        "definition": "A difficult situation requiring a choice between two equally undesirable alternatives",
+        "meaningBn": "উভয় সংকট বা দুইয়ের মধ্যে কোনটি বেছে নেওয়া কঠিন এমন অবস্থা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A difficult situation requiring a choice between two equally undesirable options",
+          "options": [
+            "Consensus",
+            "Resolution",
+            "Boon",
+            "Dilemma"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Quandary",
+        "pos": "n.",
+        "definition": "A state of perplexity or uncertainty over what to do in a difficult situation",
+        "meaningBn": "কিংকর্তব্যবিমূঢ় অবস্থা বা উভয়সংকট",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A state of perplexity and uncertainty over what to do in a tough situation",
+          "options": [
+            "Quandary",
+            "Certainty",
+            "Conviction",
+            "Euphoria"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Impasse",
+        "pos": "n.",
+        "definition": "A deadlock or situation in which no further progress is possible",
+        "meaningBn": "অচলাবস্থা বা সমাধানহীন অচলায়তন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A complete deadlock in which no further progress or agreement is possible",
+          "options": [
+            "Breakthrough",
+            "Catalyst",
+            "Impasse",
+            "Consensus"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ambivalent",
+        "pos": "adj.",
+        "definition": "Having mixed, contradictory feelings or simultaneous attraction and hesitation toward something",
+        "meaningBn": "দোদুল্যমান বা বিপরীতধর্মী অনুভূতিসম্পন্ন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Having mixed, contradictory feelings or simultaneous attraction and doubt",
+          "options": [
+            "Resolute",
+            "Decisive",
+            "Ambivalent",
+            "Unwavering"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Vacillate",
+        "pos": "v.",
+        "definition": "To waver indecisively between different opinions or courses of action",
+        "meaningBn": "সিদ্ধান্তহীনতায় দোলাচল করা বা ইতস্তত করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To waver indecisively between different opinions or courses of action",
+          "options": [
+            "Persevere",
+            "Resolve",
+            "Corroborate",
+            "Vacillate"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Debacle",
+        "pos": "n.",
+        "definition": "A sudden, utter, and humiliating collapse or disastrous failure",
+        "meaningBn": "শোচনীয় ব্যর্থতা বা আকস্মিক পতন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A sudden, utter, and humiliating collapse or disastrous failure",
+          "options": [
+            "Debacle",
+            "Triumph",
+            "Windfall",
+            "Pinnacle"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Fiasco",
+        "pos": "n.",
+        "definition": "A complete, ludicrous, and humiliating failure, especially of a planned event",
+        "meaningBn": "চরম ব্যর্থতা বা হাস্যকর ভণ্ডুল অবস্থা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A complete, ludicrous, and embarrassing failure of a planned event",
+          "options": [
+            "Achievement",
+            "Fiasco",
+            "Masterpiece",
+            "Coup"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Precarious",
+        "pos": "adj.",
+        "definition": "Not securely held or in position; dangerously uncertain and likely to collapse",
+        "meaningBn": "অনিশ্চিত, ঝুঁকিপূর্ণ বা নড়বড়ে",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Dangerously uncertain, unstable, and likely to collapse at any moment",
+          "options": [
+            "Precarious",
+            "Secure",
+            "Steadfast",
+            "Immutable"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Ominous",
+        "pos": "adj.",
+        "definition": "Giving the worrying impression that something bad or threatening is about to happen",
+        "meaningBn": "অশুভ, ভীতিকর বা অমঙ্গলসূচক",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Giving the worrying impression that something bad or threatening is near",
+          "options": [
+            "Auspicious",
+            "Sanguine",
+            "Ominous",
+            "Benign"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Exacerbate",
+        "pos": "v.",
+        "definition": "To make a bad situation, problem, or negative feeling worse",
+        "meaningBn": "খারাপ অবস্থাকে আরও তীব্র বা গুরুতর করে তোলা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To make an existing problem, bad situation, or negative feeling worse",
+          "options": [
+            "Alleviate",
+            "Placate",
+            "Exacerbate",
+            "Appease"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Pragmatic",
+        "pos": "adj.",
+        "definition": "Dealing with matters sensibly and realistically based on practical outcomes rather than theory",
+        "meaningBn": "বাস্তবমুখী, ব্যবহারিক বা প্রায়োগিক",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Dealing with affairs sensibly and realistically based on practical outcomes",
+          "options": [
+            "Quixotic",
+            "Pragmatic",
+            "Fanciful",
+            "Dogmatic"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Prudent",
+        "pos": "adj.",
+        "definition": "Acting with or showing care, foresight, and sound judgement for the future",
+        "meaningBn": "বিচক্ষণ, দূরদর্শী ও সতর্ক",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Acting with care, foresight, and sound judgement for future consequences",
+          "options": [
+            "Reckless",
+            "Impetuous",
+            "Prodigal",
+            "Prudent"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Sagacious",
+        "pos": "adj.",
+        "definition": "Having keen mental discernment, sound practical judgement, and wisdom",
+        "meaningBn": "বিচক্ষণ, প্রজ্ঞাবান ও দূরদর্শী",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Possessing keen mental discernment, wisdom, and sound practical judgement",
+          "options": [
+            "Foolish",
+            "Sagacious",
+            "Gullible",
+            "Obtuse"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Meticulous",
+        "pos": "adj.",
+        "definition": "Showing extreme care, precision, and attention to every minute detail",
+        "meaningBn": "অত্যন্ত খুঁতখুঁতে, নিখুঁত ও যত্নবান",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Showing extreme care, precision, and attention to every minute detail",
+          "options": [
+            "Cursory",
+            "Careless",
+            "Meticulous",
+            "Haphazard"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Scrupulous",
+        "pos": "adj.",
+        "definition": "Diligent, thorough, and guided by strict moral honesty and attention to detail",
+        "meaningBn": "অতিশয় সৎ, বিবেকবান ও খুঁতখুঁতে",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Diligent, thorough, and guided by strict moral honesty and integrity",
+          "options": [
+            "Unprincipled",
+            "Venal",
+            "Scrupulous",
+            "Negligent"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Conscientious",
+        "pos": "adj.",
+        "definition": "Wishing to do one's work thoroughly, honestly, and with careful attention to duty",
+        "meaningBn": "বিবেকবান, নিষ্ঠাবান ও কর্তব্যপরায়ণ",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A person who works seriously and with care",
+          "options": [
+            "Conscious",
+            "Conscientious",
+            "Conscience",
+            "Consciousness"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Fortitude",
+        "pos": "n.",
+        "definition": "Courage, endurance, and quiet strength of mind in facing pain or adversity",
+        "meaningBn": "বিপদ বা প্রতিকূলতায় অসীম সাহস ও ধৈর্য",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Courage, endurance, and quiet strength of mind when facing pain or adversity",
+          "options": [
+            "Fortitude",
+            "Cowardice",
+            "Lethargy",
+            "Timidity"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Resilient",
+        "pos": "adj.",
+        "definition": "Able to recover quickly and bounce back from misfortune, shock, or damage",
+        "meaningBn": "স্থিতিস্থাপক বা বিপর্যয় কাটিয়ে দ্রুত ঘুরে দাঁড়াতে সক্ষম",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Able to recover quickly and bounce back from misfortune, shock, or damage",
+          "options": [
+            "Resilient",
+            "Fragile",
+            "Brittle",
+            "Moribund"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Equanimity",
+        "pos": "n.",
+        "definition": "Mental calmness, composure, and evenness of temper, especially in a difficult situation",
+        "meaningBn": "চিত্তের স্থিরতা, প্রশান্তি বা বিপদেও ধৈর্যশীল সমভাব",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Mental calmness, composure, and evenness of temper under severe stress",
+          "options": [
+            "Equanimity",
+            "Panic",
+            "Agitation",
+            "Turmoil"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Stoicism",
+        "pos": "n.",
+        "definition": "Calm endurance of pain or hardship without displaying feelings or complaint",
+        "meaningBn": "সুখ-দুঃখে অবিচল ধৈর্য ও সংযম",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Calm endurance of pain or hardship without complaint or display of feeling",
+          "options": [
+            "Self-pity",
+            "Stoicism",
+            "Hysteria",
+            "Hedonism"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Apathy",
+        "pos": "n.",
+        "definition": "Lack of interest, enthusiasm, emotion, or concern",
+        "meaningBn": "উদাসীনতা, অনীহা বা অনুভূতিহীনতা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A complete lack of interest, enthusiasm, emotion, or concern",
+          "options": [
+            "Zeal",
+            "Fervour",
+            "Alacrity",
+            "Apathy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Lethargy",
+        "pos": "n.",
+        "definition": "A lack of energy, sluggishness, and abnormal drowsiness or indifference",
+        "meaningBn": "আলস্য, জড়তা বা তীব্র অবসাদ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A state of abnormal sluggishness, drowsiness, and lack of energy",
+          "options": [
+            "Vigour",
+            "Vitality",
+            "Lethargy",
+            "Diligence"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Indolent",
+        "pos": "adj.",
+        "definition": "Habitually lazy, idle, and wanting to avoid physical or mental exertion",
+        "meaningBn": "অলস, কুঁড়ে বা কর্মবিমুখ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Habitually lazy, idle, and inclined to avoid physical or mental exertion",
+          "options": [
+            "Indolent",
+            "Industrious",
+            "Diligent",
+            "Tenacious"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Zeal",
+        "pos": "n.",
+        "definition": "Great energy, passion, and enthusiastic devotion in pursuit of a cause or objective",
+        "meaningBn": "প্রবল উৎসাহ, উদ্দীপনা বা একাগ্র নিষ্ঠা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Great energy, passion, and enthusiastic devotion in pursuing a cause",
+          "options": [
+            "Indifference",
+            "Apathy",
+            "Zeal",
+            "Torpor"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Euphoria",
+        "pos": "n.",
+        "definition": "A feeling or state of intense excitement, joy, and wellbeing",
+        "meaningBn": "অতিশয় আনন্দ, উচ্ছ্বাস বা পরম সুখানুভূতি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A feeling or state of intense excitement, joy, and overwhelming wellbeing",
+          "options": [
+            "Euphoria",
+            "Despair",
+            "Melancholy",
+            "Ignominy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Capricious",
+        "pos": "adj.",
+        "definition": "Given to sudden, unpredictable changes of mood, attitude, or behaviour",
+        "meaningBn": "খেয়ালি, অস্থিরমতি বা চঞ্চল",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Given to sudden, unaccountable changes of mood, whim, or behaviour",
+          "options": [
+            "Steadfast",
+            "Predictable",
+            "Methodical",
+            "Capricious"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Whimsical",
+        "pos": "adj.",
+        "definition": "Playfully quaint, fanciful, or unpredictable in humour or design",
+        "meaningBn": "খেয়ালি, কৌতুকপূর্ণ বা অদ্ভুত সুন্দর",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Playfully quaint, fanciful, or unpredictable in humour or design",
+          "options": [
+            "Prosaic",
+            "Solemn",
+            "Pragmatic",
+            "Whimsical"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Sanguine",
+        "pos": "adj.",
+        "definition": "Cheerfully optimistic and confident, especially in a difficult situation",
+        "meaningBn": "আশাবাদী, প্রফুল্ল ও আত্মবিশ্বাসী",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Cheerfully optimistic and confident, especially in a difficult situation",
+          "options": [
+            "Pessimistic",
+            "Morose",
+            "Sanguine",
+            "Cynical"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Sardonic",
+        "pos": "adj.",
+        "definition": "Grimly mocking, cynical, or bitterly sarcastic",
+        "meaningBn": "বিদ্রূপাত্মক, শ্লেষপূর্ণ বা তিক্ত হাস্যকর",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Grimly mocking, cynical, or bitterly sarcastic in tone or humour",
+          "options": [
+            "Earnest",
+            "Sardonic",
+            "Benevolent",
+            "Sanguine"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Obnoxious",
+        "pos": "adj.",
+        "definition": "Extremely unpleasant, offensive, rude, or disagreeable",
+        "meaningBn": "অত্যন্ত অপ্রীতিকর, অসহ্য বা অভদ্র",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Extremely unpleasant, offensive, rude, or disagreeable to others",
+          "options": [
+            "Amiable",
+            "Genial",
+            "Urbane",
+            "Obnoxious"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Anomaly",
+        "pos": "n.",
+        "definition": "Something that deviates markedly from what is standard, normal, or expected",
+        "meaningBn": "ব্যতিক্রম, অসংগতি বা অস্বাভাবিক ঘটনা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Something that deviates markedly from what is standard, normal, or expected",
+          "options": [
+            "Norm",
+            "Anomaly",
+            "Uniformity",
+            "Precedent"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Enigma",
+        "pos": "n.",
+        "definition": "A person or thing that is mysterious, puzzling, and difficult to understand",
+        "meaningBn": "রহস্য বা দুর্ভেদ্য ধাঁধা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A person or thing that is mysterious, puzzling, and hard to understand",
+          "options": [
+            "Truism",
+            "Enigma",
+            "Clarification",
+            "Epitome"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Conundrum",
+        "pos": "n.",
+        "definition": "A confusing, intricate problem or riddle with no easy solution",
+        "meaningBn": "জটিল ধাঁধা বা দুরূহ সমস্যা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A confusing, intricate problem or riddle with no easy solution",
+          "options": [
+            "Conundrum",
+            "Axiom",
+            "Remedy",
+            "Formula"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Labyrinth",
+        "pos": "n.",
+        "definition": "A complicated, winding network of confusing paths or passages; a maze",
+        "meaningBn": "গোলকধাঁধা বা জটিল অলিগলির জাল",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A complicated, winding network of confusing paths or passages",
+          "options": [
+            "Corridor",
+            "Labyrinth",
+            "Boulevard",
+            "Clearing"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Serendipity",
+        "pos": "n.",
+        "definition": "The occurrence of finding valuable, pleasant things unexpectedly by happy chance",
+        "meaningBn": "সৌভাগ্যজনক আকস্মিক প্রাপ্তি বা অপ্রত্যাশিত শুভ আবিষ্কার",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The occurrence of finding valuable or pleasant things unexpectedly by chance",
+          "options": [
+            "Mischance",
+            "Serendipity",
+            "Calamity",
+            "Calculation"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Epiphany",
+        "pos": "n.",
+        "definition": "A moment of sudden, profound insight or striking realization",
+        "meaningBn": "হঠাৎ গভীর অন্তর্দৃষ্টি বা অপ্রত্যাশিত সত্যোপলব্ধি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A moment of sudden, profound insight or striking realization",
+          "options": [
+            "Delusion",
+            "Amnesia",
+            "Stagnation",
+            "Epiphany"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Catalyst",
+        "pos": "n.",
+        "definition": "A substance that speeds up a chemical reaction, or a person/event triggering swift change",
+        "meaningBn": "অনুঘটক বা দ্রুত পরিবর্তনের সূচনাকারী উপাদান",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A person or event that precipitates swift and significant change",
+          "options": [
+            "Catalyst",
+            "Obstacle",
+            "Deterrent",
+            "Stalemate"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Harbinger",
+        "pos": "n.",
+        "definition": "A person or thing that announces or signals the approach of another",
+        "meaningBn": "অগ্রদূত বা আসন্ন কিছুর পূর্বাভাসদাতা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A person or sign that announces or foreshadows the approach of another",
+          "options": [
+            "Aftermath",
+            "Harbinger",
+            "Vestige",
+            "Epilogue"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Hiatus",
+        "pos": "n.",
+        "definition": "A temporary pause, gap, or break in continuity or activity",
+        "meaningBn": "সাময়িক বিরতি, শূন্যস্থান বা ছেদ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A temporary pause, gap, or break in the continuity of an activity",
+          "options": [
+            "Continuity",
+            "Crescendo",
+            "Culmination",
+            "Hiatus"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Nostalgia",
+        "pos": "n.",
+        "definition": "A sentimental longing or wistful affection for the past, especially happy earlier times",
+        "meaningBn": "অতীতকাতরতা বা গৃহকাতর স্মৃতিমেদুরতা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Longing for something past",
+          "options": [
+            "Heuristic",
+            "Nostalgia",
+            "Outdated",
+            "Radical"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Erudite",
+        "pos": "adj.",
+        "definition": "Having or showing vast, deep scholarly knowledge gained through extensive reading",
+        "meaningBn": "পাণ্ডিত্যপূর্ণ বা গভীর শাস্ত্রজ্ঞানী",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Showing deep, wide-ranging scholarly knowledge gained from extensive study",
+          "options": [
+            "Erudite",
+            "Ignorant",
+            "Illiterate",
+            "Superficial"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Eclectic",
+        "pos": "adj.",
+        "definition": "Deriving ideas, style, or taste from a broad and diverse range of sources",
+        "meaningBn": "বিভিন্ন উৎস থেকে শ্রেষ্ঠ বিষয় বেছে নিয়ে গঠিত বা বিচিত্রধর্মী",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Deriving ideas, style, or taste from a broad and diverse range of sources",
+          "options": [
+            "Parochial",
+            "Eclectic",
+            "Monolithic",
+            "Uniform"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Esoteric",
+        "pos": "adj.",
+        "definition": "Intended for or likely to be understood by only a small group with specialized knowledge",
+        "meaningBn": "গূঢ় বা কেবল অল্পসংখ্যক বিশেষজ্ঞের বোধগম্য",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Intended for or understood by only a small circle with specialized knowledge",
+          "options": [
+            "Esoteric",
+            "Popular",
+            "Commonplace",
+            "Self-evident"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Ubiquitous",
+        "pos": "adj.",
+        "definition": "Present, appearing, or found everywhere simultaneously",
+        "meaningBn": "সর্বব্যাপী বা সর্বত্র বিদ্যমান",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Present, appearing, or found everywhere at the same time",
+          "options": [
+            "Scarce",
+            "Rare",
+            "Ubiquitous",
+            "Localized"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Indigenous",
+        "pos": "adj.",
+        "definition": "Originating or occurring naturally in a particular place; native",
+        "meaningBn": "দেশীয়, আদিবাসী বা নিজ ভূমিজাত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Originating or occurring naturally in a particular region; native to a place",
+          "options": [
+            "Exotic",
+            "Indigenous",
+            "Imported",
+            "Alien"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Innate",
+        "pos": "adj.",
+        "definition": "Inborn and natural; existing from birth rather than learned later",
+        "meaningBn": "সহজাত বা জন্মগত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Inborn and natural; existing from birth rather than acquired later",
+          "options": [
+            "Acquired",
+            "Artificial",
+            "Innate",
+            "Incidental"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Propensity",
+        "pos": "n.",
+        "definition": "An inclination or natural tendency to behave in a particular way",
+        "meaningBn": "স্বাভাবিক ঝোঁক বা প্রবণতা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A natural inclination or habitual tendency to behave in a particular way",
+          "options": [
+            "Propensity",
+            "Aversion",
+            "Antipathy",
+            "Reluctance"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Vicarious",
+        "pos": "adj.",
+        "definition": "Experienced secondhand in the imagination through the feelings or actions of another person",
+        "meaningBn": "অন্যের অভিজ্ঞতা বা অনুভূতির মাধ্যমে পরোক্ষভাবে অনুভূত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Experienced secondhand in the imagination through another person's feelings or deeds",
+          "options": [
+            "Direct",
+            "Firsthand",
+            "Personal",
+            "Vicarious"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Cohesive",
+        "pos": "adj.",
+        "definition": "Sticking together firmly or forming a unified, tightly connected whole",
+        "meaningBn": "সুসংহত বা পরস্পর দৃঢ়ভাবে যুক্ত",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Sticking together firmly or forming a unified, tightly connected whole",
+          "options": [
+            "Cohesive",
+            "Fragmented",
+            "Disjointed",
+            "Divisive"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Disparity",
+        "pos": "n.",
+        "definition": "A noticeable inequality, imbalance, or lack of similarity between two things",
+        "meaningBn": "বৈষম্য, অসমতা বা সমতার অভাব",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Lack of equality means _____.",
+          "options": [
+            "Disparagement",
+            "Equivocal",
+            "Disparate",
+            "Disparity"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Hegemony",
+        "pos": "n.",
+        "definition": "Predominant political, economic, or cultural leadership and influence of one state or group over others",
+        "meaningBn": "আধিপত্য বা অন্যের ওপর প্রধান নেতৃত্ব ও প্রভাব",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Predominant political, economic, or cultural dominance of one state over others",
+          "options": [
+            "Hegemony",
+            "Subordination",
+            "Anarchy",
+            "Equivalence"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Consensus",
+        "pos": "n.",
+        "definition": "General agreement reached among all or nearly all members of a group",
+        "meaningBn": "সর্বসম্মত সিদ্ধান্ত বা সাধারণ ঐকমত্য",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "General agreement reached among all or nearly all members of a group",
+          "options": [
+            "Discord",
+            "Schism",
+            "Dichotomy",
+            "Consensus"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Precedent",
+        "pos": "n.",
+        "definition": "An earlier event, legal ruling, or action serving as an example or guide for later situations",
+        "meaningBn": "পূর্বদৃষ্টান্ত বা নজির",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "An earlier event or legal ruling serving as an authoritative guide for later cases",
+          "options": [
+            "Innovation",
+            "Anomaly",
+            "Precedent",
+            "Deviation"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Stringent",
+        "pos": "adj.",
+        "definition": "Strict, precise, and exacting in rules, regulations, or financial requirements",
+        "meaningBn": "কঠোর, কড়াকড়ি বা অনমনীয়",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Strict, precise, and exacting in rules, standards, or requirements",
+          "options": [
+            "Lenient",
+            "Stringent",
+            "Lax",
+            "Arbitrary"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Tantamount",
+        "pos": "adj.",
+        "definition": "Equivalent in seriousness, effect, or value to something else",
+        "meaningBn": "সমান্তরাল, সমতুল্য বা কার্যত একই রকম",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Equivalent in seriousness, effect, or virtual meaning to something else",
+          "options": [
+            "Tantamount",
+            "Inferior",
+            "Unrelated",
+            "Contrary"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Wary",
+        "pos": "adj.",
+        "definition": "Feeling or showing caution about possible dangers or hidden traps",
+        "meaningBn": "সতর্ক, সজাগ বা সাবধান",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Feeling or showing caution about possible dangers or hidden traps",
+          "options": [
+            "Heedless",
+            "Credulous",
+            "Reckless",
+            "Wary"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Recalcitrant",
+        "pos": "adj.",
+        "definition": "Having an obstinately uncooperative attitude toward authority or discipline",
+        "meaningBn": "অবাধ্য, একগুঁয়ে ও নিয়ম মানতে অনিচ্ছুক",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Obstinately uncooperative and defiant toward authority or discipline",
+          "options": [
+            "Compliant",
+            "Docile",
+            "Recalcitrant",
+            "Obsequious"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Pariah",
+        "pos": "n.",
+        "definition": "A social outcast despised and shunned by mainstream society",
+        "meaningBn": "সমাজচ্যুত, অবহেলিত বা একঘরে ব্যক্তি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A social outcast despised and shunned by the rest of society",
+          "options": [
+            "Pariah",
+            "Idol",
+            "Benefactor",
+            "Dignitary"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Caveat",
+        "pos": "n.",
+        "definition": "A formal warning or qualifying proviso attached to a statement, agreement, or plan",
+        "meaningBn": "সতর্কবাণী বা শর্তসাপেক্ষ আপত্তি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A formal warning or qualifying proviso attached to an agreement or statement",
+          "options": [
+            "Guarantee",
+            "Caveat",
+            "Endorsement",
+            "Carte blanche"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Juxtapose",
+        "pos": "v.",
+        "definition": "To place two contrasting things close together side by side for comparison",
+        "meaningBn": "তুলনা বা বৈপরীত্য দেখাতে পাশাপাশি স্থাপন করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To place two contrasting things side by side for comparison or effect",
+          "options": [
+            "Juxtapose",
+            "Separate",
+            "Disperse",
+            "Conflate"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Honorary",
+        "pos": "adj.",
+        "definition": "Conferred as a mark of honour without usual requirements, or an office held without salary",
+        "meaningBn": "অবৈতনিক বা সম্মানসূচক পদ",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Work for which no regular salary is paid",
+          "options": [
+            "Honorable",
+            "Honorary",
+            "Temporary",
+            "Ad-hoc"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Sinecure",
+        "pos": "n.",
+        "definition": "An office or position that pays a comfortable salary yet requires little or no actual work",
+        "meaningBn": "কর্মহীন বেতনভুক্ত আরামের পদ",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "An office or post with no work but high pay",
+          "options": [
+            "Honorary",
+            "Sinecure",
+            "Gratis",
+            "Ex-officio"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Memento",
+        "pos": "n.",
+        "definition": "An object kept as a reminder or souvenir of a person, place, or past event",
+        "meaningBn": "স্মারকচিহ্ন বা স্মৃতিচিহ্ন",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A thing kept in the memory of a person",
+          "options": [
+            "Memento",
+            "Epitaph",
+            "Elegy",
+            "Emblem"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Venerate",
+        "pos": "v.",
+        "definition": "To regard with deep respect, awe, and reverence",
+        "meaningBn": "গভীর শ্রদ্ধা বা ভক্তি করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To regard someone or something with deep respect, awe, and reverence",
+          "options": [
+            "Despise",
+            "Vilify",
+            "Ridicule",
+            "Venerate"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Itinerary",
+        "pos": "n.",
+        "definition": "A planned route or detailed schedule of a journey, listing places and times",
+        "meaningBn": "ভ্রমণসূচি বা ভ্রমণের বিস্তারিত পরিকল্পনা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A planned route or detailed schedule listing the places and times of a journey",
+          "options": [
+            "Manifesto",
+            "Itinerary",
+            "Inventory",
+            "Bibliography"
+          ],
+          "correctIndex": 1
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Altruism",
+        "pos": "n.",
+        "definition": "Unselfish concern and active devotion to the wellbeing of other people",
+        "meaningBn": "পরার্থপরতা বা নিঃস্বার্থ পরোপকার",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Unselfish concern and active devotion to the wellbeing of other people",
+          "options": [
+            "Avarice",
+            "Altruism",
+            "Egoism",
+            "Chauvinism"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Largesse",
+        "pos": "n.",
+        "definition": "Generosity in bestowing money, gifts, or favours upon others",
+        "meaningBn": "উদার দানশীলতা বা মুক্তহস্তে দান",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Generosity in bestowing money, gifts, or favours freely upon others",
+          "options": [
+            "Largesse",
+            "Penury",
+            "Paucity",
+            "Parsimony"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Munificent",
+        "pos": "adj.",
+        "definition": "Larger or more generous than usual or necessary; lavishly giving",
+        "meaningBn": "অত্যন্ত উদার বা মুক্তহস্ত দাতা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "More generous than usual or necessary; lavishly giving in spirit or gifts",
+          "options": [
+            "Parsimonious",
+            "Stingy",
+            "Munificent",
+            "Impecunious"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Avarice",
+        "pos": "n.",
+        "definition": "Extreme, insatiable greed for wealth or material gain",
+        "meaningBn": "অর্থলিপ্সা বা অতৃপ্ত ধনলোভ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Extreme, insatiable greed for wealth or material gain",
+          "options": [
+            "Altruism",
+            "Austerity",
+            "Avarice",
+            "Clemency"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Exorbitant",
+        "pos": "adj.",
+        "definition": "Unreasonably or outrageously high, especially of a price, fee, or demand",
+        "meaningBn": "অত্যধিক, আকাশচুম্বী বা মাত্রাতিরিক্ত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Unreasonably or outrageously high, especially of a price, fee, or demand",
+          "options": [
+            "Modest",
+            "Exorbitant",
+            "Frugal",
+            "Negligible"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Penury",
+        "pos": "n.",
+        "definition": "Extreme poverty or severe financial destitution",
+        "meaningBn": "চরম দারিদ্র্য বা নিঃস্ব অবস্থা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Extreme poverty or a state of severe financial destitution",
+          "options": [
+            "Penury",
+            "Opulence",
+            "Largesse",
+            "Affluence"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Impecunious",
+        "pos": "adj.",
+        "definition": "Having little or no money; habitually poor",
+        "meaningBn": "দরিদ্র, কপর্দকশূন্য বা নিঃস্ব",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Having little or no money; habitually poor and short of funds",
+          "options": [
+            "Impecunious",
+            "Opulent",
+            "Munificent",
+            "Prosperous"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Paucity",
+        "pos": "n.",
+        "definition": "The presence of something only in very small, insufficient quantities; scarcity",
+        "meaningBn": "স্বল্পতা, ঘাটতি বা অভাব",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The presence of something only in very small, insufficient quantities",
+          "options": [
+            "Plethora",
+            "Surplus",
+            "Abundance",
+            "Paucity"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Plethora",
+        "pos": "n.",
+        "definition": "A large or excessive amount of something; an overabundance",
+        "meaningBn": "অতিপ্রাচুর্য বা প্রয়োজনের চেয়ে অতিরিক্ত সম্ভার",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A large, excessive, or overabundant amount of something",
+          "options": [
+            "Plethora",
+            "Paucity",
+            "Scarcity",
+            "Deficit"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Prolific",
+        "pos": "adj.",
+        "definition": "Producing abundant fruit, offspring, works, or results",
+        "meaningBn": "উর্বর, ফলপ্রসূ বা বিপুল সৃজনশীল",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Producing abundant offspring, fruit, creative works, or results",
+          "options": [
+            "Prolific",
+            "Barren",
+            "Sterile",
+            "Sparse"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Deleterious",
+        "pos": "adj.",
+        "definition": "Causing harm, injury, or subtle damage to health or wellbeing",
+        "meaningBn": "ক্ষতিকর বা স্বাস্থ্যের জন্য হানিকর",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Causing subtle harm, injury, or damage to health or wellbeing",
+          "options": [
+            "Salubrious",
+            "Deleterious",
+            "Innocuous",
+            "Benign"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pernicious",
+        "pos": "adj.",
+        "definition": "Having a deeply harmful, destructive effect, especially in a gradual or subtle way",
+        "meaningBn": "অত্যন্ত ক্ষতিকর, ধ্বংসাত্মক বা অনিষ্টকর",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Having a deeply harmful, destructive effect that works gradually",
+          "options": [
+            "Pernicious",
+            "Beneficial",
+            "Harmless",
+            "Wholesome"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Insidious",
+        "pos": "adj.",
+        "definition": "Proceeding in a gradual, subtle way, yet with treacherous and harmful effects",
+        "meaningBn": "গোপনে ক্ষতিসাধনকারী বা ছদ্মবেশে ক্ষতিকর",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Proceeding in a gradual, subtle way yet carrying treacherous, harmful effects",
+          "options": [
+            "Blatant",
+            "Candid",
+            "Overt",
+            "Insidious"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Nefarious",
+        "pos": "adj.",
+        "definition": "Wicked, criminal, or villainous in character or purpose",
+        "meaningBn": "দুষ্ট, জঘন্য বা অসৎ উদ্দেশ্যপ্রণোদিত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Utterly wicked, criminal, or villainous in character or purpose",
+          "options": [
+            "Virtuous",
+            "Scrupulous",
+            "Nefarious",
+            "Benevolent"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Heinous",
+        "pos": "adj.",
+        "definition": "Utterly odious, shockingly wicked, and monstrous",
+        "meaningBn": "জঘন্য, ঘৃণ্য বা নৃশংস",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Shockingly wicked, monstrous, and utterly hateful in nature",
+          "options": [
+            "Praiseworthy",
+            "Venial",
+            "Laudable",
+            "Heinous"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Acrimony",
+        "pos": "n.",
+        "definition": "Bitterness, harshness, or ill-feeling in speech, tone, or disputes",
+        "meaningBn": "তিক্ততা বা রূঢ় বিদ্বেষ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Bitterness, harshness, or sharp ill-feeling in speech or disputes",
+          "options": [
+            "Rapport",
+            "Acrimony",
+            "Amity",
+            "Concord"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Rancour",
+        "pos": "n.",
+        "definition": "Deep, long-standing bitterness, resentment, or spite",
+        "meaningBn": "দীর্ঘস্থায়ী তিক্ততা, আক্রোশ বা বিদ্বেষ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Deep, long-standing bitterness, resentment, or spite toward someone",
+          "options": [
+            "Benevolence",
+            "Cordiality",
+            "Rancour",
+            "Clemency"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Vitriolic",
+        "pos": "adj.",
+        "definition": "Filled with bitter, scorching malice and cruel criticism",
+        "meaningBn": "বিষাক্ত, তীব্র কটু বা ঝাঁঝালো বিদ্বেষপূর্ণ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Filled with bitter, scorching malice and cruel, biting criticism",
+          "options": [
+            "Affectionate",
+            "Vitriolic",
+            "Laudatory",
+            "Genial"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Belligerent",
+        "pos": "adj. / n.",
+        "definition": "Hostile, aggressive, and eager to wage war or fight",
+        "meaningBn": "যুদ্ধরত, কলহপ্রিয় বা আক্রমণাত্মক",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Hostile, aggressive, and eager to wage war or pick a fight",
+          "options": [
+            "Pacifist",
+            "Belligerent",
+            "Conciliatory",
+            "Amiable"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pugnacious",
+        "pos": "adj.",
+        "definition": "Eager or quick to argue, quarrel, or fight",
+        "meaningBn": "লড়াকু, কলহপ্রিয় বা ঝগড়াটে",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Eager or quick to argue, quarrel, or fight with others",
+          "options": [
+            "Pugnacious",
+            "Peaceable",
+            "Docile",
+            "Placid"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Truculent",
+        "pos": "adj.",
+        "definition": "Eager or quick to argue or fight; defiantly aggressive",
+        "meaningBn": "কলহপ্রিয়, উগ্র বা আক্রমণাত্মক",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Defiantly aggressive and eager to argue or fight at slight provocation",
+          "options": [
+            "Gentle",
+            "Compliant",
+            "Truculent",
+            "Cordial"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Vindictive",
+        "pos": "adj.",
+        "definition": "Having or showing a strong, unreasoning desire for revenge",
+        "meaningBn": "প্রতিহিংসাপরায়ণ বা প্রতিশোধকামী",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Having or showing a strong, unreasoning desire for revenge",
+          "options": [
+            "Vindictive",
+            "Forgiving",
+            "Magnanimous",
+            "Clement"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Callous",
+        "pos": "adj.",
+        "definition": "Showing insensitive, cruel disregard for other people's suffering or feelings",
+        "meaningBn": "নিষ্ঠুর, অনুভূতিহীন বা পাষাণহৃদয়",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Showing insensitive, cold, and cruel disregard for others' suffering",
+          "options": [
+            "Callous",
+            "Compassionate",
+            "Tender",
+            "Empathetic"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Turpitude",
+        "pos": "n.",
+        "definition": "Depraved, wicked, or deeply shameful behaviour",
+        "meaningBn": "নীচতা, নৈতিক অধঃপতন বা ঘৃণ্য আচরণ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Depraved, wicked, or deeply shameful moral character or conduct",
+          "options": [
+            "Integrity",
+            "Rectitude",
+            "Turpitude",
+            "Virtue"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Nemesis",
+        "pos": "n.",
+        "definition": "An inescapable agent of downfall, poetic retribution, or long-standing unbeatable rival",
+        "meaningBn": "অবশ্যম্ভাবী প্রতিফল বা অপরাজেয় প্রতিপক্ষ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "An inescapable agent of downfall, poetic retribution, or unbeatable rival",
+          "options": [
+            "Benefactor",
+            "Nemesis",
+            "Protector",
+            "Ally"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Calumny",
+        "pos": "n.",
+        "definition": "The making of false, malicious statements intended to damage someone's good reputation",
+        "meaningBn": "মিথ্যা কুৎসা রটনা বা অপবাদ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The making of false, malicious statements aimed at ruining a reputation",
+          "options": [
+            "Eulogy",
+            "Tribute",
+            "Calumny",
+            "Acclaim"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Slander",
+        "pos": "n. / v.",
+        "definition": "The action or crime of making a false spoken statement damaging to a person's reputation",
+        "meaningBn": "মৌখিক মানহানি বা মিথ্যা অপবাদ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The act of making a false spoken statement damaging to a person's reputation",
+          "options": [
+            "Panegyric",
+            "Commendation",
+            "Slander",
+            "Vindication"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Vilify",
+        "pos": "v.",
+        "definition": "To speak or write about someone in an abusively disparaging, defamatory manner",
+        "meaningBn": "নিন্দা করা, কুৎসা রটানো বা হেয় প্রতিপন্ন করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To speak or write about someone in an abusively disparaging manner",
+          "options": [
+            "Extol",
+            "Vilify",
+            "Venerate",
+            "Exonerate"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Derogatory",
+        "pos": "adj.",
+        "definition": "Showing a critical, disrespectful, or belittling attitude",
+        "meaningBn": "অবমাননাকর, অসম্মানজনক বা নিন্দাসূচক",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Showing a critical, disrespectful, or belittling attitude toward someone",
+          "options": [
+            "Derogatory",
+            "Complimentary",
+            "Flattering",
+            "Reverent"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Tirade",
+        "pos": "n.",
+        "definition": "A long, angry speech of sharp criticism or accusation",
+        "meaningBn": "দীর্ঘ ক্রুদ্ধ তিরস্কার বা গালমন্দপূর্ণ বক্তৃতা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A long, angry speech full of sharp criticism or denunciation",
+          "options": [
+            "Eulogy",
+            "Lullaby",
+            "Conciliation",
+            "Tirade"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Brevity",
+        "pos": "n.",
+        "definition": "Concise, exact use of words in speech or writing, or shortness of duration",
+        "meaningBn": "সংক্ষিপ্ততা বা অল্প কথায় ভাব প্রকাশের গুণ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Concise, exact use of words in speech or writing, or shortness of time",
+          "options": [
+            "Brevity",
+            "Verbosity",
+            "Circumlocution",
+            "Prolixity"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Succinct",
+        "pos": "adj.",
+        "definition": "Briefly and clearly expressed without wasted words",
+        "meaningBn": "সংক্ষিপ্ত ও সুস্পষ্ট",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Briefly and clearly expressed without a single wasted word",
+          "options": [
+            "Succinct",
+            "Wordy",
+            "Rambling",
+            "Discursive"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Circumlocution",
+        "pos": "n.",
+        "definition": "The use of many unnecessary, roundabout words instead of speaking directly and clearly",
+        "meaningBn": "ঘুরিয়ে-পেঁচিয়ে দীর্ঘ কথা বলার প্রবণতা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The use of many unnecessary, roundabout words instead of speaking directly",
+          "options": [
+            "Brevity",
+            "Circumlocution",
+            "Candour",
+            "Directness"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Prevaricate",
+        "pos": "v.",
+        "definition": "To speak evasively or ambiguously in order to avoid telling the straightforward truth",
+        "meaningBn": "সত্য এড়াতে ঘুরিয়ে-পেঁচিয়ে বা ছলনাপূর্ণ কথা বলা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To speak evasively or ambiguously in order to avoid telling the plain truth",
+          "options": [
+            "Affirm",
+            "Prevaricate",
+            "Corroborate",
+            "Disclose"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Mendacious",
+        "pos": "adj.",
+        "definition": "Habitually lying, untruthful, and deceptive",
+        "meaningBn": "মিথ্যাবাদী বা অসত্য",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Habitually lying, untruthful, and deliberately deceptive",
+          "options": [
+            "Mendacious",
+            "Candid",
+            "Veracious",
+            "Scrupulous"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Perfidious",
+        "pos": "adj.",
+        "definition": "Deceitful, treacherous, and untrustworthy; breaking faith",
+        "meaningBn": "বিশ্বাসঘাতক, প্রতারক বা নিমকহারাম",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Deceitful, treacherous, and guilty of breaking trust or faith",
+          "options": [
+            "Loyal",
+            "Perfidious",
+            "Steadfast",
+            "Trustworthy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Counterfeit",
+        "pos": "adj. / n. / v.",
+        "definition": "Made in exact imitation of something valuable with intent to deceive; fake currency or goods",
+        "meaningBn": "জাল, নকল বা প্রতারণার উদ্দেশ্যে তৈরি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Made in exact imitation of something valuable with intent to deceive",
+          "options": [
+            "Authentic",
+            "Counterfeit",
+            "Genuine",
+            "Original"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Obfuscate",
+        "pos": "v.",
+        "definition": "To deliberately render something unclear, confusing, or obscure",
+        "meaningBn": "ইচ্ছাকৃতভাবে বিষয় অস্পষ্ট ও বিভ্রান্তিকর করে তোলা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To deliberately render a fact, issue, or statement unclear and confusing",
+          "options": [
+            "Clarify",
+            "Elucidate",
+            "Illuminate",
+            "Obfuscate"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Misnomer",
+        "pos": "n.",
+        "definition": "A wrong, misleading, or inaccurate name or designation applied to something",
+        "meaningBn": "ভুল নাম বা অনুপযুক্ত আখ্যা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A wrong, misleading, or inaccurate name or designation applied to something",
+          "options": [
+            "Pseudonym",
+            "Misnomer",
+            "Epithet",
+            "Namesake"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Aberration",
+        "pos": "n.",
+        "definition": "A noticeable departure from what is normal, standard, or expected",
+        "meaningBn": "স্বাভাবিক নিয়ম থেকে বিচ্যুতি বা ব্যতিক্রম",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A noticeable departure from what is normal, standard, or expected",
+          "options": [
+            "Aberration",
+            "Conformity",
+            "Regularity",
+            "Convention"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Obsequious",
+        "pos": "adj.",
+        "definition": "Obedient, attentive, or flattering to an excessive, servile degree",
+        "meaningBn": "অতিশয় তোষামোদকারী বা গোলামসুলভ আজ্ঞানুবর্তী",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Obedient, attentive, or flattering to an excessive, servile degree",
+          "options": [
+            "Recalcitrant",
+            "Defiant",
+            "Obsequious",
+            "Supercilious"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Servile",
+        "pos": "adj.",
+        "definition": "Excessively willing to serve, obey, or flatter others; slavishly submissive",
+        "meaningBn": "দাসসুলভ, আত্মসম্মানহীন বা তোষামুদে",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Excessively eager to obey, wait upon, or flatter others; slavishly submissive",
+          "options": [
+            "Assertive",
+            "Servile",
+            "Imperious",
+            "Independent"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Supercilious",
+        "pos": "adj.",
+        "definition": "Behaving or looking as though one thinks oneself superior to others; haughty",
+        "meaningBn": "উদ্ধত, দাম্ভিক বা অন্যকে তুচ্ছজ্ঞানকারী",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Behaving or looking with haughty disdain as though far above others",
+          "options": [
+            "Humble",
+            "Supercilious",
+            "Modest",
+            "Deferential"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Hubris",
+        "pos": "n.",
+        "definition": "Excessive pride, arrogance, or blind overconfidence that often leads to downfall",
+        "meaningBn": "অহংকার, দম্ভ বা পতনের পূর্ববর্তী মাত্রাতিরিক্ত আত্মবিশ্বাস",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Excessive pride, arrogance, or blind overconfidence leading to downfall",
+          "options": [
+            "Humility",
+            "Modesty",
+            "Hubris",
+            "Meekness"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Pretentious",
+        "pos": "adj.",
+        "definition": "Attempting to impress by claiming greater importance, culture, or talent than is actually possessed",
+        "meaningBn": "আত্মম্ভরী, ভানপূর্ণ বা অতিরঞ্জিত পাণ্ডিত্য-প্রদর্শনকারী",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Attempting to impress by claiming greater importance or culture than one has",
+          "options": [
+            "Pretentious",
+            "Unassuming",
+            "Genuine",
+            "Modest"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Obdurate",
+        "pos": "adj.",
+        "definition": "Stubbornly refusing to change one's opinion, course of action, or show pity",
+        "meaningBn": "একগুঁয়ে, অনমনীয় বা পাষাণ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Stubbornly refusing to change one's opinion, course of action, or show pity",
+          "options": [
+            "Amenable",
+            "Compliant",
+            "Yielding",
+            "Obdurate"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Tenacious",
+        "pos": "adj.",
+        "definition": "Holding firmly to something; persistent, determined, and slow to give up",
+        "meaningBn": "নাছোড়বান্দা, দৃঢ়প্রতিজ্ঞ বা শক্তভাবে আঁকড়ে থাকা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Holding firmly to a purpose or belief; persistent and slow to give up",
+          "options": [
+            "Tenacious",
+            "Fickle",
+            "Irresolute",
+            "Half-hearted"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Petulant",
+        "pos": "adj.",
+        "definition": "Childishly sulky, irritable, or bad-tempered over trivial setbacks",
+        "meaningBn": "খিটখিটে, বদমেজাজি বা শিশুসুলভভাবে অসহিষ্ণু",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Childishly sulky, irritable, or bad-tempered over trivial setbacks",
+          "options": [
+            "Petulant",
+            "Stoical",
+            "Placid",
+            "Affable"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Querulous",
+        "pos": "adj.",
+        "definition": "Habitually complaining in a peevish, whining, or fretful manner",
+        "meaningBn": "খিটখিটে বা সর্বদা অভিযোগকারী স্বভাবের",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Habitually complaining in a peevish, whining, or fretful manner",
+          "options": [
+            "Contented",
+            "Cheerful",
+            "Stoic",
+            "Querulous"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Sanctimonious",
+        "pos": "adj.",
+        "definition": "Making an insincere, self-righteous show of being morally superior or pious",
+        "meaningBn": "ভণ্ড ধার্মিকতা বা লোক-দেখানো নীতিবাগীশতা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Making an insincere, self-righteous show of being morally superior or pious",
+          "options": [
+            "Humble",
+            "Sincere",
+            "Candid",
+            "Sanctimonious"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Circumspect",
+        "pos": "adj.",
+        "definition": "Wary, cautious, and unwilling to take risks before considering all consequences",
+        "meaningBn": "সতর্ক, বিচক্ষণ ও চারদিক বিবেচনা করে চলা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Wary, cautious, and unwilling to take risks before weighing consequences",
+          "options": [
+            "Circumspect",
+            "Rash",
+            "Impetuous",
+            "Reckless"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Cursory",
+        "pos": "adj.",
+        "definition": "Hasty, superficial, and not thorough or detailed",
+        "meaningBn": "দ্রুত, ভাসা-ভাসা বা অগভীর",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Hasty, superficial, and lacking thoroughness or careful detail",
+          "options": [
+            "Thorough",
+            "Cursory",
+            "Meticulous",
+            "Exhaustive"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Punctilious",
+        "pos": "adj.",
+        "definition": "Showing great attention to formal detail, correct behaviour, and punctuality",
+        "meaningBn": "খুঁটিনাটি নিয়ম ও শিষ্টাচার পালনে অতিশয় সতর্ক",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Showing great attention to formal detail, etiquette, and exactness",
+          "options": [
+            "Careless",
+            "Sloppy",
+            "Nonchalant",
+            "Punctilious"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Austerity",
+        "pos": "n.",
+        "definition": "Stern simplicity of living, or strict public spending cuts to reduce national debt",
+        "meaningBn": "কৃচ্ছ্রসাধন, সংযম বা কঠোর ব্যয়সংকোচন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Stern simplicity of living, or strict public spending cuts to curb debt",
+          "options": [
+            "Extravagance",
+            "Austerity",
+            "Opulence",
+            "Indulgence"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Spartan",
+        "pos": "adj.",
+        "definition": "Marked by strict simplicity, self-discipline, and deliberate absence of comfort or luxury",
+        "meaningBn": "অতি সাধারণ, আরামহীন ও কঠোর শৃঙ্খলাপরায়ণ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Marked by strict simplicity, self-discipline, and absence of luxury",
+          "options": [
+            "Luxurious",
+            "Opulent",
+            "Sumptuous",
+            "Spartan"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Appease",
+        "pos": "v.",
+        "definition": "To calm or pacify someone's anger or demands by making concessions",
+        "meaningBn": "শান্ত বা তুষ্ট করা, বিশেষত ছাড় দিয়ে প্রশমিত করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To calm or pacify someone's anger or demands by making concessions",
+          "options": [
+            "Provoke",
+            "Aggravate",
+            "Appease",
+            "Antagonize"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Placate",
+        "pos": "v.",
+        "definition": "To make someone less angry or hostile; to pacify and soothe",
+        "meaningBn": "শান্ত করা, তুষ্ট করা বা রাগ প্রশমিত করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To make an angry or hostile person calmer and less resentful",
+          "options": [
+            "Incense",
+            "Inflame",
+            "Infuriate",
+            "Placate"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Condone",
+        "pos": "v.",
+        "definition": "To overlook, accept, or quietly allow behaviour that is morally wrong or offensive",
+        "meaningBn": "অপরাধ বা অন্যায় উপেক্ষা করে পরোক্ষভাবে মেনে নেওয়া",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To overlook, accept, or quietly allow behaviour that is morally wrong",
+          "options": [
+            "Condone",
+            "Condemn",
+            "Censure",
+            "Prohibit"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Expiate",
+        "pos": "v.",
+        "definition": "To make amends or atone for guilt, sin, or a serious wrong",
+        "meaningBn": "পাপ বা অন্যায়ের প্রায়শ্চিত্ত করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To make amends or atone for guilt, sin, or a serious wrongdoing",
+          "options": [
+            "Perpetrate",
+            "Expiate",
+            "Defile",
+            "Transgress"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Benign",
+        "pos": "adj.",
+        "definition": "Gentle, kindly, and favourable; medically, non-cancerous and not harmful",
+        "meaningBn": "সদয়, অনুকূল বা ক্ষতিকর নয় এমন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Gentle, kindly, and favourable; medically, non-cancerous and harmless",
+          "options": [
+            "Malignant",
+            "Virulent",
+            "Malevolent",
+            "Benign"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Intrepid",
+        "pos": "adj.",
+        "definition": "Fearless, adventurous, and resolute in the face of danger",
+        "meaningBn": "নির্ভীক, অকুতোভয় ও সাহসী",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Fearless, adventurous, and resolute in the face of grave danger",
+          "options": [
+            "Intrepid",
+            "Timid",
+            "Pusillanimous",
+            "Craven"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Pusillanimous",
+        "pos": "adj.",
+        "definition": "Showing a lack of courage or determination; timid and cowardly",
+        "meaningBn": "ভীরু, কাপুরুষোচিত বা দুর্বলচিত্ত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Showing a conspicuous lack of courage or determination; timid and cowardly",
+          "options": [
+            "Intrepid",
+            "Pusillanimous",
+            "Valiant",
+            "Resolute"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Ingenuous",
+        "pos": "adj.",
+        "definition": "Innocent, candid, trusting, and free from cunning or guile",
+        "meaningBn": "সহজ-সরল, অকপট বা ছলনাহীন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Innocent, candid, trusting, and completely free from cunning or guile",
+          "options": [
+            "Crafty",
+            "Ingenuous",
+            "Devious",
+            "Cynical"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Nonchalant",
+        "pos": "adj.",
+        "definition": "Appearing casually calm, relaxed, and unconcerned even under pressure",
+        "meaningBn": "নির্বিকার, উদাসীন বা চাপের মধ্যেও নির্লিপ্ত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Appearing casually calm, cool, and unconcerned even under pressure",
+          "options": [
+            "Anxious",
+            "Nonchalant",
+            "Agitated",
+            "Frantic"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Alacrity",
+        "pos": "n.",
+        "definition": "Brisk, cheerful readiness and eager willingness to act",
+        "meaningBn": "সপ্রতিভ আগ্রহ বা প্রফুল্ল তৎপরতা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Brisk, cheerful readiness and eager willingness to act",
+          "options": [
+            "Reluctance",
+            "Lethargy",
+            "Alacrity",
+            "Apathy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Urbane",
+        "pos": "adj.",
+        "definition": "Suave, courteous, polished, and refined in manners",
+        "meaningBn": "নাগরিক ও মার্জিত রুচিসম্পন্ন বা শিষ্টাচারী",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Suave, courteous, polished, and refined in social manners",
+          "options": [
+            "Boorish",
+            "Uncouth",
+            "Urbane",
+            "Rustic"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Decorum",
+        "pos": "n.",
+        "definition": "Dignified, polite, and socially proper behaviour and good taste",
+        "meaningBn": "শালীনতা, ভদ্রতা বা শিষ্টাচারসম্মত আচরণ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Dignified, polite, and socially proper behaviour and good taste",
+          "options": [
+            "Impropriety",
+            "Mayhem",
+            "Decorum",
+            "Vulgarity"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Panache",
+        "pos": "n.",
+        "definition": "Flamboyant confidence, dash, and effortless elegance of style or manner",
+        "meaningBn": "সপ্রতিভ আভিজাত্য, জাঁকজমক ও আত্মবিশ্বাসী ভঙ্গি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Flamboyant confidence, dash, and effortless elegance of style or manner",
+          "options": [
+            "Panache",
+            "Clumsiness",
+            "Timidity",
+            "Monotony"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Flamboyant",
+        "pos": "adj.",
+        "definition": "Tending to attract attention through exuberant, confident, colourful, and showy behaviour",
+        "meaningBn": "জৌলুসপূর্ণ, জাঁকজমকপ্রিয় বা নজরকাড়া",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Very confident in behaviour, or intended to be noticed, especially by being brightly coloured",
+          "options": [
+            "Flamboyant",
+            "Charlatan",
+            "Exhibitionist",
+            "Novice"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Mellifluous",
+        "pos": "adj.",
+        "definition": "Pleasingly smooth, sweet, and musical to hear",
+        "meaningBn": "মধুর, শ্রুতিমধুর বা সুমিষ্ট ধ্বনিময়",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Pleasingly smooth, sweet, and musical to the ear",
+          "options": [
+            "Cacophonous",
+            "Harsh",
+            "Mellifluous",
+            "Discordant"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Axiomatic",
+        "pos": "adj.",
+        "definition": "Self-evidently true; unquestionable and requiring no proof",
+        "meaningBn": "স্বতঃসিদ্ধ বা প্রমাণ-নিরপেক্ষভাবে সত্য",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Self-evidently true; unquestionable and requiring no formal proof",
+          "options": [
+            "Dubious",
+            "Fallacious",
+            "Disputed",
+            "Axiomatic"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Empirical",
+        "pos": "adj.",
+        "definition": "Based on direct observation, experiment, and experience rather than pure theory",
+        "meaningBn": "পর্যবেক্ষণ ও বাস্তব অভিজ্ঞতালব্ধ",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Based on direct observation and experiment rather than pure theory",
+          "options": [
+            "Hypothetical",
+            "Empirical",
+            "Speculative",
+            "Mythical"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Hypothetical",
+        "pos": "adj.",
+        "definition": "Based on or serving as a supposition or assumption rather than proven fact",
+        "meaningBn": "অনুমাননির্ভর বা কাল্পনিক",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A statement based on supposition is said to be _____.",
+          "options": [
+            "Erroneous",
+            "Hypothetical",
+            "Ambiguous",
+            "Distorted"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Corroborate",
+        "pos": "v.",
+        "definition": "To confirm or give independent support to a statement, theory, or piece of evidence",
+        "meaningBn": "অতিরিক্ত প্রমাণ দিয়ে কোনো বক্তব্য বা তথ্য সমর্থন ও দৃঢ় করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To confirm or give independent support to a statement, claim, or theory",
+          "options": [
+            "Corroborate",
+            "Refute",
+            "Contradict",
+            "Discredit"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Dichotomy",
+        "pos": "n.",
+        "definition": "A sharp division or contrast between two opposed or entirely distinct things",
+        "meaningBn": "দ্বিবিভাজন বা দুটি পরস্পরবিরোধী অংশের স্পষ্ট পার্থক্য",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A sharp division or contrast between two opposed or distinct things",
+          "options": [
+            "Synthesis",
+            "Dichotomy",
+            "Harmony",
+            "Consensus"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Perspicacious",
+        "pos": "adj.",
+        "definition": "Having a ready, sharp insight into and understanding of complex things",
+        "meaningBn": "তীক্ষ্ণ বুদ্ধিসম্পন্ন, বিচক্ষণ বা দূরদর্শী",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Having keen mental insight and quick understanding of complex matters",
+          "options": [
+            "Perspicacious",
+            "Obtuse",
+            "Gullible",
+            "Naive"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Unequivocal",
+        "pos": "adj.",
+        "definition": "Leaving no doubt; completely clear, explicit, and unambiguous",
+        "meaningBn": "সুস্পষ্ট, দ্ব্যর্থহীন বা সংশয়মুক্ত",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Leaving no doubt whatsoever; completely clear, explicit, and unambiguous",
+          "options": [
+            "Ambiguous",
+            "Unequivocal",
+            "Vague",
+            "Cryptic"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Tacit",
+        "pos": "adj.",
+        "definition": "Understood or implied without being stated openly in words",
+        "meaningBn": "নীরব, অব্যক্ত বা অলিখিতভাবে সম্মত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Understood or implied without being stated openly in words",
+          "options": [
+            "Explicit",
+            "Tacit",
+            "Spoken",
+            "Overt"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Didactic",
+        "pos": "adj.",
+        "definition": "Intended to teach or instruct, especially with a moralizing or preachy tone",
+        "meaningBn": "নীতিশিক্ষামূলক বা উপদেশপূর্ণ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Intended to teach or instruct, often with a moralizing or preachy tone",
+          "options": [
+            "Frivolous",
+            "Whimsical",
+            "Didactic",
+            "Amusing"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Parochial",
+        "pos": "adj.",
+        "definition": "Having a narrow, limited, or provincial outlook concerned only with local matters",
+        "meaningBn": "সংকীর্ণমনা বা কেবল আঞ্চলিক গণ্ডিতে সীমাবদ্ধ দৃষ্টিভঙ্গি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Having a narrow, limited, or provincial outlook focused only on local affairs",
+          "options": [
+            "Cosmopolitan",
+            "Parochial",
+            "Eclectic",
+            "Universal"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Paradigm",
+        "pos": "n.",
+        "definition": "A typical example, pattern, or fundamental framework of thinking in a discipline",
+        "meaningBn": "আদর্শ দৃষ্টান্ত, প্রতিমান বা মৌলিক চিন্তাকাঠামো",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A typical pattern, example, or fundamental framework of thinking in a field",
+          "options": [
+            "Anomaly",
+            "Deviation",
+            "Paradigm",
+            "Exception"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Paragon",
+        "pos": "n.",
+        "definition": "A person or thing regarded as a flawless model of excellence or virtue",
+        "meaningBn": "গুণের আদর্শ বা অনুপম দৃষ্টান্ত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A person or thing regarded as a flawless model of excellence or virtue",
+          "options": [
+            "Paragon",
+            "Scoundrel",
+            "Pariah",
+            "Mediocrity"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Epitome",
+        "pos": "n.",
+        "definition": "A person or thing that is a perfect, typical embodiment or example of a quality",
+        "meaningBn": "প্রকৃত আদর্শ বা কোনো গুণের উৎকৃষ্ট উদাহরণ",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A person or thing that perfectly embodies the essential traits of a quality",
+          "options": [
+            "Epitome",
+            "Antithesis",
+            "Caricature",
+            "Aberration"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Quintessence",
+        "pos": "n.",
+        "definition": "The purest, most perfect, and most concentrated example of a quality or class",
+        "meaningBn": "সর্বোৎকৃষ্ট সারবস্তু বা চরম আদর্শ রূপ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The purest, most perfect, and most concentrated example of a class or quality",
+          "options": [
+            "Quintessence",
+            "Dilution",
+            "Counterfeit",
+            "Vestige"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Pristine",
+        "pos": "adj.",
+        "definition": "In its original, unspoiled condition; spotlessly clean and pure",
+        "meaningBn": "আদিম, অক্ষত, নির্মল বা সম্পূর্ণ নিখুঁত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "In its original, unspoiled condition; spotlessly clean and pure",
+          "options": [
+            "Dilapidated",
+            "Pristine",
+            "Tarnished",
+            "Corrupted"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Zenith",
+        "pos": "n.",
+        "definition": "The highest point reached by a celestial body, or the peak of power and success",
+        "meaningBn": "সর্বোচ্চ শিখর, চরম উন্নতি বা মধ্যগগন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The highest point reached in the sky, or the peak of power and success",
+          "options": [
+            "Nadir",
+            "Zenith",
+            "Abyss",
+            "Trough"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pinnacle",
+        "pos": "n.",
+        "definition": "The highest point of achievement, fame, or elevation",
+        "meaningBn": "সর্বোচ্চ চূড়া বা সাফল্যের শীর্ষবিন্দু",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The highest point of achievement, fame, or architectural elevation",
+          "options": [
+            "Nadir",
+            "Pinnacle",
+            "Foundation",
+            "Base"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Nadir",
+        "pos": "n.",
+        "definition": "The lowest, most unsuccessful, or most hopeless point in a situation or career",
+        "meaningBn": "সর্বনিম্ন বিন্দু বা চরম অধঃপতনের স্তর",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The lowest, most unsuccessful, or most hopeless point in a career or crisis",
+          "options": [
+            "Nadir",
+            "Zenith",
+            "Pinnacle",
+            "Apex"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Stalemate",
+        "pos": "n.",
+        "definition": "A situation in which neither side can win or make progress; a complete deadlock",
+        "meaningBn": "অচলাবস্থা বা জয়-পরাজয়হীন সমাপ্তি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A situation in which neither side can win or make progress; a deadlock",
+          "options": [
+            "Victory",
+            "Breakthrough",
+            "Triumph",
+            "Stalemate"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Pandemonium",
+        "pos": "n.",
+        "definition": "Wild, noisy uproar and utter confusion",
+        "meaningBn": "তুমুল হট্টগোল ও চরম বিশৃঙ্খলা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Wild, noisy uproar and utter confusion in a crowd or scene",
+          "options": [
+            "Serenity",
+            "Pandemonium",
+            "Decorum",
+            "Tranquillity"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Moribund",
+        "pos": "adj.",
+        "definition": "At the point of death, or in a state of terminal decline and near extinction",
+        "meaningBn": "মুমূর্ষু বা অস্তমিত ও বিলুপ্তপ্রায়",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "At the point of death, or in terminal decline and near extinction",
+          "options": [
+            "Thriving",
+            "Moribund",
+            "Nascent",
+            "Vigorous"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Defunct",
+        "pos": "adj.",
+        "definition": "No longer existing, operating, or functioning",
+        "meaningBn": "বিলুপ্ত, অচল বা অকার্যকর",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "No longer existing, operating, or functioning as an institution or law",
+          "options": [
+            "Extant",
+            "Active",
+            "Defunct",
+            "Operative"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Torpor",
+        "pos": "n.",
+        "definition": "A state of physical or mental inactivity, numbness, and sluggish lethargy",
+        "meaningBn": "জড়তা, অসাড়তা বা গভীর আলস্য",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A state of physical or mental inactivity, numbness, and sluggish dormancy",
+          "options": [
+            "Vigour",
+            "Torpor",
+            "Alacrity",
+            "Frenzy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Soporific",
+        "pos": "adj. / n.",
+        "definition": "Tending to induce drowsiness or sleep",
+        "meaningBn": "নিদ্রা উদ্রেককারী বা ঘুম পাড়ায় এমন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Tending to induce drowsiness, heavy sleepiness, or mental numbness",
+          "options": [
+            "Soporific",
+            "Stimulating",
+            "Invigorating",
+            "Electrifying"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Archaic",
+        "pos": "adj.",
+        "definition": "Very old-fashioned or out of date; belonging to an ancient historical period",
+        "meaningBn": "অতি প্রাচীন, সেকেলে বা অপ্রচলিত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Very old-fashioned or out of date; belonging to an ancient historical era",
+          "options": [
+            "Modern",
+            "Contemporary",
+            "Archaic",
+            "Novel"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Nascent",
+        "pos": "adj.",
+        "definition": "Just coming into existence and beginning to show signs of future potential",
+        "meaningBn": "সদ্যোজাত, অঙ্কুরিত বা বিকাশমান",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Just coming into existence and beginning to show signs of future growth",
+          "options": [
+            "Moribund",
+            "Defunct",
+            "Nascent",
+            "Obsolete"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Latent",
+        "pos": "adj.",
+        "definition": "Existing in a hidden or dormant state but capable of developing later",
+        "meaningBn": "সুপ্ত বা প্রচ্ছন্ন অবস্থায় থাকা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Existing in a hidden or dormant state but capable of developing later",
+          "options": [
+            "Manifest",
+            "Conspicuous",
+            "Overt",
+            "Latent"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Metamorphosis",
+        "pos": "n.",
+        "definition": "A profound transformation of form, structure, or character from one stage into another",
+        "meaningBn": "সম্পূর্ণ রূপান্তর বা আকৃতি ও স্বভাবের আমূল পরিবর্তন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A profound transformation of form, structure, or character from one stage to another",
+          "options": [
+            "Stagnation",
+            "Inertia",
+            "Permanence",
+            "Metamorphosis"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Vicissitude",
+        "pos": "n.",
+        "definition": "A natural change or sudden alteration of circumstances or fortune, typically unwelcome",
+        "meaningBn": "জীবনের উত্থান-পতন বা ভাগ্যের পরিবর্তন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A natural change or sudden alteration of circumstances or fortune",
+          "options": [
+            "Stability",
+            "Constancy",
+            "Vicissitude",
+            "Uniformity"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Mercurial",
+        "pos": "adj.",
+        "definition": "Subject to sudden, volatile, unpredictable changes of mood or mind; quick-witted",
+        "meaningBn": "চঞ্চল, অস্থিরমতি বা মুহূর্তে মেজাজ বদলায় এমন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Subject to sudden, volatile, unpredictable shifts of mood or mind",
+          "options": [
+            "Mercurial",
+            "Steadfast",
+            "Unwavering",
+            "Phlegmatic"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Hackneyed",
+        "pos": "adj.",
+        "definition": "Overused, stale, and lacking freshness or originality",
+        "meaningBn": "অতিরিক্ত ব্যবহারে জীর্ণ বা মামুলি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Overused, stale, and lacking freshness or originality from constant repetition",
+          "options": [
+            "Hackneyed",
+            "Original",
+            "Novel",
+            "Inventive"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Trite",
+        "pos": "adj.",
+        "definition": "Lacking originality or freshness; dull and overused",
+        "meaningBn": "গতানুগতিক, মামুলি বা অতি-ব্যবহারে জীর্ণ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Lacking originality or freshness; dull and worn out from overuse",
+          "options": [
+            "Trite",
+            "Profound",
+            "Fresh",
+            "Incisive"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Prosaic",
+        "pos": "adj.",
+        "definition": "Commonplace, unromantic, and lacking poetic beauty or imagination",
+        "meaningBn": "নীরস, সাদামাটা বা কল্পনাশূন্য",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Commonplace, matter-of-fact, and lacking poetic beauty or imagination",
+          "options": [
+            "Poetic",
+            "Whimsical",
+            "Imaginative",
+            "Prosaic"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Vapid",
+        "pos": "adj.",
+        "definition": "Offering nothing stimulating or challenging; bland, dull, and lifeless",
+        "meaningBn": "নীরস, পানসে বা প্রাণহীন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Offering nothing stimulating or challenging; bland, dull, and lifeless",
+          "options": [
+            "Stimulating",
+            "Pungent",
+            "Vivacious",
+            "Vapid"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Quixotic",
+        "pos": "adj.",
+        "definition": "Exceedingly idealistic, romantic, and impractical in pursuit of noble aims",
+        "meaningBn": "অবাস্তব ও কল্পনাবিলাসী আদর্শবাদী",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Exceedingly idealistic, romantic, and impractical in pursuing noble aims",
+          "options": [
+            "Pragmatic",
+            "Quixotic",
+            "Realistic",
+            "Calculating"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Abdicate",
+        "pos": "v.",
+        "definition": "To formally renounce a throne, high office, or solemn responsibility",
+        "meaningBn": "সিংহাসন, উচ্চপদ বা দায়িত্ব স্বেচ্ছায় ত্যাগ করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To formally renounce a throne, high office, or solemn responsibility",
+          "options": [
+            "Usurp",
+            "Assume",
+            "Abdicate",
+            "Claim"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Capitulate",
+        "pos": "v.",
+        "definition": "To cease resisting and surrender under agreed terms to an opponent",
+        "meaningBn": "শর্তসাপেক্ষে আত্মসমর্পণ করা বা হার মানা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To cease resisting and surrender under agreed terms to an opponent",
+          "options": [
+            "Withstand",
+            "Defy",
+            "Prevail",
+            "Capitulate"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Rescind",
+        "pos": "v.",
+        "definition": "To officially revoke, cancel, or repeal a law, order, or agreement",
+        "meaningBn": "কোনো আদেশ, আইন বা সিদ্ধান্ত আনুষ্ঠানিকভাবে বাতিল করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To officially revoke, cancel, or repeal a law, order, or agreement",
+          "options": [
+            "Enact",
+            "Ratify",
+            "Rescind",
+            "Enforce"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Recant",
+        "pos": "v.",
+        "definition": "To publicly renounce or withdraw a previously held belief or statement",
+        "meaningBn": "পূর্ববর্তী মত বা বক্তব্য প্রকাশ্যে প্রত্যাহার করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To publicly renounce or withdraw a previously held belief or statement",
+          "options": [
+            "Recant",
+            "Reaffirm",
+            "Assert",
+            "Espouse"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Moratorium",
+        "pos": "n.",
+        "definition": "A temporary official suspension or prohibition of an activity, debt payment, or law",
+        "meaningBn": "সাময়িক স্থগিতাদেশ বা বিরতি ঘোষণা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A temporary official suspension or prohibition of an activity or payment",
+          "options": [
+            "Moratorium",
+            "Resumption",
+            "Mandate",
+            "Inauguration"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Abscond",
+        "pos": "v.",
+        "definition": "To leave hurriedly and secretly, typically to escape arrest, debt, or prosecution",
+        "meaningBn": "আইন বা দায় এড়াতে গোপনে পালিয়ে যাওয়া",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To leave hurriedly and secretly, typically to escape arrest or debt",
+          "options": [
+            "Abscond",
+            "Surrender",
+            "Appear",
+            "Confront"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Ostracize",
+        "pos": "v.",
+        "definition": "To deliberately exclude or banish a person from a social group or community",
+        "meaningBn": "সামাজিকভাবে একঘরে বা বর্জন করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To deliberately exclude or banish a person from a social group or community",
+          "options": [
+            "Embrace",
+            "Integrate",
+            "Ostracize",
+            "Welcome"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Stigma",
+        "pos": "n.",
+        "definition": "A mark of social disgrace or unfair shame associated with a condition or circumstance",
+        "meaningBn": "সামাজিক কলঙ্ক বা কুসংস্কারজনিত অসম্মান",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A mark of social disgrace or unfair shame attached to a condition or act",
+          "options": [
+            "Prestige",
+            "Stigma",
+            "Honour",
+            "Accolade"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Flagrant",
+        "pos": "adj.",
+        "definition": "Conspicuously, shockingly, and outrageously offensive or wrongful",
+        "meaningBn": "চরম, প্রকাশ্য ও নির্লজ্জভাবে দৃষ্টিকটু",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Conspicuously, shockingly, and outrageously offensive or wrongful",
+          "options": [
+            "Subtle",
+            "Surreptitious",
+            "Innocuous",
+            "Flagrant"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Ignominy",
+        "pos": "n.",
+        "definition": "Deep public shame, disgrace, or dishonour",
+        "meaningBn": "চরম কলঙ্ক, অপমান বা জনসমক্ষে লাঞ্ছনা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Deep public shame, disgrace, and loss of honour",
+          "options": [
+            "Glory",
+            "Renown",
+            "Esteem",
+            "Ignominy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Venal",
+        "pos": "adj.",
+        "definition": "Willing to accept bribes and act corruptly for money or personal gain",
+        "meaningBn": "অর্থলোলুপ বা ঘুষখোর",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Willing to accept bribes and act corruptly for money or personal gain",
+          "options": [
+            "Venal",
+            "Incorruptible",
+            "Scrupulous",
+            "Principled"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Venial",
+        "pos": "adj.",
+        "definition": "Describing a fault or offence that is slight, minor, and easily pardonable",
+        "meaningBn": "ক্ষমার্হ বা সামান্য ও লঘু ত্রুটি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Describing a minor, slight fault or offence that is easily pardonable",
+          "options": [
+            "Venial",
+            "Heinous",
+            "Unforgivable",
+            "Mortal"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Peccadillo",
+        "pos": "n.",
+        "definition": "A minor, relatively trivial sin, fault, or indiscretion",
+        "meaningBn": "সামান্য দোষ বা লঘু ত্রুটি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A minor, relatively trivial sin, fault, or petty indiscretion",
+          "options": [
+            "Atrocity",
+            "Felony",
+            "Turpitude",
+            "Peccadillo"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Censure",
+        "pos": "v. / n.",
+        "definition": "To express severe, formal disapproval or official reprimand",
+        "meaningBn": "কঠোর তিরস্কার বা আনুষ্ঠানিক নিন্দা জ্ঞাপন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To express severe, formal disapproval or official reprimand",
+          "options": [
+            "Commend",
+            "Censure",
+            "Laud",
+            "Exonerate"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Umbrage",
+        "pos": "n.",
+        "definition": "Offence, annoyance, or resentment taken at a perceived slight",
+        "meaningBn": "অপমানবোধ, ক্ষোভ বা মনঃক্ষুণ্ণতা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Offence, annoyance, or resentment taken at a perceived slight",
+          "options": [
+            "Umbrage",
+            "Gratitude",
+            "Delight",
+            "Approbation"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Disseminate",
+        "pos": "v.",
+        "definition": "To spread information, knowledge, or ideas widely",
+        "meaningBn": "ব্যাপকভাবে প্রচার বা ছড়িয়ে দেওয়া",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To spread information, knowledge, or ideas widely across an audience",
+          "options": [
+            "Disseminate",
+            "Suppress",
+            "Withhold",
+            "Conceal"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Imminent",
+        "pos": "adj.",
+        "definition": "About to happen very soon; looming immediately ahead",
+        "meaningBn": "আসন্ন বা যেকোনো মুহূর্তে ঘটতে যাচ্ছে এমন",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "About to happen very soon; looming immediately ahead",
+          "options": [
+            "Distant",
+            "Remote",
+            "Imminent",
+            "Postponed"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Fortuitous",
+        "pos": "adj.",
+        "definition": "Happening by lucky chance or unexpected accident rather than design",
+        "meaningBn": "দৈবাৎ, আকস্মিক বা সৌভাগ্যবশত ঘটা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Happening by lucky chance or unexpected accident rather than deliberate design",
+          "options": [
+            "Fortuitous",
+            "Premeditated",
+            "Calculated",
+            "Inevitable"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Poignant",
+        "pos": "adj.",
+        "definition": "Evoking a keen, deeply touching sense of sadness, sympathy, or regret",
+        "meaningBn": "মর্মস্পর্শী, হৃদয়বিদারক বা তীব্র আবেগজাগানিয়া",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Evoking a keen, deeply touching sense of sadness, sympathy, or regret",
+          "options": [
+            "Insensitive",
+            "Trite",
+            "Farcical",
+            "Poignant"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Catharsis",
+        "pos": "n.",
+        "definition": "The purification and emotional release of pent-up tension through art, tragedy, or expression",
+        "meaningBn": "আবেগের বিশুদ্ধিকরণ বা চিত্তশুদ্ধি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The purification and emotional release of pent-up tension through art or expression",
+          "options": [
+            "Repression",
+            "Turmoil",
+            "Suppression",
+            "Catharsis"
+          ],
+          "correctIndex": 3
+        }
+      }
+    ],
+    "3": [
+      {
+        "headword": "Ad hoc",
+        "pos": "adj. / adv.",
+        "definition": "Created or arranged specifically for a particular immediate purpose rather than permanently",
+        "meaningBn": "বিশেষ প্রয়োজনে সাময়িকভাবে গঠিত বা অনানুষ্ঠানিক",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Created or arranged specifically for a single immediate purpose rather than permanently",
+          "options": [
+            "Perpetual",
+            "Ad hoc",
+            "Permanent",
+            "Systemic"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Bona fide",
+        "pos": "adj. / adv.",
+        "definition": "Genuine, sincere, and made in good faith without fraud or deception",
+        "meaningBn": "খাঁটি, প্রকৃত বা সৎ উদ্দেশ্যে কৃত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Genuine, sincere, and made in good faith without fraud or deception",
+          "options": [
+            "Bona fide",
+            "Spurious",
+            "Counterfeit",
+            "Specious"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Carte blanche",
+        "pos": "n.",
+        "definition": "Complete freedom and unrestricted authority to act as one sees fit",
+        "meaningBn": "ইচ্ছামতো কাজ করার পূর্ণ স্বাধীনতা বা অবাধ অধিকার",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Complete freedom and unrestricted authority to act as one sees fit",
+          "options": [
+            "Embargo",
+            "Moratorium",
+            "Ultimatum",
+            "Carte blanche"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Modus Operandi",
+        "pos": "n.",
+        "definition": "A particular way or habitual method of operating, working, or committing crimes",
+        "meaningBn": "কাজের নির্দিষ্ট ধরন বা কার্যপ্রণালি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A particular habitual method of working, investigating, or committing crimes",
+          "options": [
+            "Lingua Franca",
+            "Modus Operandi",
+            "Carte blanche",
+            "Status Quo"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Lingua Franca",
+        "pos": "n.",
+        "definition": "A common bridge language adopted for communication between speakers of different native tongues",
+        "meaningBn": "ভিন্ন ভাষাভাষীদের মধ্যে যোগাযোগের সাধারণ সংযোগ ভাষা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A common bridge language adopted between speakers of different native tongues",
+          "options": [
+            "Lingua Franca",
+            "Vernacular",
+            "Jargon",
+            "Dialect"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Déjà vu",
+        "pos": "n.",
+        "definition": "The eerie sensation of having already witnessed or experienced a present situation before",
+        "meaningBn": "বর্তমান ঘটনা আগেও ঘটেছে এমন অদ্ভুত অনুভূতি",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "The feeling of having seen or experienced before is called _____.",
+          "options": [
+            "Déjà vu",
+            "Surreal",
+            "Bon voyage",
+            "Hallucination"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Milieu",
+        "pos": "n.",
+        "definition": "A person's surrounding social, cultural, or physical environment",
+        "meaningBn": "পারিপার্শ্বিক সামাজিক ও সাংস্কৃতিক পরিমণ্ডল",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "The social environment in which people work or live is called _____.",
+          "options": [
+            "Workplace",
+            "Work setting",
+            "Context",
+            "Milieu"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Rendezvous",
+        "pos": "n. / v.",
+        "definition": "A pre-arranged meeting at an appointed time and place, especially for troops or companions",
+        "meaningBn": "পূর্বনির্ধারিত সাক্ষাতের স্থান বা নির্ধারিত মিলনস্থল",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A pre-arranged meeting at an appointed time and place",
+          "options": [
+            "Exodus",
+            "Rendezvous",
+            "Hiatus",
+            "Stalemate"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Razzmatazz",
+        "pos": "n.",
+        "definition": "Noisy, flashy, extravagant activity intended to attract attention and excitement",
+        "meaningBn": "দৃষ্টি আকর্ষণের জন্য জাঁকজমকপূর্ণ হইচই ও কোলাহল",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Noisy, flashy, extravagant activity intended to attract attention and excitement",
+          "options": [
+            "Austerity",
+            "Decorum",
+            "Reticence",
+            "Razzmatazz"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Etiquette",
+        "pos": "n.",
+        "definition": "The customary code of polite behaviour and formal manners in society or a profession",
+        "meaningBn": "শিষ্টাচার, আদব-কায়দা বা ভদ্রতা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "The customary code of polite behaviour and formal manners in society",
+          "options": [
+            "Etiquette",
+            "Turpitude",
+            "Anarchy",
+            "Taboo"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Fast Track",
+        "pos": "n. / adj.",
+        "definition": "The quickest, most direct, and accelerated route to achieve promotion or completion",
+        "meaningBn": "কোনো কিছু অর্জনের দ্রুততম ও অগ্রাধিকারপ্রাপ্ত পথ",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "The quickest, most direct, and accelerated route to promotion or completion",
+          "options": [
+            "Fast Track",
+            "Impasse",
+            "Moratorium",
+            "Detour"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Lame Duck",
+        "pos": "n. / adj.",
+        "definition": "An ineffective organization or outgoing official needing support and lacking real power",
+        "meaningBn": "অকার্যকর, দুর্বল বা সহায়তাপ্রত্যাশী প্রতিষ্ঠান বা পদাধিকারী",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "An ineffective organization or outgoing official lacking real power",
+          "options": [
+            "Virtuoso",
+            "Catalyst",
+            "Paragon",
+            "Lame Duck"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Maiden Voyage",
+        "pos": "n.",
+        "definition": "The very first journey made by a newly built ship, aircraft, or spacecraft",
+        "meaningBn": "কোনো জাহাজ বা বিমানের প্রথম যাত্রা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "The very first journey made by a newly built ship, aircraft, or spacecraft",
+          "options": [
+            "Maiden Voyage",
+            "Valediction",
+            "Itinerary",
+            "Exodus"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Midas Touch",
+        "pos": "n.",
+        "definition": "An extraordinary ability to turn every enterprise or venture into financial success",
+        "meaningBn": "স্পর্শেই সাফল্য বা অর্থনৈতিক সমৃদ্ধি আনার অসাধারণ ক্ষমতা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "An extraordinary ability to turn every venture into financial success",
+          "options": [
+            "Penury",
+            "Midas Touch",
+            "Debacle",
+            "Bane"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Open Question",
+        "pos": "n.",
+        "definition": "A matter or question not yet decided or settled, allowing varying views",
+        "meaningBn": "অমীমাংসিত প্রশ্ন বা এখনও নিষ্পত্তি হয়নি এমন বিষয়",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A matter or issue not yet decided or settled, allowing varying views",
+          "options": [
+            "Precedent",
+            "Ultimatum",
+            "Consensus",
+            "Open Question"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Adjourn",
+        "pos": "v.",
+        "definition": "To break off or suspend a meeting, court session, or assembly until a later time",
+        "meaningBn": "সভা বা অধিবেশন মুলতবি করা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "To break off proceedings of a meeting for a time",
+          "options": [
+            "Convene",
+            "Terminate",
+            "Adjourn",
+            "Procrastinate"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Convene",
+        "pos": "v.",
+        "definition": "To summon or assemble people formally for a meeting or conference",
+        "meaningBn": "সভা বা সম্মেলন আহ্বান করা বা সমবেত হওয়া",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "To summon or assemble people formally for a meeting or conference",
+          "options": [
+            "Adjourn",
+            "Disperse",
+            "Convene",
+            "Boycott"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Boycott",
+        "pos": "v. / n.",
+        "definition": "To withdraw from commercial or social relations with a firm or state as a protest",
+        "meaningBn": "প্রতিবাদস্বরূপ বর্জন বা বয়কট করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To withdraw from commercial or social relations with a firm as a protest",
+          "options": [
+            "Patronize",
+            "Boycott",
+            "Endorse",
+            "Subsidize"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Ultimatum",
+        "pos": "n.",
+        "definition": "A final demand or statement of terms whose rejection will end negotiations or trigger retaliation",
+        "meaningBn": "চরমপত্র বা চূড়ান্ত সময়সীমাযুক্ত শর্ত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A final demand whose rejection will end negotiations or trigger retaliation",
+          "options": [
+            "Clemency",
+            "Compromise",
+            "Preamble",
+            "Ultimatum"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Procrastinate",
+        "pos": "v.",
+        "definition": "To delay or postpone taking action needlessly until later",
+        "meaningBn": "গড়িমসি করা বা অযথা কাজ ফেলে রাখা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "To delay or postpone taking necessary action needlessly until later",
+          "options": [
+            "Expedite",
+            "Procrastinate",
+            "Accelerate",
+            "Execute"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Illicit",
+        "pos": "adj.",
+        "definition": "Forbidden by law, rules, or custom; unlawful",
+        "meaningBn": "অবৈধ বা আইনবিরুদ্ধ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Forbidden by law, rules, or accepted custom; unlawful",
+          "options": [
+            "Legitimate",
+            "Sanctioned",
+            "Illicit",
+            "Bona fide"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Recidivist",
+        "pos": "n. / adj.",
+        "definition": "A convicted criminal who repeatedly relapses into committing offences after punishment",
+        "meaningBn": "অভ্যাসগত অপরাধী বা বারবার একই অপরাধে ফিরে যাওয়া ব্যক্তি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A convicted criminal who repeatedly relapses into committing offences",
+          "options": [
+            "Novice",
+            "Beneficiary",
+            "Recidivist",
+            "Mediator"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Juvenile Delinquency",
+        "pos": "n.",
+        "definition": "Unlawful or antisocial behaviour committed by minors and adolescents under legal adulthood",
+        "meaningBn": "কিশোর অপরাধ",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Unlawful or antisocial behaviour committed by minors under legal adulthood",
+          "options": [
+            "Juvenile Delinquency",
+            "Philanthropy",
+            "Etiquette",
+            "Benevolence"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Adulteration",
+        "pos": "n.",
+        "definition": "The act of making food, medicine, or goods impure and inferior by mixing in cheaper substances",
+        "meaningBn": "ভেজাল মেশানো বা নিকৃষ্ট উপাদান যোগ করে দূষিত করা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "The act of making food or medicine impure by mixing in inferior substances",
+          "options": [
+            "Adulteration",
+            "Purification",
+            "Refinement",
+            "Sanitation"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Atrocity",
+        "pos": "n.",
+        "definition": "An extremely wicked, brutal, or cruel act, especially involving violence against the helpless",
+        "meaningBn": "নৃশংসতা বা বর্বর অত্যাচার",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "An extremely wicked, brutal, or cruel act of violence against the helpless",
+          "options": [
+            "Clemency",
+            "Benevolence",
+            "Atrocity",
+            "Tribute"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Bequeath",
+        "pos": "v.",
+        "definition": "To leave property, knowledge, or a legacy to someone in a formal will after death",
+        "meaningBn": "উইল বা ওসিয়তনামার মাধ্যমে সম্পত্তি দান করে যাওয়া",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To leave property or a legacy to someone in a formal will after death",
+          "options": [
+            "Bequeath",
+            "Confiscate",
+            "Squander",
+            "Usurp"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Beneficiary",
+        "pos": "n.",
+        "definition": "A person who receives advantage, income, or property from a trust, will, or programme",
+        "meaningBn": "সুবিধাভোগী বা উত্তরাধিকার সূত্রে লাভবান ব্যক্তি",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A person who receives advantage, income, or property from a will or trust",
+          "options": [
+            "Donor",
+            "Executor",
+            "Beneficiary",
+            "Creditor"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Legacy",
+        "pos": "n.",
+        "definition": "Money, property, or enduring achievements handed down from an ancestor or earlier era",
+        "meaningBn": "উত্তরাধিকার বা পূর্বসূরির রেখে যাওয়া কীর্তি ও সম্পদ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Property, money, or enduring achievements handed down from an earlier era",
+          "options": [
+            "Liability",
+            "Forfeiture",
+            "Omission",
+            "Legacy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Posthumous",
+        "pos": "adj.",
+        "definition": "Occurring, awarded, or published after the death of the originator (e.g. a child born after its father's death)",
+        "meaningBn": "মরণোত্তর বা পিতার মৃত্যুর পর জন্মগ্রহণকারী",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Occurring, awarded, or published after the death of the originator",
+          "options": [
+            "Contemporary",
+            "Posthumous",
+            "Premature",
+            "Preliminary"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Commemorate",
+        "pos": "v.",
+        "definition": "To honour and keep alive the memory of a notable person or event through a ceremony or monument",
+        "meaningBn": "কোনো ব্যক্তি বা ঘটনার স্মৃতি উদযাপন ও সংরক্ষণ করা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "To honour and keep alive the memory of a notable person or event",
+          "options": [
+            "Commemorate",
+            "Obliterate",
+            "Disregard",
+            "Rescind"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Inauguration",
+        "pos": "n.",
+        "definition": "A formal opening ceremony marking the beginning of an institution, building, or term of office",
+        "meaningBn": "উদ্বোধনী অনুষ্ঠান বা আনুষ্ঠানিক সূচনা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A formal opening ceremony marking the start of an institution or term of office",
+          "options": [
+            "Inauguration",
+            "Valediction",
+            "Dissolution",
+            "Adjournment"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Tribute",
+        "pos": "n.",
+        "definition": "An act, statement, or gift intended to show gratitude, respect, or admiration",
+        "meaningBn": "শ্রদ্ধার্ঘ্য বা সম্মানসূচক প্রশংসা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Something given or done as an expression of esteem",
+          "options": [
+            "Stampede",
+            "Tribute",
+            "Verbatim",
+            "Lullaby"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Valediction",
+        "pos": "n.",
+        "definition": "The action of saying farewell, or a formal farewell speech or address",
+        "meaningBn": "বিদায়সম্ভাষণ বা বিদায়ী ভাষণ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The action of saying farewell, or a formal farewell speech or address",
+          "options": [
+            "Inauguration",
+            "Valediction",
+            "Invocation",
+            "Overture"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Condolence",
+        "pos": "n.",
+        "definition": "An expression of sympathy with someone grieving a bereavement or loss",
+        "meaningBn": "শোকসন্তপ্তের প্রতি সমবেদনা বা শোকপ্রকাশ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "An expression of sympathy with someone grieving a bereavement or loss",
+          "options": [
+            "Condolence",
+            "Congratulation",
+            "Ridicule",
+            "Tirade"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Mausoleum",
+        "pos": "n.",
+        "definition": "A grand, stately stone building erected to house the tomb of an important person or family",
+        "meaningBn": "বিশাল ও মর্যাদাপূর্ণ সমাধিসৌধ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A grand, stately stone building erected to house the tomb of a notable person",
+          "options": [
+            "Mausoleum",
+            "Auditorium",
+            "Sanctuary",
+            "Observatory"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Addendum",
+        "pos": "n.",
+        "definition": "An extra item or supplementary note added at the end of a book, contract, or document",
+        "meaningBn": "গ্রন্থ বা চুক্তির শেষে সংযোজিত পরিশিষ্ট বা অতিরিক্ত অংশ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "An extra item or supplementary note appended at the end of a book or document",
+          "options": [
+            "Preface",
+            "Prologue",
+            "Addendum",
+            "Omission"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Facsimile",
+        "pos": "n.",
+        "definition": "An exact copy or reproduction of a document, painting, or signature",
+        "meaningBn": "অবিকল প্রতিলিপি বা হুবহু নকল",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "An exact copy or reproduction of a document, painting, or signature",
+          "options": [
+            "Prototype",
+            "Draft",
+            "Parody",
+            "Facsimile"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Nomenclature",
+        "pos": "n.",
+        "definition": "A systematic body or set of names and naming rules used in a science or discipline",
+        "meaningBn": "নামকরণ পদ্ধতি বা বৈজ্ঞানিক পরিভাষা ব্যবস্থা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A systematic set of names and naming rules used in a science or discipline",
+          "options": [
+            "Jargon",
+            "Misnomer",
+            "Nomenclature",
+            "Solecism"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Namesake",
+        "pos": "n.",
+        "definition": "A person or thing having the same name as another, often named in their honour",
+        "meaningBn": "একই নামধারী ব্যক্তি বা বস্তু (মিতা)",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A person with the same name as another",
+          "options": [
+            "Nickname",
+            "Namesake",
+            "Anonymous",
+            "Pseudonym"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Anonymous",
+        "pos": "adj.",
+        "definition": "Without any identified name; written, given, or done by an unnamed person",
+        "meaningBn": "বেনামী বা নামহীন",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Without any identified name; written or done by an unnamed person",
+          "options": [
+            "Eponymous",
+            "Signed",
+            "Notorious",
+            "Anonymous"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Duet",
+        "pos": "n.",
+        "definition": "A musical composition performed by two singers or two instrumentalists together",
+        "meaningBn": "দ্বৈতসংগীত বা দুজনের মিলিত গান-বাজনা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "The word which means two people singing together is a _____.",
+          "options": [
+            "Duet",
+            "Duo",
+            "Twosome",
+            "Due"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Solo",
+        "pos": "n. / adj. / adv.",
+        "definition": "A musical piece or performance sung or played by one person alone; done unaided",
+        "meaningBn": "একক সংগীত বা এককভাবে সম্পন্ন",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A piece of music played or sung by one person",
+          "options": [
+            "Mono",
+            "Lone",
+            "Solo",
+            "Melodious"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Lullaby",
+        "pos": "n.",
+        "definition": "A quiet, gentle song sung to soothe a young child to sleep",
+        "meaningBn": "ঘুমপাড়ানি গান",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A quiet, gentle song sung to soothe a young child to sleep",
+          "options": [
+            "Dirge",
+            "Anthem",
+            "Lullaby",
+            "Tirade"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Caricature",
+        "pos": "n. / v.",
+        "definition": "A comic portrait or description that deliberately exaggerates striking features for ridicule",
+        "meaningBn": "ব্যঙ্গচিত্র বা অতিরঞ্জিত হাস্যকর প্রতিকৃতি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A comic portrait or description that exaggerates striking features for ridicule",
+          "options": [
+            "Eulogy",
+            "Caricature",
+            "Biography",
+            "Portrait"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Blockbuster",
+        "pos": "n.",
+        "definition": "A high-explosive bomb able to demolish buildings; also a massively popular film or book",
+        "meaningBn": "দালান ধ্বংসকারী শক্তিশালী বিস্ফোরক বা ব্যাপক ব্যবসাসফল চলচ্চিত্র",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A massively popular film or book, or a high-explosive bomb",
+          "options": [
+            "Fiasco",
+            "Flop",
+            "Blockbuster",
+            "Trifle"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Literacy",
+        "pos": "n.",
+        "definition": "The ability to read and write, or competence in a specified field",
+        "meaningBn": "সাক্ষরতা বা পড়া ও লেখার ক্ষমতা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "The ability to read and write, or competence in a specified field",
+          "options": [
+            "Ignorance",
+            "Apathy",
+            "Literacy",
+            "Torpor"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Illiterate",
+        "pos": "adj. / n.",
+        "definition": "Unable to read or write",
+        "meaningBn": "নিরক্ষর বা অক্ষরজ্ঞানহীন",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Unable to read or write in any language",
+          "options": [
+            "Erudite",
+            "Articulate",
+            "Scholarly",
+            "Illiterate"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Ignorance",
+        "pos": "n.",
+        "definition": "Lack of knowledge, education, or awareness",
+        "meaningBn": "অজ্ঞতা বা জ্ঞানের অভাব",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A lack of knowledge, education, or awareness about facts",
+          "options": [
+            "Ignorance",
+            "Erudition",
+            "Sagacity",
+            "Wisdom"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Ignorant",
+        "pos": "adj.",
+        "definition": "Destitute of knowledge or uninformed about a subject",
+        "meaningBn": "অজ্ঞ বা অশিক্ষিত",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Destitute of knowledge or uninformed about a subject",
+          "options": [
+            "Erudite",
+            "Ignorant",
+            "Sagacious",
+            "Perspicacious"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Mnemonic",
+        "pos": "n. / adj.",
+        "definition": "A memory aid, rhyme, or pattern designed to help remember facts or lists",
+        "meaningBn": "স্মৃতিসহায়ক কৌশল বা মনে রাখার সংকেত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A memory aid, rhyme, or pattern designed to help recall facts or lists",
+          "options": [
+            "Amnesia",
+            "Mnemonic",
+            "Enigma",
+            "Fallacy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Malapropism",
+        "pos": "n.",
+        "definition": "The mistaken, often comic misuse of a word in place of a similar-sounding one",
+        "meaningBn": "শব্দের সমোচ্চারণগত বিভ্রান্তিতে হাস্যকর ভুল প্রয়োগ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The mistaken, often comic misuse of a word for a similar-sounding one",
+          "options": [
+            "Euphemism",
+            "Synonym",
+            "Epigram",
+            "Malapropism"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Monotonous",
+        "pos": "adj.",
+        "definition": "Dull, tedious, and repetitious; lacking in variety and interest",
+        "meaningBn": "একঘেয়ে বা বৈচিত্র্যহীন",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Dull, tedious, and repetitious; lacking in variety and interest",
+          "options": [
+            "Eclectic",
+            "Dynamic",
+            "Vibrant",
+            "Monotonous"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Sophisticated",
+        "pos": "adj.",
+        "definition": "Worldly-wise, refined, and complex, having broad experience and cultivated taste",
+        "meaningBn": "অভিজ্ঞ, মার্জিত, সূক্ষ্ম ও জটিল প্রযুক্তিসম্পন্ন",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Worldly-wise, refined, and complex, showing cultivated taste and experience",
+          "options": [
+            "Naive",
+            "Sophisticated",
+            "Provincial",
+            "Rustic"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Versatile",
+        "pos": "adj.",
+        "definition": "Able to adapt or be adapted cleanly to many different functions, subjects, or activities",
+        "meaningBn": "বহুমুখী প্রতিভা বা বহুবিধ কাজে সক্ষম",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A person who is able to do many different things is called _____.",
+          "options": [
+            "Exceptional",
+            "Talented",
+            "Brilliant",
+            "Versatile"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Mediocre",
+        "pos": "adj.",
+        "definition": "Of only moderate, average, or undistinguished quality; neither brilliant nor wholly poor",
+        "meaningBn": "মাঝারি মানের বা সাধারণ স্তরের",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "One who is neither intelligent nor dull",
+          "options": [
+            "Tolerable",
+            "Commoner",
+            "Mediocre",
+            "Diligent"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Centrifugal",
+        "pos": "adj.",
+        "definition": "Moving or tending to move outward away from a central point or axis",
+        "meaningBn": "কেন্দ্রবিমুখী বা কেন্দ্র থেকে বাইরের দিকে ধাবমান",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Tending to move away from the center or axis",
+          "options": [
+            "Centrifugal",
+            "Centripetal",
+            "Axiomatic",
+            "Awry"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Centripetal",
+        "pos": "adj.",
+        "definition": "Moving or directed inward toward a centre or axis",
+        "meaningBn": "কেন্দ্রমুখী বা কেন্দ্রের দিকে আকৃষ্ট",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Moving or directed inward toward a centre or axis",
+          "options": [
+            "Centrifugal",
+            "Centripetal",
+            "Divergent",
+            "Peripheral"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pneumatic",
+        "pos": "adj.",
+        "definition": "Containing, filled with, or operated by compressed air or gas",
+        "meaningBn": "বায়ুচালিত, বায়ুপূর্ণ বা সংকুচিত বাতাসে চালিত",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Containing, filled with, or operated by compressed air or gas",
+          "options": [
+            "Hydraulic",
+            "Thermal",
+            "Pneumatic",
+            "Manual"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Vortex",
+        "pos": "n.",
+        "definition": "A whirling mass of fluid or air, especially a whirlpool or whirlwind drawing things inward",
+        "meaningBn": "ঘূর্ণিপাক বা বায়ু-জলের তীব্র ঘূর্ণাবর্ত",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A whirling mass of fluid or air, such as a whirlpool or whirlwind",
+          "options": [
+            "Plateau",
+            "Vortex",
+            "Horizon",
+            "Isthmus"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Horizon",
+        "pos": "n.",
+        "definition": "The apparent line in the distance where the earth or sea seems to meet the sky",
+        "meaningBn": "দিগন্ত বা দিগ্বলয়",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A place where earth and sky seem to meet",
+          "options": [
+            "Admiral",
+            "Vortex",
+            "Horizon",
+            "Rainbow"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Zephyr",
+        "pos": "n.",
+        "definition": "A soft, gentle, mild breeze",
+        "meaningBn": "মৃদু, কোমল ও স্নিগ্ধ বাতাস বা সমীরণ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A soft, gentle, mild breeze blowing calmly",
+          "options": [
+            "Tempest",
+            "Zephyr",
+            "Hurricane",
+            "Gale"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Temperate",
+        "pos": "adj.",
+        "definition": "Mild-mannered and self-restrained; or a climate free from extreme heat or cold",
+        "meaningBn": "সংযত, শান্তস্বভাব বা নাতিশীতোষ্ণ",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Mild-mannered and self-restrained, or a climate free from extreme heat or cold",
+          "options": [
+            "Torrid",
+            "Extreme",
+            "Temperate",
+            "Immoderate"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Salubrious",
+        "pos": "adj.",
+        "definition": "Health-giving, clean, and pleasant to live in",
+        "meaningBn": "স্বাস্থ্যকর বা মনোরম",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Health-giving, clean, and pleasant to live in",
+          "options": [
+            "Salubrious",
+            "Noxious",
+            "Deleterious",
+            "Pestilent"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Mutation",
+        "pos": "n.",
+        "definition": "A heritable change in genetic structure producing new traits or forms over generations",
+        "meaningBn": "জিনগত পরিবর্তন বা পরিব্যক্তি",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A heritable change in genetic structure producing new traits over generations",
+          "options": [
+            "Clone",
+            "Stasis",
+            "Mutation",
+            "Replication"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Coma",
+        "pos": "n.",
+        "definition": "A state of prolonged, deep unconsciousness from which a person cannot be awakened",
+        "meaningBn": "গভীর অচেতন অবস্থা বা কোমা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A state of prolonged, deep unconsciousness from which one cannot be awakened",
+          "options": [
+            "Alertness",
+            "Insomnia",
+            "Euphoria",
+            "Coma"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Stupor",
+        "pos": "n.",
+        "definition": "A state of near-unconsciousness or dazed insensibility caused by shock, fever, or intoxicants",
+        "meaningBn": "তন্দ্রাচ্ছন্ন অসাড় অবস্থা বা সংজ্ঞাহীনতা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A heavy unnatural slumber",
+          "options": [
+            "Nap",
+            "Insomnia",
+            "Coma",
+            "Stupor"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Hallucination",
+        "pos": "n.",
+        "definition": "An apparent sensory perception of something not actually present in reality",
+        "meaningBn": "দৃষ্টিভ্রম, মরীচিকা বা অলীক অনুভব",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "An apparent sensory perception of something not actually present in reality",
+          "options": [
+            "Observation",
+            "Epiphany",
+            "Hallucination",
+            "Veracity"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Illusory",
+        "pos": "adj.",
+        "definition": "Based on illusion; deceptive and not real",
+        "meaningBn": "মায়াময়, অলীক বা বিভ্রান্তিকর",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Based on false appearance; deceptive and not real",
+          "options": [
+            "Tangible",
+            "Authentic",
+            "Empirical",
+            "Illusory"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Telepathy",
+        "pos": "n.",
+        "definition": "The supposed communication of thoughts or feelings directly from one mind to another without speech",
+        "meaningBn": "অন্যের মনের কথা বা অনুভূতি দূর থেকে সরাসরি বুঝে নেওয়ার ক্ষমতা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "The power of reading the thoughts of others",
+          "options": [
+            "Psychopathy",
+            "Psychology",
+            "Telepathy",
+            "Telecommunication"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Supernatural",
+        "pos": "adj. / n.",
+        "definition": "Attributed to a force beyond scientific understanding or the laws of nature",
+        "meaningBn": "অলৌকিক বা প্রাকৃতিক নিয়মের অতীত",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Something beyond scientific explanation is called _____.",
+          "options": [
+            "International",
+            "Traditional",
+            "Ceremonial",
+            "Supernatural"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Sadism",
+        "pos": "n.",
+        "definition": "The tendency to derive pleasure from inflicting physical or mental pain on others",
+        "meaningBn": "ধর্ষকাম বা অন্যকে কষ্ট দিয়ে আনন্দ পাওয়ার বিকৃত প্রবণতা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Deriving pleasure from inflicting pain on others",
+          "options": [
+            "Sadism",
+            "Malevolence",
+            "Bigotry",
+            "Masochism"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Masochism",
+        "pos": "n.",
+        "definition": "The tendency to derive pleasure or gratification from one's own pain, suffering, or humiliation",
+        "meaningBn": "মর্ষকাম বা নিজ যন্ত্রণা থেকে আনন্দ লাভের প্রবণতা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "The tendency to derive pleasure from one's own pain or humiliation",
+          "options": [
+            "Sadism",
+            "Masochism",
+            "Hedonism",
+            "Altruism"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Idiosyncrasy",
+        "pos": "n.",
+        "definition": "A distinctive, peculiar habit or mode of behaviour unique to an individual",
+        "meaningBn": "ব্যক্তিগত অদ্ভুত স্বভাব বা স্বতন্ত্র মুদ্রাদোষ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A distinctive, peculiar habit or mannerism unique to an individual",
+          "options": [
+            "Conformity",
+            "Convention",
+            "Norm",
+            "Idiosyncrasy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Precocious",
+        "pos": "adj.",
+        "definition": "Having developed certain abilities, talents, or maturity at an unusually early age",
+        "meaningBn": "অকালপক্ক বা বয়সের তুলনায় আগেই প্রতিভাবান",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Having developed talents or maturity at an unusually early age",
+          "options": [
+            "Backward",
+            "Juvenile",
+            "Delayed",
+            "Precocious"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Wistful",
+        "pos": "adj.",
+        "definition": "Having or showing a feeling of quiet, gentle longing or tender regret",
+        "meaningBn": "বিষাদময় আকাঙ্ক্ষা বা মৃদু স্মৃতিকাতর",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Having or showing a feeling of quiet, gentle longing or tender regret",
+          "options": [
+            "Wistful",
+            "Jubilant",
+            "Indifferent",
+            "Sardonic"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Calamity",
+        "pos": "n.",
+        "definition": "A sudden catastrophic event causing widespread devastation, loss, and distress",
+        "meaningBn": "মহা-বিপর্যয় বা আকস্মিক দুর্ভোগ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A sudden catastrophic event causing widespread devastation and distress",
+          "options": [
+            "Calamity",
+            "Boon",
+            "Windfall",
+            "Blessing"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Conflagration",
+        "pos": "n.",
+        "definition": "A vast, destructive fire that burns an extensive area of buildings or forest",
+        "meaningBn": "ভয়াবহ অগ্নিকাণ্ড বা সর্বগ্রাসী দাবানল",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A vast, destructive fire that burns an extensive area of buildings or forest",
+          "options": [
+            "Drizzle",
+            "Conflagration",
+            "Deluge",
+            "Frost"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Mayhem",
+        "pos": "n.",
+        "definition": "Violent disorder, chaos, and widespread confusion",
+        "meaningBn": "ভয়াবহ বিশৃঙ্খলা, দাঙ্গা-হাঙ্গামা বা ত্রাস",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Violent disorder, chaos, and widespread confusion",
+          "options": [
+            "Harmony",
+            "Decorum",
+            "Order",
+            "Mayhem"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Bane",
+        "pos": "n.",
+        "definition": "A persistent cause of great distress, ruin, or annoyance",
+        "meaningBn": "অভিশাপ, সর্বনাশের কারণ বা বিরক্তির উৎস",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A persistent cause of great distress, ruin, or misery",
+          "options": [
+            "Boon",
+            "Panacea",
+            "Bane",
+            "Blessing"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Scourge",
+        "pos": "n. / v.",
+        "definition": "A person or thing that causes widespread suffering, ruin, or affliction",
+        "meaningBn": "ভয়াবহ অভিশাপ, দুর্ভোগ বা বিপদের কারণ",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A person or thing that inflicts widespread suffering, ruin, or affliction",
+          "options": [
+            "Remedy",
+            "Benefactor",
+            "Sanctuary",
+            "Scourge"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Dilapidated",
+        "pos": "adj.",
+        "definition": "In a state of disrepair, decay, or partial ruin due to age or neglect",
+        "meaningBn": "জরাজীর্ণ, ভগ্নপ্রায় বা অবহেলায় নষ্ট",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "In a state of disrepair, decay, or partial ruin due to age or neglect",
+          "options": [
+            "Pristine",
+            "Immaculate",
+            "Dilapidated",
+            "Renovated"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Extant",
+        "pos": "adj.",
+        "definition": "Still in existence; surviving rather than lost or destroyed",
+        "meaningBn": "এখনও বিদ্যমান বা টিকে থাকা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Still in existence; surviving rather than lost or destroyed",
+          "options": [
+            "Defunct",
+            "Extinct",
+            "Extant",
+            "Obsolete"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Retrospect",
+        "pos": "n.",
+        "definition": "A survey or review of past events and times from a later standpoint",
+        "meaningBn": "অতীত পর্যালোচনা বা পশ্চাদ্‌দৃষ্টি",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A survey or review of past events and times from a later standpoint",
+          "options": [
+            "Foresight",
+            "Retrospect",
+            "Prophecy",
+            "Forecast"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Fatal",
+        "pos": "adj.",
+        "definition": "Causing or ending in death, or leading to disaster and ruin",
+        "meaningBn": "প্রাণঘাতী, মারাত্মক বা মরণান্তিক",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Causing or ending in death, or leading to disaster and ruin",
+          "options": [
+            "Fatal",
+            "Harmless",
+            "Salubrious",
+            "Benign"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Dystopia",
+        "pos": "n.",
+        "definition": "An imagined society or future characterized by extreme oppression, suffering, and injustice",
+        "meaningBn": "দুঃস্বপ্নরাজ্য বা কল্পিত নিপীড়নমূলক ভয়াবহ সমাজ",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "An imagined society or future marked by extreme oppression and suffering",
+          "options": [
+            "Utopia",
+            "Dystopia",
+            "Elysium",
+            "Arcadia"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Antisocial",
+        "pos": "adj.",
+        "definition": "Contrary to social norms and harmful to society, or avoiding friendly interaction with others",
+        "meaningBn": "সমাজবিরোধী বা অসামাজিক",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Contrary to social norms and harmful to society, or avoiding friendly contact",
+          "options": [
+            "Gregarious",
+            "Antisocial",
+            "Philanthropic",
+            "Affable"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Unsociable",
+        "pos": "adj.",
+        "definition": "Not enjoying or seeking the company of other people; aloof",
+        "meaningBn": "অমিশুক বা জনসঙ্গ এড়িয়ে চলা স্বভাবের",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A person who hates the company of others is _____.",
+          "options": [
+            "Unknown",
+            "Gregarious",
+            "Antisocial",
+            "Unsociable"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Chauvinism",
+        "pos": "n.",
+        "definition": "Exaggerated, aggressive patriotism or blind belief in the superiority of one's own group",
+        "meaningBn": "উগ্র স্বদেশপ্রেম বা অন্ধ গোষ্ঠীশ্রেষ্ঠত্ববাদ",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Exaggerated, aggressive patriotism or blind belief in one's group's superiority",
+          "options": [
+            "Chauvinism",
+            "Impartiality",
+            "Cosmopolitanism",
+            "Altruism"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Rapport",
+        "pos": "n.",
+        "definition": "A close, harmonious relationship marked by mutual understanding and trust",
+        "meaningBn": "আন্তরিক সুসম্পর্ক বা পারস্পরিক বোঝাপড়া",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A close, harmonious relationship marked by mutual understanding and trust",
+          "options": [
+            "Acrimony",
+            "Enmity",
+            "Rapport",
+            "Discord"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Chivalrous",
+        "pos": "adj.",
+        "definition": "Courteous, gallant, brave, and attentive, especially toward women and the weak",
+        "meaningBn": "রমণীসেবী, ভদ্রোচিত ও সৌজন্যপরায়ণ",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Courteous and attentive to women means _____.",
+          "options": [
+            "Querulous",
+            "Chivalrous",
+            "Supercilious",
+            "Dolorous"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Integrity",
+        "pos": "n.",
+        "definition": "The quality of being honest and having strong, uncompromised moral principles",
+        "meaningBn": "সততা, নৈতিক দৃঢ়তা ও অখণ্ডতা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The quality of being honest and holding strong, uncompromised moral principles",
+          "options": [
+            "Integrity",
+            "Turpitude",
+            "Duplicity",
+            "Corruption"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Inadvertent",
+        "pos": "adj.",
+        "definition": "Not resulting from deliberate intention; accidental and unthinking",
+        "meaningBn": "অনিচ্ছাকৃত বা অসাবধানতাবশত কৃত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Not resulting from deliberate intention; accidental and unthinking",
+          "options": [
+            "Inadvertent",
+            "Premeditated",
+            "Intentional",
+            "Calculated"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Gaffe",
+        "pos": "n.",
+        "definition": "An unintentional, embarrassing blunder or awkward remark in public",
+        "meaningBn": "জনসমক্ষে অনিচ্ছাকৃত লজ্জাজনক ভুল বা বেফাঁস মন্তব্য",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "An unintentional, embarrassing blunder or awkward remark in public",
+          "options": [
+            "Compliment",
+            "Tact",
+            "Gaffe",
+            "Tribute"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Onerous",
+        "pos": "adj.",
+        "definition": "Involving a great deal of heavy effort, burden, or responsibility",
+        "meaningBn": "অত্যন্ত গুরুভার, কষ্টসাধ্য বা শ্রমসাধ্য",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Involving a great deal of heavy effort, burden, or difficulty",
+          "options": [
+            "Effortless",
+            "Onerous",
+            "Trivial",
+            "Facile"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Premature Judgement",
+        "pos": "n.",
+        "definition": "A verdict or conclusion formed hastily before all relevant facts are known",
+        "meaningBn": "সব তথ্য জানার আগেই তড়িঘড়ি করে দেওয়া অপরিণত রায়",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A judgement made before all the facts are known must be called _____.",
+          "options": [
+            "Harsh",
+            "Deliberate",
+            "Sensible",
+            "Premature Judgement"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Disinterested",
+        "pos": "adj.",
+        "definition": "Impartial and unbiased; not influenced by personal advantage or selfish motives",
+        "meaningBn": "নিরপেক্ষ, নির্মোহ বা ব্যক্তিগত স্বার্থমুক্ত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Impartial and unbiased; not influenced by personal advantage",
+          "options": [
+            "Partisan",
+            "Biased",
+            "Mercenary",
+            "Disinterested"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Complacent",
+        "pos": "adj.",
+        "definition": "Smugly self-satisfied and unconcerned about potential dangers or flaws",
+        "meaningBn": "আত্মতুষ্ট ও ভবিষ্যৎ ঝুঁকি সম্পর্কে অসতর্ক",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Smugly self-satisfied and unconcerned about potential dangers or flaws",
+          "options": [
+            "Vigilant",
+            "Anxious",
+            "Complacent",
+            "Restless"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Unwavering",
+        "pos": "adj.",
+        "definition": "Steady, firm, and resolute; not faltering or weakening",
+        "meaningBn": "অবিচল, দৃঢ়সংকল্প বা দ্বিধাহীন",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Steady, firm, and resolute; not faltering or weakening",
+          "options": [
+            "Vacillating",
+            "Unwavering",
+            "Fickle",
+            "Irresolute"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Blatant",
+        "pos": "adj.",
+        "definition": "Done openly, brazenly, and unashamedly, especially of a wrongdoing",
+        "meaningBn": "প্রকাশ্য, নির্লজ্জ বা স্পষ্টতই অন্যায়",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Done openly, brazenly, and unashamedly, especially of a wrongdoing",
+          "options": [
+            "Blatant",
+            "Surreptitious",
+            "Subtle",
+            "Clandestine"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Conspicuous",
+        "pos": "adj.",
+        "definition": "Standing out clearly so as to be easily seen or attracting immediate notice",
+        "meaningBn": "সহজেই চোখে পড়ে এমন বা সুস্পষ্টভাবে লক্ষণীয়",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Standing out clearly so as to be easily seen or attract immediate notice",
+          "options": [
+            "Obscure",
+            "Hidden",
+            "Camouflaged",
+            "Conspicuous"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Erratic",
+        "pos": "adj.",
+        "definition": "Unpredictable, irregular, and inconsistent in movement, behaviour, or reliability",
+        "meaningBn": "খামখেয়ালি, অনিয়মিত বা অবিশ্বস্ত",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Unpredictable, irregular, and inconsistent in movement or behaviour",
+          "options": [
+            "Steady",
+            "Uniform",
+            "Erratic",
+            "Methodical"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Sporadic",
+        "pos": "adj.",
+        "definition": "Occurring at irregular intervals or only in a few scattered places",
+        "meaningBn": "বিক্ষিপ্ত বা মাঝে মাঝে অনিয়মিতভাবে ঘটা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Occurring at irregular intervals or only in a few scattered places",
+          "options": [
+            "Incessant",
+            "Perpetual",
+            "Constant",
+            "Sporadic"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Chequered",
+        "pos": "adj.",
+        "definition": "Marked by alternating periods of good and bad fortune, or varied successes and failures",
+        "meaningBn": "ভালো-মন্দ ও উত্থান-পতনের বিচিত্র অভিজ্ঞতাময়",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Marked by alternating periods of good and bad fortune or varied success",
+          "options": [
+            "Chequered",
+            "Uniform",
+            "Unbroken",
+            "Monotonous"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Watershed",
+        "pos": "n.",
+        "definition": "A critical turning point in history or events; geographically, a ridge dividing river basins",
+        "meaningBn": "গুরুত্বপূর্ণ মোড় বা সন্ধিক্ষণ, অথবা জলবিভাজিকা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A critical turning point in history, or a ridge dividing river basins",
+          "options": [
+            "Stalemate",
+            "Routine",
+            "Watershed",
+            "Plateau"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Unprecedented",
+        "pos": "adj.",
+        "definition": "Never done, seen, or known before; having no previous example",
+        "meaningBn": "অভূতপূর্ব বা নজিরবিহীন",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Never done, seen, or known before; having no previous example",
+          "options": [
+            "Unprecedented",
+            "Customary",
+            "Routine",
+            "Habitual"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Notorious",
+        "pos": "adj.",
+        "definition": "Widely known and talked about for some bad quality, crime, or infamy",
+        "meaningBn": "কুখ্যাত বা মন্দ কাজের জন্য সর্বজনপরিচিত",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "Widely known and talked about for some bad quality, crime, or infamy",
+          "options": [
+            "Notorious",
+            "Illustrious",
+            "Obscure",
+            "Reputable"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Obscure",
+        "pos": "adj. / v.",
+        "definition": "Not well-known, uncertain, or hard to see and understand",
+        "meaningBn": "অস্পষ্ট, অখ্যাত বা অল্প পরিচিত",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "An area or individual that is not well-known is _____.",
+          "options": [
+            "Unknown",
+            "Common",
+            "Obvious",
+            "Obscure"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Taboo",
+        "pos": "n. / adj.",
+        "definition": "A social or religious custom prohibiting or restricting a particular practice or topic",
+        "meaningBn": "সামাজিক বা ধর্মীয়ভাবে নিষিদ্ধ বিষয় বা প্রথা",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A social or religious custom prohibiting a particular practice or topic",
+          "options": [
+            "Mandate",
+            "Custom",
+            "Taboo",
+            "Norm"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Exodus",
+        "pos": "n.",
+        "definition": "A mass departure or migration of a large number of people from a place",
+        "meaningBn": "বহুলোকের একত্রে প্রস্থান বা দেশত্যাগ",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Large scale departure of people",
+          "options": [
+            "Emigration",
+            "Migration",
+            "Immigration",
+            "Exodus"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Synergy",
+        "pos": "n.",
+        "definition": "The interaction of two or more agents producing a combined effect greater than the sum of their separate effects",
+        "meaningBn": "সম্মিলিত কর্মশক্তি বা যৌথ প্রচেষ্টায় বাড়তি সুফল",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The interaction of two or more agents producing a combined effect greater than the sum",
+          "options": [
+            "Friction",
+            "Discord",
+            "Synergy",
+            "Gridlock"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Bargain",
+        "pos": "n. / v.",
+        "definition": "Something bought or offered cheaply for far less than its usual value, or a negotiated agreement",
+        "meaningBn": "সস্তায় লাভজনক কেনাকাটা বা দরকষাকষির চুক্তি",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Something bought cheaply or for less than the usual price is called a/an _____.",
+          "options": [
+            "Bargain",
+            "Inheritance",
+            "Reward",
+            "Refund"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Gratis",
+        "pos": "adv. / adj.",
+        "definition": "Without charge or payment; free of cost",
+        "meaningBn": "বিনামূল্যে বা মাগনা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Without charge or payment; free of cost",
+          "options": [
+            "Exorbitant",
+            "Costly",
+            "Gratis",
+            "Priced"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Boon",
+        "pos": "n.",
+        "definition": "A timely benefit, blessing, or welcome help",
+        "meaningBn": "আশীর্বাদ, বর বা সময়োপযোগী উপকার",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "A timely benefit, blessing, or welcome help",
+          "options": [
+            "Boon",
+            "Bane",
+            "Hindrance",
+            "Calamity"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Reparation",
+        "pos": "n.",
+        "definition": "The making of amends or compensation for a wrong or injury, especially paid after war",
+        "meaningBn": "ক্ষতিপূরণ বা অন্যায়ের প্রতিকার",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The making of amends or compensation for a wrong or war injury",
+          "options": [
+            "Confiscation",
+            "Reparation",
+            "Penalty",
+            "Default"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Artefact / Artifact",
+        "pos": "n.",
+        "definition": "An object made by human craft, especially a tool or vessel of historical or archaeological interest",
+        "meaningBn": "মানুষের হাতে তৈরি প্রাচীন প্রত্নবস্তু বা শিল্পকর্ম",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "An object made by human craft, especially a historical tool or vessel",
+          "options": [
+            "Artefact / Artifact",
+            "Fossil",
+            "Meteorite",
+            "Glacier"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "League",
+        "pos": "n.",
+        "definition": "An association of sports teams competing together, or an alliance of states for mutual aid",
+        "meaningBn": "ক্রীড়া সংঘ বা পারস্পরিক সহযোগিতার জোট",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "An association of sports teams is called a _____.",
+          "options": [
+            "Group",
+            "School",
+            "League",
+            "Game"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Corps",
+        "pos": "n.",
+        "definition": "A specialized technical branch of an army, or an organized body of people engaged in shared work",
+        "meaningBn": "বিশেষ কাজের জন্য প্রশিক্ষিত সৈন্যদল বা সংগঠিত বাহিনী",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A specialized branch of an army, or an organized body of people working together",
+          "options": [
+            "Outcast",
+            "Hermit",
+            "Corps",
+            "Individual"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Contingent",
+        "pos": "adj. / n.",
+        "definition": "Dependent on uncertain future circumstances; also a representative group forming part of a larger force",
+        "meaningBn": "অনিশ্চিত বা শর্তসাপেক্ষ, অথবা কোনো দলের অংশবিশেষ",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Dependent on uncertain future circumstances or conditions",
+          "options": [
+            "Contingent",
+            "Unconditional",
+            "Certain",
+            "Absolute"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Apex",
+        "pos": "n.",
+        "definition": "The top, highest point, or culmination of something",
+        "meaningBn": "শীর্ষবিন্দু বা চূড়ান্ত শিখর",
+        "isCoreExam": false,
+        "mcq": {
+          "sentenceWithBlank": "The top, highest point, or culmination of something",
+          "options": [
+            "Nadir",
+            "Base",
+            "Depth",
+            "Apex"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Infinity",
+        "pos": "n.",
+        "definition": "The state or quality of having no end, boundary, or limit",
+        "meaningBn": "অসীমতা বা অনন্ত অবস্থা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "The state or quality of having no end, boundary, or limit",
+          "options": [
+            "Infinity",
+            "Finite",
+            "Boundary",
+            "Quota"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Emblem",
+        "pos": "n.",
+        "definition": "A distinctive object, crest, or symbolic design representing an idea, institution, or nation",
+        "meaningBn": "প্রতীক, নিদর্শন বা জাতীয় চিহ্ন",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A distinctive object, crest, or design symbolically representing a nation or idea",
+          "options": [
+            "Emblem",
+            "Fact",
+            "Symptom",
+            "Prototype"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Alluring",
+        "pos": "adj.",
+        "definition": "Powerfully attractive, charming, and tempting",
+        "meaningBn": "লোভনীয়, মুগ্ধকর বা আকর্ষণীয়",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Highly attractive and able to arouse hope or desire",
+          "options": [
+            "Alluring",
+            "Elusiveness",
+            "Tenacity",
+            "Knotty"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Culinary",
+        "pos": "adj.",
+        "definition": "Relating to cooking, kitchens, or the preparation of food",
+        "meaningBn": "রন্ধনশিল্প বা রান্নাবান্না-সংক্রান্ত",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Relating to cooking, kitchens, or the preparation of food",
+          "options": [
+            "Culinary",
+            "Sartorial",
+            "Nautical",
+            "Botanical"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Dessert",
+        "pos": "n.",
+        "definition": "The sweet course of fruit, pudding, or pastry served at the end of a meal",
+        "meaningBn": "ভোজনের শেষপর্বে পরিবেশিত মিষ্টান্ন বা ফলাহার",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "The sweet course of fruit, pudding, or pastry served at the end of a meal",
+          "options": [
+            "Appetizer",
+            "Beverage",
+            "Condiment",
+            "Dessert"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Musk",
+        "pos": "n.",
+        "definition": "A strong-smelling natural substance obtained from male musk deer and used as a fixative in perfume",
+        "meaningBn": "কস্তূরী বা সুগন্ধি তৈরির শক্তিশালী ঘ্রাণযুক্ত উপাদান",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "A strong-smelling natural glandular substance from a small Asian deer used in perfume",
+          "options": [
+            "Nectar",
+            "Musk",
+            "Resin",
+            "Brine"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Handicapped",
+        "pos": "adj.",
+        "definition": "Having a physical or mental condition that limits everyday functioning; disadvantaged",
+        "meaningBn": "শারীরিক বা মানসিকভাবে প্রতিবন্ধী অথবা প্রতিবন্ধকতাযুক্ত",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "Having a physical or mental condition that limits everyday functioning",
+          "options": [
+            "Able-bodied",
+            "Vigorous",
+            "Handicapped",
+            "Unimpaired"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Wick",
+        "pos": "n.",
+        "definition": "The braided strip of cotton thread in the centre of a candle or oil lamp that draws up fuel",
+        "meaningBn": "মোমবাতি বা প্রদীপের সলতে",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "The piece of string in the centre of a candle",
+          "options": [
+            "Yoke",
+            "Wick",
+            "Vane",
+            "Tenor"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Wink",
+        "pos": "v. / n.",
+        "definition": "To close and open one eye briefly as a playful signal, greeting, or hint",
+        "meaningBn": "ইশারায় অল্প সময়ের জন্য এক চোখ টিপে বন্ধ করা",
+        "isCoreExam": true,
+        "mcq": {
+          "sentenceWithBlank": "To close and open one eye briefly as a playful signal or hint",
+          "options": [
+            "Stare",
+            "Glare",
+            "Wink",
+            "Scowl"
+          ],
+          "correctIndex": 2
+        }
+      }
+    ]
+  }
+}

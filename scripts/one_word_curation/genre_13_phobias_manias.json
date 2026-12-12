@@ -1,0 +1,765 @@
+{
+  "genreId": "phobias_manias",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Phobia",
+        "mcq": {
+          "sentenceWithBlank": "An extreme, persistent, and irrational fear of a specific object or situation",
+          "options": [
+            "Paranoia",
+            "Narcissism",
+            "Phobia",
+            "Hypochondria"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Claustrophobia",
+        "mcq": {
+          "sentenceWithBlank": "Fear of being enclosed in a small closed space",
+          "options": [
+            "Agoraphobia",
+            "Claustrophobia",
+            "Xenophobia",
+            "Paranoia"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Agoraphobia",
+        "mcq": {
+          "sentenceWithBlank": "Extreme fear of open, crowded, or public places from which escape seems hard",
+          "options": [
+            "Agoraphobia",
+            "Claustrophobia",
+            "Acrophobia",
+            "Xenophobia"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Acrophobia",
+        "mcq": {
+          "sentenceWithBlank": "Extreme or irrational fear of high places and heights",
+          "options": [
+            "Claustrophobia",
+            "Acrophobia",
+            "Agoraphobia",
+            "Hydrophobia"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Hydrophobia",
+        "mcq": {
+          "sentenceWithBlank": "Extreme fear of water, also a classic symptom of rabies",
+          "options": [
+            "Pyrophobia",
+            "Hydrophobia",
+            "Acrophobia",
+            "Nyctophobia"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Xenophobia",
+        "mcq": {
+          "sentenceWithBlank": "Irrational fear, distrust, or hatred of foreigners and unfamiliar cultures",
+          "options": [
+            "Agoraphobia",
+            "Anthropophobia",
+            "Autophobia",
+            "Xenophobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Arachnophobia",
+        "mcq": {
+          "sentenceWithBlank": "Extreme or irrational fear of spiders",
+          "options": [
+            "Ophidiophobia",
+            "Cynophobia",
+            "Ornithophobia",
+            "Arachnophobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Nyctophobia",
+        "mcq": {
+          "sentenceWithBlank": "An extreme or irrational fear of darkness and night",
+          "options": [
+            "Photophobia",
+            "Acrophobia",
+            "Claustrophobia",
+            "Nyctophobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Mysophobia",
+        "mcq": {
+          "sentenceWithBlank": "An intense, irrational fear of dirt, germs, and contamination",
+          "options": [
+            "Pathophobia",
+            "Hydrophobia",
+            "Cacophobia",
+            "Mysophobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Bibliophobia",
+        "mcq": {
+          "sentenceWithBlank": "An irrational fear, dread, or hatred of books",
+          "options": [
+            "Bibliomania",
+            "Glossophobia",
+            "Bibliophobia",
+            "Logomania"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Kleptomania",
+        "mcq": {
+          "sentenceWithBlank": "'A mental illness in which somebody has a strong desire, which they cannot control to steal things' is expressed by _____.",
+          "options": [
+            "Insomnia",
+            "Kleptomania",
+            "Anemia",
+            "Amnesia"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pyromania",
+        "mcq": {
+          "sentenceWithBlank": "An obsessive, irresistible impulse to deliberately set fires",
+          "options": [
+            "Kleptomania",
+            "Pyromania",
+            "Pyrophobia",
+            "Megalomania"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Megalomania",
+        "mcq": {
+          "sentenceWithBlank": "A delusion of grandeur marked by an obsession with one's own power",
+          "options": [
+            "Megalomania",
+            "Kleptomania",
+            "Narcissism",
+            "Monomania"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Bibliomania",
+        "mcq": {
+          "sentenceWithBlank": "An obsessive passion for collecting and hoarding books",
+          "options": [
+            "Bibliophobia",
+            "Bibliomania",
+            "Melomania",
+            "Logomania"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Dipsomania",
+        "mcq": {
+          "sentenceWithBlank": "An uncontrollable, recurrent craving for alcoholic drink",
+          "options": [
+            "Dipsomania",
+            "Kleptomania",
+            "Pyromania",
+            "Mythomania"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Narcissism",
+        "mcq": {
+          "sentenceWithBlank": "Excessive self-love and vain preoccupation with admiring oneself",
+          "options": [
+            "Paranoia",
+            "Hypochondria",
+            "Megalomania",
+            "Narcissism"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Paranoia",
+        "mcq": {
+          "sentenceWithBlank": "A mental state marked by irrational suspicion that others intend harm",
+          "options": [
+            "Paranoia",
+            "Narcissism",
+            "Hypochondria",
+            "Schizophrenia"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Paranoid",
+        "mcq": {
+          "sentenceWithBlank": "Unreasonably or obsessively suspicious and fearful of persecution",
+          "options": [
+            "Neurotic",
+            "Psychotic",
+            "Paranoid",
+            "Gregarious"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Neurotic",
+        "mcq": {
+          "sentenceWithBlank": "A person suffering from nervous breakdown is called _____.",
+          "options": [
+            "Lunatic",
+            "Nervous",
+            "Neurotic",
+            "Lunate"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Schizophrenia",
+        "mcq": {
+          "sentenceWithBlank": "A chronic psychiatric disorder affecting thought, perception, and reality testing",
+          "options": [
+            "Hypochondria",
+            "Schizophrenia",
+            "Narcissism",
+            "Kleptomania"
+          ],
+          "correctIndex": 1
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Hypochondria",
+        "mcq": {
+          "sentenceWithBlank": "Chronic, unwarranted anxiety that one suffers from serious undiagnosed illness",
+          "options": [
+            "Paranoia",
+            "Hypochondria",
+            "Narcissism",
+            "Megalomania"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Psychotic",
+        "mcq": {
+          "sentenceWithBlank": "Affected by severe mental illness involving loss of contact with reality",
+          "options": [
+            "Psychotic",
+            "Neurotic",
+            "Paranoid",
+            "Narcissistic"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Pathophobia",
+        "mcq": {
+          "sentenceWithBlank": "An intense, irrational fear of disease and falling ill",
+          "options": [
+            "Mysophobia",
+            "Pathophobia",
+            "Algophobia",
+            "Haemophobia"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Haemophobia",
+        "mcq": {
+          "sentenceWithBlank": "An irrational fear of blood or bleeding",
+          "options": [
+            "Algophobia",
+            "Haemophobia",
+            "Pathophobia",
+            "Necrophobia"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Thanatophobia",
+        "mcq": {
+          "sentenceWithBlank": "An extreme fear of death or the process of dying",
+          "options": [
+            "Algophobia",
+            "Thanatophobia",
+            "Pathophobia",
+            "Nyctophobia"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Zoophobia",
+        "mcq": {
+          "sentenceWithBlank": "An extreme, irrational fear of animals in general",
+          "options": [
+            "Zoophobia",
+            "Xenophobia",
+            "Anthophobia",
+            "Agoraphobia"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Cynophobia",
+        "mcq": {
+          "sentenceWithBlank": "An irrational fear of dogs",
+          "options": [
+            "Ailurophobia",
+            "Ophidiophobia",
+            "Cynophobia",
+            "Ornithophobia"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ailurophobia",
+        "mcq": {
+          "sentenceWithBlank": "Persistent, irrational fear of cats",
+          "options": [
+            "Cynophobia",
+            "Arachnophobia",
+            "Ailurophobia",
+            "Ophidiophobia"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ophidiophobia",
+        "mcq": {
+          "sentenceWithBlank": "An extreme, irrational fear of snakes",
+          "options": [
+            "Arachnophobia",
+            "Cynophobia",
+            "Ornithophobia",
+            "Ophidiophobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Ornithophobia",
+        "mcq": {
+          "sentenceWithBlank": "An irrational fear of birds",
+          "options": [
+            "Ophidiophobia",
+            "Ailurophobia",
+            "Ornithophobia",
+            "Cynophobia"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Anthropophobia",
+        "mcq": {
+          "sentenceWithBlank": "An irrational fear of human beings or social company",
+          "options": [
+            "Autophobia",
+            "Androphobia",
+            "Gynophobia",
+            "Anthropophobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Autophobia",
+        "mcq": {
+          "sentenceWithBlank": "Morbid fear of being completely alone or isolated",
+          "options": [
+            "Agoraphobia",
+            "Autophobia",
+            "Anthropophobia",
+            "Claustrophobia"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Glossophobia",
+        "mcq": {
+          "sentenceWithBlank": "An intense fear of speaking in public or addressing an audience",
+          "options": [
+            "Logomania",
+            "Anthropophobia",
+            "Autophobia",
+            "Glossophobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Androphobia",
+        "mcq": {
+          "sentenceWithBlank": "Abnormal fear of or aversion to adult men",
+          "options": [
+            "Gynophobia",
+            "Paedophobia",
+            "Androphobia",
+            "Gerontophobia"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Gynophobia",
+        "mcq": {
+          "sentenceWithBlank": "An irrational fear of women",
+          "options": [
+            "Androphobia",
+            "Gynophobia",
+            "Gamophobia",
+            "Paedophobia"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pyrophobia",
+        "mcq": {
+          "sentenceWithBlank": "An intense, irrational fear of fire",
+          "options": [
+            "Hydrophobia",
+            "Pyrophobia",
+            "Pyromania",
+            "Astraphobia"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Necrophobia",
+        "mcq": {
+          "sentenceWithBlank": "An irrational fear of corpses or things associated with funerals",
+          "options": [
+            "Haemophobia",
+            "Nyctophobia",
+            "Pathophobia",
+            "Necrophobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Technophobia",
+        "mcq": {
+          "sentenceWithBlank": "Fear, distrust, or aversion toward modern machinery and digital devices",
+          "options": [
+            "Nomophobia",
+            "Ergophobia",
+            "Chronophobia",
+            "Technophobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Mythomania",
+        "mcq": {
+          "sentenceWithBlank": "A pathological compulsion to invent stories, exaggerate, or tell lies",
+          "options": [
+            "Megalomania",
+            "Kleptomania",
+            "Monomania",
+            "Mythomania"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Monomania",
+        "mcq": {
+          "sentenceWithBlank": "An exaggerated, pathological obsession with a single idea or topic",
+          "options": [
+            "Megalomania",
+            "Monomania",
+            "Mythomania",
+            "Ergomania"
+          ],
+          "correctIndex": 1
+        }
+      }
+    ],
+    "3": [
+      {
+        "headword": "Ergomania",
+        "mcq": {
+          "sentenceWithBlank": "An excessive, obsessive compulsion to keep working continuously",
+          "options": [
+            "Ergophobia",
+            "Ergomania",
+            "Monomania",
+            "Logomania"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Ergophobia",
+        "mcq": {
+          "sentenceWithBlank": "An abnormal, persistent fear or dread of work and workplace tasks",
+          "options": [
+            "Ergomania",
+            "Hodophobia",
+            "Chronophobia",
+            "Ergophobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Logomania",
+        "mcq": {
+          "sentenceWithBlank": "A compulsion to talk incessantly or an obsession with words",
+          "options": [
+            "Glossophobia",
+            "Melomania",
+            "Bibliomania",
+            "Logomania"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Melomania",
+        "mcq": {
+          "sentenceWithBlank": "An excessive obsession with or passion for music",
+          "options": [
+            "Logomania",
+            "Bibliomania",
+            "Melomania",
+            "Mythomania"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Squandermania",
+        "mcq": {
+          "sentenceWithBlank": "An obsessive, reckless compulsion to spend and waste money",
+          "options": [
+            "Kleptomania",
+            "Squandermania",
+            "Megalomania",
+            "Dipsomania"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Paedophobia",
+        "mcq": {
+          "sentenceWithBlank": "An irrational fear or strong dislike of infants and young children",
+          "options": [
+            "Paedophobia",
+            "Gerontophobia",
+            "Gamophobia",
+            "Androphobia"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Gerontophobia",
+        "mcq": {
+          "sentenceWithBlank": "An irrational fear of growing old or aversion toward elderly people",
+          "options": [
+            "Gerontophobia",
+            "Paedophobia",
+            "Chronophobia",
+            "Thanatophobia"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Gamophobia",
+        "mcq": {
+          "sentenceWithBlank": "An irrational fear of marriage or long-term commitment",
+          "options": [
+            "Gynophobia",
+            "Autophobia",
+            "Androphobia",
+            "Gamophobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Hodophobia",
+        "mcq": {
+          "sentenceWithBlank": "An irrational fear of travelling or long journeys",
+          "options": [
+            "Agoraphobia",
+            "Ergophobia",
+            "Technophobia",
+            "Hodophobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Nomophobia",
+        "mcq": {
+          "sentenceWithBlank": "Anxiety caused by being without a working mobile phone or signal",
+          "options": [
+            "Technophobia",
+            "Autophobia",
+            "Nomophobia",
+            "Chronophobia"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Astraphobia",
+        "mcq": {
+          "sentenceWithBlank": "Abnormal fear of thunder and lightning during storms",
+          "options": [
+            "Hydrophobia",
+            "Pyrophobia",
+            "Nyctophobia",
+            "Astraphobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Photophobia",
+        "mcq": {
+          "sentenceWithBlank": "Extreme sensitivity to or aversion toward bright light",
+          "options": [
+            "Nyctophobia",
+            "Astraphobia",
+            "Photophobia",
+            "Cacophobia"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Anthophobia",
+        "mcq": {
+          "sentenceWithBlank": "An irrational fear of flowers or blossoms",
+          "options": [
+            "Anthophobia",
+            "Zoophobia",
+            "Cacophobia",
+            "Photophobia"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Cacophobia",
+        "mcq": {
+          "sentenceWithBlank": "An irrational fear or aversion toward ugliness or unsightly things",
+          "options": [
+            "Anthophobia",
+            "Mysophobia",
+            "Cacophobia",
+            "Photophobia"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Chronophobia",
+        "mcq": {
+          "sentenceWithBlank": "An intense fear or anxiety concerning the passing of time",
+          "options": [
+            "Gerontophobia",
+            "Hodophobia",
+            "Panophobia",
+            "Chronophobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Algophobia",
+        "mcq": {
+          "sentenceWithBlank": "An abnormal, overwhelming fear of physical pain",
+          "options": [
+            "Haemophobia",
+            "Algophobia",
+            "Pathophobia",
+            "Thanatophobia"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Ochlophobia",
+        "mcq": {
+          "sentenceWithBlank": "An irrational fear of dense crowds or unruly mobs",
+          "options": [
+            "Autophobia",
+            "Xenophobia",
+            "Zoophobia",
+            "Ochlophobia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Panophobia",
+        "mcq": {
+          "sentenceWithBlank": "A vague, persistent dread of everything or of unknown impending evil",
+          "options": [
+            "Chronophobia",
+            "Panophobia",
+            "Autophobia",
+            "Mysophobia"
+          ],
+          "correctIndex": 1
+        }
+      }
+    ]
+  }
+}

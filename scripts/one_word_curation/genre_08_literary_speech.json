@@ -1,0 +1,1207 @@
+{
+  "genreId": "literary_speech",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Autobiography",
+        "mcq": {
+          "sentenceWithBlank": "A person who writes about his own life writes a/an _____.",
+          "options": [
+            "Diary",
+            "Biography",
+            "Chronicle",
+            "Autobiography"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Biography",
+        "mcq": {
+          "sentenceWithBlank": "The history of a man written by others",
+          "options": [
+            "Biography",
+            "History",
+            "Manuscript",
+            "Autobiography"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Pseudonym",
+        "mcq": {
+          "sentenceWithBlank": "A name adopted by an author in his writings",
+          "options": [
+            "Pseudonym",
+            "Nickname",
+            "Title",
+            "Nomenclature"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Plagiarism",
+        "mcq": {
+          "sentenceWithBlank": "Stating someone else's ideas as one's own without acknowledging the source can be termed as _____.",
+          "options": [
+            "Plagiarism",
+            "Aphorism",
+            "Nepotism",
+            "Pasting"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Manuscript",
+        "mcq": {
+          "sentenceWithBlank": "A book or document written by hand rather than typed or printed",
+          "options": [
+            "Bibliography",
+            "Manuscript",
+            "Anthology",
+            "Catalogue"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Prologue",
+        "mcq": {
+          "sentenceWithBlank": "An introductory section or opening speech at the start of a play or novel",
+          "options": [
+            "Postscript",
+            "Epilogue",
+            "Appendix",
+            "Prologue"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Epilogue",
+        "mcq": {
+          "sentenceWithBlank": "The concluding part of a literary work is called _____.",
+          "options": [
+            "Epigraph",
+            "Epitaph",
+            "Conclusion",
+            "Epilogue"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Postscript",
+        "mcq": {
+          "sentenceWithBlank": "Anything written in a letter after it is signed",
+          "options": [
+            "Posterity",
+            "Post diction",
+            "Postscript",
+            "Corrigendum"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Glossary",
+        "mcq": {
+          "sentenceWithBlank": "An alphabetical list of specialized terms with definitions at the end of a book",
+          "options": [
+            "Glossary",
+            "Index",
+            "Prologue",
+            "Thesaurus"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Anthology",
+        "mcq": {
+          "sentenceWithBlank": "A published collection of poems or short stories by various authors",
+          "options": [
+            "Dictionary",
+            "Monograph",
+            "Anthology",
+            "Biography"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Encyclopaedia",
+        "mcq": {
+          "sentenceWithBlank": "A book containing information on all subjects",
+          "options": [
+            "Dictionary",
+            "Appendix",
+            "Informatics",
+            "Encyclopaedia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Dictionary",
+        "mcq": {
+          "sentenceWithBlank": "A reference book listing words alphabetically with meanings and pronunciations",
+          "options": [
+            "Directory",
+            "Dictionary",
+            "Encyclopaedia",
+            "Almanac"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Bibliography",
+        "mcq": {
+          "sentenceWithBlank": "A systematic list of books and sources consulted in a scholarly work",
+          "options": [
+            "Glossary",
+            "Biography",
+            "Appendix",
+            "Bibliography"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Agenda",
+        "mcq": {
+          "sentenceWithBlank": "List of the business or subjects to be considered at a meeting",
+          "options": [
+            "Schedule",
+            "Timetable",
+            "Agenda",
+            "Plan"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Thesaurus",
+        "mcq": {
+          "sentenceWithBlank": "A reference book in which words are grouped by similarity of meaning and synonyms",
+          "options": [
+            "Chronicle",
+            "Thesaurus",
+            "Directory",
+            "Almanac"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Extempore / Impromptu",
+        "mcq": {
+          "sentenceWithBlank": "Select the right word for 'A speech made without previous preparation'",
+          "options": [
+            "Extempore / Impromptu",
+            "Memorised",
+            "Instant",
+            "Composed"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Verbose",
+        "mcq": {
+          "sentenceWithBlank": "A speech full of too many words is _____.",
+          "options": [
+            "Unimportant",
+            "Big",
+            "Maiden Speech",
+            "Verbose"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Verbatim",
+        "mcq": {
+          "sentenceWithBlank": "In the exact same words as were originally used; word for word",
+          "options": [
+            "Verbose",
+            "Verbatim",
+            "Extempore",
+            "Concise"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Rhetoric",
+        "mcq": {
+          "sentenceWithBlank": "The art of effective, persuasive speaking or writing",
+          "options": [
+            "Rhetoric",
+            "Tautology",
+            "Solecism",
+            "Satire"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Eulogy",
+        "mcq": {
+          "sentenceWithBlank": "A speech or piece of writing that highly praises someone who has recently died",
+          "options": [
+            "Eulogy",
+            "Satire",
+            "Diatribe",
+            "Parody"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Euphemism",
+        "mcq": {
+          "sentenceWithBlank": "A mild, indirect expression substituted for one considered too harsh or blunt",
+          "options": [
+            "Diatribe",
+            "Hyperbole",
+            "Oxymoron",
+            "Euphemism"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Hyperbole",
+        "mcq": {
+          "sentenceWithBlank": "Exaggerated statements not meant to be taken literally, used for emphasis",
+          "options": [
+            "Irony",
+            "Litotes",
+            "Hyperbole",
+            "Euphemism"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Irony",
+        "mcq": {
+          "sentenceWithBlank": "The expression of meaning through language signifying the opposite, or a twist contrary to expectation",
+          "options": [
+            "Allegory",
+            "Hyperbole",
+            "Metaphor",
+            "Irony"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Satire",
+        "mcq": {
+          "sentenceWithBlank": "The use of humour or ridicule to expose and criticize human folly or vice",
+          "options": [
+            "Satire",
+            "Panegyric",
+            "Eulogy",
+            "Elegy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Metaphor",
+        "mcq": {
+          "sentenceWithBlank": "A figure of speech implying likeness by applying a word directly to something not literally applicable",
+          "options": [
+            "Oxymoron",
+            "Alliteration",
+            "Metaphor",
+            "Simile"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Epitaph",
+        "mcq": {
+          "sentenceWithBlank": "An inscription on a tomb or a monument is _____.",
+          "options": [
+            "Epitome",
+            "Epithet",
+            "Epitaph",
+            "Episode"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Elegy",
+        "mcq": {
+          "sentenceWithBlank": "A reflective poem of serious lamentation mourning someone who has died",
+          "options": [
+            "Ballad",
+            "Sonnet",
+            "Elegy",
+            "Satire"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Platitude",
+        "mcq": {
+          "sentenceWithBlank": "A commonplace remark",
+          "options": [
+            "Dialogue",
+            "Platitude",
+            "Epigram",
+            "Statement"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Solecism",
+        "mcq": {
+          "sentenceWithBlank": "The violation of correct grammatical structure is called _____.",
+          "options": [
+            "Slang",
+            "Colloquiation",
+            "Jargon",
+            "Solecism"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Cliché",
+        "mcq": {
+          "sentenceWithBlank": "A phrase or opinion overused to the point of losing originality and force",
+          "options": [
+            "Cliché",
+            "Neologism",
+            "Epigram",
+            "Aphorism"
+          ],
+          "correctIndex": 0
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Monologue",
+        "mcq": {
+          "sentenceWithBlank": "A long speech delivered by one actor in a play or film",
+          "options": [
+            "Monologue",
+            "Epilogue",
+            "Dialogue",
+            "Prologue"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Soliloquy",
+        "mcq": {
+          "sentenceWithBlank": "A dramatic speech in which a character alone on stage speaks inner thoughts aloud",
+          "options": [
+            "Soliloquy",
+            "Allegory",
+            "Dialogue",
+            "Parody"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Dialogue",
+        "mcq": {
+          "sentenceWithBlank": "A spoken or written conversation between two or more people",
+          "options": [
+            "Soliloquy",
+            "Dialogue",
+            "Tirade",
+            "Monologue"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Elocution",
+        "mcq": {
+          "sentenceWithBlank": "The skill of clear, expressive public speaking and pronunciation",
+          "options": [
+            "Elocution",
+            "Solecism",
+            "Tautology",
+            "Plagiarism"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Maiden Speech",
+        "mcq": {
+          "sentenceWithBlank": "The first formal speech delivered by a new member in a parliament",
+          "options": [
+            "Diatribe",
+            "Maiden Speech",
+            "Soliloquy",
+            "Eulogy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Allegory",
+        "mcq": {
+          "sentenceWithBlank": "A story or poem that reveals a hidden moral or political meaning through symbols",
+          "options": [
+            "Biography",
+            "Allegory",
+            "Chronicle",
+            "Satire"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Fable",
+        "mcq": {
+          "sentenceWithBlank": "A short fictional tale with talking animals conveying a moral lesson",
+          "options": [
+            "Fable",
+            "Sonnet",
+            "Memoir",
+            "Chronicle"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Parable",
+        "mcq": {
+          "sentenceWithBlank": "A simple short story using everyday human situations to illustrate a moral truth",
+          "options": [
+            "Parable",
+            "Sonnet",
+            "Satire",
+            "Ballad"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Ballad",
+        "mcq": {
+          "sentenceWithBlank": "A narrative poem or song telling a popular dramatic story in short stanzas",
+          "options": [
+            "Prologue",
+            "Elegy",
+            "Ballad",
+            "Sonnet"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Sonnet",
+        "mcq": {
+          "sentenceWithBlank": "A fourteen-line lyric poem written in a formal rhyme scheme",
+          "options": [
+            "Sonnet",
+            "Ballad",
+            "Elegy",
+            "Fable"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Paradox",
+        "mcq": {
+          "sentenceWithBlank": "A seemingly self-contradictory statement that expresses a deeper truth upon reflection",
+          "options": [
+            "Cliché",
+            "Platitude",
+            "Paradox",
+            "Tautology"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Oxymoron",
+        "mcq": {
+          "sentenceWithBlank": "A figure of speech in which two contradictory terms appear side by side",
+          "options": [
+            "Alliteration",
+            "Oxymoron",
+            "Metaphor",
+            "Simile"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Parody",
+        "mcq": {
+          "sentenceWithBlank": "A humorous imitation of a writer's style with deliberate exaggeration",
+          "options": [
+            "Eulogy",
+            "Panegyric",
+            "Parody",
+            "Elegy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Alliteration",
+        "mcq": {
+          "sentenceWithBlank": "The repetition of the same initial consonant sound in closely connected words",
+          "options": [
+            "Metaphor",
+            "Oxymoron",
+            "Hyperbole",
+            "Alliteration"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Onomatopoeia",
+        "mcq": {
+          "sentenceWithBlank": "The formation of words that imitate natural sounds associated with objects or actions",
+          "options": [
+            "Alliteration",
+            "Onomatopoeia",
+            "Metaphor",
+            "Euphemism"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Vernacular",
+        "mcq": {
+          "sentenceWithBlank": "The everyday native language spoken by ordinary people of a region",
+          "options": [
+            "Jargon",
+            "Officialese",
+            "Vernacular",
+            "Rhetoric"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Slang",
+        "mcq": {
+          "sentenceWithBlank": "Informal words common in everyday speech among particular groups but avoided in formal prose",
+          "options": [
+            "Elocution",
+            "Officialese",
+            "Rhetoric",
+            "Slang"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Jargon",
+        "mcq": {
+          "sentenceWithBlank": "Specialized technical words used by a profession and hard for outsiders to grasp",
+          "options": [
+            "Jargon",
+            "Vernacular",
+            "Solecism",
+            "Slang"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Parse",
+        "mcq": {
+          "sentenceWithBlank": "What is the grammatical term of \"dividing a sentence into parts and describing the grammar of each word or part\"?",
+          "options": [
+            "Parse",
+            "Parsee",
+            "Deictic",
+            "Deep Structure"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Tautology",
+        "mcq": {
+          "sentenceWithBlank": "The needless repetition of the same idea in different words within a phrase",
+          "options": [
+            "Oxymoron",
+            "Paradox",
+            "Tautology",
+            "Brevity"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Aphorism",
+        "mcq": {
+          "sentenceWithBlank": "A short, pithy, memorable saying that states a general truth",
+          "options": [
+            "Diatribe",
+            "Aphorism",
+            "Verbose",
+            "Tautology"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Epigram",
+        "mcq": {
+          "sentenceWithBlank": "A short, witty, pointed saying or concise poem expressing an idea memorably",
+          "options": [
+            "Diatribe",
+            "Epitaph",
+            "Epigram",
+            "Elegy"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Innuendo",
+        "mcq": {
+          "sentenceWithBlank": "An indirect, sly hint or critical insinuation about a person",
+          "options": [
+            "Innuendo",
+            "Aphorism",
+            "Eulogy",
+            "Panegyric"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Diatribe",
+        "mcq": {
+          "sentenceWithBlank": "A forceful, bitter verbal or written attack against someone or something",
+          "options": [
+            "Diatribe",
+            "Euphemism",
+            "Eulogy",
+            "Panegyric"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Equivocation",
+        "mcq": {
+          "sentenceWithBlank": "The deliberate use of ambiguous language to conceal the truth",
+          "options": [
+            "Candour",
+            "Verbatim",
+            "Equivocation",
+            "Elocution"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Synopsis",
+        "mcq": {
+          "sentenceWithBlank": "A brief outline giving a general overview of a book, film, or proposal",
+          "options": [
+            "Epilogue",
+            "Prologue",
+            "Synopsis",
+            "Appendix"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Précis",
+        "mcq": {
+          "sentenceWithBlank": "A concise summary capturing the essential points of a longer text",
+          "options": [
+            "Précis",
+            "Foreword",
+            "Commentary",
+            "Postscript"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Appendix",
+        "mcq": {
+          "sentenceWithBlank": "A section of supplementary material placed at the end of a book",
+          "options": [
+            "Prologue",
+            "Appendix",
+            "Foreword",
+            "Blurb"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Compendium",
+        "mcq": {
+          "sentenceWithBlank": "A concise yet comprehensive collection of detailed information on a subject",
+          "options": [
+            "Postscript",
+            "Pamphlet",
+            "Compendium",
+            "Fragment"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Catalogue",
+        "mcq": {
+          "sentenceWithBlank": "A complete, systematically arranged list of books, goods, or museum items",
+          "options": [
+            "Catalogue",
+            "Biography",
+            "Chronicle",
+            "Memoir"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Memoir",
+        "mcq": {
+          "sentenceWithBlank": "A personal account written from the author's own memories and experiences",
+          "options": [
+            "Fable",
+            "Memoir",
+            "Fiction",
+            "Glossary"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Chronicle",
+        "mcq": {
+          "sentenceWithBlank": "A factual written record of historical events in time order",
+          "options": [
+            "Allegory",
+            "Chronicle",
+            "Parable",
+            "Fable"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Memorandum",
+        "mcq": {
+          "sentenceWithBlank": "A brief written official note serving as a policy communication or reminder",
+          "options": [
+            "Autobiography",
+            "Anthology",
+            "Memorandum",
+            "Monograph"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Corrigendum",
+        "mcq": {
+          "sentenceWithBlank": "An error in a printed book that needs to be corrected, or the correction slip",
+          "options": [
+            "Prologue",
+            "Postscript",
+            "Epigraph",
+            "Corrigendum"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Graffiti",
+        "mcq": {
+          "sentenceWithBlank": "Drawing or writing on a wall, etc., in a public place is called _____.",
+          "options": [
+            "Graffiti",
+            "Painting",
+            "Wall writing",
+            "Chika mara"
+          ],
+          "correctIndex": 0
+        }
+      }
+    ],
+    "3": [
+      {
+        "headword": "Abbreviation",
+        "mcq": {
+          "sentenceWithBlank": "A shortened form of a word or phrase used to represent the whole",
+          "options": [
+            "Palindrome",
+            "Tautology",
+            "Neologism",
+            "Abbreviation"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Acronym",
+        "mcq": {
+          "sentenceWithBlank": "A word formed from the initial letters of other words and pronounced as one word",
+          "options": [
+            "Anagram",
+            "Acronym",
+            "Palindrome",
+            "Homonym"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Anagram",
+        "mcq": {
+          "sentenceWithBlank": "A word or phrase formed by rearranging the exact letters of another",
+          "options": [
+            "Anagram",
+            "Pun",
+            "Acronym",
+            "Palindrome"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Palindrome",
+        "mcq": {
+          "sentenceWithBlank": "A word or number that reads the exact same forwards and backwards",
+          "options": [
+            "Synonym",
+            "Acronym",
+            "Palindrome",
+            "Anagram"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Neologism",
+        "mcq": {
+          "sentenceWithBlank": "A newly coined word or expression entering a language",
+          "options": [
+            "Cacophony",
+            "Solecism",
+            "Neologism",
+            "Archaism"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Directory",
+        "mcq": {
+          "sentenceWithBlank": "A book or list containing names, addresses, and contact details systematically",
+          "options": [
+            "Directory",
+            "Almanac",
+            "Anthology",
+            "Dictionary"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Almanac",
+        "mcq": {
+          "sentenceWithBlank": "An annual reference book containing calendars, astronomical tables, and seasonal data",
+          "options": [
+            "Thesaurus",
+            "Dictionary",
+            "Directory",
+            "Almanac"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Ledger",
+        "mcq": {
+          "sentenceWithBlank": "The principal account book in which financial debits, credits, and balances are recorded",
+          "options": [
+            "Glossary",
+            "Almanac",
+            "Ledger",
+            "Diary"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Corpus",
+        "mcq": {
+          "sentenceWithBlank": "A large, structured collection of written or spoken texts compiled for linguistic study",
+          "options": [
+            "Leaflet",
+            "Corpus",
+            "Blurb",
+            "Postscript"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Monograph",
+        "mcq": {
+          "sentenceWithBlank": "A detailed scholarly book devoted to a single specialized subject",
+          "options": [
+            "Pamphlet",
+            "Encyclopaedia",
+            "Anthology",
+            "Monograph"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Diary",
+        "mcq": {
+          "sentenceWithBlank": "A daily personal book for recording events, thoughts, and appointments",
+          "options": [
+            "Diary",
+            "Almanac",
+            "Directory",
+            "Ledger"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Album",
+        "mcq": {
+          "sentenceWithBlank": "A book with blank pages for keeping photographs, stamps, or keepsakes",
+          "options": [
+            "Album",
+            "Ledger",
+            "Glossary",
+            "Almanac"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Autograph",
+        "mcq": {
+          "sentenceWithBlank": "A famous person's own signature written as a keepsake",
+          "options": [
+            "Epigraph",
+            "Epitaph",
+            "Autograph",
+            "Pseudonym"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Blurb",
+        "mcq": {
+          "sentenceWithBlank": "A short promotional description printed on the back cover of a book",
+          "options": [
+            "Glossary",
+            "Appendix",
+            "Blurb",
+            "Epilogue"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Epigraph",
+        "mcq": {
+          "sentenceWithBlank": "A short quotation placed at the start of a book, or an inscription on a building",
+          "options": [
+            "Epigraph",
+            "Epilogue",
+            "Postscript",
+            "Blurb"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Anecdote",
+        "mcq": {
+          "sentenceWithBlank": "A short, amusing story about a real incident or person",
+          "options": [
+            "Almanac",
+            "Treatise",
+            "Monograph",
+            "Anecdote"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Episode",
+        "mcq": {
+          "sentenceWithBlank": "A self-contained incident forming part of a longer story or series",
+          "options": [
+            "Epilogue",
+            "Episode",
+            "Appendix",
+            "Prologue"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Myth",
+        "mcq": {
+          "sentenceWithBlank": "A traditional story explaining natural phenomena, or a widely held false belief",
+          "options": [
+            "Biography",
+            "Myth",
+            "Chronicle",
+            "Memorandum"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Trilogy",
+        "mcq": {
+          "sentenceWithBlank": "A series of three closely related literary works, plays, or films",
+          "options": [
+            "Trilogy",
+            "Dictionary",
+            "Monograph",
+            "Anthology"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Dictum",
+        "mcq": {
+          "sentenceWithBlank": "A formal pronouncement from an authoritative source, or an accepted maxim",
+          "options": [
+            "Solecism",
+            "Parody",
+            "Innuendo",
+            "Dictum"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Cacophony",
+        "mcq": {
+          "sentenceWithBlank": "A harsh, jarring mixture of loud, discordant sounds",
+          "options": [
+            "Elocution",
+            "Alliteration",
+            "Cacophony",
+            "Euphony"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Pun",
+        "mcq": {
+          "sentenceWithBlank": "A humorous play on words exploiting two meanings or similar-sounding words",
+          "options": [
+            "Elegy",
+            "Dirge",
+            "Eulogy",
+            "Pun"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Spoonerism",
+        "mcq": {
+          "sentenceWithBlank": "A comic slip of the tongue in which the initial sounds of two words are swapped",
+          "options": [
+            "Anagram",
+            "Spoonerism",
+            "Tautology",
+            "Palindrome"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Bowdlerize",
+        "mcq": {
+          "sentenceWithBlank": "To remove words or passages considered offensive from a text or play",
+          "options": [
+            "Annotate",
+            "Plagiarize",
+            "Bowdlerize",
+            "Elaborate"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Officialese",
+        "mcq": {
+          "sentenceWithBlank": "Wordy, stiff, and obscure language typical of government departments and formal documents",
+          "options": [
+            "Poetry",
+            "Slang",
+            "Vernacular",
+            "Officialese"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Dirge",
+        "mcq": {
+          "sentenceWithBlank": "A mournful song or lament sung at a funeral",
+          "options": [
+            "Ballad",
+            "Dirge",
+            "Ode",
+            "Sonnet"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Panegyric",
+        "mcq": {
+          "sentenceWithBlank": "A formal public speech or writing of elaborate praise",
+          "options": [
+            "Satire",
+            "Diatribe",
+            "Panegyric",
+            "Dirge"
+          ],
+          "correctIndex": 2
+        }
+      }
+    ]
+  }
+}

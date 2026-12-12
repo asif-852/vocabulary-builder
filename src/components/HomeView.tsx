@@ -5,6 +5,7 @@ import {
   SOURCES_INFO,
   getGroupVerbLetterWordIds,
   getIdiomLetterWordIds,
+  getOneWordGenreWordIds,
   getPrepositionLetterWordIds,
   getSourceSetsMeta,
   getSourceWordIds
@@ -16,6 +17,7 @@ import {
 } from '../data/idiomsMeta';
 import { PREPOSITIONS_LETTERS_META } from '../data/prepositionsMeta';
 import { GROUPVERBS_LETTERS_META } from '../data/groupVerbsMeta';
+import { ONEWORD_GENRES_META } from '../data/oneWordMeta';
 import { prefetchSourceWords } from '../data/index';
 import { getFavouriteSetCount } from '../data/favourites';
 import { useStudyProgress } from '../hooks/useStudyProgress';
@@ -27,7 +29,7 @@ interface HomeViewProps {
   activeSource: VocabSourceId;
   onSelectSource: (sourceId: VocabSourceId) => void;
   onSelectSet: (sourceId: VocabSourceId, setNumber: number) => void;
-  onSelectLetter: (sourceId: 'idioms' | 'prepositions' | 'groupverbs', letter: string) => void;
+  onSelectLetter: (sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword', letter: string) => void;
   onOpenFavourites: (sourceId: VocabSourceId) => void;
   progress: ReturnType<typeof useStudyProgress>;
   favourites: FavouritesApi;
@@ -131,7 +133,10 @@ export const HomeView: React.FC<HomeViewProps> = ({
   };
 
   const info = SOURCES_INFO[activeTab];
-  const sets = activeTab === 'idioms' || activeTab === 'prepositions' || activeTab === 'groupverbs' ? [] : getSourceSetsMeta(activeTab);
+  const sets =
+    activeTab === 'idioms' || activeTab === 'prepositions' || activeTab === 'groupverbs' || activeTab === 'oneword'
+      ? []
+      : getSourceSetsMeta(activeTab);
   const idiomsReadyIds = getSourceWordIds('idioms');
   const foreignWordIds = getSourceWordIds('foreign');
   const combinedPhraseProg = progress.getIdsProgress([...idiomsReadyIds, ...foreignWordIds]);
@@ -312,7 +317,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
             }}>
               <span style={{ color: 'var(--text-secondary)' }}>
                 Study Progress: <strong>{sourceProg.studiedCount}</strong> / {sourceProg.totalCount}{' '}
-                {activeTab === 'idioms' ? 'phrases' : activeTab === 'prepositions' || activeTab === 'groupverbs' ? 'entries' : 'words'}
+                {activeTab === 'idioms'
+                  ? 'phrases'
+                  : activeTab === 'prepositions' || activeTab === 'groupverbs' || activeTab === 'oneword'
+                  ? 'entries'
+                  : 'words'}
               </span>
               <span style={{ color: 'var(--accent-primary)', fontWeight: 600 }}>
                 {sourceProg.percentage}%
@@ -652,7 +661,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               : getGroupVerbLetterWordIds;
             const favTitle = letterSourceId === 'prepositions'
               ? 'Favourite Prepositions'
-              : 'Favourite Group Verbs';
+              : 'Favourite Phrasal Verbs';
             const favCount = favourites.getFavouriteCount(letterSourceId);
             const favSets = getFavouriteSetCount(favCount);
 
@@ -760,6 +769,132 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     {favCount > 0
                       ? `${favCount} ${favCount === 1 ? 'entry' : 'entries'} · ${favSets} set${favSets === 1 ? '' : 's'}`
                       : 'No entries yet · Tap ☆ on a card'}
+                  </div>
+                </div>
+              </div>
+            );
+          })()
+        ) : activeTab === 'oneword' ? (
+          (() => {
+            const favCount = favourites.getFavouriteCount('oneword');
+            const favSets = getFavouriteSetCount(favCount);
+
+            return (
+              <div className="home-genre-grid">
+                {ONEWORD_GENRES_META.map(g => {
+                  const genreWordIds = getOneWordGenreWordIds(g.genreId);
+                  const genreProg = progress.getIdsProgress(genreWordIds);
+
+                  return (
+                    <div
+                      key={g.genreId}
+                      onClick={() => onSelectLetter('oneword', g.genreId)}
+                      onMouseEnter={warmSource}
+                      onTouchStart={warmSource}
+                      style={{
+                        backgroundColor: '#ffffff',
+                        border: genreProg.status === 'completed'
+                          ? '1px solid #86efac'
+                          : '1px solid var(--border-color)',
+                        borderRadius: 'var(--radius-md)',
+                        padding: '14px 12px',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '8px',
+                        transition: 'all 0.15s ease',
+                        boxShadow: 'var(--shadow-sm)',
+                        minWidth: 0
+                      }}
+                      onMouseOver={(e) => {
+                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
+                        e.currentTarget.style.transform = 'translateY(-1px)';
+                      }}
+                      onMouseOut={(e) => {
+                        e.currentTarget.style.borderColor = genreProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
+                        e.currentTarget.style.transform = 'none';
+                      }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
+                        <span style={{
+                          fontSize: '0.7rem',
+                          fontWeight: 700,
+                          textTransform: 'uppercase',
+                          letterSpacing: '0.05em',
+                          color: 'var(--text-muted)'
+                        }}>
+                          Genre {g.order}
+                        </span>
+                        {genreProg.status === 'completed' && (
+                          <CheckCircle2 size={16} color="var(--success)" />
+                        )}
+                      </div>
+
+                      <div style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-primary)', lineHeight: 1.3 }}>
+                        {g.shortTitle}
+                      </div>
+
+                      <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                        {g.totalWords} entries · {g.totalSets} set{g.totalSets === 1 ? '' : 's'}
+                      </div>
+
+                      <div style={{ marginTop: 'auto' }}>
+                        {genreProg.status === 'completed' && (
+                          <span className="status-badge completed">
+                            Completed ({genreProg.studiedCount}/{genreProg.totalCount})
+                          </span>
+                        )}
+                        {genreProg.status === 'in_progress' && (
+                          <span className="status-badge in-progress">
+                            In progress ({genreProg.studiedCount}/{genreProg.totalCount})
+                          </span>
+                        )}
+                        {genreProg.status === 'not_started' && (
+                          <span className="status-badge not-started">
+                            Not started ({g.totalWords})
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+
+                <div
+                  onClick={() => onOpenFavourites('oneword')}
+                  style={{
+                    backgroundColor: '#fffbeb',
+                    border: '1px solid #fcd34d',
+                    borderRadius: 'var(--radius-md)',
+                    padding: '14px 12px',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '8px',
+                    transition: 'all 0.15s ease',
+                    boxShadow: 'var(--shadow-sm)',
+                    minWidth: 0
+                  }}
+                  onMouseEnter={(e) => {
+                    warmSource();
+                    e.currentTarget.style.borderColor = '#f59e0b';
+                    e.currentTarget.style.transform = 'translateY(-1px)';
+                  }}
+                  onTouchStart={warmSource}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.borderColor = '#fcd34d';
+                    e.currentTarget.style.transform = 'none';
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                    <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
+                      Favourite Substitutions
+                    </span>
+                  </div>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e', marginTop: 'auto' }}>
+                    {favCount > 0
+                      ? `${favCount} ${favCount === 1 ? 'entry' : 'entries'} · ${favSets} set${favSets === 1 ? '' : 's'}`
+                      : 'No entries yet · Tap ☆ on a row'}
                   </div>
                 </div>
               </div>

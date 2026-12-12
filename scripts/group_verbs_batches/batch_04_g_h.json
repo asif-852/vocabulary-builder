@@ -2195,6 +2195,50 @@
         }
       ],
       "isCoreExam": false
+    },
+    {
+      "headword": "Get up to",
+      "baseVerb": "get",
+      "letter": "G",
+      "senses": [
+        {
+          "meaningEn": "Do something, especially something mischievous, secret, or busy",
+          "meaningBn": "(সাধারণত দুষ্টুমি, গোপন বা ব্যস্ত) কোনো কাজ করা বা ঘটানো",
+          "example": "Parents always wonder what their quiet children get up to in the attic."
+        },
+        {
+          "meaningEn": "Reach a particular page, stage, level, or point in an activity",
+          "meaningBn": "কোনো বই, কাজ বা কার্যক্রমের নির্দিষ্ট পৃষ্ঠা, পর্যায় বা স্তরে পৌঁছানো",
+          "example": "How far did the history class get up to before the midterm break?"
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
+      "headword": "Give over to",
+      "baseVerb": "give",
+      "letter": "G",
+      "senses": [
+        {
+          "meaningEn": "Devote or dedicate time, space, or effort to a particular purpose",
+          "meaningBn": "কোনো নির্দিষ্ট কাজে বা উদ্দেশ্যে সময়, স্থান বা মনোযোগ উৎসর্গ করা",
+          "example": "The entire top floor of the museum is given over to medieval manuscripts."
+        }
+      ],
+      "isCoreExam": false
+    },
+    {
+      "headword": "Give rise to",
+      "baseVerb": "give",
+      "letter": "G",
+      "senses": [
+        {
+          "meaningEn": "Cause something to happen, emerge, or exist",
+          "meaningBn": "কোনো ঘটনা, পরিস্থিতি বা ধারণার উদ্ভব বা সৃষ্টি ঘটানো",
+          "example": "Unclear communication from management gave rise to rumors of imminent layoffs."
+        }
+      ],
+      "isCoreExam": false
     }
   ],
   "notes": [

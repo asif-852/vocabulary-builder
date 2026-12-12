@@ -1,0 +1,726 @@
+{
+  "genreId": "marriage_family",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Monogamy",
+        "mcq": {
+          "sentenceWithBlank": "The practice of keeping one wife or husband is called _____.",
+          "options": [
+            "Monogamy",
+            "Polygamy",
+            "Polyandry",
+            "Paramour"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Bigamy",
+        "mcq": {
+          "sentenceWithBlank": "The criminal offence of marrying someone while still legally married to another",
+          "options": [
+            "Monogamy",
+            "Endogamy",
+            "Polygamy",
+            "Bigamy"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Polygamy",
+        "mcq": {
+          "sentenceWithBlank": "The custom of having many wives is called _____.",
+          "options": [
+            "Polygamy",
+            "Bigamy",
+            "Matrimony",
+            "Pigmy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Polyandry",
+        "mcq": {
+          "sentenceWithBlank": "The custom in which one woman has more than one husband at the same time",
+          "options": [
+            "Monogamy",
+            "Polyandry",
+            "Polygamy",
+            "Bigamy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Celibate",
+        "mcq": {
+          "sentenceWithBlank": "A person who abstains from marriage and sexual relations, often under a vow",
+          "options": [
+            "Celibate",
+            "Uxorious",
+            "Bachelor",
+            "Widower"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Misogamy",
+        "mcq": {
+          "sentenceWithBlank": "Hatred or strong aversion toward marriage",
+          "options": [
+            "Misogyny",
+            "Misogamy",
+            "Misandry",
+            "Monogamy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Misogyny",
+        "mcq": {
+          "sentenceWithBlank": "Hatred of, contempt for, or ingrained prejudice against women",
+          "options": [
+            "Misogamy",
+            "Misandry",
+            "Philogyny",
+            "Misogyny"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Misandry",
+        "mcq": {
+          "sentenceWithBlank": "Dislike of, contempt for, or ingrained prejudice against men",
+          "options": [
+            "Misogyny",
+            "Androphile",
+            "Misogamy",
+            "Misandry"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Philogyny",
+        "mcq": {
+          "sentenceWithBlank": "Fondness for, love of, or admiration toward women",
+          "options": [
+            "Philogyny",
+            "Androphile",
+            "Misogyny",
+            "Misandry"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Uxorious",
+        "mcq": {
+          "sentenceWithBlank": "Excessively fond of or submissive to one's wife",
+          "options": [
+            "Conjugal",
+            "Celibate",
+            "Misogamous",
+            "Uxorious"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Widower",
+        "mcq": {
+          "sentenceWithBlank": "A man who has not remarried after his wife's death is called _____.",
+          "options": [
+            "Widow",
+            "Wifeless",
+            "Divorced",
+            "Widower"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Spinster",
+        "mcq": {
+          "sentenceWithBlank": "An unmarried woman is called _____.",
+          "options": [
+            "Seamstress",
+            "Bachelor",
+            "Nurse",
+            "Spinster"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Alimony",
+        "mcq": {
+          "sentenceWithBlank": "Court-ordered financial support paid regularly to a divorced spouse",
+          "options": [
+            "Patrimony",
+            "Dowry",
+            "Alimony",
+            "Dower"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Dowry",
+        "mcq": {
+          "sentenceWithBlank": "Money or property brought by a woman to her husband at marriage",
+          "options": [
+            "Ornament",
+            "Honorary",
+            "Adornment",
+            "Dowry"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Dower",
+        "mcq": {
+          "sentenceWithBlank": "Money or property settled on a bride by her husband or his family at marriage",
+          "options": [
+            "Alimony",
+            "Patrimony",
+            "Dowry",
+            "Dower"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Matriarch",
+        "mcq": {
+          "sentenceWithBlank": "Powerful mother figure in a ruling position is called _____.",
+          "options": [
+            "Matrimony",
+            "Maternity",
+            "Matriarch",
+            "Matron"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Patrimony",
+        "mcq": {
+          "sentenceWithBlank": "Property or heritage inherited from one's father or ancestors",
+          "options": [
+            "Alimony",
+            "Patrimony",
+            "Posterity",
+            "Dowry"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Posterity",
+        "mcq": {
+          "sentenceWithBlank": "All future generations of people, or one's descendants",
+          "options": [
+            "Ancestors",
+            "Patrimony",
+            "Kindred",
+            "Posterity"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Primogeniture",
+        "mcq": {
+          "sentenceWithBlank": "The custom by which the eldest child, usually firstborn son, inherits the whole estate",
+          "options": [
+            "Patrimony",
+            "Endogamy",
+            "Primogeniture",
+            "Consanguinity"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Consanguinity",
+        "mcq": {
+          "sentenceWithBlank": "The relationship of sharing the same blood or descending from a common ancestor",
+          "options": [
+            "Cohabitation",
+            "Matrimony",
+            "Primogeniture",
+            "Consanguinity"
+          ],
+          "correctIndex": 3
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Matrimony",
+        "mcq": {
+          "sentenceWithBlank": "The state or religious ceremony of being married",
+          "options": [
+            "Matrimony",
+            "Celibacy",
+            "Alimony",
+            "Patrimony"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Conjugal",
+        "mcq": {
+          "sentenceWithBlank": "Relating to marriage or the relationship between husband and wife",
+          "options": [
+            "Filial",
+            "Patrilineal",
+            "Parental",
+            "Conjugal"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Nuptial",
+        "mcq": {
+          "sentenceWithBlank": "Relating to a wedding ceremony or marriage",
+          "options": [
+            "Maternal",
+            "Fraternal",
+            "Nuptial",
+            "Filial"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Endogamy",
+        "mcq": {
+          "sentenceWithBlank": "The custom of marrying exclusively within one's own clan, caste, or social group",
+          "options": [
+            "Endogamy",
+            "Monogamy",
+            "Exogamy",
+            "Bigamy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Exogamy",
+        "mcq": {
+          "sentenceWithBlank": "The custom of marrying outside one's own tribe, clan, or social unit",
+          "options": [
+            "Endogamy",
+            "Exogamy",
+            "Monogamy",
+            "Polygamy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Matrilineal",
+        "mcq": {
+          "sentenceWithBlank": "Tracing descent or inheritance exclusively through the mother's line",
+          "options": [
+            "Matrilineal",
+            "Filial",
+            "Conjugal",
+            "Patrilineal"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Patrilineal",
+        "mcq": {
+          "sentenceWithBlank": "Tracing descent or family inheritance through the father's male line",
+          "options": [
+            "Nuptial",
+            "Patrilineal",
+            "Matrilineal",
+            "Conjugal"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Filial",
+        "mcq": {
+          "sentenceWithBlank": "Relating to or expected from a son or daughter toward parents",
+          "options": [
+            "Parental",
+            "Conjugal",
+            "Filial",
+            "Nuptial"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Progeny",
+        "mcq": {
+          "sentenceWithBlank": "A descendant or the offspring of a person, animal, or plant",
+          "options": [
+            "Ancestor",
+            "Progeny",
+            "Matriarch",
+            "Sibling"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Kindred",
+        "mcq": {
+          "sentenceWithBlank": "One's family and relatives by birth or descent",
+          "options": [
+            "Posterity",
+            "Kindred",
+            "Paramour",
+            "Chaperone"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Betrothed",
+        "mcq": {
+          "sentenceWithBlank": "Formally engaged to be married, or the person one is promised to marry",
+          "options": [
+            "Divorced",
+            "Widowed",
+            "Estranged",
+            "Betrothed"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Elopement",
+        "mcq": {
+          "sentenceWithBlank": "The act of running away secretly to get married without parental consent",
+          "options": [
+            "Matrimony",
+            "Separation",
+            "Elopement",
+            "Cohabitation"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Chaperone",
+        "mcq": {
+          "sentenceWithBlank": "An older person who accompanies young unmarried people to ensure proper conduct",
+          "options": [
+            "Chaperone",
+            "Paramour",
+            "Spinster",
+            "Matriarch"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Estranged",
+        "mcq": {
+          "sentenceWithBlank": "No longer close or affectionate; separated from a spouse by conflict",
+          "options": [
+            "Conjugal",
+            "Estranged",
+            "Betrothed",
+            "Uxorious"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Paramour",
+        "mcq": {
+          "sentenceWithBlank": "An illicit romantic partner or secret lover of a married person",
+          "options": [
+            "Paramour",
+            "Spouse",
+            "Chaperone",
+            "Fiancé"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Androgynous",
+        "mcq": {
+          "sentenceWithBlank": "Having both masculine and feminine traits in appearance or nature",
+          "options": [
+            "Androgynous",
+            "Conjugal",
+            "Uxorious",
+            "Homosexual"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Gynandry",
+        "mcq": {
+          "sentenceWithBlank": "The biological condition of possessing both female and male traits",
+          "options": [
+            "Polygamy",
+            "Misandry",
+            "Polyandry",
+            "Gynandry"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Androphile",
+        "mcq": {
+          "sentenceWithBlank": "One who is fond of, loves, or is romantically attracted to men",
+          "options": [
+            "Misandrist",
+            "Misanthrope",
+            "Misogynist",
+            "Androphile"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Cohabitation",
+        "mcq": {
+          "sentenceWithBlank": "Two people living together in a domestic partnership without formal marriage",
+          "options": [
+            "Bigamy",
+            "Elopement",
+            "Matrimony",
+            "Cohabitation"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Matron",
+        "mcq": {
+          "sentenceWithBlank": "A dignified married woman, or a senior woman overseeing domestic care in a school",
+          "options": [
+            "Matron",
+            "Spinster",
+            "Debutante",
+            "Bride"
+          ],
+          "correctIndex": 0
+        }
+      }
+    ],
+    "3": [
+      {
+        "headword": "Bride",
+        "mcq": {
+          "sentenceWithBlank": "A girl who is going to be married is _____.",
+          "options": [
+            "Wife",
+            "Bride",
+            "Bridegroom",
+            "Beloved"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Bridegroom",
+        "mcq": {
+          "sentenceWithBlank": "A man on his wedding day or recently married",
+          "options": [
+            "Bridegroom",
+            "Suitor",
+            "Widower",
+            "Bachelor"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Fiancé / Fiancée",
+        "mcq": {
+          "sentenceWithBlank": "A man or woman to whom someone is formally engaged to be married",
+          "options": [
+            "Widower",
+            "Paramour",
+            "Fiancé / Fiancée",
+            "Chaperone"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Bachelor",
+        "mcq": {
+          "sentenceWithBlank": "Single word for 'the man who is not married' is _____.",
+          "options": [
+            "Spinster",
+            "Virgin",
+            "Bachelor",
+            "Non-married"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Widow",
+        "mcq": {
+          "sentenceWithBlank": "A woman whose husband has died and who has not remarried",
+          "options": [
+            "Bride",
+            "Widow",
+            "Spinster",
+            "Widower"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Ancestor",
+        "mcq": {
+          "sentenceWithBlank": "A person in a family who lived a long time ago is called _____.",
+          "options": [
+            "Ancestor",
+            "Follower",
+            "Relative",
+            "Successor"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Heir / Heiress",
+        "mcq": {
+          "sentenceWithBlank": "A person legally entitled to inherit property or title upon another's death",
+          "options": [
+            "Orphan",
+            "Heir / Heiress",
+            "Ancestor",
+            "Chaperone"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Sibling",
+        "mcq": {
+          "sentenceWithBlank": "A brother or sister sharing one or both parents",
+          "options": [
+            "Sibling",
+            "Ancestor",
+            "Spouse",
+            "Cousin"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Orphan",
+        "mcq": {
+          "sentenceWithBlank": "A child whose parents are both dead",
+          "options": [
+            "Widower",
+            "Bastard",
+            "Orphan",
+            "Sibling"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Maternity",
+        "mcq": {
+          "sentenceWithBlank": "Motherhood, or the period during and shortly after childbirth",
+          "options": [
+            "Posterity",
+            "Maternity",
+            "Matrimony",
+            "Patrimony"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Barren",
+        "mcq": {
+          "sentenceWithBlank": "Unable to conceive children, or land incapable of producing crops",
+          "options": [
+            "Nuptial",
+            "Fertile",
+            "Filial",
+            "Barren"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Bastard / Illegitimate",
+        "mcq": {
+          "sentenceWithBlank": "A child born of parents not legally married to each other",
+          "options": [
+            "Bastard / Illegitimate",
+            "Orphan",
+            "Progeny",
+            "Sibling"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Virgin",
+        "mcq": {
+          "sentenceWithBlank": "A person who has never had sexual intercourse; pure and untouched",
+          "options": [
+            "Virgin",
+            "Paramour",
+            "Matron",
+            "Widow"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Heterosexual",
+        "mcq": {
+          "sentenceWithBlank": "Romantically or sexually attracted to persons of the opposite sex",
+          "options": [
+            "Homosexual",
+            "Celibate",
+            "Androgynous",
+            "Heterosexual"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Homosexual",
+        "mcq": {
+          "sentenceWithBlank": "Romantically or sexually attracted to persons of the same sex",
+          "options": [
+            "Heterosexual",
+            "Uxorious",
+            "Celibate",
+            "Homosexual"
+          ],
+          "correctIndex": 3
+        }
+      }
+    ]
+  }
+}

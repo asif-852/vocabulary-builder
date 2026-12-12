@@ -1,10 +1,12 @@
 import React from 'react';
-import { ArrowLeft, CheckCircle2 } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, Layers } from 'lucide-react';
 import {
   getGroupVerbLetterMeta,
   getGroupVerbLetterWordIds,
   getIdiomLetterMeta,
   getIdiomLetterWordIds,
+  getOneWordGenreMeta,
+  getOneWordGenreWordIds,
   getPrepositionLetterMeta,
   getPrepositionLetterWordIds
 } from '../data/catalog';
@@ -12,11 +14,12 @@ import { prefetchSourceWords } from '../data/index';
 import { useStudyProgress } from '../hooks/useStudyProgress';
 
 interface LetterHubViewProps {
-  sourceId: 'idioms' | 'prepositions' | 'groupverbs';
+  sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword';
   letter: string;
   progress: ReturnType<typeof useStudyProgress>;
   onBackToHome: () => void;
   onSelectSet: (setNumber: number) => void;
+  onOpenRevision?: (letter: string) => void;
 }
 
 export const LetterHubView: React.FC<LetterHubViewProps> = ({
@@ -24,14 +27,18 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
   letter,
   progress,
   onBackToHome,
-  onSelectSet
+  onSelectSet,
+  onOpenRevision
 }) => {
   const isPrep = sourceId === 'prepositions';
   const isGroupVerb = sourceId === 'groupverbs';
+  const isOneWord = sourceId === 'oneword';
   const backLabel = isPrep
     ? 'Back to Appropriate Preposition'
     : isGroupVerb
-    ? 'Back to Group Verbs'
+    ? 'Back to Phrasal Verbs'
+    : isOneWord
+    ? 'Back to One Word Substitution'
     : 'Back to Idioms & Phrases';
 
   if (isPrep) {
@@ -206,6 +213,190 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
     );
   }
 
+  if (isOneWord) {
+    const meta = getOneWordGenreMeta(letter);
+    if (!meta) {
+      return (
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
+          <div>
+            <button
+              type="button"
+              onClick={onBackToHome}
+              className="pill-button"
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+            >
+              <ArrowLeft size={16} />
+              <span>{backLabel}</span>
+            </button>
+          </div>
+          <div style={{
+            backgroundColor: '#ffffff',
+            border: '1px solid var(--border-color)',
+            borderRadius: 'var(--radius-lg)',
+            padding: '28px 24px',
+            textAlign: 'center',
+            color: 'var(--text-secondary)'
+          }}>
+            Genre not found.
+          </div>
+        </div>
+      );
+    }
+
+    const genreWordIds = getOneWordGenreWordIds(meta.genreId);
+    const genreProg = progress.getIdsProgress(genreWordIds);
+
+    return (
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '22px' }}>
+        <div>
+          <button
+            type="button"
+            onClick={onBackToHome}
+            className="pill-button"
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+          >
+            <ArrowLeft size={16} />
+            <span>{backLabel}</span>
+          </button>
+        </div>
+
+        {/* Genre Header & Progress Card */}
+        <div style={{
+          backgroundColor: '#ffffff',
+          border: '1px solid var(--border-color)',
+          borderRadius: 'var(--radius-lg)',
+          padding: '22px 24px',
+          boxShadow: 'var(--shadow-sm)',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '12px'
+        }}>
+          <div>
+            <div style={{
+              fontSize: '0.82rem',
+              color: 'var(--text-muted)',
+              fontWeight: 600,
+              textTransform: 'uppercase',
+              letterSpacing: '0.05em'
+            }}>
+              One Word Substitution · Genre {meta.order} of 16
+            </div>
+            <h2 style={{ fontSize: '1.6rem', fontWeight: 700, color: 'var(--text-primary)', marginTop: '4px', lineHeight: 1.25 }}>
+              {meta.title}
+            </h2>
+            <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', marginTop: '4px' }}>
+              {meta.subtitle}
+            </p>
+            <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginTop: '6px', fontWeight: 500 }}>
+              {meta.totalWords} entries · {meta.totalTiers} tier{meta.totalTiers === 1 ? '' : 's'} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
+            </p>
+          </div>
+
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.85rem', fontWeight: 500 }}>
+              <span style={{ color: 'var(--text-secondary)' }}>
+                Genre Progress: <strong>{genreProg.studiedCount}</strong> / {genreProg.totalCount} entries
+              </span>
+              <span style={{ color: 'var(--accent-primary)', fontWeight: 600 }}>
+                {genreProg.percentage}%
+              </span>
+            </div>
+            <div className="progress-bar-track">
+              <div
+                className="progress-bar-fill"
+                style={{
+                  width: `${genreProg.percentage}%`,
+                  backgroundColor: genreProg.status === 'completed' ? 'var(--success)' : 'var(--accent-primary)'
+                }}
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* Tiers & Clustered Sets */}
+        {meta.tiers.map(t => (
+          <section key={t.tier} style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+            <h3 style={{
+              fontSize: '0.82rem',
+              fontWeight: 600,
+              color: 'var(--text-secondary)',
+              padding: '0 2px'
+            }}>
+              Tier {t.tier} · {t.description}
+            </h3>
+
+            <div className="home-set-grid">
+              {t.sets.map(s => {
+                const setProg = progress.getSetProgress('oneword', s.setNumber);
+                return (
+                  <div
+                    key={s.setNumber}
+                    onClick={() => onSelectSet(s.setNumber)}
+                    onMouseEnter={() => prefetchSourceWords('oneword')}
+                    onTouchStart={() => prefetchSourceWords('oneword')}
+                    style={{
+                      backgroundColor: '#ffffff',
+                      border: setProg.status === 'completed'
+                        ? '1px solid #86efac'
+                        : '1px solid var(--border-color)',
+                      borderRadius: 'var(--radius-md)',
+                      padding: '14px 12px',
+                      cursor: 'pointer',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: '8px',
+                      transition: 'all 0.15s ease',
+                      boxShadow: 'var(--shadow-sm)'
+                    }}
+                    onMouseOver={(e) => {
+                      e.currentTarget.style.borderColor = 'var(--accent-primary)';
+                      e.currentTarget.style.transform = 'translateY(-1px)';
+                    }}
+                    onMouseOut={(e) => {
+                      e.currentTarget.style.borderColor = setProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
+                      e.currentTarget.style.transform = 'none';
+                    }}
+                  >
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                      <span style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-primary)' }}>
+                        Set {s.tierSetNumber}
+                      </span>
+                      {setProg.status === 'completed' && (
+                        <CheckCircle2 size={16} color="var(--success)" />
+                      )}
+                    </div>
+
+                    <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                      {s.wordCount} {s.wordCount === 1 ? 'entry' : 'entries'} · {s.cardCount} {s.cardCount === 1 ? 'card' : 'cards'}
+                    </div>
+
+                    <div>
+                      {setProg.status === 'completed' && (
+                        <span className="status-badge completed">
+                          Completed ({setProg.studiedCount}/{setProg.totalCount})
+                        </span>
+                      )}
+                      {setProg.status === 'in_progress' && (
+                        <span className="status-badge in-progress">
+                          In progress ({setProg.studiedCount}/{setProg.totalCount})
+                        </span>
+                      )}
+                      {setProg.status === 'not_started' && (
+                        <span className="status-badge not-started">
+                          Not started ({s.wordCount})
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        ))}
+      </div>
+    );
+  }
+
   const meta = isGroupVerb ? getGroupVerbLetterMeta(letter) : getIdiomLetterMeta(letter);
   const singular = isGroupVerb ? 'entry' : 'phrase';
   const plural = isGroupVerb ? 'entries' : 'phrases';
@@ -274,7 +465,7 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
             textTransform: 'uppercase',
             letterSpacing: '0.05em'
           }}>
-            {isGroupVerb ? 'Group Verbs' : 'Idioms and Phrases'}
+            {isGroupVerb ? 'Phrasal Verbs' : 'Idioms and Phrases'}
           </div>
           <h2 style={{ fontSize: '1.75rem', fontWeight: 700, color: 'var(--text-primary)', marginTop: '4px' }}>
             Letter {meta.letter}
@@ -389,6 +580,60 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
           </section>
         );
       })}
+
+      {/* Quick Recap Tile for Phrasal Verbs (placed after all tiers) */}
+      {isGroupVerb &&
+        onOpenRevision &&
+        'revisionFamilyCount' in meta &&
+        meta.revisionCardCount > 0 && (
+          <section style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+            <div className="home-set-grid">
+              <div
+                onClick={() => onOpenRevision(meta.letter)}
+                role="button"
+                tabIndex={0}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    onOpenRevision(meta.letter);
+                  }
+                }}
+                style={{
+                  backgroundColor: '#eef2ff',
+                  border: '1px solid #a5b4fc',
+                  borderRadius: 'var(--radius-md)',
+                  padding: '14px 12px',
+                  cursor: 'pointer',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '8px',
+                  transition: 'all 0.15s ease',
+                  boxShadow: 'var(--shadow-sm)'
+                }}
+                onMouseEnter={(e) => {
+                  prefetchSourceWords('groupverbs');
+                  e.currentTarget.style.borderColor = '#4f46e5';
+                  e.currentTarget.style.transform = 'translateY(-1px)';
+                }}
+                onTouchStart={() => prefetchSourceWords('groupverbs')}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.borderColor = '#a5b4fc';
+                  e.currentTarget.style.transform = 'none';
+                }}
+              >
+                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                  <Layers size={15} color="#4f46e5" />
+                  <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#312e81' }}>
+                    Quick Recap
+                  </span>
+                </div>
+                <div style={{ fontSize: '0.78rem', color: '#4338ca' }}>
+                  {meta.revisionFamilyCount} {meta.revisionFamilyCount === 1 ? 'group' : 'groups'}
+                </div>
+              </div>
+            </div>
+          </section>
+        )}
     </div>
   );
 };

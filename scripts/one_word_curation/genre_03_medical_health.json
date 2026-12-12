@@ -1,0 +1,765 @@
+{
+  "genreId": "medical_health",
+  "tiers": {
+    "1": [
+      {
+        "headword": "Oculist / Ophthalmologist",
+        "mcq": {
+          "sentenceWithBlank": "One who studies and treats the diseases of the eye is a/an _____.",
+          "options": [
+            "Orthodontist",
+            "Radiologist",
+            "Neurologist",
+            "Oculist / Ophthalmologist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Optometrist",
+        "mcq": {
+          "sentenceWithBlank": "A healthcare specialist who examines eyes for vision defects and prescribes lenses",
+          "options": [
+            "Optician",
+            "Ophthalmologist",
+            "Neurologist",
+            "Optometrist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Optician",
+        "mcq": {
+          "sentenceWithBlank": "A technician or dealer who makes and sells spectacles according to prescriptions",
+          "options": [
+            "Optometrist",
+            "Optician",
+            "Pharmacist",
+            "Oculist"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Cardiologist",
+        "mcq": {
+          "sentenceWithBlank": "One who is a specialist in heart and its diseases is called a/an _____.",
+          "options": [
+            "Pharmacologist",
+            "Neurologist",
+            "Cardiologist",
+            "Ophthalmologist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Neurologist",
+        "mcq": {
+          "sentenceWithBlank": "A doctor who studies and treats disease of the nerve is a/an _____.",
+          "options": [
+            "Paediatrician",
+            "Oncologist",
+            "Nephrologist",
+            "Neurologist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Dermatologist",
+        "mcq": {
+          "sentenceWithBlank": "A doctor who treats skin diseases",
+          "options": [
+            "Ophthalmologist",
+            "Dermatologist",
+            "Paediatrician",
+            "Cardiologist"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Psychiatrist",
+        "mcq": {
+          "sentenceWithBlank": "A person who treats mental illness is called a _____.",
+          "options": [
+            "Psychiatrist",
+            "Psychologist",
+            "Therapist",
+            "Psychoanalyst"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Paediatrician",
+        "mcq": {
+          "sentenceWithBlank": "A doctor who specializes in treating infants and children",
+          "options": [
+            "Geriatrician",
+            "Obstetrician",
+            "Psychiatrist",
+            "Paediatrician"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Gynaecologist",
+        "mcq": {
+          "sentenceWithBlank": "A doctor who studies and treats the medical condition of women is a/an _____.",
+          "options": [
+            "Gynaecologist",
+            "Neurologist",
+            "Oncologist",
+            "Orthopaedic Surgeon"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Oncologist",
+        "mcq": {
+          "sentenceWithBlank": "One who treats cancer patients is called a/an _____.",
+          "options": [
+            "Pathologist",
+            "Neurologist",
+            "Oncologist",
+            "Cardiologist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Endemic",
+        "mcq": {
+          "sentenceWithBlank": "A disease regularly found in and restricted to a particular region",
+          "options": [
+            "Epidemic",
+            "Endemic",
+            "Pandemic",
+            "Contagious"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Epidemic",
+        "mcq": {
+          "sentenceWithBlank": "A sudden widespread outbreak of an infectious disease within a community",
+          "options": [
+            "Endemic",
+            "Pandemic",
+            "Quarantine",
+            "Epidemic"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Pandemic",
+        "mcq": {
+          "sentenceWithBlank": "An outbreak of a disease spreading across multiple countries or continents",
+          "options": [
+            "Epidemic",
+            "Endemic",
+            "Sporadic",
+            "Pandemic"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Quarantine",
+        "mcq": {
+          "sentenceWithBlank": "Strict isolation imposed to prevent the spread of an infectious disease",
+          "options": [
+            "Inoculation",
+            "Convalescence",
+            "Quarantine",
+            "Diagnosis"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Incurable",
+        "mcq": {
+          "sentenceWithBlank": "Incapable of being healed or remedied by medical treatment",
+          "options": [
+            "Incurable",
+            "Contagious",
+            "Benign",
+            "Chronic"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Panacea",
+        "mcq": {
+          "sentenceWithBlank": "A remedy for all diseases",
+          "options": [
+            "Cure",
+            "Panacea",
+            "Panorama",
+            "Polyglot"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Antidote",
+        "mcq": {
+          "sentenceWithBlank": "A medicine or substance that controls the effects of a poison or disease is called a/an _____.",
+          "options": [
+            "Anaesthesia",
+            "Panacea",
+            "Placebo",
+            "Antidote"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Anodyne",
+        "mcq": {
+          "sentenceWithBlank": "Medicine which lessens pain",
+          "options": [
+            "Balm",
+            "Panacea",
+            "Anodyne",
+            "Antibiotic"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Amnesia",
+        "mcq": {
+          "sentenceWithBlank": "A partial or total loss of memory caused by injury or shock",
+          "options": [
+            "Insomnia",
+            "Anaemia",
+            "Aphasia",
+            "Amnesia"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Insomnia",
+        "mcq": {
+          "sentenceWithBlank": "Chronic inability to fall asleep or remain asleep",
+          "options": [
+            "Amnesia",
+            "Somnambulism",
+            "Insomnia",
+            "Narcolepsy"
+          ],
+          "correctIndex": 2
+        }
+      }
+    ],
+    "2": [
+      {
+        "headword": "Nephrologist",
+        "mcq": {
+          "sentenceWithBlank": "The doctor who treats kidney patients is called a/an _____.",
+          "options": [
+            "Pathologist",
+            "Neurologist",
+            "Nephrologist",
+            "Cardiologist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Orthopaedist / Orthopedist",
+        "mcq": {
+          "sentenceWithBlank": "A doctor who treats injuries and deformities of bones and joints",
+          "options": [
+            "Dermatologist",
+            "Cardiologist",
+            "Neurologist",
+            "Orthopaedist / Orthopedist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Obstetrician",
+        "mcq": {
+          "sentenceWithBlank": "A physician specializing in pregnancy, childbirth, and postnatal care",
+          "options": [
+            "Paediatrician",
+            "Obstetrician",
+            "Gynaecologist",
+            "Urologist"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Geriatrician",
+        "mcq": {
+          "sentenceWithBlank": "A doctor who specializes in the medical care of elderly people",
+          "options": [
+            "Paediatrician",
+            "Obstetrician",
+            "Geriatrician",
+            "Pathologist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Radiologist",
+        "mcq": {
+          "sentenceWithBlank": "A doctor trained to diagnose disease using X-rays and medical imaging",
+          "options": [
+            "Pathologist",
+            "Anaesthetist",
+            "Pharmacist",
+            "Radiologist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Antibiotic",
+        "mcq": {
+          "sentenceWithBlank": "A medicine that destroys or inhibits the growth of harmful bacteria",
+          "options": [
+            "Antidote",
+            "Sedative",
+            "Placebo",
+            "Antibiotic"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Antiseptic",
+        "mcq": {
+          "sentenceWithBlank": "A substance applied to wounds to prevent infection by killing germs",
+          "options": [
+            "Anaesthetic",
+            "Sedative",
+            "Placebo",
+            "Antiseptic"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Anaesthetic",
+        "mcq": {
+          "sentenceWithBlank": "A drug or substance that causes temporary loss of physical sensation",
+          "options": [
+            "Antibiotic",
+            "Anaesthetic",
+            "Antidote",
+            "Placebo"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Sedative",
+        "mcq": {
+          "sentenceWithBlank": "A drug taken to calm agitation and induce restful sleep",
+          "options": [
+            "Stimulant",
+            "Antidote",
+            "Sedative",
+            "Antibiotic"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Placebo",
+        "mcq": {
+          "sentenceWithBlank": "A harmless inactive pill given to reassure a patient or test a new drug",
+          "options": [
+            "Antidote",
+            "Placebo",
+            "Panacea",
+            "Sedative"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Myopia",
+        "mcq": {
+          "sentenceWithBlank": "What is the single word for the inability to see things clearly when they are far away?",
+          "options": [
+            "Myopia",
+            "Myeloma",
+            "Myalgia",
+            "Anemia"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Hypermetropia",
+        "mcq": {
+          "sentenceWithBlank": "A visual defect in which distant objects are clear but near ones appear blurred",
+          "options": [
+            "Myopia",
+            "Astigmatism",
+            "Hypermetropia",
+            "Cataract"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Anaemia",
+        "mcq": {
+          "sentenceWithBlank": "A medical condition marked by a deficiency of red blood cells",
+          "options": [
+            "Amnesia",
+            "Insomnia",
+            "Anaemia",
+            "Leukaemia"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Malignancy",
+        "mcq": {
+          "sentenceWithBlank": "The presence of a dangerous, invasive cancerous tumour",
+          "options": [
+            "Ailment",
+            "Amputation",
+            "Malignancy",
+            "Contusion"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Ailment",
+        "mcq": {
+          "sentenceWithBlank": "A physical disorder or illness, typically minor or persistent",
+          "options": [
+            "Antidote",
+            "Ailment",
+            "Malignancy",
+            "Remedy"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Amputation",
+        "mcq": {
+          "sentenceWithBlank": "An organ of body cut off by surgery",
+          "options": [
+            "Imitation",
+            "Amputation",
+            "Adaptation",
+            "Impartial"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Abortion",
+        "mcq": {
+          "sentenceWithBlank": "The deliberate or medical termination of a pregnancy",
+          "options": [
+            "Amputation",
+            "Caesarean",
+            "Abortion",
+            "Conception"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Convalescent",
+        "mcq": {
+          "sentenceWithBlank": "A person gradually recovering health and strength after an illness",
+          "options": [
+            "Hypochondriac",
+            "Convalescent",
+            "Invalid",
+            "Outpatient"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Surgeon",
+        "mcq": {
+          "sentenceWithBlank": "A medical practitioner qualified to perform operative procedures on the body",
+          "options": [
+            "Physician",
+            "Pharmacist",
+            "Anaesthetist",
+            "Surgeon"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Intern / Interne",
+        "mcq": {
+          "sentenceWithBlank": "A recent medical graduate undergoing supervised clinical training in a hospital",
+          "options": [
+            "Intern / Interne",
+            "Surgeon",
+            "Pathologist",
+            "Consultant"
+          ],
+          "correctIndex": 0
+        }
+      }
+    ],
+    "3": [
+      {
+        "headword": "Gastroenterologist",
+        "mcq": {
+          "sentenceWithBlank": "A specialist physician who treats disorders of the stomach and intestines",
+          "options": [
+            "Nephrologist",
+            "Gastroenterologist",
+            "Pulmonologist",
+            "Cardiologist"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Pulmonologist",
+        "mcq": {
+          "sentenceWithBlank": "A specialist physician who treats diseases of the lungs and respiratory tract",
+          "options": [
+            "Cardiologist",
+            "Pulmonologist",
+            "Nephrologist",
+            "Haematologist"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Haematologist",
+        "mcq": {
+          "sentenceWithBlank": "A specialist doctor who diagnoses and treats diseases of the blood",
+          "options": [
+            "Endocrinologist",
+            "Pathologist",
+            "Haematologist",
+            "Nephrologist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Endocrinologist",
+        "mcq": {
+          "sentenceWithBlank": "A medical specialist who treats disorders of glands and hormones",
+          "options": [
+            "Immunologist",
+            "Neurologist",
+            "Endocrinologist",
+            "Rheumatologist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Immunologist",
+        "mcq": {
+          "sentenceWithBlank": "A specialist studying the body's defence system against infection and disease",
+          "options": [
+            "Pathologist",
+            "Haematologist",
+            "Immunologist",
+            "Endocrinologist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Urologist",
+        "mcq": {
+          "sentenceWithBlank": "A specialist treating disorders of the urinary tract and male reproductive system",
+          "options": [
+            "Urologist",
+            "Cardiologist",
+            "Gynaecologist",
+            "Gastroenterologist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Rheumatologist",
+        "mcq": {
+          "sentenceWithBlank": "A doctor specializing in arthritis and inflammatory disorders of joints",
+          "options": [
+            "Rheumatologist",
+            "Dermatologist",
+            "Endocrinologist",
+            "Pulmonologist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Otolaryngologist",
+        "mcq": {
+          "sentenceWithBlank": "A medical specialist treating diseases of the ear, nose, and throat",
+          "options": [
+            "Ophthalmologist",
+            "Orthodontist",
+            "Otolaryngologist",
+            "Cardiologist"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Allergist",
+        "mcq": {
+          "sentenceWithBlank": "A medical specialist who diagnoses and treats hypersensitivities to pollen or food",
+          "options": [
+            "Dermatologist",
+            "Cardiologist",
+            "Pathologist",
+            "Allergist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Pathologist",
+        "mcq": {
+          "sentenceWithBlank": "A specialist who investigates the causes of disease using laboratory samples",
+          "options": [
+            "Radiologist",
+            "Pathologist",
+            "Pharmacist",
+            "Psychiatrist"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
+        "headword": "Dentist",
+        "mcq": {
+          "sentenceWithBlank": "A practitioner qualified to treat diseases of the teeth and gums",
+          "options": [
+            "Optician",
+            "Pharmacist",
+            "Dentist",
+            "Veterinarian"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Orthodontist",
+        "mcq": {
+          "sentenceWithBlank": "A dental specialist who corrects irregularities in teeth alignment and jaws",
+          "options": [
+            "Optometrist",
+            "Chiropodist",
+            "Audiologist",
+            "Orthodontist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Chiropodist / Podiatrist",
+        "mcq": {
+          "sentenceWithBlank": "A medical specialist who treats ailments of the feet and ankles",
+          "options": [
+            "Orthodontist",
+            "Dermatologist",
+            "Optician",
+            "Chiropodist / Podiatrist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Physiotherapist",
+        "mcq": {
+          "sentenceWithBlank": "A specialist who restores bodily mobility through exercise and massage",
+          "options": [
+            "Pharmacist",
+            "Psychiatrist",
+            "Pathologist",
+            "Physiotherapist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Therapist",
+        "mcq": {
+          "sentenceWithBlank": "A practitioner trained in non-surgical physical or psychological healing",
+          "options": [
+            "Therapist",
+            "Surgeon",
+            "Pharmacist",
+            "Pathologist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Anaesthetist",
+        "mcq": {
+          "sentenceWithBlank": "A specialist doctor trained to render patients insensitive to pain during surgery",
+          "options": [
+            "Anaesthetist",
+            "Surgeon",
+            "Radiologist",
+            "Pathologist"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Pharmacist",
+        "mcq": {
+          "sentenceWithBlank": "A licensed professional qualified to prepare and dispense medicinal drugs",
+          "options": [
+            "Pathologist",
+            "Radiologist",
+            "Physiotherapist",
+            "Pharmacist"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Veterinarian",
+        "mcq": {
+          "sentenceWithBlank": "A doctor qualified to treat diseases and injuries in animals",
+          "options": [
+            "Veterinarian",
+            "Paediatrician",
+            "Pharmacist",
+            "Botanist"
+          ],
+          "correctIndex": 0
+        }
+      }
+    ]
+  }
+}

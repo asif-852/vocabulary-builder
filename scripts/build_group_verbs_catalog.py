@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ENHANCED_JSON = ROOT / "scripts" / "group_verbs_enhanced.json"
+CANONICAL_IDS_JSON = ROOT / "scripts" / "group_verbs_canonical_ids.json"
 EXAM_MCQS_JSON = ROOT / "scripts" / "group_verbs_exam_mcqs.json"
 APP_BATCHES_GLOB = str(ROOT / "scripts" / "group_verbs_app_batches" / "app_*.json")
 BN_BATCHES_GLOB = str(ROOT / "scripts" / "group_verbs_bn_batches" / "bn_*.json")
@@ -23,8 +24,8 @@ MAX_TIER_SET_SIZE = 28
 PERMS_3 = list(itertools.permutations([0, 1, 2]))
 
 TIER_META = {
-    1: ("Most Important", "High-frequency exam and core group verbs"),
-    2: ("Less Important", "Frequently tested and useful group verbs"),
+    1: ("Most Important", "High-frequency exam and core phrasal verbs"),
+    2: ("Less Important", "Frequently tested and useful phrasal verbs"),
     3: ("Least Important", "Extended coverage for thorough mastery"),
 }
 
@@ -140,18 +141,30 @@ def main() -> None:
     if not tiers_data:
         raise ValueError("No tier classification files found under scripts/group_verbs_tiers/")
 
-    # Preserve canonical word IDs (groupverbs-0001..groupverbs-1266) from canonical entry order
-    canonical_id: dict[str, str] = {}
+    # Preserve canonical word IDs (groupverbs-0001..groupverbs-1266) across additions
+    if CANONICAL_IDS_JSON.exists():
+        canonical_id: dict[str, str] = json.loads(CANONICAL_IDS_JSON.read_text(encoding="utf-8"))
+        max_id_num = max((int(v.split("-")[1]) for v in canonical_id.values()), default=0)
+    else:
+        canonical_id = {}
+        max_id_num = 0
+
     ordered_tiers_export: dict[str, int] = {}
     by_letter: dict[str, list[dict]] = defaultdict(list)
 
-    for idx, raw in enumerate(enh["entries"], start=1):
+    for raw in enh["entries"]:
         hw = raw["headword"].strip()
         if hw not in tiers_data:
             raise ValueError(f"Missing tier classification for entry: {hw}")
-        canonical_id[hw] = f"groupverbs-{idx:04d}"
+        if hw not in canonical_id:
+            max_id_num += 1
+            canonical_id[hw] = f"groupverbs-{max_id_num:04d}"
         ordered_tiers_export[hw] = tiers_data[hw]
         by_letter[raw["letter"].upper()].append(raw)
+
+    with open(CANONICAL_IDS_JSON, "w", encoding="utf-8") as f:
+        json.dump(canonical_id, f, ensure_ascii=False, indent=2)
+        f.write("\n")
 
     with open(OUT_TIERS_JSON, "w", encoding="utf-8") as f:
         json.dump(ordered_tiers_export, f, ensure_ascii=False, indent=2)
@@ -218,6 +231,7 @@ def main() -> None:
                         "setNumber": global_set,
                         "indexInSource": global_index,
                         "word": headword,
+                        "baseVerb": raw["baseVerb"].strip().lower(),
                         "partOfSpeech": "phrasal verb",
                         "meaningBn": senses[0]["meaningBn"].strip(),
                         "meaningEn": senses[0]["meaningEn"].strip(),
@@ -301,6 +315,13 @@ def main() -> None:
                 }
             )
 
+        family_counts: dict[str, int] = defaultdict(int)
+        for raw in items:
+            family_counts[raw["baseVerb"].strip().lower()] += 1
+        revision_families = [(bv, cnt) for bv, cnt in sorted(family_counts.items()) if cnt >= 3]
+        revision_family_count = len(revision_families)
+        revision_card_count = sum(math.ceil(cnt / 5) for _, cnt in revision_families)
+
         letters_meta.append(
             {
                 "letter": ltr,
@@ -308,6 +329,8 @@ def main() -> None:
                 "totalWords": len(items),
                 "totalTiers": len(letter_tiers_meta),
                 "totalSets": letter_set_count,
+                "revisionFamilyCount": revision_family_count,
+                "revisionCardCount": revision_card_count,
                 "tiers": letter_tiers_meta,
             }
         )
@@ -346,6 +369,8 @@ export interface GroupVerbLetterMeta {{
   totalWords: number;
   totalTiers: number;
   totalSets: number;
+  revisionFamilyCount: number;
+  revisionCardCount: number;
   tiers: GroupVerbTierMeta[];
 }}
 
@@ -359,7 +384,7 @@ export const GROUPVERBS_SETS_META: GroupVerbSetMeta[] = {json.dumps(all_sets_met
         f.write(ts_content)
 
     print(
-        f"Built {len(final_entries)} Group Verb entries across {len(all_sets_meta)} sets and {len(letters_meta)} letters."
+        f"Built {len(final_entries)} Phrasal Verb entries across {len(all_sets_meta)} sets and {len(letters_meta)} letters."
     )
 
 

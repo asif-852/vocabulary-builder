@@ -1,0 +1,26 @@
+{
+  "Get up to": [
+    {
+      "senseIndex": 0,
+      "sentenceWithBlank": "The cousins stayed strangely quiet upstairs, making everyone wonder what they were getting _____.",
+      "options": [
+        "up to",
+        "away with",
+        "out of",
+        "back at"
+      ],
+      "correctIndex": 0
+    },
+    {
+      "senseIndex": 1,
+      "sentenceWithBlank": "Before the library closed at nine, how many chapters had you managed to get _____?",
+      "options": [
+        "up to",
+        "back at",
+        "out on",
+        "away with"
+      ],
+      "correctIndex": 0
+    }
+  ]
+}
