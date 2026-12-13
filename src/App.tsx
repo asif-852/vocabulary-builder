@@ -386,15 +386,6 @@ export const App: React.FC = () => {
                     }}
                     onStartStudy={() => handleStartStudy(view.sourceId, view.setNumber, view.fav)}
                     onStartPractice={() => handleStartPractice(view.sourceId, view.setNumber, view.fav)}
-                    onOpenRevision={
-                      view.sourceId === 'groupverbs' &&
-                      !view.fav &&
-                      !isMultiSetGvLetter &&
-                      gvLetterMeta &&
-                      gvLetterMeta.revisionCardCount > 0
-                        ? () => navigateTo({ type: 'phrasal_revision', letter: gvLetterMeta.letter })
-                        : undefined
-                    }
                     progress={progress}
                     favourites={favourites}
                   />
@@ -417,25 +408,16 @@ export const App: React.FC = () => {
               />
             )}
 
-            {view.type === 'phrasal_revision' && (() => {
-              const revMeta = getGroupVerbLetterMeta(view.letter);
-              const isMultiSet = Boolean(revMeta && revMeta.totalSets > 1);
-              const singleSetNum = revMeta?.tiers[0]?.sets[0]?.setNumber;
-              return (
-                <PhrasalRevisionView
-                  key={`phrasal_revision_${view.letter}`}
-                  letter={view.letter}
-                  backLabel={isMultiSet ? `Back to Letter ${view.letter}` : 'Back to Set'}
-                  onBack={() => {
-                    if (isMultiSet || !singleSetNum) {
-                      navigateTo({ type: 'letter_hub', sourceId: 'groupverbs', letter: view.letter });
-                    } else {
-                      navigateTo({ type: 'set_hub', sourceId: 'groupverbs', setNumber: singleSetNum });
-                    }
-                  }}
-                />
-              );
-            })()}
+            {view.type === 'phrasal_revision' && (
+              <PhrasalRevisionView
+                key={`phrasal_revision_${view.letter}`}
+                letter={view.letter}
+                backLabel={`Back to Letter ${view.letter}`}
+                onBack={() =>
+                  navigateTo({ type: 'letter_hub', sourceId: 'groupverbs', letter: view.letter })
+                }
+              />
+            )}
 
             {view.type === 'practice_hub' && (
               <div className="inner-hub-wrap">

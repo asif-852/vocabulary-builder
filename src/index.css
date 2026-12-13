@@ -895,7 +895,7 @@ button {
 .ows-mode-switch {
   display: inline-flex;
   align-items: center;
-  background-color: #f1f5f9;
+  background-color: #f8fafc;
   border: 1px solid var(--border-color);
   border-radius: var(--radius-full);
   padding: 2px;
@@ -903,23 +903,26 @@ button {
 }
 
 .ows-mode-btn {
-  font-size: 0.76rem;
-  font-weight: 600;
-  padding: 4px 11px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  padding: 3px 10px;
   border-radius: var(--radius-full);
-  color: var(--text-secondary);
-  transition: background-color 0.14s ease, color 0.14s ease, box-shadow 0.14s ease;
+  border: 1px solid transparent;
+  color: var(--text-muted);
+  transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
   white-space: nowrap;
 }
 
 .ows-mode-btn:hover:not(.active) {
-  color: var(--text-primary);
+  color: var(--text-secondary);
 }
 
 .ows-mode-btn.active {
-  background-color: #0f172a;
-  color: #ffffff;
-  box-shadow: var(--shadow-sm);
+  background-color: #ffffff;
+  color: var(--text-primary);
+  font-weight: 600;
+  border-color: var(--border-color);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
 }
 
 .ows-row-list {
@@ -1007,7 +1010,7 @@ button {
 
 .ows-reveal-slot {
   display: grid;
-  align-items: center;
+  align-items: start;
   min-width: 0;
 }
 
@@ -1034,8 +1037,9 @@ button {
 .ows-reveal-mask {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
   justify-self: start;
+  margin-top: 1px;
   font-size: 0.76rem;
   line-height: 1.25;
   white-space: nowrap;
@@ -1043,7 +1047,7 @@ button {
   background: #f8fafc;
   border: 1px dashed #cbd5e1;
   border-radius: var(--radius-sm);
-  padding: 2px 9px;
+  padding: 2px 8px;
   user-select: none;
 }
 
@@ -1061,7 +1065,6 @@ button {
   margin-top: 1px;
 }
 
-.ows-eye-btn,
 .ows-star-btn {
   width: 30px;
   height: 30px;
@@ -1076,17 +1079,10 @@ button {
   flex-shrink: 0;
 }
 
-.ows-eye-btn:hover,
 .ows-star-btn:hover {
   background: #f8fafc;
   border-color: var(--border-focus);
   color: var(--text-primary);
-}
-
-.ows-eye-btn.revealed {
-  background: #eff6ff;
-  border-color: #bfdbfe;
-  color: var(--accent-primary-hover);
 }
 
 .ows-star-btn.starred {
@@ -1101,9 +1097,16 @@ button {
     min-height: 380px;
   }
 
+  .ows-card-toolbar {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
   .ows-mode-btn {
-    font-size: 0.72rem;
-    padding: 4px 9px;
+    font-size: 0.7rem;
+    padding: 3px 9px;
   }
 
   .ows-row {
@@ -1138,7 +1141,6 @@ button {
     gap: 4px;
   }
 
-  .ows-eye-btn,
   .ows-star-btn {
     width: 28px;
     height: 28px;

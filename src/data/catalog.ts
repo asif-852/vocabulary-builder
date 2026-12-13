@@ -158,7 +158,7 @@ export const SOURCES_INFO: Record<VocabSourceId, SourceInfo> = {
     totalSets: ONEWORD_SETS_META.length,
     wordsPerSet: 25,
     lastSetWords: ONEWORD_SETS_META[ONEWORD_SETS_META.length - 1]?.wordCount ?? 0,
-    description: 'Thematic single-word substitutions organized by genre and priority tiers'
+    description: 'Thematic single-word substitutions'
   }
 };
 

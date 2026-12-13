@@ -3,21 +3,18 @@ import { VocabSourceId } from '../data/vocabSchema';
 import {
   SOURCES_INFO,
   getForeignSetMeta,
-  getGroupVerbLetterMeta,
-  getGroupVerbSetMeta,
   getSetWordRange,
   isGroupVerbSource,
   isOneWordSource,
   isPhraseSource,
   isPrepositionSource
 } from '../data/catalog';
-import { prefetchSourceWords } from '../data/index';
 import { getFavouriteSetSize } from '../data/favourites';
 import { useSetWords } from '../hooks/useSetWords';
 import { useStudyProgress } from '../hooks/useStudyProgress';
 import type { FavouritesApi } from '../hooks/useFavourites';
 import { DataLoadState } from './DataLoadState';
-import { ArrowLeft, BookOpen, CheckCircle, GraduationCap, Layers, Star } from 'lucide-react';
+import { ArrowLeft, BookOpen, CheckCircle, GraduationCap, Star } from 'lucide-react';
 
 interface SetHubViewProps {
   sourceId: VocabSourceId;
@@ -28,7 +25,6 @@ interface SetHubViewProps {
   onBackToHome: () => void;
   onStartStudy: () => void;
   onStartPractice: () => void;
-  onOpenRevision?: () => void;
   progress: ReturnType<typeof useStudyProgress>;
   favourites: FavouritesApi;
 }
@@ -42,7 +38,6 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
   onBackToHome,
   onStartStudy,
   onStartPractice,
-  onOpenRevision,
   progress,
   favourites
 }) => {
@@ -68,8 +63,6 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
   const pluralNoun = isPhrase ? 'phrases' : isPrep || isGroupVerb || isOneWord ? 'entries' : 'words';
   const owsCardCount = Math.ceil(displayedWordCount / 5);
   const foreignMeta = sourceId === 'foreign' ? getForeignSetMeta(setNumber) : undefined;
-  const gvSetMeta = isGroupVerb && !isFavouritesSet ? getGroupVerbSetMeta(setNumber) : undefined;
-  const gvLetterMeta = gvSetMeta ? getGroupVerbLetterMeta(gvSetMeta.letter) : undefined;
 
   if (error) {
     return (
@@ -326,59 +319,6 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
             </div>
           </div>
         </div>
-
-        {/* Quick Recap tile for single-set Phrasal Verb letters */}
-        {isGroupVerb &&
-          !isFavouritesSet &&
-          onOpenRevision &&
-          gvLetterMeta &&
-          gvLetterMeta.revisionCardCount > 0 && (
-            <div className="home-set-grid" style={{ marginTop: '4px' }}>
-              <div
-                onClick={onOpenRevision}
-                role="button"
-                tabIndex={0}
-                onKeyDown={(e) => {
-                  if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    onOpenRevision();
-                  }
-                }}
-                style={{
-                  backgroundColor: '#eef2ff',
-                  border: '1px solid #a5b4fc',
-                  borderRadius: 'var(--radius-md)',
-                  padding: '14px 12px',
-                  cursor: 'pointer',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  gap: '8px',
-                  transition: 'all 0.15s ease',
-                  boxShadow: 'var(--shadow-sm)'
-                }}
-                onMouseEnter={(e) => {
-                  prefetchSourceWords('groupverbs');
-                  e.currentTarget.style.borderColor = '#4f46e5';
-                  e.currentTarget.style.transform = 'translateY(-1px)';
-                }}
-                onTouchStart={() => prefetchSourceWords('groupverbs')}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.borderColor = '#a5b4fc';
-                  e.currentTarget.style.transform = 'none';
-                }}
-              >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                  <Layers size={15} color="#4f46e5" />
-                  <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#312e81' }}>
-                    Quick Recap
-                  </span>
-                </div>
-                <div style={{ fontSize: '0.78rem', color: '#4338ca' }}>
-                  {gvLetterMeta.revisionFamilyCount} {gvLetterMeta.revisionFamilyCount === 1 ? 'group' : 'groups'}
-                </div>
-              </div>
-            </div>
-          )}
 
         {/* Word preview list within set */}
         <div style={{ marginTop: '16px', borderTop: '1px solid #e2e8f0', paddingTop: '16px' }}>

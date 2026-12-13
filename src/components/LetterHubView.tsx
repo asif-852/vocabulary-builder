@@ -581,9 +581,10 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
         );
       })}
 
-      {/* Quick Recap Tile for Phrasal Verbs (placed after all tiers) */}
+      {/* Quick Recap Tile for Phrasal Verbs (tiered letters only, placed after all tiers) */}
       {isGroupVerb &&
         onOpenRevision &&
+        meta.totalTiers > 1 &&
         'revisionFamilyCount' in meta &&
         meta.revisionCardCount > 0 && (
           <section style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>

@@ -165,24 +165,13 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
     }
   }, []);
 
-  const handleToggleRowReveal = useCallback(
+  const handleRevealRow = useCallback(
     (wordId: string) => {
-      if (cardWords.length === 0) return;
-      if (explanationOn) {
-        // Flip master switch off and keep every other row on this card revealed
-        const others = new Set(cardWords.filter(w => w.id !== wordId).map(w => w.id));
-        setExplanationOn(false);
-        persistExplanationPref(false);
-        setRevealedRowIds(others);
-        return;
-      }
+      if (cardWords.length === 0 || explanationOn) return;
 
       setRevealedRowIds(prev => {
+        if (prev.has(wordId)) return prev;
         const next = new Set(prev);
-        if (next.has(wordId)) {
-          next.delete(wordId);
-          return next;
-        }
         next.add(wordId);
         if (cardWords.every(w => next.has(w.id))) {
           setExplanationOn(true);
@@ -252,14 +241,14 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
         const idx = parseInt(e.key, 10) - 1;
         if (idx < cardWords.length) {
           e.preventDefault();
-          handleToggleRowReveal(cardWords[idx].id);
+          handleRevealRow(cardWords[idx].id);
         }
       }
     };
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [toggleExplanation, handleNext, handlePrev, handleToggleRowReveal, cardWords]);
+  }, [toggleExplanation, handleNext, handlePrev, handleRevealRow, cardWords]);
 
   if (words.length === 0 || cardWords.length === 0) {
     return (
@@ -349,7 +338,7 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
               <div
                 key={w.id}
                 className={`ows-row ${!revealed ? 'is-clickable' : ''}`}
-                onClick={!revealed ? () => handleToggleRowReveal(w.id) : undefined}
+                onClick={!revealed ? () => handleRevealRow(w.id) : undefined}
               >
                 <span className="ows-num" aria-hidden="true">
                   {idx + 1}
@@ -373,7 +362,7 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
                         aria-hidden={revealed}
                       >
                         <Eye size={13} />
-                        <span>Hidden · tap eye to reveal word</span>
+                        <span>Hidden</span>
                       </div>
                     </div>
                   ) : (
@@ -406,27 +395,13 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
                         aria-hidden={revealed}
                       >
                         <Eye size={13} />
-                        <span>Hidden · tap eye to reveal meaning</span>
+                        <span>Hidden</span>
                       </div>
                     </div>
                   )}
                 </div>
 
                 <div className="ows-row-actions">
-                  <button
-                    type="button"
-                    className={`ows-eye-btn ${revealed ? 'revealed' : ''}`}
-                    aria-pressed={revealed}
-                    aria-label={revealed ? `Hide ${w.word}` : `Reveal entry ${idx + 1}`}
-                    title={revealed ? `Hide row (${idx + 1})` : `Reveal row (${idx + 1})`}
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      handleToggleRowReveal(w.id);
-                    }}
-                  >
-                    {revealed ? <Eye size={15} /> : <EyeOff size={15} />}
-                  </button>
-
                   <button
                     type="button"
                     className={`ows-star-btn ${isFav ? 'starred' : ''}`}
