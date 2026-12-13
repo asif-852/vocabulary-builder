@@ -1,12 +1,14 @@
 import React, { useEffect, useRef } from 'react';
-import { VocabSourceId } from '../data/vocabSchema';
+import { AppUniverse, VocabSourceId } from '../data/vocabSchema';
 import {
+  BANGLA_SIDEBAR_ITEMS,
   SIDEBAR_SECTIONS,
   SOURCES_INFO,
   getGroupVerbLetterWordIds,
   getIdiomLetterWordIds,
   getOneWordGenreWordIds,
   getPrepositionLetterWordIds,
+  getSomoccharitoBucketWordIds,
   getSourceSetsMeta,
   getSourceWordIds
 } from '../data/catalog';
@@ -18,6 +20,7 @@ import {
 import { PREPOSITIONS_LETTERS_META } from '../data/prepositionsMeta';
 import { GROUPVERBS_LETTERS_META } from '../data/groupVerbsMeta';
 import { ONEWORD_GENRES_META } from '../data/oneWordMeta';
+import { SOMOCCHARITO_BUCKETS_META } from '../data/somoccharitoMeta';
 import { prefetchSourceWords } from '../data/index';
 import { getFavouriteSetCount } from '../data/favourites';
 import { useStudyProgress } from '../hooks/useStudyProgress';
@@ -26,10 +29,14 @@ import { BackupControls } from './BackupControls';
 import { RotateCcw, CheckCircle2, Lock, X, BookOpen, Star } from 'lucide-react';
 
 interface HomeViewProps {
+  universe: AppUniverse;
   activeSource: VocabSourceId;
   onSelectSource: (sourceId: VocabSourceId) => void;
   onSelectSet: (sourceId: VocabSourceId, setNumber: number) => void;
-  onSelectLetter: (sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword', letter: string) => void;
+  onSelectLetter: (
+    sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'somoccharito',
+    letter: string
+  ) => void;
   onOpenFavourites: (sourceId: VocabSourceId) => void;
   progress: ReturnType<typeof useStudyProgress>;
   favourites: FavouritesApi;
@@ -38,6 +45,7 @@ interface HomeViewProps {
 }
 
 export const HomeView: React.FC<HomeViewProps> = ({
+  universe,
   activeSource,
   onSelectSource,
   onSelectSet,
@@ -134,7 +142,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
   const info = SOURCES_INFO[activeTab];
   const sets =
-    activeTab === 'idioms' || activeTab === 'prepositions' || activeTab === 'groupverbs' || activeTab === 'oneword'
+    activeTab === 'idioms' ||
+    activeTab === 'prepositions' ||
+    activeTab === 'groupverbs' ||
+    activeTab === 'oneword' ||
+    activeTab === 'somoccharito'
       ? []
       : getSourceSetsMeta(activeTab);
   const idiomsReadyIds = getSourceWordIds('idioms');
@@ -193,43 +205,92 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </button>
         </div>
 
-        {SIDEBAR_SECTIONS.map((section, idx) => (
-          <React.Fragment key={section.label}>
-            <div
-              className="sidebar-section-label"
-              style={idx > 0 ? { marginTop: '8px' } : undefined}
-            >
-              {section.label}
+        {universe === 'bangla' ? (
+          <>
+            <div className="sidebar-section-label bangla-text">
+              বাংলা বিরচন
             </div>
 
-            <nav className="sidebar-source-list" aria-label={section.label}>
-              {section.sources.map(src => {
-                const srcInfo = SOURCES_INFO[src];
-                const isSelected = activeTab === src;
-                const srcProg = src === 'idioms' ? combinedPhraseProg : progress.getSourceProgress(src);
-                const totalDisplay = src === 'idioms' ? combinedPhraseProg.totalCount : srcInfo.totalWords;
+            <nav className="sidebar-source-list" aria-label="Bangla Birochon">
+              {BANGLA_SIDEBAR_ITEMS.map(item => {
+                if (!item.ready || !item.sourceId) {
+                  return (
+                    <button
+                      key={item.id}
+                      type="button"
+                      disabled
+                      className="sidebar-source-btn is-soon"
+                      title="Coming soon"
+                    >
+                      <span className="sidebar-source-name bangla-text">{item.titleBn}</span>
+                      <span className="sidebar-soon-badge">Soon</span>
+                    </button>
+                  );
+                }
+
+                const srcInfo = SOURCES_INFO[item.sourceId];
+                const isSelected = activeTab === item.sourceId;
+                const srcProg = progress.getSourceProgress(item.sourceId);
 
                 return (
                   <button
-                    key={src}
+                    key={item.id}
                     type="button"
                     className={`sidebar-source-btn ${isSelected ? 'active' : ''}`}
                     aria-current={isSelected ? 'page' : undefined}
                     onClick={() => {
-                      onSelectSource(src);
+                      onSelectSource(item.sourceId!);
                       onCloseDrawer();
                     }}
                   >
-                    <span className="sidebar-source-name">{srcInfo.shortTitle}</span>
+                    <span className="sidebar-source-name bangla-text">{item.titleBn}</span>
                     <span className="sidebar-source-count">
-                      {srcProg.studiedCount}/{totalDisplay}
+                      {srcProg.studiedCount}/{srcInfo.totalWords}
                     </span>
                   </button>
                 );
               })}
             </nav>
-          </React.Fragment>
-        ))}
+          </>
+        ) : (
+          SIDEBAR_SECTIONS.map((section, idx) => (
+            <React.Fragment key={section.label}>
+              <div
+                className="sidebar-section-label"
+                style={idx > 0 ? { marginTop: '8px' } : undefined}
+              >
+                {section.label}
+              </div>
+
+              <nav className="sidebar-source-list" aria-label={section.label}>
+                {section.sources.map(src => {
+                  const srcInfo = SOURCES_INFO[src];
+                  const isSelected = activeTab === src;
+                  const srcProg = src === 'idioms' ? combinedPhraseProg : progress.getSourceProgress(src);
+                  const totalDisplay = src === 'idioms' ? combinedPhraseProg.totalCount : srcInfo.totalWords;
+
+                  return (
+                    <button
+                      key={src}
+                      type="button"
+                      className={`sidebar-source-btn ${isSelected ? 'active' : ''}`}
+                      aria-current={isSelected ? 'page' : undefined}
+                      onClick={() => {
+                        onSelectSource(src);
+                        onCloseDrawer();
+                      }}
+                    >
+                      <span className="sidebar-source-name">{srcInfo.shortTitle}</span>
+                      <span className="sidebar-source-count">
+                        {srcProg.studiedCount}/{totalDisplay}
+                      </span>
+                    </button>
+                  );
+                })}
+              </nav>
+            </React.Fragment>
+          ))
+        )}
 
         {/* Local Storage Info Card */}
         <div className="storage-info-card">
@@ -278,7 +339,15 @@ export const HomeView: React.FC<HomeViewProps> = ({
             gap: '12px'
           }}>
             <div>
-              <h2 style={{ fontSize: '1.25rem', fontWeight: 700, color: 'var(--text-primary)' }}>
+              <h2
+                className={activeTab === 'somoccharito' ? 'bangla-text' : undefined}
+                style={{
+                  fontSize: activeTab === 'somoccharito' ? '1.52rem' : '1.25rem',
+                  fontWeight: 700,
+                  color: 'var(--text-primary)',
+                  lineHeight: activeTab === 'somoccharito' ? 1.3 : undefined
+                }}
+              >
                 {info.title}
               </h2>
               <p style={{ fontSize: '0.875rem', color: 'var(--text-muted)', marginTop: '2px' }}>
@@ -319,6 +388,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 Study Progress: <strong>{sourceProg.studiedCount}</strong> / {sourceProg.totalCount}{' '}
                 {activeTab === 'idioms'
                   ? 'phrases'
+                  : activeTab === 'somoccharito'
+                  ? 'pairs'
                   : activeTab === 'prepositions' || activeTab === 'groupverbs' || activeTab === 'oneword'
                   ? 'entries'
                   : 'words'}
@@ -895,6 +966,135 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     {favCount > 0
                       ? `${favCount} ${favCount === 1 ? 'entry' : 'entries'} · ${favSets} set${favSets === 1 ? '' : 's'}`
                       : 'No entries yet · Tap ☆ on a row'}
+                  </div>
+                </div>
+              </div>
+            );
+          })()
+        ) : activeTab === 'somoccharito' ? (
+          (() => {
+            const favCount = favourites.getFavouriteCount('somoccharito');
+            const favSets = getFavouriteSetCount(favCount);
+
+            return (
+              <div className="home-genre-grid">
+                {SOMOCCHARITO_BUCKETS_META.map(b => {
+                  const bucketWordIds = getSomoccharitoBucketWordIds(b.bucketId);
+                  const bucketProg = progress.getIdsProgress(bucketWordIds);
+
+                  return (
+                    <div
+                      key={b.bucketId}
+                      onClick={() => onSelectLetter('somoccharito', b.bucketId)}
+                      onMouseEnter={warmSource}
+                      onTouchStart={warmSource}
+                      style={{
+                        backgroundColor: '#ffffff',
+                        border: bucketProg.status === 'completed'
+                          ? '1px solid #86efac'
+                          : '1px solid var(--border-color)',
+                        borderRadius: 'var(--radius-md)',
+                        padding: '14px 12px',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '8px',
+                        transition: 'all 0.15s ease',
+                        boxShadow: 'var(--shadow-sm)',
+                        minWidth: 0
+                      }}
+                      onMouseOver={(e) => {
+                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
+                        e.currentTarget.style.transform = 'translateY(-1px)';
+                      }}
+                      onMouseOut={(e) => {
+                        e.currentTarget.style.borderColor = bucketProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
+                        e.currentTarget.style.transform = 'none';
+                      }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
+                        <span style={{
+                          fontSize: '0.7rem',
+                          fontWeight: 700,
+                          textTransform: 'uppercase',
+                          letterSpacing: '0.05em',
+                          color: 'var(--text-muted)'
+                        }}>
+                          Group {b.order}
+                        </span>
+                        {bucketProg.status === 'completed' && (
+                          <CheckCircle2 size={16} color="var(--success)" />
+                        )}
+                      </div>
+
+                      <div
+                        className="bangla-text"
+                        style={{ fontWeight: 700, fontSize: '1.16rem', color: 'var(--text-primary)', lineHeight: 1.35 }}
+                      >
+                        {b.displayLabel}
+                      </div>
+
+                      <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                        {b.totalWords} pairs · {b.totalSets} sets
+                      </div>
+
+                      <div style={{ marginTop: 'auto' }}>
+                        {bucketProg.status === 'completed' && (
+                          <span className="status-badge completed">
+                            Completed ({bucketProg.studiedCount}/{bucketProg.totalCount})
+                          </span>
+                        )}
+                        {bucketProg.status === 'in_progress' && (
+                          <span className="status-badge in-progress">
+                            In progress ({bucketProg.studiedCount}/{bucketProg.totalCount})
+                          </span>
+                        )}
+                        {bucketProg.status === 'not_started' && (
+                          <span className="status-badge not-started">
+                            Not started ({b.totalWords})
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+
+                <div
+                  onClick={() => onOpenFavourites('somoccharito')}
+                  style={{
+                    backgroundColor: '#fffbeb',
+                    border: '1px solid #fcd34d',
+                    borderRadius: 'var(--radius-md)',
+                    padding: '14px 12px',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '8px',
+                    transition: 'all 0.15s ease',
+                    boxShadow: 'var(--shadow-sm)',
+                    minWidth: 0
+                  }}
+                  onMouseEnter={(e) => {
+                    warmSource();
+                    e.currentTarget.style.borderColor = '#f59e0b';
+                    e.currentTarget.style.transform = 'translateY(-1px)';
+                  }}
+                  onTouchStart={warmSource}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.borderColor = '#fcd34d';
+                    e.currentTarget.style.transform = 'none';
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                    <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
+                      Favourite Pairs
+                    </span>
+                  </div>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e', marginTop: 'auto' }}>
+                    {favCount > 0
+                      ? `${favCount} ${favCount === 1 ? 'pair' : 'pairs'} · ${favSets} set${favSets === 1 ? '' : 's'}`
+                      : 'No pairs yet · Tap ☆ on a row'}
                   </div>
                 </div>
               </div>

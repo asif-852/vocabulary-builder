@@ -1,5 +1,12 @@
 import { VocabWord, VocabSet, VocabSourceId, PhraseGrammarRole } from './vocabSchema';
-import { SOURCES_INFO, isPhraseSource, isPrepositionSource, isGroupVerbSource, isOneWordSource } from './catalog';
+import {
+  SOURCES_INFO,
+  isPhraseSource,
+  isPrepositionSource,
+  isGroupVerbSource,
+  isOneWordSource,
+  isSomoccharitoSource
+} from './catalog';
 import { FAV_SET_SIZE, sortFavouriteWords } from './favourites';
 import gre333Url from './gre333.json?url';
 import wordsmart1Url from './wordsmart1.json?url';
@@ -9,6 +16,7 @@ import foreignUrl from './foreign.json?url';
 import prepositionsUrl from './prepositions.json?url';
 import groupverbsUrl from './groupverbs.json?url';
 import onewordUrl from './oneword.json?url';
+import somoccharitoUrl from './somoccharito.json?url';
 
 export { SOURCES_INFO };
 
@@ -20,10 +28,21 @@ const SOURCE_URLS: Record<VocabSourceId, string> = {
   foreign: foreignUrl,
   prepositions: prepositionsUrl,
   groupverbs: groupverbsUrl,
-  oneword: onewordUrl
+  oneword: onewordUrl,
+  somoccharito: somoccharitoUrl
 };
 
-const ALL_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2', 'idioms', 'foreign', 'prepositions', 'groupverbs', 'oneword'];
+const ALL_SOURCES: VocabSourceId[] = [
+  'gre333',
+  'wordsmart1',
+  'wordsmart2',
+  'idioms',
+  'foreign',
+  'prepositions',
+  'groupverbs',
+  'oneword',
+  'somoccharito'
+];
 const VOCAB_BOOK_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2'];
 
 const sourceCache: Partial<Record<VocabSourceId, VocabWord[]>> = {};
@@ -131,7 +150,15 @@ export function wordsNeedAllCorporaForMeaning(
   setWords: VocabWord[],
   count = 3
 ): boolean {
-  if (isPhraseSource(sourceId) || isPrepositionSource(sourceId) || isGroupVerbSource(sourceId) || isOneWordSource(sourceId)) return false;
+  if (
+    isPhraseSource(sourceId) ||
+    isPrepositionSource(sourceId) ||
+    isGroupVerbSource(sourceId) ||
+    isOneWordSource(sourceId) ||
+    isSomoccharitoSource(sourceId)
+  ) {
+    return false;
+  }
   const corpus = getSourceWords(sourceId);
   if (corpus.length === 0 || setWords.length === 0) return false;
   return setWords.some(targetWord => {

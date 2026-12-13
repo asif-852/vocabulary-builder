@@ -80,7 +80,12 @@ export const MissedWordsPanel: React.FC<MissedWordsPanelProps> = ({
               }}
             >
               <div style={{ minWidth: 0 }}>
-                <strong style={{ color: 'var(--text-primary)' }}>{w.word}</strong>{' '}
+                <strong
+                  className={/[\u0980-\u09FF]/.test(w.word) ? 'bangla-text' : undefined}
+                  style={{ color: 'var(--text-primary)' }}
+                >
+                  {w.word}
+                </strong>{' '}
                 <span className="bangla-text" style={{ color: 'var(--text-muted)', fontSize: '0.85rem' }}>
                   {w.meaningBn}
                 </span>

@@ -1,6 +1,31 @@
-export type VocabSourceId = 'gre333' | 'wordsmart1' | 'wordsmart2' | 'idioms' | 'foreign' | 'prepositions' | 'groupverbs' | 'oneword';
+export type AppUniverse = 'english' | 'bangla';
 
-export type PracticeModeId = 'meaning' | 'sentence' | 'multi_synonym' | 'single_synonym' | 'single_antonym';
+export type BanglaSectionId =
+  | 'bagdhara'
+  | 'ekkothay'
+  | 'somarthok'
+  | 'biporit'
+  | 'shobdartho'
+  | 'somoccharito';
+
+export type VocabSourceId =
+  | 'gre333'
+  | 'wordsmart1'
+  | 'wordsmart2'
+  | 'idioms'
+  | 'foreign'
+  | 'prepositions'
+  | 'groupverbs'
+  | 'oneword'
+  | 'somoccharito';
+
+export type PracticeModeId =
+  | 'meaning'
+  | 'sentence'
+  | 'multi_synonym'
+  | 'single_synonym'
+  | 'single_antonym'
+  | 'bangla_mcq';
 
 export type IdiomTier = 1 | 2 | 3;
 
@@ -14,6 +39,17 @@ export interface ExampleSentence {
 export interface GroupVerbSecondaryMeaning {
   meaningEn: string;
   meaningBn: string;
+}
+
+export interface ConfusableTwinItem {
+  word: string;
+  parts: [string, string, string];
+  meaningBn: string;
+}
+
+export interface ConfusablePairData {
+  first: ConfusableTwinItem;
+  second: ConfusableTwinItem;
 }
 
 export interface SentenceCompletionQuestion {
@@ -54,6 +90,8 @@ export interface VocabWord {
   tier?: IdiomTier;           // 1 | 2 | 3 (for idioms, groupverbs & oneword)
   tierSetNumber?: number;     // 1-based set index within letter/genre tier
   letterSetNumber?: number;   // 1-based set index within letter group (for prepositions)
+  bucketId?: string;          // Letter bucket ID for Bangla Birochon sections
+  bucketSetNumber?: number;   // 1-based set index within Bangla letter bucket
   pattern?: string;           // e.g., "Accuse (sb) {{of}} (sth)" (for prepositions)
   disambiguator?: string;     // Optional short cue shown in Explanation OFF when headword+slot collide
   relatedForms?: string[];    // Optional 1-line notes, e.g. ["Compare: Abhorrent to (sb) (adj.)"]
@@ -66,6 +104,7 @@ export interface VocabWord {
   sentenceCompletion?: SentenceCompletionQuestion; // Sentence completion question (vocab books, prepositions & groupverbs)
   sentenceCompletions?: SentenceCompletionQuestion[]; // One question per sense for multi-meaning group verbs
   multiSynonyms?: MultiSynonymData; // High-caliber multi-synonym question options (vocab books)
+  confusablePair?: ConfusablePairData; // Twin confusable Bengali pair data
 }
 
 export interface VocabSet {

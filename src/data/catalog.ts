@@ -1,4 +1,11 @@
-import { IdiomTier, PracticeModeId, SentenceCompletionQuestion, VocabSourceId, VocabWord } from './vocabSchema';
+import {
+  BanglaSectionId,
+  IdiomTier,
+  PracticeModeId,
+  SentenceCompletionQuestion,
+  VocabSourceId,
+  VocabWord
+} from './vocabSchema';
 import {
   FOREIGN_SETS_META,
   FOREIGN_TOTAL_WORDS,
@@ -30,6 +37,13 @@ import {
   OneWordGenreMeta,
   OneWordSetMeta
 } from './oneWordMeta';
+import {
+  SOMOCCHARITO_BUCKETS_META,
+  SOMOCCHARITO_SETS_META,
+  SOMOCCHARITO_TOTAL_WORDS,
+  SomoccharitoBucketMeta,
+  SomoccharitoSetMeta
+} from './somoccharitoMeta';
 
 export interface SourceInfo {
   id: VocabSourceId;
@@ -55,6 +69,22 @@ export const SIDEBAR_SECTIONS: { label: string; sources: VocabSourceId[] }[] = [
   { label: 'Expressions & Usage', sources: ['idioms', 'prepositions', 'groupverbs', 'oneword'] }
 ];
 
+export interface BanglaSidebarItem {
+  id: BanglaSectionId;
+  titleBn: string;
+  ready: boolean;
+  sourceId?: VocabSourceId;
+}
+
+export const BANGLA_SIDEBAR_ITEMS: BanglaSidebarItem[] = [
+  { id: 'bagdhara', titleBn: 'বাগধারা', ready: false },
+  { id: 'ekkothay', titleBn: 'এক কথায় প্রকাশ', ready: false },
+  { id: 'somarthok', titleBn: 'সমার্থক শব্দ', ready: false },
+  { id: 'biporit', titleBn: 'বিপরীত শব্দ', ready: false },
+  { id: 'shobdartho', titleBn: 'শব্দার্থ', ready: false },
+  { id: 'somoccharito', titleBn: 'সমোচ্চারিত শব্দ', ready: true, sourceId: 'somoccharito' }
+];
+
 export const SIDEBAR_SOURCES: VocabSourceId[] = SIDEBAR_SECTIONS.flatMap(s => s.sources);
 
 export function isPhraseSource(sourceId: VocabSourceId): boolean {
@@ -73,7 +103,16 @@ export function isOneWordSource(sourceId: VocabSourceId): boolean {
   return sourceId === 'oneword';
 }
 
+export function isSomoccharitoSource(sourceId: VocabSourceId): boolean {
+  return sourceId === 'somoccharito';
+}
+
+export function isBanglaSource(sourceId: VocabSourceId): boolean {
+  return sourceId === 'somoccharito';
+}
+
 export function getSourcePracticeModes(sourceId: VocabSourceId): PracticeModeId[] {
+  if (isSomoccharitoSource(sourceId)) return ['bangla_mcq'];
   if (isPhraseSource(sourceId)) return ['meaning'];
   if (isPrepositionSource(sourceId) || isGroupVerbSource(sourceId) || isOneWordSource(sourceId)) return ['sentence'];
   return ['meaning', 'sentence', 'multi_synonym', 'single_synonym', 'single_antonym'];
@@ -159,12 +198,26 @@ export const SOURCES_INFO: Record<VocabSourceId, SourceInfo> = {
     wordsPerSet: 25,
     lastSetWords: ONEWORD_SETS_META[ONEWORD_SETS_META.length - 1]?.wordCount ?? 0,
     description: 'Thematic single-word substitutions'
+  },
+  somoccharito: {
+    id: 'somoccharito',
+    title: 'সমোচ্চারিত ভিন্নার্থক শব্দ',
+    shortTitle: 'সমোচ্চারিত শব্দ',
+    totalWords: SOMOCCHARITO_TOTAL_WORDS,
+    totalSets: SOMOCCHARITO_SETS_META.length,
+    wordsPerSet: 20,
+    lastSetWords: SOMOCCHARITO_SETS_META[SOMOCCHARITO_SETS_META.length - 1]?.wordCount ?? 0,
+    description: 'Confusable Bengali word pairs'
   }
 };
 
 function formatWordId(sourceId: VocabSourceId, indexInSource: number): string {
   const padWidth =
-    sourceId === 'idioms' || sourceId === 'prepositions' || sourceId === 'groupverbs' || sourceId === 'oneword'
+    sourceId === 'idioms' ||
+    sourceId === 'prepositions' ||
+    sourceId === 'groupverbs' ||
+    sourceId === 'oneword' ||
+    sourceId === 'somoccharito'
       ? 4
       : 3;
   return `${sourceId}-${String(indexInSource).padStart(padWidth, '0')}`;
@@ -238,6 +291,20 @@ export function getOneWordTierWordIds(genreId: string, tier: IdiomTier): string[
   return tMeta.sets.flatMap(s => s.wordIds);
 }
 
+export function getSomoccharitoBucketMeta(bucketId: string): SomoccharitoBucketMeta | undefined {
+  return SOMOCCHARITO_BUCKETS_META.find(b => b.bucketId === bucketId);
+}
+
+export function getSomoccharitoSetMeta(setNumber: number): SomoccharitoSetMeta | undefined {
+  return SOMOCCHARITO_SETS_META.find(s => s.setNumber === setNumber);
+}
+
+export function getSomoccharitoBucketWordIds(bucketId: string): string[] {
+  const meta = getSomoccharitoBucketMeta(bucketId);
+  if (!meta) return [];
+  return meta.sets.flatMap(s => s.wordIds);
+}
+
 export function getWordSentenceQuestions(word: VocabWord): SentenceCompletionQuestion[] {
   if (word.sentenceCompletions && word.sentenceCompletions.length > 0) {
     return word.sentenceCompletions;
@@ -301,6 +368,13 @@ export function formatSourceSetLabel(sourceId: VocabSourceId, setNumber: number,
     }
     return `${genreMeta.shortTitle} | Tier ${setMeta.tier} | Set ${setMeta.tierSetNumber}`;
   }
+  if (sourceId === 'somoccharito') {
+    const setMeta = getSomoccharitoSetMeta(setNumber);
+    if (!setMeta) return `Set ${setNumber}`;
+    const bucketMeta = getSomoccharitoBucketMeta(setMeta.bucketId);
+    if (!bucketMeta) return `Set ${setNumber}`;
+    return `${bucketMeta.displayLabel} | Set ${setMeta.bucketSetNumber}`;
+  }
   return `Set ${setNumber}`;
 }
 
@@ -351,6 +425,17 @@ export function getSetWordRange(sourceId: VocabSourceId, setNumber: number): Voc
   }
   if (sourceId === 'oneword') {
     const meta = getOneWordSetMeta(setNumber);
+    if (!meta) return { sourceId, setNumber, wordCount: 0, startWordIndex: 0, endWordIndex: 0 };
+    return {
+      sourceId,
+      setNumber,
+      wordCount: meta.wordCount,
+      startWordIndex: meta.startWordIndex,
+      endWordIndex: meta.endWordIndex
+    };
+  }
+  if (sourceId === 'somoccharito') {
+    const meta = getSomoccharitoSetMeta(setNumber);
     if (!meta) return { sourceId, setNumber, wordCount: 0, startWordIndex: 0, endWordIndex: 0 };
     return {
       sourceId,
@@ -417,6 +502,15 @@ export function getSourceSetsMeta(sourceId: VocabSourceId): VocabSetMeta[] {
       endWordIndex: m.endWordIndex
     }));
   }
+  if (sourceId === 'somoccharito') {
+    return SOMOCCHARITO_SETS_META.map(m => ({
+      sourceId,
+      setNumber: m.setNumber,
+      wordCount: m.wordCount,
+      startWordIndex: m.startWordIndex,
+      endWordIndex: m.endWordIndex
+    }));
+  }
 
   const info = SOURCES_INFO[sourceId];
   const sets: VocabSetMeta[] = [];
@@ -441,6 +535,9 @@ export function getSetWordIds(sourceId: VocabSourceId, setNumber: number): strin
   }
   if (sourceId === 'oneword') {
     return getOneWordSetMeta(setNumber)?.wordIds ?? [];
+  }
+  if (sourceId === 'somoccharito') {
+    return getSomoccharitoSetMeta(setNumber)?.wordIds ?? [];
   }
 
   const { startWordIndex, endWordIndex, wordCount } = getSetWordRange(sourceId, setNumber);
@@ -467,6 +564,9 @@ export function getSourceWordIds(sourceId: VocabSourceId): string[] {
   }
   if (sourceId === 'oneword') {
     return ONEWORD_SETS_META.flatMap(s => s.wordIds);
+  }
+  if (sourceId === 'somoccharito') {
+    return SOMOCCHARITO_SETS_META.flatMap(s => s.wordIds);
   }
 
   const { totalWords } = SOURCES_INFO[sourceId];

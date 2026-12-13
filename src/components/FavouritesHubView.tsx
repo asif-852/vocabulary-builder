@@ -6,7 +6,8 @@ import {
   isGroupVerbSource,
   isOneWordSource,
   isPhraseSource,
-  isPrepositionSource
+  isPrepositionSource,
+  isSomoccharitoSource
 } from '../data/catalog';
 import {
   FAV_SET_SIZE,
@@ -35,6 +36,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
   const isPrep = isPrepositionSource(sourceId);
   const isGroupVerb = isGroupVerbSource(sourceId);
   const isOneWord = isOneWordSource(sourceId);
+  const isSomoccharito = isSomoccharitoSource(sourceId);
   const favLabel =
     sourceId === 'idioms'
       ? 'Favourite Idioms'
@@ -46,6 +48,8 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
       ? 'Favourite Phrasal Verbs'
       : sourceId === 'oneword'
       ? 'Favourite Substitutions'
+      : sourceId === 'somoccharito'
+      ? 'Favourite Pairs'
       : 'Favourite Words';
   const backLabel = isPhrase
     ? 'Back to Idioms & Phrases'
@@ -55,9 +59,11 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
     ? 'Back to Phrasal Verbs'
     : isOneWord
     ? 'Back to One Word Substitution'
+    : isSomoccharito
+    ? 'Back to সমোচ্চারিত শব্দ'
     : 'Back to Set List';
-  const singularNoun = isPhrase ? 'phrase' : isPrep || isGroupVerb || isOneWord ? 'entry' : 'word';
-  const pluralNoun = isPhrase ? 'phrases' : isPrep || isGroupVerb || isOneWord ? 'entries' : 'words';
+  const singularNoun = isPhrase ? 'phrase' : isSomoccharito ? 'pair' : isPrep || isGroupVerb || isOneWord ? 'entry' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : isSomoccharito ? 'pairs' : isPrep || isGroupVerb || isOneWord ? 'entries' : 'words';
   const favIds = favourites.getSourceFavouriteIds(sourceId);
   const count = favIds.length;
   const setCount = getFavouriteSetCount(count);
@@ -116,7 +122,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
         >
           <ArrowLeft size={16} />
-          <span>{backLabel}</span>
+          <span className={isSomoccharito ? 'bangla-text' : undefined}>{backLabel}</span>
         </button>
       </div>
 
@@ -144,6 +150,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
         >
           <div>
             <div
+              className={isSomoccharito ? 'bangla-text' : undefined}
               style={{
                 fontSize: '0.85rem',
                 color: 'var(--text-muted)',
@@ -203,6 +210,8 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
             ? 'Keep tricky or frequently missed phrasal verbs here for focused review. Each set works with Study cards and Sentence Completion practice mode.'
             : isOneWord
             ? 'Keep tricky or frequently missed substitutions here for focused review. Each set works with 5-entry Study cards and One Word Substitution MCQs.'
+            : isSomoccharito
+            ? 'Keep tricky or frequently missed confusable pairs here for focused review. Each set works with 5-pair Study cards and Confusable Pairs MCQ.'
             : 'Keep tricky or frequently missed words here for focused review. Each set works with Study cards and all 5 practice modes.'}
         </p>
       </div>
@@ -281,12 +290,14 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
 
                 {rangeText && (
                   <div
+                    className={isSomoccharito ? 'bangla-text' : undefined}
                     style={{
                       fontSize: '0.78rem',
                       color: 'var(--text-muted)',
                       whiteSpace: 'nowrap',
                       overflow: 'hidden',
-                      textOverflow: 'ellipsis'
+                      textOverflow: 'ellipsis',
+                      ...(isSomoccharito ? { padding: '2px 2px 2px 5px', margin: '-2px 0 -2px -5px' } : {})
                     }}
                     title={rangeText}
                   >

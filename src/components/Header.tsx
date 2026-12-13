@@ -1,11 +1,14 @@
-import React, { useEffect } from 'react';
-import { BookOpen, Menu } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
+import { BookOpen, Check, Menu } from 'lucide-react';
+import type { AppUniverse } from '../data/vocabSchema';
 
 interface HeaderProps {
   onGoHome?: () => void;
   showMenuButton?: boolean;
   isDrawerOpen?: boolean;
   onOpenDrawer?: () => void;
+  universe: AppUniverse;
+  onSelectUniverse: (universe: AppUniverse) => void;
 }
 
 const STUDY_BOOK_FAVICON =
@@ -15,14 +18,47 @@ export const Header: React.FC<HeaderProps> = ({
   onGoHome,
   showMenuButton = false,
   isDrawerOpen = false,
-  onOpenDrawer
+  onOpenDrawer,
+  universe,
+  onSelectUniverse
 }) => {
+  const [moreOpen, setMoreOpen] = useState(false);
+  const moreWrapRef = useRef<HTMLDivElement | null>(null);
+
   useEffect(() => {
     const link = document.querySelector<HTMLLinkElement>("link[rel*='icon']");
     if (link && link.href !== STUDY_BOOK_FAVICON) {
       link.href = STUDY_BOOK_FAVICON;
     }
   }, []);
+
+  useEffect(() => {
+    if (!moreOpen) return;
+
+    const handlePointerDown = (e: PointerEvent) => {
+      if (moreWrapRef.current && !moreWrapRef.current.contains(e.target as Node)) {
+        setMoreOpen(false);
+      }
+    };
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setMoreOpen(false);
+      }
+    };
+
+    document.addEventListener('pointerdown', handlePointerDown);
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('pointerdown', handlePointerDown);
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [moreOpen]);
+
+  const handleChooseUniverse = (nextUniverse: AppUniverse) => {
+    setMoreOpen(false);
+    onSelectUniverse(nextUniverse);
+  };
 
   return (
     <>
@@ -72,6 +108,62 @@ export const Header: React.FC<HeaderProps> = ({
             </div>
           </div>
         </div>
+
+        {/* Mobile Top-Right Triple-Square Universe Switcher */}
+        <div className="mobile-more-wrap" ref={moreWrapRef}>
+          <button
+            type="button"
+            className={`mobile-icon-btn mobile-universe-btn ${moreOpen ? 'open' : ''}`}
+            onClick={() => setMoreOpen(prev => !prev)}
+            aria-haspopup="menu"
+            aria-expanded={moreOpen}
+            aria-label="Switch language universe"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <rect x="9.75" y="3.5" width="4.5" height="4.5" rx="0.5" />
+              <rect x="9.75" y="9.75" width="4.5" height="4.5" rx="0.5" />
+              <rect x="9.75" y="16" width="4.5" height="4.5" rx="0.5" />
+            </svg>
+          </button>
+
+          {moreOpen && (
+            <div className="mobile-more-menu" role="menu" aria-label="Language universe">
+              <button
+                type="button"
+                role="menuitemradio"
+                aria-checked={universe === 'english'}
+                className={`mobile-more-item ${universe === 'english' ? 'active' : ''}`}
+                onClick={() => handleChooseUniverse('english')}
+              >
+                <div className="mobile-more-text">
+                  <span className="mobile-more-label">English</span>
+                  <span className="mobile-more-sub">Words &amp; Expressions</span>
+                </div>
+                {universe === 'english' && <Check size={15} className="mobile-more-check" />}
+              </button>
+
+              <button
+                type="button"
+                role="menuitemradio"
+                aria-checked={universe === 'bangla'}
+                className={`mobile-more-item ${universe === 'bangla' ? 'active' : ''}`}
+                onClick={() => handleChooseUniverse('bangla')}
+              >
+                <div className="mobile-more-text">
+                  <span className="mobile-more-label bangla-text">বাংলা</span>
+                  <span className="mobile-more-sub bangla-text">বিরচন</span>
+                </div>
+                {universe === 'bangla' && <Check size={15} className="mobile-more-check" />}
+              </button>
+            </div>
+          )}
+        </div>
       </header>
 
       {/* Desktop Fixed Header (shown on > 860px) */}
@@ -100,6 +192,29 @@ export const Header: React.FC<HeaderProps> = ({
                 Master high-quality vocabulary
               </p>
             </div>
+          </div>
+
+          {/* Desktop Top-Right Universe Switcher Cards */}
+          <div className="universe-cards" role="group" aria-label="Switch language universe">
+            <button
+              type="button"
+              className={`universe-card-btn ${universe === 'english' ? 'active' : ''}`}
+              aria-pressed={universe === 'english'}
+              onClick={() => handleChooseUniverse('english')}
+            >
+              <span className="universe-card-tag">EN</span>
+              <span className="universe-card-label">English</span>
+            </button>
+
+            <button
+              type="button"
+              className={`universe-card-btn ${universe === 'bangla' ? 'active' : ''}`}
+              aria-pressed={universe === 'bangla'}
+              onClick={() => handleChooseUniverse('bangla')}
+            >
+              <span className="universe-card-tag">BN</span>
+              <span className="universe-card-label bangla-text">বাংলা</span>
+            </button>
           </div>
         </div>
       </header>

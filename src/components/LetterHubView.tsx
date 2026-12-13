@@ -8,13 +8,15 @@ import {
   getOneWordGenreMeta,
   getOneWordGenreWordIds,
   getPrepositionLetterMeta,
-  getPrepositionLetterWordIds
+  getPrepositionLetterWordIds,
+  getSomoccharitoBucketMeta,
+  getSomoccharitoBucketWordIds
 } from '../data/catalog';
 import { prefetchSourceWords } from '../data/index';
 import { useStudyProgress } from '../hooks/useStudyProgress';
 
 interface LetterHubViewProps {
-  sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword';
+  sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'somoccharito';
   letter: string;
   progress: ReturnType<typeof useStudyProgress>;
   onBackToHome: () => void;
@@ -33,13 +35,189 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
   const isPrep = sourceId === 'prepositions';
   const isGroupVerb = sourceId === 'groupverbs';
   const isOneWord = sourceId === 'oneword';
+  const isSomoccharito = sourceId === 'somoccharito';
   const backLabel = isPrep
     ? 'Back to Appropriate Preposition'
     : isGroupVerb
     ? 'Back to Phrasal Verbs'
     : isOneWord
     ? 'Back to One Word Substitution'
+    : isSomoccharito
+    ? 'Back to সমোচ্চারিত শব্দ'
     : 'Back to Idioms & Phrases';
+
+  if (isSomoccharito) {
+    const meta = getSomoccharitoBucketMeta(letter);
+    if (!meta) {
+      return (
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
+          <div>
+            <button
+              type="button"
+              onClick={onBackToHome}
+              className="pill-button"
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+            >
+              <ArrowLeft size={16} />
+              <span className="bangla-text">{backLabel}</span>
+            </button>
+          </div>
+          <div style={{
+            backgroundColor: '#ffffff',
+            border: '1px solid var(--border-color)',
+            borderRadius: 'var(--radius-lg)',
+            padding: '28px 24px',
+            textAlign: 'center',
+            color: 'var(--text-secondary)'
+          }}>
+            Group not found.
+          </div>
+        </div>
+      );
+    }
+
+    const bucketWordIds = getSomoccharitoBucketWordIds(meta.bucketId);
+    const bucketProg = progress.getIdsProgress(bucketWordIds);
+
+    return (
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '22px' }}>
+        <div>
+          <button
+            type="button"
+            onClick={onBackToHome}
+            className="pill-button"
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+          >
+            <ArrowLeft size={16} />
+            <span className="bangla-text">{backLabel}</span>
+          </button>
+        </div>
+
+        {/* Bucket Header & Progress Card */}
+        <div style={{
+          backgroundColor: '#ffffff',
+          border: '1px solid var(--border-color)',
+          borderRadius: 'var(--radius-lg)',
+          padding: '22px 24px',
+          boxShadow: 'var(--shadow-sm)',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '12px'
+        }}>
+          <div>
+            <div
+              className="bangla-text"
+              style={{
+                fontSize: '0.88rem',
+                color: 'var(--text-muted)',
+                fontWeight: 600
+              }}
+            >
+              সমোচ্চারিত ভিন্নার্থক শব্দ
+            </div>
+            <h2
+              className="bangla-text"
+              style={{ fontSize: '1.75rem', fontWeight: 700, color: 'var(--text-primary)', marginTop: '4px' }}
+            >
+              বর্ণগুচ্ছ: {meta.displayLabel}
+            </h2>
+            <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
+              {meta.totalWords} {meta.totalWords === 1 ? 'pair' : 'pairs'} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
+            </p>
+          </div>
+
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.85rem', fontWeight: 500 }}>
+              <span style={{ color: 'var(--text-secondary)' }}>
+                Group Progress: <strong>{bucketProg.studiedCount}</strong> / {bucketProg.totalCount} pairs
+              </span>
+              <span style={{ color: 'var(--accent-primary)', fontWeight: 600 }}>
+                {bucketProg.percentage}%
+              </span>
+            </div>
+            <div className="progress-bar-track">
+              <div
+                className="progress-bar-fill"
+                style={{
+                  width: `${bucketProg.percentage}%`,
+                  backgroundColor: bucketProg.status === 'completed' ? 'var(--success)' : 'var(--accent-primary)'
+                }}
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* Flat Sets Grid */}
+        <div className="home-set-grid">
+          {meta.sets.map(s => {
+            const setProg = progress.getSetProgress('somoccharito', s.setNumber);
+            const cardCount = Math.ceil(s.wordCount / 5);
+            return (
+              <div
+                key={s.setNumber}
+                onClick={() => onSelectSet(s.setNumber)}
+                onMouseEnter={() => prefetchSourceWords('somoccharito')}
+                onTouchStart={() => prefetchSourceWords('somoccharito')}
+                style={{
+                  backgroundColor: '#ffffff',
+                  border: setProg.status === 'completed'
+                    ? '1px solid #86efac'
+                    : '1px solid var(--border-color)',
+                  borderRadius: 'var(--radius-md)',
+                  padding: '14px 12px',
+                  cursor: 'pointer',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '8px',
+                  transition: 'all 0.15s ease',
+                  boxShadow: 'var(--shadow-sm)'
+                }}
+                onMouseOver={(e) => {
+                  e.currentTarget.style.borderColor = 'var(--accent-primary)';
+                  e.currentTarget.style.transform = 'translateY(-1px)';
+                }}
+                onMouseOut={(e) => {
+                  e.currentTarget.style.borderColor = setProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
+                  e.currentTarget.style.transform = 'none';
+                }}
+              >
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                  <span style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-primary)' }}>
+                    Set {s.bucketSetNumber}
+                  </span>
+                  {setProg.status === 'completed' && (
+                    <CheckCircle2 size={16} color="var(--success)" />
+                  )}
+                </div>
+
+                <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                  {s.wordCount} pairs · {cardCount} cards
+                </div>
+
+                <div>
+                  {setProg.status === 'completed' && (
+                    <span className="status-badge completed">
+                      Completed ({setProg.studiedCount}/{setProg.totalCount})
+                    </span>
+                  )}
+                  {setProg.status === 'in_progress' && (
+                    <span className="status-badge in-progress">
+                      In progress ({setProg.studiedCount}/{setProg.totalCount})
+                    </span>
+                  )}
+                  {setProg.status === 'not_started' && (
+                    <span className="status-badge not-started">
+                      Not started ({s.wordCount})
+                    </span>
+                  )}
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+    );
+  }
 
   if (isPrep) {
     const meta = getPrepositionLetterMeta(letter);

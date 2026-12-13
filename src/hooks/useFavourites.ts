@@ -39,7 +39,8 @@ export function useFavourites() {
       foreign: [],
       prepositions: [],
       groupverbs: [],
-      oneword: []
+      oneword: [],
+      somoccharito: []
     };
     for (const id of favouriteWordIds) {
       const prefix = id.split('-')[0] as VocabSourceId;

@@ -10,7 +10,8 @@ import {
   isPhraseSource,
   isPrepositionSource,
   isGroupVerbSource,
-  isOneWordSource
+  isOneWordSource,
+  isSomoccharitoSource
 } from '../../data/catalog';
 import {
   loadSourceWords,
@@ -48,12 +49,13 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
   const isPrep = isPrepositionSource(sourceId);
   const isGroupVerb = isGroupVerbSource(sourceId);
   const isOneWord = isOneWordSource(sourceId);
+  const isSomoccharito = isSomoccharitoSource(sourceId);
   const { startWordIndex: startIdx, endWordIndex: endIdx, wordCount } = getSetWordRange(sourceId, setNumber);
   const isFav = favouriteWordCount !== undefined;
   const foreignMeta = sourceId === 'foreign' ? getForeignSetMeta(setNumber) : undefined;
   const gvQuestionCount = isGroupVerb && !isFav ? (getGroupVerbSetMeta(setNumber)?.questionCount ?? wordCount) : wordCount;
-  const singularNoun = isPhrase ? 'phrase' : isPrep || isGroupVerb || isOneWord ? 'entry' : 'word';
-  const pluralNoun = isPhrase ? 'phrases' : isPrep || isGroupVerb || isOneWord ? 'entries' : 'words';
+  const singularNoun = isPhrase ? 'phrase' : isSomoccharito ? 'pair' : isPrep || isGroupVerb || isOneWord ? 'entry' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : isSomoccharito ? 'pairs' : isPrep || isGroupVerb || isOneWord ? 'entries' : 'words';
   const [sourceLoadedTick, setSourceLoadedTick] = useState(0);
 
   useEffect(() => {
@@ -124,6 +126,13 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
       description: 'Pick the word most nearly opposite in meaning among 4 options, including synonym trap distractors.',
       icon: <Split size={20} color="#dc2626" />,
       badge: '4 Options (Opposite Meaning)'
+    },
+    {
+      id: 'bangla_mcq',
+      title: 'Confusable Pairs MCQ',
+      description: 'Choose the exact meaning of confusable Bengali word pairs across exam-style MCQs.',
+      icon: <FileText size={20} color="#6a4fb3" />,
+      badge: '4 Options (ক–ঘ)'
     }
   ];
 
@@ -187,11 +196,14 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
         gap: '20px'
       }}>
         <div>
-          <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600, textTransform: 'uppercase' }}>
+          <div
+            className={isSomoccharito ? 'bangla-text' : undefined}
+            style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600, textTransform: 'uppercase' }}
+          >
             {sourceInfo.title}
           </div>
           <h2 style={{ fontSize: '1.6rem', fontWeight: 700, color: 'var(--text-primary)', marginTop: '4px' }}>
-            {setLabel}: Practice Modes
+            <span className={isSomoccharito ? 'bangla-text' : undefined}>{setLabel}</span>: Practice Modes
           </h2>
           <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
             {isFav
@@ -208,6 +220,8 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
               ? `${gvQuestionCount} question${gvQuestionCount === 1 ? '' : 's'}${gvQuestionCount !== wordCount ? ` (${wordCount} ${wordCount === 1 ? singularNoun : pluralNoun})` : ''} · Test your mastery with Sentence Completion`
               : isOneWord
               ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with One Word Substitution`
+              : isSomoccharito
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with Confusable Pairs MCQ`
               : `Words ${startIdx}-${endIdx} (${wordCount} questions per mode) · Test your mastery with interactive practice drills`}
           </p>
         </div>
@@ -258,14 +272,17 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
               </p>
 
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 'auto', paddingTop: '6px' }}>
-                <span style={{
-                  fontSize: '0.725rem',
-                  fontWeight: 600,
-                  backgroundColor: 'var(--practice-bg)',
-                  color: 'var(--practice-desc)',
-                  padding: '2px 8px',
-                  borderRadius: '4px'
-                }}>
+                <span
+                  className={isSomoccharito ? 'bangla-text' : undefined}
+                  style={{
+                    fontSize: '0.725rem',
+                    fontWeight: 600,
+                    backgroundColor: 'var(--practice-bg)',
+                    color: 'var(--practice-desc)',
+                    padding: '2px 8px',
+                    borderRadius: '4px'
+                  }}
+                >
                   {m.badge}
                 </span>
                 <span style={{ fontSize: '0.825rem', fontWeight: 600, color: 'var(--practice-cta)' }}>

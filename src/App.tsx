@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useLayoutEffect, useRef } from 'react';
-import { PracticeModeId, VocabSourceId } from './data/vocabSchema';
+import { AppUniverse, PracticeModeId, VocabSourceId } from './data/vocabSchema';
 import {
   formatSourceSetLabel,
   getGroupVerbLetterMeta,
@@ -9,7 +9,10 @@ import {
   getOneWordGenreMeta,
   getOneWordSetMeta,
   getPrepositionLetterMeta,
-  getPrepositionSetMeta
+  getPrepositionSetMeta,
+  getSomoccharitoBucketMeta,
+  getSomoccharitoSetMeta,
+  isBanglaSource
 } from './data/catalog';
 import { getFavouriteSetSize } from './data/favourites';
 import { useStudyProgress } from './hooks/useStudyProgress';
@@ -27,11 +30,16 @@ import { SentenceCompletionMode } from './components/practice/SentenceCompletion
 import { MultiSynonymMode } from './components/practice/MultiSynonymMode';
 import { SingleSynonymMode } from './components/practice/SingleSynonymMode';
 import { SingleAntonymMode } from './components/practice/SingleAntonymMode';
+import { BanglaQuizMode } from './components/practice/BanglaQuizMode';
 import { scheduleBackgroundWarmup, warmSourceNow } from './warmup';
 
 type AppView =
   | { type: 'home' }
-  | { type: 'letter_hub'; sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword'; letter: string }
+  | {
+      type: 'letter_hub';
+      sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'somoccharito';
+      letter: string;
+    }
   | { type: 'fav_hub'; sourceId: VocabSourceId }
   | { type: 'set_hub'; sourceId: VocabSourceId; setNumber: number; fav?: boolean }
   | { type: 'study'; sourceId: VocabSourceId; setNumber: number; fav?: boolean }
@@ -60,10 +68,10 @@ function saveScrolls(data: Record<string, number>) {
   }
 }
 
-function getViewKey(v: AppView, source: VocabSourceId): string {
+function getViewKey(v: AppView, source: VocabSourceId, universe: AppUniverse): string {
   switch (v.type) {
     case 'home':
-      return `home_${source === 'foreign' ? 'idioms' : source}`;
+      return `home_${universe}_${source === 'foreign' ? 'idioms' : source}`;
     case 'letter_hub':
       return `letter_hub_${v.sourceId}_${v.letter}`;
     case 'fav_hub':
@@ -84,6 +92,24 @@ function getViewKey(v: AppView, source: VocabSourceId): string {
 export const App: React.FC = () => {
   const [view, setView] = useState<AppView>({ type: 'home' });
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
+  const [universe, setUniverse] = useState<AppUniverse>(() => {
+    try {
+      const saved = localStorage.getItem('vocab_builder_active_universe');
+      if (saved === 'bangla') return 'bangla';
+    } catch {
+      // ignore
+    }
+    return 'english';
+  });
+  const [activeBanglaSource, setActiveBanglaSource] = useState<VocabSourceId>(() => {
+    try {
+      const saved = localStorage.getItem('vocab_builder_active_bangla_source');
+      if (saved === 'somoccharito') return saved;
+    } catch {
+      // ignore
+    }
+    return 'somoccharito';
+  });
   const [activeSource, setActiveSource] = useState<VocabSourceId>(() => {
     try {
       const saved = localStorage.getItem('vocab_builder_active_source');
@@ -106,10 +132,11 @@ export const App: React.FC = () => {
     }
     return 'gre333';
   });
+  const homeSource = universe === 'bangla' ? activeBanglaSource : activeSource;
   const progress = useStudyProgress();
   const favourites = useFavourites();
-  const activeSourceRef = useRef<VocabSourceId>(activeSource);
-  activeSourceRef.current = activeSource;
+  const activeSourceRef = useRef<VocabSourceId>(homeSource);
+  activeSourceRef.current = homeSource;
 
   useEffect(() => {
     scheduleBackgroundWarmup(() => activeSourceRef.current);
@@ -117,7 +144,7 @@ export const App: React.FC = () => {
 
   const scrollPositions = useRef<Record<string, number>>(loadSavedScrolls());
   const isRestoringRef = useRef<boolean>(false);
-  const currentKey = getViewKey(view, activeSource);
+  const currentKey = getViewKey(view, homeSource, universe);
 
   // Disable browser automatic scroll restoration to maintain full SPA control
   useEffect(() => {
@@ -177,10 +204,23 @@ export const App: React.FC = () => {
   };
 
   const handleSelectSource = (sourceId: VocabSourceId) => {
-    if (sourceId !== activeSource) {
+    if (sourceId !== homeSource) {
       scrollPositions.current[currentKey] = window.scrollY;
       saveScrolls(scrollPositions.current);
     }
+    if (isBanglaSource(sourceId)) {
+      setUniverse('bangla');
+      setActiveBanglaSource(sourceId);
+      warmSourceNow(sourceId);
+      try {
+        localStorage.setItem('vocab_builder_active_universe', 'bangla');
+        localStorage.setItem('vocab_builder_active_bangla_source', sourceId);
+      } catch (e) {
+        console.error(e);
+      }
+      return;
+    }
+
     setActiveSource(sourceId);
     warmSourceNow(sourceId);
     try {
@@ -188,6 +228,24 @@ export const App: React.FC = () => {
     } catch (e) {
       console.error(e);
     }
+  };
+
+  const handleSelectUniverse = (nextUniverse: AppUniverse) => {
+    scrollPositions.current[currentKey] = window.scrollY;
+    saveScrolls(scrollPositions.current);
+    setIsDrawerOpen(false);
+    setUniverse(nextUniverse);
+    try {
+      localStorage.setItem('vocab_builder_active_universe', nextUniverse);
+    } catch {
+      // ignore
+    }
+    if (nextUniverse === 'bangla') {
+      warmSourceNow(activeBanglaSource);
+    } else {
+      warmSourceNow(activeSource);
+    }
+    setView({ type: 'home' });
   };
 
   const handleGoHome = () => {
@@ -210,7 +268,10 @@ export const App: React.FC = () => {
     navigateTo({ type: 'set_hub', sourceId, setNumber, fav });
   };
 
-  const handleSelectLetter = (sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword', letter: string) => {
+  const handleSelectLetter = (
+    sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'somoccharito',
+    letter: string
+  ) => {
     if (sourceId === 'idioms') {
       const meta = getIdiomLetterMeta(letter);
       if (!meta || !meta.ready) return;
@@ -240,6 +301,14 @@ export const App: React.FC = () => {
       if (!meta || meta.totalSets === 0) return;
       handleSelectSource('oneword');
       navigateTo({ type: 'letter_hub', sourceId: 'oneword', letter: meta.genreId });
+      return;
+    }
+
+    if (sourceId === 'somoccharito') {
+      const meta = getSomoccharitoBucketMeta(letter);
+      if (!meta || meta.totalSets === 0) return;
+      handleSelectSource('somoccharito');
+      navigateTo({ type: 'letter_hub', sourceId: 'somoccharito', letter: meta.bucketId });
       return;
     }
 
@@ -276,12 +345,15 @@ export const App: React.FC = () => {
         showMenuButton={view.type === 'home'}
         isDrawerOpen={isDrawerOpen}
         onOpenDrawer={() => setIsDrawerOpen(true)}
+        universe={universe}
+        onSelectUniverse={handleSelectUniverse}
       />
 
       <main className="app-main">
         {view.type === 'home' && (
           <HomeView
-            activeSource={activeSource}
+            universe={universe}
+            activeSource={homeSource}
             onSelectSource={handleSelectSource}
             onSelectSet={handleSelectSet}
             onSelectLetter={handleSelectLetter}
@@ -340,6 +412,8 @@ export const App: React.FC = () => {
               const isMultiSetGvLetter = Boolean(gvLetterMeta && gvLetterMeta.totalSets > 1);
               const owsSetMeta = view.sourceId === 'oneword' && !view.fav ? getOneWordSetMeta(view.setNumber) : undefined;
               const owsGenreMeta = owsSetMeta ? getOneWordGenreMeta(owsSetMeta.genreId) : undefined;
+              const somSetMeta = view.sourceId === 'somoccharito' && !view.fav ? getSomoccharitoSetMeta(view.setNumber) : undefined;
+              const somBucketMeta = somSetMeta ? getSomoccharitoBucketMeta(somSetMeta.bucketId) : undefined;
               const setHubBackLabel = view.fav
                 ? 'Back to Favourites'
                 : isMultiSetIdiomLetter && idiomLetterMeta
@@ -350,6 +424,8 @@ export const App: React.FC = () => {
                 ? `Back to Letter ${gvLetterMeta.letter}`
                 : owsGenreMeta
                 ? `Back to ${owsGenreMeta.shortTitle}`
+                : somBucketMeta
+                ? `Back to ${somBucketMeta.displayLabel}`
                 : view.sourceId === 'idioms' || view.sourceId === 'foreign'
                 ? 'Back to Idioms & Phrases'
                 : view.sourceId === 'prepositions'
@@ -358,6 +434,8 @@ export const App: React.FC = () => {
                 ? 'Back to Phrasal Verbs'
                 : view.sourceId === 'oneword'
                 ? 'Back to One Word Substitution'
+                : view.sourceId === 'somoccharito'
+                ? 'Back to সমোচ্চারিত শব্দ'
                 : 'Back to Set List';
 
               return (
@@ -379,6 +457,8 @@ export const App: React.FC = () => {
                         navigateTo({ type: 'letter_hub', sourceId: 'groupverbs', letter: gvLetterMeta.letter });
                       } else if (owsGenreMeta) {
                         navigateTo({ type: 'letter_hub', sourceId: 'oneword', letter: owsGenreMeta.genreId });
+                      } else if (somBucketMeta) {
+                        navigateTo({ type: 'letter_hub', sourceId: 'somoccharito', letter: somBucketMeta.bucketId });
                       } else {
                         handleSelectSource(view.sourceId === 'foreign' ? 'idioms' : view.sourceId);
                         handleGoHome();
@@ -515,6 +595,24 @@ export const App: React.FC = () => {
                 )}
                 {view.mode === 'single_antonym' && (
                   <SingleAntonymMode
+                    key={`drill_${view.fav ? 'fav_' : ''}${view.sourceId}_${view.setNumber}_${view.mode}`}
+                    sourceId={view.sourceId}
+                    setNumber={view.setNumber}
+                    setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
+                    isFavouritesSet={Boolean(view.fav)}
+                    favourites={favourites}
+                    onBackToHub={() =>
+                      navigateTo({
+                        type: 'practice_hub',
+                        sourceId: view.sourceId,
+                        setNumber: view.setNumber,
+                        fav: view.fav
+                      })
+                    }
+                  />
+                )}
+                {view.mode === 'bangla_mcq' && (
+                  <BanglaQuizMode
                     key={`drill_${view.fav ? 'fav_' : ''}${view.sourceId}_${view.setNumber}_${view.mode}`}
                     sourceId={view.sourceId}
                     setNumber={view.setNumber}
