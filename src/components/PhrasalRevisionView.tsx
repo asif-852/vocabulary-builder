@@ -263,7 +263,7 @@ const PhrasalRevisionContent: React.FC<PhrasalRevisionContentProps> = ({
             return (
               <div key={entry.id} className="ows-row">
                 <span className="ows-num gv-rev-num" aria-hidden="true">
-                  {idx + 1}
+                  {(currentCard.partNumber - 1) * REVISION_CARD_SIZE + idx + 1}
                 </span>
                 <div className="ows-row-main">
                   <div className="ows-word">{entry.word}</div>

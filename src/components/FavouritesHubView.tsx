@@ -7,6 +7,11 @@ import {
   isOneWordSource,
   isPhraseSource,
   isPrepositionSource,
+  isBanglaSource,
+  isEkkothaySource,
+  isBiporitSource,
+  isShobdarthoSource,
+  isSomarthokSource,
   isSomoccharitoSource
 } from '../data/catalog';
 import {
@@ -36,7 +41,12 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
   const isPrep = isPrepositionSource(sourceId);
   const isGroupVerb = isGroupVerbSource(sourceId);
   const isOneWord = isOneWordSource(sourceId);
+  const isEkkothay = isEkkothaySource(sourceId);
+  const isBiporit = isBiporitSource(sourceId);
+  const isShobdartho = isShobdarthoSource(sourceId);
+  const isSomarthok = isSomarthokSource(sourceId);
   const isSomoccharito = isSomoccharitoSource(sourceId);
+  const isBangla = isBanglaSource(sourceId);
   const favLabel =
     sourceId === 'idioms'
       ? 'Favourite Idioms'
@@ -48,7 +58,9 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
       ? 'Favourite Phrasal Verbs'
       : sourceId === 'oneword'
       ? 'Favourite Substitutions'
-      : sourceId === 'somoccharito'
+      : sourceId === 'ekkothay'
+      ? 'Favourite Entries'
+      : sourceId === 'biporit' || sourceId === 'somoccharito'
       ? 'Favourite Pairs'
       : 'Favourite Words';
   const backLabel = isPhrase
@@ -59,11 +71,19 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
     ? 'Back to Phrasal Verbs'
     : isOneWord
     ? 'Back to One Word Substitution'
+    : isEkkothay
+    ? 'Back to এক কথায় প্রকাশ'
+    : isBiporit
+    ? 'Back to বিপরীত শব্দ'
+    : isShobdartho
+    ? 'Back to শব্দার্থ'
+    : isSomarthok
+    ? 'Back to সমার্থক শব্দ'
     : isSomoccharito
     ? 'Back to সমোচ্চারিত শব্দ'
     : 'Back to Set List';
-  const singularNoun = isPhrase ? 'phrase' : isSomoccharito ? 'pair' : isPrep || isGroupVerb || isOneWord ? 'entry' : 'word';
-  const pluralNoun = isPhrase ? 'phrases' : isSomoccharito ? 'pairs' : isPrep || isGroupVerb || isOneWord ? 'entries' : 'words';
+  const singularNoun = isPhrase ? 'phrase' : isBiporit || isSomoccharito ? 'pair' : isPrep || isGroupVerb || isOneWord || isEkkothay ? 'entry' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : isBiporit || isSomoccharito ? 'pairs' : isPrep || isGroupVerb || isOneWord || isEkkothay ? 'entries' : 'words';
   const favIds = favourites.getSourceFavouriteIds(sourceId);
   const count = favIds.length;
   const setCount = getFavouriteSetCount(count);
@@ -122,7 +142,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
         >
           <ArrowLeft size={16} />
-          <span className={isSomoccharito ? 'bangla-text' : undefined}>{backLabel}</span>
+          <span className={isBangla ? 'bangla-text' : undefined}>{backLabel}</span>
         </button>
       </div>
 
@@ -150,7 +170,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
         >
           <div>
             <div
-              className={isSomoccharito ? 'bangla-text' : undefined}
+              className={isBangla ? 'bangla-text' : undefined}
               style={{
                 fontSize: '0.85rem',
                 color: 'var(--text-muted)',
@@ -177,7 +197,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
             </h2>
             <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
               {count > 0
-                ? `${count} ${count === 1 ? singularNoun : pluralNoun} · ${setCount} set${setCount === 1 ? '' : 's'} · sorted A–Z`
+                ? `${count} ${count === 1 ? singularNoun : pluralNoun} · ${setCount} set${setCount === 1 ? '' : 's'} · sorted ${isBangla ? 'alphabetically' : 'A–Z'}`
                 : `No ${pluralNoun} yet`}
             </p>
           </div>
@@ -210,6 +230,12 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
             ? 'Keep tricky or frequently missed phrasal verbs here for focused review. Each set works with Study cards and Sentence Completion practice mode.'
             : isOneWord
             ? 'Keep tricky or frequently missed substitutions here for focused review. Each set works with 5-entry Study cards and One Word Substitution MCQs.'
+            : isEkkothay
+            ? 'Keep tricky or frequently missed expressions here for focused review. Each set works with 5-entry thematic Study cards and One-Word Expression MCQ.'
+            : isShobdartho
+            ? 'Keep tricky or frequently missed words here for focused review. Each set works with 5-word Study cards and Word Meaning MCQ.'
+            : isSomarthok
+            ? 'Keep tricky or frequently missed headwords here for focused review. Each set works with synonym chip-cloud Study cards and Synonyms MCQ.'
             : isSomoccharito
             ? 'Keep tricky or frequently missed confusable pairs here for focused review. Each set works with 5-pair Study cards and Confusable Pairs MCQ.'
             : 'Keep tricky or frequently missed words here for focused review. Each set works with Study cards and all 5 practice modes.'}
@@ -290,14 +316,14 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
 
                 {rangeText && (
                   <div
-                    className={isSomoccharito ? 'bangla-text' : undefined}
+                    className={isBangla ? 'bangla-text' : undefined}
                     style={{
                       fontSize: '0.78rem',
                       color: 'var(--text-muted)',
                       whiteSpace: 'nowrap',
                       overflow: 'hidden',
                       textOverflow: 'ellipsis',
-                      ...(isSomoccharito ? { padding: '2px 2px 2px 5px', margin: '-2px 0 -2px -5px' } : {})
+                      ...(isBangla ? { padding: '2px 2px 2px 5px', margin: '-2px 0 -2px -5px' } : {})
                     }}
                     title={rangeText}
                   >

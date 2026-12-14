@@ -5,12 +5,18 @@ import {
   getForeignSetMeta,
   getGroupVerbSetMeta,
   getSetWordRange,
+  getSomarthokSetMeta,
   getSourcePracticeModes,
   getWordSentenceQuestions,
   isPhraseSource,
   isPrepositionSource,
   isGroupVerbSource,
   isOneWordSource,
+  isBanglaSource,
+  isEkkothaySource,
+  isBiporitSource,
+  isShobdarthoSource,
+  isSomarthokSource,
   isSomoccharitoSource
 } from '../../data/catalog';
 import {
@@ -49,13 +55,19 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
   const isPrep = isPrepositionSource(sourceId);
   const isGroupVerb = isGroupVerbSource(sourceId);
   const isOneWord = isOneWordSource(sourceId);
+  const isEkkothay = isEkkothaySource(sourceId);
+  const isBiporit = isBiporitSource(sourceId);
+  const isShobdartho = isShobdarthoSource(sourceId);
+  const isSomarthok = isSomarthokSource(sourceId);
   const isSomoccharito = isSomoccharitoSource(sourceId);
+  const isBangla = isBanglaSource(sourceId);
   const { startWordIndex: startIdx, endWordIndex: endIdx, wordCount } = getSetWordRange(sourceId, setNumber);
   const isFav = favouriteWordCount !== undefined;
   const foreignMeta = sourceId === 'foreign' ? getForeignSetMeta(setNumber) : undefined;
   const gvQuestionCount = isGroupVerb && !isFav ? (getGroupVerbSetMeta(setNumber)?.questionCount ?? wordCount) : wordCount;
-  const singularNoun = isPhrase ? 'phrase' : isSomoccharito ? 'pair' : isPrep || isGroupVerb || isOneWord ? 'entry' : 'word';
-  const pluralNoun = isPhrase ? 'phrases' : isSomoccharito ? 'pairs' : isPrep || isGroupVerb || isOneWord ? 'entries' : 'words';
+  const somarthokQuestionCount = isSomarthok && !isFav ? (getSomarthokSetMeta(setNumber)?.questionCount ?? wordCount) : wordCount;
+  const singularNoun = isPhrase ? 'phrase' : isBiporit || isSomoccharito ? 'pair' : isPrep || isGroupVerb || isOneWord || isEkkothay ? 'entry' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : isBiporit || isSomoccharito ? 'pairs' : isPrep || isGroupVerb || isOneWord || isEkkothay ? 'entries' : 'words';
   const [sourceLoadedTick, setSourceLoadedTick] = useState(0);
 
   useEffect(() => {
@@ -63,14 +75,14 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
     loadSourceWords(sourceId)
       .then(() => {
         setSourceLoadedTick(t => t + 1);
-        if (!isPhrase && !isPrep && !isGroupVerb && (isFav || setNeedsAllCorporaForMeaning(sourceId, setNumber))) {
+        if (!isPhrase && !isPrep && !isGroupVerb && !isOneWord && !isBangla && (isFav || setNeedsAllCorporaForMeaning(sourceId, setNumber))) {
           return loadAllCorpusWords();
         }
       })
       .catch(() => undefined);
-  }, [sourceId, setNumber, isFav, isPhrase, isPrep, isGroupVerb]);
+  }, [sourceId, setNumber, isFav, isPhrase, isPrep, isGroupVerb, isOneWord, isBangla]);
 
-  const favQuestionCount = isFav && isGroupVerb && favouriteIds && isSourceLoaded(sourceId) && sourceLoadedTick >= 0
+  const favQuestionCount = isFav && (isGroupVerb || isSomarthok) && favouriteIds && isSourceLoaded(sourceId) && sourceLoadedTick >= 0
     ? getFavouriteSetWords(sourceId, favouriteIds, setNumber).reduce(
         (sum, w) => sum + getWordSentenceQuestions(w).length,
         0
@@ -129,8 +141,16 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
     },
     {
       id: 'bangla_mcq',
-      title: 'Confusable Pairs MCQ',
-      description: 'Choose the exact meaning of confusable Bengali word pairs across exam-style MCQs.',
+      title: isEkkothay ? 'One-Word Expression MCQ' : isBiporit ? 'Antonyms MCQ' : isShobdartho ? 'Word Meaning MCQ' : isSomarthok ? 'Synonyms MCQ' : 'Confusable Pairs MCQ',
+      description: isEkkothay
+        ? 'Choose the exact Bengali one-word expression for each phrase across exam-style MCQs.'
+        : isBiporit
+        ? 'Choose the exact antonym of Bengali words across exam-style MCQs.'
+        : isShobdartho
+        ? 'Choose the exact meaning of Bengali words across exam-style MCQs.'
+        : isSomarthok
+        ? 'Choose the exact synonym or spot the odd one out across exam-style Bengali MCQs.'
+        : 'Choose the exact meaning of confusable Bengali word pairs across exam-style MCQs.',
       icon: <FileText size={20} color="#6a4fb3" />,
       badge: '4 Options (ক–ঘ)'
     }
@@ -197,20 +217,20 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
       }}>
         <div>
           <div
-            className={isSomoccharito ? 'bangla-text' : undefined}
+            className={isBangla ? 'bangla-text' : undefined}
             style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600, textTransform: 'uppercase' }}
           >
             {sourceInfo.title}
           </div>
           <h2 style={{ fontSize: '1.6rem', fontWeight: 700, color: 'var(--text-primary)', marginTop: '4px' }}>
-            <span className={isSomoccharito ? 'bangla-text' : undefined}>{setLabel}</span>: Practice Modes
+            <span className={isBangla ? 'bangla-text' : undefined}>{setLabel}</span>: Practice Modes
           </h2>
           <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
             {isFav
-              ? isGroupVerb
+              ? isGroupVerb || isSomarthok
                 ? favQuestionCount !== undefined
-                  ? `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} (${favQuestionCount} question${favQuestionCount === 1 ? '' : 's'}) · Test your mastery with Sentence Completion`
-                  : `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} · Test your mastery with Sentence Completion`
+                  ? `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} (${favQuestionCount} question${favQuestionCount === 1 ? '' : 's'}) · Test your mastery with ${isSomarthok ? 'Synonyms MCQ' : 'Sentence Completion'}`
+                  : `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} · Test your mastery with ${isSomarthok ? 'Synonyms MCQ' : 'Sentence Completion'}`
                 : `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} (${favouriteWordCount} question${favouriteWordCount === 1 ? '' : 's'}) · Test your mastery with interactive practice drills`
               : isPhrase
               ? `${sourceId === 'foreign' && foreignMeta ? `${foreignMeta.rangeLabel} · ` : ''}${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with Find the Meaning`
@@ -220,6 +240,12 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
               ? `${gvQuestionCount} question${gvQuestionCount === 1 ? '' : 's'}${gvQuestionCount !== wordCount ? ` (${wordCount} ${wordCount === 1 ? singularNoun : pluralNoun})` : ''} · Test your mastery with Sentence Completion`
               : isOneWord
               ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with One Word Substitution`
+              : isEkkothay
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with One-Word Expression MCQ`
+              : isShobdartho
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with Word Meaning MCQ`
+              : isSomarthok
+              ? `${somarthokQuestionCount} question${somarthokQuestionCount === 1 ? '' : 's'}${somarthokQuestionCount !== wordCount ? ` (${wordCount} ${wordCount === 1 ? singularNoun : pluralNoun})` : ''} · Test your mastery with Synonyms MCQ`
               : isSomoccharito
               ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with Confusable Pairs MCQ`
               : `Words ${startIdx}-${endIdx} (${wordCount} questions per mode) · Test your mastery with interactive practice drills`}
@@ -273,7 +299,7 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
 
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: 'auto', paddingTop: '6px' }}>
                 <span
-                  className={isSomoccharito ? 'bangla-text' : undefined}
+                  className={isBangla ? 'bangla-text' : undefined}
                   style={{
                     fontSize: '0.725rem',
                     fontWeight: 600,

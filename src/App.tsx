@@ -10,6 +10,14 @@ import {
   getOneWordSetMeta,
   getPrepositionLetterMeta,
   getPrepositionSetMeta,
+  getEkkothayBucketMeta,
+  getEkkothaySetMeta,
+  getBiporitBucketMeta,
+  getBiporitSetMeta,
+  getShobdarthoBucketMeta,
+  getShobdarthoSetMeta,
+  getSomarthokBucketMeta,
+  getSomarthokSetMeta,
   getSomoccharitoBucketMeta,
   getSomoccharitoSetMeta,
   isBanglaSource
@@ -37,7 +45,7 @@ type AppView =
   | { type: 'home' }
   | {
       type: 'letter_hub';
-      sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'somoccharito';
+      sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'ekkothay' | 'biporit' | 'shobdartho' | 'somarthok' | 'somoccharito';
       letter: string;
     }
   | { type: 'fav_hub'; sourceId: VocabSourceId }
@@ -104,11 +112,11 @@ export const App: React.FC = () => {
   const [activeBanglaSource, setActiveBanglaSource] = useState<VocabSourceId>(() => {
     try {
       const saved = localStorage.getItem('vocab_builder_active_bangla_source');
-      if (saved === 'somoccharito') return saved;
+      if (saved === 'ekkothay' || saved === 'biporit' || saved === 'shobdartho' || saved === 'somarthok' || saved === 'somoccharito') return saved;
     } catch {
       // ignore
     }
-    return 'somoccharito';
+    return 'ekkothay';
   });
   const [activeSource, setActiveSource] = useState<VocabSourceId>(() => {
     try {
@@ -269,7 +277,7 @@ export const App: React.FC = () => {
   };
 
   const handleSelectLetter = (
-    sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'somoccharito',
+    sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'ekkothay' | 'biporit' | 'shobdartho' | 'somarthok' | 'somoccharito',
     letter: string
   ) => {
     if (sourceId === 'idioms') {
@@ -301,6 +309,38 @@ export const App: React.FC = () => {
       if (!meta || meta.totalSets === 0) return;
       handleSelectSource('oneword');
       navigateTo({ type: 'letter_hub', sourceId: 'oneword', letter: meta.genreId });
+      return;
+    }
+
+    if (sourceId === 'ekkothay') {
+      const meta = getEkkothayBucketMeta(letter);
+      if (!meta || meta.totalSets === 0) return;
+      handleSelectSource('ekkothay');
+      navigateTo({ type: 'letter_hub', sourceId: 'ekkothay', letter: meta.bucketId });
+      return;
+    }
+
+    if (sourceId === 'biporit') {
+      const meta = getBiporitBucketMeta(letter);
+      if (!meta || meta.totalSets === 0) return;
+      handleSelectSource('biporit');
+      navigateTo({ type: 'letter_hub', sourceId: 'biporit', letter: meta.bucketId });
+      return;
+    }
+
+    if (sourceId === 'shobdartho') {
+      const meta = getShobdarthoBucketMeta(letter);
+      if (!meta || meta.totalSets === 0) return;
+      handleSelectSource('shobdartho');
+      navigateTo({ type: 'letter_hub', sourceId: 'shobdartho', letter: meta.bucketId });
+      return;
+    }
+
+    if (sourceId === 'somarthok') {
+      const meta = getSomarthokBucketMeta(letter);
+      if (!meta || meta.totalSets === 0) return;
+      handleSelectSource('somarthok');
+      navigateTo({ type: 'letter_hub', sourceId: 'somarthok', letter: meta.bucketId });
       return;
     }
 
@@ -343,6 +383,7 @@ export const App: React.FC = () => {
       <Header
         onGoHome={handleGoHome}
         showMenuButton={view.type === 'home'}
+        showUniverseSwitcher={view.type === 'home'}
         isDrawerOpen={isDrawerOpen}
         onOpenDrawer={() => setIsDrawerOpen(true)}
         universe={universe}
@@ -412,6 +453,14 @@ export const App: React.FC = () => {
               const isMultiSetGvLetter = Boolean(gvLetterMeta && gvLetterMeta.totalSets > 1);
               const owsSetMeta = view.sourceId === 'oneword' && !view.fav ? getOneWordSetMeta(view.setNumber) : undefined;
               const owsGenreMeta = owsSetMeta ? getOneWordGenreMeta(owsSetMeta.genreId) : undefined;
+              const ekSetMeta = view.sourceId === 'ekkothay' && !view.fav ? getEkkothaySetMeta(view.setNumber) : undefined;
+              const ekBucketMeta = ekSetMeta ? getEkkothayBucketMeta(ekSetMeta.bucketId) : undefined;
+              const bipSetMeta = view.sourceId === 'biporit' && !view.fav ? getBiporitSetMeta(view.setNumber) : undefined;
+              const bipBucketMeta = bipSetMeta ? getBiporitBucketMeta(bipSetMeta.bucketId) : undefined;
+              const shobSetMeta = view.sourceId === 'shobdartho' && !view.fav ? getShobdarthoSetMeta(view.setNumber) : undefined;
+              const shobBucketMeta = shobSetMeta ? getShobdarthoBucketMeta(shobSetMeta.bucketId) : undefined;
+              const somarthokSetMeta = view.sourceId === 'somarthok' && !view.fav ? getSomarthokSetMeta(view.setNumber) : undefined;
+              const somarthokBucketMeta = somarthokSetMeta ? getSomarthokBucketMeta(somarthokSetMeta.bucketId) : undefined;
               const somSetMeta = view.sourceId === 'somoccharito' && !view.fav ? getSomoccharitoSetMeta(view.setNumber) : undefined;
               const somBucketMeta = somSetMeta ? getSomoccharitoBucketMeta(somSetMeta.bucketId) : undefined;
               const setHubBackLabel = view.fav
@@ -424,6 +473,14 @@ export const App: React.FC = () => {
                 ? `Back to Letter ${gvLetterMeta.letter}`
                 : owsGenreMeta
                 ? `Back to ${owsGenreMeta.shortTitle}`
+                : ekBucketMeta
+                ? `Back to ${ekBucketMeta.displayLabel}`
+                : bipBucketMeta
+                ? `Back to ${bipBucketMeta.displayLabel}`
+                : shobBucketMeta
+                ? `Back to ${shobBucketMeta.displayLabel}`
+                : somarthokBucketMeta
+                ? `Back to ${somarthokBucketMeta.displayLabel}`
                 : somBucketMeta
                 ? `Back to ${somBucketMeta.displayLabel}`
                 : view.sourceId === 'idioms' || view.sourceId === 'foreign'
@@ -434,6 +491,14 @@ export const App: React.FC = () => {
                 ? 'Back to Phrasal Verbs'
                 : view.sourceId === 'oneword'
                 ? 'Back to One Word Substitution'
+                : view.sourceId === 'ekkothay'
+                ? 'Back to এক কথায় প্রকাশ'
+                : view.sourceId === 'biporit'
+                ? 'Back to বিপরীত শব্দ'
+                : view.sourceId === 'shobdartho'
+                ? 'Back to শব্দার্থ'
+                : view.sourceId === 'somarthok'
+                ? 'Back to সমার্থক শব্দ'
                 : view.sourceId === 'somoccharito'
                 ? 'Back to সমোচ্চারিত শব্দ'
                 : 'Back to Set List';
@@ -457,6 +522,14 @@ export const App: React.FC = () => {
                         navigateTo({ type: 'letter_hub', sourceId: 'groupverbs', letter: gvLetterMeta.letter });
                       } else if (owsGenreMeta) {
                         navigateTo({ type: 'letter_hub', sourceId: 'oneword', letter: owsGenreMeta.genreId });
+                      } else if (ekBucketMeta) {
+                        navigateTo({ type: 'letter_hub', sourceId: 'ekkothay', letter: ekBucketMeta.bucketId });
+                      } else if (bipBucketMeta) {
+                        navigateTo({ type: 'letter_hub', sourceId: 'biporit', letter: bipBucketMeta.bucketId });
+                      } else if (shobBucketMeta) {
+                        navigateTo({ type: 'letter_hub', sourceId: 'shobdartho', letter: shobBucketMeta.bucketId });
+                      } else if (somarthokBucketMeta) {
+                        navigateTo({ type: 'letter_hub', sourceId: 'somarthok', letter: somarthokBucketMeta.bucketId });
                       } else if (somBucketMeta) {
                         navigateTo({ type: 'letter_hub', sourceId: 'somoccharito', letter: somBucketMeta.bucketId });
                       } else {

@@ -44,6 +44,34 @@ import {
   SomoccharitoBucketMeta,
   SomoccharitoSetMeta
 } from './somoccharitoMeta';
+import {
+  SHOBDARTHO_BUCKETS_META,
+  SHOBDARTHO_SETS_META,
+  SHOBDARTHO_TOTAL_WORDS,
+  ShobdarthoBucketMeta,
+  ShobdarthoSetMeta
+} from './shobdarthoMeta';
+import {
+  BIPORIT_BUCKETS_META,
+  BIPORIT_SETS_META,
+  BIPORIT_TOTAL_WORDS,
+  BiporitBucketMeta,
+  BiporitSetMeta
+} from './biporitMeta';
+import {
+  SOMARTHOK_BUCKETS_META,
+  SOMARTHOK_SETS_META,
+  SOMARTHOK_TOTAL_WORDS,
+  SomarthokBucketMeta,
+  SomarthokSetMeta
+} from './somarthokMeta';
+import {
+  EKKOTHAY_BUCKETS_META,
+  EKKOTHAY_SETS_META,
+  EKKOTHAY_TOTAL_WORDS,
+  EkkothayBucketMeta,
+  EkkothaySetMeta
+} from './ekkothayMeta';
 
 export interface SourceInfo {
   id: VocabSourceId;
@@ -78,10 +106,10 @@ export interface BanglaSidebarItem {
 
 export const BANGLA_SIDEBAR_ITEMS: BanglaSidebarItem[] = [
   { id: 'bagdhara', titleBn: 'বাগধারা', ready: false },
-  { id: 'ekkothay', titleBn: 'এক কথায় প্রকাশ', ready: false },
-  { id: 'somarthok', titleBn: 'সমার্থক শব্দ', ready: false },
-  { id: 'biporit', titleBn: 'বিপরীত শব্দ', ready: false },
-  { id: 'shobdartho', titleBn: 'শব্দার্থ', ready: false },
+  { id: 'ekkothay', titleBn: 'এক কথায় প্রকাশ', ready: true, sourceId: 'ekkothay' },
+  { id: 'somarthok', titleBn: 'সমার্থক শব্দ', ready: true, sourceId: 'somarthok' },
+  { id: 'biporit', titleBn: 'বিপরীত শব্দ', ready: true, sourceId: 'biporit' },
+  { id: 'shobdartho', titleBn: 'শব্দার্থ', ready: true, sourceId: 'shobdartho' },
   { id: 'somoccharito', titleBn: 'সমোচ্চারিত শব্দ', ready: true, sourceId: 'somoccharito' }
 ];
 
@@ -103,16 +131,38 @@ export function isOneWordSource(sourceId: VocabSourceId): boolean {
   return sourceId === 'oneword';
 }
 
+export function isEkkothaySource(sourceId: VocabSourceId): boolean {
+  return sourceId === 'ekkothay';
+}
+
+export function isBiporitSource(sourceId: VocabSourceId): boolean {
+  return sourceId === 'biporit';
+}
+
+export function isShobdarthoSource(sourceId: VocabSourceId): boolean {
+  return sourceId === 'shobdartho';
+}
+
 export function isSomoccharitoSource(sourceId: VocabSourceId): boolean {
   return sourceId === 'somoccharito';
 }
 
+export function isSomarthokSource(sourceId: VocabSourceId): boolean {
+  return sourceId === 'somarthok';
+}
+
 export function isBanglaSource(sourceId: VocabSourceId): boolean {
-  return sourceId === 'somoccharito';
+  return (
+    sourceId === 'ekkothay' ||
+    sourceId === 'biporit' ||
+    sourceId === 'shobdartho' ||
+    sourceId === 'somarthok' ||
+    sourceId === 'somoccharito'
+  );
 }
 
 export function getSourcePracticeModes(sourceId: VocabSourceId): PracticeModeId[] {
-  if (isSomoccharitoSource(sourceId)) return ['bangla_mcq'];
+  if (isBanglaSource(sourceId)) return ['bangla_mcq'];
   if (isPhraseSource(sourceId)) return ['meaning'];
   if (isPrepositionSource(sourceId) || isGroupVerbSource(sourceId) || isOneWordSource(sourceId)) return ['sentence'];
   return ['meaning', 'sentence', 'multi_synonym', 'single_synonym', 'single_antonym'];
@@ -199,6 +249,46 @@ export const SOURCES_INFO: Record<VocabSourceId, SourceInfo> = {
     lastSetWords: ONEWORD_SETS_META[ONEWORD_SETS_META.length - 1]?.wordCount ?? 0,
     description: 'Thematic single-word substitutions'
   },
+  ekkothay: {
+    id: 'ekkothay',
+    title: 'এক কথায় প্রকাশ',
+    shortTitle: 'এক কথায় প্রকাশ',
+    totalWords: EKKOTHAY_TOTAL_WORDS,
+    totalSets: EKKOTHAY_SETS_META.length,
+    wordsPerSet: 25,
+    lastSetWords: EKKOTHAY_SETS_META[EKKOTHAY_SETS_META.length - 1]?.wordCount ?? 0,
+    description: 'Essential Bengali one-word expressions'
+  },
+  biporit: {
+    id: 'biporit',
+    title: 'বিপরীত শব্দ',
+    shortTitle: 'বিপরীত শব্দ',
+    totalWords: BIPORIT_TOTAL_WORDS,
+    totalSets: BIPORIT_SETS_META.length,
+    wordsPerSet: 25,
+    lastSetWords: BIPORIT_SETS_META[BIPORIT_SETS_META.length - 1]?.wordCount ?? 0,
+    description: 'Essential Bengali antonym pairs'
+  },
+  shobdartho: {
+    id: 'shobdartho',
+    title: 'শব্দার্থ',
+    shortTitle: 'শব্দার্থ',
+    totalWords: SHOBDARTHO_TOTAL_WORDS,
+    totalSets: SHOBDARTHO_SETS_META.length,
+    wordsPerSet: 20,
+    lastSetWords: SHOBDARTHO_SETS_META[SHOBDARTHO_SETS_META.length - 1]?.wordCount ?? 0,
+    description: 'Essential Bengali word meanings'
+  },
+  somarthok: {
+    id: 'somarthok',
+    title: 'সমার্থক শব্দ',
+    shortTitle: 'সমার্থক শব্দ',
+    totalWords: SOMARTHOK_TOTAL_WORDS,
+    totalSets: SOMARTHOK_SETS_META.length,
+    wordsPerSet: 15,
+    lastSetWords: SOMARTHOK_SETS_META[SOMARTHOK_SETS_META.length - 1]?.wordCount ?? 0,
+    description: 'Essential Bengali synonyms'
+  },
   somoccharito: {
     id: 'somoccharito',
     title: 'সমোচ্চারিত ভিন্নার্থক শব্দ',
@@ -217,6 +307,10 @@ function formatWordId(sourceId: VocabSourceId, indexInSource: number): string {
     sourceId === 'prepositions' ||
     sourceId === 'groupverbs' ||
     sourceId === 'oneword' ||
+    sourceId === 'ekkothay' ||
+    sourceId === 'biporit' ||
+    sourceId === 'shobdartho' ||
+    sourceId === 'somarthok' ||
     sourceId === 'somoccharito'
       ? 4
       : 3;
@@ -291,6 +385,34 @@ export function getOneWordTierWordIds(genreId: string, tier: IdiomTier): string[
   return tMeta.sets.flatMap(s => s.wordIds);
 }
 
+export function getBiporitBucketMeta(bucketId: string): BiporitBucketMeta | undefined {
+  return BIPORIT_BUCKETS_META.find(b => b.bucketId === bucketId);
+}
+
+export function getBiporitSetMeta(setNumber: number): BiporitSetMeta | undefined {
+  return BIPORIT_SETS_META.find(s => s.setNumber === setNumber);
+}
+
+export function getBiporitBucketWordIds(bucketId: string): string[] {
+  const meta = getBiporitBucketMeta(bucketId);
+  if (!meta) return [];
+  return meta.sets.flatMap(s => s.wordIds);
+}
+
+export function getShobdarthoBucketMeta(bucketId: string): ShobdarthoBucketMeta | undefined {
+  return SHOBDARTHO_BUCKETS_META.find(b => b.bucketId === bucketId);
+}
+
+export function getShobdarthoSetMeta(setNumber: number): ShobdarthoSetMeta | undefined {
+  return SHOBDARTHO_SETS_META.find(s => s.setNumber === setNumber);
+}
+
+export function getShobdarthoBucketWordIds(bucketId: string): string[] {
+  const meta = getShobdarthoBucketMeta(bucketId);
+  if (!meta) return [];
+  return meta.sets.flatMap(s => s.wordIds);
+}
+
 export function getSomoccharitoBucketMeta(bucketId: string): SomoccharitoBucketMeta | undefined {
   return SOMOCCHARITO_BUCKETS_META.find(b => b.bucketId === bucketId);
 }
@@ -301,6 +423,34 @@ export function getSomoccharitoSetMeta(setNumber: number): SomoccharitoSetMeta |
 
 export function getSomoccharitoBucketWordIds(bucketId: string): string[] {
   const meta = getSomoccharitoBucketMeta(bucketId);
+  if (!meta) return [];
+  return meta.sets.flatMap(s => s.wordIds);
+}
+
+export function getSomarthokBucketMeta(bucketId: string): SomarthokBucketMeta | undefined {
+  return SOMARTHOK_BUCKETS_META.find(b => b.bucketId === bucketId);
+}
+
+export function getSomarthokSetMeta(setNumber: number): SomarthokSetMeta | undefined {
+  return SOMARTHOK_SETS_META.find(s => s.setNumber === setNumber);
+}
+
+export function getSomarthokBucketWordIds(bucketId: string): string[] {
+  const meta = getSomarthokBucketMeta(bucketId);
+  if (!meta) return [];
+  return meta.sets.flatMap(s => s.wordIds);
+}
+
+export function getEkkothayBucketMeta(bucketId: string): EkkothayBucketMeta | undefined {
+  return EKKOTHAY_BUCKETS_META.find(b => b.bucketId === bucketId);
+}
+
+export function getEkkothaySetMeta(setNumber: number): EkkothaySetMeta | undefined {
+  return EKKOTHAY_SETS_META.find(s => s.setNumber === setNumber);
+}
+
+export function getEkkothayBucketWordIds(bucketId: string): string[] {
+  const meta = getEkkothayBucketMeta(bucketId);
   if (!meta) return [];
   return meta.sets.flatMap(s => s.wordIds);
 }
@@ -368,10 +518,38 @@ export function formatSourceSetLabel(sourceId: VocabSourceId, setNumber: number,
     }
     return `${genreMeta.shortTitle} | Tier ${setMeta.tier} | Set ${setMeta.tierSetNumber}`;
   }
+  if (sourceId === 'biporit') {
+    const setMeta = getBiporitSetMeta(setNumber);
+    if (!setMeta) return `Set ${setNumber}`;
+    const bucketMeta = getBiporitBucketMeta(setMeta.bucketId);
+    if (!bucketMeta) return `Set ${setNumber}`;
+    return `${bucketMeta.displayLabel} | Set ${setMeta.bucketSetNumber}`;
+  }
+  if (sourceId === 'shobdartho') {
+    const setMeta = getShobdarthoSetMeta(setNumber);
+    if (!setMeta) return `Set ${setNumber}`;
+    const bucketMeta = getShobdarthoBucketMeta(setMeta.bucketId);
+    if (!bucketMeta) return `Set ${setNumber}`;
+    return `${bucketMeta.displayLabel} | Set ${setMeta.bucketSetNumber}`;
+  }
   if (sourceId === 'somoccharito') {
     const setMeta = getSomoccharitoSetMeta(setNumber);
     if (!setMeta) return `Set ${setNumber}`;
     const bucketMeta = getSomoccharitoBucketMeta(setMeta.bucketId);
+    if (!bucketMeta) return `Set ${setNumber}`;
+    return `${bucketMeta.displayLabel} | Set ${setMeta.bucketSetNumber}`;
+  }
+  if (sourceId === 'somarthok') {
+    const setMeta = getSomarthokSetMeta(setNumber);
+    if (!setMeta) return `Set ${setNumber}`;
+    const bucketMeta = getSomarthokBucketMeta(setMeta.bucketId);
+    if (!bucketMeta) return `Set ${setNumber}`;
+    return `${bucketMeta.displayLabel} | Set ${setMeta.bucketSetNumber}`;
+  }
+  if (sourceId === 'ekkothay') {
+    const setMeta = getEkkothaySetMeta(setNumber);
+    if (!setMeta) return `Set ${setNumber}`;
+    const bucketMeta = getEkkothayBucketMeta(setMeta.bucketId);
     if (!bucketMeta) return `Set ${setNumber}`;
     return `${bucketMeta.displayLabel} | Set ${setMeta.bucketSetNumber}`;
   }
@@ -434,8 +612,52 @@ export function getSetWordRange(sourceId: VocabSourceId, setNumber: number): Voc
       endWordIndex: meta.endWordIndex
     };
   }
+  if (sourceId === 'biporit') {
+    const meta = getBiporitSetMeta(setNumber);
+    if (!meta) return { sourceId, setNumber, wordCount: 0, startWordIndex: 0, endWordIndex: 0 };
+    return {
+      sourceId,
+      setNumber,
+      wordCount: meta.wordCount,
+      startWordIndex: meta.startWordIndex,
+      endWordIndex: meta.endWordIndex
+    };
+  }
+  if (sourceId === 'shobdartho') {
+    const meta = getShobdarthoSetMeta(setNumber);
+    if (!meta) return { sourceId, setNumber, wordCount: 0, startWordIndex: 0, endWordIndex: 0 };
+    return {
+      sourceId,
+      setNumber,
+      wordCount: meta.wordCount,
+      startWordIndex: meta.startWordIndex,
+      endWordIndex: meta.endWordIndex
+    };
+  }
   if (sourceId === 'somoccharito') {
     const meta = getSomoccharitoSetMeta(setNumber);
+    if (!meta) return { sourceId, setNumber, wordCount: 0, startWordIndex: 0, endWordIndex: 0 };
+    return {
+      sourceId,
+      setNumber,
+      wordCount: meta.wordCount,
+      startWordIndex: meta.startWordIndex,
+      endWordIndex: meta.endWordIndex
+    };
+  }
+  if (sourceId === 'somarthok') {
+    const meta = getSomarthokSetMeta(setNumber);
+    if (!meta) return { sourceId, setNumber, wordCount: 0, startWordIndex: 0, endWordIndex: 0 };
+    return {
+      sourceId,
+      setNumber,
+      wordCount: meta.wordCount,
+      startWordIndex: meta.startWordIndex,
+      endWordIndex: meta.endWordIndex
+    };
+  }
+  if (sourceId === 'ekkothay') {
+    const meta = getEkkothaySetMeta(setNumber);
     if (!meta) return { sourceId, setNumber, wordCount: 0, startWordIndex: 0, endWordIndex: 0 };
     return {
       sourceId,
@@ -502,8 +724,44 @@ export function getSourceSetsMeta(sourceId: VocabSourceId): VocabSetMeta[] {
       endWordIndex: m.endWordIndex
     }));
   }
+  if (sourceId === 'biporit') {
+    return BIPORIT_SETS_META.map(m => ({
+      sourceId,
+      setNumber: m.setNumber,
+      wordCount: m.wordCount,
+      startWordIndex: m.startWordIndex,
+      endWordIndex: m.endWordIndex
+    }));
+  }
+  if (sourceId === 'shobdartho') {
+    return SHOBDARTHO_SETS_META.map(m => ({
+      sourceId,
+      setNumber: m.setNumber,
+      wordCount: m.wordCount,
+      startWordIndex: m.startWordIndex,
+      endWordIndex: m.endWordIndex
+    }));
+  }
   if (sourceId === 'somoccharito') {
     return SOMOCCHARITO_SETS_META.map(m => ({
+      sourceId,
+      setNumber: m.setNumber,
+      wordCount: m.wordCount,
+      startWordIndex: m.startWordIndex,
+      endWordIndex: m.endWordIndex
+    }));
+  }
+  if (sourceId === 'somarthok') {
+    return SOMARTHOK_SETS_META.map(m => ({
+      sourceId,
+      setNumber: m.setNumber,
+      wordCount: m.wordCount,
+      startWordIndex: m.startWordIndex,
+      endWordIndex: m.endWordIndex
+    }));
+  }
+  if (sourceId === 'ekkothay') {
+    return EKKOTHAY_SETS_META.map(m => ({
       sourceId,
       setNumber: m.setNumber,
       wordCount: m.wordCount,
@@ -536,8 +794,20 @@ export function getSetWordIds(sourceId: VocabSourceId, setNumber: number): strin
   if (sourceId === 'oneword') {
     return getOneWordSetMeta(setNumber)?.wordIds ?? [];
   }
+  if (sourceId === 'biporit') {
+    return getBiporitSetMeta(setNumber)?.wordIds ?? [];
+  }
+  if (sourceId === 'shobdartho') {
+    return getShobdarthoSetMeta(setNumber)?.wordIds ?? [];
+  }
   if (sourceId === 'somoccharito') {
     return getSomoccharitoSetMeta(setNumber)?.wordIds ?? [];
+  }
+  if (sourceId === 'somarthok') {
+    return getSomarthokSetMeta(setNumber)?.wordIds ?? [];
+  }
+  if (sourceId === 'ekkothay') {
+    return getEkkothaySetMeta(setNumber)?.wordIds ?? [];
   }
 
   const { startWordIndex, endWordIndex, wordCount } = getSetWordRange(sourceId, setNumber);
@@ -565,8 +835,20 @@ export function getSourceWordIds(sourceId: VocabSourceId): string[] {
   if (sourceId === 'oneword') {
     return ONEWORD_SETS_META.flatMap(s => s.wordIds);
   }
+  if (sourceId === 'biporit') {
+    return BIPORIT_SETS_META.flatMap(s => s.wordIds);
+  }
+  if (sourceId === 'shobdartho') {
+    return SHOBDARTHO_SETS_META.flatMap(s => s.wordIds);
+  }
   if (sourceId === 'somoccharito') {
     return SOMOCCHARITO_SETS_META.flatMap(s => s.wordIds);
+  }
+  if (sourceId === 'somarthok') {
+    return SOMARTHOK_SETS_META.flatMap(s => s.wordIds);
+  }
+  if (sourceId === 'ekkothay') {
+    return EKKOTHAY_SETS_META.flatMap(s => s.wordIds);
   }
 
   const { totalWords } = SOURCES_INFO[sourceId];

@@ -87,7 +87,7 @@ export const MissedWordsPanel: React.FC<MissedWordsPanelProps> = ({
                   {w.word}
                 </strong>{' '}
                 <span className="bangla-text" style={{ color: 'var(--text-muted)', fontSize: '0.85rem' }}>
-                  {w.meaningBn}
+                  {w.antonymPair ? `↔ ${w.antonymPair.right}` : w.meaningBn}
                 </span>
               </div>
               <button

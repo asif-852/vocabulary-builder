@@ -5,7 +5,7 @@ import {
   isPrepositionSource,
   isGroupVerbSource,
   isOneWordSource,
-  isSomoccharitoSource
+  isBanglaSource
 } from './catalog';
 import { FAV_SET_SIZE, sortFavouriteWords } from './favourites';
 import gre333Url from './gre333.json?url';
@@ -16,6 +16,10 @@ import foreignUrl from './foreign.json?url';
 import prepositionsUrl from './prepositions.json?url';
 import groupverbsUrl from './groupverbs.json?url';
 import onewordUrl from './oneword.json?url';
+import ekkothayUrl from './ekkothay.json?url';
+import biporitUrl from './biporit.json?url';
+import shobdarthoUrl from './shobdartho.json?url';
+import somarthokUrl from './somarthok.json?url';
 import somoccharitoUrl from './somoccharito.json?url';
 
 export { SOURCES_INFO };
@@ -29,6 +33,10 @@ const SOURCE_URLS: Record<VocabSourceId, string> = {
   prepositions: prepositionsUrl,
   groupverbs: groupverbsUrl,
   oneword: onewordUrl,
+  ekkothay: ekkothayUrl,
+  biporit: biporitUrl,
+  shobdartho: shobdarthoUrl,
+  somarthok: somarthokUrl,
   somoccharito: somoccharitoUrl
 };
 
@@ -41,6 +49,10 @@ const ALL_SOURCES: VocabSourceId[] = [
   'prepositions',
   'groupverbs',
   'oneword',
+  'ekkothay',
+  'biporit',
+  'shobdartho',
+  'somarthok',
   'somoccharito'
 ];
 const VOCAB_BOOK_SOURCES: VocabSourceId[] = ['gre333', 'wordsmart1', 'wordsmart2'];
@@ -155,7 +167,7 @@ export function wordsNeedAllCorporaForMeaning(
     isPrepositionSource(sourceId) ||
     isGroupVerbSource(sourceId) ||
     isOneWordSource(sourceId) ||
-    isSomoccharitoSource(sourceId)
+    isBanglaSource(sourceId)
   ) {
     return false;
   }

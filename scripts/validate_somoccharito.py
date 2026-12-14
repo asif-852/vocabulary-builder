@@ -1,10 +1,19 @@
+import glob
 import hashlib
 import json
 import os
 import re
+import sys
 from collections import Counter
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+if SCRIPT_DIR not in sys.path:
+    sys.path.insert(0, SCRIPT_DIR)
+
+from build_somoccharito_catalog import BUCKETS, PREVIOUS_EXAM_MCQS
+from somoccharito_mcqs import AUTHORED_MCQS
+
+ROOT = os.path.dirname(SCRIPT_DIR)
 DATA_JSON = os.path.join(ROOT, "src", "data", "somoccharito.json")
 META_TS = os.path.join(ROOT, "src", "data", "somoccharitoMeta.ts")
 
@@ -78,9 +87,19 @@ def main():
     with open(META_TS, encoding="utf-8") as f:
         meta_raw = f.read()
 
-    # Source hygiene and em dash checks
+    # Source hygiene and em dash checks across data, meta, and scripts
     raw_json_text = json.dumps(data, ensure_ascii=False)
-    for label, text in [("somoccharito.json", raw_json_text), ("somoccharitoMeta.ts", meta_raw)]:
+    check_texts: list[tuple[str, str]] = [
+        ("somoccharito.json", raw_json_text),
+        ("somoccharitoMeta.ts", meta_raw),
+    ]
+    for script_path in [os.path.join(SCRIPT_DIR, "build_somoccharito_catalog.py")] + sorted(
+        glob.glob(os.path.join(SCRIPT_DIR, "somoccharito_mcqs", "*.py"))
+    ):
+        with open(script_path, encoding="utf-8") as sf:
+            check_texts.append((os.path.relpath(script_path, ROOT), sf.read()))
+
+    for label, text in check_texts:
         if "\u2014" in text:
             errors.append(f"{label}: contains forbidden em dash U+2014")
         lower_t = text.lower()
@@ -89,6 +108,96 @@ def main():
         for tok in re.findall(r"[a-z]{4,}", lower_t):
             if hashlib.sha256(tok.encode("utf-8")).hexdigest() in FORBIDDEN_TOKEN_HASHES:
                 errors.append(f"{label}: contains forbidden confidential token")
+        if label.endswith(".py"):
+            for pat in EXAM_TAG_PATTERNS:
+                if re.search(pat, text):
+                    errors.append(f"{label}: exam tag leak matching {pat!r}")
+
+    # Curated MCQ coverage & disjointness checks
+    prev_keys = set(PREVIOUS_EXAM_MCQS)
+    auth_keys = set(AUTHORED_MCQS)
+    if prev_keys & auth_keys:
+        errors.append(f"PREVIOUS_EXAM_MCQS & AUTHORED_MCQS overlap: {prev_keys & auth_keys!r}")
+    catalog_keys = {(wa, wb) for b in BUCKETS for (wa, _, wb, _) in b["pairs"]}
+    missing_curated = catalog_keys - (prev_keys | auth_keys)
+    extra_curated = (prev_keys | auth_keys) - catalog_keys
+    if missing_curated:
+        errors.append(f"Catalog pairs missing from curated MCQs: {missing_curated!r}")
+    if extra_curated:
+        errors.append(f"Curated MCQ keys not in BUCKETS: {extra_curated!r}")
+
+    syn_groups = [
+        {"জল", "পানি", "নীর", "সলিল", "বারি", "জলাশয়", "জলা", "দিঘি", "নদী"},
+        {"ভাগ", "খণ্ড", "অংশ", "টুকরা", "টুকরো", "ভগ্নাংশ"},
+        {"কাঁধ", "স্কন্ধ"},
+        {"কাপড়", "বস্ত্র", "পোশাক", "বসন", "ছিন্নবস্ত্র", "পরিধেয়"},
+        {"শব্দ", "ধ্বনি", "আওয়াজ", "নাদ", "স্বর", "রব", "সুর"},
+        {"দরিদ্র", "গরিব", "নিঃস্ব", "কাঙাল", "অভাবী", "দুঃখী", "দীন"},
+        {"পবিত্র", "শুদ্ধ", "নির্মল", "শুচি", "খাঁটি", "স্বচ্ছ", "পরিষ্কার"},
+        {"চাঁদ", "চন্দ্র", "শশী", "ইন্দু"},
+        {"সূর্য", "রবি", "ভানু", "দিবাকর", "আলো", "কিরণ", "রশ্মি", "জ্যোতি", "দীপ্তি", "আভা", "প্রভা", "উজ্জ্বল"},
+        {"ঘর", "গৃহ", "বাড়ি", "বাসা", "আবাস", "আলয়", "নিবাস", "ভবন", "প্রাসাদ", "দালান", "কুটির", "নিকেতন"},
+        {"স্ত্রী", "পত্নী", "বউ", "বধূ", "নারী", "স্ত্রীলোক", "রমণী", "মহিলা", "কন্যা", "মেয়ে"},
+        {"স্বামী", "পতি", "প্রভু", "ভর্তা"},
+        {"বন্ধু", "মিত্র", "সখা", "প্রিয়জন", "স্বজন", "আপনজন", "বঁধু"},
+        {"শত্রু", "অরি", "রিপু", "বৈরী"},
+        {"বড়", "বৃহৎ", "বিশাল", "মহৎ", "শ্রেষ্ঠ", "প্রধান", "উন্নত", "উচ্চ", "অধিক", "বেশি", "প্রচুর"},
+        {"ছোট", "ক্ষুদ্র", "অল্প", "সামান্য", "তুচ্ছ", "কম", "সূক্ষ্ম", "সংক্ষিপ্ত", "স্বল্প"},
+        {"ভালো", "উত্তম", "সৎ", "সুন্দর", "মঙ্গল", "কল্যাণ", "শুভ", "শোভন", "মনোরম", "চমৎকার"},
+        {"খারাপ", "মন্দ", "কুৎসিত", "অসৎ", "নিকৃষ্ট", "অধম", "নীচ", "দুষ্ট", "কর্কশ", "কঠোর", "অন্যায়"},
+        {"ভয়", "ভীতি", "শঙ্কা", "আতঙ্ক", "ত্রাস", "উদ্বেগ"},
+        {"ইচ্ছা", "আকাঙ্ক্ষা", "বাসনা", "কামনা", "সাধ", "অভিপ্রায়", "আগ্রহ", "লোভ", "লালসা"},
+        {"কষ্ট", "দুঃখ", "ব্যথা", "বেদনা", "যন্ত্রণা", "পীড়া", "ক্লেশ", "শোক", "তাপ"},
+        {"আনন্দ", "সুখ", "হর্ষ", "খুশি", "আমোদ", "তৃপ্তি", "সন্তোষ"},
+        {"পথ", "রাস্তা", "মার্গ", "সড়ক"},
+        {"সময়", "কাল", "ক্ষণ", "বেলা", "দিন", "দিবস", "বৎসর", "বছর", "যুগ"},
+        {"শেষ", "অন্ত", "সমাপ্তি", "প্রান্ত", "সীমা", "কিনারা", "তীর", "কূল", "পাড়"},
+        {"শুরু", "আরম্ভ", "আদি", "মূল", "গোড়া", "উৎপত্তি", "সূচনা"},
+        {"শক্তি", "বল", "ক্ষমতা", "সামর্থ্য", "বীর্য", "তেজ", "জোর", "দক্ষতা", "যোগ্যতা"},
+        {"সকল", "সমস্ত", "সব", "সম্পূর্ণ", "সমগ্র", "পুরো", "অখণ্ড", "সার্বিক"},
+        {"খাদ্য", "আহার", "ভোজন", "অন্ন", "ভাত", "খাবার", "অশন"},
+        {"মৃত্যু", "মরণ", "বিনাশ", "ধ্বংস", "নাশ", "ক্ষয়", "বিলুপ্তি"},
+        {"আকাশ", "গগন", "ব্যোম", "নভ", "অম্বর"},
+        {"মাটি", "মৃত্তিকা", "ধূলি", "ধূলা", "পৃথিবী", "ভূমি", "জমি", "ধরণি"},
+        {"গাছ", "বৃক্ষ", "তরু", "উদ্ভিদ", "লতা"},
+        {"ফুল", "পুষ্প", "কুসুম", "মঞ্জরি"},
+        {"পাখি", "বিহগ", "পক্ষী"},
+        {"পাহাড়", "পর্বত", "গিরি", "শৈল"},
+        {"হাতি", "হস্তী", "গজ", "দ্বিপ", "করী"},
+        {"সাপ", "সর্প", "অহি", "নাগ", "ফণী"},
+        {"ঘোড়া", "অশ্ব", "তুরগ"},
+        {"কাজ", "কর্ম", "ক্রিয়া", "কার্য", "চাকরি", "পেশা"},
+        {"কথা", "বাক্য", "উক্তি", "বাণী", "বচন", "কথিত"},
+        {"দেখা", "দর্শন", "দৃষ্টি", "তাকানো", "চোখ", "নয়ন", "আঁখি", "চক্ষু"},
+        {"শোনা", "শ্রবণ", "কান", "কর্ণ"},
+        {"আগুন", "অগ্নি", "অনল", "দহন", "জ্বালা", "অগ্নিশিখা"},
+        {"বাতাস", "বায়ু", "পবন", "সমীর", "হাওয়া"},
+        {"অলংকার", "গহনা", "ভূষণ", "আভরণ"},
+        {"সোনা", "স্বর্ণ", "কাঞ্চন", "কনক", "হেম"},
+        {"টাকা", "অর্থ", "ধন", "সম্পদ", "বিত্ত", "মূল্য", "দাম"},
+        {"জ্ঞানী", "পণ্ডিত", "বিদ্বান", "বুদ্ধিমান", "বিজ্ঞ", "শিক্ষিত"},
+        {"মূর্খ", "অজ্ঞ", "নির্বোধ", "বোকা", "অশিক্ষিত", "জ্ঞানহীন"},
+        {"সত্য", "ঠিক", "যথার্থ", "সঠিক", "ন্যায়", "যথাযথ"},
+        {"মিথ্যা", "ভুল", "অসত্য", "অলীক", "কাল্পনিক", "ভ্রম"},
+        {"নতুন", "নব", "নবীন", "আধুনিক", "সাম্প্রতিক"},
+        {"পুরানো", "পুরাতন", "প্রাচীন", "পূর্ব", "অতীত", "চিরন্তন"},
+        {"কাছে", "নিকট", "সন্নিকট", "পাশে", "সমীপ", "নৈকট্য"},
+        {"দূরে", "দূর", "ব্যবধান", "পৃথক", "আলাদা", "ভিন্ন"},
+        {"এক", "অভিন্ন", "সমান", "তুল্য", "সদৃশ", "মিল", "ঐক্য"},
+        {"দ্রুত", "বেগ", "গতি", "শীঘ্র", "ত্বরিত", "সত্বর", "তাড়াতাড়ি"},
+        {"ধীর", "স্থির", "শান্ত", "নীরব", "নিস্তব্ধ", "নিশ্চল"},
+        {"চিহ্ন", "দাগ", "লক্ষণ", "প্রতীক", "সংকেত", "ছাপ"},
+        {"দান", "অর্পণ", "প্রদান", "ত্যাগ", "উৎসর্গ", "বিতরণ"},
+        {"আঘাত", "প্রহার", "ক্ষত", "চোট", "মার", "চপেটাঘাত", "পদাঘাত"},
+        {"রোগ", "ব্যাধি", "অসুখ", "জ্বর", "মহামারী"},
+        {"ভাঙন", "ভঙ্গ"},
+    ]
+
+    def syn_group_ids(text: str) -> set[int]:
+        toks = set(re.sub(r"[,\.\(\)ও/;:'\"]", " ", text).split())
+        return {gi for gi, grp in enumerate(syn_groups) if toks & grp}
+
+    verbatim_syn_allowlist = {("নীর", "নীড়"), ("অবিহিত", "অভিহিত")}
 
     seen_pairs: set[tuple[str, str]] = set()
     correct_idx_counts: Counter[int] = Counter()
@@ -152,6 +261,129 @@ def main():
             trimmed = [o.strip() for o in opts if isinstance(o, str) and o.strip()]
             if len(trimmed) != 4 or len(set(trimmed)) != 4:
                 errors.append(f"{expected_id}: options must be 4 unique non-empty strings: {opts!r}")
+            else:
+                # Option-length / sanity check
+                for o in trimmed:
+                    if len(o) > 65:
+                        errors.append(f"{expected_id}: overly long MCQ option ({len(o)} chars): {o!r}")
+
+                if isinstance(c_idx, int) and 0 <= c_idx <= 3:
+                    corr = trimmed[c_idx]
+                    is_pair_mcq = " ও " in corr and (
+                        "যথাক্রমে" in stem
+                        or "শব্দজোড়" in stem
+                        or "শব্দগুচ্ছ" in stem
+                        or "শব্দ যুগল" in stem
+                        or "শব্দযুগল" in stem
+                    )
+                    is_comma_pair_mcq = (not is_pair_mcq) and "," in corr and (
+                        "শব্দদ্বয়ের" in stem
+                        or "শব্দযুগলের" in stem
+                        or "পার্থক্যের" in stem
+                        or "যথাক্রমে" in stem
+                        or "শব্দজোড়" in stem
+                    )
+
+                    if is_pair_mcq:
+                        l_vals: list[str] = []
+                        r_vals: list[str] = []
+                        for o in trimmed:
+                            if o == "কোনোটিই নয়":
+                                continue
+                            if "," in o:
+                                errors.append(
+                                    f"{expected_id}: comma not allowed inside ' ও ' pair option: {o!r}"
+                                )
+                                break
+                            sep_cnt = o.count(" ও ")
+                            if sep_cnt != 1:
+                                errors.append(
+                                    f"{expected_id}: pair option must have exactly 1 ' ও ' separator (got {sep_cnt}): {o!r}"
+                                )
+                                break
+                            lhs, rhs = [p.strip() for p in o.split(" ও ", 1)]
+                            if not lhs or not rhs:
+                                errors.append(f"{expected_id}: empty half in pair option {o!r}")
+                                break
+                            l_vals.append(lhs)
+                            r_vals.append(rhs)
+                        else:
+                            c_lhs, c_rhs = [p.strip() for p in corr.split(" ও ", 1)]
+                            l_counter = Counter(l_vals)
+                            r_counter = Counter(r_vals)
+                            l_cnt = l_counter[c_lhs]
+                            r_cnt = r_counter[c_rhs]
+                            is_single_anchor = (l_cnt == 4 and r_cnt == 1) or (l_cnt == 1 and r_cnt == 4)
+                            is_grid_2x2 = (
+                                len(l_vals) == 4
+                                and len(r_vals) == 4
+                                and sorted(l_counter.values()) == [2, 2]
+                                and sorted(r_counter.values()) == [2, 2]
+                            )
+
+                            if (l_cnt >= 2 and r_cnt >= 2) and not (is_single_anchor or is_grid_2x2):
+                                errors.append(
+                                    f"{expected_id}: majority-vote giveaway in pair MCQ (L_cnt={l_cnt}, R_cnt={r_cnt}): {trimmed!r}"
+                                )
+
+                            if (w1, w2) not in prev_keys and len(l_vals) == 4 and len(r_vals) == 4:
+                                pair_tuples = list(zip(l_vals, r_vals))
+                                has_rev = (c_rhs, c_lhs) in pair_tuples
+                                if has_rev:
+                                    if l_cnt != 1 or r_cnt != 1:
+                                        errors.append(
+                                            f"{expected_id}: authored pair MCQ leaks via reversed+repeated side (L={l_cnt}, R={r_cnt}): {trimmed!r}"
+                                        )
+                                else:
+                                    is_all_distinct = l_cnt == 1 and r_cnt == 1
+                                    if not (is_single_anchor or is_grid_2x2 or is_all_distinct):
+                                        errors.append(
+                                            f"{expected_id}: authored pair MCQ must use L1/L2/L3/L4/L5 exploit-free layout: {trimmed!r}"
+                                        )
+                    elif is_comma_pair_mcq:
+                        for o in trimmed:
+                            if o == "কোনোটিই নয়":
+                                continue
+                            if " ও " in o:
+                                errors.append(
+                                    f"{expected_id}: ' ও ' not allowed inside comma pair option: {o!r}"
+                                )
+                            if o.count(",") != 1:
+                                errors.append(
+                                    f"{expected_id}: comma pair option must have exactly 1 comma: {o!r}"
+                                )
+                    else:
+                        for o in trimmed:
+                            if "," in o:
+                                errors.append(
+                                    f"{expected_id}: comma not allowed inside contrast-cue option: {o!r}"
+                                )
+
+                    if (w1, w2) not in verbatim_syn_allowlist:
+                        if is_pair_mcq:
+                            c_parts = [p.strip() for p in corr.split(" ও ", 1)]
+                            cg0, cg1 = syn_group_ids(c_parts[0]), syn_group_ids(c_parts[1])
+                            for oi, o in enumerate(trimmed):
+                                if oi == c_idx or " ও " not in o:
+                                    continue
+                                d_parts = [p.strip() for p in o.split(" ও ", 1)]
+                                dg0, dg1 = syn_group_ids(d_parts[0]), syn_group_ids(d_parts[1])
+                                m0 = (d_parts[0] == c_parts[0]) or bool(cg0 & dg0)
+                                m1 = (d_parts[1] == c_parts[1]) or bool(cg1 & dg1)
+                                if m0 and m1:
+                                    errors.append(
+                                        f"{expected_id}: semantic collision in pair distractor {o!r} vs {corr!r}"
+                                    )
+                        else:
+                            cg = syn_group_ids(corr)
+                            for oi, o in enumerate(trimmed):
+                                if oi == c_idx:
+                                    continue
+                                dg = syn_group_ids(o)
+                                if cg & dg:
+                                    errors.append(
+                                        f"{expected_id}: semantic collision in cue distractor {o!r} vs {corr!r}"
+                                    )
 
         if not isinstance(c_idx, int) or not (0 <= c_idx <= 3):
             errors.append(f"{expected_id}: invalid correctIndex {c_idx!r}")

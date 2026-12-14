@@ -50,6 +50,10 @@
   - Group Verbs: `python scripts/validate_group_verbs.py`, `python scripts/build_group_verbs_catalog.py`, and `python scripts/validate_group_verbs_app.py`
   - One Word Substitution: `python scripts/validate_one_word.py`, `python scripts/build_one_word_catalog.py`, and `python scripts/validate_one_word_app.py`
   - Somoccharito Shobdo: `python scripts/build_somoccharito_catalog.py` & `python scripts/validate_somoccharito.py`
+  - Ek Kothay Prokash: `python scripts/build_ekkothay_catalog.py` & `python scripts/validate_ekkothay.py`
+  - Somarthok Shobdo: `python scripts/build_somarthok_catalog.py` & `python scripts/validate_somarthok.py`
+  - Shobdartho: `python scripts/build_shobdartho_catalog.py` & `python scripts/validate_shobdartho.py`
+  - Biporit Shobdo: `python scripts/build_biporit_catalog.py` & `python scripts/validate_biporit.py`
   - Every validator must pass with `0` errors before building or committing.
 
 ---
@@ -70,7 +74,7 @@
   - Do not create one hub tile per Bengali letter (the Bengali alphabet has too many letters); instead group multiple consecutive letters into balanced multi-letter buckets (or thematic groups where natural, such as `ek kothay prokash`) so every group holds a reasonable number of entries.
 - **Practice Mode & Question Curation**:
   - Build **one dedicated practice mode** per birochon topic, following a consistent topic-specific question structure.
-  - Maintain both constraints simultaneously: prioritize **previous-exam questions** from curated source materials whenever available (with exam names and years stripped per Section 2), but only select previous-exam items that strictly match that topic's dedicated question structure (e.g., for `somoccharito`, every stem must contrast both twins via pair-meaning or contrast-cue format, never standalone single-word `shobdartho` or `ek kothay prokash` stems); for remaining entries without matching previous-exam items, author questions strictly matching the structure, phrasing, and difficulty vibe of those valid previous-exam questions.
+  - Prioritize **previous-exam questions** from curated source materials whenever available (with exam names and years stripped per Section 2), maintaining the topic's fixed question structure as the standard. A small number of genuine structural exceptions from previous-exam questions are acceptable when natural; when a previous-exam question does not match the topic's fixed structure, prefer adapting and reformatting its content (headword, answer, and distractors) into our fixed structure rather than abandoning it. For remaining entries without a matching or adaptable previous-exam item, author questions strictly matching the structure, phrasing, and difficulty vibe of those valid previous-exam questions.
 - **Approved Study Card Specs (Zero-Jump, Unidirectional, Web + Mobile `<= 640px`)**:
   1. **`bagdhara`**: 5-entry batch card, unidirectional (`bagdhara -> ortho` only), with optional `bakko` (example sentence) `ON/OFF` toggle pill. Use a 2-column side-by-side split on Web (idiom left, meaning right, no middle void) stacking cleanly to 2 lines on mobile.
   2. **`ek kothay prokash`**: 5-entry thematic batch card (with theme badge pill), unidirectional (`bakyangsho -> ekkotha` only). Use a 2-column side-by-side split on Web (phrase left, highlighted single word pill right, no middle void) stacking cleanly to 2 lines on mobile.

@@ -1,11 +1,11 @@
 import React, { useMemo, useState } from 'react';
 import { SentenceCompletionQuestion, VocabSourceId, VocabWord } from '../../data/vocabSchema';
-import { getWordSentenceQuestions } from '../../data/catalog';
+import { getWordSentenceQuestions, isBiporitSource, isEkkothaySource, isShobdarthoSource, isSomarthokSource } from '../../data/catalog';
 import { useSetWords } from '../../hooks/useSetWords';
 import type { FavouritesApi } from '../../hooks/useFavourites';
 import { DataLoadState } from '../DataLoadState';
 import { MissedWordsPanel } from './MissedWordsPanel';
-import { ArrowLeft, ArrowRight, Check, RotateCcw, X } from 'lucide-react';
+import { AlertCircle, ArrowLeft, ArrowRight, Check, RotateCcw, X } from 'lucide-react';
 
 interface BanglaQuizModeProps {
   sourceId: VocabSourceId;
@@ -23,6 +23,12 @@ interface QuestionState {
 }
 
 const BN_OPTION_LABELS = ['ক', 'খ', 'গ', 'ঘ'];
+
+const formatEkkothayTheme = (theme?: string): string => {
+  if (!theme) return 'বিবিধ';
+  if (theme === 'বিবিধ' || theme === 'বিভিন্ন বিষয়') return theme;
+  return `থিম: ${theme}`;
+};
 
 export const BanglaQuizMode: React.FC<BanglaQuizModeProps> = ({
   sourceId,
@@ -52,10 +58,17 @@ export const BanglaQuizMode: React.FC<BanglaQuizModeProps> = ({
     );
   }
 
+  const isEkkothay = isEkkothaySource(sourceId);
+  const isBiporit = isBiporitSource(sourceId);
+  const isShobdartho = isShobdarthoSource(sourceId);
+  const isSomarthok = isSomarthokSource(sourceId);
+
   if (words.length === 0) {
     return (
       <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
-        <p style={{ color: 'var(--text-secondary)', marginBottom: '12px' }}>No pairs in this set.</p>
+        <p style={{ color: 'var(--text-secondary)', marginBottom: '12px' }}>
+          {isEkkothay ? 'No entries in this set.' : isShobdartho || isSomarthok ? 'No words in this set.' : 'No pairs in this set.'}
+        </p>
         <button onClick={onBackToHub} className="pill-button">Back to Practice Modes</button>
       </div>
     );
@@ -63,6 +76,7 @@ export const BanglaQuizMode: React.FC<BanglaQuizModeProps> = ({
 
   return (
     <BanglaQuizContent
+      sourceId={sourceId}
       setLabel={setLabel}
       favourites={favourites}
       isFavouritesSet={isFavouritesSet}
@@ -73,24 +87,47 @@ export const BanglaQuizMode: React.FC<BanglaQuizModeProps> = ({
 };
 
 const BanglaQuizContent: React.FC<{
+  sourceId: VocabSourceId;
   setLabel: string;
   favourites: FavouritesApi;
   isFavouritesSet: boolean;
   onBackToHub: () => void;
   words: VocabWord[];
-}> = ({ setLabel, favourites, isFavouritesSet, onBackToHub, words }) => {
+}> = ({ sourceId, setLabel, favourites, isFavouritesSet, onBackToHub, words }) => {
+  const isEkkothay = isEkkothaySource(sourceId);
+  const isBiporit = isBiporitSource(sourceId);
+  const isShobdartho = isShobdarthoSource(sourceId);
+  const isSomarthok = isSomarthokSource(sourceId);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, QuestionState>>({});
 
   const questions = useMemo<{ word: VocabWord; sc: SentenceCompletionQuestion }[]>(() => {
-    const out: { word: VocabWord; sc: SentenceCompletionQuestion }[] = [];
-    for (const w of words) {
-      const list = getWordSentenceQuestions(w);
-      if (list.length > 0) {
-        out.push({ word: w, sc: list[0] });
+    const perWord = words.map(w => getWordSentenceQuestions(w).map(sc => ({ word: w, sc })));
+    const maxPasses = perWord.reduce((m, list) => Math.max(m, list.length), 0);
+    const ordered: { word: VocabWord; sc: SentenceCompletionQuestion }[] = [];
+    for (let pass = 0; pass < maxPasses; pass++) {
+      for (const list of perWord) {
+        if (pass < list.length) {
+          const item = list[pass];
+          const prev = ordered[ordered.length - 1];
+          if (prev && prev.word.id === item.word.id && words.length >= 2 && ordered.length >= 2) {
+            let insertAt = -1;
+            for (let j = ordered.length - 1; j >= 1; j--) {
+              if (ordered[j - 1].word.id !== item.word.id && ordered[j].word.id !== item.word.id) {
+                insertAt = j;
+                break;
+              }
+            }
+            if (insertAt !== -1) {
+              ordered.splice(insertAt, 0, item);
+              continue;
+            }
+          }
+          ordered.push(item);
+        }
       }
     }
-    return out;
+    return ordered;
   }, [words]);
 
   const currentItem = questions[currentIndex];
@@ -135,9 +172,14 @@ const BanglaQuizContent: React.FC<{
 
   if (isComplete) {
     const scorePct = questions.length > 0 ? Math.round((totalCorrect / questions.length) * 100) : 0;
-    const missedWords = questions
-      .filter((_, i) => answers[i]?.isAnswered && !answers[i].isCorrect)
-      .map(q => q.word);
+    const seenMissed = new Set<string>();
+    const missedWords: VocabWord[] = [];
+    questions.forEach((item, i) => {
+      if (answers[i]?.isAnswered && !answers[i].isCorrect && !seenMissed.has(item.word.id)) {
+        seenMissed.add(item.word.id);
+        missedWords.push(item.word);
+      }
+    });
 
     return (
       <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
@@ -201,7 +243,7 @@ const BanglaQuizContent: React.FC<{
             <MissedWordsPanel
               missedWords={missedWords}
               favourites={favourites}
-              pluralLabel="Pairs"
+              pluralLabel={isEkkothay ? 'Entries' : isShobdartho || isSomarthok ? 'Words' : 'Pairs'}
             />
           )}
         </div>
@@ -240,7 +282,7 @@ const BanglaQuizContent: React.FC<{
         </button>
 
         <div className="practice-top-title">
-          <span className="bangla-text">{setLabel}</span>: Confusable Pairs MCQ
+          <span className="bangla-text">{setLabel}</span>: {isEkkothay ? 'One-Word Expression MCQ' : isBiporit ? 'Antonyms MCQ' : isShobdartho ? 'Word Meaning MCQ' : isSomarthok ? 'Synonyms MCQ' : 'Confusable Pairs MCQ'}
         </div>
 
         <div className="practice-top-score">
@@ -269,7 +311,7 @@ const BanglaQuizContent: React.FC<{
       >
         <div>
           <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', textTransform: 'uppercase', fontWeight: 600 }}>
-            Choose the correct meaning:
+            {isEkkothay ? 'Choose the exact one-word expression:' : isBiporit ? 'Choose the exact antonym:' : isSomarthok ? 'Choose the correct answer:' : 'Choose the correct meaning:'}
           </div>
           <div
             className="bangla-text"
@@ -391,7 +433,29 @@ const BanglaQuizContent: React.FC<{
               )}
             </div>
 
-            {cp && (
+            {currentWord.antonymPair ? (
+              <div className="bip-review-grid" style={{ borderTop: '1px solid #e2e8f0', paddingTop: '10px' }}>
+                <div className="bip-cell">
+                  <div className="bip-word-left bangla-text" style={{ fontSize: '1.06rem' }}>
+                    {currentWord.antonymPair.left}
+                  </div>
+                  {currentWord.antonymPair.leftGloss && (
+                    <div className="bip-gloss bangla-text">{currentWord.antonymPair.leftGloss}</div>
+                  )}
+                </div>
+
+                <span className="bip-sep" aria-hidden="true">↔</span>
+
+                <div className="bip-cell">
+                  <div className="bip-word-right bangla-text" style={{ fontSize: '1.06rem' }}>
+                    {currentWord.antonymPair.right}
+                  </div>
+                  {currentWord.antonymPair.rightGloss && (
+                    <div className="bip-gloss bangla-text">{currentWord.antonymPair.rightGloss}</div>
+                  )}
+                </div>
+              </div>
+            ) : cp ? (
               <div className="som-pair-grid" style={{ borderTop: '1px solid #e2e8f0', paddingTop: '10px' }}>
                 <div className="som-half">
                   <div className="som-word bangla-text" style={{ fontSize: '1.06rem' }}>
@@ -410,6 +474,75 @@ const BanglaQuizContent: React.FC<{
                   </div>
                   <div className="som-meaning bangla-text" style={{ fontSize: '0.94rem' }}>
                     {cp.second.meaningBn}
+                  </div>
+                </div>
+              </div>
+            ) : currentWord.synonymGroup ? (
+              <div style={{ borderTop: '1px solid #e2e8f0', paddingTop: '10px', display: 'flex', flexDirection: 'column', gap: '10px' }}>
+                <div className="syn-review-head">
+                  <span className="bn-headword-sm bangla-text" style={{ fontSize: '1.12rem' }}>
+                    {currentWord.word}
+                  </span>
+                  <span className="syn-count-badge bangla-text" style={{ fontSize: '0.78rem' }}>
+                    {String(currentWord.synonymGroup.items.length).replace(/\d/g, d => '০১২৩৪৫৬৭৮৯'[Number(d)])}টি প্রতিশব্দ
+                  </span>
+                </div>
+                <div className="syn-review-chips">
+                  {currentWord.synonymGroup.items.map((syn, idx) => {
+                    const correctOpt = sc.options[sc.correctIndex] ?? '';
+                    const isHit = syn.word === correctOpt || sc.sentenceWithBlank.includes(syn.word);
+                    return (
+                      <span
+                        key={`${syn.word}-${idx}`}
+                        className={`syn-chip-sm bangla-text ${syn.core ? 'is-core' : ''} ${isHit ? 'is-hit' : ''}`}
+                      >
+                        {syn.word}
+                      </span>
+                    );
+                  })}
+                </div>
+                {currentWord.synonymGroup.trap && (
+                  <div className="syn-review-trap bangla-text">
+                    <span style={{ flexShrink: 0, marginTop: '2px', display: 'inline-flex' }}>
+                      <AlertCircle size={15} />
+                    </span>
+                    <div>
+                      <strong>বিভ্রান্তি সতর্কতা:</strong> {currentWord.synonymGroup.trap}
+                    </div>
+                  </div>
+                )}
+              </div>
+            ) : isEkkothay ? (
+              <div className="ek-review-grid" style={{ borderTop: '1px solid #e2e8f0', paddingTop: '10px' }}>
+                <div className="ek-phrase-col">
+                  <div className="ek-phrase-text bangla-text" style={{ fontSize: '0.98rem' }}>
+                    {currentWord.meaningBn}
+                  </div>
+                  {currentWord.themeBn && (
+                    <span className="ek-theme-pill-sm bangla-text" style={{ marginTop: '2px' }}>
+                      {formatEkkothayTheme(currentWord.themeBn)}
+                    </span>
+                  )}
+                </div>
+                <div className="ek-word-col">
+                  <div className="ek-target-wrap">
+                    <span className="ek-arrow" aria-hidden="true">→</span>
+                    <span className="ek-word-pill bangla-text" style={{ fontSize: '1.06rem' }}>
+                      {currentWord.word}
+                    </span>
+                  </div>
+                </div>
+              </div>
+            ) : (
+              <div className="shob-row-grid" style={{ borderTop: '1px solid #e2e8f0', paddingTop: '10px' }}>
+                <div className="shob-word-col">
+                  <div className="bn-headword-sm bangla-text" style={{ fontSize: '1.08rem' }}>
+                    {currentWord.word}
+                  </div>
+                </div>
+                <div className="shob-meaning-col">
+                  <div className="bn-meaning-sm bangla-text" style={{ fontSize: '0.96rem' }}>
+                    {currentWord.meaningBn}
                   </div>
                 </div>
               </div>

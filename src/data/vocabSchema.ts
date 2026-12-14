@@ -17,6 +17,10 @@ export type VocabSourceId =
   | 'prepositions'
   | 'groupverbs'
   | 'oneword'
+  | 'ekkothay'
+  | 'biporit'
+  | 'shobdartho'
+  | 'somarthok'
   | 'somoccharito';
 
 export type PracticeModeId =
@@ -50,6 +54,24 @@ export interface ConfusableTwinItem {
 export interface ConfusablePairData {
   first: ConfusableTwinItem;
   second: ConfusableTwinItem;
+}
+
+export interface AntonymPairData {
+  left: string;
+  right: string;
+  leftGloss?: string;
+  rightGloss?: string;
+}
+
+export interface SynonymChipItem {
+  word: string;
+  hint: string;
+  core?: boolean;
+}
+
+export interface SynonymGroupData {
+  items: SynonymChipItem[];
+  trap?: string;
 }
 
 export interface SentenceCompletionQuestion {
@@ -92,6 +114,7 @@ export interface VocabWord {
   letterSetNumber?: number;   // 1-based set index within letter group (for prepositions)
   bucketId?: string;          // Letter bucket ID for Bangla Birochon sections
   bucketSetNumber?: number;   // 1-based set index within Bangla letter bucket
+  themeBn?: string;           // Theme heading for Ek Kothay Prokash entries
   pattern?: string;           // e.g., "Accuse (sb) {{of}} (sth)" (for prepositions)
   disambiguator?: string;     // Optional short cue shown in Explanation OFF when headword+slot collide
   relatedForms?: string[];    // Optional 1-line notes, e.g. ["Compare: Abhorrent to (sb) (adj.)"]
@@ -105,6 +128,8 @@ export interface VocabWord {
   sentenceCompletions?: SentenceCompletionQuestion[]; // One question per sense for multi-meaning group verbs
   multiSynonyms?: MultiSynonymData; // High-caliber multi-synonym question options (vocab books)
   confusablePair?: ConfusablePairData; // Twin confusable Bengali pair data
+  antonymPair?: AntonymPairData; // Aligned Bengali antonym pair data
+  synonymGroup?: SynonymGroupData; // Single-headword Bengali synonym chip cloud data
 }
 
 export interface VocabSet {

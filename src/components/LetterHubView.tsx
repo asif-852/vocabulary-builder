@@ -9,6 +9,14 @@ import {
   getOneWordGenreWordIds,
   getPrepositionLetterMeta,
   getPrepositionLetterWordIds,
+  getEkkothayBucketMeta,
+  getEkkothayBucketWordIds,
+  getBiporitBucketMeta,
+  getBiporitBucketWordIds,
+  getShobdarthoBucketMeta,
+  getShobdarthoBucketWordIds,
+  getSomarthokBucketMeta,
+  getSomarthokBucketWordIds,
   getSomoccharitoBucketMeta,
   getSomoccharitoBucketWordIds
 } from '../data/catalog';
@@ -16,7 +24,7 @@ import { prefetchSourceWords } from '../data/index';
 import { useStudyProgress } from '../hooks/useStudyProgress';
 
 interface LetterHubViewProps {
-  sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'somoccharito';
+  sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'ekkothay' | 'biporit' | 'shobdartho' | 'somarthok' | 'somoccharito';
   letter: string;
   progress: ReturnType<typeof useStudyProgress>;
   onBackToHome: () => void;
@@ -35,6 +43,10 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
   const isPrep = sourceId === 'prepositions';
   const isGroupVerb = sourceId === 'groupverbs';
   const isOneWord = sourceId === 'oneword';
+  const isEkkothay = sourceId === 'ekkothay';
+  const isBiporit = sourceId === 'biporit';
+  const isShobdartho = sourceId === 'shobdartho';
+  const isSomarthok = sourceId === 'somarthok';
   const isSomoccharito = sourceId === 'somoccharito';
   const backLabel = isPrep
     ? 'Back to Appropriate Preposition'
@@ -42,12 +54,28 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
     ? 'Back to Phrasal Verbs'
     : isOneWord
     ? 'Back to One Word Substitution'
+    : isEkkothay
+    ? 'Back to এক কথায় প্রকাশ'
+    : isBiporit
+    ? 'Back to বিপরীত শব্দ'
+    : isShobdartho
+    ? 'Back to শব্দার্থ'
+    : isSomarthok
+    ? 'Back to সমার্থক শব্দ'
     : isSomoccharito
     ? 'Back to সমোচ্চারিত শব্দ'
     : 'Back to Idioms & Phrases';
 
-  if (isSomoccharito) {
-    const meta = getSomoccharitoBucketMeta(letter);
+  if (isEkkothay || isBiporit || isShobdartho || isSomarthok || isSomoccharito) {
+    const meta = isEkkothay
+      ? getEkkothayBucketMeta(letter)
+      : isBiporit
+      ? getBiporitBucketMeta(letter)
+      : isShobdartho
+      ? getShobdarthoBucketMeta(letter)
+      : isSomarthok
+      ? getSomarthokBucketMeta(letter)
+      : getSomoccharitoBucketMeta(letter);
     if (!meta) {
       return (
         <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
@@ -76,8 +104,18 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
       );
     }
 
-    const bucketWordIds = getSomoccharitoBucketWordIds(meta.bucketId);
+    const bucketWordIds = isEkkothay
+      ? getEkkothayBucketWordIds(meta.bucketId)
+      : isBiporit
+      ? getBiporitBucketWordIds(meta.bucketId)
+      : isShobdartho
+      ? getShobdarthoBucketWordIds(meta.bucketId)
+      : isSomarthok
+      ? getSomarthokBucketWordIds(meta.bucketId)
+      : getSomoccharitoBucketWordIds(meta.bucketId);
     const bucketProg = progress.getIdsProgress(bucketWordIds);
+    const unitSingular = isEkkothay ? 'entry' : isShobdartho || isSomarthok ? 'word' : 'pair';
+    const unitPlural = isEkkothay ? 'entries' : isShobdartho || isSomarthok ? 'words' : 'pairs';
 
     return (
       <div style={{ display: 'flex', flexDirection: 'column', gap: '22px' }}>
@@ -113,7 +151,7 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
                 fontWeight: 600
               }}
             >
-              সমোচ্চারিত ভিন্নার্থক শব্দ
+              {isEkkothay ? 'এক কথায় প্রকাশ' : isBiporit ? 'বিপরীত শব্দ' : isShobdartho ? 'শব্দার্থ' : isSomarthok ? 'সমার্থক শব্দ' : 'সমোচ্চারিত ভিন্নার্থক শব্দ'}
             </div>
             <h2
               className="bangla-text"
@@ -122,14 +160,14 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
               বর্ণগুচ্ছ: {meta.displayLabel}
             </h2>
             <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
-              {meta.totalWords} {meta.totalWords === 1 ? 'pair' : 'pairs'} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
+              {meta.totalWords} {meta.totalWords === 1 ? unitSingular : unitPlural} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
             </p>
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.85rem', fontWeight: 500 }}>
               <span style={{ color: 'var(--text-secondary)' }}>
-                Group Progress: <strong>{bucketProg.studiedCount}</strong> / {bucketProg.totalCount} pairs
+                Group Progress: <strong>{bucketProg.studiedCount}</strong> / {bucketProg.totalCount} {unitPlural}
               </span>
               <span style={{ color: 'var(--accent-primary)', fontWeight: 600 }}>
                 {bucketProg.percentage}%
@@ -150,14 +188,18 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
         {/* Flat Sets Grid */}
         <div className="home-set-grid">
           {meta.sets.map(s => {
-            const setProg = progress.getSetProgress('somoccharito', s.setNumber);
-            const cardCount = Math.ceil(s.wordCount / 5);
+            const setProg = progress.getSetProgress(sourceId, s.setNumber);
+            const cardCount = 'cardCount' in s && typeof s.cardCount === 'number'
+              ? s.cardCount
+              : isSomarthok
+              ? s.wordCount
+              : Math.ceil(s.wordCount / 5);
             return (
               <div
                 key={s.setNumber}
                 onClick={() => onSelectSet(s.setNumber)}
-                onMouseEnter={() => prefetchSourceWords('somoccharito')}
-                onTouchStart={() => prefetchSourceWords('somoccharito')}
+                onMouseEnter={() => prefetchSourceWords(sourceId)}
+                onTouchStart={() => prefetchSourceWords(sourceId)}
                 style={{
                   backgroundColor: '#ffffff',
                   border: setProg.status === 'completed'
@@ -191,7 +233,7 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
                 </div>
 
                 <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
-                  {s.wordCount} pairs · {cardCount} cards
+                  {s.wordCount} {s.wordCount === 1 ? unitSingular : unitPlural} · {cardCount} {cardCount === 1 ? 'card' : 'cards'}
                 </div>
 
                 <div>

@@ -2,8 +2,15 @@ import hashlib
 import json
 import os
 import re
+import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+if SCRIPT_DIR not in sys.path:
+    sys.path.insert(0, SCRIPT_DIR)
+
+from somoccharito_mcqs import AUTHORED_MCQS
+
+ROOT = os.path.dirname(SCRIPT_DIR)
 OUT_JSON = os.path.join(ROOT, "src", "data", "somoccharito.json")
 OUT_META = os.path.join(ROOT, "src", "data", "somoccharitoMeta.ts")
 
@@ -90,7 +97,7 @@ BUCKETS = [
             ("আহুতি", "হোমের উপকরণ", "আহূতি", "আহ্বান"),
             ("আষাঢ়", "মাসের নাম", "আসার", "প্রবল বর্ষণ"),
             ("আশা", "আকাঙ্ক্ষা", "আসা", "আগমন"),
-            ("আঁশ", "তন্তু, মাছের শঙ্ক", "আঁষ", "আমিষ"),
+            ("আঁশ", "তন্তু, মাছের শল্ক", "আঁষ", "আমিষ"),
             ("আধি", "দুশ্চিন্তা", "আঁধি", "ঝড়ো হাওয়া"),
             ("আপন", "নিজ", "আপণ", "দোকান"),
             ("আবৃতি", "আবরণ", "আবৃত্তি", "কবিতাপাঠ"),
@@ -371,7 +378,7 @@ BUCKETS = [
 PREVIOUS_EXAM_MCQS = {
     ("অংশ", "অংস"): {
         "stem": "'অংশ' ও 'অংস' এই শব্দগুচ্ছের অর্থ হলো:",
-        "options": ["ভাগ ও স্থান", "ভাগ ও স্কন্ধ", "খণ্ড ও স্কন্ধ", "কোনোটিই নয়"],
+        "options": ["ভাগ ও স্থান", "ভাগ ও স্কন্ধ", "স্কন্ধ ও ভাগ", "কোনোটিই নয়"],
         "correctIndex": 1,
     },
     ("অবদান", "অবধান"): {
@@ -447,18 +454,6 @@ PREVIOUS_EXAM_MCQS = {
 }
 
 
-def primary_gloss(meaning: str) -> str:
-    """Short concise gloss for combined 'A ও B' pair options."""
-    if "," in meaning and len(meaning) > 18:
-        return meaning.split(",")[0].strip()
-    return meaning.strip()
-
-
-def meaning_tokens(text: str) -> set[str]:
-    cleaned = re.sub(r"[,\.\(\)ও/]", " ", text)
-    return {t.strip() for t in cleaned.split() if len(t.strip()) >= 2}
-
-
 def shuffle_options_deterministic(options: list[str], correct_idx: int, seed_key: str) -> tuple[list[str], int]:
     correct_opt = options[correct_idx].strip()
     distractors = [o.strip() for i, o in enumerate(options) if i != correct_idx]
@@ -477,129 +472,26 @@ def shuffle_options_deterministic(options: list[str], correct_idx: int, seed_key
     return new_options, target_idx
 
 
-def pick_distinct_meanings(
-    corpus_meanings: list[str],
-    forbidden_texts: list[str],
-    count: int,
-    seed_key: str,
-    max_len: int = 34,
-) -> list[str]:
-    forbidden_exact = {t.strip() for t in forbidden_texts}
-    forbidden_toks = set()
-    for t in forbidden_texts:
-        forbidden_toks |= meaning_tokens(t)
-
-    candidates: list[str] = []
-    seen = set()
-    for m in corpus_meanings:
-        m_s = m.strip()
-        if not m_s or len(m_s) > max_len or m_s in forbidden_exact or m_s in seen:
-            continue
-        toks = meaning_tokens(m_s)
-        if toks & forbidden_toks:
-            continue
-        seen.add(m_s)
-        candidates.append(m_s)
-
-    # Deterministic step selection driven by sha256
-    digest = hashlib.sha256(seed_key.encode("utf-8")).digest()
-    start = int.from_bytes(digest[:2], "big") % len(candidates)
-    step = (digest[2] % 13) + 7
-    picked: list[str] = []
-    picked_toks = set(forbidden_toks)
-    idx = start
-    attempts = 0
-    while len(picked) < count and attempts < len(candidates) * 2:
-        cand = candidates[idx % len(candidates)]
-        cand_toks = meaning_tokens(cand)
-        if cand not in picked and not (cand_toks & picked_toks):
-            picked.append(cand)
-            picked_toks |= cand_toks
-        idx += step
-        attempts += 1
-
-    if len(picked) < count:
-        for cand in candidates:
-            if cand not in picked:
-                picked.append(cand)
-                if len(picked) == count:
-                    break
-    return picked
-
-
-def build_mcq(
-    entry_id: str,
-    idx_in_source: int,
-    word_a: str,
-    meaning_a: str,
-    word_b: str,
-    meaning_b: str,
-    corpus_meanings: list[str],
-) -> dict:
+def build_mcq(entry_id: str, word_a: str, word_b: str) -> dict:
     key = (word_a, word_b)
     if key in PREVIOUS_EXAM_MCQS:
         raw = PREVIOUS_EXAM_MCQS[key]
-        opts, c_idx = shuffle_options_deterministic(
-            raw["options"], raw["correctIndex"], f"{entry_id}|{raw['stem']}"
-        )
-        return {
-            "sentenceWithBlank": raw["stem"],
-            "options": opts,
-            "correctIndex": c_idx,
-        }
-
-    pattern_slot = idx_in_source % 5
-    g_a = primary_gloss(meaning_a)
-    g_b = primary_gloss(meaning_b)
-
-    # Pattern A (~60%): pair order comparison ("'A' ও 'B' শব্দজোড়ের অর্থ যথাক্রমে:")
-    if pattern_slot in (0, 2, 4) and g_a != g_b:
-        stem = f"'{word_a}' ও '{word_b}' শব্দজোড়ের অর্থ যথাক্রমে:"
-        dists = pick_distinct_meanings(
-            corpus_meanings, [meaning_a, meaning_b, g_a, g_b], 2, f"{entry_id}|pair", max_len=24
-        )
-        d1 = primary_gloss(dists[0])
-        d2 = primary_gloss(dists[1])
-        raw_opts = [
-            f"{g_a} ও {g_b}",
-            f"{g_b} ও {g_a}",
-            f"{g_a} ও {d1}",
-            f"{d2} ও {g_b}",
-        ]
-        # Guarantee uniqueness
-        if len(set(raw_opts)) == 4:
-            opts, c_idx = shuffle_options_deterministic(raw_opts, 0, f"{entry_id}|{stem}")
-            return {
-                "sentenceWithBlank": stem,
-                "options": opts,
-                "correctIndex": c_idx,
-            }
-
-    # Pattern B (~40%, plus fallback if Pattern A cannot form 4 unique options): paired contrast cue
-    if idx_in_source % 2 == 0:
-        given_w, given_m, ask_w, ask_m = word_a, meaning_a, word_b, meaning_b
+    elif key in AUTHORED_MCQS:
+        raw = AUTHORED_MCQS[key]
     else:
-        given_w, given_m, ask_w, ask_m = word_b, meaning_b, word_a, meaning_a
-    stem = f"'{given_w}' অর্থ {given_m}; '{ask_w}' অর্থ কী?"
-    dists = pick_distinct_meanings(
-        corpus_meanings, [meaning_a, meaning_b], 3, f"{entry_id}|cue"
+        raise KeyError(f"{entry_id}: missing curated MCQ for pair {key!r}")
+
+    opts, c_idx = shuffle_options_deterministic(
+        raw["options"], raw["correctIndex"], f"{entry_id}|{raw['stem']}"
     )
-    raw_opts = [ask_m, dists[0], dists[1], dists[2]]
-    opts, c_idx = shuffle_options_deterministic(raw_opts, 0, f"{entry_id}|{stem}")
     return {
-        "sentenceWithBlank": stem,
+        "sentenceWithBlank": raw["stem"],
         "options": opts,
         "correctIndex": c_idx,
     }
 
 
 def main():
-    all_corpus_meanings: list[str] = []
-    for bucket in BUCKETS:
-        for w_a, m_a, w_b, m_b in bucket["pairs"]:
-            all_corpus_meanings.append(m_a)
-            all_corpus_meanings.append(m_b)
-
     final_entries: list[dict] = []
     buckets_meta: list[dict] = []
     all_sets_meta: list[dict] = []
@@ -623,15 +515,7 @@ def main():
             for w_a, m_a, w_b, m_b in chunk:
                 entry_id = f"somoccharito-{global_index:04d}"
                 parts_a, parts_b = compute_diff_parts(w_a, w_b)
-                mcq = build_mcq(
-                    entry_id,
-                    global_index,
-                    w_a,
-                    m_a,
-                    w_b,
-                    m_b,
-                    all_corpus_meanings,
-                )
+                mcq = build_mcq(entry_id, w_a, w_b)
 
                 entry = {
                     "id": entry_id,

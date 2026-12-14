@@ -8,9 +8,14 @@ import {
   getIdiomLetterWordIds,
   getOneWordGenreWordIds,
   getPrepositionLetterWordIds,
+  getEkkothayBucketWordIds,
+  getBiporitBucketWordIds,
+  getShobdarthoBucketWordIds,
+  getSomarthokBucketWordIds,
   getSomoccharitoBucketWordIds,
   getSourceSetsMeta,
-  getSourceWordIds
+  getSourceWordIds,
+  isBanglaSource
 } from '../data/catalog';
 import {
   FOREIGN_SETS_META,
@@ -20,6 +25,10 @@ import {
 import { PREPOSITIONS_LETTERS_META } from '../data/prepositionsMeta';
 import { GROUPVERBS_LETTERS_META } from '../data/groupVerbsMeta';
 import { ONEWORD_GENRES_META } from '../data/oneWordMeta';
+import { EKKOTHAY_BUCKETS_META } from '../data/ekkothayMeta';
+import { BIPORIT_BUCKETS_META } from '../data/biporitMeta';
+import { SHOBDARTHO_BUCKETS_META } from '../data/shobdarthoMeta';
+import { SOMARTHOK_BUCKETS_META } from '../data/somarthokMeta';
 import { SOMOCCHARITO_BUCKETS_META } from '../data/somoccharitoMeta';
 import { prefetchSourceWords } from '../data/index';
 import { getFavouriteSetCount } from '../data/favourites';
@@ -34,7 +43,7 @@ interface HomeViewProps {
   onSelectSource: (sourceId: VocabSourceId) => void;
   onSelectSet: (sourceId: VocabSourceId, setNumber: number) => void;
   onSelectLetter: (
-    sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'somoccharito',
+    sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'ekkothay' | 'biporit' | 'shobdartho' | 'somarthok' | 'somoccharito',
     letter: string
   ) => void;
   onOpenFavourites: (sourceId: VocabSourceId) => void;
@@ -146,6 +155,10 @@ export const HomeView: React.FC<HomeViewProps> = ({
     activeTab === 'prepositions' ||
     activeTab === 'groupverbs' ||
     activeTab === 'oneword' ||
+    activeTab === 'ekkothay' ||
+    activeTab === 'biporit' ||
+    activeTab === 'shobdartho' ||
+    activeTab === 'somarthok' ||
     activeTab === 'somoccharito'
       ? []
       : getSourceSetsMeta(activeTab);
@@ -340,12 +353,12 @@ export const HomeView: React.FC<HomeViewProps> = ({
           }}>
             <div>
               <h2
-                className={activeTab === 'somoccharito' ? 'bangla-text' : undefined}
+                className={isBanglaSource(activeTab) ? 'bangla-text' : undefined}
                 style={{
-                  fontSize: activeTab === 'somoccharito' ? '1.52rem' : '1.25rem',
+                  fontSize: isBanglaSource(activeTab) ? '1.52rem' : '1.25rem',
                   fontWeight: 700,
                   color: 'var(--text-primary)',
-                  lineHeight: activeTab === 'somoccharito' ? 1.3 : undefined
+                  lineHeight: isBanglaSource(activeTab) ? 1.3 : undefined
                 }}
               >
                 {info.title}
@@ -388,9 +401,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 Study Progress: <strong>{sourceProg.studiedCount}</strong> / {sourceProg.totalCount}{' '}
                 {activeTab === 'idioms'
                   ? 'phrases'
-                  : activeTab === 'somoccharito'
+                  : activeTab === 'biporit' || activeTab === 'somoccharito'
                   ? 'pairs'
-                  : activeTab === 'prepositions' || activeTab === 'groupverbs' || activeTab === 'oneword'
+                  : activeTab === 'prepositions' || activeTab === 'groupverbs' || activeTab === 'oneword' || activeTab === 'ekkothay'
                   ? 'entries'
                   : 'words'}
               </span>
@@ -966,6 +979,522 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     {favCount > 0
                       ? `${favCount} ${favCount === 1 ? 'entry' : 'entries'} · ${favSets} set${favSets === 1 ? '' : 's'}`
                       : 'No entries yet · Tap ☆ on a row'}
+                  </div>
+                </div>
+              </div>
+            );
+          })()
+        ) : activeTab === 'ekkothay' ? (
+          (() => {
+            const favCount = favourites.getFavouriteCount('ekkothay');
+            const favSets = getFavouriteSetCount(favCount);
+
+            return (
+              <div className="home-genre-grid">
+                {EKKOTHAY_BUCKETS_META.map(b => {
+                  const bucketWordIds = getEkkothayBucketWordIds(b.bucketId);
+                  const bucketProg = progress.getIdsProgress(bucketWordIds);
+
+                  return (
+                    <div
+                      key={b.bucketId}
+                      onClick={() => onSelectLetter('ekkothay', b.bucketId)}
+                      onMouseEnter={warmSource}
+                      onTouchStart={warmSource}
+                      style={{
+                        backgroundColor: '#ffffff',
+                        border: bucketProg.status === 'completed'
+                          ? '1px solid #86efac'
+                          : '1px solid var(--border-color)',
+                        borderRadius: 'var(--radius-md)',
+                        padding: '14px 12px',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '8px',
+                        transition: 'all 0.15s ease',
+                        boxShadow: 'var(--shadow-sm)',
+                        minWidth: 0
+                      }}
+                      onMouseOver={(e) => {
+                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
+                        e.currentTarget.style.transform = 'translateY(-1px)';
+                      }}
+                      onMouseOut={(e) => {
+                        e.currentTarget.style.borderColor = bucketProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
+                        e.currentTarget.style.transform = 'none';
+                      }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
+                        <span style={{
+                          fontSize: '0.7rem',
+                          fontWeight: 700,
+                          textTransform: 'uppercase',
+                          letterSpacing: '0.05em',
+                          color: 'var(--text-muted)'
+                        }}>
+                          Group {b.order}
+                        </span>
+                        {bucketProg.status === 'completed' && (
+                          <CheckCircle2 size={16} color="var(--success)" />
+                        )}
+                      </div>
+
+                      <div
+                        className="bangla-text"
+                        style={{ fontWeight: 700, fontSize: '1.16rem', color: 'var(--text-primary)', lineHeight: 1.35 }}
+                      >
+                        {b.displayLabel}
+                      </div>
+
+                      <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                        {b.totalWords} entries · {b.totalSets} sets
+                      </div>
+
+                      <div style={{ marginTop: 'auto' }}>
+                        {bucketProg.status === 'completed' && (
+                          <span className="status-badge completed">
+                            Completed ({bucketProg.studiedCount}/{bucketProg.totalCount})
+                          </span>
+                        )}
+                        {bucketProg.status === 'in_progress' && (
+                          <span className="status-badge in-progress">
+                            In progress ({bucketProg.studiedCount}/{bucketProg.totalCount})
+                          </span>
+                        )}
+                        {bucketProg.status === 'not_started' && (
+                          <span className="status-badge not-started">
+                            Not started ({b.totalWords})
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+
+                <div
+                  onClick={() => onOpenFavourites('ekkothay')}
+                  style={{
+                    backgroundColor: '#fffbeb',
+                    border: '1px solid #fcd34d',
+                    borderRadius: 'var(--radius-md)',
+                    padding: '14px 12px',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '8px',
+                    transition: 'all 0.15s ease',
+                    boxShadow: 'var(--shadow-sm)',
+                    minWidth: 0
+                  }}
+                  onMouseEnter={(e) => {
+                    warmSource();
+                    e.currentTarget.style.borderColor = '#f59e0b';
+                    e.currentTarget.style.transform = 'translateY(-1px)';
+                  }}
+                  onTouchStart={warmSource}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.borderColor = '#fcd34d';
+                    e.currentTarget.style.transform = 'none';
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                    <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
+                      Favourite Entries
+                    </span>
+                  </div>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e', marginTop: 'auto' }}>
+                    {favCount > 0
+                      ? `${favCount} ${favCount === 1 ? 'entry' : 'entries'} · ${favSets} set${favSets === 1 ? '' : 's'}`
+                      : 'No entries yet · Tap ☆ on a row'}
+                  </div>
+                </div>
+              </div>
+            );
+          })()
+        ) : activeTab === 'biporit' ? (
+          (() => {
+            const favCount = favourites.getFavouriteCount('biporit');
+            const favSets = getFavouriteSetCount(favCount);
+
+            return (
+              <div className="home-genre-grid">
+                {BIPORIT_BUCKETS_META.map(b => {
+                  const bucketWordIds = getBiporitBucketWordIds(b.bucketId);
+                  const bucketProg = progress.getIdsProgress(bucketWordIds);
+
+                  return (
+                    <div
+                      key={b.bucketId}
+                      onClick={() => onSelectLetter('biporit', b.bucketId)}
+                      onMouseEnter={warmSource}
+                      onTouchStart={warmSource}
+                      style={{
+                        backgroundColor: '#ffffff',
+                        border: bucketProg.status === 'completed'
+                          ? '1px solid #86efac'
+                          : '1px solid var(--border-color)',
+                        borderRadius: 'var(--radius-md)',
+                        padding: '14px 12px',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '8px',
+                        transition: 'all 0.15s ease',
+                        boxShadow: 'var(--shadow-sm)',
+                        minWidth: 0
+                      }}
+                      onMouseOver={(e) => {
+                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
+                        e.currentTarget.style.transform = 'translateY(-1px)';
+                      }}
+                      onMouseOut={(e) => {
+                        e.currentTarget.style.borderColor = bucketProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
+                        e.currentTarget.style.transform = 'none';
+                      }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
+                        <span style={{
+                          fontSize: '0.7rem',
+                          fontWeight: 700,
+                          textTransform: 'uppercase',
+                          letterSpacing: '0.05em',
+                          color: 'var(--text-muted)'
+                        }}>
+                          Group {b.order}
+                        </span>
+                        {bucketProg.status === 'completed' && (
+                          <CheckCircle2 size={16} color="var(--success)" />
+                        )}
+                      </div>
+
+                      <div
+                        className="bangla-text"
+                        style={{ fontWeight: 700, fontSize: '1.16rem', color: 'var(--text-primary)', lineHeight: 1.35 }}
+                      >
+                        {b.displayLabel}
+                      </div>
+
+                      <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                        {b.totalWords} pairs · {b.totalSets} sets
+                      </div>
+
+                      <div style={{ marginTop: 'auto' }}>
+                        {bucketProg.status === 'completed' && (
+                          <span className="status-badge completed">
+                            Completed ({bucketProg.studiedCount}/{bucketProg.totalCount})
+                          </span>
+                        )}
+                        {bucketProg.status === 'in_progress' && (
+                          <span className="status-badge in-progress">
+                            In progress ({bucketProg.studiedCount}/{bucketProg.totalCount})
+                          </span>
+                        )}
+                        {bucketProg.status === 'not_started' && (
+                          <span className="status-badge not-started">
+                            Not started ({b.totalWords})
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+
+                <div
+                  onClick={() => onOpenFavourites('biporit')}
+                  style={{
+                    backgroundColor: '#fffbeb',
+                    border: '1px solid #fcd34d',
+                    borderRadius: 'var(--radius-md)',
+                    padding: '14px 12px',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '8px',
+                    transition: 'all 0.15s ease',
+                    boxShadow: 'var(--shadow-sm)',
+                    minWidth: 0
+                  }}
+                  onMouseEnter={(e) => {
+                    warmSource();
+                    e.currentTarget.style.borderColor = '#f59e0b';
+                    e.currentTarget.style.transform = 'translateY(-1px)';
+                  }}
+                  onTouchStart={warmSource}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.borderColor = '#fcd34d';
+                    e.currentTarget.style.transform = 'none';
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                    <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
+                      Favourite Pairs
+                    </span>
+                  </div>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e', marginTop: 'auto' }}>
+                    {favCount > 0
+                      ? `${favCount} ${favCount === 1 ? 'pair' : 'pairs'} · ${favSets} set${favSets === 1 ? '' : 's'}`
+                      : 'No pairs yet · Tap ☆ on a row'}
+                  </div>
+                </div>
+              </div>
+            );
+          })()
+        ) : activeTab === 'shobdartho' ? (
+          (() => {
+            const favCount = favourites.getFavouriteCount('shobdartho');
+            const favSets = getFavouriteSetCount(favCount);
+
+            return (
+              <div className="home-genre-grid">
+                {SHOBDARTHO_BUCKETS_META.map(b => {
+                  const bucketWordIds = getShobdarthoBucketWordIds(b.bucketId);
+                  const bucketProg = progress.getIdsProgress(bucketWordIds);
+
+                  return (
+                    <div
+                      key={b.bucketId}
+                      onClick={() => onSelectLetter('shobdartho', b.bucketId)}
+                      onMouseEnter={warmSource}
+                      onTouchStart={warmSource}
+                      style={{
+                        backgroundColor: '#ffffff',
+                        border: bucketProg.status === 'completed'
+                          ? '1px solid #86efac'
+                          : '1px solid var(--border-color)',
+                        borderRadius: 'var(--radius-md)',
+                        padding: '14px 12px',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '8px',
+                        transition: 'all 0.15s ease',
+                        boxShadow: 'var(--shadow-sm)',
+                        minWidth: 0
+                      }}
+                      onMouseOver={(e) => {
+                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
+                        e.currentTarget.style.transform = 'translateY(-1px)';
+                      }}
+                      onMouseOut={(e) => {
+                        e.currentTarget.style.borderColor = bucketProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
+                        e.currentTarget.style.transform = 'none';
+                      }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
+                        <span style={{
+                          fontSize: '0.7rem',
+                          fontWeight: 700,
+                          textTransform: 'uppercase',
+                          letterSpacing: '0.05em',
+                          color: 'var(--text-muted)'
+                        }}>
+                          Group {b.order}
+                        </span>
+                        {bucketProg.status === 'completed' && (
+                          <CheckCircle2 size={16} color="var(--success)" />
+                        )}
+                      </div>
+
+                      <div
+                        className="bangla-text"
+                        style={{ fontWeight: 700, fontSize: '1.16rem', color: 'var(--text-primary)', lineHeight: 1.35 }}
+                      >
+                        {b.displayLabel}
+                      </div>
+
+                      <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                        {b.totalWords} words · {b.totalSets} sets
+                      </div>
+
+                      <div style={{ marginTop: 'auto' }}>
+                        {bucketProg.status === 'completed' && (
+                          <span className="status-badge completed">
+                            Completed ({bucketProg.studiedCount}/{bucketProg.totalCount})
+                          </span>
+                        )}
+                        {bucketProg.status === 'in_progress' && (
+                          <span className="status-badge in-progress">
+                            In progress ({bucketProg.studiedCount}/{bucketProg.totalCount})
+                          </span>
+                        )}
+                        {bucketProg.status === 'not_started' && (
+                          <span className="status-badge not-started">
+                            Not started ({b.totalWords})
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+
+                <div
+                  onClick={() => onOpenFavourites('shobdartho')}
+                  style={{
+                    backgroundColor: '#fffbeb',
+                    border: '1px solid #fcd34d',
+                    borderRadius: 'var(--radius-md)',
+                    padding: '14px 12px',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '8px',
+                    transition: 'all 0.15s ease',
+                    boxShadow: 'var(--shadow-sm)',
+                    minWidth: 0
+                  }}
+                  onMouseEnter={(e) => {
+                    warmSource();
+                    e.currentTarget.style.borderColor = '#f59e0b';
+                    e.currentTarget.style.transform = 'translateY(-1px)';
+                  }}
+                  onTouchStart={warmSource}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.borderColor = '#fcd34d';
+                    e.currentTarget.style.transform = 'none';
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                    <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
+                      Favourite Words
+                    </span>
+                  </div>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e', marginTop: 'auto' }}>
+                    {favCount > 0
+                      ? `${favCount} ${favCount === 1 ? 'word' : 'words'} · ${favSets} set${favSets === 1 ? '' : 's'}`
+                      : 'No words yet · Tap ☆ on a row'}
+                  </div>
+                </div>
+              </div>
+            );
+          })()
+        ) : activeTab === 'somarthok' ? (
+          (() => {
+            const favCount = favourites.getFavouriteCount('somarthok');
+            const favSets = getFavouriteSetCount(favCount);
+
+            return (
+              <div className="home-genre-grid">
+                {SOMARTHOK_BUCKETS_META.map(b => {
+                  const bucketWordIds = getSomarthokBucketWordIds(b.bucketId);
+                  const bucketProg = progress.getIdsProgress(bucketWordIds);
+
+                  return (
+                    <div
+                      key={b.bucketId}
+                      onClick={() => onSelectLetter('somarthok', b.bucketId)}
+                      onMouseEnter={warmSource}
+                      onTouchStart={warmSource}
+                      style={{
+                        backgroundColor: '#ffffff',
+                        border: bucketProg.status === 'completed'
+                          ? '1px solid #86efac'
+                          : '1px solid var(--border-color)',
+                        borderRadius: 'var(--radius-md)',
+                        padding: '14px 12px',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '8px',
+                        transition: 'all 0.15s ease',
+                        boxShadow: 'var(--shadow-sm)',
+                        minWidth: 0
+                      }}
+                      onMouseOver={(e) => {
+                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
+                        e.currentTarget.style.transform = 'translateY(-1px)';
+                      }}
+                      onMouseOut={(e) => {
+                        e.currentTarget.style.borderColor = bucketProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
+                        e.currentTarget.style.transform = 'none';
+                      }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
+                        <span style={{
+                          fontSize: '0.7rem',
+                          fontWeight: 700,
+                          textTransform: 'uppercase',
+                          letterSpacing: '0.05em',
+                          color: 'var(--text-muted)'
+                        }}>
+                          Group {b.order}
+                        </span>
+                        {bucketProg.status === 'completed' && (
+                          <CheckCircle2 size={16} color="var(--success)" />
+                        )}
+                      </div>
+
+                      <div
+                        className="bangla-text"
+                        style={{ fontWeight: 700, fontSize: '1.16rem', color: 'var(--text-primary)', lineHeight: 1.35 }}
+                      >
+                        {b.displayLabel}
+                      </div>
+
+                      <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                        {b.totalWords} words · {b.totalSets} sets
+                      </div>
+
+                      <div style={{ marginTop: 'auto' }}>
+                        {bucketProg.status === 'completed' && (
+                          <span className="status-badge completed">
+                            Completed ({bucketProg.studiedCount}/{bucketProg.totalCount})
+                          </span>
+                        )}
+                        {bucketProg.status === 'in_progress' && (
+                          <span className="status-badge in-progress">
+                            In progress ({bucketProg.studiedCount}/{bucketProg.totalCount})
+                          </span>
+                        )}
+                        {bucketProg.status === 'not_started' && (
+                          <span className="status-badge not-started">
+                            Not started ({b.totalWords})
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+
+                <div
+                  onClick={() => onOpenFavourites('somarthok')}
+                  style={{
+                    backgroundColor: '#fffbeb',
+                    border: '1px solid #fcd34d',
+                    borderRadius: 'var(--radius-md)',
+                    padding: '14px 12px',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '8px',
+                    transition: 'all 0.15s ease',
+                    boxShadow: 'var(--shadow-sm)',
+                    minWidth: 0
+                  }}
+                  onMouseEnter={(e) => {
+                    warmSource();
+                    e.currentTarget.style.borderColor = '#f59e0b';
+                    e.currentTarget.style.transform = 'translateY(-1px)';
+                  }}
+                  onTouchStart={warmSource}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.borderColor = '#fcd34d';
+                    e.currentTarget.style.transform = 'none';
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                    <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
+                      Favourite Words
+                    </span>
+                  </div>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e', marginTop: 'auto' }}>
+                    {favCount > 0
+                      ? `${favCount} ${favCount === 1 ? 'word' : 'words'} · ${favSets} set${favSets === 1 ? '' : 's'}`
+                      : 'No words yet · Tap ☆ on a card'}
                   </div>
                 </div>
               </div>

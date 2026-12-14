@@ -40,6 +40,10 @@ export function useFavourites() {
       prepositions: [],
       groupverbs: [],
       oneword: [],
+      ekkothay: [],
+      biporit: [],
+      shobdartho: [],
+      somarthok: [],
       somoccharito: []
     };
     for (const id of favouriteWordIds) {

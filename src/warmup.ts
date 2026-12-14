@@ -10,6 +10,10 @@ const ALL_SOURCES: VocabSourceId[] = [
   'prepositions',
   'groupverbs',
   'oneword',
+  'ekkothay',
+  'biporit',
+  'shobdartho',
+  'somarthok',
   'somoccharito'
 ];
 
