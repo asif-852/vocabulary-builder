@@ -24,9 +24,9 @@ MAX_TIER_SET_SIZE = 28
 PERMS_3 = list(itertools.permutations([0, 1, 2]))
 
 TIER_META = {
-    1: ("Most Important", "High-frequency exam and core phrasal verbs"),
-    2: ("Less Important", "Frequently tested and useful phrasal verbs"),
-    3: ("Least Important", "Extended coverage for thorough mastery"),
+    1: ("Most Important", "High-frequency core verbs"),
+    2: ("Less Important", "Frequently tested verbs"),
+    3: ("Least Important", "Extended mastery coverage"),
 }
 
 

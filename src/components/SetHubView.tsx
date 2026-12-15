@@ -137,36 +137,20 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
       </div>
 
       {/* Set Details Card */}
-      <div style={{
-        backgroundColor: '#ffffff',
-        border: '1px solid var(--border-color)',
-        borderRadius: 'var(--radius-lg)',
-        padding: '24px 24px',
-        boxShadow: 'var(--shadow-sm)',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '16px'
-      }}>
+      <div className="hub-header-card">
         <div>
           <div
-            className={isBangla ? 'bangla-text' : undefined}
+            className={isBangla ? 'hub-card-eyebrow bangla-text' : 'hub-card-eyebrow'}
             style={{
-              fontSize: '0.85rem',
-              color: isFavouritesSet ? '#92400e' : 'var(--text-muted)',
-              fontWeight: 600,
-              textTransform: 'uppercase',
-              letterSpacing: '0.05em'
+              color: isFavouritesSet ? '#92400e' : undefined
             }}
           >
-            {isFavouritesSet ? `${sourceInfo.title} · Favourites` : sourceInfo.title}
+            {isFavouritesSet ? `${sourceInfo.title} | Favourites` : sourceInfo.title}
           </div>
-          <h2
-            className={isBangla ? 'bangla-text' : undefined}
-            style={{ fontSize: '1.75rem', fontWeight: 700, color: 'var(--text-primary)', marginTop: '4px' }}
-          >
+          <h2 className={isBangla ? 'hub-card-title bangla-text' : 'hub-card-title'}>
             {setLabel}
           </h2>
-          <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
+          <p className="hub-card-desc">
             {isFavouritesSet
               ? isSomarthok
                 ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} · sorted alphabetically`
@@ -223,12 +207,13 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
         {/* Two Primary Action Cards */}
         <div style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))',
           gap: '16px',
           marginTop: '8px'
         }}>
           {/* 1. Study Card */}
           <div
+            className="card-hover-action"
             onClick={onStartStudy}
             style={{
               border: '2px solid #2563eb',
@@ -241,14 +226,6 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
               gap: '10px',
               transition: 'transform 0.15s ease, box-shadow 0.15s ease'
             }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.transform = 'translateY(-2px)';
-              e.currentTarget.style.boxShadow = 'var(--shadow-md)';
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.transform = 'none';
-              e.currentTarget.style.boxShadow = 'none';
-            }}
           >
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
               <div style={{
@@ -260,7 +237,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
               }}>
                 <BookOpen size={20} />
               </div>
-              <h3 style={{ fontSize: '1.2rem', fontWeight: 700, color: '#1e3a8a' }}>
+              <h3 className="hub-action-title" style={{ color: '#1e3a8a' }}>
                 1. Study
               </h3>
             </div>
@@ -300,6 +277,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
 
           {/* 2. Practice Card (D4 · Deep Dusty Violet) */}
           <div
+            className="card-hover-action"
             onClick={onStartPractice}
             style={{
               border: '2px solid var(--practice-border)',
@@ -312,14 +290,6 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
               gap: '10px',
               transition: 'transform 0.15s ease, box-shadow 0.15s ease'
             }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.transform = 'translateY(-2px)';
-              e.currentTarget.style.boxShadow = 'var(--shadow-md)';
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.transform = 'none';
-              e.currentTarget.style.boxShadow = 'none';
-            }}
           >
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
               <div style={{
@@ -331,7 +301,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
               }}>
                 <GraduationCap size={20} />
               </div>
-              <h3 style={{ fontSize: '1.2rem', fontWeight: 700, color: 'var(--practice-title)' }}>
+              <h3 className="hub-action-title" style={{ color: 'var(--practice-title)' }}>
                 2. Practice
               </h3>
             </div>

@@ -168,18 +168,8 @@ const SentenceCompletionContent: React.FC<{
       }
     });
     return (
-      <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
-        <div style={{
-          backgroundColor: '#ffffff',
-          borderRadius: 'var(--radius-lg)',
-          border: '1px solid var(--border-color)',
-          padding: '36px 24px',
-          boxShadow: 'var(--shadow-md)',
-          display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'center',
-          gap: '16px'
-        }}>
+      <div className="practice-summary-wrap">
+        <div className="practice-summary-card">
           <div style={{
             width: '64px',
             height: '64px',
@@ -195,15 +185,15 @@ const SentenceCompletionContent: React.FC<{
             {scorePct}%
           </div>
 
-          <h2 style={{ fontSize: '1.5rem', fontWeight: 700, color: 'var(--text-primary)' }}>
-            {setLabel}: {isOneWord ? 'One Word Substitution Complete!' : 'Sentence Completion Complete!'}
+          <h2 className="practice-summary-title">
+            {setLabel} | {isOneWord ? 'One Word Complete!' : 'Sentence Completion Complete!'}
           </h2>
 
           <p style={{ fontSize: '1rem', color: 'var(--text-secondary)' }}>
-            You answered <strong>{totalCorrect}</strong> of <strong>{questions.length}</strong> questions correctly.
+            You got <strong>{totalCorrect}</strong> of <strong>{questions.length}</strong> correct.
           </p>
 
-          <div style={{ display: 'flex', gap: '12px', marginTop: '12px' }}>
+          <div className="practice-summary-actions">
             <button
               onClick={handleRetry}
               className="pill-button"
@@ -254,7 +244,7 @@ const SentenceCompletionContent: React.FC<{
         </button>
 
         <div className="practice-top-title">
-          {setLabel}: {isOneWord ? 'One Word Substitution' : 'Sentence Completion'}
+          {setLabel} | {isOneWord ? 'One Word' : 'Sentence Completion'}
         </div>
 
         <div className="practice-top-score">
@@ -268,27 +258,11 @@ const SentenceCompletionContent: React.FC<{
       </div>
 
       {/* Main Card */}
-      <div style={{
-        backgroundColor: '#ffffff',
-        border: '1px solid var(--border-color)',
-        borderLeft: '4px solid var(--practice-accent)',
-        borderRadius: 'var(--radius-lg)',
-        padding: '24px',
-        boxShadow: 'var(--shadow-sm)',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '18px'
-      }}>
+      <div className="practice-card">
         {/* Sentence Prompt */}
         <div>
           <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', textTransform: 'uppercase', fontWeight: 600 }}>
-            {isPrep
-              ? 'Fill in the blank with the most appropriate preposition:'
-              : isGroupVerb
-              ? 'Fill in the blank with the most appropriate phrasal verb:'
-              : isOneWord
-              ? 'Choose the word that best substitutes the expression:'
-              : 'Fill in the blank with the most appropriate word:'}
+            {isOneWord ? 'Choose the exact word:' : 'Fill in the blank:'}
           </div>
           <div style={{
             fontSize: '1.15rem',
@@ -367,16 +341,17 @@ const SentenceCompletionContent: React.FC<{
                   {letters[optIdx]}
                 </div>
 
-                <div style={{ fontSize: '1rem', fontWeight: 600, color: textColor, flex: 1 }}>
-                  {opt}
+                <div style={{ flex: 1, minWidth: 0, display: 'flex', flexDirection: 'column', gap: '2px' }}>
+                  <div style={{ fontSize: '1rem', fontWeight: 600, color: textColor }}>
+                    {opt}
+                  </div>
+                  {/* Bangla meaning always on next row after English option word (vocab books only) */}
+                  {!isCompactMode && currentState.isAnswered && sc.optionMeaningsBn?.[optIdx] && (
+                    <span className="bangla-text" style={{ fontSize: '0.85rem', color: '#64748b', fontWeight: 400 }}>
+                      ({sc.optionMeaningsBn[optIdx]})
+                    </span>
+                  )}
                 </div>
-
-                {/* Inline Bangla meaning hint if answered (vocab books only) */}
-                {!isCompactMode && currentState.isAnswered && sc.optionMeaningsBn?.[optIdx] && (
-                  <span className="bangla-text" style={{ fontSize: '0.85rem', color: '#64748b' }}>
-                    ({sc.optionMeaningsBn[optIdx]})
-                  </span>
-                )}
               </div>
             );
           })}
@@ -416,13 +391,13 @@ const SentenceCompletionContent: React.FC<{
                     fontSize: '0.95rem',
                     color: '#0f172a',
                     display: 'flex',
-                    flexWrap: 'wrap',
-                    gap: '6px',
-                    alignItems: 'baseline'
+                    flexDirection: 'column',
+                    gap: '2px',
+                    alignItems: 'flex-start'
                   }}>
                     <strong>{currentWord.word}</strong>
                     {meaningBn && (
-                      <span className="bangla-text" style={{ color: '#475569' }}>
+                      <span className="bangla-text" style={{ color: '#475569', fontWeight: 400 }}>
                         ({meaningBn})
                       </span>
                     )}

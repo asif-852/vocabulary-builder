@@ -150,13 +150,35 @@ const PhrasalRevisionContent: React.FC<PhrasalRevisionContentProps> = ({
 }) => {
   const [cardIndex, setCardIndex] = useState(0);
   const [explanationOn, setExplanationOn] = useState(false);
+  const [revealedRowIds, setRevealedRowIds] = useState<Set<string>>(() => new Set());
 
   const safeIndex = Math.min(cardIndex, Math.max(0, cards.length - 1));
   const currentCard = cards[safeIndex];
 
+  useEffect(() => {
+    setRevealedRowIds(new Set());
+  }, [safeIndex, explanationOn]);
+
   const toggleExplanation = useCallback(() => {
     setExplanationOn((prev) => !prev);
   }, []);
+
+  const handleRevealRow = useCallback(
+    (wordId: string) => {
+      if (!currentCard || explanationOn) return;
+      setRevealedRowIds((prev) => {
+        if (prev.has(wordId)) return prev;
+        const next = new Set(prev);
+        next.add(wordId);
+        if (currentCard.entries.every((entry) => next.has(entry.id))) {
+          setExplanationOn(true);
+          return new Set();
+        }
+        return next;
+      });
+    },
+    [currentCard, explanationOn]
+  );
 
   const handlePrev = useCallback(() => {
     setCardIndex((prev) => Math.max(0, prev - 1));
@@ -217,7 +239,7 @@ const PhrasalRevisionContent: React.FC<PhrasalRevisionContentProps> = ({
         </button>
 
         <div className="study-top-info">
-          Letter {letter} Quick Recap · Card {safeIndex + 1} of {cards.length}
+          Letter {letter} Quick Recap | Card {safeIndex + 1} of {cards.length}
         </div>
 
         <button
@@ -232,10 +254,10 @@ const PhrasalRevisionContent: React.FC<PhrasalRevisionContentProps> = ({
             color: explanationOn ? '#ffffff' : '#0f172a',
             borderColor: '#0f172a'
           }}
-          title="Toggle Explanation (Shortcut: Space or E)"
+          title="Toggle Meanings (Shortcut: Space or E)"
         >
           {explanationOn ? <Eye size={15} /> : <EyeOff size={15} />}
-          <span>{explanationOn ? 'Explanation on' : 'Explanation off'}</span>
+          <span>{explanationOn ? 'Meanings on' : 'Meanings off'}</span>
         </button>
       </div>
 
@@ -256,37 +278,51 @@ const PhrasalRevisionContent: React.FC<PhrasalRevisionContentProps> = ({
 
         <div className="ows-row-list">
           {currentCard.entries.map((entry, idx) => {
+            const revealed = explanationOn || revealedRowIds.has(entry.id);
             const meaningsBn = [
               entry.meaningBn,
               ...(entry.otherMeanings?.map((m) => m.meaningBn) ?? [])
             ];
             return (
-              <div key={entry.id} className="ows-row">
+              <div
+                key={entry.id}
+                className={`ows-row ${!revealed ? 'is-clickable' : ''}`}
+                onClick={!revealed ? () => handleRevealRow(entry.id) : undefined}
+              >
                 <span className="ows-num gv-rev-num" aria-hidden="true">
                   {(currentCard.partNumber - 1) * REVISION_CARD_SIZE + idx + 1}
                 </span>
                 <div className="ows-row-main">
                   <div className="ows-word">{entry.word}</div>
-                  {meaningsBn.length === 1 ? (
+                  <div className="ows-reveal-slot">
+                    {meaningsBn.length === 1 ? (
+                      <div
+                        className={`ows-bn bangla-text ows-reveal-content ${!revealed ? 'is-hidden' : ''}`}
+                        aria-hidden={!revealed}
+                      >
+                        {meaningsBn[0]}
+                      </div>
+                    ) : (
+                      <div
+                        className={`gv-rev-senses ows-reveal-content ${!revealed ? 'is-hidden' : ''}`}
+                        aria-hidden={!revealed}
+                      >
+                        {meaningsBn.map((bn, sIdx) => (
+                          <div key={sIdx} className="gv-rev-sense-line">
+                            <span className="gv-rev-roman">{toLowerRoman(sIdx + 1)})</span>
+                            <span className="ows-bn bangla-text">{bn}</span>
+                          </div>
+                        ))}
+                      </div>
+                    )}
                     <div
-                      className={`ows-bn bangla-text gv-rev-bn ${explanationOn ? 'is-visible' : 'is-hidden'}`}
-                      aria-hidden={!explanationOn}
+                      className={`ows-reveal-mask ${revealed ? 'is-hidden' : ''}`}
+                      aria-hidden={revealed}
                     >
-                      {meaningsBn[0]}
+                      <Eye size={13} />
+                      <span>Hidden</span>
                     </div>
-                  ) : (
-                    <div
-                      className={`gv-rev-senses gv-rev-bn ${explanationOn ? 'is-visible' : 'is-hidden'}`}
-                      aria-hidden={!explanationOn}
-                    >
-                      {meaningsBn.map((bn, sIdx) => (
-                        <div key={sIdx} className="gv-rev-sense-line">
-                          <span className="gv-rev-roman">{toLowerRoman(sIdx + 1)})</span>
-                          <span className="ows-bn bangla-text">{bn}</span>
-                        </div>
-                      ))}
-                    </div>
-                  )}
+                  </div>
                 </div>
               </div>
             );
@@ -318,7 +354,16 @@ const PhrasalRevisionContent: React.FC<PhrasalRevisionContentProps> = ({
           <button
             type="button"
             onClick={onBack}
-            className="pill-button primary study-nav-next"
+            className="pill-button active study-nav-next"
+            style={{
+              backgroundColor: '#4f46e5',
+              borderColor: '#4f46e5',
+              color: '#ffffff',
+              fontWeight: 600,
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px'
+            }}
           >
             <Check size={16} />
             <span>Done</span>
@@ -327,7 +372,16 @@ const PhrasalRevisionContent: React.FC<PhrasalRevisionContentProps> = ({
           <button
             type="button"
             onClick={handleNext}
-            className="pill-button primary study-nav-next"
+            className="pill-button active study-nav-next"
+            style={{
+              backgroundColor: '#4f46e5',
+              borderColor: '#4f46e5',
+              color: '#ffffff',
+              fontWeight: 600,
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px'
+            }}
           >
             <span>Next</span>
             <ArrowRight size={16} />

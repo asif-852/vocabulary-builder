@@ -54,7 +54,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 48,
         "sets": [
           {
@@ -134,7 +134,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 52,
         "sets": [
           {
@@ -218,7 +218,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 54,
         "sets": [
           {
@@ -313,7 +313,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 56,
         "sets": [
           {
@@ -401,7 +401,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 62,
         "sets": [
           {
@@ -507,7 +507,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 65,
         "sets": [
           {
@@ -625,7 +625,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 36,
         "sets": [
           {
@@ -693,7 +693,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 35,
         "sets": [
           {
@@ -760,7 +760,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 41,
         "sets": [
           {
@@ -842,7 +842,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 22,
         "sets": [
           {
@@ -884,7 +884,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 25,
         "sets": [
           {
@@ -938,7 +938,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 20,
         "sets": [
           {
@@ -987,7 +987,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 27,
         "sets": [
           {
@@ -1034,7 +1034,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 31,
         "sets": [
           {
@@ -1097,7 +1097,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 31,
         "sets": [
           {
@@ -1169,7 +1169,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 31,
         "sets": [
           {
@@ -1232,7 +1232,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 33,
         "sets": [
           {
@@ -1306,7 +1306,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 25,
         "sets": [
           {
@@ -1351,7 +1351,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 27,
         "sets": [
           {
@@ -1398,7 +1398,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 29,
         "sets": [
           {
@@ -1456,7 +1456,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 36,
         "sets": [
           {
@@ -1524,7 +1524,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 37,
         "sets": [
           {
@@ -1593,7 +1593,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 38,
         "sets": [
           {
@@ -1672,7 +1672,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 7,
         "sets": [
           {
@@ -1708,7 +1708,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 19,
         "sets": [
           {
@@ -1747,7 +1747,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 16,
         "sets": [
           {
@@ -1792,7 +1792,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 31,
         "sets": [
           {
@@ -1855,7 +1855,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 42,
         "sets": [
           {
@@ -1938,7 +1938,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 28,
         "sets": [
           {
@@ -1986,7 +1986,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 22,
         "sets": [
           {
@@ -2037,7 +2037,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 18,
         "sets": [
           {
@@ -2084,7 +2084,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 34,
         "sets": [
           {
@@ -2150,7 +2150,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 33,
         "sets": [
           {
@@ -2215,7 +2215,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 35,
         "sets": [
           {
@@ -2291,7 +2291,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 36,
         "sets": [
           {
@@ -2359,7 +2359,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 39,
         "sets": [
           {
@@ -2439,7 +2439,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 1,
         "sets": [
           {
@@ -2469,7 +2469,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 22,
         "sets": [
           {
@@ -2511,7 +2511,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 18,
         "sets": [
           {
@@ -2558,7 +2558,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 38,
         "sets": [
           {
@@ -2628,7 +2628,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 39,
         "sets": [
           {
@@ -2699,7 +2699,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 39,
         "sets": [
           {
@@ -2779,7 +2779,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 33,
         "sets": [
           {
@@ -2844,7 +2844,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 34,
         "sets": [
           {
@@ -2910,7 +2910,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 36,
         "sets": [
           {
@@ -2987,7 +2987,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 24,
         "sets": [
           {
@@ -3040,7 +3040,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 3,
         "sets": [
           {
@@ -3072,7 +3072,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 27,
         "sets": [
           {
@@ -3119,7 +3119,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful idioms",
+        "description": "Frequently tested idioms",
         "totalWords": 36,
         "sets": [
           {
@@ -3196,7 +3196,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 2,
         "sets": [
           {
@@ -3227,7 +3227,7 @@ export const IDIOMS_LETTERS_META: IdiomLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core idioms",
+        "description": "High-frequency core idioms",
         "totalWords": 1,
         "sets": [
           {

@@ -21,9 +21,28 @@ CARD_SIZE = 5
 PERMS_3 = list(itertools.permutations([0, 1, 2]))
 
 TIER_META = {
-    1: ("Most Important", "Must-know high-frequency exam substitutions"),
-    2: ("Core & Standard", "Frequently tested exam and academic substitutions"),
-    3: ("Extended Mastery", "Specialized and advanced substitutions for thorough coverage"),
+    1: ("Most Important", "High-frequency core terms"),
+    2: ("Core & Standard", "Frequently tested terms"),
+    3: ("Extended Mastery", "Advanced & specialized terms"),
+}
+
+GENRE_SUBTITLES = {
+    "persons_roles": "Trades, civic roles & skilled practitioners",
+    "persons_character": "Traits, habits, attitudes & temperaments",
+    "medical_health": "Specialists, disorders & treatments",
+    "religion_belief": "Faith, disbelief, rituals & sacred spaces",
+    "study_science": "Disciplines, -logy/-graphy & cultivation",
+    "government_politics": "Rule systems, legal terms & diplomacy",
+    "killing_death": "-cide compounds, forensics & mortality",
+    "literary_speech": "Genres, rhetoric, writing & records",
+    "places_venues": "Dwellings, enclosures, storage & shelters",
+    "marriage_family": "Customs, kinship, inheritance & gender",
+    "capability_adjectives": "-able/-ible & in-/un-/ir- ability terms",
+    "animals_nature": "Feeding habits, flora, fauna & habitats",
+    "phobias_manias": "-phobia fears, -mania urges & mental states",
+    "time_numbers_omni": "Periods, age decades & numerical roots",
+    "modern_economy_tech": "Finance, markets, digital & climate terms",
+    "miscellaneous": "High-yield general & modern exam terms",
 }
 
 
@@ -218,9 +237,9 @@ def main() -> None:
             {
                 "genreId": gid,
                 "order": g["order"],
-                "title": g["title"],
+                "title": g["shortTitle"],
                 "shortTitle": g["shortTitle"],
-                "subtitle": g["subtitle"],
+                "subtitle": GENRE_SUBTITLES.get(gid, g["subtitle"]),
                 "totalWords": len(g["entries"]),
                 "totalTiers": len(genre_tiers_meta),
                 "totalSets": genre_set_count,

@@ -39,9 +39,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "persons_roles",
     "order": 1,
-    "title": "Persons: Professions, Occupations & Specialists",
+    "title": "Professions & Specialists",
     "shortTitle": "Professions & Specialists",
-    "subtitle": "Trades, academic callings, civic roles, and skilled practitioners",
+    "subtitle": "Trades, civic roles & skilled practitioners",
     "totalWords": 82,
     "totalTiers": 3,
     "totalSets": 4,
@@ -49,7 +49,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 25,
         "sets": [
           {
@@ -94,7 +94,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 35,
         "sets": [
           {
@@ -161,7 +161,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 3,
         "label": "Extended Mastery",
-        "description": "Specialized and advanced substitutions for thorough coverage",
+        "description": "Advanced & specialized terms",
         "totalWords": 22,
         "sets": [
           {
@@ -205,9 +205,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "persons_character",
     "order": 2,
-    "title": "Persons: Character, Behaviour, Attitudes & Social Types",
+    "title": "Character & Social Types",
     "shortTitle": "Character & Social Types",
-    "subtitle": "Personal traits, moral habits, social roles, and behavioural temperaments",
+    "subtitle": "Traits, habits, attitudes & temperaments",
     "totalWords": 137,
     "totalTiers": 3,
     "totalSets": 6,
@@ -215,7 +215,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 45,
         "sets": [
           {
@@ -292,7 +292,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 50,
         "sets": [
           {
@@ -374,7 +374,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 3,
         "label": "Extended Mastery",
-        "description": "Specialized and advanced substitutions for thorough coverage",
+        "description": "Advanced & specialized terms",
         "totalWords": 42,
         "sets": [
           {
@@ -450,9 +450,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "medical_health",
     "order": 3,
-    "title": "Medical Specialists, Diseases & Treatments",
+    "title": "Medical & Health",
     "shortTitle": "Medical & Health",
-    "subtitle": "Clinical specialists, disorders, remedies, and public-health terms",
+    "subtitle": "Specialists, disorders & treatments",
     "totalWords": 58,
     "totalTiers": 3,
     "totalSets": 3,
@@ -460,7 +460,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 20,
         "sets": [
           {
@@ -500,7 +500,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 20,
         "sets": [
           {
@@ -540,7 +540,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 3,
         "label": "Extended Mastery",
-        "description": "Specialized and advanced substitutions for thorough coverage",
+        "description": "Advanced & specialized terms",
         "totalWords": 18,
         "sets": [
           {
@@ -580,9 +580,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "religion_belief",
     "order": 4,
-    "title": "Religious, Philosophical & Belief Terms",
+    "title": "Religion & Belief",
     "shortTitle": "Religion & Belief",
-    "subtitle": "Concepts of faith, disbelief, sacred spaces, and doctrinal attitudes",
+    "subtitle": "Faith, disbelief, rituals & sacred spaces",
     "totalWords": 50,
     "totalTiers": 2,
     "totalSets": 2,
@@ -590,7 +590,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 20,
         "sets": [
           {
@@ -630,7 +630,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 30,
         "sets": [
           {
@@ -682,9 +682,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "study_science",
     "order": 5,
-    "title": "Study, Science & Fields of Knowledge",
+    "title": "Study & Science",
     "shortTitle": "Study & Science",
-    "subtitle": "Academic disciplines, -logy/-graphy fields, and cultivation sciences",
+    "subtitle": "Disciplines, -logy/-graphy & cultivation",
     "totalWords": 103,
     "totalTiers": 3,
     "totalSets": 6,
@@ -692,7 +692,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 35,
         "sets": [
           {
@@ -759,7 +759,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 35,
         "sets": [
           {
@@ -826,7 +826,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 3,
         "label": "Extended Mastery",
-        "description": "Specialized and advanced substitutions for thorough coverage",
+        "description": "Advanced & specialized terms",
         "totalWords": 33,
         "sets": [
           {
@@ -893,9 +893,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "government_politics",
     "order": 6,
-    "title": "Government, Politics, Law & Diplomacy",
+    "title": "Government & Law",
     "shortTitle": "Government & Law",
-    "subtitle": "Systems of rule, constitutional terms, legal procedure, and diplomatic affairs",
+    "subtitle": "Rule systems, legal terms & diplomacy",
     "totalWords": 89,
     "totalTiers": 3,
     "totalSets": 4,
@@ -903,7 +903,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 30,
         "sets": [
           {
@@ -953,7 +953,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 35,
         "sets": [
           {
@@ -1020,7 +1020,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 3,
         "label": "Extended Mastery",
-        "description": "Specialized and advanced substitutions for thorough coverage",
+        "description": "Advanced & specialized terms",
         "totalWords": 24,
         "sets": [
           {
@@ -1066,9 +1066,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "killing_death",
     "order": 7,
-    "title": "Killing, Murder & Death (-cide & Related Terms)",
+    "title": "Killing & Death",
     "shortTitle": "Killing & Death",
-    "subtitle": "Root -cide compounds, forensic procedures, and mortality vocabulary",
+    "subtitle": "-cide compounds, forensics & mortality",
     "totalWords": 44,
     "totalTiers": 2,
     "totalSets": 2,
@@ -1076,7 +1076,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 15,
         "sets": [
           {
@@ -1111,7 +1111,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 29,
         "sets": [
           {
@@ -1162,9 +1162,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "literary_speech",
     "order": 8,
-    "title": "Literary, Speech, Writing & Communication Terms",
+    "title": "Literary & Speech",
     "shortTitle": "Literary & Speech",
-    "subtitle": "Genres, figures of speech, books, records, and rhetorical styles",
+    "subtitle": "Genres, rhetoric, writing & records",
     "totalWords": 92,
     "totalTiers": 3,
     "totalSets": 4,
@@ -1172,7 +1172,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 30,
         "sets": [
           {
@@ -1222,7 +1222,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 35,
         "sets": [
           {
@@ -1289,7 +1289,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 3,
         "label": "Extended Mastery",
-        "description": "Specialized and advanced substitutions for thorough coverage",
+        "description": "Advanced & specialized terms",
         "totalWords": 27,
         "sets": [
           {
@@ -1338,9 +1338,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "places_venues",
     "order": 9,
-    "title": "Places: Dwellings, Storage, Institutions & Venues",
+    "title": "Places & Venues",
     "shortTitle": "Places & Venues",
-    "subtitle": "Animal enclosures, workshops, cultural halls, geographic features, and shelters",
+    "subtitle": "Dwellings, enclosures, storage & shelters",
     "totalWords": 91,
     "totalTiers": 3,
     "totalSets": 4,
@@ -1348,7 +1348,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 30,
         "sets": [
           {
@@ -1398,7 +1398,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 35,
         "sets": [
           {
@@ -1465,7 +1465,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 3,
         "label": "Extended Mastery",
-        "description": "Specialized and advanced substitutions for thorough coverage",
+        "description": "Advanced & specialized terms",
         "totalWords": 26,
         "sets": [
           {
@@ -1513,9 +1513,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "marriage_family",
     "order": 10,
-    "title": "Marriage, Family, Gender & Relationships",
+    "title": "Marriage & Family",
     "shortTitle": "Marriage & Family",
-    "subtitle": "Matrimonial customs, kinship ties, inheritance, and gender terminology",
+    "subtitle": "Customs, kinship, inheritance & gender",
     "totalWords": 55,
     "totalTiers": 3,
     "totalSets": 3,
@@ -1523,7 +1523,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 20,
         "sets": [
           {
@@ -1563,7 +1563,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 20,
         "sets": [
           {
@@ -1603,7 +1603,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 3,
         "label": "Extended Mastery",
-        "description": "Specialized and advanced substitutions for thorough coverage",
+        "description": "Advanced & specialized terms",
         "totalWords": 15,
         "sets": [
           {
@@ -1640,9 +1640,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "capability_adjectives",
     "order": 11,
-    "title": "Capability, Incapability & Liability Adjectives",
+    "title": "Capability Adjectives",
     "shortTitle": "Capability Adjectives",
-    "subtitle": "Essential -able / -ible and in-/un-/ir- adjectives testing what can or cannot be done",
+    "subtitle": "-able/-ible & in-/un-/ir- ability terms",
     "totalWords": 93,
     "totalTiers": 3,
     "totalSets": 4,
@@ -1650,7 +1650,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 30,
         "sets": [
           {
@@ -1700,7 +1700,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 35,
         "sets": [
           {
@@ -1767,7 +1767,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 3,
         "label": "Extended Mastery",
-        "description": "Specialized and advanced substitutions for thorough coverage",
+        "description": "Advanced & specialized terms",
         "totalWords": 28,
         "sets": [
           {
@@ -1817,9 +1817,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "animals_nature",
     "order": 12,
-    "title": "Animals, Plants & Natural World",
+    "title": "Animals & Nature",
     "shortTitle": "Animals & Nature",
-    "subtitle": "Feeding habits, biological traits, habitats, and ecological classifications",
+    "subtitle": "Feeding habits, flora, fauna & habitats",
     "totalWords": 50,
     "totalTiers": 2,
     "totalSets": 3,
@@ -1827,7 +1827,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 15,
         "sets": [
           {
@@ -1862,7 +1862,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 35,
         "sets": [
           {
@@ -1931,9 +1931,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "phobias_manias",
     "order": 13,
-    "title": "Phobias, Manias & Psychological States",
+    "title": "Phobias & Manias",
     "shortTitle": "Phobias & Manias",
-    "subtitle": "Irrational fears (-phobia), compulsive obsessions (-mania), and mental conditions",
+    "subtitle": "-phobia fears, -mania urges & mental states",
     "totalWords": 58,
     "totalTiers": 3,
     "totalSets": 3,
@@ -1941,7 +1941,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 20,
         "sets": [
           {
@@ -1981,7 +1981,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 20,
         "sets": [
           {
@@ -2021,7 +2021,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 3,
         "label": "Extended Mastery",
-        "description": "Specialized and advanced substitutions for thorough coverage",
+        "description": "Advanced & specialized terms",
         "totalWords": 18,
         "sets": [
           {
@@ -2061,9 +2061,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "time_numbers_omni",
     "order": 14,
-    "title": "Time, Periods, Ages, Numbers & Omni- Terms",
+    "title": "Time, Ages & Omni-",
     "shortTitle": "Time, Ages & Omni-",
-    "subtitle": "Chronological intervals, age-decade labels, numerical prefixes, and all-encompassing terms",
+    "subtitle": "Periods, age decades & numerical roots",
     "totalWords": 63,
     "totalTiers": 3,
     "totalSets": 3,
@@ -2071,7 +2071,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 20,
         "sets": [
           {
@@ -2111,7 +2111,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 25,
         "sets": [
           {
@@ -2156,7 +2156,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 3,
         "label": "Extended Mastery",
-        "description": "Specialized and advanced substitutions for thorough coverage",
+        "description": "Advanced & specialized terms",
         "totalWords": 18,
         "sets": [
           {
@@ -2196,9 +2196,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "modern_economy_tech",
     "order": 15,
-    "title": "Economy, Finance, Technology & Contemporary Society",
+    "title": "Economy & Modern Tech",
     "shortTitle": "Economy & Modern Tech",
-    "subtitle": "Banking, markets, digital literacy, cyber security, and climate-era vocabulary",
+    "subtitle": "Finance, markets, digital & climate terms",
     "totalWords": 65,
     "totalTiers": 3,
     "totalSets": 3,
@@ -2206,7 +2206,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 20,
         "sets": [
           {
@@ -2246,7 +2246,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 25,
         "sets": [
           {
@@ -2291,7 +2291,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 3,
         "label": "Extended Mastery",
-        "description": "Specialized and advanced substitutions for thorough coverage",
+        "description": "Advanced & specialized terms",
         "totalWords": 20,
         "sets": [
           {
@@ -2333,9 +2333,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
     "genreId": "miscellaneous",
     "order": 16,
-    "title": "Miscellaneous: High-Yield & Essential Exam Substitutions",
+    "title": "Miscellaneous",
     "shortTitle": "Miscellaneous",
-    "subtitle": "Core general vocabulary, high-frequency exam concepts, and essential modern single-word substitutions (A–Z)",
+    "subtitle": "High-yield general & modern exam terms",
     "totalWords": 353,
     "totalTiers": 3,
     "totalSets": 15,
@@ -2343,7 +2343,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "Must-know high-frequency exam substitutions",
+        "description": "High-frequency core terms",
         "totalWords": 100,
         "sets": [
           {
@@ -2499,7 +2499,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 2,
         "label": "Core & Standard",
-        "description": "Frequently tested exam and academic substitutions",
+        "description": "Frequently tested terms",
         "totalWords": 125,
         "sets": [
           {
@@ -2692,7 +2692,7 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
       {
         "tier": 3,
         "label": "Extended Mastery",
-        "description": "Specialized and advanced substitutions for thorough coverage",
+        "description": "Advanced & specialized terms",
         "totalWords": 128,
         "sets": [
           {

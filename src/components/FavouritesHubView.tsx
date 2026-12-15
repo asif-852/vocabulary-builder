@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, Star, Trash2 } from 'lucide-react';
 import { VocabSourceId, VocabWord } from '../data/vocabSchema';
 import {
@@ -123,14 +123,34 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
     return sortFavouriteWords(sourceWords.filter(w => idSet.has(w.id)));
   }, [sourceWords, favIds, count]);
 
-  const handleClear = () => {
-    if (
-      window.confirm(
-        `Remove all ${count} favourite ${pluralNoun} for ${sourceInfo.title}? This cannot be undone.`
-      )
-    ) {
-      favourites.clearSourceFavourites(sourceId);
-    }
+  const clearWrapRef = useRef<HTMLDivElement | null>(null);
+  const [confirmClear, setConfirmClear] = useState(false);
+
+  useEffect(() => {
+    setConfirmClear(false);
+  }, [sourceId, count]);
+
+  useEffect(() => {
+    if (!confirmClear) return;
+    const onPointerDown = (e: PointerEvent) => {
+      if (clearWrapRef.current && !clearWrapRef.current.contains(e.target as Node)) {
+        setConfirmClear(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setConfirmClear(false);
+    };
+    document.addEventListener('pointerdown', onPointerDown);
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('pointerdown', onPointerDown);
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [confirmClear]);
+
+  const handleConfirmClear = () => {
+    setConfirmClear(false);
+    favourites.clearSourceFavourites(sourceId);
   };
 
   return (
@@ -148,77 +168,84 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
 
       {/* Header Card */}
       <div
+        className="hub-header-card"
         style={{
-          backgroundColor: '#ffffff',
-          border: '1px solid #fcd34d',
-          borderRadius: 'var(--radius-lg)',
-          padding: '22px 24px',
-          boxShadow: 'var(--shadow-sm)',
-          display: 'flex',
-          flexDirection: 'column',
+          borderColor: '#fcd34d',
           gap: '10px'
         }}
       >
-        <div
-          style={{
-            display: 'flex',
-            justifyContent: 'space-between',
-            alignItems: 'flex-start',
-            flexWrap: 'wrap',
-            gap: '12px'
-          }}
-        >
-          <div>
-            <div
-              className={isBangla ? 'bangla-text' : undefined}
-              style={{
-                fontSize: '0.85rem',
-                color: 'var(--text-muted)',
-                fontWeight: 600,
-                textTransform: 'uppercase',
-                letterSpacing: '0.05em'
-              }}
-            >
-              {sourceInfo.title}
-            </div>
-            <h2
-              style={{
-                fontSize: '1.6rem',
-                fontWeight: 700,
-                color: 'var(--text-primary)',
-                marginTop: '4px',
-                display: 'flex',
-                alignItems: 'center',
-                gap: '8px'
-              }}
-            >
-              <Star size={22} fill="#f59e0b" color="#f59e0b" />
-              <span>{favLabel}</span>
-            </h2>
-            <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
-              {count > 0
-                ? `${count} ${count === 1 ? singularNoun : pluralNoun} · ${setCount} set${setCount === 1 ? '' : 's'} · sorted ${isBangla ? 'alphabetically' : 'A–Z'}`
-                : `No ${pluralNoun} yet`}
-            </p>
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
+          <div className={isBangla ? 'hub-card-eyebrow bangla-text' : 'hub-card-eyebrow'}>
+            {sourceInfo.title}
           </div>
 
-          {count > 0 && (
-            <button
-              type="button"
-              className="pill-button"
-              onClick={handleClear}
+          <div
+            style={{
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'flex-start',
+              gap: '10px',
+              marginTop: '2px'
+            }}
+          >
+            <h2
+              className="hub-card-title"
               style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '6px',
-                fontSize: '0.8rem',
-                color: 'var(--danger)'
+                display: 'flex',
+                alignItems: 'flex-start',
+                gap: '8px',
+                marginTop: 0,
+                minWidth: 0
               }}
             >
-              <Trash2 size={14} />
-              <span>Clear favourites</span>
-            </button>
-          )}
+              <Star size={19} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '3px' }} />
+              <span>{favLabel}</span>
+            </h2>
+
+            {count > 0 && (
+              <div className="reset-action-wrap" ref={clearWrapRef}>
+                <button
+                  type="button"
+                  onClick={() => setConfirmClear(prev => !prev)}
+                  className={`reset-trigger-btn ${confirmClear ? 'is-open' : ''}`}
+                  aria-expanded={confirmClear}
+                  aria-haspopup="dialog"
+                  title="Remove all favourites for this source"
+                >
+                  <Trash2 size={13} className="reset-trigger-icon" />
+                  <span>Clear</span>
+                </button>
+
+                {confirmClear && (
+                  <div className="reset-confirm-popover" role="alertdialog" aria-label="Confirm clear favourites">
+                    <div className="reset-confirm-title">Clear favourites?</div>
+                    <div className="reset-confirm-actions">
+                      <button
+                        type="button"
+                        className="reset-confirm-yes"
+                        onClick={handleConfirmClear}
+                      >
+                        Clear
+                      </button>
+                      <button
+                        type="button"
+                        className="reset-confirm-cancel"
+                        onClick={() => setConfirmClear(false)}
+                      >
+                        Cancel
+                      </button>
+                    </div>
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
+
+          <p className="hub-card-desc">
+            {count > 0
+              ? `${count} ${count === 1 ? singularNoun : pluralNoun} · ${setCount} set${setCount === 1 ? '' : 's'} · sorted ${isBangla ? 'alphabetically' : 'A–Z'}`
+              : `No ${pluralNoun} yet`}
+          </p>
         </div>
 
         <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', lineHeight: 1.5 }}>
@@ -232,6 +259,8 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
             ? 'Keep tricky or frequently missed substitutions here for focused review. Each set works with 5-entry Study cards and One Word Substitution MCQs.'
             : isEkkothay
             ? 'Keep tricky or frequently missed expressions here for focused review. Each set works with 5-entry thematic Study cards and One-Word Expression MCQ.'
+            : isBiporit
+            ? 'Keep tricky or frequently missed antonym pairs here for focused review. Each set works with 5-pair Study cards and Antonyms MCQ.'
             : isShobdartho
             ? 'Keep tricky or frequently missed words here for focused review. Each set works with 5-word Study cards and Word Meaning MCQ.'
             : isSomarthok
@@ -280,6 +309,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
             return (
               <div
                 key={k}
+                className="card-hover-fav"
                 onClick={() => onSelectFavSet(k)}
                 style={{
                   backgroundColor: '#ffffff',
@@ -290,22 +320,14 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
                   display: 'flex',
                   flexDirection: 'column',
                   gap: '6px',
-                  transition: 'all 0.15s ease',
+                  transition: 'border-color 0.15s ease, transform 0.15s ease',
                   boxShadow: 'var(--shadow-sm)',
                   minWidth: 0
                 }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.borderColor = '#f59e0b';
-                  e.currentTarget.style.transform = 'translateY(-1px)';
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.borderColor = 'var(--border-color)';
-                  e.currentTarget.style.transform = 'none';
-                }}
               >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                  <Star size={14} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0 }} />
-                  <span style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-primary)' }}>
+                <div style={{ display: 'flex', alignItems: 'flex-start', gap: '6px' }}>
+                  <Star size={14} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '3px' }} />
+                  <span style={{ fontWeight: 700, fontSize: '0.92rem', color: 'var(--text-primary)', lineHeight: 1.3 }}>
                     Favourites Set {k}
                   </span>
                 </div>

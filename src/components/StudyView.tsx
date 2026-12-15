@@ -310,7 +310,7 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
         </button>
 
         <div className="study-top-info">
-          {setLabel} · Card {cardIndex + 1} of {cards.length}
+          {setLabel} | Card {cardIndex + 1} of {cards.length}
         </div>
 
         <button
@@ -324,25 +324,31 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
             color: explanationOn ? '#ffffff' : '#0f172a',
             borderColor: '#0f172a'
           }}
-          title="Toggle Explanation (Shortcut: Space or E)"
+          title="Toggle Answer (Shortcut: Space or E)"
         >
           {explanationOn ? <Eye size={15} /> : <EyeOff size={15} />}
-          <span>{explanationOn ? 'Explanation on' : 'Explanation off'}</span>
+          <span>{explanationOn ? 'Answer on' : 'Answer off'}</span>
         </button>
       </div>
 
       {/* 5-Entry Batch Study Card */}
       <div className="study-card ows-study-card">
         {/* Card Header: Entry Range & Study Direction Switch */}
-        <div className="ows-card-toolbar">
+        <div className="ows-card-toolbar has-mode-switch">
           <span className="ows-toolbar-label">
             Entries {startEntryNum}–{endEntryNum} of {words.length}
           </span>
-          <div className="ows-mode-switch" role="group" aria-label="Study direction">
+          <div
+            className={`ows-mode-switch ${explanationOn ? 'is-disabled' : ''}`}
+            role="group"
+            aria-label="Study direction"
+            title={explanationOn ? 'Turn off Answer to switch study direction' : undefined}
+          >
             <button
               type="button"
               className={`ows-mode-btn ${recallMode === 'exam' ? 'active' : ''}`}
               aria-pressed={recallMode === 'exam'}
+              disabled={explanationOn}
               onClick={() => handleChangeRecallMode('exam')}
             >
               Explanation → Word
@@ -351,6 +357,7 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
               type="button"
               className={`ows-mode-btn ${recallMode === 'meaning' ? 'active' : ''}`}
               aria-pressed={recallMode === 'meaning'}
+              disabled={explanationOn}
               onClick={() => handleChangeRecallMode('meaning')}
             >
               Word → Meaning
@@ -498,7 +505,8 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
             }}>
               {isCardStudied && <Check size={10} strokeWidth={3} />}
             </div>
-            <span>{isCardStudied ? 'Card studied' : 'Mark card as studied'}</span>
+            <span className="study-studied-full">{isCardStudied ? 'Card studied' : 'Mark card as studied'}</span>
+            <span className="study-studied-short">{isCardStudied ? 'Studied' : 'Mark studied'}</span>
           </button>
         )}
 
@@ -833,7 +841,7 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
         </button>
 
         <div className="study-top-info">
-          <span className="bangla-text">{setLabel}</span> · Card {cardIndex + 1} of {cards.length}
+          <span className="bangla-text">{setLabel}</span> | Card {cardIndex + 1} of {cards.length}
         </div>
 
         <button
@@ -847,10 +855,10 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
             color: explanationOn ? '#ffffff' : '#0f172a',
             borderColor: '#0f172a'
           }}
-          title="Toggle Explanation (Shortcut: Space or E)"
+          title="Toggle Answer (Shortcut: Space or E)"
         >
           {explanationOn ? <Eye size={15} /> : <EyeOff size={15} />}
-          <span>{explanationOn ? 'Explanation on' : 'Explanation off'}</span>
+          <span>{explanationOn ? 'Answer on' : 'Answer off'}</span>
         </button>
       </div>
 
@@ -859,7 +867,11 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
         <div className="ows-card-toolbar ek-card-toolbar">
           <div className="ows-toolbar-left">
             <span className="ows-toolbar-label">
-              {startEntryNum === endEntryNum
+              {totalGroupEntries !== words.length
+                ? startEntryNum === endEntryNum
+                  ? `Theme entry ${startEntryNum} of ${totalGroupEntries}`
+                  : `Theme entries ${startEntryNum}–${endEntryNum} of ${totalGroupEntries}`
+                : startEntryNum === endEntryNum
                 ? `Entry ${startEntryNum} of ${totalGroupEntries}`
                 : `Entries ${startEntryNum}–${endEntryNum} of ${totalGroupEntries}`}
             </span>
@@ -981,7 +993,8 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
             }}>
               {isCardStudied && <Check size={10} strokeWidth={3} />}
             </div>
-            <span>{isCardStudied ? 'Card studied' : 'Mark card as studied'}</span>
+            <span className="study-studied-full">{isCardStudied ? 'Card studied' : 'Mark card as studied'}</span>
+            <span className="study-studied-short">{isCardStudied ? 'Studied' : 'Mark studied'}</span>
           </button>
         )}
 
@@ -1235,7 +1248,7 @@ const ShobdarthoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[]
         </button>
 
         <div className="study-top-info">
-          <span className="bangla-text">{setLabel}</span> · Card {cardIndex + 1} of {cards.length}
+          <span className="bangla-text">{setLabel}</span> | Card {cardIndex + 1} of {cards.length}
         </div>
 
         <button
@@ -1249,10 +1262,10 @@ const ShobdarthoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[]
             color: explanationOn ? '#ffffff' : '#0f172a',
             borderColor: '#0f172a'
           }}
-          title="Toggle Explanation (Shortcut: Space or E)"
+          title="Toggle Meanings (Shortcut: Space or E)"
         >
           {explanationOn ? <Eye size={15} /> : <EyeOff size={15} />}
-          <span>{explanationOn ? 'Explanation on' : 'Explanation off'}</span>
+          <span>{explanationOn ? 'Meanings on' : 'Meanings off'}</span>
         </button>
       </div>
 
@@ -1371,7 +1384,8 @@ const ShobdarthoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[]
             }}>
               {isCardStudied && <Check size={10} strokeWidth={3} />}
             </div>
-            <span>{isCardStudied ? 'Card studied' : 'Mark card as studied'}</span>
+            <span className="study-studied-full">{isCardStudied ? 'Card studied' : 'Mark card as studied'}</span>
+            <span className="study-studied-short">{isCardStudied ? 'Studied' : 'Mark studied'}</span>
           </button>
         )}
 
@@ -1630,6 +1644,9 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
   const endEntryNum = startEntryNum + cardWords.length - 1;
   const cardWordIds = cardWords.map(w => w.id);
   const isCardStudied = cardWordIds.every(id => progress.isWordStudied(id));
+  const cardHasDiff = cardWords.some(
+    w => Boolean(w.confusablePair?.first.parts?.[1] || w.confusablePair?.second.parts?.[1])
+  );
 
   const renderTwinWord = (word: string, parts?: [string, string, string]) => {
     if (!parts || !diffHighlightOn || parts[1] === '') {
@@ -1658,7 +1675,7 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
         </button>
 
         <div className="study-top-info">
-          <span className="bangla-text">{setLabel}</span> · Card {cardIndex + 1} of {cards.length}
+          <span className="bangla-text">{setLabel}</span> | Card {cardIndex + 1} of {cards.length}
         </div>
 
         <button
@@ -1672,10 +1689,10 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
             color: explanationOn ? '#ffffff' : '#0f172a',
             borderColor: '#0f172a'
           }}
-          title="Toggle Explanation (Shortcut: Space or E)"
+          title="Toggle Meanings (Shortcut: Space or E)"
         >
           {explanationOn ? <Eye size={15} /> : <EyeOff size={15} />}
-          <span>{explanationOn ? 'Explanation on' : 'Explanation off'}</span>
+          <span>{explanationOn ? 'Meanings on' : 'Meanings off'}</span>
         </button>
       </div>
 
@@ -1687,10 +1704,15 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
           </span>
           <button
             type="button"
-            className={`bn-quiet-toggle bangla-text ${diffHighlightOn ? 'active' : ''}`}
-            aria-pressed={diffHighlightOn}
+            className={`bn-quiet-toggle bangla-text ${diffHighlightOn && cardHasDiff ? 'active' : ''}`}
+            aria-pressed={diffHighlightOn && cardHasDiff}
+            disabled={!cardHasDiff}
             onClick={toggleDiffHighlight}
-            title="Highlight spelling difference between confusable pairs"
+            title={
+              cardHasDiff
+                ? 'Highlight spelling difference between confusable pairs'
+                : 'No spelling differences to highlight on this card'
+            }
           >
             পার্থক্য চিহ্ন {diffHighlightOn ? 'ON' : 'OFF'}
           </button>
@@ -1826,7 +1848,8 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
             }}>
               {isCardStudied && <Check size={10} strokeWidth={3} />}
             </div>
-            <span>{isCardStudied ? 'Card studied' : 'Mark card as studied'}</span>
+            <span className="study-studied-full">{isCardStudied ? 'Card studied' : 'Mark card as studied'}</span>
+            <span className="study-studied-short">{isCardStudied ? 'Studied' : 'Mark studied'}</span>
           </button>
         )}
 
@@ -2085,6 +2108,11 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
   const endEntryNum = startEntryNum + cardWords.length - 1;
   const cardWordIds = cardWords.map(w => w.id);
   const isCardStudied = cardWordIds.every(id => progress.isWordStudied(id));
+  const cardHasVisibleGloss = cardWords.some(
+    w =>
+      Boolean(w.antonymPair?.leftGloss) ||
+      (Boolean(w.antonymPair?.rightGloss) && (explanationOn || revealedRowIds.has(w.id)))
+  );
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '760px', margin: '0 auto', width: '100%' }}>
@@ -2100,7 +2128,7 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
         </button>
 
         <div className="study-top-info">
-          <span className="bangla-text">{setLabel}</span> · Card {cardIndex + 1} of {cards.length}
+          <span className="bangla-text">{setLabel}</span> | Card {cardIndex + 1} of {cards.length}
         </div>
 
         <button
@@ -2114,10 +2142,10 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
             color: explanationOn ? '#ffffff' : '#0f172a',
             borderColor: '#0f172a'
           }}
-          title="Toggle Explanation (Shortcut: Space or E)"
+          title="Toggle Antonyms (Shortcut: Space or E)"
         >
           {explanationOn ? <Eye size={15} /> : <EyeOff size={15} />}
-          <span>{explanationOn ? 'Explanation on' : 'Explanation off'}</span>
+          <span>{explanationOn ? 'Antonyms on' : 'Antonyms off'}</span>
         </button>
       </div>
 
@@ -2132,10 +2160,15 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
           <div className="ows-toolbar-right">
             <button
               type="button"
-              className={`bn-quiet-toggle bangla-text ${glossOn ? 'active' : ''}`}
-              aria-pressed={glossOn}
+              className={`bn-quiet-toggle bangla-text ${glossOn && cardHasVisibleGloss ? 'active' : ''}`}
+              aria-pressed={glossOn && cardHasVisibleGloss}
+              disabled={!cardHasVisibleGloss}
               onClick={toggleGloss}
-              title="Show or hide micro-gloss for archaic words"
+              title={
+                cardHasVisibleGloss
+                  ? 'Show or hide micro-gloss for archaic words'
+                  : 'No micro-gloss hints available on this card'
+              }
             >
               অর্থ ইঙ্গিত {glossOn ? 'ON' : 'OFF'}
             </button>
@@ -2272,7 +2305,8 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
             }}>
               {isCardStudied && <Check size={10} strokeWidth={3} />}
             </div>
-            <span>{isCardStudied ? 'Card studied' : 'Mark card as studied'}</span>
+            <span className="study-studied-full">{isCardStudied ? 'Card studied' : 'Mark card as studied'}</span>
+            <span className="study-studied-short">{isCardStudied ? 'Studied' : 'Mark studied'}</span>
           </button>
         )}
 
@@ -2525,6 +2559,10 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
   const hasCoreChips = synItems.some(item => Boolean(item.core));
   const trap = currentWord.synonymGroup?.trap;
   const revealedCount = explanationOn ? synItems.length : revealedChipIndices.size;
+  const letterHintAvailable =
+    !explanationOn &&
+    revealedCount < synItems.length &&
+    synItems.some(item => Boolean(item.hint));
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '760px', margin: '0 auto', width: '100%' }}>
@@ -2540,7 +2578,7 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
         </button>
 
         <div className="study-top-info">
-          <span className="bangla-text">{setLabel}</span> · Card {currentIndex + 1} of {words.length}
+          <span className="bangla-text">{setLabel}</span> | Card {currentIndex + 1} of {words.length}
         </div>
 
         <button
@@ -2554,10 +2592,10 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
             color: explanationOn ? '#ffffff' : '#0f172a',
             borderColor: '#0f172a'
           }}
-          title="Toggle Explanation (Shortcut: Space or E)"
+          title="Toggle Synonyms (Shortcut: Space or E)"
         >
           {explanationOn ? <Eye size={15} /> : <EyeOff size={15} />}
-          <span>{explanationOn ? 'Explanation on' : 'Explanation off'}</span>
+          <span>{explanationOn ? 'Synonyms on' : 'Synonyms off'}</span>
         </button>
       </div>
 
@@ -2614,10 +2652,15 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
 
           <button
             type="button"
-            className={`bn-quiet-toggle bangla-text ${letterHintOn ? 'active' : ''}`}
-            aria-pressed={letterHintOn}
+            className={`bn-quiet-toggle bangla-text ${letterHintOn && letterHintAvailable ? 'active' : ''}`}
+            aria-pressed={letterHintOn && letterHintAvailable}
+            disabled={!letterHintAvailable}
             onClick={toggleLetterHint}
-            title="Show first letter inside hidden synonym chips"
+            title={
+              letterHintAvailable
+                ? 'Show first letter inside hidden synonym chips'
+                : 'Turn off Synonyms to use first-letter hints'
+            }
           >
             অক্ষর ইঙ্গিত {letterHintOn ? 'ON' : 'OFF'}
           </button>
@@ -2711,7 +2754,8 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
             }}>
               {isStudied && <Check size={10} strokeWidth={3} />}
             </div>
-            <span>{isStudied ? 'Marked as studied' : 'Mark as studied'}</span>
+            <span className="study-studied-full">{isStudied ? 'Marked as studied' : 'Mark as studied'}</span>
+            <span className="study-studied-short">{isStudied ? 'Studied' : 'Mark studied'}</span>
           </button>
         )}
 
@@ -2990,12 +3034,12 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
           <span>Back to Set</span>
         </button>
 
-        {/* Center: Set X · Word/Phrase/Entry Y of Z */}
+        {/* Center: Set X | Word/Phrase/Entry Y of Z */}
         <div className="study-top-info">
-          {setLabel} · {isPhrase ? 'Phrase' : isPrep || isGroupVerb ? 'Entry' : 'Word'} {currentIndex + 1} of {words.length}
+          {setLabel} | {isPhrase ? 'Phrase' : isPrep || isGroupVerb ? 'Entry' : 'Word'} {currentIndex + 1} of {words.length}
         </div>
 
-        {/* Right: Explanation Toggle Switch */}
+        {/* Right: Explanation / Answer Toggle Switch */}
         <button
           onClick={toggleExplanation}
           className={`pill-button study-top-toggle ${explanationOn ? 'active' : ''}`}
@@ -3007,16 +3051,30 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             color: explanationOn ? '#ffffff' : '#0f172a',
             borderColor: '#0f172a'
           }}
-          title="Toggle Explanation (Shortcut: Space or E)"
+          title={isPrep ? 'Toggle Answer (Shortcut: Space or E)' : 'Toggle Explanation (Shortcut: Space or E)'}
         >
           {explanationOn ? <Eye size={15} /> : <EyeOff size={15} />}
-          <span>{explanationOn ? 'Explanation on' : 'Explanation off'}</span>
+          <span>
+            {isPrep
+              ? explanationOn ? 'Answer on' : 'Answer off'
+              : explanationOn ? 'Explanation on' : 'Explanation off'}
+          </span>
         </button>
       </div>
 
       {/* 5.2 The Study Word Card */}
       {/* ZERO-JUMP LAYOUT STABILITY CONTAINER */}
-      <div className="study-card">
+      <div
+        className={`study-card ${!explanationOn ? 'is-tap-reveal' : ''}`}
+        onClick={
+          !explanationOn
+            ? (e) => {
+                if ((e.target as HTMLElement).closest('button')) return;
+                toggleExplanation();
+              }
+            : undefined
+        }
+      >
         <button
           type="button"
           onClick={handleToggleFavourite}
@@ -3084,21 +3142,13 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             </h2>
           ) : (
             <h2
-              className={isPhrase || isGroupVerb ? 'phrase-expression-heading' : undefined}
-              style={isPhrase || isGroupVerb ? undefined : {
-                fontSize: '2rem',
-                fontWeight: 700,
-                color: 'var(--text-primary)',
-                letterSpacing: '-0.02em',
-                margin: 0,
-                padding: 0
-              }}
+              className={isPhrase || isGroupVerb ? 'phrase-expression-heading' : 'vocab-expression-heading'}
             >
               {currentWord.word}
             </h2>
           )}
 
-          {/* Inline Bangla meaning: only visible when explanation is ON */}
+          {/* Bangla meaning: always placed on the next row below the English headword */}
           {explanationOn && currentWord.meaningBn && (
             <span
               className={
@@ -3106,13 +3156,8 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
                   ? 'bangla-text prep-bangla-inline'
                   : isPhrase || isGroupVerb
                   ? 'bangla-text phrase-bangla-inline'
-                  : 'bangla-text'
+                  : 'bangla-text vocab-bangla-inline'
               }
-              style={isPrep || isPhrase || isGroupVerb ? undefined : {
-                fontSize: '1.25rem',
-                color: '#334155',
-                fontWeight: 500
-              }}
             >
               ({currentWord.meaningBn})
             </span>
@@ -3265,11 +3310,16 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             )}
             <div style={{
               marginTop: isPrep && currentWord.disambiguator ? '14px' : '24px',
-              color: 'var(--text-light)',
+              color: 'var(--text-muted)',
               fontSize: '0.85rem',
               userSelect: 'none'
             }}>
-              <span>(Explanation is off · Press Space or E or toggle button to reveal meaning)</span>
+              <span className="practice-hint-desktop">
+                Tap card, press Space / E, or toggle button to reveal {isPrep ? 'answer' : 'meaning'}
+              </span>
+              <span className="practice-hint-touch">
+                Tap card or toggle button to reveal {isPrep ? 'answer' : 'meaning'}
+              </span>
             </div>
           </>
         )}
@@ -3323,7 +3373,8 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             }}>
               {isStudied && <Check size={10} strokeWidth={3} />}
             </div>
-            <span>{isStudied ? 'Marked as studied' : 'Mark as studied'}</span>
+            <span className="study-studied-full">{isStudied ? 'Marked as studied' : 'Mark as studied'}</span>
+            <span className="study-studied-short">{isStudied ? 'Studied' : 'Mark studied'}</span>
           </button>
         )}
 

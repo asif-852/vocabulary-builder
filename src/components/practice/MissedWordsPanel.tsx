@@ -79,14 +79,14 @@ export const MissedWordsPanel: React.FC<MissedWordsPanelProps> = ({
                 padding: '6px 10px'
               }}
             >
-              <div style={{ minWidth: 0 }}>
+              <div style={{ minWidth: 0, display: 'flex', flexDirection: w.antonymPair ? 'row' : 'column', gap: w.antonymPair ? '6px' : '2px', flexWrap: 'wrap', alignItems: w.antonymPair ? 'baseline' : 'flex-start' }}>
                 <strong
                   className={/[\u0980-\u09FF]/.test(w.word) ? 'bangla-text' : undefined}
-                  style={{ color: 'var(--text-primary)' }}
+                  style={{ color: 'var(--text-primary)', lineHeight: 1.35 }}
                 >
                   {w.word}
-                </strong>{' '}
-                <span className="bangla-text" style={{ color: 'var(--text-muted)', fontSize: '0.85rem' }}>
+                </strong>
+                <span className="bangla-text" style={{ color: 'var(--text-muted)', fontSize: '0.85rem', lineHeight: 1.4 }}>
                   {w.antonymPair ? `↔ ${w.antonymPair.right}` : w.meaningBn}
                 </span>
               </div>

@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { AppUniverse, VocabSourceId } from '../data/vocabSchema';
 import {
   BANGLA_SIDEBAR_ITEMS,
@@ -66,8 +66,32 @@ export const HomeView: React.FC<HomeViewProps> = ({
   onCloseDrawer
 }) => {
   const sidebarRef = useRef<HTMLElement | null>(null);
+  const resetWrapRef = useRef<HTMLDivElement | null>(null);
   const touchStartX = useRef<number | null>(null);
+  const [confirmReset, setConfirmReset] = useState(false);
   const activeTab: VocabSourceId = activeSource === 'foreign' ? 'idioms' : activeSource;
+
+  useEffect(() => {
+    setConfirmReset(false);
+  }, [activeTab]);
+
+  useEffect(() => {
+    if (!confirmReset) return;
+    const onPointerDown = (e: PointerEvent) => {
+      if (resetWrapRef.current && !resetWrapRef.current.contains(e.target as Node)) {
+        setConfirmReset(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setConfirmReset(false);
+    };
+    document.addEventListener('pointerdown', onPointerDown);
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.removeEventListener('pointerdown', onPointerDown);
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [confirmReset]);
 
   // Lock page scroll & handle Escape key while mobile drawer is open
   useEffect(() => {
@@ -112,40 +136,39 @@ export const HomeView: React.FC<HomeViewProps> = ({
     }
   };
 
-  const handleReset = (sourceId: VocabSourceId, title: string) => {
-    if (window.confirm(`Are you sure you want to reset all Study progress for ${title}? This cannot be undone.`)) {
-      if (sourceId === 'idioms') {
-        progress.resetSourceProgress('idioms');
-        progress.resetSourceProgress('foreign');
-        try {
-          for (let i = localStorage.length - 1; i >= 0; i--) {
-            const key = localStorage.key(i);
-            if (
-              key &&
-              (key.startsWith('vocab_builder_study_idx_idioms_') ||
-                key.startsWith('vocab_builder_study_idx_foreign_'))
-            ) {
-              localStorage.removeItem(key);
-            }
-          }
-        } catch {
-          // ignore
-        }
-        return;
-      }
-
-      progress.resetSourceProgress(sourceId);
+  const handleReset = (sourceId: VocabSourceId) => {
+    setConfirmReset(false);
+    if (sourceId === 'idioms') {
+      progress.resetSourceProgress('idioms');
+      progress.resetSourceProgress('foreign');
       try {
-        const prefix = `vocab_builder_study_idx_${sourceId}_`;
         for (let i = localStorage.length - 1; i >= 0; i--) {
           const key = localStorage.key(i);
-          if (key && key.startsWith(prefix)) {
+          if (
+            key &&
+            (key.startsWith('vocab_builder_study_idx_idioms_') ||
+              key.startsWith('vocab_builder_study_idx_foreign_'))
+          ) {
             localStorage.removeItem(key);
           }
         }
       } catch {
         // ignore
       }
+      return;
+    }
+
+    progress.resetSourceProgress(sourceId);
+    try {
+      const prefix = `vocab_builder_study_idx_${sourceId}_`;
+      for (let i = localStorage.length - 1; i >= 0; i--) {
+        const key = localStorage.key(i);
+        if (key && key.startsWith(prefix)) {
+          localStorage.removeItem(key);
+        }
+      }
+    } catch {
+      // ignore
     }
   };
 
@@ -344,49 +367,65 @@ export const HomeView: React.FC<HomeViewProps> = ({
           gap: '12px',
           boxShadow: 'var(--shadow-sm)'
         }}>
-          <div style={{
-            display: 'flex',
-            justifyContent: 'space-between',
-            alignItems: 'flex-start',
-            flexWrap: 'wrap',
-            gap: '12px'
-          }}>
-            <div>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
+            <div style={{
+              display: 'flex',
+              justifyContent: 'space-between',
+              alignItems: 'flex-start',
+              gap: '10px'
+            }}>
               <h2
-                className={isBanglaSource(activeTab) ? 'bangla-text' : undefined}
-                style={{
-                  fontSize: isBanglaSource(activeTab) ? '1.52rem' : '1.25rem',
-                  fontWeight: 700,
-                  color: 'var(--text-primary)',
-                  lineHeight: isBanglaSource(activeTab) ? 1.3 : undefined
-                }}
+                className={isBanglaSource(activeTab) ? 'hub-card-title bangla-text' : 'hub-card-title'}
+                style={{ marginTop: 0, minWidth: 0 }}
               >
                 {info.title}
               </h2>
-              <p style={{ fontSize: '0.875rem', color: 'var(--text-muted)', marginTop: '2px' }}>
-                {info.description}
-              </p>
+
+              <div className="reset-action-wrap" ref={resetWrapRef}>
+                <button
+                  type="button"
+                  disabled={sourceProg.studiedCount === 0}
+                  onClick={() => setConfirmReset(prev => !prev)}
+                  className={`reset-trigger-btn ${confirmReset && sourceProg.studiedCount > 0 ? 'is-open' : ''}`}
+                  aria-expanded={confirmReset && sourceProg.studiedCount > 0}
+                  aria-haspopup="dialog"
+                  title={
+                    sourceProg.studiedCount === 0
+                      ? 'No study progress to reset yet'
+                      : 'Reset study progress for this source'
+                  }
+                >
+                  <RotateCcw size={13} className="reset-trigger-icon spin" />
+                  <span>Reset</span>
+                </button>
+
+                {confirmReset && sourceProg.studiedCount > 0 && (
+                  <div className="reset-confirm-popover" role="alertdialog" aria-label="Confirm reset progress">
+                    <div className="reset-confirm-title">Reset progress?</div>
+                    <div className="reset-confirm-actions">
+                      <button
+                        type="button"
+                        className="reset-confirm-yes"
+                        onClick={() => handleReset(activeTab)}
+                      >
+                        Reset
+                      </button>
+                      <button
+                        type="button"
+                        className="reset-confirm-cancel"
+                        onClick={() => setConfirmReset(false)}
+                      >
+                        Cancel
+                      </button>
+                    </div>
+                  </div>
+                )}
+              </div>
             </div>
 
-            <button
-              onClick={() => handleReset(activeTab, info.shortTitle)}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '4px',
-                fontSize: '0.8rem',
-                color: 'var(--text-muted)',
-                padding: '4px 8px',
-                borderRadius: 'var(--radius-sm)',
-                border: '1px solid #e2e8f0',
-                backgroundColor: '#f8fafc',
-                cursor: 'pointer'
-              }}
-              title="Reset study progress for this source"
-            >
-              <RotateCcw size={12} />
-              <span>Reset progress</span>
-            </button>
+            <p className="hub-card-desc" style={{ color: 'var(--text-muted)', marginTop: '2px' }}>
+              {info.description}
+            </p>
           </div>
 
           {/* Progress Summary */}
@@ -485,6 +524,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
                   return (
                     <div
+                      className="card-hover-accent"
                       key={letterMeta.letter}
                       onClick={() => onSelectLetter('idioms', letterMeta.letter)}
                       onMouseEnter={warmSource}
@@ -500,16 +540,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
                         display: 'flex',
                         flexDirection: 'column',
                         gap: '8px',
-                        transition: 'all 0.15s ease',
+                        transition: 'border-color 0.15s ease, transform 0.15s ease',
                         boxShadow: 'var(--shadow-sm)'
-                      }}
-                      onMouseOver={(e) => {
-                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
-                        e.currentTarget.style.transform = 'translateY(-1px)';
-                      }}
-                      onMouseOut={(e) => {
-                        e.currentTarget.style.borderColor = letterProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
-                        e.currentTarget.style.transform = 'none';
                       }}
                     >
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
@@ -551,6 +583,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   const favSets = getFavouriteSetCount(favCount);
                   return (
                     <div
+                      className="card-hover-fav"
                       onClick={() => onOpenFavourites('idioms')}
                       style={{
                         backgroundColor: '#fffbeb',
@@ -561,22 +594,14 @@ export const HomeView: React.FC<HomeViewProps> = ({
                         display: 'flex',
                         flexDirection: 'column',
                         gap: '8px',
-                        transition: 'all 0.15s ease',
+                        transition: 'border-color 0.15s ease, transform 0.15s ease',
                         boxShadow: 'var(--shadow-sm)'
                       }}
-                      onMouseEnter={(e) => {
-                        warmSource();
-                        e.currentTarget.style.borderColor = '#f59e0b';
-                        e.currentTarget.style.transform = 'translateY(-1px)';
-                      }}
+                      onMouseEnter={warmSource}
                       onTouchStart={warmSource}
-                      onMouseLeave={(e) => {
-                        e.currentTarget.style.borderColor = '#fcd34d';
-                        e.currentTarget.style.transform = 'none';
-                      }}
                     >
-                      <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                        <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                      <div style={{ display: 'flex', alignItems: 'flex-start', gap: '6px' }}>
+                        <Star size={15} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '2px' }} />
                         <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
                           Favourite Idioms
                         </span>
@@ -626,6 +651,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   const setProg = progress.getSetProgress('foreign', s.setNumber);
                   return (
                     <div
+                      className="card-hover-accent"
                       key={s.setNumber}
                       onClick={() => onSelectSet('foreign', s.setNumber)}
                       onMouseEnter={warmSource}
@@ -641,17 +667,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
                         display: 'flex',
                         flexDirection: 'column',
                         gap: '8px',
-                        transition: 'all 0.15s ease',
+                        transition: 'border-color 0.15s ease, transform 0.15s ease',
                         boxShadow: 'var(--shadow-sm)',
                         minWidth: 0
-                      }}
-                      onMouseOver={(e) => {
-                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
-                        e.currentTarget.style.transform = 'translateY(-1px)';
-                      }}
-                      onMouseOut={(e) => {
-                        e.currentTarget.style.borderColor = setProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
-                        e.currentTarget.style.transform = 'none';
                       }}
                     >
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
@@ -693,6 +711,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   const favSets = getFavouriteSetCount(favCount);
                   return (
                     <div
+                      className="card-hover-fav"
                       onClick={() => onOpenFavourites('foreign')}
                       style={{
                         backgroundColor: '#fffbeb',
@@ -703,24 +722,16 @@ export const HomeView: React.FC<HomeViewProps> = ({
                         display: 'flex',
                         flexDirection: 'column',
                         gap: '8px',
-                        transition: 'all 0.15s ease',
+                        transition: 'border-color 0.15s ease, transform 0.15s ease',
                         boxShadow: 'var(--shadow-sm)'
                       }}
-                      onMouseEnter={(e) => {
-                        warmSource();
-                        e.currentTarget.style.borderColor = '#f59e0b';
-                        e.currentTarget.style.transform = 'translateY(-1px)';
-                      }}
+                      onMouseEnter={warmSource}
                       onTouchStart={warmSource}
-                      onMouseLeave={(e) => {
-                        e.currentTarget.style.borderColor = '#fcd34d';
-                        e.currentTarget.style.transform = 'none';
-                      }}
                     >
-                      <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                        <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                      <div style={{ display: 'flex', alignItems: 'flex-start', gap: '6px' }}>
+                        <Star size={15} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '2px' }} />
                         <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
-                          Favourite Foreign
+                          Favourite Phrases
                         </span>
                       </div>
                       <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
@@ -757,6 +768,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
                   return (
                     <div
+                      className="card-hover-accent"
                       key={letterMeta.letter}
                       onClick={() => onSelectLetter(letterSourceId, letterMeta.letter)}
                       onMouseEnter={warmSource}
@@ -772,16 +784,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
                         display: 'flex',
                         flexDirection: 'column',
                         gap: '8px',
-                        transition: 'all 0.15s ease',
+                        transition: 'border-color 0.15s ease, transform 0.15s ease',
                         boxShadow: 'var(--shadow-sm)'
-                      }}
-                      onMouseOver={(e) => {
-                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
-                        e.currentTarget.style.transform = 'translateY(-1px)';
-                      }}
-                      onMouseOut={(e) => {
-                        e.currentTarget.style.borderColor = letterProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
-                        e.currentTarget.style.transform = 'none';
                       }}
                     >
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
@@ -819,6 +823,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 })}
 
                 <div
+                  className="card-hover-fav"
                   onClick={() => onOpenFavourites(letterSourceId)}
                   style={{
                     backgroundColor: '#fffbeb',
@@ -829,22 +834,14 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     display: 'flex',
                     flexDirection: 'column',
                     gap: '8px',
-                    transition: 'all 0.15s ease',
+                    transition: 'border-color 0.15s ease, transform 0.15s ease',
                     boxShadow: 'var(--shadow-sm)'
                   }}
-                  onMouseEnter={(e) => {
-                    warmSource();
-                    e.currentTarget.style.borderColor = '#f59e0b';
-                    e.currentTarget.style.transform = 'translateY(-1px)';
-                  }}
+                  onMouseEnter={warmSource}
                   onTouchStart={warmSource}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = '#fcd34d';
-                    e.currentTarget.style.transform = 'none';
-                  }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '6px' }}>
+                    <Star size={15} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '2px' }} />
                     <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
                       {favTitle}
                     </span>
@@ -871,6 +868,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
                   return (
                     <div
+                      className="card-hover-accent"
                       key={g.genreId}
                       onClick={() => onSelectLetter('oneword', g.genreId)}
                       onMouseEnter={warmSource}
@@ -886,17 +884,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
                         display: 'flex',
                         flexDirection: 'column',
                         gap: '8px',
-                        transition: 'all 0.15s ease',
+                        transition: 'border-color 0.15s ease, transform 0.15s ease',
                         boxShadow: 'var(--shadow-sm)',
                         minWidth: 0
-                      }}
-                      onMouseOver={(e) => {
-                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
-                        e.currentTarget.style.transform = 'translateY(-1px)';
-                      }}
-                      onMouseOut={(e) => {
-                        e.currentTarget.style.borderColor = genreProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
-                        e.currentTarget.style.transform = 'none';
                       }}
                     >
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
@@ -944,6 +934,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 })}
 
                 <div
+                  className="card-hover-fav"
                   onClick={() => onOpenFavourites('oneword')}
                   style={{
                     backgroundColor: '#fffbeb',
@@ -954,28 +945,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     display: 'flex',
                     flexDirection: 'column',
                     gap: '8px',
-                    transition: 'all 0.15s ease',
+                    transition: 'border-color 0.15s ease, transform 0.15s ease',
                     boxShadow: 'var(--shadow-sm)',
                     minWidth: 0
                   }}
-                  onMouseEnter={(e) => {
-                    warmSource();
-                    e.currentTarget.style.borderColor = '#f59e0b';
-                    e.currentTarget.style.transform = 'translateY(-1px)';
-                  }}
+                  onMouseEnter={warmSource}
                   onTouchStart={warmSource}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = '#fcd34d';
-                    e.currentTarget.style.transform = 'none';
-                  }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '6px' }}>
+                    <Star size={15} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '2px' }} />
                     <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
                       Favourite Substitutions
                     </span>
                   </div>
-                  <div style={{ fontSize: '0.78rem', color: '#92400e', marginTop: 'auto' }}>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
                     {favCount > 0
                       ? `${favCount} ${favCount === 1 ? 'entry' : 'entries'} · ${favSets} set${favSets === 1 ? '' : 's'}`
                       : 'No entries yet · Tap ☆ on a row'}
@@ -997,6 +980,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
                   return (
                     <div
+                      className="card-hover-accent"
                       key={b.bucketId}
                       onClick={() => onSelectLetter('ekkothay', b.bucketId)}
                       onMouseEnter={warmSource}
@@ -1012,17 +996,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
                         display: 'flex',
                         flexDirection: 'column',
                         gap: '8px',
-                        transition: 'all 0.15s ease',
+                        transition: 'border-color 0.15s ease, transform 0.15s ease',
                         boxShadow: 'var(--shadow-sm)',
                         minWidth: 0
-                      }}
-                      onMouseOver={(e) => {
-                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
-                        e.currentTarget.style.transform = 'translateY(-1px)';
-                      }}
-                      onMouseOut={(e) => {
-                        e.currentTarget.style.borderColor = bucketProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
-                        e.currentTarget.style.transform = 'none';
                       }}
                     >
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
@@ -1073,6 +1049,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 })}
 
                 <div
+                  className="card-hover-fav"
                   onClick={() => onOpenFavourites('ekkothay')}
                   style={{
                     backgroundColor: '#fffbeb',
@@ -1083,28 +1060,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     display: 'flex',
                     flexDirection: 'column',
                     gap: '8px',
-                    transition: 'all 0.15s ease',
+                    transition: 'border-color 0.15s ease, transform 0.15s ease',
                     boxShadow: 'var(--shadow-sm)',
                     minWidth: 0
                   }}
-                  onMouseEnter={(e) => {
-                    warmSource();
-                    e.currentTarget.style.borderColor = '#f59e0b';
-                    e.currentTarget.style.transform = 'translateY(-1px)';
-                  }}
+                  onMouseEnter={warmSource}
                   onTouchStart={warmSource}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = '#fcd34d';
-                    e.currentTarget.style.transform = 'none';
-                  }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '6px' }}>
+                    <Star size={15} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '2px' }} />
                     <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
                       Favourite Entries
                     </span>
                   </div>
-                  <div style={{ fontSize: '0.78rem', color: '#92400e', marginTop: 'auto' }}>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
                     {favCount > 0
                       ? `${favCount} ${favCount === 1 ? 'entry' : 'entries'} · ${favSets} set${favSets === 1 ? '' : 's'}`
                       : 'No entries yet · Tap ☆ on a row'}
@@ -1126,6 +1095,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
                   return (
                     <div
+                      className="card-hover-accent"
                       key={b.bucketId}
                       onClick={() => onSelectLetter('biporit', b.bucketId)}
                       onMouseEnter={warmSource}
@@ -1141,17 +1111,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
                         display: 'flex',
                         flexDirection: 'column',
                         gap: '8px',
-                        transition: 'all 0.15s ease',
+                        transition: 'border-color 0.15s ease, transform 0.15s ease',
                         boxShadow: 'var(--shadow-sm)',
                         minWidth: 0
-                      }}
-                      onMouseOver={(e) => {
-                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
-                        e.currentTarget.style.transform = 'translateY(-1px)';
-                      }}
-                      onMouseOut={(e) => {
-                        e.currentTarget.style.borderColor = bucketProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
-                        e.currentTarget.style.transform = 'none';
                       }}
                     >
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
@@ -1202,6 +1164,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 })}
 
                 <div
+                  className="card-hover-fav"
                   onClick={() => onOpenFavourites('biporit')}
                   style={{
                     backgroundColor: '#fffbeb',
@@ -1212,28 +1175,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     display: 'flex',
                     flexDirection: 'column',
                     gap: '8px',
-                    transition: 'all 0.15s ease',
+                    transition: 'border-color 0.15s ease, transform 0.15s ease',
                     boxShadow: 'var(--shadow-sm)',
                     minWidth: 0
                   }}
-                  onMouseEnter={(e) => {
-                    warmSource();
-                    e.currentTarget.style.borderColor = '#f59e0b';
-                    e.currentTarget.style.transform = 'translateY(-1px)';
-                  }}
+                  onMouseEnter={warmSource}
                   onTouchStart={warmSource}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = '#fcd34d';
-                    e.currentTarget.style.transform = 'none';
-                  }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '6px' }}>
+                    <Star size={15} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '2px' }} />
                     <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
                       Favourite Pairs
                     </span>
                   </div>
-                  <div style={{ fontSize: '0.78rem', color: '#92400e', marginTop: 'auto' }}>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
                     {favCount > 0
                       ? `${favCount} ${favCount === 1 ? 'pair' : 'pairs'} · ${favSets} set${favSets === 1 ? '' : 's'}`
                       : 'No pairs yet · Tap ☆ on a row'}
@@ -1255,6 +1210,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
                   return (
                     <div
+                      className="card-hover-accent"
                       key={b.bucketId}
                       onClick={() => onSelectLetter('shobdartho', b.bucketId)}
                       onMouseEnter={warmSource}
@@ -1270,17 +1226,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
                         display: 'flex',
                         flexDirection: 'column',
                         gap: '8px',
-                        transition: 'all 0.15s ease',
+                        transition: 'border-color 0.15s ease, transform 0.15s ease',
                         boxShadow: 'var(--shadow-sm)',
                         minWidth: 0
-                      }}
-                      onMouseOver={(e) => {
-                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
-                        e.currentTarget.style.transform = 'translateY(-1px)';
-                      }}
-                      onMouseOut={(e) => {
-                        e.currentTarget.style.borderColor = bucketProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
-                        e.currentTarget.style.transform = 'none';
                       }}
                     >
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
@@ -1331,6 +1279,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 })}
 
                 <div
+                  className="card-hover-fav"
                   onClick={() => onOpenFavourites('shobdartho')}
                   style={{
                     backgroundColor: '#fffbeb',
@@ -1341,28 +1290,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     display: 'flex',
                     flexDirection: 'column',
                     gap: '8px',
-                    transition: 'all 0.15s ease',
+                    transition: 'border-color 0.15s ease, transform 0.15s ease',
                     boxShadow: 'var(--shadow-sm)',
                     minWidth: 0
                   }}
-                  onMouseEnter={(e) => {
-                    warmSource();
-                    e.currentTarget.style.borderColor = '#f59e0b';
-                    e.currentTarget.style.transform = 'translateY(-1px)';
-                  }}
+                  onMouseEnter={warmSource}
                   onTouchStart={warmSource}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = '#fcd34d';
-                    e.currentTarget.style.transform = 'none';
-                  }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '6px' }}>
+                    <Star size={15} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '2px' }} />
                     <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
                       Favourite Words
                     </span>
                   </div>
-                  <div style={{ fontSize: '0.78rem', color: '#92400e', marginTop: 'auto' }}>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
                     {favCount > 0
                       ? `${favCount} ${favCount === 1 ? 'word' : 'words'} · ${favSets} set${favSets === 1 ? '' : 's'}`
                       : 'No words yet · Tap ☆ on a row'}
@@ -1384,6 +1325,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
                   return (
                     <div
+                      className="card-hover-accent"
                       key={b.bucketId}
                       onClick={() => onSelectLetter('somarthok', b.bucketId)}
                       onMouseEnter={warmSource}
@@ -1399,17 +1341,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
                         display: 'flex',
                         flexDirection: 'column',
                         gap: '8px',
-                        transition: 'all 0.15s ease',
+                        transition: 'border-color 0.15s ease, transform 0.15s ease',
                         boxShadow: 'var(--shadow-sm)',
                         minWidth: 0
-                      }}
-                      onMouseOver={(e) => {
-                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
-                        e.currentTarget.style.transform = 'translateY(-1px)';
-                      }}
-                      onMouseOut={(e) => {
-                        e.currentTarget.style.borderColor = bucketProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
-                        e.currentTarget.style.transform = 'none';
                       }}
                     >
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
@@ -1460,6 +1394,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 })}
 
                 <div
+                  className="card-hover-fav"
                   onClick={() => onOpenFavourites('somarthok')}
                   style={{
                     backgroundColor: '#fffbeb',
@@ -1470,28 +1405,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     display: 'flex',
                     flexDirection: 'column',
                     gap: '8px',
-                    transition: 'all 0.15s ease',
+                    transition: 'border-color 0.15s ease, transform 0.15s ease',
                     boxShadow: 'var(--shadow-sm)',
                     minWidth: 0
                   }}
-                  onMouseEnter={(e) => {
-                    warmSource();
-                    e.currentTarget.style.borderColor = '#f59e0b';
-                    e.currentTarget.style.transform = 'translateY(-1px)';
-                  }}
+                  onMouseEnter={warmSource}
                   onTouchStart={warmSource}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = '#fcd34d';
-                    e.currentTarget.style.transform = 'none';
-                  }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '6px' }}>
+                    <Star size={15} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '2px' }} />
                     <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
                       Favourite Words
                     </span>
                   </div>
-                  <div style={{ fontSize: '0.78rem', color: '#92400e', marginTop: 'auto' }}>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
                     {favCount > 0
                       ? `${favCount} ${favCount === 1 ? 'word' : 'words'} · ${favSets} set${favSets === 1 ? '' : 's'}`
                       : 'No words yet · Tap ☆ on a card'}
@@ -1513,6 +1440,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
                   return (
                     <div
+                      className="card-hover-accent"
                       key={b.bucketId}
                       onClick={() => onSelectLetter('somoccharito', b.bucketId)}
                       onMouseEnter={warmSource}
@@ -1528,17 +1456,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
                         display: 'flex',
                         flexDirection: 'column',
                         gap: '8px',
-                        transition: 'all 0.15s ease',
+                        transition: 'border-color 0.15s ease, transform 0.15s ease',
                         boxShadow: 'var(--shadow-sm)',
                         minWidth: 0
-                      }}
-                      onMouseOver={(e) => {
-                        e.currentTarget.style.borderColor = 'var(--accent-primary)';
-                        e.currentTarget.style.transform = 'translateY(-1px)';
-                      }}
-                      onMouseOut={(e) => {
-                        e.currentTarget.style.borderColor = bucketProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
-                        e.currentTarget.style.transform = 'none';
                       }}
                     >
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
@@ -1589,6 +1509,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 })}
 
                 <div
+                  className="card-hover-fav"
                   onClick={() => onOpenFavourites('somoccharito')}
                   style={{
                     backgroundColor: '#fffbeb',
@@ -1599,28 +1520,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     display: 'flex',
                     flexDirection: 'column',
                     gap: '8px',
-                    transition: 'all 0.15s ease',
+                    transition: 'border-color 0.15s ease, transform 0.15s ease',
                     boxShadow: 'var(--shadow-sm)',
                     minWidth: 0
                   }}
-                  onMouseEnter={(e) => {
-                    warmSource();
-                    e.currentTarget.style.borderColor = '#f59e0b';
-                    e.currentTarget.style.transform = 'translateY(-1px)';
-                  }}
+                  onMouseEnter={warmSource}
                   onTouchStart={warmSource}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = '#fcd34d';
-                    e.currentTarget.style.transform = 'none';
-                  }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '6px' }}>
+                    <Star size={15} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '2px' }} />
                     <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
                       Favourite Pairs
                     </span>
                   </div>
-                  <div style={{ fontSize: '0.78rem', color: '#92400e', marginTop: 'auto' }}>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
                     {favCount > 0
                       ? `${favCount} ${favCount === 1 ? 'pair' : 'pairs'} · ${favSets} set${favSets === 1 ? '' : 's'}`
                       : 'No pairs yet · Tap ☆ on a row'}
@@ -1637,6 +1550,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
               return (
                 <div
+                  className="card-hover-accent"
                   key={s.setNumber}
                   onClick={() => onSelectSet(activeTab, s.setNumber)}
                   style={{
@@ -1650,19 +1564,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     display: 'flex',
                     flexDirection: 'column',
                     gap: '8px',
-                    transition: 'all 0.15s ease',
+                    transition: 'border-color 0.15s ease, transform 0.15s ease',
                     boxShadow: 'var(--shadow-sm)'
                   }}
-                  onMouseEnter={(e) => {
-                    warmSource();
-                    e.currentTarget.style.borderColor = 'var(--accent-primary)';
-                    e.currentTarget.style.transform = 'translateY(-1px)';
-                  }}
+                  onMouseEnter={warmSource}
                   onTouchStart={warmSource}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = setProg.status === 'completed' ? '#86efac' : 'var(--border-color)';
-                    e.currentTarget.style.transform = 'none';
-                  }}
                 >
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                     <span style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-primary)' }}>
@@ -1703,6 +1609,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               const favSets = getFavouriteSetCount(favCount);
               return (
                 <div
+                  className="card-hover-fav"
                   onClick={() => onOpenFavourites(activeTab)}
                   style={{
                     backgroundColor: '#fffbeb',
@@ -1713,22 +1620,14 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     display: 'flex',
                     flexDirection: 'column',
                     gap: '8px',
-                    transition: 'all 0.15s ease',
+                    transition: 'border-color 0.15s ease, transform 0.15s ease',
                     boxShadow: 'var(--shadow-sm)'
                   }}
-                  onMouseEnter={(e) => {
-                    warmSource();
-                    e.currentTarget.style.borderColor = '#f59e0b';
-                    e.currentTarget.style.transform = 'translateY(-1px)';
-                  }}
+                  onMouseEnter={warmSource}
                   onTouchStart={warmSource}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.borderColor = '#fcd34d';
-                    e.currentTarget.style.transform = 'none';
-                  }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-                    <Star size={16} fill="#f59e0b" color="#f59e0b" />
+                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '6px' }}>
+                    <Star size={15} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '2px' }} />
                     <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
                       Favourite Words
                     </span>

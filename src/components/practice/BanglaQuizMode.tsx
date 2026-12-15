@@ -182,20 +182,8 @@ const BanglaQuizContent: React.FC<{
     });
 
     return (
-      <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
-        <div
-          style={{
-            backgroundColor: '#ffffff',
-            borderRadius: 'var(--radius-lg)',
-            border: '1px solid var(--border-color)',
-            padding: '36px 24px',
-            boxShadow: 'var(--shadow-md)',
-            display: 'flex',
-            flexDirection: 'column',
-            alignItems: 'center',
-            gap: '16px'
-          }}
-        >
+      <div className="practice-summary-wrap">
+        <div className="practice-summary-card">
           <div
             style={{
               width: '64px',
@@ -213,15 +201,15 @@ const BanglaQuizContent: React.FC<{
             {scorePct}%
           </div>
 
-          <h2 style={{ fontSize: '1.5rem', fontWeight: 700, color: 'var(--text-primary)' }}>
-            <span className="bangla-text">{setLabel}</span>: Practice Complete!
+          <h2 className="practice-summary-title">
+            <span className="bangla-text">{setLabel}</span> | Practice Complete!
           </h2>
 
           <p style={{ fontSize: '1rem', color: 'var(--text-secondary)' }}>
-            You answered <strong>{totalCorrect}</strong> of <strong>{questions.length}</strong> questions correctly.
+            You got <strong>{totalCorrect}</strong> of <strong>{questions.length}</strong> correct.
           </p>
 
-          <div style={{ display: 'flex', gap: '12px', marginTop: '12px', flexWrap: 'wrap', justifyContent: 'center' }}>
+          <div className="practice-summary-actions">
             <button
               onClick={handleRetry}
               className="pill-button"
@@ -282,7 +270,7 @@ const BanglaQuizContent: React.FC<{
         </button>
 
         <div className="practice-top-title">
-          <span className="bangla-text">{setLabel}</span>: {isEkkothay ? 'One-Word Expression MCQ' : isBiporit ? 'Antonyms MCQ' : isShobdartho ? 'Word Meaning MCQ' : isSomarthok ? 'Synonyms MCQ' : 'Confusable Pairs MCQ'}
+          <span className="bangla-text">{setLabel}</span> | {isEkkothay ? 'One-Word MCQ' : isBiporit ? 'Antonyms MCQ' : isShobdartho ? 'Word Meaning MCQ' : isSomarthok ? 'Synonyms MCQ' : 'Confusable Pairs MCQ'}
         </div>
 
         <div className="practice-top-score">
@@ -296,19 +284,7 @@ const BanglaQuizContent: React.FC<{
       </div>
 
       {/* Main Question Card */}
-      <div
-        style={{
-          backgroundColor: '#ffffff',
-          border: '1px solid var(--border-color)',
-          borderLeft: '4px solid var(--practice-accent)',
-          borderRadius: 'var(--radius-lg)',
-          padding: '24px',
-          boxShadow: 'var(--shadow-sm)',
-          display: 'flex',
-          flexDirection: 'column',
-          gap: '18px'
-        }}
-      >
+      <div className="practice-card">
         <div>
           <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', textTransform: 'uppercase', fontWeight: 600 }}>
             {isEkkothay ? 'Choose the exact one-word expression:' : isBiporit ? 'Choose the exact antonym:' : isSomarthok ? 'Choose the correct answer:' : 'Choose the correct meaning:'}
@@ -419,17 +395,24 @@ const BanglaQuizContent: React.FC<{
               gap: '10px'
             }}
           >
-            <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-              {currentState.isCorrect ? (
-                <>
-                  <Check size={18} color="#16a34a" />
-                  <strong style={{ color: '#15803d' }}>Correct!</strong>
-                </>
-              ) : (
-                <>
-                  <X size={18} color="#dc2626" />
-                  <strong style={{ color: '#b91c1c' }}>Incorrect.</strong>
-                </>
+            <div className="ek-feedback-head">
+              <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                {currentState.isCorrect ? (
+                  <>
+                    <Check size={18} color="#16a34a" />
+                    <strong style={{ color: '#15803d' }}>Correct!</strong>
+                  </>
+                ) : (
+                  <>
+                    <X size={18} color="#dc2626" />
+                    <strong style={{ color: '#b91c1c' }}>Incorrect.</strong>
+                  </>
+                )}
+              </div>
+              {isEkkothay && currentWord.themeBn && (
+                <span className="ek-theme-pill-sm bangla-text">
+                  {formatEkkothayTheme(currentWord.themeBn)}
+                </span>
               )}
             </div>
 
@@ -518,11 +501,6 @@ const BanglaQuizContent: React.FC<{
                   <div className="ek-phrase-text bangla-text" style={{ fontSize: '0.98rem' }}>
                     {currentWord.meaningBn}
                   </div>
-                  {currentWord.themeBn && (
-                    <span className="ek-theme-pill-sm bangla-text" style={{ marginTop: '2px' }}>
-                      {formatEkkothayTheme(currentWord.themeBn)}
-                    </span>
-                  )}
                 </div>
                 <div className="ek-word-col">
                   <div className="ek-target-wrap">

@@ -494,7 +494,7 @@ export function formatSourceSetLabel(sourceId: VocabSourceId, setNumber: number,
     if (!setMeta) return `Set ${setNumber}`;
     const letterMeta = getPrepositionLetterMeta(setMeta.letter);
     if (!letterMeta) return `Set ${setNumber}`;
-    return `${letterMeta.displayLabel} · Set ${setMeta.letterSetNumber}`;
+    return `${letterMeta.displayLabel} | Set ${setMeta.letterSetNumber}`;
   }
   if (sourceId === 'groupverbs') {
     const setMeta = getGroupVerbSetMeta(setNumber);

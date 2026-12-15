@@ -152,18 +152,8 @@ const FindMeaningContent: React.FC<{
       .filter((_, i) => answers[i]?.isAnswered && !answers[i].isCorrect)
       .map(q => q.targetWord);
     return (
-      <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
-        <div style={{
-          backgroundColor: '#ffffff',
-          borderRadius: 'var(--radius-lg)',
-          border: '1px solid var(--border-color)',
-          padding: '36px 24px',
-          boxShadow: 'var(--shadow-md)',
-          display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'center',
-          gap: '16px'
-        }}>
+      <div className="practice-summary-wrap">
+        <div className="practice-summary-card">
           <div style={{
             width: '64px',
             height: '64px',
@@ -179,15 +169,15 @@ const FindMeaningContent: React.FC<{
             {scorePct}%
           </div>
 
-          <h2 style={{ fontSize: '1.5rem', fontWeight: 700, color: 'var(--text-primary)' }}>
-            {setLabel}: Find the Meaning Complete!
+          <h2 className="practice-summary-title">
+            {setLabel} | Find the Meaning Complete!
           </h2>
 
           <p style={{ fontSize: '1rem', color: 'var(--text-secondary)' }}>
-            You scored <strong>{totalCorrect}</strong> out of <strong>{questions.length}</strong> correct.
+            You got <strong>{totalCorrect}</strong> of <strong>{questions.length}</strong> correct.
           </p>
 
-          <div style={{ display: 'flex', gap: '12px', marginTop: '12px' }}>
+          <div className="practice-summary-actions">
             <button
               onClick={handleRetry}
               className="pill-button"
@@ -229,7 +219,7 @@ const FindMeaningContent: React.FC<{
         </button>
 
         <div className="practice-top-title">
-          {setLabel}: Find the Meaning
+          {setLabel} | Find the Meaning
         </div>
 
         <div className="practice-top-score">
@@ -243,44 +233,33 @@ const FindMeaningContent: React.FC<{
       </div>
 
       {/* Main Question Card */}
-      <div style={{
-        backgroundColor: '#ffffff',
-        border: '1px solid var(--border-color)',
-        borderLeft: '4px solid var(--practice-accent)',
-        borderRadius: 'var(--radius-lg)',
-        padding: '24px',
-        boxShadow: 'var(--shadow-sm)',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '18px'
-      }}>
+      <div className="practice-card">
         {/* Prompt */}
         <div>
           <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', textTransform: 'uppercase', fontWeight: 600 }}>
-            {isPhrase ? 'Choose the correct meaning:' : 'Choose the correct definition:'}
+            {isPhrase ? 'Choose the meaning:' : 'Choose the definition:'}
           </div>
           <div style={{
             display: 'flex',
-            flexDirection: isPhrase ? 'column' : 'row',
-            alignItems: isPhrase ? 'flex-start' : 'baseline',
-            gap: isPhrase ? '4px' : '10px',
-            marginTop: '4px',
-            flexWrap: 'wrap'
+            flexDirection: 'column',
+            alignItems: 'flex-start',
+            gap: '4px',
+            marginTop: '4px'
           }}>
-            <h2 style={{ fontSize: '1.8rem', fontWeight: 800, color: 'var(--text-primary)', letterSpacing: isPhrase ? '-0.01em' : '0.02em' }}>
-              {isPhrase ? currentQ.targetWord.word : currentQ.targetWord.word.toUpperCase()}
-            </h2>
-            {currentState.isAnswered && (
-              <>
-                {!isPhrase && currentQ.targetWord.partOfSpeech && (
-                  <span style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
-                    ({currentQ.targetWord.partOfSpeech})
-                  </span>
-                )}
-                <span className="bangla-text" style={{ fontSize: '1.1rem', color: '#15803d', fontWeight: 600 }}>
-                  ({currentQ.targetWord.meaningBn})
+            <div style={{ display: 'flex', alignItems: 'baseline', gap: '8px', flexWrap: 'wrap' }}>
+              <h2 className={`practice-headword ${isPhrase ? 'is-phrase' : ''}`}>
+                {isPhrase ? currentQ.targetWord.word : currentQ.targetWord.word.toUpperCase()}
+              </h2>
+              {currentState.isAnswered && !isPhrase && currentQ.targetWord.partOfSpeech && (
+                <span style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
+                  ({currentQ.targetWord.partOfSpeech})
                 </span>
-              </>
+              )}
+            </div>
+            {currentState.isAnswered && currentQ.targetWord.meaningBn && (
+              <span className="bangla-text" style={{ fontSize: '1.1rem', color: '#15803d', fontWeight: 600 }}>
+                ({currentQ.targetWord.meaningBn})
+              </span>
             )}
           </div>
         </div>

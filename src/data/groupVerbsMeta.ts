@@ -47,7 +47,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 14,
         "sets": [
           {
@@ -81,7 +81,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 16,
         "sets": [
           {
@@ -128,7 +128,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 29,
         "sets": [
           {
@@ -189,7 +189,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 32,
         "sets": [
           {
@@ -253,7 +253,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 29,
         "sets": [
           {
@@ -325,7 +325,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 47,
         "sets": [
           {
@@ -404,7 +404,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 47,
         "sets": [
           {
@@ -483,7 +483,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 41,
         "sets": [
           {
@@ -567,7 +567,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 22,
         "sets": [
           {
@@ -609,7 +609,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 23,
         "sets": [
           {
@@ -652,7 +652,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 24,
         "sets": [
           {
@@ -707,7 +707,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 17,
         "sets": [
           {
@@ -755,7 +755,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 22,
         "sets": [
           {
@@ -797,7 +797,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 25,
         "sets": [
           {
@@ -842,7 +842,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 25,
         "sets": [
           {
@@ -898,7 +898,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 27,
         "sets": [
           {
@@ -945,7 +945,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 30,
         "sets": [
           {
@@ -1007,7 +1007,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 26,
         "sets": [
           {
@@ -1064,7 +1064,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 18,
         "sets": [
           {
@@ -1102,7 +1102,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 20,
         "sets": [
           {
@@ -1142,7 +1142,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 19,
         "sets": [
           {
@@ -1192,7 +1192,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 7,
         "sets": [
           {
@@ -1230,7 +1230,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 9,
         "sets": [
           {
@@ -1270,7 +1270,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 14,
         "sets": [
           {
@@ -1304,7 +1304,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 12,
         "sets": [
           {
@@ -1347,7 +1347,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 25,
         "sets": [
           {
@@ -1392,7 +1392,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 29,
         "sets": [
           {
@@ -1453,7 +1453,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 27,
         "sets": [
           {
@@ -1511,7 +1511,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 21,
         "sets": [
           {
@@ -1552,7 +1552,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 20,
         "sets": [
           {
@@ -1603,7 +1603,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 6,
         "sets": [
           {
@@ -1640,7 +1640,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 7,
         "sets": [
           {
@@ -1678,7 +1678,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 31,
         "sets": [
           {
@@ -1741,7 +1741,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 37,
         "sets": [
           {
@@ -1810,7 +1810,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 30,
         "sets": [
           {
@@ -1883,7 +1883,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 1,
         "sets": [
           {
@@ -1915,7 +1915,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 21,
         "sets": [
           {
@@ -1956,7 +1956,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 21,
         "sets": [
           {
@@ -1997,7 +1997,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 22,
         "sets": [
           {
@@ -2050,7 +2050,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 60,
         "sets": [
           {
@@ -2154,7 +2154,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 74,
         "sets": [
           {
@@ -2272,7 +2272,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 64,
         "sets": [
           {
@@ -2391,7 +2391,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 36,
         "sets": [
           {
@@ -2459,7 +2459,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 37,
         "sets": [
           {
@@ -2528,7 +2528,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 33,
         "sets": [
           {
@@ -2604,7 +2604,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 3,
         "sets": [
           {
@@ -2638,7 +2638,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 3,
         "sets": [
           {
@@ -2672,7 +2672,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 22,
         "sets": [
           {
@@ -2714,7 +2714,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 2,
         "label": "Less Important",
-        "description": "Frequently tested and useful phrasal verbs",
+        "description": "Frequently tested verbs",
         "totalWords": 23,
         "sets": [
           {
@@ -2757,7 +2757,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 3,
         "label": "Least Important",
-        "description": "Extended coverage for thorough mastery",
+        "description": "Extended mastery coverage",
         "totalWords": 24,
         "sets": [
           {
@@ -2812,7 +2812,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 1,
         "sets": [
           {
@@ -2844,7 +2844,7 @@ export const GROUPVERBS_LETTERS_META: GroupVerbLetterMeta[] = [
       {
         "tier": 1,
         "label": "Most Important",
-        "description": "High-frequency exam and core phrasal verbs",
+        "description": "High-frequency core verbs",
         "totalWords": 6,
         "sets": [
           {

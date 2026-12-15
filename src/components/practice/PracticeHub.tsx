@@ -120,28 +120,28 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
     },
     {
       id: 'multi_synonym',
-      title: 'Synonyms Finding (Multiple Options)',
+      title: 'Synonyms (Multiple)',
       description: 'Select all correct synonyms among the checkboxes. Comprehensive test of lexical range.',
       icon: <CheckSquare size={20} color="#d97706" />,
-      badge: '6-7 Checkboxes'
+      badge: '6–7 Checkboxes'
     },
     {
       id: 'single_synonym',
-      title: 'Synonym Finding (One Option)',
+      title: 'Synonym (Single)',
       description: 'Single-choice synonym drill: pick the closest synonym among 4 options with trap distractors.',
       icon: <Sparkles size={20} color="#6a4fb3" />,
       badge: '4 Options'
     },
     {
       id: 'single_antonym',
-      title: 'Antonym Finding (One Option)',
+      title: 'Antonym (Single)',
       description: 'Pick the word most nearly opposite in meaning among 4 options, including synonym trap distractors.',
       icon: <Split size={20} color="#dc2626" />,
-      badge: '4 Options (Opposite Meaning)'
+      badge: '4 Options (Opposite)'
     },
     {
       id: 'bangla_mcq',
-      title: isEkkothay ? 'One-Word Expression MCQ' : isBiporit ? 'Antonyms MCQ' : isShobdartho ? 'Word Meaning MCQ' : isSomarthok ? 'Synonyms MCQ' : 'Confusable Pairs MCQ',
+      title: isEkkothay ? 'One-Word MCQ' : isBiporit ? 'Antonyms MCQ' : isShobdartho ? 'Word Meaning MCQ' : isSomarthok ? 'Synonyms MCQ' : 'Confusable Pairs MCQ',
       description: isEkkothay
         ? 'Choose the exact Bengali one-word expression for each phrase across exam-style MCQs.'
         : isBiporit
@@ -205,61 +205,52 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
         </button>
       </div>
 
-      <div style={{
-        backgroundColor: '#ffffff',
-        border: '1px solid var(--border-color)',
-        borderRadius: 'var(--radius-lg)',
-        padding: '24px',
-        boxShadow: 'var(--shadow-sm)',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '20px'
-      }}>
+      <div className="hub-header-card" style={{ gap: '18px' }}>
         <div>
-          <div
-            className={isBangla ? 'bangla-text' : undefined}
-            style={{ fontSize: '0.85rem', color: 'var(--text-muted)', fontWeight: 600, textTransform: 'uppercase' }}
-          >
+          <div className={isBangla ? 'hub-card-eyebrow bangla-text' : 'hub-card-eyebrow'}>
             {sourceInfo.title}
           </div>
-          <h2 style={{ fontSize: '1.6rem', fontWeight: 700, color: 'var(--text-primary)', marginTop: '4px' }}>
-            <span className={isBangla ? 'bangla-text' : undefined}>{setLabel}</span>: Practice Modes
+          <h2 className="hub-card-title">
+            <span className={isBangla ? 'bangla-text' : undefined}>{setLabel}</span> | Practice Modes
           </h2>
-          <p style={{ fontSize: '0.9rem', color: 'var(--text-secondary)', marginTop: '4px' }}>
+          <p className="hub-card-desc">
             {isFav
               ? isGroupVerb || isSomarthok
                 ? favQuestionCount !== undefined
-                  ? `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} (${favQuestionCount} question${favQuestionCount === 1 ? '' : 's'}) · Test your mastery with ${isSomarthok ? 'Synonyms MCQ' : 'Sentence Completion'}`
-                  : `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} · Test your mastery with ${isSomarthok ? 'Synonyms MCQ' : 'Sentence Completion'}`
-                : `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} (${favouriteWordCount} question${favouriteWordCount === 1 ? '' : 's'}) · Test your mastery with interactive practice drills`
+                  ? `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} (${favQuestionCount} question${favQuestionCount === 1 ? '' : 's'}) | Test your mastery with ${isSomarthok ? 'Synonyms MCQ' : 'Sentence Completion'}`
+                  : `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} | Test your mastery with ${isSomarthok ? 'Synonyms MCQ' : 'Sentence Completion'}`
+                : `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} (${favouriteWordCount} question${favouriteWordCount === 1 ? '' : 's'}) | Test your mastery with interactive practice drills`
               : isPhrase
-              ? `${sourceId === 'foreign' && foreignMeta ? `${foreignMeta.rangeLabel} · ` : ''}${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with Find the Meaning`
+              ? `${sourceId === 'foreign' && foreignMeta ? `${foreignMeta.rangeLabel} | ` : ''}${wordCount} question${wordCount === 1 ? '' : 's'} | Test your mastery with Find the Meaning`
               : isPrep
-              ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with Sentence Completion`
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'} | Test your mastery with Sentence Completion`
               : isGroupVerb
-              ? `${gvQuestionCount} question${gvQuestionCount === 1 ? '' : 's'}${gvQuestionCount !== wordCount ? ` (${wordCount} ${wordCount === 1 ? singularNoun : pluralNoun})` : ''} · Test your mastery with Sentence Completion`
+              ? `${gvQuestionCount} question${gvQuestionCount === 1 ? '' : 's'}${gvQuestionCount !== wordCount ? ` (${wordCount} ${wordCount === 1 ? singularNoun : pluralNoun})` : ''} | Test your mastery with Sentence Completion`
               : isOneWord
-              ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with One Word Substitution`
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'} | Test your mastery with One Word Substitution`
               : isEkkothay
-              ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with One-Word Expression MCQ`
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'} | Test your mastery with One-Word MCQ`
+              : isBiporit
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'} | Test your mastery with Antonyms MCQ`
               : isShobdartho
-              ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with Word Meaning MCQ`
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'} | Test your mastery with Word Meaning MCQ`
               : isSomarthok
-              ? `${somarthokQuestionCount} question${somarthokQuestionCount === 1 ? '' : 's'}${somarthokQuestionCount !== wordCount ? ` (${wordCount} ${wordCount === 1 ? singularNoun : pluralNoun})` : ''} · Test your mastery with Synonyms MCQ`
+              ? `${somarthokQuestionCount} question${somarthokQuestionCount === 1 ? '' : 's'}${somarthokQuestionCount !== wordCount ? ` (${wordCount} ${wordCount === 1 ? singularNoun : pluralNoun})` : ''} | Test your mastery with Synonyms MCQ`
               : isSomoccharito
-              ? `${wordCount} question${wordCount === 1 ? '' : 's'} · Test your mastery with Confusable Pairs MCQ`
-              : `Words ${startIdx}-${endIdx} (${wordCount} questions per mode) · Test your mastery with interactive practice drills`}
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'} | Test your mastery with Confusable Pairs MCQ`
+              : `Words ${startIdx}–${endIdx} (${wordCount} questions per mode) | Test your mastery with interactive practice drills`}
           </p>
         </div>
 
         <div style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))',
+          gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 280px), 1fr))',
           gap: '14px'
         }}>
           {modes.map(m => (
             <div
               key={m.id}
+              className="card-hover-practice"
               onClick={() => onSelectMode(m.id)}
               style={{
                 backgroundColor: '#ffffff',
@@ -270,18 +261,8 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
                 display: 'flex',
                 flexDirection: 'column',
                 gap: '10px',
-                transition: 'all 0.15s ease',
+                transition: 'border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease',
                 boxShadow: 'var(--shadow-sm)'
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.borderColor = 'var(--practice-border)';
-                e.currentTarget.style.transform = 'translateY(-2px)';
-                e.currentTarget.style.boxShadow = 'var(--shadow-md)';
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.borderColor = 'var(--border-color)';
-                e.currentTarget.style.transform = 'none';
-                e.currentTarget.style.boxShadow = 'var(--shadow-sm)';
               }}
             >
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>

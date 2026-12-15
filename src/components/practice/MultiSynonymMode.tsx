@@ -161,18 +161,8 @@ const MultiSynonymContent: React.FC<{
       .filter((_, i) => answers[i]?.isSubmitted && !answers[i].isPerfect)
       .map(q => q.targetWord);
     return (
-      <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
-        <div style={{
-          backgroundColor: '#ffffff',
-          borderRadius: 'var(--radius-lg)',
-          border: '1px solid var(--border-color)',
-          padding: '36px 24px',
-          boxShadow: 'var(--shadow-md)',
-          display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'center',
-          gap: '16px'
-        }}>
+      <div className="practice-summary-wrap">
+        <div className="practice-summary-card">
           <div style={{
             width: '64px',
             height: '64px',
@@ -188,15 +178,15 @@ const MultiSynonymContent: React.FC<{
             {scorePct}%
           </div>
 
-          <h2 style={{ fontSize: '1.5rem', fontWeight: 700, color: 'var(--text-primary)' }}>
-            {setLabel}: Synonyms Finding Complete!
+          <h2 className="practice-summary-title">
+            {setLabel} | Synonyms Complete!
           </h2>
 
           <p style={{ fontSize: '1rem', color: 'var(--text-secondary)' }}>
-            You got <strong>{totalCorrect}</strong> out of <strong>{questions.length}</strong> fully correct.
+            You got <strong>{totalCorrect}</strong> of <strong>{questions.length}</strong> correct.
           </p>
 
-          <div style={{ display: 'flex', gap: '12px', marginTop: '12px' }}>
+          <div className="practice-summary-actions">
             <button
               onClick={handleRetry}
               className="pill-button"
@@ -234,7 +224,7 @@ const MultiSynonymContent: React.FC<{
         </button>
 
         <div className="practice-top-title">
-          {setLabel}: Synonyms Finding (Multiple)
+          {setLabel} | Synonyms (Multiple)
         </div>
 
         <div className="practice-top-score">
@@ -248,35 +238,27 @@ const MultiSynonymContent: React.FC<{
       </div>
 
       {/* Main Question Card */}
-      <div style={{
-        backgroundColor: '#ffffff',
-        border: '1px solid var(--border-color)',
-        borderLeft: '4px solid var(--practice-accent)',
-        borderRadius: 'var(--radius-lg)',
-        padding: '24px',
-        boxShadow: 'var(--shadow-sm)',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '18px'
-      }}>
+      <div className="practice-card">
         {/* Header & Prompt */}
         <div>
           <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', textTransform: 'uppercase', fontWeight: 600 }}>
-            Select all correct synonyms for the word below:
+            Select all synonyms:
           </div>
-          <div style={{ display: 'flex', alignItems: 'baseline', gap: '10px', marginTop: '4px', flexWrap: 'wrap' }}>
-            <h2 style={{ fontSize: '1.8rem', fontWeight: 800, color: 'var(--text-primary)', letterSpacing: '0.02em' }}>
-              {currentQ.targetWord.word.toUpperCase()}
-            </h2>
-            {currentState.isSubmitted && (
-              <>
+          <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '4px', marginTop: '4px' }}>
+            <div style={{ display: 'flex', alignItems: 'baseline', gap: '8px', flexWrap: 'wrap' }}>
+              <h2 className="practice-headword">
+                {currentQ.targetWord.word.toUpperCase()}
+              </h2>
+              {currentState.isSubmitted && currentQ.targetWord.partOfSpeech && (
                 <span style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
                   ({currentQ.targetWord.partOfSpeech})
                 </span>
-                <span className="bangla-text" style={{ fontSize: '1.1rem', color: '#15803d', fontWeight: 600 }}>
-                  ({currentQ.targetWord.meaningBn})
-                </span>
-              </>
+              )}
+            </div>
+            {currentState.isSubmitted && currentQ.targetWord.meaningBn && (
+              <span className="bangla-text" style={{ fontSize: '1.1rem', color: '#15803d', fontWeight: 600 }}>
+                ({currentQ.targetWord.meaningBn})
+              </span>
             )}
           </div>
         </div>
@@ -288,6 +270,7 @@ const MultiSynonymContent: React.FC<{
 
             let bg = isChecked ? 'var(--practice-bg)' : '#ffffff';
             let borderColor = isChecked ? 'var(--practice-border)' : 'var(--border-color)';
+            let checkColor = isChecked ? 'var(--practice-accent)' : '#94a3b8';
             let statusText = '';
             let statusColor = '';
 
@@ -296,19 +279,22 @@ const MultiSynonymContent: React.FC<{
                 // Correctly checked
                 bg = 'var(--success-bg)';
                 borderColor = 'var(--success)';
-                statusText = '✓ Correct Synonym';
+                checkColor = '#16a34a';
+                statusText = '✓ Correct';
                 statusColor = '#15803d';
               } else if (!isChecked && opt.isSynonym) {
                 // Missed synonym
                 bg = '#fffbeb';
                 borderColor = '#f59e0b';
-                statusText = 'Missed Synonym';
+                checkColor = '#d97706';
+                statusText = 'Missed';
                 statusColor = '#b45309';
               } else if (isChecked && !opt.isSynonym) {
                 // Wrongly checked distractor
                 bg = 'var(--danger-bg)';
                 borderColor = 'var(--danger)';
-                statusText = '✗ Not a synonym';
+                checkColor = '#dc2626';
+                statusText = '✗ Wrong';
                 statusColor = '#b91c1c';
               } else {
                 // Correctly avoided distractor
@@ -331,38 +317,41 @@ const MultiSynonymContent: React.FC<{
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'space-between',
-                  gap: '12px',
+                  gap: '10px',
                   transition: 'background-color 0.15s, border-color 0.15s'
                 }}
               >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '10px', minWidth: 0, flex: 1 }}>
                   <div style={{
                     width: '18px',
                     height: '18px',
                     borderRadius: '4px',
-                    border: isChecked ? '2px solid var(--practice-accent)' : '2px solid #94a3b8',
-                    backgroundColor: isChecked ? 'var(--practice-accent)' : '#ffffff',
+                    border: `2px solid ${checkColor}`,
+                    backgroundColor: isChecked ? checkColor : '#ffffff',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    color: '#ffffff'
+                    color: '#ffffff',
+                    flexShrink: 0
                   }}>
                     {isChecked && <Check size={12} strokeWidth={3} />}
                   </div>
 
-                  <span style={{ fontSize: '1rem', fontWeight: 600, color: 'var(--text-primary)' }}>
-                    {opt.word}
-                  </span>
-
-                  {currentState.isSubmitted && opt.meaningBn && (
-                    <span className="bangla-text" style={{ fontSize: '0.85rem', color: '#64748b' }}>
-                      ({opt.meaningBn})
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '2px', minWidth: 0 }}>
+                    <span style={{ fontSize: '1rem', fontWeight: 600, color: 'var(--text-primary)', lineHeight: 1.3 }}>
+                      {opt.word}
                     </span>
-                  )}
+
+                    {currentState.isSubmitted && opt.meaningBn && (
+                      <span className="bangla-text" style={{ fontSize: '0.84rem', color: '#64748b', fontWeight: 400, lineHeight: 1.35 }}>
+                        ({opt.meaningBn})
+                      </span>
+                    )}
+                  </div>
                 </div>
 
                 {statusText && (
-                  <span style={{ fontSize: '0.8rem', fontWeight: 600, color: statusColor }}>
+                  <span style={{ fontSize: '0.78rem', fontWeight: 600, color: statusColor, whiteSpace: 'nowrap', flexShrink: 0 }}>
                     {statusText}
                   </span>
                 )}
