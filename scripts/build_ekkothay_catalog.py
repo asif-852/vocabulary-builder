@@ -16,16 +16,18 @@ OUT_META = os.path.join(ROOT, "src", "data", "ekkothayMeta.ts")
 
 
 def compute_set_card_count(entries_chunk: list[tuple[str, str, str]]) -> int:
-    """Group consecutive same-theme entries into cards of max 5 (splitting trailing 6 as 3+3)."""
-    runs: list[list[tuple[str, str, str]]] = []
+    """Group entries into named themes first followed by unified বিবিধ cards (max 5, trailing 6 as 3+3)."""
+    theme_groups: dict[str, list[tuple[str, str, str]]] = {}
     for item in entries_chunk:
-        if runs and runs[-1][0][2] == item[2]:
-            runs[-1].append(item)
-        else:
-            runs.append([item])
+        theme_groups.setdefault(item[2], []).append(item)
+
+    ordered_groups = [grp for th, grp in theme_groups.items() if th != "বিবিধ"]
+    if "বিবিধ" in theme_groups:
+        ordered_groups.append(theme_groups["বিবিধ"])
+
     cards = 0
-    for run in runs:
-        n = len(run)
+    for grp in ordered_groups:
+        n = len(grp)
         if n <= 5:
             cards += 1
         elif n % 5 == 1:

@@ -20,7 +20,7 @@ import { useSetWords } from '../hooks/useSetWords';
 import { useStudyProgress } from '../hooks/useStudyProgress';
 import type { FavouritesApi } from '../hooks/useFavourites';
 import { DataLoadState } from './DataLoadState';
-import { AlertCircle, ArrowLeft, ArrowRight, Check, Eye, EyeOff, Star, Volume2 } from 'lucide-react';
+import { AlertCircle, ArrowLeft, ArrowRight, Check, Eye, EyeOff, Minus, Plus, Star, Volume2 } from 'lucide-react';
 
 interface StudyViewProps {
   sourceId: VocabSourceId;
@@ -297,7 +297,7 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
   const isCardStudied = cardWordIds.every(id => progress.isWordStudied(id));
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '760px', margin: '0 auto', width: '100%' }}>
+    <div className="study-view-shell">
       {/* Top Control Bar */}
       <div className="study-top-bar">
         <button
@@ -578,21 +578,29 @@ function buildEkkothayCards(words: VocabWord[], isFavouritesSet: boolean): Ekkot
     return out;
   }
 
-  const runs: VocabWord[][] = [];
+  const themeGroups = new Map<string, VocabWord[]>();
   for (const w of words) {
     const t = w.themeBn || 'বিবিধ';
-    const lastRun = runs[runs.length - 1];
-    if (lastRun && (lastRun[0].themeBn || 'বিবিধ') === t) {
-      lastRun.push(w);
+    const existing = themeGroups.get(t);
+    if (existing) {
+      existing.push(w);
     } else {
-      runs.push([w]);
+      themeGroups.set(t, [w]);
     }
+  }
+
+  const orderedRuns: [string, VocabWord[]][] = [];
+  for (const [t, list] of themeGroups.entries()) {
+    if (t !== 'বিবিধ') orderedRuns.push([t, list]);
+  }
+  const bibidhList = themeGroups.get('বিবিধ');
+  if (bibidhList) {
+    orderedRuns.push(['বিবিধ', bibidhList]);
   }
 
   const cards: EkkothayCard[] = [];
   let offset = 0;
-  for (const run of runs) {
-    const t = run[0].themeBn || 'বিবিধ';
+  for (const [t, run] of orderedRuns) {
     const sizes: number[] = [];
     let rem = run.length;
     while (rem > 0) {
@@ -828,7 +836,7 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
   const isCardStudied = cardWordIds.every(id => progress.isWordStudied(id));
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '760px', margin: '0 auto', width: '100%' }}>
+    <div className="study-view-shell">
       {/* Top Control Bar */}
       <div className="study-top-bar">
         <button
@@ -867,7 +875,7 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
         <div className="ows-card-toolbar ek-card-toolbar">
           <div className="ows-toolbar-left">
             <span className="ows-toolbar-label">
-              {totalGroupEntries !== words.length
+              {totalGroupEntries !== words.length && cardTheme !== 'বিবিধ' && cardTheme !== 'বিভিন্ন বিষয়'
                 ? startEntryNum === endEntryNum
                   ? `Theme entry ${startEntryNum} of ${totalGroupEntries}`
                   : `Theme entries ${startEntryNum}–${endEntryNum} of ${totalGroupEntries}`
@@ -1235,7 +1243,7 @@ const ShobdarthoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[]
   const isCardStudied = cardWordIds.every(id => progress.isWordStudied(id));
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '760px', margin: '0 auto', width: '100%' }}>
+    <div className="study-view-shell">
       {/* Top Control Bar */}
       <div className="study-top-bar">
         <button
@@ -1662,7 +1670,7 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
   };
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '760px', margin: '0 auto', width: '100%' }}>
+    <div className="study-view-shell">
       {/* Top Control Bar */}
       <div className="study-top-bar">
         <button
@@ -2115,7 +2123,7 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
   );
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '760px', margin: '0 auto', width: '100%' }}>
+    <div className="study-view-shell">
       {/* Top Control Bar */}
       <div className="study-top-bar">
         <button
@@ -2565,7 +2573,7 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
     synItems.some(item => Boolean(item.hint));
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '760px', margin: '0 auto', width: '100%' }}>
+    <div className="study-view-shell">
       {/* Top Control Bar */}
       <div className="study-top-bar">
         <button
@@ -2841,6 +2849,20 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
   });
 
   const [activeAudioId, setActiveAudioId] = useState<'word' | number | null>(null);
+  const [visibleExamples, setVisibleExamples] = useState<[boolean, boolean]>(() => {
+    try {
+      const saved = localStorage.getItem('vocab_builder_mobile_example_vis');
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        if (Array.isArray(parsed) && parsed.length === 2) {
+          return [Boolean(parsed[0]), Boolean(parsed[1])];
+        }
+      }
+    } catch {
+      // ignore
+    }
+    return [true, true];
+  });
   const [toast, setToast] = useState<string | null>(null);
   const toastTimerRef = useRef<number | null>(null);
 
@@ -2911,6 +2933,27 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
       return next;
     });
   }, []);
+
+  const toggleExampleAt = useCallback((idx: number) => {
+    setVisibleExamples(prev => {
+      const next: [boolean, boolean] = [
+        idx === 0 ? !prev[0] : prev[0],
+        idx === 1 ? !prev[1] : prev[1]
+      ];
+      try {
+        localStorage.setItem('vocab_builder_mobile_example_vis', JSON.stringify(next));
+      } catch {
+        // ignore
+      }
+      if (!next[idx] && activeAudioId === idx) {
+        if ('speechSynthesis' in window) {
+          window.speechSynthesis.cancel();
+        }
+        setActiveAudioId(null);
+      }
+      return next;
+    });
+  }, [activeAudioId]);
 
   const handleToggleFavourite = useCallback(() => {
     if (!currentWord) return;
@@ -3021,7 +3064,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
   };
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '20px', maxWidth: '760px', margin: '0 auto', width: '100%' }}>
+    <div className="study-view-shell">
       {/* 5.1 Top Control Bar */}
       <div className="study-top-bar">
         {/* Left: Back to Set */}
@@ -3102,16 +3145,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
         {/* WORD HEADER ROW: English word is anchored at top-left.
             Bangla meaning appears inline beside it when explanation is on.
             Word never jumps! */}
-        <div
-          style={{
-            display: 'flex',
-            flexWrap: 'wrap',
-            alignItems: 'baseline',
-            gap: '8px',
-            lineHeight: 1.2,
-            paddingRight: '48px'
-          }}
-        >
+        <div className="study-word-header">
           {isPrep ? (
             <h2 className="prep-expression-heading">
               {prepTokens.map((tok, idx) => {
@@ -3169,7 +3203,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             Because it is placed strictly BELOW the Word Header Row,
             toggling it on/off does not alter the (X, Y) top-left coordinates of currentWord.word! */}
         {explanationOn ? (
-          <div style={{ marginTop: isPrep ? '10px' : '8px', display: 'flex', flexDirection: 'column', gap: '14px' }}>
+          <div className={`study-expl-body ${isPrep ? 'is-prep' : ''}`}>
             {/* Metadata Sub-header (POS + pronunciation for vocab books; POS pill only for prepositions; origin | TTS for foreign phrases) */}
             {!isPhrase && !isPrep && !isGroupVerb ? (
               <div style={{
@@ -3232,7 +3266,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
 
             {/* Synonyms & Antonyms Block */}
             {(currentWord.synonyms.length > 0 || (!isPhrase && !isPrep && !isGroupVerb && (currentWord.antonyms?.length ?? 0) > 0)) && (
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '6px', fontSize: '0.95rem' }}>
+              <div className="study-syn-ant-block">
                 {currentWord.synonyms.length > 0 && (
                   <div>
                     <strong style={{ color: '#166534' }}>
@@ -3261,29 +3295,58 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
               </div>
             )}
 
-            {/* Contextual Demo Sentences with Audio */}
-            <div style={{
-              marginTop: '12px',
-              paddingTop: '14px',
-              borderTop: '1px solid #f1f5f9',
-              display: 'flex',
-              flexDirection: 'column',
-              gap: '10px'
-            }}>
-              {currentWord.examples.map((ex, exIdx) => (
-                  <div key={exIdx} style={{ fontSize: '0.95rem', lineHeight: 1.55, display: 'flex', alignItems: 'flex-start', gap: '8px' }}>
-                    {renderAudioButton(exIdx, ex.en, 'Listen to sentence', true)}
-                    <div>
-                      <span style={{ color: '#0f172a' }}>{ex.en} </span>
-                      {ex.bn && (
-                        <span className="bangla-text" style={{ color: '#475569' }}>
-                          ({ex.bn})
-                        </span>
-                      )}
-                    </div>
+            {/* Contextual Demo Sentences with Audio (collapsible independently on mobile <= 640px) */}
+            {currentWord.examples.length > 0 && (
+              <div className="study-ex-block">
+                <div className="study-ex-divider">
+                  <span className="study-ex-label">Examples</span>
+                  <span className="study-ex-line" aria-hidden="true" />
+                  <div className="study-ex-toggle-group">
+                    {currentWord.examples.map((_, exIdx) => {
+                      const shown = visibleExamples[exIdx] ?? true;
+                      const numLabel = currentWord.examples.length > 1 ? ` ${exIdx + 1}` : '';
+                      return (
+                        <button
+                          key={exIdx}
+                          type="button"
+                          className={`study-ex-toggle-btn ${!shown ? 'is-collapsed' : ''}`}
+                          aria-label={`${shown ? 'Hide' : 'Show'} example sentence${numLabel}`}
+                          aria-pressed={!shown}
+                          title={`${shown ? 'Hide' : 'Show'} sentence${numLabel}`}
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            toggleExampleAt(exIdx);
+                          }}
+                        >
+                          {shown ? (
+                            <Minus size={13} strokeWidth={2.2} />
+                          ) : (
+                            <Plus size={13} strokeWidth={2.2} />
+                          )}
+                        </button>
+                      );
+                    })}
                   </div>
-                ))}
-            </div>
+                </div>
+
+                {currentWord.examples.map((ex, exIdx) => {
+                  const shown = visibleExamples[exIdx] ?? true;
+                  return (
+                    <div key={exIdx} className={`study-ex-item ${!shown ? 'is-mobile-hidden' : ''}`}>
+                      {renderAudioButton(exIdx, ex.en, 'Listen to sentence', true)}
+                      <div>
+                        <span style={{ color: '#0f172a' }}>{ex.en} </span>
+                        {ex.bn && (
+                          <span className="bangla-text" style={{ color: '#475569' }}>
+                            ({ex.bn})
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
 
             {/* Additional meanings (no sentences) for multi-meaning group verbs */}
             {isGroupVerb && currentWord.otherMeanings && currentWord.otherMeanings.length > 0 && (

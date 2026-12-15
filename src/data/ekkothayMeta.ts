@@ -71,7 +71,7 @@ export const EKKOTHAY_BUCKETS_META: EkkothayBucketMeta[] = [
         "bucketId": "o_a",
         "bucketSetNumber": 2,
         "wordCount": 29,
-        "cardCount": 6,
+        "cardCount": 7,
         "startWordIndex": 24,
         "endWordIndex": 52,
         "wordIds": [
@@ -1243,7 +1243,7 @@ export const EKKOTHAY_SETS_META: EkkothaySetMeta[] = [
     "bucketId": "o_a",
     "bucketSetNumber": 2,
     "wordCount": 29,
-    "cardCount": 6,
+    "cardCount": 7,
     "startWordIndex": 24,
     "endWordIndex": 52,
     "wordIds": [

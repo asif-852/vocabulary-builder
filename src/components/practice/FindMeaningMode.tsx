@@ -14,6 +14,7 @@ interface FindMeaningModeProps {
   setLabel: string;
   favourites: FavouritesApi;
   isFavouritesSet?: boolean;
+  returnsToSet?: boolean;
   onBackToHub: () => void;
 }
 
@@ -29,8 +30,11 @@ export const FindMeaningMode: React.FC<FindMeaningModeProps> = ({
   setLabel,
   favourites,
   isFavouritesSet = false,
+  returnsToSet = false,
   onBackToHub
 }) => {
+  const topBackLabel = returnsToSet ? 'Back to Set' : 'Practice Modes';
+  const fullBackLabel = returnsToSet ? 'Back to Set' : 'Back to Practice Modes';
   const { words, loading, error, retry } = useSetWords(sourceId, setNumber, {
     ensureMeaningCrossCorpus: true,
     ...(isFavouritesSet
@@ -45,7 +49,7 @@ export const FindMeaningMode: React.FC<FindMeaningModeProps> = ({
         error={error}
         onRetry={retry}
         onBack={onBackToHub}
-        backLabel="Practice Modes"
+        backLabel={topBackLabel}
       />
     );
   }
@@ -54,7 +58,7 @@ export const FindMeaningMode: React.FC<FindMeaningModeProps> = ({
     return (
       <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
         <p style={{ color: 'var(--text-secondary)', marginBottom: '12px' }}>No words in this set.</p>
-        <button onClick={onBackToHub} className="pill-button">Back to Practice Modes</button>
+        <button onClick={onBackToHub} className="pill-button">{fullBackLabel}</button>
       </div>
     );
   }
@@ -65,6 +69,7 @@ export const FindMeaningMode: React.FC<FindMeaningModeProps> = ({
       setLabel={setLabel}
       favourites={favourites}
       isFavouritesSet={isFavouritesSet}
+      returnsToSet={returnsToSet}
       onBackToHub={onBackToHub}
       words={words}
     />
@@ -76,9 +81,12 @@ const FindMeaningContent: React.FC<{
   setLabel: string;
   favourites: FavouritesApi;
   isFavouritesSet: boolean;
+  returnsToSet: boolean;
   onBackToHub: () => void;
   words: VocabWord[];
-}> = ({ sourceId, setLabel, favourites, isFavouritesSet, onBackToHub, words }) => {
+}> = ({ sourceId, setLabel, favourites, isFavouritesSet, returnsToSet, onBackToHub, words }) => {
+  const topBackLabel = returnsToSet ? 'Back to Set' : 'Practice Modes';
+  const fullBackLabel = returnsToSet ? 'Back to Set' : 'Back to Practice Modes';
   const isPhrase = isPhraseSource(sourceId);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<number, QuestionState>>({});
@@ -191,7 +199,7 @@ const FindMeaningContent: React.FC<{
               className="pill-button active"
               style={{ backgroundColor: 'var(--practice-accent)', borderColor: 'var(--practice-accent)' }}
             >
-              Back to Practice Modes
+              {fullBackLabel}
             </button>
           </div>
 
@@ -215,7 +223,7 @@ const FindMeaningContent: React.FC<{
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
         >
           <ArrowLeft size={16} />
-          <span>Practice Modes</span>
+          <span>{topBackLabel}</span>
         </button>
 
         <div className="practice-top-title">

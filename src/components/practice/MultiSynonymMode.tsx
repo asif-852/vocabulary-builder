@@ -20,6 +20,7 @@ interface QuestionState {
   selectedIds: string[];
   isSubmitted: boolean;
   isPerfect: boolean;
+  isPartial: boolean;
 }
 
 export const MultiSynonymMode: React.FC<MultiSynonymModeProps> = ({
@@ -88,7 +89,7 @@ const MultiSynonymContent: React.FC<{
   }, [words]);
 
   const currentQ = questions[currentIndex];
-  const currentState = answers[currentIndex] || { selectedIds: [], isSubmitted: false, isPerfect: false };
+  const currentState = answers[currentIndex] || { selectedIds: [], isSubmitted: false, isPerfect: false, isPartial: false };
 
   const totalAnswered = Object.values(answers).filter(a => a.isSubmitted).length;
   const totalCorrect = Object.values(answers).filter(a => a.isPerfect).length;
@@ -108,7 +109,8 @@ const MultiSynonymContent: React.FC<{
         [currentIndex]: {
           selectedIds: nextSelected,
           isSubmitted: false,
-          isPerfect: false
+          isPerfect: false,
+          isPartial: false
         }
       };
     });
@@ -125,13 +127,15 @@ const MultiSynonymContent: React.FC<{
     const selectedAllTrue = trueSynonymIds.every(id => selectedSet.has(id));
     const selectedZeroDistractors = distractorIds.every(id => !selectedSet.has(id));
     const isPerfect = selectedAllTrue && selectedZeroDistractors;
+    const isPartial = !selectedAllTrue && selectedZeroDistractors && currentState.selectedIds.length > 0;
 
     setAnswers(prev => ({
       ...prev,
       [currentIndex]: {
         selectedIds: currentState.selectedIds,
         isSubmitted: true,
-        isPerfect
+        isPerfect,
+        isPartial
       }
     }));
   };
@@ -337,13 +341,19 @@ const MultiSynonymContent: React.FC<{
                     {isChecked && <Check size={12} strokeWidth={3} />}
                   </div>
 
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '2px', minWidth: 0 }}>
+                  <div style={{
+                    display: 'flex',
+                    flexWrap: 'wrap',
+                    alignItems: 'baseline',
+                    gap: '2px 8px',
+                    minWidth: 0
+                  }}>
                     <span style={{ fontSize: '1rem', fontWeight: 600, color: 'var(--text-primary)', lineHeight: 1.3 }}>
                       {opt.word}
                     </span>
 
                     {currentState.isSubmitted && opt.meaningBn && (
-                      <span className="bangla-text" style={{ fontSize: '0.84rem', color: '#64748b', fontWeight: 400, lineHeight: 1.35 }}>
+                      <span className="bangla-text" style={{ fontSize: '0.85rem', color: '#64748b', fontWeight: 400, lineHeight: 1.35 }}>
                         ({opt.meaningBn})
                       </span>
                     )}
@@ -394,6 +404,11 @@ const MultiSynonymContent: React.FC<{
                 <>
                   <Check size={18} color="#16a34a" />
                   <strong style={{ color: '#15803d' }}>Correct!</strong>
+                </>
+              ) : currentState.isPartial ? (
+                <>
+                  <AlertCircle size={18} color="#d97706" />
+                  <strong style={{ color: '#b45309' }}>Not quite complete.</strong>
                 </>
               ) : (
                 <>

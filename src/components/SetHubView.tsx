@@ -4,7 +4,12 @@ import {
   SOURCES_INFO,
   getEkkothaySetMeta,
   getForeignSetMeta,
+  getGroupVerbSetMeta,
+  getSetWordIds,
   getSetWordRange,
+  getSomarthokSetMeta,
+  getSourcePracticeModes,
+  getWordSentenceQuestions,
   isGroupVerbSource,
   isOneWordSource,
   isPhraseSource,
@@ -18,9 +23,10 @@ import {
 } from '../data/catalog';
 import { getFavouriteSetSize } from '../data/favourites';
 import { useSetWords } from '../hooks/useSetWords';
-import { useStudyProgress } from '../hooks/useStudyProgress';
+import { clearSavedStudyIndices, useStudyProgress } from '../hooks/useStudyProgress';
 import type { FavouritesApi } from '../hooks/useFavourites';
 import { DataLoadState } from './DataLoadState';
+import { ResetConfirmButton } from './ResetConfirmButton';
 import { ArrowLeft, BookOpen, CheckCircle, GraduationCap, Star } from 'lucide-react';
 
 interface SetHubViewProps {
@@ -79,8 +85,28 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
     : Math.ceil(displayedWordCount / 5);
   const foreignMeta = sourceId === 'foreign' ? getForeignSetMeta(setNumber) : undefined;
   const ekkothayThemes = isEkkothay
-    ? Array.from(new Set(setWords.map(w => w.themeBn || 'বিবিধ')))
+    ? (() => {
+        const uniq = Array.from(new Set(setWords.map(w => w.themeBn || 'বিবিধ')));
+        return [
+          ...uniq.filter(t => t !== 'বিবিধ'),
+          ...uniq.filter(t => t === 'বিবিধ')
+        ];
+      })()
     : [];
+  const isSinglePracticeMode = getSourcePracticeModes(sourceId).length === 1;
+  const practiceQuestionCount = isGroupVerb
+    ? (!isFavouritesSet
+        ? (getGroupVerbSetMeta(setNumber)?.questionCount ?? displayedWordCount)
+        : (!loading
+            ? (setWords.reduce((sum, w) => sum + getWordSentenceQuestions(w).length, 0) || displayedWordCount)
+            : expectedWordCount))
+    : isSomarthok
+    ? (!isFavouritesSet
+        ? (getSomarthokSetMeta(setNumber)?.questionCount ?? displayedWordCount)
+        : (!loading
+            ? (setWords.reduce((sum, w) => sum + getWordSentenceQuestions(w).length, 0) || displayedWordCount)
+            : expectedWordCount))
+    : displayedWordCount;
 
   if (error) {
     return (
@@ -147,9 +173,24 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
           >
             {isFavouritesSet ? `${sourceInfo.title} | Favourites` : sourceInfo.title}
           </div>
-          <h2 className={isBangla ? 'hub-card-title bangla-text' : 'hub-card-title'}>
-            {setLabel}
-          </h2>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '10px', marginTop: '3px' }}>
+            <h2 className={isBangla ? 'hub-card-title bangla-text' : 'hub-card-title'} style={{ marginTop: 0, minWidth: 0 }}>
+              {setLabel}
+            </h2>
+            {!isFavouritesSet && (
+              <ResetConfirmButton
+                disabled={setProgress.studiedCount === 0}
+                confirmTitle="Reset set progress?"
+                disabledTitle="No study progress to reset in this set"
+                enabledTitle="Reset study progress for this set"
+                resetKey={`${sourceId}_${setNumber}`}
+                onConfirm={() => {
+                  progress.resetIdsProgress(getSetWordIds(sourceId, setNumber));
+                  clearSavedStudyIndices(sourceId, [setNumber]);
+                }}
+              />
+            )}
+          </div>
           <p className="hub-card-desc">
             {isFavouritesSet
               ? isSomarthok
@@ -307,21 +348,23 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
             </div>
             <p style={{ fontSize: '0.875rem', color: 'var(--practice-desc)', lineHeight: 1.5 }}>
               {isPhrase
-                ? 'Test your mastery of this set with Find the Meaning practice mode.'
-                : isPrep || isGroupVerb
-                ? 'Test your mastery of this set with Sentence Completion practice mode.'
+                ? 'Pick the right meaning for each phrase from 4 options, with instant answer feedback.'
+                : isPrep
+                ? 'Fill in the blank with the appropriate preposition from 4 options, with instant feedback.'
+                : isGroupVerb
+                ? 'Complete each sentence with the right particle or phrasal verb from 4 options, covering every sense.'
                 : isOneWord
-                ? 'Test your mastery of this set with exam-style One Word Substitution MCQs.'
+                ? 'Choose the exact one-word substitution for each expression from 4 exam-style options.'
                 : isEkkothay
-                ? 'Test your mastery of Bengali one-word expressions with exam-style MCQs.'
+                ? 'Choose the exact Bengali one-word expression for each phrase from 4 exam-style options.'
                 : isBiporit
-                ? 'Test your mastery of Bengali antonyms with exam-style MCQs.'
+                ? 'Pick the exact Bengali antonym for each word from 4 exam-style options.'
                 : isShobdartho
-                ? 'Test your mastery of Bengali word meanings with exam-style MCQs.'
+                ? 'Choose the exact meaning of each Bengali word from 4 exam-style options.'
                 : isSomarthok
-                ? 'Test your mastery of Bengali synonyms with exam-style MCQs.'
+                ? 'Identify the right synonym or spot the odd word out across 4-option exam-style Bengali MCQs.'
                 : isSomoccharito
-                ? 'Test your mastery of confusable Bengali pairs with exam-style MCQs.'
+                ? 'Choose the exact meaning of each confusable Bengali word from 4 exam-style options.'
                 : 'Test your mastery of this set across 5 exam-style practice modes: Meaning, Sentence Completion, and Synonyms/Antonyms.'}
             </p>
             <div style={{
@@ -329,11 +372,26 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
               paddingTop: '8px',
               display: 'flex',
               alignItems: 'center',
+              justifyContent: 'space-between',
+              gap: '8px',
+              flexWrap: 'wrap',
               fontWeight: 600,
               fontSize: '0.875rem',
               color: 'var(--practice-cta)'
             }}>
-              Choose Practice Mode →
+              <span>{isSinglePracticeMode ? 'Start Practice →' : 'Choose Practice Mode →'}</span>
+              {isSinglePracticeMode && practiceQuestionCount > 0 && (
+                <span style={{
+                  fontSize: '0.75rem',
+                  fontWeight: 600,
+                  padding: '2px 8px',
+                  borderRadius: 'var(--radius-full)',
+                  backgroundColor: 'rgba(106, 79, 179, 0.1)',
+                  color: 'var(--practice-desc)'
+                }}>
+                  {practiceQuestionCount} {practiceQuestionCount === 1 ? 'question' : 'questions'}
+                </span>
+              )}
             </div>
           </div>
         </div>

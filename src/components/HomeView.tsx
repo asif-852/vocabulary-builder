@@ -35,7 +35,8 @@ import { getFavouriteSetCount } from '../data/favourites';
 import { useStudyProgress } from '../hooks/useStudyProgress';
 import type { FavouritesApi } from '../hooks/useFavourites';
 import { BackupControls } from './BackupControls';
-import { RotateCcw, CheckCircle2, Lock, X, BookOpen, Star } from 'lucide-react';
+import { ResetConfirmButton } from './ResetConfirmButton';
+import { CheckCircle2, Lock, X, BookOpen, Star } from 'lucide-react';
 
 interface HomeViewProps {
   universe: AppUniverse;
@@ -66,32 +67,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
   onCloseDrawer
 }) => {
   const sidebarRef = useRef<HTMLElement | null>(null);
-  const resetWrapRef = useRef<HTMLDivElement | null>(null);
   const touchStartX = useRef<number | null>(null);
-  const [confirmReset, setConfirmReset] = useState(false);
   const activeTab: VocabSourceId = activeSource === 'foreign' ? 'idioms' : activeSource;
-
-  useEffect(() => {
-    setConfirmReset(false);
-  }, [activeTab]);
-
-  useEffect(() => {
-    if (!confirmReset) return;
-    const onPointerDown = (e: PointerEvent) => {
-      if (resetWrapRef.current && !resetWrapRef.current.contains(e.target as Node)) {
-        setConfirmReset(false);
-      }
-    };
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setConfirmReset(false);
-    };
-    document.addEventListener('pointerdown', onPointerDown);
-    window.addEventListener('keydown', onKeyDown);
-    return () => {
-      document.removeEventListener('pointerdown', onPointerDown);
-      window.removeEventListener('keydown', onKeyDown);
-    };
-  }, [confirmReset]);
 
   // Lock page scroll & handle Escape key while mobile drawer is open
   useEffect(() => {
@@ -137,7 +114,6 @@ export const HomeView: React.FC<HomeViewProps> = ({
   };
 
   const handleReset = (sourceId: VocabSourceId) => {
-    setConfirmReset(false);
     if (sourceId === 'idioms') {
       progress.resetSourceProgress('idioms');
       progress.resetSourceProgress('foreign');
@@ -381,46 +357,14 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 {info.title}
               </h2>
 
-              <div className="reset-action-wrap" ref={resetWrapRef}>
-                <button
-                  type="button"
-                  disabled={sourceProg.studiedCount === 0}
-                  onClick={() => setConfirmReset(prev => !prev)}
-                  className={`reset-trigger-btn ${confirmReset && sourceProg.studiedCount > 0 ? 'is-open' : ''}`}
-                  aria-expanded={confirmReset && sourceProg.studiedCount > 0}
-                  aria-haspopup="dialog"
-                  title={
-                    sourceProg.studiedCount === 0
-                      ? 'No study progress to reset yet'
-                      : 'Reset study progress for this source'
-                  }
-                >
-                  <RotateCcw size={13} className="reset-trigger-icon spin" />
-                  <span>Reset</span>
-                </button>
-
-                {confirmReset && sourceProg.studiedCount > 0 && (
-                  <div className="reset-confirm-popover" role="alertdialog" aria-label="Confirm reset progress">
-                    <div className="reset-confirm-title">Reset progress?</div>
-                    <div className="reset-confirm-actions">
-                      <button
-                        type="button"
-                        className="reset-confirm-yes"
-                        onClick={() => handleReset(activeTab)}
-                      >
-                        Reset
-                      </button>
-                      <button
-                        type="button"
-                        className="reset-confirm-cancel"
-                        onClick={() => setConfirmReset(false)}
-                      >
-                        Cancel
-                      </button>
-                    </div>
-                  </div>
-                )}
-              </div>
+              <ResetConfirmButton
+                disabled={sourceProg.studiedCount === 0}
+                confirmTitle="Reset progress?"
+                disabledTitle="No study progress to reset yet"
+                enabledTitle="Reset study progress for this source"
+                resetKey={activeTab}
+                onConfirm={() => handleReset(activeTab)}
+              />
             </div>
 
             <p className="hub-card-desc" style={{ color: 'var(--text-muted)', marginTop: '2px' }}>

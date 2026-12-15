@@ -147,18 +147,13 @@ def main():
 
     global_set = 0
     for b in BUCKETS:
-        seen_bib = False
         offset = 0
         for sz in b["setSizes"]:
             global_set += 1
             chunk = b["entries"][offset : offset + sz]
             offset += sz
             for ph, cw, th in chunk:
-                if th == "বিবিধ":
-                    seen_bib = True
-                else:
-                    if seen_bib:
-                        errors.append(f"Bucket {b['bucketId']}: non-bibidho theme {th!r} appears after bibidho")
+                if th != "বিবিধ":
                     theme_sets[th].add(global_set)
 
     for th, snums in theme_sets.items():

@@ -19,6 +19,16 @@ export interface SourceProgressInfo {
   percentage: number;
 }
 
+export function clearSavedStudyIndices(sourceId: VocabSourceId, setNumbers: number[]) {
+  try {
+    for (const setNumber of setNumbers) {
+      localStorage.removeItem(`vocab_builder_study_idx_${sourceId}_${setNumber}`);
+    }
+  } catch {
+    // ignore storage access issues
+  }
+}
+
 export function useStudyProgress() {
   const [studiedWordIds, setStudiedWordIds] = useState<Set<string>>(() => {
     try {
@@ -119,8 +129,9 @@ export function useStudyProgress() {
     return { studiedCount, totalCount, percentage };
   }, [studiedWordIds]);
 
-  const resetSourceProgress = useCallback((sourceId: VocabSourceId) => {
-    const idsToRemove = new Set(getSourceWordIds(sourceId));
+  const resetIdsProgress = useCallback((wordIds: string[]) => {
+    if (wordIds.length === 0) return;
+    const idsToRemove = new Set(wordIds);
 
     setStudiedWordIds(prev => {
       const next = new Set(prev);
@@ -131,6 +142,10 @@ export function useStudyProgress() {
       return next;
     });
   }, [saveToStorage]);
+
+  const resetSourceProgress = useCallback((sourceId: VocabSourceId) => {
+    resetIdsProgress(getSourceWordIds(sourceId));
+  }, [resetIdsProgress]);
 
   const resetAllProgress = useCallback(() => {
     const next = new Set<string>();
@@ -146,6 +161,7 @@ export function useStudyProgress() {
     getIdsProgress,
     getSetProgress,
     getSourceProgress,
+    resetIdsProgress,
     resetSourceProgress,
     resetAllProgress
   };

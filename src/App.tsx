@@ -20,6 +20,7 @@ import {
   getSomarthokSetMeta,
   getSomoccharitoBucketMeta,
   getSomoccharitoSetMeta,
+  getSourcePracticeModes,
   isBanglaSource
 } from './data/catalog';
 import { getFavouriteSetSize } from './data/favourites';
@@ -365,6 +366,19 @@ export const App: React.FC = () => {
 
   const handleStartPractice = (sourceId: VocabSourceId, setNumber: number, fav?: boolean) => {
     handleSelectSource(sourceId);
+    const modes = getSourcePracticeModes(sourceId);
+    if (modes.length === 1) {
+      navigateTo({ type: 'practice_drill', sourceId, setNumber, mode: modes[0], fav });
+      return;
+    }
+    navigateTo({ type: 'practice_hub', sourceId, setNumber, fav });
+  };
+
+  const handleBackFromPracticeDrill = (sourceId: VocabSourceId, setNumber: number, fav?: boolean) => {
+    if (getSourcePracticeModes(sourceId).length === 1) {
+      navigateTo({ type: 'set_hub', sourceId, setNumber, fav });
+      return;
+    }
     navigateTo({ type: 'practice_hub', sourceId, setNumber, fav });
   };
 
@@ -592,7 +606,10 @@ export const App: React.FC = () => {
               </div>
             )}
 
-            {view.type === 'practice_drill' && (
+            {view.type === 'practice_drill' && (() => {
+              const isSingleMode = getSourcePracticeModes(view.sourceId).length === 1;
+              const onBack = () => handleBackFromPracticeDrill(view.sourceId, view.setNumber, view.fav);
+              return (
               <>
                 {view.mode === 'meaning' && (
                   <FindMeaningMode
@@ -601,15 +618,9 @@ export const App: React.FC = () => {
                     setNumber={view.setNumber}
                     setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
                     isFavouritesSet={Boolean(view.fav)}
+                    returnsToSet={isSingleMode}
                     favourites={favourites}
-                    onBackToHub={() =>
-                      navigateTo({
-                        type: 'practice_hub',
-                        sourceId: view.sourceId,
-                        setNumber: view.setNumber,
-                        fav: view.fav
-                      })
-                    }
+                    onBackToHub={onBack}
                   />
                 )}
                 {view.mode === 'sentence' && (
@@ -619,15 +630,9 @@ export const App: React.FC = () => {
                     setNumber={view.setNumber}
                     setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
                     isFavouritesSet={Boolean(view.fav)}
+                    returnsToSet={isSingleMode}
                     favourites={favourites}
-                    onBackToHub={() =>
-                      navigateTo({
-                        type: 'practice_hub',
-                        sourceId: view.sourceId,
-                        setNumber: view.setNumber,
-                        fav: view.fav
-                      })
-                    }
+                    onBackToHub={onBack}
                   />
                 )}
                 {view.mode === 'multi_synonym' && (
@@ -638,14 +643,7 @@ export const App: React.FC = () => {
                     setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
                     isFavouritesSet={Boolean(view.fav)}
                     favourites={favourites}
-                    onBackToHub={() =>
-                      navigateTo({
-                        type: 'practice_hub',
-                        sourceId: view.sourceId,
-                        setNumber: view.setNumber,
-                        fav: view.fav
-                      })
-                    }
+                    onBackToHub={onBack}
                   />
                 )}
                 {view.mode === 'single_synonym' && (
@@ -656,14 +654,7 @@ export const App: React.FC = () => {
                     setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
                     isFavouritesSet={Boolean(view.fav)}
                     favourites={favourites}
-                    onBackToHub={() =>
-                      navigateTo({
-                        type: 'practice_hub',
-                        sourceId: view.sourceId,
-                        setNumber: view.setNumber,
-                        fav: view.fav
-                      })
-                    }
+                    onBackToHub={onBack}
                   />
                 )}
                 {view.mode === 'single_antonym' && (
@@ -674,14 +665,7 @@ export const App: React.FC = () => {
                     setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
                     isFavouritesSet={Boolean(view.fav)}
                     favourites={favourites}
-                    onBackToHub={() =>
-                      navigateTo({
-                        type: 'practice_hub',
-                        sourceId: view.sourceId,
-                        setNumber: view.setNumber,
-                        fav: view.fav
-                      })
-                    }
+                    onBackToHub={onBack}
                   />
                 )}
                 {view.mode === 'bangla_mcq' && (
@@ -691,19 +675,14 @@ export const App: React.FC = () => {
                     setNumber={view.setNumber}
                     setLabel={formatSourceSetLabel(view.sourceId, view.setNumber, view.fav)}
                     isFavouritesSet={Boolean(view.fav)}
+                    returnsToSet={isSingleMode}
                     favourites={favourites}
-                    onBackToHub={() =>
-                      navigateTo({
-                        type: 'practice_hub',
-                        sourceId: view.sourceId,
-                        setNumber: view.setNumber,
-                        fav: view.fav
-                      })
-                    }
+                    onBackToHub={onBack}
                   />
                 )}
               </>
-            )}
+              );
+            })()}
           </>
         )}
       </main>

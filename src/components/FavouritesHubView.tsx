@@ -1,5 +1,6 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, Star, Trash2 } from 'lucide-react';
+import React, { useEffect, useMemo, useState } from 'react';
+import { ArrowLeft, Star } from 'lucide-react';
+import { ResetConfirmButton } from './ResetConfirmButton';
 import { VocabSourceId, VocabWord } from '../data/vocabSchema';
 import {
   SOURCES_INFO,
@@ -123,36 +124,6 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
     return sortFavouriteWords(sourceWords.filter(w => idSet.has(w.id)));
   }, [sourceWords, favIds, count]);
 
-  const clearWrapRef = useRef<HTMLDivElement | null>(null);
-  const [confirmClear, setConfirmClear] = useState(false);
-
-  useEffect(() => {
-    setConfirmClear(false);
-  }, [sourceId, count]);
-
-  useEffect(() => {
-    if (!confirmClear) return;
-    const onPointerDown = (e: PointerEvent) => {
-      if (clearWrapRef.current && !clearWrapRef.current.contains(e.target as Node)) {
-        setConfirmClear(false);
-      }
-    };
-    const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setConfirmClear(false);
-    };
-    document.addEventListener('pointerdown', onPointerDown);
-    window.addEventListener('keydown', onKeyDown);
-    return () => {
-      document.removeEventListener('pointerdown', onPointerDown);
-      window.removeEventListener('keydown', onKeyDown);
-    };
-  }, [confirmClear]);
-
-  const handleConfirmClear = () => {
-    setConfirmClear(false);
-    favourites.clearSourceFavourites(sourceId);
-  };
-
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
       <div>
@@ -203,41 +174,15 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
             </h2>
 
             {count > 0 && (
-              <div className="reset-action-wrap" ref={clearWrapRef}>
-                <button
-                  type="button"
-                  onClick={() => setConfirmClear(prev => !prev)}
-                  className={`reset-trigger-btn ${confirmClear ? 'is-open' : ''}`}
-                  aria-expanded={confirmClear}
-                  aria-haspopup="dialog"
-                  title="Remove all favourites for this source"
-                >
-                  <Trash2 size={13} className="reset-trigger-icon" />
-                  <span>Clear</span>
-                </button>
-
-                {confirmClear && (
-                  <div className="reset-confirm-popover" role="alertdialog" aria-label="Confirm clear favourites">
-                    <div className="reset-confirm-title">Clear favourites?</div>
-                    <div className="reset-confirm-actions">
-                      <button
-                        type="button"
-                        className="reset-confirm-yes"
-                        onClick={handleConfirmClear}
-                      >
-                        Clear
-                      </button>
-                      <button
-                        type="button"
-                        className="reset-confirm-cancel"
-                        onClick={() => setConfirmClear(false)}
-                      >
-                        Cancel
-                      </button>
-                    </div>
-                  </div>
-                )}
-              </div>
+              <ResetConfirmButton
+                icon="trash"
+                triggerLabel="Clear"
+                confirmTitle="Clear favourites?"
+                confirmActionLabel="Clear"
+                enabledTitle="Remove all favourites for this source"
+                resetKey={`${sourceId}_${count}`}
+                onConfirm={() => favourites.clearSourceFavourites(sourceId)}
+              />
             )}
           </div>
 

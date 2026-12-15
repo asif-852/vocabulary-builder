@@ -819,6 +819,64 @@ button {
   cursor: pointer;
 }
 
+.study-view-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 760px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.study-word-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  line-height: 1.2;
+  padding-right: 48px;
+}
+
+.study-expl-body {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.study-expl-body.is-prep {
+  margin-top: 10px;
+}
+
+.study-syn-ant-block {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.95rem;
+}
+
+/* Study Card Example Sentences (collapsible on mobile <= 640px) */
+.study-ex-block {
+  margin-top: 12px;
+  padding-top: 14px;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.study-ex-divider {
+  display: none;
+}
+
+.study-ex-item {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
 .study-bottom-nav {
   display: flex;
   align-items: center;
@@ -1163,9 +1221,17 @@ button {
 }
 
 @media (max-width: 640px) {
+  .app-main {
+    padding-top: 10px;
+  }
+
+  .study-view-shell {
+    gap: 12px;
+  }
+
   /* Set & Word info placed above the 2 top buttons */
   .study-top-bar {
-    gap: 8px;
+    gap: 5px;
   }
 
   .study-top-info {
@@ -1173,7 +1239,7 @@ button {
     width: 100%;
     text-align: center;
     font-size: 0.875rem;
-    padding-bottom: 2px;
+    padding-bottom: 0;
   }
 
   .study-top-back {
@@ -1186,8 +1252,96 @@ button {
 
   /* Responsive card padding while keeping min-height 380px to prevent button jumping */
   .study-card {
-    padding: 20px 16px 20px 19px;
+    padding: 15px 14px 14px 17px;
     min-height: 380px;
+  }
+
+  .study-word-header {
+    gap: 4px;
+  }
+
+  .study-expl-body {
+    margin-top: 6px;
+    gap: 8px;
+  }
+
+  .study-expl-body.is-prep {
+    margin-top: 8px;
+  }
+
+  .study-syn-ant-block {
+    gap: 3px;
+  }
+
+  .study-ex-block {
+    margin-top: 2px;
+    padding-top: 0;
+    border-top: none;
+    gap: 6px;
+  }
+
+  .study-ex-divider {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 22px;
+  }
+
+  .study-ex-label {
+    font-size: 0.72rem;
+    font-weight: 500;
+    color: #94a3b8;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    user-select: none;
+  }
+
+  .study-ex-line {
+    flex: 1;
+    height: 1px;
+    background-color: #e2e8f0;
+  }
+
+  .study-ex-toggle-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .study-ex-toggle-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: #f1f5f9;
+    color: #64748b;
+    border: 1px solid #e2e8f0;
+    flex-shrink: 0;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  }
+
+  .study-ex-toggle-btn.is-collapsed {
+    background-color: #ffffff;
+    border-color: #cbd5e1;
+  }
+
+  .study-ex-toggle-btn::after {
+    content: '';
+    position: absolute;
+    inset: -8px -3px;
+  }
+
+  .study-ex-toggle-btn:active {
+    background-color: #e2e8f0;
+    color: #334155;
+  }
+
+  .study-ex-item.is-mobile-hidden {
+    display: none;
   }
 
   .practice-card {
@@ -1253,6 +1407,7 @@ button {
     display: grid;
     grid-template-columns: auto 1fr auto;
     gap: 6px;
+    padding-top: 0;
     align-items: center;
   }
 

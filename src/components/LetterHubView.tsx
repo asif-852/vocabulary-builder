@@ -21,7 +21,8 @@ import {
   getSomoccharitoBucketWordIds
 } from '../data/catalog';
 import { prefetchSourceWords } from '../data/index';
-import { useStudyProgress } from '../hooks/useStudyProgress';
+import { clearSavedStudyIndices, useStudyProgress } from '../hooks/useStudyProgress';
+import { ResetConfirmButton } from './ResetConfirmButton';
 
 interface LetterHubViewProps {
   sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'ekkothay' | 'biporit' | 'shobdartho' | 'somarthok' | 'somoccharito';
@@ -137,9 +138,22 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
             <div className="hub-card-eyebrow bangla-text">
               {isEkkothay ? 'এক কথায় প্রকাশ' : isBiporit ? 'বিপরীত শব্দ' : isShobdartho ? 'শব্দার্থ' : isSomarthok ? 'সমার্থক শব্দ' : 'সমোচ্চারিত ভিন্নার্থক শব্দ'}
             </div>
-            <h2 className="hub-card-title bangla-text">
-              বর্ণগুচ্ছ: {meta.displayLabel}
-            </h2>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '10px', marginTop: '3px' }}>
+              <h2 className="hub-card-title bangla-text" style={{ marginTop: 0, minWidth: 0 }}>
+                বর্ণগুচ্ছ: {meta.displayLabel}
+              </h2>
+              <ResetConfirmButton
+                disabled={bucketProg.studiedCount === 0}
+                confirmTitle="Reset group progress?"
+                disabledTitle="No study progress to reset in this group"
+                enabledTitle="Reset study progress for this group"
+                resetKey={`${sourceId}_${meta.bucketId}`}
+                onConfirm={() => {
+                  progress.resetIdsProgress(bucketWordIds);
+                  clearSavedStudyIndices(sourceId, meta.sets.map(s => s.setNumber));
+                }}
+              />
+            </div>
             <p className="hub-card-desc">
               {meta.totalWords} {meta.totalWords === 1 ? unitSingular : unitPlural} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
             </p>
@@ -288,9 +302,22 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
             <div className="hub-card-eyebrow">
               Appropriate Preposition
             </div>
-            <h2 className="hub-card-title">
-              {meta.displayLabel}
-            </h2>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '10px', marginTop: '3px' }}>
+              <h2 className="hub-card-title" style={{ marginTop: 0, minWidth: 0 }}>
+                {meta.displayLabel}
+              </h2>
+              <ResetConfirmButton
+                disabled={letterProg.studiedCount === 0}
+                confirmTitle="Reset letter progress?"
+                disabledTitle="No study progress to reset for this letter"
+                enabledTitle="Reset study progress for this letter"
+                resetKey={`prepositions_${meta.letter}`}
+                onConfirm={() => {
+                  progress.resetIdsProgress(letterWordIds);
+                  clearSavedStudyIndices('prepositions', meta.sets.map(s => s.setNumber));
+                }}
+              />
+            </div>
             <p className="hub-card-desc">
               {meta.totalWords} {meta.totalWords === 1 ? 'entry' : 'entries'} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
             </p>
@@ -438,9 +465,22 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
             <div className="hub-card-eyebrow">
               One Word Substitution | Genre {meta.order} of 16
             </div>
-            <h2 className="hub-card-title">
-              {meta.title}
-            </h2>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '10px', marginTop: '3px' }}>
+              <h2 className="hub-card-title" style={{ marginTop: 0, minWidth: 0 }}>
+                {meta.title}
+              </h2>
+              <ResetConfirmButton
+                disabled={genreProg.studiedCount === 0}
+                confirmTitle="Reset genre progress?"
+                disabledTitle="No study progress to reset in this genre"
+                enabledTitle="Reset study progress for this genre"
+                resetKey={`oneword_${meta.genreId}`}
+                onConfirm={() => {
+                  progress.resetIdsProgress(genreWordIds);
+                  clearSavedStudyIndices('oneword', meta.tiers.flatMap(t => t.sets.map(s => s.setNumber)));
+                }}
+              />
+            </div>
             <p className="hub-card-desc" style={{ color: 'var(--text-muted)' }}>
               {meta.subtitle}
             </p>
@@ -597,9 +637,22 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
           <div className="hub-card-eyebrow">
             {isGroupVerb ? 'Phrasal Verbs' : 'Idioms and Phrases'}
           </div>
-          <h2 className="hub-card-title">
-            Letter {meta.letter}
-          </h2>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '10px', marginTop: '3px' }}>
+            <h2 className="hub-card-title" style={{ marginTop: 0, minWidth: 0 }}>
+              Letter {meta.letter}
+            </h2>
+            <ResetConfirmButton
+              disabled={letterProg.studiedCount === 0}
+              confirmTitle="Reset letter progress?"
+              disabledTitle="No study progress to reset for this letter"
+              enabledTitle="Reset study progress for this letter"
+              resetKey={`${sourceId}_${meta.letter}`}
+              onConfirm={() => {
+                progress.resetIdsProgress(letterWordIds);
+                clearSavedStudyIndices(sourceId, meta.tiers.flatMap(t => t.sets.map(s => s.setNumber)));
+              }}
+            />
+          </div>
           <p className="hub-card-desc">
             {meta.totalWords} {meta.totalWords === 1 ? singular : plural} · {meta.totalTiers} tier{meta.totalTiers === 1 ? '' : 's'} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
           </p>

@@ -13,6 +13,7 @@ interface SentenceCompletionModeProps {
   setLabel: string;
   favourites: FavouritesApi;
   isFavouritesSet?: boolean;
+  returnsToSet?: boolean;
   onBackToHub: () => void;
 }
 
@@ -28,8 +29,11 @@ export const SentenceCompletionMode: React.FC<SentenceCompletionModeProps> = ({
   setLabel,
   favourites,
   isFavouritesSet = false,
+  returnsToSet = false,
   onBackToHub
 }) => {
+  const topBackLabel = returnsToSet ? 'Back to Set' : 'Practice Modes';
+  const fullBackLabel = returnsToSet ? 'Back to Set' : 'Back to Practice Modes';
   const { words, loading, error, retry } = useSetWords(
     sourceId,
     setNumber,
@@ -45,7 +49,7 @@ export const SentenceCompletionMode: React.FC<SentenceCompletionModeProps> = ({
         error={error}
         onRetry={retry}
         onBack={onBackToHub}
-        backLabel="Practice Modes"
+        backLabel={topBackLabel}
       />
     );
   }
@@ -54,7 +58,7 @@ export const SentenceCompletionMode: React.FC<SentenceCompletionModeProps> = ({
     return (
       <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
         <p style={{ color: 'var(--text-secondary)', marginBottom: '12px' }}>No words in this set.</p>
-        <button onClick={onBackToHub} className="pill-button">Back to Practice Modes</button>
+        <button onClick={onBackToHub} className="pill-button">{fullBackLabel}</button>
       </div>
     );
   }
@@ -65,6 +69,7 @@ export const SentenceCompletionMode: React.FC<SentenceCompletionModeProps> = ({
       setLabel={setLabel}
       favourites={favourites}
       isFavouritesSet={isFavouritesSet}
+      returnsToSet={returnsToSet}
       onBackToHub={onBackToHub}
       words={words}
     />
@@ -76,9 +81,12 @@ const SentenceCompletionContent: React.FC<{
   setLabel: string;
   favourites: FavouritesApi;
   isFavouritesSet: boolean;
+  returnsToSet: boolean;
   onBackToHub: () => void;
   words: VocabWord[];
-}> = ({ sourceId, setLabel, favourites, isFavouritesSet, onBackToHub, words }) => {
+}> = ({ sourceId, setLabel, favourites, isFavouritesSet, returnsToSet, onBackToHub, words }) => {
+  const topBackLabel = returnsToSet ? 'Back to Set' : 'Practice Modes';
+  const fullBackLabel = returnsToSet ? 'Back to Set' : 'Back to Practice Modes';
   const isPrep = isPrepositionSource(sourceId);
   const isGroupVerb = isGroupVerbSource(sourceId);
   const isOneWord = isOneWordSource(sourceId);
@@ -207,7 +215,7 @@ const SentenceCompletionContent: React.FC<{
               className="pill-button active"
               style={{ backgroundColor: 'var(--practice-accent)', borderColor: 'var(--practice-accent)' }}
             >
-              Back to Practice Modes
+              {fullBackLabel}
             </button>
           </div>
 
@@ -240,7 +248,7 @@ const SentenceCompletionContent: React.FC<{
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
         >
           <ArrowLeft size={16} />
-          <span>Practice Modes</span>
+          <span>{topBackLabel}</span>
         </button>
 
         <div className="practice-top-title">
@@ -341,11 +349,19 @@ const SentenceCompletionContent: React.FC<{
                   {letters[optIdx]}
                 </div>
 
-                <div style={{ flex: 1, minWidth: 0, display: 'flex', flexDirection: 'column', gap: '2px' }}>
+                <div style={{
+                  flex: 1,
+                  minWidth: 0,
+                  display: 'flex',
+                  flexWrap: 'wrap',
+                  alignItems: 'baseline',
+                  justifyContent: 'space-between',
+                  gap: '2px 10px'
+                }}>
                   <div style={{ fontSize: '1rem', fontWeight: 600, color: textColor }}>
                     {opt}
                   </div>
-                  {/* Bangla meaning always on next row after English option word (vocab books only) */}
+                  {/* Inline Bangla meaning hint if answered (vocab books only) */}
                   {!isCompactMode && currentState.isAnswered && sc.optionMeaningsBn?.[optIdx] && (
                     <span className="bangla-text" style={{ fontSize: '0.85rem', color: '#64748b', fontWeight: 400 }}>
                       ({sc.optionMeaningsBn[optIdx]})
