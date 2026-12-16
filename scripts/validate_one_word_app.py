@@ -11,6 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ENHANCED_JSON = ROOT / "scripts" / "one_word_enhanced.json"
+CANONICAL_IDS_JSON = ROOT / "scripts" / "one_word_canonical_ids.json"
 DATA_JSON = ROOT / "src" / "data" / "oneword.json"
 META_TS = ROOT / "src" / "data" / "oneWordMeta.ts"
 EXAM_MCQS_JSON = ROOT / "scripts" / "one_word_exam_mcqs.json"
@@ -61,10 +62,18 @@ def main() -> None:
 
     std_groups = [g for g in enh["groups"] if g["order"] <= 16]
     expected_total = sum(len(g["entries"]) for g in std_groups)
-    if expected_total != 1483:
-        errors.append(f"Expected 1483 source standard entries, found {expected_total}")
+    if expected_total != 1496:
+        errors.append(f"Expected 1496 source standard entries, found {expected_total}")
     if len(data) != expected_total:
         errors.append(f"Total entries {len(data)} != {expected_total}")
+
+    canon_ids: dict[str, str] = {}
+    if not CANONICAL_IDS_JSON.exists():
+        errors.append("Missing scripts/one_word_canonical_ids.json")
+    else:
+        canon_ids = json.loads(CANONICAL_IDS_JSON.read_text(encoding="utf-8"))
+        if len(canon_ids) != expected_total:
+            errors.append(f"canonical_ids count {len(canon_ids)} != {expected_total}")
 
     expected_ids = {f"oneword-{i:04d}" for i in range(1, expected_total + 1)}
     seen_ids: set[str] = set()
@@ -94,6 +103,8 @@ def main() -> None:
         if word in seen_words:
             errors.append(f"[{eid}] duplicate word: {word}")
         seen_words.add(word)
+        if canon_ids and canon_ids.get(word) != eid:
+            errors.append(f"[{eid} {word}] canonical ID drift: expected {canon_ids.get(word)!r}")
 
         bn = row.get("meaningBn", "").strip()
         en = row.get("meaningEn", "").strip()

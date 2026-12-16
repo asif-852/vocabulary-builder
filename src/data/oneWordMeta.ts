@@ -33,7 +33,7 @@ export interface OneWordGenreMeta {
   tiers: OneWordTierMeta[];
 }
 
-export const ONEWORD_TOTAL_WORDS = 1483;
+export const ONEWORD_TOTAL_WORDS = 1496;
 
 export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
   {
@@ -1165,25 +1165,25 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
     "title": "Literary & Speech",
     "shortTitle": "Literary & Speech",
     "subtitle": "Genres, rhetoric, writing & records",
-    "totalWords": 92,
+    "totalWords": 105,
     "totalTiers": 3,
-    "totalSets": 4,
+    "totalSets": 5,
     "tiers": [
       {
         "tier": 1,
         "label": "Most Important",
         "description": "High-frequency core terms",
-        "totalWords": 30,
+        "totalWords": 35,
         "sets": [
           {
             "setNumber": 28,
             "genreId": "literary_speech",
             "tier": 1,
             "tierSetNumber": 1,
-            "wordCount": 30,
-            "cardCount": 6,
+            "wordCount": 20,
+            "cardCount": 4,
             "startWordIndex": 564,
-            "endWordIndex": 593,
+            "endWordIndex": 583,
             "wordIds": [
               "oneword-0576",
               "oneword-0580",
@@ -1204,12 +1204,29 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
               "oneword-0654",
               "oneword-0653",
               "oneword-0642",
-              "oneword-0606",
-              "oneword-0607",
+              "oneword-0606"
+            ]
+          },
+          {
+            "setNumber": 29,
+            "genreId": "literary_speech",
+            "tier": 1,
+            "tierSetNumber": 2,
+            "wordCount": 15,
+            "cardCount": 3,
+            "startWordIndex": 584,
+            "endWordIndex": 598,
+            "wordIds": [
+              "oneword-1493",
+              "oneword-0621",
+              "oneword-1492",
               "oneword-0612",
+              "oneword-0607",
               "oneword-0614",
               "oneword-0643",
-              "oneword-0621",
+              "oneword-1486",
+              "oneword-1487",
+              "oneword-1489",
               "oneword-0604",
               "oneword-0597",
               "oneword-0636",
@@ -1223,17 +1240,17 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "tier": 2,
         "label": "Core & Standard",
         "description": "Frequently tested terms",
-        "totalWords": 35,
+        "totalWords": 40,
         "sets": [
           {
-            "setNumber": 29,
+            "setNumber": 30,
             "genreId": "literary_speech",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 20,
             "cardCount": 4,
-            "startWordIndex": 594,
-            "endWordIndex": 613,
+            "startWordIndex": 599,
+            "endWordIndex": 618,
             "wordIds": [
               "oneword-0623",
               "oneword-0646",
@@ -1245,28 +1262,33 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
               "oneword-0631",
               "oneword-0578",
               "oneword-0647",
+              "oneword-0569",
+              "oneword-1488",
+              "oneword-0627",
               "oneword-0632",
               "oneword-0628",
-              "oneword-0633",
-              "oneword-0569",
-              "oneword-0627",
+              "oneword-1491",
+              "oneword-1494",
+              "oneword-1490",
+              "oneword-1485",
+              "oneword-0633"
+            ]
+          },
+          {
+            "setNumber": 31,
+            "genreId": "literary_speech",
+            "tier": 2,
+            "tierSetNumber": 2,
+            "wordCount": 20,
+            "cardCount": 4,
+            "startWordIndex": 619,
+            "endWordIndex": 638,
+            "wordIds": [
               "oneword-0655",
               "oneword-0644",
               "oneword-0615",
               "oneword-0634",
-              "oneword-0650"
-            ]
-          },
-          {
-            "setNumber": 30,
-            "genreId": "literary_speech",
-            "tier": 2,
-            "tierSetNumber": 2,
-            "wordCount": 15,
-            "cardCount": 3,
-            "startWordIndex": 614,
-            "endWordIndex": 628,
-            "wordIds": [
+              "oneword-0650",
               "oneword-0574",
               "oneword-0600",
               "oneword-0613",
@@ -1290,17 +1312,17 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "tier": 3,
         "label": "Extended Mastery",
         "description": "Advanced & specialized terms",
-        "totalWords": 27,
+        "totalWords": 30,
         "sets": [
           {
-            "setNumber": 31,
+            "setNumber": 32,
             "genreId": "literary_speech",
             "tier": 3,
             "tierSetNumber": 1,
-            "wordCount": 27,
+            "wordCount": 30,
             "cardCount": 6,
-            "startWordIndex": 629,
-            "endWordIndex": 655,
+            "startWordIndex": 639,
+            "endWordIndex": 668,
             "wordIds": [
               "oneword-0564",
               "oneword-0565",
@@ -1327,6 +1349,9 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
               "oneword-0648",
               "oneword-0582",
               "oneword-0626",
+              "oneword-1484",
+              "oneword-1495",
+              "oneword-1496",
               "oneword-0596",
               "oneword-0630"
             ]
@@ -1352,14 +1377,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 30,
         "sets": [
           {
-            "setNumber": 32,
+            "setNumber": 33,
             "genreId": "places_venues",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 30,
             "cardCount": 6,
-            "startWordIndex": 656,
-            "endWordIndex": 685,
+            "startWordIndex": 669,
+            "endWordIndex": 698,
             "wordIds": [
               "oneword-0659",
               "oneword-0667",
@@ -1402,14 +1427,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 35,
         "sets": [
           {
-            "setNumber": 33,
+            "setNumber": 34,
             "genreId": "places_venues",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 20,
             "cardCount": 4,
-            "startWordIndex": 686,
-            "endWordIndex": 705,
+            "startWordIndex": 699,
+            "endWordIndex": 718,
             "wordIds": [
               "oneword-0657",
               "oneword-0691",
@@ -1434,14 +1459,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 34,
+            "setNumber": 35,
             "genreId": "places_venues",
             "tier": 2,
             "tierSetNumber": 2,
             "wordCount": 15,
             "cardCount": 3,
-            "startWordIndex": 706,
-            "endWordIndex": 720,
+            "startWordIndex": 719,
+            "endWordIndex": 733,
             "wordIds": [
               "oneword-0673",
               "oneword-0669",
@@ -1469,14 +1494,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 26,
         "sets": [
           {
-            "setNumber": 35,
+            "setNumber": 36,
             "genreId": "places_venues",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 26,
             "cardCount": 6,
-            "startWordIndex": 721,
-            "endWordIndex": 746,
+            "startWordIndex": 734,
+            "endWordIndex": 759,
             "wordIds": [
               "oneword-0668",
               "oneword-0684",
@@ -1527,14 +1552,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 20,
         "sets": [
           {
-            "setNumber": 36,
+            "setNumber": 37,
             "genreId": "marriage_family",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 20,
             "cardCount": 4,
-            "startWordIndex": 747,
-            "endWordIndex": 766,
+            "startWordIndex": 760,
+            "endWordIndex": 779,
             "wordIds": [
               "oneword-0784",
               "oneword-0755",
@@ -1567,14 +1592,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 20,
         "sets": [
           {
-            "setNumber": 37,
+            "setNumber": 38,
             "genreId": "marriage_family",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 20,
             "cardCount": 4,
-            "startWordIndex": 767,
-            "endWordIndex": 786,
+            "startWordIndex": 780,
+            "endWordIndex": 799,
             "wordIds": [
               "oneword-0779",
               "oneword-0761",
@@ -1607,14 +1632,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 15,
         "sets": [
           {
-            "setNumber": 38,
+            "setNumber": 39,
             "genreId": "marriage_family",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 15,
             "cardCount": 3,
-            "startWordIndex": 787,
-            "endWordIndex": 801,
+            "startWordIndex": 800,
+            "endWordIndex": 814,
             "wordIds": [
               "oneword-0756",
               "oneword-0757",
@@ -1654,14 +1679,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 30,
         "sets": [
           {
-            "setNumber": 39,
+            "setNumber": 40,
             "genreId": "capability_adjectives",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 30,
             "cardCount": 6,
-            "startWordIndex": 802,
-            "endWordIndex": 831,
+            "startWordIndex": 815,
+            "endWordIndex": 844,
             "wordIds": [
               "oneword-0813",
               "oneword-0845",
@@ -1704,14 +1729,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 35,
         "sets": [
           {
-            "setNumber": 40,
+            "setNumber": 41,
             "genreId": "capability_adjectives",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 20,
             "cardCount": 4,
-            "startWordIndex": 832,
-            "endWordIndex": 851,
+            "startWordIndex": 845,
+            "endWordIndex": 864,
             "wordIds": [
               "oneword-0882",
               "oneword-0859",
@@ -1736,14 +1761,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 41,
+            "setNumber": 42,
             "genreId": "capability_adjectives",
             "tier": 2,
             "tierSetNumber": 2,
             "wordCount": 15,
             "cardCount": 3,
-            "startWordIndex": 852,
-            "endWordIndex": 866,
+            "startWordIndex": 865,
+            "endWordIndex": 879,
             "wordIds": [
               "oneword-0844",
               "oneword-0846",
@@ -1771,14 +1796,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 28,
         "sets": [
           {
-            "setNumber": 42,
+            "setNumber": 43,
             "genreId": "capability_adjectives",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 28,
             "cardCount": 6,
-            "startWordIndex": 867,
-            "endWordIndex": 894,
+            "startWordIndex": 880,
+            "endWordIndex": 907,
             "wordIds": [
               "oneword-0802",
               "oneword-0828",
@@ -1831,14 +1856,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 15,
         "sets": [
           {
-            "setNumber": 43,
+            "setNumber": 44,
             "genreId": "animals_nature",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 15,
             "cardCount": 3,
-            "startWordIndex": 895,
-            "endWordIndex": 909,
+            "startWordIndex": 908,
+            "endWordIndex": 922,
             "wordIds": [
               "oneword-0918",
               "oneword-0904",
@@ -1866,14 +1891,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 35,
         "sets": [
           {
-            "setNumber": 44,
+            "setNumber": 45,
             "genreId": "animals_nature",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 20,
             "cardCount": 4,
-            "startWordIndex": 910,
-            "endWordIndex": 929,
+            "startWordIndex": 923,
+            "endWordIndex": 942,
             "wordIds": [
               "oneword-0902",
               "oneword-0912",
@@ -1898,14 +1923,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 45,
+            "setNumber": 46,
             "genreId": "animals_nature",
             "tier": 2,
             "tierSetNumber": 2,
             "wordCount": 15,
             "cardCount": 3,
-            "startWordIndex": 930,
-            "endWordIndex": 944,
+            "startWordIndex": 943,
+            "endWordIndex": 957,
             "wordIds": [
               "oneword-0896",
               "oneword-0939",
@@ -1945,14 +1970,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 20,
         "sets": [
           {
-            "setNumber": 46,
+            "setNumber": 47,
             "genreId": "phobias_manias",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 20,
             "cardCount": 4,
-            "startWordIndex": 945,
-            "endWordIndex": 964,
+            "startWordIndex": 958,
+            "endWordIndex": 977,
             "wordIds": [
               "oneword-0992",
               "oneword-0959",
@@ -1985,14 +2010,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 20,
         "sets": [
           {
-            "setNumber": 47,
+            "setNumber": 48,
             "genreId": "phobias_manias",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 20,
             "cardCount": 4,
-            "startWordIndex": 965,
-            "endWordIndex": 984,
+            "startWordIndex": 978,
+            "endWordIndex": 997,
             "wordIds": [
               "oneword-0971",
               "oneword-0994",
@@ -2025,14 +2050,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 18,
         "sets": [
           {
-            "setNumber": 48,
+            "setNumber": 49,
             "genreId": "phobias_manias",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 18,
             "cardCount": 4,
-            "startWordIndex": 985,
-            "endWordIndex": 1002,
+            "startWordIndex": 998,
+            "endWordIndex": 1015,
             "wordIds": [
               "oneword-0962",
               "oneword-0963",
@@ -2075,14 +2100,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 20,
         "sets": [
           {
-            "setNumber": 49,
+            "setNumber": 50,
             "genreId": "time_numbers_omni",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 20,
             "cardCount": 4,
-            "startWordIndex": 1003,
-            "endWordIndex": 1022,
+            "startWordIndex": 1016,
+            "endWordIndex": 1035,
             "wordIds": [
               "oneword-1042",
               "oneword-1044",
@@ -2115,14 +2140,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 25,
         "sets": [
           {
-            "setNumber": 50,
+            "setNumber": 51,
             "genreId": "time_numbers_omni",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 25,
             "cardCount": 5,
-            "startWordIndex": 1023,
-            "endWordIndex": 1047,
+            "startWordIndex": 1036,
+            "endWordIndex": 1060,
             "wordIds": [
               "oneword-1054",
               "oneword-1053",
@@ -2160,14 +2185,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 18,
         "sets": [
           {
-            "setNumber": 51,
+            "setNumber": 52,
             "genreId": "time_numbers_omni",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 18,
             "cardCount": 4,
-            "startWordIndex": 1048,
-            "endWordIndex": 1065,
+            "startWordIndex": 1061,
+            "endWordIndex": 1078,
             "wordIds": [
               "oneword-1019",
               "oneword-1065",
@@ -2210,14 +2235,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 20,
         "sets": [
           {
-            "setNumber": 52,
+            "setNumber": 53,
             "genreId": "modern_economy_tech",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 20,
             "cardCount": 4,
-            "startWordIndex": 1066,
-            "endWordIndex": 1085,
+            "startWordIndex": 1079,
+            "endWordIndex": 1098,
             "wordIds": [
               "oneword-1102",
               "oneword-1087",
@@ -2250,14 +2275,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 25,
         "sets": [
           {
-            "setNumber": 53,
+            "setNumber": 54,
             "genreId": "modern_economy_tech",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 25,
             "cardCount": 5,
-            "startWordIndex": 1086,
-            "endWordIndex": 1110,
+            "startWordIndex": 1099,
+            "endWordIndex": 1123,
             "wordIds": [
               "oneword-1112",
               "oneword-1079",
@@ -2295,14 +2320,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 20,
         "sets": [
           {
-            "setNumber": 54,
+            "setNumber": 55,
             "genreId": "modern_economy_tech",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 20,
             "cardCount": 4,
-            "startWordIndex": 1111,
-            "endWordIndex": 1130,
+            "startWordIndex": 1124,
+            "endWordIndex": 1143,
             "wordIds": [
               "oneword-1067",
               "oneword-1128",
@@ -2347,14 +2372,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 100,
         "sets": [
           {
-            "setNumber": 55,
+            "setNumber": 56,
             "genreId": "miscellaneous",
             "tier": 1,
             "tierSetNumber": 1,
             "wordCount": 25,
             "cardCount": 5,
-            "startWordIndex": 1131,
-            "endWordIndex": 1155,
+            "startWordIndex": 1144,
+            "endWordIndex": 1168,
             "wordIds": [
               "oneword-1188",
               "oneword-1437",
@@ -2384,14 +2409,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 56,
+            "setNumber": 57,
             "genreId": "miscellaneous",
             "tier": 1,
             "tierSetNumber": 2,
             "wordCount": 25,
             "cardCount": 5,
-            "startWordIndex": 1156,
-            "endWordIndex": 1180,
+            "startWordIndex": 1169,
+            "endWordIndex": 1193,
             "wordIds": [
               "oneword-1253",
               "oneword-1358",
@@ -2421,14 +2446,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 57,
+            "setNumber": 58,
             "genreId": "miscellaneous",
             "tier": 1,
             "tierSetNumber": 3,
             "wordCount": 25,
             "cardCount": 5,
-            "startWordIndex": 1181,
-            "endWordIndex": 1205,
+            "startWordIndex": 1194,
+            "endWordIndex": 1218,
             "wordIds": [
               "oneword-1197",
               "oneword-1250",
@@ -2458,14 +2483,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 58,
+            "setNumber": 59,
             "genreId": "miscellaneous",
             "tier": 1,
             "tierSetNumber": 4,
             "wordCount": 25,
             "cardCount": 5,
-            "startWordIndex": 1206,
-            "endWordIndex": 1230,
+            "startWordIndex": 1219,
+            "endWordIndex": 1243,
             "wordIds": [
               "oneword-1232",
               "oneword-1224",
@@ -2503,14 +2528,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 125,
         "sets": [
           {
-            "setNumber": 59,
+            "setNumber": 60,
             "genreId": "miscellaneous",
             "tier": 2,
             "tierSetNumber": 1,
             "wordCount": 25,
             "cardCount": 5,
-            "startWordIndex": 1231,
-            "endWordIndex": 1255,
+            "startWordIndex": 1244,
+            "endWordIndex": 1268,
             "wordIds": [
               "oneword-1141",
               "oneword-1296",
@@ -2540,14 +2565,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 60,
+            "setNumber": 61,
             "genreId": "miscellaneous",
             "tier": 2,
             "tierSetNumber": 2,
             "wordCount": 25,
             "cardCount": 5,
-            "startWordIndex": 1256,
-            "endWordIndex": 1280,
+            "startWordIndex": 1269,
+            "endWordIndex": 1293,
             "wordIds": [
               "oneword-1171",
               "oneword-1419",
@@ -2577,14 +2602,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 61,
+            "setNumber": 62,
             "genreId": "miscellaneous",
             "tier": 2,
             "tierSetNumber": 3,
             "wordCount": 25,
             "cardCount": 5,
-            "startWordIndex": 1281,
-            "endWordIndex": 1305,
+            "startWordIndex": 1294,
+            "endWordIndex": 1318,
             "wordIds": [
               "oneword-1187",
               "oneword-1207",
@@ -2614,14 +2639,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 62,
+            "setNumber": 63,
             "genreId": "miscellaneous",
             "tier": 2,
             "tierSetNumber": 4,
             "wordCount": 25,
             "cardCount": 5,
-            "startWordIndex": 1306,
-            "endWordIndex": 1330,
+            "startWordIndex": 1319,
+            "endWordIndex": 1343,
             "wordIds": [
               "oneword-1365",
               "oneword-1455",
@@ -2651,14 +2676,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 63,
+            "setNumber": 64,
             "genreId": "miscellaneous",
             "tier": 2,
             "tierSetNumber": 5,
             "wordCount": 25,
             "cardCount": 5,
-            "startWordIndex": 1331,
-            "endWordIndex": 1355,
+            "startWordIndex": 1344,
+            "endWordIndex": 1368,
             "wordIds": [
               "oneword-1256",
               "oneword-1449",
@@ -2696,14 +2721,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
         "totalWords": 128,
         "sets": [
           {
-            "setNumber": 64,
+            "setNumber": 65,
             "genreId": "miscellaneous",
             "tier": 3,
             "tierSetNumber": 1,
             "wordCount": 25,
             "cardCount": 5,
-            "startWordIndex": 1356,
-            "endWordIndex": 1380,
+            "startWordIndex": 1369,
+            "endWordIndex": 1393,
             "wordIds": [
               "oneword-1135",
               "oneword-1165",
@@ -2733,14 +2758,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 65,
+            "setNumber": 66,
             "genreId": "miscellaneous",
             "tier": 3,
             "tierSetNumber": 2,
             "wordCount": 25,
             "cardCount": 5,
-            "startWordIndex": 1381,
-            "endWordIndex": 1405,
+            "startWordIndex": 1394,
+            "endWordIndex": 1418,
             "wordIds": [
               "oneword-1162",
               "oneword-1159",
@@ -2770,14 +2795,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 66,
+            "setNumber": 67,
             "genreId": "miscellaneous",
             "tier": 3,
             "tierSetNumber": 3,
             "wordCount": 20,
             "cardCount": 4,
-            "startWordIndex": 1406,
-            "endWordIndex": 1425,
+            "startWordIndex": 1419,
+            "endWordIndex": 1438,
             "wordIds": [
               "oneword-1307",
               "oneword-1324",
@@ -2802,14 +2827,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 67,
+            "setNumber": 68,
             "genreId": "miscellaneous",
             "tier": 3,
             "tierSetNumber": 4,
             "wordCount": 20,
             "cardCount": 4,
-            "startWordIndex": 1426,
-            "endWordIndex": 1445,
+            "startWordIndex": 1439,
+            "endWordIndex": 1458,
             "wordIds": [
               "oneword-1408",
               "oneword-1308",
@@ -2834,14 +2859,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 68,
+            "setNumber": 69,
             "genreId": "miscellaneous",
             "tier": 3,
             "tierSetNumber": 5,
             "wordCount": 20,
             "cardCount": 4,
-            "startWordIndex": 1446,
-            "endWordIndex": 1465,
+            "startWordIndex": 1459,
+            "endWordIndex": 1478,
             "wordIds": [
               "oneword-1288",
               "oneword-1278",
@@ -2866,14 +2891,14 @@ export const ONEWORD_GENRES_META: OneWordGenreMeta[] = [
             ]
           },
           {
-            "setNumber": 69,
+            "setNumber": 70,
             "genreId": "miscellaneous",
             "tier": 3,
             "tierSetNumber": 6,
             "wordCount": 18,
             "cardCount": 4,
-            "startWordIndex": 1466,
-            "endWordIndex": 1483,
+            "startWordIndex": 1479,
+            "endWordIndex": 1496,
             "wordIds": [
               "oneword-1157",
               "oneword-1255",
@@ -3794,10 +3819,10 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     "genreId": "literary_speech",
     "tier": 1,
     "tierSetNumber": 1,
-    "wordCount": 30,
-    "cardCount": 6,
+    "wordCount": 20,
+    "cardCount": 4,
     "startWordIndex": 564,
-    "endWordIndex": 593,
+    "endWordIndex": 583,
     "wordIds": [
       "oneword-0576",
       "oneword-0580",
@@ -3818,12 +3843,29 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
       "oneword-0654",
       "oneword-0653",
       "oneword-0642",
-      "oneword-0606",
-      "oneword-0607",
+      "oneword-0606"
+    ]
+  },
+  {
+    "setNumber": 29,
+    "genreId": "literary_speech",
+    "tier": 1,
+    "tierSetNumber": 2,
+    "wordCount": 15,
+    "cardCount": 3,
+    "startWordIndex": 584,
+    "endWordIndex": 598,
+    "wordIds": [
+      "oneword-1493",
+      "oneword-0621",
+      "oneword-1492",
       "oneword-0612",
+      "oneword-0607",
       "oneword-0614",
       "oneword-0643",
-      "oneword-0621",
+      "oneword-1486",
+      "oneword-1487",
+      "oneword-1489",
       "oneword-0604",
       "oneword-0597",
       "oneword-0636",
@@ -3832,14 +3874,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 29,
+    "setNumber": 30,
     "genreId": "literary_speech",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 20,
     "cardCount": 4,
-    "startWordIndex": 594,
-    "endWordIndex": 613,
+    "startWordIndex": 599,
+    "endWordIndex": 618,
     "wordIds": [
       "oneword-0623",
       "oneword-0646",
@@ -3851,28 +3893,33 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
       "oneword-0631",
       "oneword-0578",
       "oneword-0647",
+      "oneword-0569",
+      "oneword-1488",
+      "oneword-0627",
       "oneword-0632",
       "oneword-0628",
-      "oneword-0633",
-      "oneword-0569",
-      "oneword-0627",
+      "oneword-1491",
+      "oneword-1494",
+      "oneword-1490",
+      "oneword-1485",
+      "oneword-0633"
+    ]
+  },
+  {
+    "setNumber": 31,
+    "genreId": "literary_speech",
+    "tier": 2,
+    "tierSetNumber": 2,
+    "wordCount": 20,
+    "cardCount": 4,
+    "startWordIndex": 619,
+    "endWordIndex": 638,
+    "wordIds": [
       "oneword-0655",
       "oneword-0644",
       "oneword-0615",
       "oneword-0634",
-      "oneword-0650"
-    ]
-  },
-  {
-    "setNumber": 30,
-    "genreId": "literary_speech",
-    "tier": 2,
-    "tierSetNumber": 2,
-    "wordCount": 15,
-    "cardCount": 3,
-    "startWordIndex": 614,
-    "endWordIndex": 628,
-    "wordIds": [
+      "oneword-0650",
       "oneword-0574",
       "oneword-0600",
       "oneword-0613",
@@ -3891,14 +3938,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 31,
+    "setNumber": 32,
     "genreId": "literary_speech",
     "tier": 3,
     "tierSetNumber": 1,
-    "wordCount": 27,
+    "wordCount": 30,
     "cardCount": 6,
-    "startWordIndex": 629,
-    "endWordIndex": 655,
+    "startWordIndex": 639,
+    "endWordIndex": 668,
     "wordIds": [
       "oneword-0564",
       "oneword-0565",
@@ -3925,19 +3972,22 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
       "oneword-0648",
       "oneword-0582",
       "oneword-0626",
+      "oneword-1484",
+      "oneword-1495",
+      "oneword-1496",
       "oneword-0596",
       "oneword-0630"
     ]
   },
   {
-    "setNumber": 32,
+    "setNumber": 33,
     "genreId": "places_venues",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 30,
     "cardCount": 6,
-    "startWordIndex": 656,
-    "endWordIndex": 685,
+    "startWordIndex": 669,
+    "endWordIndex": 698,
     "wordIds": [
       "oneword-0659",
       "oneword-0667",
@@ -3972,14 +4022,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 33,
+    "setNumber": 34,
     "genreId": "places_venues",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 20,
     "cardCount": 4,
-    "startWordIndex": 686,
-    "endWordIndex": 705,
+    "startWordIndex": 699,
+    "endWordIndex": 718,
     "wordIds": [
       "oneword-0657",
       "oneword-0691",
@@ -4004,14 +4054,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 34,
+    "setNumber": 35,
     "genreId": "places_venues",
     "tier": 2,
     "tierSetNumber": 2,
     "wordCount": 15,
     "cardCount": 3,
-    "startWordIndex": 706,
-    "endWordIndex": 720,
+    "startWordIndex": 719,
+    "endWordIndex": 733,
     "wordIds": [
       "oneword-0673",
       "oneword-0669",
@@ -4031,14 +4081,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 35,
+    "setNumber": 36,
     "genreId": "places_venues",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 26,
     "cardCount": 6,
-    "startWordIndex": 721,
-    "endWordIndex": 746,
+    "startWordIndex": 734,
+    "endWordIndex": 759,
     "wordIds": [
       "oneword-0668",
       "oneword-0684",
@@ -4069,14 +4119,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 36,
+    "setNumber": 37,
     "genreId": "marriage_family",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 20,
     "cardCount": 4,
-    "startWordIndex": 747,
-    "endWordIndex": 766,
+    "startWordIndex": 760,
+    "endWordIndex": 779,
     "wordIds": [
       "oneword-0784",
       "oneword-0755",
@@ -4101,14 +4151,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 37,
+    "setNumber": 38,
     "genreId": "marriage_family",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 20,
     "cardCount": 4,
-    "startWordIndex": 767,
-    "endWordIndex": 786,
+    "startWordIndex": 780,
+    "endWordIndex": 799,
     "wordIds": [
       "oneword-0779",
       "oneword-0761",
@@ -4133,14 +4183,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 38,
+    "setNumber": 39,
     "genreId": "marriage_family",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 15,
     "cardCount": 3,
-    "startWordIndex": 787,
-    "endWordIndex": 801,
+    "startWordIndex": 800,
+    "endWordIndex": 814,
     "wordIds": [
       "oneword-0756",
       "oneword-0757",
@@ -4160,14 +4210,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 39,
+    "setNumber": 40,
     "genreId": "capability_adjectives",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 30,
     "cardCount": 6,
-    "startWordIndex": 802,
-    "endWordIndex": 831,
+    "startWordIndex": 815,
+    "endWordIndex": 844,
     "wordIds": [
       "oneword-0813",
       "oneword-0845",
@@ -4202,14 +4252,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 40,
+    "setNumber": 41,
     "genreId": "capability_adjectives",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 20,
     "cardCount": 4,
-    "startWordIndex": 832,
-    "endWordIndex": 851,
+    "startWordIndex": 845,
+    "endWordIndex": 864,
     "wordIds": [
       "oneword-0882",
       "oneword-0859",
@@ -4234,14 +4284,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 41,
+    "setNumber": 42,
     "genreId": "capability_adjectives",
     "tier": 2,
     "tierSetNumber": 2,
     "wordCount": 15,
     "cardCount": 3,
-    "startWordIndex": 852,
-    "endWordIndex": 866,
+    "startWordIndex": 865,
+    "endWordIndex": 879,
     "wordIds": [
       "oneword-0844",
       "oneword-0846",
@@ -4261,14 +4311,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 42,
+    "setNumber": 43,
     "genreId": "capability_adjectives",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 28,
     "cardCount": 6,
-    "startWordIndex": 867,
-    "endWordIndex": 894,
+    "startWordIndex": 880,
+    "endWordIndex": 907,
     "wordIds": [
       "oneword-0802",
       "oneword-0828",
@@ -4301,14 +4351,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 43,
+    "setNumber": 44,
     "genreId": "animals_nature",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 15,
     "cardCount": 3,
-    "startWordIndex": 895,
-    "endWordIndex": 909,
+    "startWordIndex": 908,
+    "endWordIndex": 922,
     "wordIds": [
       "oneword-0918",
       "oneword-0904",
@@ -4328,14 +4378,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 44,
+    "setNumber": 45,
     "genreId": "animals_nature",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 20,
     "cardCount": 4,
-    "startWordIndex": 910,
-    "endWordIndex": 929,
+    "startWordIndex": 923,
+    "endWordIndex": 942,
     "wordIds": [
       "oneword-0902",
       "oneword-0912",
@@ -4360,14 +4410,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 45,
+    "setNumber": 46,
     "genreId": "animals_nature",
     "tier": 2,
     "tierSetNumber": 2,
     "wordCount": 15,
     "cardCount": 3,
-    "startWordIndex": 930,
-    "endWordIndex": 944,
+    "startWordIndex": 943,
+    "endWordIndex": 957,
     "wordIds": [
       "oneword-0896",
       "oneword-0939",
@@ -4387,14 +4437,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 46,
+    "setNumber": 47,
     "genreId": "phobias_manias",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 20,
     "cardCount": 4,
-    "startWordIndex": 945,
-    "endWordIndex": 964,
+    "startWordIndex": 958,
+    "endWordIndex": 977,
     "wordIds": [
       "oneword-0992",
       "oneword-0959",
@@ -4419,14 +4469,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 47,
+    "setNumber": 48,
     "genreId": "phobias_manias",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 20,
     "cardCount": 4,
-    "startWordIndex": 965,
-    "endWordIndex": 984,
+    "startWordIndex": 978,
+    "endWordIndex": 997,
     "wordIds": [
       "oneword-0971",
       "oneword-0994",
@@ -4451,14 +4501,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 48,
+    "setNumber": 49,
     "genreId": "phobias_manias",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 18,
     "cardCount": 4,
-    "startWordIndex": 985,
-    "endWordIndex": 1002,
+    "startWordIndex": 998,
+    "endWordIndex": 1015,
     "wordIds": [
       "oneword-0962",
       "oneword-0963",
@@ -4481,14 +4531,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 49,
+    "setNumber": 50,
     "genreId": "time_numbers_omni",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 20,
     "cardCount": 4,
-    "startWordIndex": 1003,
-    "endWordIndex": 1022,
+    "startWordIndex": 1016,
+    "endWordIndex": 1035,
     "wordIds": [
       "oneword-1042",
       "oneword-1044",
@@ -4513,14 +4563,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 50,
+    "setNumber": 51,
     "genreId": "time_numbers_omni",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 25,
     "cardCount": 5,
-    "startWordIndex": 1023,
-    "endWordIndex": 1047,
+    "startWordIndex": 1036,
+    "endWordIndex": 1060,
     "wordIds": [
       "oneword-1054",
       "oneword-1053",
@@ -4550,14 +4600,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 51,
+    "setNumber": 52,
     "genreId": "time_numbers_omni",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 18,
     "cardCount": 4,
-    "startWordIndex": 1048,
-    "endWordIndex": 1065,
+    "startWordIndex": 1061,
+    "endWordIndex": 1078,
     "wordIds": [
       "oneword-1019",
       "oneword-1065",
@@ -4580,14 +4630,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 52,
+    "setNumber": 53,
     "genreId": "modern_economy_tech",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 20,
     "cardCount": 4,
-    "startWordIndex": 1066,
-    "endWordIndex": 1085,
+    "startWordIndex": 1079,
+    "endWordIndex": 1098,
     "wordIds": [
       "oneword-1102",
       "oneword-1087",
@@ -4612,14 +4662,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 53,
+    "setNumber": 54,
     "genreId": "modern_economy_tech",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 25,
     "cardCount": 5,
-    "startWordIndex": 1086,
-    "endWordIndex": 1110,
+    "startWordIndex": 1099,
+    "endWordIndex": 1123,
     "wordIds": [
       "oneword-1112",
       "oneword-1079",
@@ -4649,14 +4699,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 54,
+    "setNumber": 55,
     "genreId": "modern_economy_tech",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 20,
     "cardCount": 4,
-    "startWordIndex": 1111,
-    "endWordIndex": 1130,
+    "startWordIndex": 1124,
+    "endWordIndex": 1143,
     "wordIds": [
       "oneword-1067",
       "oneword-1128",
@@ -4681,14 +4731,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 55,
+    "setNumber": 56,
     "genreId": "miscellaneous",
     "tier": 1,
     "tierSetNumber": 1,
     "wordCount": 25,
     "cardCount": 5,
-    "startWordIndex": 1131,
-    "endWordIndex": 1155,
+    "startWordIndex": 1144,
+    "endWordIndex": 1168,
     "wordIds": [
       "oneword-1188",
       "oneword-1437",
@@ -4718,14 +4768,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 56,
+    "setNumber": 57,
     "genreId": "miscellaneous",
     "tier": 1,
     "tierSetNumber": 2,
     "wordCount": 25,
     "cardCount": 5,
-    "startWordIndex": 1156,
-    "endWordIndex": 1180,
+    "startWordIndex": 1169,
+    "endWordIndex": 1193,
     "wordIds": [
       "oneword-1253",
       "oneword-1358",
@@ -4755,14 +4805,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 57,
+    "setNumber": 58,
     "genreId": "miscellaneous",
     "tier": 1,
     "tierSetNumber": 3,
     "wordCount": 25,
     "cardCount": 5,
-    "startWordIndex": 1181,
-    "endWordIndex": 1205,
+    "startWordIndex": 1194,
+    "endWordIndex": 1218,
     "wordIds": [
       "oneword-1197",
       "oneword-1250",
@@ -4792,14 +4842,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 58,
+    "setNumber": 59,
     "genreId": "miscellaneous",
     "tier": 1,
     "tierSetNumber": 4,
     "wordCount": 25,
     "cardCount": 5,
-    "startWordIndex": 1206,
-    "endWordIndex": 1230,
+    "startWordIndex": 1219,
+    "endWordIndex": 1243,
     "wordIds": [
       "oneword-1232",
       "oneword-1224",
@@ -4829,14 +4879,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 59,
+    "setNumber": 60,
     "genreId": "miscellaneous",
     "tier": 2,
     "tierSetNumber": 1,
     "wordCount": 25,
     "cardCount": 5,
-    "startWordIndex": 1231,
-    "endWordIndex": 1255,
+    "startWordIndex": 1244,
+    "endWordIndex": 1268,
     "wordIds": [
       "oneword-1141",
       "oneword-1296",
@@ -4866,14 +4916,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 60,
+    "setNumber": 61,
     "genreId": "miscellaneous",
     "tier": 2,
     "tierSetNumber": 2,
     "wordCount": 25,
     "cardCount": 5,
-    "startWordIndex": 1256,
-    "endWordIndex": 1280,
+    "startWordIndex": 1269,
+    "endWordIndex": 1293,
     "wordIds": [
       "oneword-1171",
       "oneword-1419",
@@ -4903,14 +4953,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 61,
+    "setNumber": 62,
     "genreId": "miscellaneous",
     "tier": 2,
     "tierSetNumber": 3,
     "wordCount": 25,
     "cardCount": 5,
-    "startWordIndex": 1281,
-    "endWordIndex": 1305,
+    "startWordIndex": 1294,
+    "endWordIndex": 1318,
     "wordIds": [
       "oneword-1187",
       "oneword-1207",
@@ -4940,14 +4990,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 62,
+    "setNumber": 63,
     "genreId": "miscellaneous",
     "tier": 2,
     "tierSetNumber": 4,
     "wordCount": 25,
     "cardCount": 5,
-    "startWordIndex": 1306,
-    "endWordIndex": 1330,
+    "startWordIndex": 1319,
+    "endWordIndex": 1343,
     "wordIds": [
       "oneword-1365",
       "oneword-1455",
@@ -4977,14 +5027,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 63,
+    "setNumber": 64,
     "genreId": "miscellaneous",
     "tier": 2,
     "tierSetNumber": 5,
     "wordCount": 25,
     "cardCount": 5,
-    "startWordIndex": 1331,
-    "endWordIndex": 1355,
+    "startWordIndex": 1344,
+    "endWordIndex": 1368,
     "wordIds": [
       "oneword-1256",
       "oneword-1449",
@@ -5014,14 +5064,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 64,
+    "setNumber": 65,
     "genreId": "miscellaneous",
     "tier": 3,
     "tierSetNumber": 1,
     "wordCount": 25,
     "cardCount": 5,
-    "startWordIndex": 1356,
-    "endWordIndex": 1380,
+    "startWordIndex": 1369,
+    "endWordIndex": 1393,
     "wordIds": [
       "oneword-1135",
       "oneword-1165",
@@ -5051,14 +5101,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 65,
+    "setNumber": 66,
     "genreId": "miscellaneous",
     "tier": 3,
     "tierSetNumber": 2,
     "wordCount": 25,
     "cardCount": 5,
-    "startWordIndex": 1381,
-    "endWordIndex": 1405,
+    "startWordIndex": 1394,
+    "endWordIndex": 1418,
     "wordIds": [
       "oneword-1162",
       "oneword-1159",
@@ -5088,14 +5138,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 66,
+    "setNumber": 67,
     "genreId": "miscellaneous",
     "tier": 3,
     "tierSetNumber": 3,
     "wordCount": 20,
     "cardCount": 4,
-    "startWordIndex": 1406,
-    "endWordIndex": 1425,
+    "startWordIndex": 1419,
+    "endWordIndex": 1438,
     "wordIds": [
       "oneword-1307",
       "oneword-1324",
@@ -5120,14 +5170,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 67,
+    "setNumber": 68,
     "genreId": "miscellaneous",
     "tier": 3,
     "tierSetNumber": 4,
     "wordCount": 20,
     "cardCount": 4,
-    "startWordIndex": 1426,
-    "endWordIndex": 1445,
+    "startWordIndex": 1439,
+    "endWordIndex": 1458,
     "wordIds": [
       "oneword-1408",
       "oneword-1308",
@@ -5152,14 +5202,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 68,
+    "setNumber": 69,
     "genreId": "miscellaneous",
     "tier": 3,
     "tierSetNumber": 5,
     "wordCount": 20,
     "cardCount": 4,
-    "startWordIndex": 1446,
-    "endWordIndex": 1465,
+    "startWordIndex": 1459,
+    "endWordIndex": 1478,
     "wordIds": [
       "oneword-1288",
       "oneword-1278",
@@ -5184,14 +5234,14 @@ export const ONEWORD_SETS_META: OneWordSetMeta[] = [
     ]
   },
   {
-    "setNumber": 69,
+    "setNumber": 70,
     "genreId": "miscellaneous",
     "tier": 3,
     "tierSetNumber": 6,
     "wordCount": 18,
     "cardCount": 4,
-    "startWordIndex": 1466,
-    "endWordIndex": 1483,
+    "startWordIndex": 1479,
+    "endWordIndex": 1496,
     "wordIds": [
       "oneword-1157",
       "oneword-1255",

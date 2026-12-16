@@ -263,16 +263,42 @@
         }
       },
       {
-        "headword": "Euphemism",
+        "headword": "Simile",
         "mcq": {
-          "sentenceWithBlank": "A mild, indirect expression substituted for one considered too harsh or blunt",
+          "sentenceWithBlank": "A figure of speech that explicitly compares two unlike things using 'like' or 'as'",
           "options": [
-            "Diatribe",
-            "Hyperbole",
-            "Oxymoron",
-            "Euphemism"
+            "Simile",
+            "Metaphor",
+            "Personification",
+            "Allegory"
           ],
-          "correctIndex": 3
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Metaphor",
+        "mcq": {
+          "sentenceWithBlank": "A figure of speech implying likeness by applying a word directly to something not literally applicable",
+          "options": [
+            "Oxymoron",
+            "Alliteration",
+            "Metaphor",
+            "Simile"
+          ],
+          "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Personification",
+        "mcq": {
+          "sentenceWithBlank": "The attribution of human qualities, feelings, or actions to inanimate objects or abstract ideas",
+          "options": [
+            "Personification",
+            "Metaphor",
+            "Apostrophe",
+            "Hyperbole"
+          ],
+          "correctIndex": 0
         }
       },
       {
@@ -286,6 +312,19 @@
             "Euphemism"
           ],
           "correctIndex": 2
+        }
+      },
+      {
+        "headword": "Euphemism",
+        "mcq": {
+          "sentenceWithBlank": "A mild, indirect expression substituted for one considered too harsh or blunt",
+          "options": [
+            "Diatribe",
+            "Hyperbole",
+            "Oxymoron",
+            "Euphemism"
+          ],
+          "correctIndex": 3
         }
       },
       {
@@ -315,16 +354,42 @@
         }
       },
       {
-        "headword": "Metaphor",
+        "headword": "Antithesis",
         "mcq": {
-          "sentenceWithBlank": "A figure of speech implying likeness by applying a word directly to something not literally applicable",
+          "sentenceWithBlank": "A rhetorical contrast in which opposing ideas are placed side by side in balanced parallel clauses",
           "options": [
+            "Antithesis",
             "Oxymoron",
-            "Alliteration",
-            "Metaphor",
-            "Simile"
+            "Paradox",
+            "Irony"
           ],
-          "correctIndex": 2
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Apostrophe",
+        "mcq": {
+          "sentenceWithBlank": "A figure of speech in which a speaker directly addresses an absent person, an inanimate object, or an abstract idea",
+          "options": [
+            "Apostrophe",
+            "Personification",
+            "Soliloquy",
+            "Eulogy"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Climax",
+        "mcq": {
+          "sentenceWithBlank": "A rhetorical arrangement of words, clauses, or ideas in ascending order of importance or force",
+          "options": [
+            "Climax",
+            "Anticlimax",
+            "Hyperbole",
+            "Antithesis"
+          ],
+          "correctIndex": 0
         }
       },
       {
@@ -525,6 +590,45 @@
         }
       },
       {
+        "headword": "Alliteration",
+        "mcq": {
+          "sentenceWithBlank": "The repetition of the same initial consonant sound in closely connected words",
+          "options": [
+            "Metaphor",
+            "Oxymoron",
+            "Hyperbole",
+            "Alliteration"
+          ],
+          "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Assonance",
+        "mcq": {
+          "sentenceWithBlank": "The repetition of similar vowel sounds within closely placed words for rhythmic or musical effect",
+          "options": [
+            "Assonance",
+            "Alliteration",
+            "Onomatopoeia",
+            "Cacophony"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Onomatopoeia",
+        "mcq": {
+          "sentenceWithBlank": "The formation of words that imitate natural sounds associated with objects or actions",
+          "options": [
+            "Alliteration",
+            "Onomatopoeia",
+            "Metaphor",
+            "Euphemism"
+          ],
+          "correctIndex": 1
+        }
+      },
+      {
         "headword": "Paradox",
         "mcq": {
           "sentenceWithBlank": "A seemingly self-contradictory statement that expresses a deeper truth upon reflection",
@@ -551,6 +655,58 @@
         }
       },
       {
+        "headword": "Metonymy",
+        "mcq": {
+          "sentenceWithBlank": "A figure of speech substituting the name of a closely associated object or attribute for the thing itself",
+          "options": [
+            "Metonymy",
+            "Synecdoche",
+            "Metaphor",
+            "Euphemism"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Synecdoche",
+        "mcq": {
+          "sentenceWithBlank": "A figure of speech in which a part is used to stand for the whole, or the whole for a part",
+          "options": [
+            "Synecdoche",
+            "Metonymy",
+            "Allegory",
+            "Simile"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Litotes",
+        "mcq": {
+          "sentenceWithBlank": "Deliberate understatement in which a positive meaning is conveyed by denying its opposite",
+          "options": [
+            "Litotes",
+            "Euphemism",
+            "Hyperbole",
+            "Irony"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Anticlimax",
+        "mcq": {
+          "sentenceWithBlank": "A sudden shift or drop from something elevated and serious to something trivial or absurd",
+          "options": [
+            "Anticlimax",
+            "Climax",
+            "Satire",
+            "Parody"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
         "headword": "Parody",
         "mcq": {
           "sentenceWithBlank": "A humorous imitation of a writer's style with deliberate exaggeration",
@@ -561,32 +717,6 @@
             "Elegy"
           ],
           "correctIndex": 2
-        }
-      },
-      {
-        "headword": "Alliteration",
-        "mcq": {
-          "sentenceWithBlank": "The repetition of the same initial consonant sound in closely connected words",
-          "options": [
-            "Metaphor",
-            "Oxymoron",
-            "Hyperbole",
-            "Alliteration"
-          ],
-          "correctIndex": 3
-        }
-      },
-      {
-        "headword": "Onomatopoeia",
-        "mcq": {
-          "sentenceWithBlank": "The formation of words that imitate natural sounds associated with objects or actions",
-          "options": [
-            "Alliteration",
-            "Onomatopoeia",
-            "Metaphor",
-            "Euphemism"
-          ],
-          "correctIndex": 1
         }
       },
       {
@@ -1174,6 +1304,45 @@
             "Officialese"
           ],
           "correctIndex": 3
+        }
+      },
+      {
+        "headword": "Anaphora",
+        "mcq": {
+          "sentenceWithBlank": "The deliberate repetition of the same word or phrase at the start of successive clauses or sentences",
+          "options": [
+            "Anaphora",
+            "Tautology",
+            "Alliteration",
+            "Assonance"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Transferred Epithet",
+        "mcq": {
+          "sentenceWithBlank": "A rhetorical device in which an adjective describing a person's state is shifted to an associated object or time",
+          "options": [
+            "Transferred Epithet",
+            "Personification",
+            "Metonymy",
+            "Oxymoron"
+          ],
+          "correctIndex": 0
+        }
+      },
+      {
+        "headword": "Zeugma",
+        "mcq": {
+          "sentenceWithBlank": "A figure of speech in which one verb or adjective applies to two unlike nouns in different senses",
+          "options": [
+            "Zeugma",
+            "Pun",
+            "Anaphora",
+            "Antithesis"
+          ],
+          "correctIndex": 0
         }
       },
       {

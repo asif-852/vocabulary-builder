@@ -12,6 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ENHANCED_JSON = ROOT / "scripts" / "one_word_enhanced.json"
+CANONICAL_IDS_JSON = ROOT / "scripts" / "one_word_canonical_ids.json"
 EXAM_MCQS_JSON = ROOT / "scripts" / "one_word_exam_mcqs.json"
 CURATION_GLOB = str(ROOT / "scripts" / "one_word_curation" / "genre_*.json")
 OUT_JSON = ROOT / "src" / "data" / "oneword.json"
@@ -125,16 +126,26 @@ def main() -> None:
         raise ValueError(f"Genre mismatch: missing={missing_g}, extra={extra_g}")
 
     canonical_id: dict[str, str] = {}
+    if CANONICAL_IDS_JSON.exists():
+        with open(CANONICAL_IDS_JSON, encoding="utf-8") as f:
+            canonical_id = json.load(f)
+    next_id_num = max((int(v.split("-")[1]) for v in canonical_id.values()), default=0) + 1
+
     entry_lookup: dict[str, dict] = {}
-    global_canon_idx = 1
     for g in groups:
         for raw in g["entries"]:
             hw = raw["headword"].strip()
-            if hw in canonical_id:
+            if hw in entry_lookup:
                 raise ValueError(f"Duplicate canonical headword: {hw}")
-            canonical_id[hw] = f"oneword-{global_canon_idx:04d}"
             entry_lookup[hw] = raw
-            global_canon_idx += 1
+            if hw not in canonical_id:
+                canonical_id[hw] = f"oneword-{next_id_num:04d}"
+                next_id_num += 1
+
+    ordered_canon = dict(sorted(canonical_id.items(), key=lambda kv: int(kv[1].split("-")[1])))
+    with open(CANONICAL_IDS_JSON, "w", encoding="utf-8") as f:
+        json.dump(ordered_canon, f, ensure_ascii=False, indent=2)
+        f.write("\n")
 
     final_entries: list[dict] = []
     genres_meta: list[dict] = []

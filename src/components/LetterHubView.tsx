@@ -456,7 +456,7 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
         <div className="hub-header-card">
           <div>
             <div className="hub-card-eyebrow">
-              One Word Substitution | Genre {meta.order} of 16
+              One Word Substitution
             </div>
             <div className="hub-title-row">
               <h2 className="hub-card-title">

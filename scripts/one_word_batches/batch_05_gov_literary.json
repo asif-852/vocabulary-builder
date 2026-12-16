@@ -1471,6 +1471,110 @@
           "meaningBn": "আঞ্চলিক বা স্থানীয় মাতৃভাষা",
           "example": "Printing folk poetry in the local vernacular widened literacy beyond scholarly elites.",
           "isCoreExam": false
+        },
+        {
+          "headword": "Simile",
+          "pos": "n.",
+          "definition": "A figure of speech that explicitly compares two different things using 'like' or 'as'",
+          "meaningBn": "উপমা বা 'মতো' ও 'ন্যায়' শব্দ ব্যবহার করে দুটি ভিন্ন বিষয়ের প্রত্যক্ষ তুলনা",
+          "example": "Calling a fearless soldier 'as brave as a lion' is a classic example of a simile.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Personification",
+          "pos": "n.",
+          "definition": "A figure of speech attributing human traits, emotions, or actions to non-human things or abstract ideas",
+          "meaningBn": "ব্যক্তিত্বারোপ বা অচেতন বস্তু ও বিমূর্ত ধারণায় মানবিক গুণাবলি আরোপ",
+          "example": "Saying that the autumn wind whispered through the empty street is a vivid use of personification.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Antithesis",
+          "pos": "n.",
+          "definition": "A rhetorical device placing sharply contrasting ideas together in a balanced parallel structure",
+          "meaningBn": "বিরোধালংকার বা সমান্তরাল বাক্যগঠনে দুটি বিপরীত ভাবের স্পষ্ট উপস্থাপন",
+          "example": "The famous line 'To err is human; to forgive, divine' achieves its force through antithesis.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Apostrophe",
+          "pos": "n.",
+          "definition": "A rhetorical figure in which a speaker directly addresses an absent person, an abstract quality, or an inanimate object",
+          "meaningBn": "সম্বোধনালংকার বা অনুপস্থিত ব্যক্তি, জড়বস্তু কিংবা বিমূর্ত ধারণাকে সরাসরি সম্বোধন",
+          "example": "Shelley's dramatic plea 'O wild West Wind' is a celebrated poetic apostrophe.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Climax",
+          "pos": "n.",
+          "definition": "A figure of speech in which words, phrases, or ideas are arranged in ascending order of importance or intensity",
+          "meaningBn": "চরম পরিণতি বা গুরুত্ব ও তীব্রতার ক্রমবর্ধমান ধারায় ভাবের বিন্যাস",
+          "example": "Caesar's declaration 'I came, I saw, I conquered' builds steadily to a memorable climax.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Assonance",
+          "pos": "n.",
+          "definition": "The repetition of identical or closely similar vowel sounds in nearby words for musical effect",
+          "meaningBn": "স্বরানুপ্রাস বা কাছাকাছি শব্দে একই স্বরধ্বনির পুনরাবৃত্তি",
+          "example": "The repeated long vowel in 'The rain in Spain stays mainly in the plain' creates assonance.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Metonymy",
+          "pos": "n.",
+          "definition": "A figure of speech in which a thing or concept is referred to by the name of something closely associated with it",
+          "meaningBn": "লক্ষণা বা কোনো কিছুর নামের পরিবর্তে ঘনিষ্ঠভাবে সম্পর্কিত অন্য কিছুর নাম ব্যবহার",
+          "example": "Referring to the monarchy as 'the crown' or to writers as 'the pen' is an example of metonymy.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Synecdoche",
+          "pos": "n.",
+          "definition": "A figure of speech in which a part is made to represent the whole, or the whole is used to represent a part",
+          "meaningBn": "অংশ-সমগ্র অলংকার বা সমগ্রকে বোঝাতে তার একটি অংশ অথবা অংশকে বোঝাতে সমগ্র ব্যবহার",
+          "example": "Shouting 'All hands on deck' uses a body part to signify the sailors through synecdoche.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Litotes",
+          "pos": "n.",
+          "definition": "Ironic understatement in which an affirmative meaning is expressed by negating its opposite",
+          "meaningBn": "বিপরীত শব্দ নাকচ করে ইতিবাচক অর্থ প্রকাশকারী মৃদু বা সংযত উক্তি",
+          "example": "Describing a monumental achievement as 'no small feat' is an understated use of litotes.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Anticlimax",
+          "pos": "n.",
+          "definition": "A sudden, often humorous descent from the serious or grand to the trivial or ridiculous",
+          "meaningBn": "ভাবপতন বা গুরুগম্ভীর ও মহৎ প্রসঙ্গ থেকে হঠাৎ তুচ্ছ বা হাস্যকর বিষয়ে নেমে আসা",
+          "example": "Writing that the storm destroyed three bridges and ruined his picnic ends in comic anticlimax.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Anaphora",
+          "pos": "n.",
+          "definition": "The deliberate repetition of a word or phrase at the beginning of successive clauses or sentences for emphasis",
+          "meaningBn": "আদ্যনুপ্রাস বা জোরালো প্রভাব সৃষ্টিতে পরপর বাক্যাংশের শুরুতে একই শব্দগুচ্ছের পুনরাবৃত্তি",
+          "example": "Churchill's repeated opening 'We shall fight' is a textbook use of rhetorical anaphora.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Transferred Epithet",
+          "pos": "n.",
+          "definition": "A figure of speech in which an adjective properly describing a person is shifted to modify an associated noun",
+          "meaningBn": "স্থানান্তরিত বিশেষণ বা ব্যক্তির গুণবাচক বিশেষণ সংশ্লিষ্ট জড়বস্তু বা সময়ের ওপর আরোপ",
+          "example": "Calling a restless evening a 'sleepless night' shifts the adjective from the person as a transferred epithet.",
+          "isCoreExam": false
+        },
+        {
+          "headword": "Zeugma",
+          "pos": "n.",
+          "definition": "A figure of speech in which a single word, usually a verb or adjective, governs two unlike words in different senses",
+          "meaningBn": "যুগ্মপ্রয়োগ বা একটি ক্রিয়া কিংবা বিশেষণের মাধ্যমে ভিন্ন অর্থে দুটি অসদৃশ পদকে যুক্ত করা",
+          "example": "Saying 'She broke his car and his heart' links a literal and a figurative object through zeugma.",
+          "isCoreExam": false
         }
       ],
       "notes": [
