@@ -3108,7 +3108,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
       {/* 5.2 The Study Word Card */}
       {/* ZERO-JUMP LAYOUT STABILITY CONTAINER */}
       <div
-        className={`study-card ${!explanationOn ? 'is-tap-reveal' : ''}`}
+        className={`study-card ${isPrep ? 'is-prep' : ''} ${!explanationOn ? 'is-tap-reveal' : ''}`}
         onClick={
           !explanationOn
             ? (e) => {
@@ -3203,8 +3203,8 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             Because it is placed strictly BELOW the Word Header Row,
             toggling it on/off does not alter the (X, Y) top-left coordinates of currentWord.word! */}
         {explanationOn ? (
-          <div className={`study-expl-body ${isPrep ? 'is-prep' : ''}`}>
-            {/* Metadata Sub-header (POS + pronunciation for vocab books; POS pill only for prepositions; origin | TTS for foreign phrases) */}
+          <div className="study-expl-body">
+            {/* Metadata Sub-header (POS + pronunciation for vocab books; POS only for prepositions; origin | TTS for foreign phrases) */}
             {!isPhrase && !isPrep && !isGroupVerb ? (
               <div style={{
                 fontSize: '0.85rem',
@@ -3220,18 +3220,15 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
                 {renderAudioButton('word', currentWord.word, `Listen to "${currentWord.word}"`)}
               </div>
             ) : isPrep && currentWord.partOfSpeech ? (
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <span style={{
-                  fontSize: '0.78rem',
-                  fontWeight: 600,
-                  color: 'var(--text-muted)',
-                  backgroundColor: '#f1f5f9',
-                  border: '1px solid #e2e8f0',
-                  padding: '2px 8px',
-                  borderRadius: '4px'
-                }}>
-                  {currentWord.partOfSpeech}
-                </span>
+              <div style={{
+                fontSize: '0.85rem',
+                color: 'var(--text-muted)',
+                display: 'flex',
+                alignItems: 'center',
+                gap: '8px',
+                fontWeight: 400
+              }}>
+                <span>{currentWord.partOfSpeech}</span>
               </div>
             ) : currentWord.origin ? (
               <div style={{
@@ -3299,7 +3296,6 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
             {currentWord.examples.length > 0 && (
               <div className="study-ex-block">
                 <div className="study-ex-divider">
-                  <span className="study-ex-label">Examples</span>
                   <span className="study-ex-line" aria-hidden="true" />
                   <div className="study-ex-toggle-group">
                     {currentWord.examples.map((_, exIdx) => {

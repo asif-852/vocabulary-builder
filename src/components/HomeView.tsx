@@ -19,8 +19,7 @@ import {
 } from '../data/catalog';
 import {
   FOREIGN_SETS_META,
-  IDIOMS_LETTERS_META,
-  IDIOMS_TOTAL_CATALOG_WORDS
+  IDIOMS_LETTERS_META
 } from '../data/idiomsMeta';
 import { PREPOSITIONS_LETTERS_META } from '../data/prepositionsMeta';
 import { GROUPVERBS_LETTERS_META } from '../data/groupVerbsMeta';
@@ -344,15 +343,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
           boxShadow: 'var(--shadow-sm)'
         }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
-            <div style={{
-              display: 'flex',
-              justifyContent: 'space-between',
-              alignItems: 'flex-start',
-              gap: '10px'
-            }}>
+            <div className="hub-title-row is-top">
               <h2
                 className={isBanglaSource(activeTab) ? 'hub-card-title bangla-text' : 'hub-card-title'}
-                style={{ marginTop: 0, minWidth: 0 }}
               >
                 {info.title}
               </h2>
@@ -367,7 +360,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               />
             </div>
 
-            <p className="hub-card-desc" style={{ color: 'var(--text-muted)', marginTop: '2px' }}>
+            <p className="hub-card-desc" style={{ marginTop: '2px' }}>
               {info.description}
             </p>
           </div>
@@ -420,7 +413,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     English Idioms &amp; Phrases (A–Z)
                   </h3>
                   <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)' }}>
-                    {IDIOMS_TOTAL_CATALOG_WORDS} total phrases organized by importance tiers
+                    Organized by letter and importance tiers
                   </p>
                 </div>
                 <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--text-secondary)' }}>

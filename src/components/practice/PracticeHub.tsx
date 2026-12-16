@@ -217,28 +217,28 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
             {isFav
               ? isGroupVerb || isSomarthok
                 ? favQuestionCount !== undefined
-                  ? `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} (${favQuestionCount} question${favQuestionCount === 1 ? '' : 's'}) | Test your mastery with ${isSomarthok ? 'Synonyms MCQ' : 'Sentence Completion'}`
-                  : `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} | Test your mastery with ${isSomarthok ? 'Synonyms MCQ' : 'Sentence Completion'}`
-                : `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} (${favouriteWordCount} question${favouriteWordCount === 1 ? '' : 's'}) | Test your mastery with interactive practice drills`
+                  ? `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} · ${favQuestionCount} question${favQuestionCount === 1 ? '' : 's'}`
+                  : `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun}`
+                : `${favouriteWordCount} favourite ${favouriteWordCount === 1 ? singularNoun : pluralNoun} · ${favouriteWordCount} question${favouriteWordCount === 1 ? '' : 's'} per mode`
               : isPhrase
-              ? `${sourceId === 'foreign' && foreignMeta ? `${foreignMeta.rangeLabel} | ` : ''}${wordCount} question${wordCount === 1 ? '' : 's'} | Test your mastery with Find the Meaning`
+              ? `${sourceId === 'foreign' && foreignMeta ? `${foreignMeta.rangeLabel} · ` : ''}${wordCount} question${wordCount === 1 ? '' : 's'}`
               : isPrep
-              ? `${wordCount} question${wordCount === 1 ? '' : 's'} | Test your mastery with Sentence Completion`
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'}`
               : isGroupVerb
-              ? `${gvQuestionCount} question${gvQuestionCount === 1 ? '' : 's'}${gvQuestionCount !== wordCount ? ` (${wordCount} ${wordCount === 1 ? singularNoun : pluralNoun})` : ''} | Test your mastery with Sentence Completion`
+              ? `${gvQuestionCount} question${gvQuestionCount === 1 ? '' : 's'}`
               : isOneWord
-              ? `${wordCount} question${wordCount === 1 ? '' : 's'} | Test your mastery with One Word Substitution`
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'}`
               : isEkkothay
-              ? `${wordCount} question${wordCount === 1 ? '' : 's'} | Test your mastery with One-Word MCQ`
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'}`
               : isBiporit
-              ? `${wordCount} question${wordCount === 1 ? '' : 's'} | Test your mastery with Antonyms MCQ`
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'}`
               : isShobdartho
-              ? `${wordCount} question${wordCount === 1 ? '' : 's'} | Test your mastery with Word Meaning MCQ`
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'}`
               : isSomarthok
-              ? `${somarthokQuestionCount} question${somarthokQuestionCount === 1 ? '' : 's'}${somarthokQuestionCount !== wordCount ? ` (${wordCount} ${wordCount === 1 ? singularNoun : pluralNoun})` : ''} | Test your mastery with Synonyms MCQ`
+              ? `${somarthokQuestionCount} question${somarthokQuestionCount === 1 ? '' : 's'}`
               : isSomoccharito
-              ? `${wordCount} question${wordCount === 1 ? '' : 's'} | Test your mastery with Confusable Pairs MCQ`
-              : `Words ${startIdx}–${endIdx} (${wordCount} questions per mode) | Test your mastery with interactive practice drills`}
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'}`
+              : `Words ${startIdx}–${endIdx} · ${wordCount} questions per mode`}
           </p>
         </div>
 

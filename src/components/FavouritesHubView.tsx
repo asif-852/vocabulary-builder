@@ -145,28 +145,18 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
           gap: '10px'
         }}
       >
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '2px' }}>
+        <div>
           <div className={isBangla ? 'hub-card-eyebrow bangla-text' : 'hub-card-eyebrow'}>
             {sourceInfo.title}
           </div>
 
-          <div
-            style={{
-              display: 'flex',
-              justifyContent: 'space-between',
-              alignItems: 'flex-start',
-              gap: '10px',
-              marginTop: '2px'
-            }}
-          >
+          <div className="hub-title-row">
             <h2
               className="hub-card-title"
               style={{
                 display: 'flex',
                 alignItems: 'flex-start',
-                gap: '8px',
-                marginTop: 0,
-                minWidth: 0
+                gap: '8px'
               }}
             >
               <Star size={19} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '3px' }} />
@@ -188,32 +178,10 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
 
           <p className="hub-card-desc">
             {count > 0
-              ? `${count} ${count === 1 ? singularNoun : pluralNoun} · ${setCount} set${setCount === 1 ? '' : 's'} · sorted ${isBangla ? 'alphabetically' : 'A–Z'}`
-              : `No ${pluralNoun} yet`}
+              ? `Saved ${pluralNoun} for focused review · sorted ${isBangla ? 'alphabetically' : 'A–Z'}`
+              : `No ${pluralNoun} saved yet`}
           </p>
         </div>
-
-        <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', lineHeight: 1.5 }}>
-          {isPhrase
-            ? `Keep tricky or frequently missed ${pluralNoun} here for focused review. Each set works with Study cards and Find the Meaning practice mode.`
-            : isPrep
-            ? 'Keep tricky or frequently missed prepositions here for focused review. Each set works with Study cards and Sentence Completion practice mode.'
-            : isGroupVerb
-            ? 'Keep tricky or frequently missed phrasal verbs here for focused review. Each set works with Study cards and Sentence Completion practice mode.'
-            : isOneWord
-            ? 'Keep tricky or frequently missed substitutions here for focused review. Each set works with 5-entry Study cards and One Word Substitution MCQs.'
-            : isEkkothay
-            ? 'Keep tricky or frequently missed expressions here for focused review. Each set works with 5-entry thematic Study cards and One-Word Expression MCQ.'
-            : isBiporit
-            ? 'Keep tricky or frequently missed antonym pairs here for focused review. Each set works with 5-pair Study cards and Antonyms MCQ.'
-            : isShobdartho
-            ? 'Keep tricky or frequently missed words here for focused review. Each set works with 5-word Study cards and Word Meaning MCQ.'
-            : isSomarthok
-            ? 'Keep tricky or frequently missed headwords here for focused review. Each set works with synonym chip-cloud Study cards and Synonyms MCQ.'
-            : isSomoccharito
-            ? 'Keep tricky or frequently missed confusable pairs here for focused review. Each set works with 5-pair Study cards and Confusable Pairs MCQ.'
-            : 'Keep tricky or frequently missed words here for focused review. Each set works with Study cards and all 5 practice modes.'}
-        </p>
       </div>
 
       {/* Empty State or Sets Grid */}

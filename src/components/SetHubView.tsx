@@ -2,7 +2,6 @@ import React from 'react';
 import { VocabSourceId } from '../data/vocabSchema';
 import {
   SOURCES_INFO,
-  getEkkothaySetMeta,
   getForeignSetMeta,
   getGroupVerbSetMeta,
   getSetWordIds,
@@ -80,10 +79,14 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
   const backLabel = customBackLabel ?? (isFavouritesSet ? 'Back to Favourites' : 'Back to Set List');
   const singularNoun = isPhrase ? 'phrase' : isBiporit || isSomoccharito ? 'pair' : isPrep || isGroupVerb || isOneWord || isEkkothay ? 'entry' : 'word';
   const pluralNoun = isPhrase ? 'phrases' : isBiporit || isSomoccharito ? 'pairs' : isPrep || isGroupVerb || isOneWord || isEkkothay ? 'entries' : 'words';
-  const owsCardCount = isEkkothay && !isFavouritesSet
-    ? (getEkkothaySetMeta(setNumber)?.cardCount ?? Math.ceil(displayedWordCount / 5))
-    : Math.ceil(displayedWordCount / 5);
   const foreignMeta = sourceId === 'foreign' ? getForeignSetMeta(setNumber) : undefined;
+  const setSubtitle = isFavouritesSet
+    ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} · sorted ${isBangla ? 'alphabetically' : 'A–Z'}`
+    : sourceId === 'foreign'
+    ? (foreignMeta?.rangeLabel ?? `Phrases ${startWordIndex}–${endWordIndex}`)
+    : !isPhrase && !isPrep && !isGroupVerb && !isOneWord && !isBangla
+    ? `Words ${startWordIndex}–${endWordIndex}`
+    : null;
   const ekkothayThemes = isEkkothay
     ? (() => {
         const uniq = Array.from(new Set(setWords.map(w => w.themeBn || 'বিবিধ')));
@@ -93,6 +96,11 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
         ];
       })()
     : [];
+  const titlePipeIdx = setLabel.indexOf(' | ');
+  const splitSetTitleOnMobile =
+    titlePipeIdx !== -1 && (isOneWord || setLabel.includes(' | Tier '));
+  const primarySetTitle = splitSetTitleOnMobile ? setLabel.slice(0, titlePipeIdx) : setLabel;
+  const secondarySetTitle = splitSetTitleOnMobile ? setLabel.slice(titlePipeIdx + 3) : '';
   const isSinglePracticeMode = getSourcePracticeModes(sourceId).length === 1;
   const practiceQuestionCount = isGroupVerb
     ? (!isFavouritesSet
@@ -173,9 +181,17 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
           >
             {isFavouritesSet ? `${sourceInfo.title} | Favourites` : sourceInfo.title}
           </div>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '10px', marginTop: '3px' }}>
-            <h2 className={isBangla ? 'hub-card-title bangla-text' : 'hub-card-title'} style={{ marginTop: 0, minWidth: 0 }}>
-              {setLabel}
+          <div className="hub-title-row">
+            <h2 className={isBangla ? 'hub-card-title bangla-text' : 'hub-card-title'}>
+              {splitSetTitleOnMobile ? (
+                <>
+                  <span className="set-title-primary">{primarySetTitle}</span>
+                  <span className="set-title-sep" aria-hidden="true"> | </span>
+                  <span className="set-title-secondary">{secondarySetTitle}</span>
+                </>
+              ) : (
+                setLabel
+              )}
             </h2>
             {!isFavouritesSet && (
               <ResetConfirmButton
@@ -191,23 +207,11 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
               />
             )}
           </div>
-          <p className="hub-card-desc">
-            {isFavouritesSet
-              ? isSomarthok
-                ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} · sorted alphabetically`
-                : isOneWord || isBangla
-                ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} · ${owsCardCount} study ${owsCardCount === 1 ? 'card' : 'cards'} · sorted ${isBangla ? 'alphabetically' : 'A–Z'}`
-                : `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} · sorted A–Z`
-              : isSomarthok
-              ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} in this set`
-              : isOneWord || isBangla
-              ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} · ${owsCardCount} study ${owsCardCount === 1 ? 'card' : 'cards'} in this set`
-              : sourceId === 'idioms' || sourceId === 'prepositions' || sourceId === 'groupverbs'
-              ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} in this set`
-              : sourceId === 'foreign'
-              ? `${foreignMeta?.rangeLabel ?? `Phrases ${startWordIndex}–${endWordIndex}`} · ${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun}`
-              : `Words ${startWordIndex}–${endWordIndex} · ${displayedWordCount} Words in this set`}
-          </p>
+          {setSubtitle && (
+            <p className="hub-card-desc">
+              {setSubtitle}
+            </p>
+          )}
         </div>
 
         {/* Study Progress Indicator */}

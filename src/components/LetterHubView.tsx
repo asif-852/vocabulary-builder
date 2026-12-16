@@ -138,8 +138,8 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
             <div className="hub-card-eyebrow bangla-text">
               {isEkkothay ? 'এক কথায় প্রকাশ' : isBiporit ? 'বিপরীত শব্দ' : isShobdartho ? 'শব্দার্থ' : isSomarthok ? 'সমার্থক শব্দ' : 'সমোচ্চারিত ভিন্নার্থক শব্দ'}
             </div>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '10px', marginTop: '3px' }}>
-              <h2 className="hub-card-title bangla-text" style={{ marginTop: 0, minWidth: 0 }}>
+            <div className="hub-title-row">
+              <h2 className="hub-card-title bangla-text">
                 বর্ণগুচ্ছ: {meta.displayLabel}
               </h2>
               <ResetConfirmButton
@@ -154,9 +154,6 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
                 }}
               />
             </div>
-            <p className="hub-card-desc">
-              {meta.totalWords} {meta.totalWords === 1 ? unitSingular : unitPlural} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
-            </p>
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
@@ -302,8 +299,8 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
             <div className="hub-card-eyebrow">
               Appropriate Preposition
             </div>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '10px', marginTop: '3px' }}>
-              <h2 className="hub-card-title" style={{ marginTop: 0, minWidth: 0 }}>
+            <div className="hub-title-row">
+              <h2 className="hub-card-title">
                 {meta.displayLabel}
               </h2>
               <ResetConfirmButton
@@ -318,14 +315,10 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
                 }}
               />
             </div>
-            <p className="hub-card-desc">
-              {meta.totalWords} {meta.totalWords === 1 ? 'entry' : 'entries'} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
+            <p className="prep-legend" style={{ marginTop: '4px' }}>
+              Note: sb = somebody | sth = something
             </p>
           </div>
-
-          <p className="prep-legend">
-            Note: sb = somebody | sth = something
-          </p>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.85rem', fontWeight: 500 }}>
@@ -465,8 +458,8 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
             <div className="hub-card-eyebrow">
               One Word Substitution | Genre {meta.order} of 16
             </div>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '10px', marginTop: '3px' }}>
-              <h2 className="hub-card-title" style={{ marginTop: 0, minWidth: 0 }}>
+            <div className="hub-title-row">
+              <h2 className="hub-card-title">
                 {meta.title}
               </h2>
               <ResetConfirmButton
@@ -481,11 +474,8 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
                 }}
               />
             </div>
-            <p className="hub-card-desc" style={{ color: 'var(--text-muted)' }}>
+            <p className="hub-card-desc">
               {meta.subtitle}
-            </p>
-            <p className="hub-card-desc" style={{ fontWeight: 500 }}>
-              {meta.totalWords} entries · {meta.totalTiers} tier{meta.totalTiers === 1 ? '' : 's'} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
             </p>
           </div>
 
@@ -637,8 +627,8 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
           <div className="hub-card-eyebrow">
             {isGroupVerb ? 'Phrasal Verbs' : 'Idioms and Phrases'}
           </div>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '10px', marginTop: '3px' }}>
-            <h2 className="hub-card-title" style={{ marginTop: 0, minWidth: 0 }}>
+          <div className="hub-title-row">
+            <h2 className="hub-card-title">
               Letter {meta.letter}
             </h2>
             <ResetConfirmButton
@@ -653,9 +643,6 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
               }}
             />
           </div>
-          <p className="hub-card-desc">
-            {meta.totalWords} {meta.totalWords === 1 ? singular : plural} · {meta.totalTiers} tier{meta.totalTiers === 1 ? '' : 's'} · {meta.totalSets} set{meta.totalSets === 1 ? '' : 's'}
-          </p>
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
