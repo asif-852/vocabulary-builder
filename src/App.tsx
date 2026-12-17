@@ -10,6 +10,8 @@ import {
   getOneWordSetMeta,
   getPrepositionLetterMeta,
   getPrepositionSetMeta,
+  getBagdharaBucketMeta,
+  getBagdharaSetMeta,
   getEkkothayBucketMeta,
   getEkkothaySetMeta,
   getBiporitBucketMeta,
@@ -46,7 +48,7 @@ type AppView =
   | { type: 'home' }
   | {
       type: 'letter_hub';
-      sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'ekkothay' | 'biporit' | 'shobdartho' | 'somarthok' | 'somoccharito';
+      sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'bagdhara' | 'ekkothay' | 'biporit' | 'shobdartho' | 'somarthok' | 'somoccharito';
       letter: string;
     }
   | { type: 'fav_hub'; sourceId: VocabSourceId }
@@ -113,11 +115,11 @@ export const App: React.FC = () => {
   const [activeBanglaSource, setActiveBanglaSource] = useState<VocabSourceId>(() => {
     try {
       const saved = localStorage.getItem('vocab_builder_active_bangla_source');
-      if (saved === 'ekkothay' || saved === 'biporit' || saved === 'shobdartho' || saved === 'somarthok' || saved === 'somoccharito') return saved;
+      if (saved === 'bagdhara' || saved === 'ekkothay' || saved === 'biporit' || saved === 'shobdartho' || saved === 'somarthok' || saved === 'somoccharito') return saved;
     } catch {
       // ignore
     }
-    return 'ekkothay';
+    return 'bagdhara';
   });
   const [activeSource, setActiveSource] = useState<VocabSourceId>(() => {
     try {
@@ -278,7 +280,7 @@ export const App: React.FC = () => {
   };
 
   const handleSelectLetter = (
-    sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'ekkothay' | 'biporit' | 'shobdartho' | 'somarthok' | 'somoccharito',
+    sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'bagdhara' | 'ekkothay' | 'biporit' | 'shobdartho' | 'somarthok' | 'somoccharito',
     letter: string
   ) => {
     if (sourceId === 'idioms') {
@@ -310,6 +312,14 @@ export const App: React.FC = () => {
       if (!meta || meta.totalSets === 0) return;
       handleSelectSource('oneword');
       navigateTo({ type: 'letter_hub', sourceId: 'oneword', letter: meta.genreId });
+      return;
+    }
+
+    if (sourceId === 'bagdhara') {
+      const meta = getBagdharaBucketMeta(letter);
+      if (!meta || meta.totalSets === 0) return;
+      handleSelectSource('bagdhara');
+      navigateTo({ type: 'letter_hub', sourceId: 'bagdhara', letter: meta.bucketId });
       return;
     }
 
@@ -467,6 +477,8 @@ export const App: React.FC = () => {
               const isMultiSetGvLetter = Boolean(gvLetterMeta && gvLetterMeta.totalSets > 1);
               const owsSetMeta = view.sourceId === 'oneword' && !view.fav ? getOneWordSetMeta(view.setNumber) : undefined;
               const owsGenreMeta = owsSetMeta ? getOneWordGenreMeta(owsSetMeta.genreId) : undefined;
+              const bagSetMeta = view.sourceId === 'bagdhara' && !view.fav ? getBagdharaSetMeta(view.setNumber) : undefined;
+              const bagBucketMeta = bagSetMeta ? getBagdharaBucketMeta(bagSetMeta.bucketId) : undefined;
               const ekSetMeta = view.sourceId === 'ekkothay' && !view.fav ? getEkkothaySetMeta(view.setNumber) : undefined;
               const ekBucketMeta = ekSetMeta ? getEkkothayBucketMeta(ekSetMeta.bucketId) : undefined;
               const bipSetMeta = view.sourceId === 'biporit' && !view.fav ? getBiporitSetMeta(view.setNumber) : undefined;
@@ -487,6 +499,8 @@ export const App: React.FC = () => {
                 ? `Back to Letter ${gvLetterMeta.letter}`
                 : owsGenreMeta
                 ? `Back to ${owsGenreMeta.shortTitle}`
+                : bagBucketMeta
+                ? `Back to ${bagBucketMeta.displayLabel}`
                 : ekBucketMeta
                 ? `Back to ${ekBucketMeta.displayLabel}`
                 : bipBucketMeta
@@ -505,6 +519,8 @@ export const App: React.FC = () => {
                 ? 'Back to Phrasal Verbs'
                 : view.sourceId === 'oneword'
                 ? 'Back to One Word Substitution'
+                : view.sourceId === 'bagdhara'
+                ? 'Back to বাগধারা'
                 : view.sourceId === 'ekkothay'
                 ? 'Back to এক কথায় প্রকাশ'
                 : view.sourceId === 'biporit'
@@ -536,6 +552,8 @@ export const App: React.FC = () => {
                         navigateTo({ type: 'letter_hub', sourceId: 'groupverbs', letter: gvLetterMeta.letter });
                       } else if (owsGenreMeta) {
                         navigateTo({ type: 'letter_hub', sourceId: 'oneword', letter: owsGenreMeta.genreId });
+                      } else if (bagBucketMeta) {
+                        navigateTo({ type: 'letter_hub', sourceId: 'bagdhara', letter: bagBucketMeta.bucketId });
                       } else if (ekBucketMeta) {
                         navigateTo({ type: 'letter_hub', sourceId: 'ekkothay', letter: ekBucketMeta.bucketId });
                       } else if (bipBucketMeta) {

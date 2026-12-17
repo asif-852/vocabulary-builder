@@ -72,6 +72,13 @@ import {
   EkkothayBucketMeta,
   EkkothaySetMeta
 } from './ekkothayMeta';
+import {
+  BAGDHARA_BUCKETS_META,
+  BAGDHARA_SETS_META,
+  BAGDHARA_TOTAL_WORDS,
+  BagdharaBucketMeta,
+  BagdharaSetMeta
+} from './bagdharaMeta';
 
 export interface SourceInfo {
   id: VocabSourceId;
@@ -105,7 +112,7 @@ export interface BanglaSidebarItem {
 }
 
 export const BANGLA_SIDEBAR_ITEMS: BanglaSidebarItem[] = [
-  { id: 'bagdhara', titleBn: 'বাগধারা', ready: false },
+  { id: 'bagdhara', titleBn: 'বাগধারা', ready: true, sourceId: 'bagdhara' },
   { id: 'ekkothay', titleBn: 'এক কথায় প্রকাশ', ready: true, sourceId: 'ekkothay' },
   { id: 'somarthok', titleBn: 'সমার্থক শব্দ', ready: true, sourceId: 'somarthok' },
   { id: 'biporit', titleBn: 'বিপরীত শব্দ', ready: true, sourceId: 'biporit' },
@@ -131,6 +138,10 @@ export function isOneWordSource(sourceId: VocabSourceId): boolean {
   return sourceId === 'oneword';
 }
 
+export function isBagdharaSource(sourceId: VocabSourceId): boolean {
+  return sourceId === 'bagdhara';
+}
+
 export function isEkkothaySource(sourceId: VocabSourceId): boolean {
   return sourceId === 'ekkothay';
 }
@@ -153,6 +164,7 @@ export function isSomarthokSource(sourceId: VocabSourceId): boolean {
 
 export function isBanglaSource(sourceId: VocabSourceId): boolean {
   return (
+    sourceId === 'bagdhara' ||
     sourceId === 'ekkothay' ||
     sourceId === 'biporit' ||
     sourceId === 'shobdartho' ||
@@ -249,6 +261,16 @@ export const SOURCES_INFO: Record<VocabSourceId, SourceInfo> = {
     lastSetWords: ONEWORD_SETS_META[ONEWORD_SETS_META.length - 1]?.wordCount ?? 0,
     description: 'Thematic single-word substitutions'
   },
+  bagdhara: {
+    id: 'bagdhara',
+    title: 'বাগধারা',
+    shortTitle: 'বাগধারা',
+    totalWords: BAGDHARA_TOTAL_WORDS,
+    totalSets: BAGDHARA_SETS_META.length,
+    wordsPerSet: 25,
+    lastSetWords: BAGDHARA_SETS_META[BAGDHARA_SETS_META.length - 1]?.wordCount ?? 0,
+    description: 'Essential & insightful Bengali idioms'
+  },
   ekkothay: {
     id: 'ekkothay',
     title: 'এক কথায় প্রকাশ',
@@ -307,6 +329,7 @@ function formatWordId(sourceId: VocabSourceId, indexInSource: number): string {
     sourceId === 'prepositions' ||
     sourceId === 'groupverbs' ||
     sourceId === 'oneword' ||
+    sourceId === 'bagdhara' ||
     sourceId === 'ekkothay' ||
     sourceId === 'biporit' ||
     sourceId === 'shobdartho' ||
@@ -441,6 +464,27 @@ export function getSomarthokBucketWordIds(bucketId: string): string[] {
   return meta.sets.flatMap(s => s.wordIds);
 }
 
+export function getBagdharaBucketMeta(bucketId: string): BagdharaBucketMeta | undefined {
+  return BAGDHARA_BUCKETS_META.find(b => b.bucketId === bucketId);
+}
+
+export function getBagdharaSetMeta(setNumber: number): BagdharaSetMeta | undefined {
+  return BAGDHARA_SETS_META.find(s => s.setNumber === setNumber);
+}
+
+export function getBagdharaBucketWordIds(bucketId: string): string[] {
+  const meta = getBagdharaBucketMeta(bucketId);
+  if (!meta) return [];
+  return meta.tiers.flatMap(t => t.sets.flatMap(s => s.wordIds));
+}
+
+export function getBagdharaTierWordIds(bucketId: string, tier: IdiomTier): string[] {
+  const meta = getBagdharaBucketMeta(bucketId);
+  const tMeta = meta?.tiers.find(t => t.tier === tier);
+  if (!tMeta) return [];
+  return tMeta.sets.flatMap(s => s.wordIds);
+}
+
 export function getEkkothayBucketMeta(bucketId: string): EkkothayBucketMeta | undefined {
   return EKKOTHAY_BUCKETS_META.find(b => b.bucketId === bucketId);
 }
@@ -546,6 +590,16 @@ export function formatSourceSetLabel(sourceId: VocabSourceId, setNumber: number,
     if (!bucketMeta) return `Set ${setNumber}`;
     return `${bucketMeta.displayLabel} | Set ${setMeta.bucketSetNumber}`;
   }
+  if (sourceId === 'bagdhara') {
+    const setMeta = getBagdharaSetMeta(setNumber);
+    if (!setMeta) return `Set ${setNumber}`;
+    const bucketMeta = getBagdharaBucketMeta(setMeta.bucketId);
+    if (!bucketMeta) return `Set ${setNumber}`;
+    if (bucketMeta.totalTiers === 1) {
+      return `${bucketMeta.displayLabel} | Set ${setMeta.tierSetNumber}`;
+    }
+    return `${bucketMeta.displayLabel} | Tier ${setMeta.tier} | Set ${setMeta.tierSetNumber}`;
+  }
   if (sourceId === 'ekkothay') {
     const setMeta = getEkkothaySetMeta(setNumber);
     if (!setMeta) return `Set ${setNumber}`;
@@ -647,6 +701,17 @@ export function getSetWordRange(sourceId: VocabSourceId, setNumber: number): Voc
   }
   if (sourceId === 'somarthok') {
     const meta = getSomarthokSetMeta(setNumber);
+    if (!meta) return { sourceId, setNumber, wordCount: 0, startWordIndex: 0, endWordIndex: 0 };
+    return {
+      sourceId,
+      setNumber,
+      wordCount: meta.wordCount,
+      startWordIndex: meta.startWordIndex,
+      endWordIndex: meta.endWordIndex
+    };
+  }
+  if (sourceId === 'bagdhara') {
+    const meta = getBagdharaSetMeta(setNumber);
     if (!meta) return { sourceId, setNumber, wordCount: 0, startWordIndex: 0, endWordIndex: 0 };
     return {
       sourceId,
@@ -760,6 +825,15 @@ export function getSourceSetsMeta(sourceId: VocabSourceId): VocabSetMeta[] {
       endWordIndex: m.endWordIndex
     }));
   }
+  if (sourceId === 'bagdhara') {
+    return BAGDHARA_SETS_META.map(m => ({
+      sourceId,
+      setNumber: m.setNumber,
+      wordCount: m.wordCount,
+      startWordIndex: m.startWordIndex,
+      endWordIndex: m.endWordIndex
+    }));
+  }
   if (sourceId === 'ekkothay') {
     return EKKOTHAY_SETS_META.map(m => ({
       sourceId,
@@ -806,6 +880,9 @@ export function getSetWordIds(sourceId: VocabSourceId, setNumber: number): strin
   if (sourceId === 'somarthok') {
     return getSomarthokSetMeta(setNumber)?.wordIds ?? [];
   }
+  if (sourceId === 'bagdhara') {
+    return getBagdharaSetMeta(setNumber)?.wordIds ?? [];
+  }
   if (sourceId === 'ekkothay') {
     return getEkkothaySetMeta(setNumber)?.wordIds ?? [];
   }
@@ -846,6 +923,9 @@ export function getSourceWordIds(sourceId: VocabSourceId): string[] {
   }
   if (sourceId === 'somarthok') {
     return SOMARTHOK_SETS_META.flatMap(s => s.wordIds);
+  }
+  if (sourceId === 'bagdhara') {
+    return BAGDHARA_SETS_META.flatMap(s => s.wordIds);
   }
   if (sourceId === 'ekkothay') {
     return EKKOTHAY_SETS_META.flatMap(s => s.wordIds);

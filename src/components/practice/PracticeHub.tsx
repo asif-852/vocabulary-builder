@@ -13,6 +13,7 @@ import {
   isGroupVerbSource,
   isOneWordSource,
   isBanglaSource,
+  isBagdharaSource,
   isEkkothaySource,
   isBiporitSource,
   isShobdarthoSource,
@@ -55,6 +56,7 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
   const isPrep = isPrepositionSource(sourceId);
   const isGroupVerb = isGroupVerbSource(sourceId);
   const isOneWord = isOneWordSource(sourceId);
+  const isBagdhara = isBagdharaSource(sourceId);
   const isEkkothay = isEkkothaySource(sourceId);
   const isBiporit = isBiporitSource(sourceId);
   const isShobdartho = isShobdarthoSource(sourceId);
@@ -66,8 +68,8 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
   const foreignMeta = sourceId === 'foreign' ? getForeignSetMeta(setNumber) : undefined;
   const gvQuestionCount = isGroupVerb && !isFav ? (getGroupVerbSetMeta(setNumber)?.questionCount ?? wordCount) : wordCount;
   const somarthokQuestionCount = isSomarthok && !isFav ? (getSomarthokSetMeta(setNumber)?.questionCount ?? wordCount) : wordCount;
-  const singularNoun = isPhrase ? 'phrase' : isBiporit || isSomoccharito ? 'pair' : isPrep || isGroupVerb || isOneWord || isEkkothay ? 'entry' : 'word';
-  const pluralNoun = isPhrase ? 'phrases' : isBiporit || isSomoccharito ? 'pairs' : isPrep || isGroupVerb || isOneWord || isEkkothay ? 'entries' : 'words';
+  const singularNoun = isPhrase ? 'phrase' : isBiporit || isSomoccharito ? 'pair' : isPrep || isGroupVerb || isOneWord || isBagdhara || isEkkothay ? 'entry' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : isBiporit || isSomoccharito ? 'pairs' : isPrep || isGroupVerb || isOneWord || isBagdhara || isEkkothay ? 'entries' : 'words';
   const [sourceLoadedTick, setSourceLoadedTick] = useState(0);
 
   useEffect(() => {
@@ -141,8 +143,10 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
     },
     {
       id: 'bangla_mcq',
-      title: isEkkothay ? 'One-Word MCQ' : isBiporit ? 'Antonyms MCQ' : isShobdartho ? 'Word Meaning MCQ' : isSomarthok ? 'Synonyms MCQ' : 'Confusable Pairs MCQ',
-      description: isEkkothay
+      title: isBagdhara ? 'Idioms MCQ' : isEkkothay ? 'One-Word MCQ' : isBiporit ? 'Antonyms MCQ' : isShobdartho ? 'Word Meaning MCQ' : isSomarthok ? 'Synonyms MCQ' : 'Confusable Pairs MCQ',
+      description: isBagdhara
+        ? 'Choose the exact meaning of Bengali idioms across exam-style MCQs.'
+        : isEkkothay
         ? 'Choose the exact Bengali one-word expression for each phrase across exam-style MCQs.'
         : isBiporit
         ? 'Choose the exact antonym of Bengali words across exam-style MCQs.'
@@ -227,6 +231,8 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
               : isGroupVerb
               ? `${gvQuestionCount} question${gvQuestionCount === 1 ? '' : 's'}`
               : isOneWord
+              ? `${wordCount} question${wordCount === 1 ? '' : 's'}`
+              : isBagdhara
               ? `${wordCount} question${wordCount === 1 ? '' : 's'}`
               : isEkkothay
               ? `${wordCount} question${wordCount === 1 ? '' : 's'}`

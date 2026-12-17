@@ -1,6 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import { SentenceCompletionQuestion, VocabSourceId, VocabWord } from '../../data/vocabSchema';
-import { getWordSentenceQuestions, isBiporitSource, isEkkothaySource, isShobdarthoSource, isSomarthokSource } from '../../data/catalog';
+import { getWordSentenceQuestions, isBagdharaSource, isBiporitSource, isEkkothaySource, isShobdarthoSource, isSomarthokSource } from '../../data/catalog';
 import { useSetWords } from '../../hooks/useSetWords';
 import type { FavouritesApi } from '../../hooks/useFavourites';
 import { DataLoadState } from '../DataLoadState';
@@ -62,6 +62,7 @@ export const BanglaQuizMode: React.FC<BanglaQuizModeProps> = ({
     );
   }
 
+  const isBagdhara = isBagdharaSource(sourceId);
   const isEkkothay = isEkkothaySource(sourceId);
   const isBiporit = isBiporitSource(sourceId);
   const isShobdartho = isShobdarthoSource(sourceId);
@@ -71,7 +72,7 @@ export const BanglaQuizMode: React.FC<BanglaQuizModeProps> = ({
     return (
       <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
         <p style={{ color: 'var(--text-secondary)', marginBottom: '12px' }}>
-          {isEkkothay ? 'No entries in this set.' : isShobdartho || isSomarthok ? 'No words in this set.' : 'No pairs in this set.'}
+          {isBagdhara || isEkkothay ? 'No entries in this set.' : isShobdartho || isSomarthok ? 'No words in this set.' : 'No pairs in this set.'}
         </p>
         <button onClick={onBackToHub} className="pill-button">{fullBackLabel}</button>
       </div>
@@ -102,6 +103,7 @@ const BanglaQuizContent: React.FC<{
 }> = ({ sourceId, setLabel, favourites, isFavouritesSet, returnsToSet, onBackToHub, words }) => {
   const topBackLabel = returnsToSet ? 'Back to Set' : 'Practice Modes';
   const fullBackLabel = returnsToSet ? 'Back to Set' : 'Back to Practice Modes';
+  const isBagdhara = isBagdharaSource(sourceId);
   const isEkkothay = isEkkothaySource(sourceId);
   const isBiporit = isBiporitSource(sourceId);
   const isShobdartho = isShobdarthoSource(sourceId);
@@ -239,7 +241,7 @@ const BanglaQuizContent: React.FC<{
             <MissedWordsPanel
               missedWords={missedWords}
               favourites={favourites}
-              pluralLabel={isEkkothay ? 'Entries' : isShobdartho || isSomarthok ? 'Words' : 'Pairs'}
+              pluralLabel={isBagdhara || isEkkothay ? 'Entries' : isShobdartho || isSomarthok ? 'Words' : 'Pairs'}
             />
           )}
         </div>
@@ -278,7 +280,7 @@ const BanglaQuizContent: React.FC<{
         </button>
 
         <div className="practice-top-title">
-          <span className="bangla-text">{setLabel}</span> | {isEkkothay ? 'One-Word MCQ' : isBiporit ? 'Antonyms MCQ' : isShobdartho ? 'Word Meaning MCQ' : isSomarthok ? 'Synonyms MCQ' : 'Confusable Pairs MCQ'}
+          <span className="bangla-text">{setLabel}</span> | {isBagdhara ? 'Idioms MCQ' : isEkkothay ? 'One-Word MCQ' : isBiporit ? 'Antonyms MCQ' : isShobdartho ? 'Word Meaning MCQ' : isSomarthok ? 'Synonyms MCQ' : 'Confusable Pairs MCQ'}
         </div>
 
         <div className="practice-top-score">
@@ -295,7 +297,7 @@ const BanglaQuizContent: React.FC<{
       <div className="practice-card">
         <div>
           <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', textTransform: 'uppercase', fontWeight: 600 }}>
-            {isEkkothay ? 'Choose the exact one-word expression:' : isBiporit ? 'Choose the exact antonym:' : isSomarthok ? 'Choose the correct answer:' : 'Choose the correct meaning:'}
+            {isEkkothay ? 'Choose the exact one-word expression:' : isBiporit ? 'Choose the exact antonym:' : isBagdhara || isSomarthok ? 'Choose the correct answer:' : 'Choose the correct meaning:'}
           </div>
           <div
             className="bangla-text"
@@ -517,6 +519,24 @@ const BanglaQuizContent: React.FC<{
                       {currentWord.word}
                     </span>
                   </div>
+                </div>
+              </div>
+            ) : isBagdhara ? (
+              <div className="bag-row-grid" style={{ borderTop: '1px solid #e2e8f0', paddingTop: '10px' }}>
+                <div className="bag-head-col" style={{ borderRightColor: '#e2e8f0' }}>
+                  <div className="bn-headword-sm bangla-text" style={{ fontSize: '1.08rem' }}>
+                    {currentWord.word}
+                  </div>
+                </div>
+                <div className="bag-meaning-col">
+                  <div className="bn-meaning-sm bangla-text" style={{ fontSize: '0.96rem' }}>
+                    {currentWord.meaningBn}
+                  </div>
+                  {currentWord.examples[0]?.bn && (
+                    <div className="bn-example-line bangla-text" style={{ fontSize: '0.88rem' }}>
+                      <span className="bn-example-tag">প্রয়োগ:</span> {currentWord.examples[0].bn}
+                    </div>
+                  )}
                 </div>
               </div>
             ) : (

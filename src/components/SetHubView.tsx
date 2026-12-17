@@ -14,6 +14,7 @@ import {
   isPhraseSource,
   isPrepositionSource,
   isBanglaSource,
+  isBagdharaSource,
   isEkkothaySource,
   isBiporitSource,
   isShobdarthoSource,
@@ -58,6 +59,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
   const isPrep = isPrepositionSource(sourceId);
   const isGroupVerb = isGroupVerbSource(sourceId);
   const isOneWord = isOneWordSource(sourceId);
+  const isBagdhara = isBagdharaSource(sourceId);
   const isEkkothay = isEkkothaySource(sourceId);
   const isBiporit = isBiporitSource(sourceId);
   const isShobdartho = isShobdarthoSource(sourceId);
@@ -77,8 +79,8 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
   const displayedWordCount = loading ? expectedWordCount : setWords.length;
   const setProgress = progress.getSetProgress(sourceId, setNumber);
   const backLabel = customBackLabel ?? (isFavouritesSet ? 'Back to Favourites' : 'Back to Set List');
-  const singularNoun = isPhrase ? 'phrase' : isBiporit || isSomoccharito ? 'pair' : isPrep || isGroupVerb || isOneWord || isEkkothay ? 'entry' : 'word';
-  const pluralNoun = isPhrase ? 'phrases' : isBiporit || isSomoccharito ? 'pairs' : isPrep || isGroupVerb || isOneWord || isEkkothay ? 'entries' : 'words';
+  const singularNoun = isPhrase ? 'phrase' : isBiporit || isSomoccharito ? 'pair' : isPrep || isGroupVerb || isOneWord || isBagdhara || isEkkothay ? 'entry' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : isBiporit || isSomoccharito ? 'pairs' : isPrep || isGroupVerb || isOneWord || isBagdhara || isEkkothay ? 'entries' : 'words';
   const foreignMeta = sourceId === 'foreign' ? getForeignSetMeta(setNumber) : undefined;
   const setSubtitle = isFavouritesSet
     ? `${displayedWordCount} ${displayedWordCount === 1 ? singularNoun : pluralNoun} · sorted ${isBangla ? 'alphabetically' : 'A–Z'}`
@@ -295,6 +297,8 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
                 ? 'Learn phrasal verbs with primary Bengali and English meanings, demo sentences, and additional usages.'
                 : isOneWord
                 ? 'Learn substitutions in clustered 5-entry cards with active-recall word and meaning toggles.'
+                : isBagdhara
+                ? 'Study 5-entry idiom batch cards with active-recall meaning reveals and usage sentence toggle.'
                 : isEkkothay
                 ? 'Study 5-entry thematic batch cards with active-recall one-word reveals.'
                 : isBiporit
@@ -359,6 +363,8 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
                 ? 'Complete each sentence with the right particle or phrasal verb from 4 options, covering every sense.'
                 : isOneWord
                 ? 'Choose the exact one-word substitution for each expression from 4 exam-style options.'
+                : isBagdhara
+                ? 'Choose the exact meaning of each Bengali idiom from 4 exam-style options.'
                 : isEkkothay
                 ? 'Choose the exact Bengali one-word expression for each phrase from 4 exam-style options.'
                 : isBiporit
@@ -419,7 +425,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
             </div>
           )}
           <div style={{ fontSize: '0.85rem', fontWeight: 600, color: 'var(--text-muted)', marginBottom: '8px' }}>
-            {isPhrase ? 'Phrases' : isBiporit || isSomoccharito ? 'Pairs' : isPrep || isGroupVerb || isOneWord || isEkkothay ? 'Entries' : 'Words'} in{' '}
+            {isPhrase ? 'Phrases' : isBiporit || isSomoccharito ? 'Pairs' : isPrep || isGroupVerb || isOneWord || isBagdhara || isEkkothay ? 'Entries' : 'Words'} in{' '}
             <span className={isBangla ? 'bangla-text' : undefined}>{setLabel}</span> ({displayedWordCount}){isFavouritesSet ? ' · tap ★ to remove' : ''}:
           </div>
           {loading ? (

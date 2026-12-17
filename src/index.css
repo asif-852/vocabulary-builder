@@ -2778,5 +2778,58 @@ button {
   }
 }
 
+/* ================================
+   BANGLA BAGDHARA STUDY CARD
+   ================================ */
+.bag-row-grid {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(175px, 36%) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.bag-head-col {
+  min-width: 0;
+  padding-right: 12px;
+  border-right: 1px solid #f1f5f9;
+}
+
+.bag-meaning-col {
+  min-width: 0;
+}
+
+.bn-example-line {
+  margin-top: 4px;
+  font-size: 0.92rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.bn-example-tag {
+  font-weight: 400;
+  color: #475569;
+}
+
+@media (max-width: 640px) {
+  .bag-row-grid {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+
+  .bag-head-col {
+    padding-right: 0;
+    border-right: none;
+  }
+
+  .bn-example-line {
+    font-size: 0.86rem;
+  }
+}
+
+
 
 

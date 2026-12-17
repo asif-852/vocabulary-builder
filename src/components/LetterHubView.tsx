@@ -9,6 +9,8 @@ import {
   getOneWordGenreWordIds,
   getPrepositionLetterMeta,
   getPrepositionLetterWordIds,
+  getBagdharaBucketMeta,
+  getBagdharaBucketWordIds,
   getEkkothayBucketMeta,
   getEkkothayBucketWordIds,
   getBiporitBucketMeta,
@@ -25,7 +27,7 @@ import { clearSavedStudyIndices, useStudyProgress } from '../hooks/useStudyProgr
 import { ResetConfirmButton } from './ResetConfirmButton';
 
 interface LetterHubViewProps {
-  sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'ekkothay' | 'biporit' | 'shobdartho' | 'somarthok' | 'somoccharito';
+  sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'bagdhara' | 'ekkothay' | 'biporit' | 'shobdartho' | 'somarthok' | 'somoccharito';
   letter: string;
   progress: ReturnType<typeof useStudyProgress>;
   onBackToHome: () => void;
@@ -44,6 +46,7 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
   const isPrep = sourceId === 'prepositions';
   const isGroupVerb = sourceId === 'groupverbs';
   const isOneWord = sourceId === 'oneword';
+  const isBagdhara = sourceId === 'bagdhara';
   const isEkkothay = sourceId === 'ekkothay';
   const isBiporit = sourceId === 'biporit';
   const isShobdartho = sourceId === 'shobdartho';
@@ -55,6 +58,8 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
     ? 'Back to Phrasal Verbs'
     : isOneWord
     ? 'Back to One Word Substitution'
+    : isBagdhara
+    ? 'Back to বাগধারা'
     : isEkkothay
     ? 'Back to এক কথায় প্রকাশ'
     : isBiporit
@@ -66,6 +71,170 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
     : isSomoccharito
     ? 'Back to সমোচ্চারিত শব্দ'
     : 'Back to Idioms & Phrases';
+
+  if (isBagdhara) {
+    const meta = getBagdharaBucketMeta(letter);
+    if (!meta) {
+      return (
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
+          <div>
+            <button
+              type="button"
+              onClick={onBackToHome}
+              className="pill-button"
+              style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+            >
+              <ArrowLeft size={16} />
+              <span className="bangla-text">{backLabel}</span>
+            </button>
+          </div>
+          <div style={{
+            backgroundColor: '#ffffff',
+            border: '1px solid var(--border-color)',
+            borderRadius: 'var(--radius-lg)',
+            padding: '28px 24px',
+            textAlign: 'center',
+            color: 'var(--text-secondary)'
+          }}>
+            Group not found.
+          </div>
+        </div>
+      );
+    }
+
+    const bucketWordIds = getBagdharaBucketWordIds(meta.bucketId);
+    const bucketProg = progress.getIdsProgress(bucketWordIds);
+
+    return (
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '22px' }}>
+        <div>
+          <button
+            type="button"
+            onClick={onBackToHome}
+            className="pill-button"
+            style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+          >
+            <ArrowLeft size={16} />
+            <span className="bangla-text">{backLabel}</span>
+          </button>
+        </div>
+
+        {/* Bucket Header & Progress Card */}
+        <div className="hub-header-card">
+          <div>
+            <div className="hub-card-eyebrow bangla-text">
+              বাগধারা
+            </div>
+            <div className="hub-title-row">
+              <h2 className="hub-card-title bangla-text">
+                বর্ণগুচ্ছ: {meta.displayLabel}
+              </h2>
+              <ResetConfirmButton
+                disabled={bucketProg.studiedCount === 0}
+                confirmTitle="Reset group progress?"
+                disabledTitle="No study progress to reset in this group"
+                enabledTitle="Reset study progress for this group"
+                resetKey={`bagdhara_${meta.bucketId}`}
+                onConfirm={() => {
+                  progress.resetIdsProgress(bucketWordIds);
+                  clearSavedStudyIndices('bagdhara', meta.tiers.flatMap(t => t.sets.map(s => s.setNumber)));
+                }}
+              />
+            </div>
+          </div>
+
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.85rem', fontWeight: 500 }}>
+              <span style={{ color: 'var(--text-secondary)' }}>
+                Group Progress: <strong>{bucketProg.studiedCount}</strong> / {bucketProg.totalCount} entries
+              </span>
+              <span style={{ color: 'var(--accent-primary)', fontWeight: 600 }}>
+                {bucketProg.percentage}%
+              </span>
+            </div>
+            <div className="progress-bar-track">
+              <div
+                className="progress-bar-fill"
+                style={{
+                  width: `${bucketProg.percentage}%`,
+                  backgroundColor: bucketProg.status === 'completed' ? 'var(--success)' : 'var(--accent-primary)'
+                }}
+              />
+            </div>
+          </div>
+        </div>
+
+        {/* Tiers & Card-Aligned Sets */}
+        {meta.tiers.map(t => (
+          <section key={t.tier} style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+            <h3 className="hub-section-title">
+              Tier {t.tier} | {t.description}
+            </h3>
+
+            <div className="home-set-grid">
+              {t.sets.map(s => {
+                const setProg = progress.getSetProgress('bagdhara', s.setNumber);
+                return (
+                  <div
+                    key={s.setNumber}
+                    className="card-hover-accent"
+                    onClick={() => onSelectSet(s.setNumber)}
+                    onMouseEnter={() => prefetchSourceWords('bagdhara')}
+                    onTouchStart={() => prefetchSourceWords('bagdhara')}
+                    style={{
+                      backgroundColor: '#ffffff',
+                      border: setProg.status === 'completed'
+                        ? '1px solid #86efac'
+                        : '1px solid var(--border-color)',
+                      borderRadius: 'var(--radius-md)',
+                      padding: '14px 12px',
+                      cursor: 'pointer',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: '8px',
+                      transition: 'border-color 0.15s ease, transform 0.15s ease',
+                      boxShadow: 'var(--shadow-sm)'
+                    }}
+                  >
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+                      <span style={{ fontWeight: 700, fontSize: '0.95rem', color: 'var(--text-primary)' }}>
+                        Set {s.tierSetNumber}
+                      </span>
+                      {setProg.status === 'completed' && (
+                        <CheckCircle2 size={16} color="var(--success)" />
+                      )}
+                    </div>
+
+                    <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                      {s.wordCount} {s.wordCount === 1 ? 'entry' : 'entries'} · {s.cardCount} {s.cardCount === 1 ? 'card' : 'cards'}
+                    </div>
+
+                    <div>
+                      {setProg.status === 'completed' && (
+                        <span className="status-badge completed">
+                          Completed ({setProg.studiedCount}/{setProg.totalCount})
+                        </span>
+                      )}
+                      {setProg.status === 'in_progress' && (
+                        <span className="status-badge in-progress">
+                          In progress ({setProg.studiedCount}/{setProg.totalCount})
+                        </span>
+                      )}
+                      {setProg.status === 'not_started' && (
+                        <span className="status-badge not-started">
+                          Not started ({s.wordCount})
+                        </span>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        ))}
+      </div>
+    );
+  }
 
   if (isEkkothay || isBiporit || isShobdartho || isSomarthok || isSomoccharito) {
     const meta = isEkkothay

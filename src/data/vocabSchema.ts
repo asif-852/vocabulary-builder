@@ -17,6 +17,7 @@ export type VocabSourceId =
   | 'prepositions'
   | 'groupverbs'
   | 'oneword'
+  | 'bagdhara'
   | 'ekkothay'
   | 'biporit'
   | 'shobdartho'

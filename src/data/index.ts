@@ -16,6 +16,7 @@ import foreignUrl from './foreign.json?url';
 import prepositionsUrl from './prepositions.json?url';
 import groupverbsUrl from './groupverbs.json?url';
 import onewordUrl from './oneword.json?url';
+import bagdharaUrl from './bagdhara.json?url';
 import ekkothayUrl from './ekkothay.json?url';
 import biporitUrl from './biporit.json?url';
 import shobdarthoUrl from './shobdartho.json?url';
@@ -33,6 +34,7 @@ const SOURCE_URLS: Record<VocabSourceId, string> = {
   prepositions: prepositionsUrl,
   groupverbs: groupverbsUrl,
   oneword: onewordUrl,
+  bagdhara: bagdharaUrl,
   ekkothay: ekkothayUrl,
   biporit: biporitUrl,
   shobdartho: shobdarthoUrl,
@@ -49,6 +51,7 @@ const ALL_SOURCES: VocabSourceId[] = [
   'prepositions',
   'groupverbs',
   'oneword',
+  'bagdhara',
   'ekkothay',
   'biporit',
   'shobdartho',

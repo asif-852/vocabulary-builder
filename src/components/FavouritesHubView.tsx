@@ -9,6 +9,7 @@ import {
   isPhraseSource,
   isPrepositionSource,
   isBanglaSource,
+  isBagdharaSource,
   isEkkothaySource,
   isBiporitSource,
   isShobdarthoSource,
@@ -42,6 +43,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
   const isPrep = isPrepositionSource(sourceId);
   const isGroupVerb = isGroupVerbSource(sourceId);
   const isOneWord = isOneWordSource(sourceId);
+  const isBagdhara = isBagdharaSource(sourceId);
   const isEkkothay = isEkkothaySource(sourceId);
   const isBiporit = isBiporitSource(sourceId);
   const isShobdartho = isShobdarthoSource(sourceId);
@@ -59,7 +61,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
       ? 'Favourite Phrasal Verbs'
       : sourceId === 'oneword'
       ? 'Favourite Substitutions'
-      : sourceId === 'ekkothay'
+      : sourceId === 'bagdhara' || sourceId === 'ekkothay'
       ? 'Favourite Entries'
       : sourceId === 'biporit' || sourceId === 'somoccharito'
       ? 'Favourite Pairs'
@@ -72,6 +74,8 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
     ? 'Back to Phrasal Verbs'
     : isOneWord
     ? 'Back to One Word Substitution'
+    : isBagdhara
+    ? 'Back to বাগধারা'
     : isEkkothay
     ? 'Back to এক কথায় প্রকাশ'
     : isBiporit
@@ -83,8 +87,8 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
     : isSomoccharito
     ? 'Back to সমোচ্চারিত শব্দ'
     : 'Back to Set List';
-  const singularNoun = isPhrase ? 'phrase' : isBiporit || isSomoccharito ? 'pair' : isPrep || isGroupVerb || isOneWord || isEkkothay ? 'entry' : 'word';
-  const pluralNoun = isPhrase ? 'phrases' : isBiporit || isSomoccharito ? 'pairs' : isPrep || isGroupVerb || isOneWord || isEkkothay ? 'entries' : 'words';
+  const singularNoun = isPhrase ? 'phrase' : isBiporit || isSomoccharito ? 'pair' : isPrep || isGroupVerb || isOneWord || isBagdhara || isEkkothay ? 'entry' : 'word';
+  const pluralNoun = isPhrase ? 'phrases' : isBiporit || isSomoccharito ? 'pairs' : isPrep || isGroupVerb || isOneWord || isBagdhara || isEkkothay ? 'entries' : 'words';
   const favIds = favourites.getSourceFavouriteIds(sourceId);
   const count = favIds.length;
   const setCount = getFavouriteSetCount(count);

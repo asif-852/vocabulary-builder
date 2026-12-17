@@ -8,6 +8,7 @@ import {
   getIdiomLetterWordIds,
   getOneWordGenreWordIds,
   getPrepositionLetterWordIds,
+  getBagdharaBucketWordIds,
   getEkkothayBucketWordIds,
   getBiporitBucketWordIds,
   getShobdarthoBucketWordIds,
@@ -24,6 +25,7 @@ import {
 import { PREPOSITIONS_LETTERS_META } from '../data/prepositionsMeta';
 import { GROUPVERBS_LETTERS_META } from '../data/groupVerbsMeta';
 import { ONEWORD_GENRES_META } from '../data/oneWordMeta';
+import { BAGDHARA_BUCKETS_META } from '../data/bagdharaMeta';
 import { EKKOTHAY_BUCKETS_META } from '../data/ekkothayMeta';
 import { BIPORIT_BUCKETS_META } from '../data/biporitMeta';
 import { SHOBDARTHO_BUCKETS_META } from '../data/shobdarthoMeta';
@@ -43,7 +45,7 @@ interface HomeViewProps {
   onSelectSource: (sourceId: VocabSourceId) => void;
   onSelectSet: (sourceId: VocabSourceId, setNumber: number) => void;
   onSelectLetter: (
-    sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'ekkothay' | 'biporit' | 'shobdartho' | 'somarthok' | 'somoccharito',
+    sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'bagdhara' | 'ekkothay' | 'biporit' | 'shobdartho' | 'somarthok' | 'somoccharito',
     letter: string
   ) => void;
   onOpenFavourites: (sourceId: VocabSourceId) => void;
@@ -153,6 +155,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
     activeTab === 'prepositions' ||
     activeTab === 'groupverbs' ||
     activeTab === 'oneword' ||
+    activeTab === 'bagdhara' ||
     activeTab === 'ekkothay' ||
     activeTab === 'biporit' ||
     activeTab === 'shobdartho' ||
@@ -379,7 +382,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   ? 'phrases'
                   : activeTab === 'biporit' || activeTab === 'somoccharito'
                   ? 'pairs'
-                  : activeTab === 'prepositions' || activeTab === 'groupverbs' || activeTab === 'oneword' || activeTab === 'ekkothay'
+                  : activeTab === 'prepositions' || activeTab === 'groupverbs' || activeTab === 'oneword' || activeTab === 'bagdhara' || activeTab === 'ekkothay'
                   ? 'entries'
                   : 'words'}
               </span>
@@ -893,6 +896,121 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     <Star size={15} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '2px' }} />
                     <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
                       Favourite Substitutions
+                    </span>
+                  </div>
+                  <div style={{ fontSize: '0.78rem', color: '#92400e' }}>
+                    {favCount > 0
+                      ? `${favCount} ${favCount === 1 ? 'entry' : 'entries'} · ${favSets} set${favSets === 1 ? '' : 's'}`
+                      : 'No entries yet · Tap ☆ on a row'}
+                  </div>
+                </div>
+              </div>
+            );
+          })()
+        ) : activeTab === 'bagdhara' ? (
+          (() => {
+            const favCount = favourites.getFavouriteCount('bagdhara');
+            const favSets = getFavouriteSetCount(favCount);
+
+            return (
+              <div className="home-genre-grid">
+                {BAGDHARA_BUCKETS_META.map(b => {
+                  const bucketWordIds = getBagdharaBucketWordIds(b.bucketId);
+                  const bucketProg = progress.getIdsProgress(bucketWordIds);
+
+                  return (
+                    <div
+                      className="card-hover-accent"
+                      key={b.bucketId}
+                      onClick={() => onSelectLetter('bagdhara', b.bucketId)}
+                      onMouseEnter={warmSource}
+                      onTouchStart={warmSource}
+                      style={{
+                        backgroundColor: '#ffffff',
+                        border: bucketProg.status === 'completed'
+                          ? '1px solid #86efac'
+                          : '1px solid var(--border-color)',
+                        borderRadius: 'var(--radius-md)',
+                        padding: '14px 12px',
+                        cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '8px',
+                        transition: 'border-color 0.15s ease, transform 0.15s ease',
+                        boxShadow: 'var(--shadow-sm)',
+                        minWidth: 0
+                      }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '6px' }}>
+                        <span style={{
+                          fontSize: '0.7rem',
+                          fontWeight: 700,
+                          textTransform: 'uppercase',
+                          letterSpacing: '0.05em',
+                          color: 'var(--text-muted)'
+                        }}>
+                          Group {b.order}
+                        </span>
+                        {bucketProg.status === 'completed' && (
+                          <CheckCircle2 size={16} color="var(--success)" />
+                        )}
+                      </div>
+
+                      <div
+                        className="bangla-text"
+                        style={{ fontWeight: 700, fontSize: '1.16rem', color: 'var(--text-primary)', lineHeight: 1.35 }}
+                      >
+                        {b.displayLabel}
+                      </div>
+
+                      <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)' }}>
+                        {b.totalWords} entries · {b.totalTiers} tiers · {b.totalSets} sets
+                      </div>
+
+                      <div style={{ marginTop: 'auto' }}>
+                        {bucketProg.status === 'completed' && (
+                          <span className="status-badge completed">
+                            Completed ({bucketProg.studiedCount}/{bucketProg.totalCount})
+                          </span>
+                        )}
+                        {bucketProg.status === 'in_progress' && (
+                          <span className="status-badge in-progress">
+                            In progress ({bucketProg.studiedCount}/{bucketProg.totalCount})
+                          </span>
+                        )}
+                        {bucketProg.status === 'not_started' && (
+                          <span className="status-badge not-started">
+                            Not started ({b.totalWords})
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })}
+
+                <div
+                  className="card-hover-fav"
+                  onClick={() => onOpenFavourites('bagdhara')}
+                  style={{
+                    backgroundColor: '#fffbeb',
+                    border: '1px solid #fcd34d',
+                    borderRadius: 'var(--radius-md)',
+                    padding: '14px 12px',
+                    cursor: 'pointer',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '8px',
+                    transition: 'border-color 0.15s ease, transform 0.15s ease',
+                    boxShadow: 'var(--shadow-sm)',
+                    minWidth: 0
+                  }}
+                  onMouseEnter={warmSource}
+                  onTouchStart={warmSource}
+                >
+                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '6px' }}>
+                    <Star size={15} fill="#f59e0b" color="#f59e0b" style={{ flexShrink: 0, marginTop: '2px' }} />
+                    <span style={{ fontWeight: 700, fontSize: '0.95rem', color: '#92400e' }}>
+                      Favourite Entries
                     </span>
                   </div>
                   <div style={{ fontSize: '0.78rem', color: '#92400e' }}>

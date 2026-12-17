@@ -49,6 +49,7 @@
   - Appropriate Preposition: `python scripts/build_prepositions_catalog.py` & `python scripts/validate_prepositions_data.py`
   - Group Verbs: `python scripts/validate_group_verbs.py`, `python scripts/build_group_verbs_catalog.py`, and `python scripts/validate_group_verbs_app.py`
   - One Word Substitution: `python scripts/validate_one_word.py`, `python scripts/build_one_word_catalog.py`, and `python scripts/validate_one_word_app.py`
+  - Bagdhara: `python scripts/build_bagdhara_catalog.py` & `python scripts/validate_bagdhara.py`
   - Somoccharito Shobdo: `python scripts/build_somoccharito_catalog.py` & `python scripts/validate_somoccharito.py`
   - Ek Kothay Prokash: `python scripts/build_ekkothay_catalog.py` & `python scripts/validate_ekkothay.py`
   - Somarthok Shobdo: `python scripts/build_somarthok_catalog.py` & `python scripts/validate_somarthok.py`

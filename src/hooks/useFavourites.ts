@@ -40,6 +40,7 @@ export function useFavourites() {
       prepositions: [],
       groupverbs: [],
       oneword: [],
+      bagdhara: [],
       ekkothay: [],
       biporit: [],
       shobdartho: [],
