@@ -37,7 +37,7 @@
 ---
 
 ## 4. Content, Practice & Validation Standards
-- **Bengali Text**: Use clean standard Unicode Bengali (`\u0980`–`\u09FF`) with `.bangla-text` (Kalpurush font), zero Bijoy conversion artifacts, and no outer wrapping parentheses in `examples[*].bn` (`StudyView.tsx` adds parentheses automatically).
+- **Bengali Text**: Use clean standard Unicode Bengali (`\u0980`–`\u09FF`) with `.bangla-text` (Kalpurush font for UI and study cards; Tiro Bangla for Bangla practice cards via `.practice-card.is-bangla-exam`), zero Bijoy conversion artifacts, and no outer wrapping parentheses in `examples[*].bn` (`StudyView.tsx` adds parentheses automatically).
 - **Group Verbs & Prepositions Practice**:
   - Sentence Completion only (`4` options A–D, no per-option Bangla breakdown).
   - For Group Verbs MCQs, keep the inflected verb (and separable object where applicable) inside the sentence before `_____` and test only the particle(s)/preposition(s) in the 4 options (allow only minimal genuine non-particle exceptions, and preserve existing previous-exam items as-is).

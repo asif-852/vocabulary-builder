@@ -294,7 +294,7 @@ const BanglaQuizContent: React.FC<{
       </div>
 
       {/* Main Question Card */}
-      <div className="practice-card">
+      <div className="practice-card is-bangla-exam">
         <div>
           <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', textTransform: 'uppercase', fontWeight: 600 }}>
             {isEkkothay ? 'Choose the exact one-word expression:' : isBiporit ? 'Choose the exact antonym:' : isBagdhara || isSomarthok ? 'Choose the correct answer:' : 'Choose the correct meaning:'}
