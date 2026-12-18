@@ -3,17 +3,17 @@
     "letter": "E",
     "pattern": "Easy {{of}} (approach/access)",
     "partOfSpeech": "adjective",
-    "meaningBn": "সহজ, অনায়াস বা সহজগম্য",
+    "meaningBn": "সহজ, অনায়াস বা সহজগম্য",
     "meaningEn": "Simple or effortless to reach, approach, or understand.",
     "synonyms": ["accessible to"],
     "examples": [
       {
         "en": "Our college principal is approachable and easy of access.",
-        "bn": "আমাদের কলেজের অধ্যক্ষ খুবই মিশুক এবং সহজেই তাঁর সাক্ষাৎ পাওয়া যায়।"
+        "bn": "আমাদের কলেজের অধ্যক্ষ খুবই মিশুক এবং সহজেই তাঁর সাক্ষাৎ পাওয়া যায়।"
       },
       {
         "en": "The hill station is easy of approach along the newly paved road.",
-        "bn": "নতুন পাকা রাস্তা দিয়ে পাহাড়ি শহরটিতে সহজেই পৌঁছানো যায়।"
+        "bn": "নতুন পাকা রাস্তা দিয়ে পাহাড়ি শহরটিতে সহজেই পৌঁছানো যায়।"
       }
     ],
     "sentenceCompletion": {
@@ -49,17 +49,17 @@
     "letter": "E",
     "pattern": "Enamored {{of/with}} (sb/sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "প্রেমে পড়া বা কোনো কিছু খুব পছন্দ করা",
+    "meaningBn": "প্রেমে পড়া বা কোনো কিছু খুব পছন্দ করা",
     "meaningEn": "Filled with love, admiration, or fascination for someone or something.",
     "synonyms": ["captivated by", "charmed by"],
     "examples": [
       {
         "en": "The young traveler became enamored of the quiet coastal town.",
-        "bn": "তরুণ ভ্রমণকারী শান্ত উপকূলীয় শহরটির প্রেমে পড়ে গিয়েছিলেন।"
+        "bn": "তরুণ ভ্রমণকারী শান্ত উপকূলীয় শহরটির প্রেমে পড়ে গিয়েছিলেন।"
       },
       {
         "en": "Readers remain enamored with the poet's lyrical storytelling.",
-        "bn": "পাঠকেরা এখনো কবির ছন্দময় গল্প বলার ধরনে মুগ্ধ।"
+        "bn": "পাঠকেরা এখনো কবির ছন্দময় গল্প বলার ধরনে মুগ্ধ।"
       }
     ],
     "sentenceCompletion": {
@@ -78,11 +78,11 @@
     "examples": [
       {
         "en": "Reckless dishonesty always ends in regret and misery.",
-        "bn": "বেপরোয়া অসততার পরিণতি সর্বদা অনুশোচনা ও দুর্ভোগে শেষ হয়।"
+        "bn": "বেপরোয়া অসততার পরিণতি সর্বদা অনুশোচনা ও দুর্ভোগে শেষ হয়।"
       },
       {
         "en": "After ninety intense minutes, the match ended in a draw.",
-        "bn": "নব্বই মিনিটের তীব্র লড়াইয়ের পর ম্যাচটি ড্রয়ে শেষ হলো।"
+        "bn": "নব্বই মিনিটের তীব্র লড়াইয়ের পর ম্যাচটি ড্রয়ে শেষ হলো।"
       }
     ],
     "sentenceCompletion": {
@@ -105,7 +105,7 @@
       },
       {
         "en": "Human beings are endowed with the capacity for reason.",
-        "bn": "মানুষ যুক্তিবোধের ক্ষমতা নিয়ে জন্মগ্রহণ করেছে।"
+        "bn": "মানুষ যুক্তিবোধের ক্ষমতা নিয়ে জন্মগ্রহণ করেছে।"
       }
     ],
     "sentenceCompletion": {
@@ -118,18 +118,18 @@
     "letter": "E",
     "pattern": "Engaged {{in}} (work/sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কোনো কর্মে নিয়োজিত, নিযুক্ত বা নিমগ্ন",
+    "meaningBn": "কোনো কর্মে নিয়োজিত, নিযুক্ত বা নিমগ্ন",
     "meaningEn": "Actively busy with or involved in an activity or occupation.",
     "synonyms": ["absorbed in", "occupied in", "immersed in"],
     "relatedForms": ["Compare: Engaged to (sb)"],
     "examples": [
       {
         "en": "He is presently engaged in writing a textbook on algorithms.",
-        "bn": "তিনি বর্তমানে অ্যালগরিদম বিষয়ের একটি পাঠ্যবই লেখায় নিয়োজিত।"
+        "bn": "তিনি বর্তমানে অ্যালগরিদম বিষয়ের একটি পাঠ্যবই লেখায় নিয়োজিত।"
       },
       {
         "en": "Both departments are engaged in joint field research.",
-        "bn": "উভয় বিভাগই যৌথ মাঠ পর্যায়ের গবেষণায় যুক্ত রয়েছে।"
+        "bn": "উভয় বিভাগই যৌথ মাঠ পর্যায়ের গবেষণায় যুক্ত রয়েছে।"
       }
     ],
     "sentenceCompletion": {
@@ -149,11 +149,11 @@
     "examples": [
       {
         "en": "My cousin is engaged to a civil engineer from Khulna.",
-        "bn": "আমার চাচাতো বোনের সাথে খুলনার এক সিভিল ইঞ্জিনিয়ারের বাগদান হয়েছে।"
+        "bn": "আমার চাচাতো বোনের সাথে খুলনার এক সিভিল ইঞ্জিনিয়ারের বাগদান হয়েছে।"
       },
       {
         "en": "They were engaged to each other for a year before the wedding.",
-        "bn": "বিয়ের আগে এক বছর ধরে তাঁদের বাগদান সম্পন্ন হয়েছিল।"
+        "bn": "বিয়ের আগে এক বছর ধরে তাঁদের বাগদান সম্পন্ন হয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -166,17 +166,17 @@
     "letter": "E",
     "pattern": "Enquire {{into}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কোনো বিষয়ে তদন্ত বা অনুসন্ধান করা",
+    "meaningBn": "কোনো বিষয়ে তদন্ত বা অনুসন্ধান করা",
     "meaningEn": "To investigate or examine the facts of a matter carefully.",
     "synonyms": ["look into", "investigate"],
     "examples": [
       {
         "en": "The committee was asked to enquire into the cause of the fire.",
-        "bn": "অগ্নিকাণ্ডের কারণ তদন্ত করার জন্য কমিটিকে বলা হয়েছিল।"
+        "bn": "অগ্নিকাণ্ডের কারণ তদন্ত করার জন্য কমিটিকে বলা হয়েছিল।"
       },
       {
         "en": "Auditors will enquire into every irregular transaction.",
-        "bn": "নিরীক্ষকেরা প্রতিটি অনিয়মিত লেনদেন তদন্ত করে দেখবেন।"
+        "bn": "নিরীক্ষকেরা প্রতিটি অনিয়মিত লেনদেন তদন্ত করে দেখবেন।"
       }
     ],
     "sentenceCompletion": {
@@ -189,17 +189,17 @@
     "letter": "E",
     "pattern": "Enter {{into}} (agreement/discussion)",
     "partOfSpeech": "verb",
-    "meaningBn": "চুক্তি, আলোচনা বা ব্যবসায়িক সম্পর্কে প্রবেশ করা",
+    "meaningBn": "চুক্তি, আলোচনা বা ব্যবসায়িক সম্পর্কে প্রবেশ করা",
     "meaningEn": "To formally begin or become involved in an agreement, discussion, or partnership.",
     "synonyms": [],
     "examples": [
       {
         "en": "The two neighboring states entered into a bilateral trade agreement.",
-        "bn": "প্রতিবেশী দুই রাষ্ট্র একটি দ্বিপক্ষীয় বাণিজ্য চুক্তিতে আবদ্ধ হয়েছে।"
+        "bn": "প্রতিবেশী দুই রাষ্ট্র একটি দ্বিপক্ষীয় বাণিজ্য চুক্তিতে আবদ্ধ হয়েছে।"
       },
       {
         "en": "We recently entered into a partnership with the cooperative society.",
-        "bn": "সম্প্রতি আমরা সমবায় সমিতির সাথে একটি অংশীদারিত্বে প্রবেশ করেছি।"
+        "bn": "সম্প্রতি আমরা সমবায় সমিতির সাথে একটি অংশীদারিত্বে প্রবেশ করেছি।"
       }
     ],
     "sentenceCompletion": {
@@ -212,17 +212,17 @@
     "letter": "E",
     "pattern": "Entitled {{to}} (sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কোনো অধিকার বা সুবিধা পাওয়ার যোগ্য বা হকদার",
+    "meaningBn": "কোনো অধিকার বা সুবিধা পাওয়ার যোগ্য বা হকদার",
     "meaningEn": "Having a legal or rightful claim to receive or do something.",
     "synonyms": ["eligible for"],
     "examples": [
       {
         "en": "Every full member is entitled to an equal share of the dividend.",
-        "bn": "প্রত্যেক পূর্ণ সদস্য লভ্যাংশের সমান অংশ পাওয়ার অধিকারী।"
+        "bn": "প্রত্যেক পূর্ণ সদস্য লভ্যাংশের সমান অংশ পাওয়ার অধিকারী।"
       },
       {
         "en": "Patients are entitled to clear explanations of their treatment.",
-        "bn": "রোগীরা তাঁদের চিকিৎসার স্পষ্ট ব্যাখ্যা পাওয়ার অধিকার রাখেন।"
+        "bn": "রোগীরা তাঁদের চিকিৎসার স্পষ্ট ব্যাখ্যা পাওয়ার অধিকার রাখেন।"
       }
     ],
     "sentenceCompletion": {
@@ -235,18 +235,18 @@
     "letter": "E",
     "pattern": "Entrusted {{to}} (sb)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কারও নিকট দায়িত্ব বা তত্ত্বাবধানের জন্য ন্যস্ত বা অর্পিত",
+    "meaningBn": "কারও নিকট দায়িত্ব বা তত্ত্বাবধানের জন্য ন্যস্ত বা অর্পিত",
     "meaningEn": "Given into someone's care, keeping, or responsibility.",
     "synonyms": ["assigned to", "committed to"],
     "relatedForms": ["Compare: Entrusted with (sth)"],
     "examples": [
       {
         "en": "The children were entrusted to the care of their kind aunt.",
-        "bn": "শিশুদের তাঁদের স্নেহশীল ফুফুর তত্ত্বাবধানে ন্যস্ত করা হয়েছিল।"
+        "bn": "শিশুদের তাঁদের স্নেহশীল ফুফুর তত্ত্বাবধানে ন্যস্ত করা হয়েছিল।"
       },
       {
         "en": "Public administration has been entrusted to elected representatives.",
-        "bn": "জনপ্রশাসনের দায়িত্ব নির্বাচিত প্রতিনিধিদের হাতে ন্যস্ত করা হয়েছে।"
+        "bn": "জনপ্রশাসনের দায়িত্ব নির্বাচিত প্রতিনিধিদের হাতে ন্যস্ত করা হয়েছে।"
       }
     ],
     "sentenceCompletion": {
@@ -259,18 +259,18 @@
     "letter": "E",
     "pattern": "Entrusted {{with}} (sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কোনো দায়িত্ব বা কাজের ভার অর্পিত হওয়া",
+    "meaningBn": "কোনো দায়িত্ব বা কাজের ভার অর্পিত হওয়া",
     "meaningEn": "Assigned the responsibility or duty of managing something.",
     "synonyms": ["charged with"],
     "relatedForms": ["Compare: Entrusted to (sb)"],
     "examples": [
       {
         "en": "The second officer was entrusted with the task of disbursing funds.",
-        "bn": "দ্বিতীয় কর্মকর্তাকে অর্থ বিতরণের দায়িত্ব অর্পণ করা হয়েছিল।"
+        "bn": "দ্বিতীয় কর্মকর্তাকে অর্থ বিতরণের দায়িত্ব অর্পণ করা হয়েছিল।"
       },
       {
         "en": "She has been entrusted with new supervisory responsibilities.",
-        "bn": "তাঁকে নতুন তদারকির দায়িত্ব দেওয়া হয়েছে।"
+        "bn": "তাঁকে নতুন তদারকির দায়িত্ব দেওয়া হয়েছে।"
       }
     ],
     "sentenceCompletion": {
@@ -289,7 +289,7 @@
     "examples": [
       {
         "en": "Do not become envious of your friend's hard-earned success.",
-        "bn": "বন্ধুর কষ্টার্জিত সাফল্যে ঈর্ষান্বিত হয়ো না।"
+        "bn": "বন্ধুর কষ্টার্জিত সাফল্যে ঈর্ষান্বিত হয়ো না।"
       },
       {
         "en": "He felt secretly envious of his neighbor's peaceful orchard.",
@@ -313,11 +313,11 @@
     "examples": [
       {
         "en": "Two officers who are equal in rank share identical authority.",
-        "bn": "পদমর্যাদায় সমান দুই কর্মকর্তা অভিন্ন ক্ষমতার অধিকারী হন।"
+        "bn": "পদমর্যাদায় সমান দুই কর্মকর্তা অভিন্ন ক্ষমতার অধিকারী হন।"
       },
       {
         "en": "Both editions are equal in print quality and durability.",
-        "bn": "উভয় সংস্করণই মুদ্রণের মান ও স্থায়িত্বে সমান।"
+        "bn": "উভয় সংস্করণই মুদ্রণের মান ও স্থায়িত্বে সমান।"
       }
     ],
     "sentenceCompletion": {
@@ -330,18 +330,18 @@
     "letter": "E",
     "pattern": "Equal {{to}} (a task)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কোনো কঠিন দায়িত্ব বা কাজের সমযোগ্য ও সক্ষম",
+    "meaningBn": "কোনো কঠিন দায়িত্ব বা কাজের সমযোগ্য ও সক্ষম",
     "meaningEn": "Having enough ability, courage, or strength to handle a task.",
     "synonyms": ["capable of", "up to"],
     "relatedForms": ["Compare: Equal in (rank)", "Equal with (a person)"],
     "examples": [
       {
         "en": "Despite his youth, he proved fully equal to the demanding task.",
-        "bn": "বয়স কম হওয়া সত্ত্বেও তিনি কঠিন কাজটি সামলাতে সমযোগ্য প্রমাণিত হলেন।"
+        "bn": "বয়স কম হওয়া সত্ত্বেও তিনি কঠিন কাজটি সামলাতে সমযোগ্য প্রমাণিত হলেন।"
       },
       {
         "en": "She stayed calm and equal to every challenge of the expedition.",
-        "bn": "অভিযানের প্রতিটি চ্যালেঞ্জ মোকাবিলায় তিনি শান্ত ও সক্ষম ছিলেন।"
+        "bn": "অভিযানের প্রতিটি চ্যালেঞ্জ মোকাবিলায় তিনি শান্ত ও সক্ষম ছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -361,7 +361,7 @@
     "examples": [
       {
         "en": "I am equal in seniority with you in this department.",
-        "bn": "এই বিভাগে জ্যেষ্ঠতার দিক থেকে আমি আপনার সমপর্যায়ের।"
+        "bn": "এই বিভাগে জ্যেষ্ঠতার দিক থেকে আমি আপনার সমপর্যায়ের।"
       },
       {
         "en": "He stands equal with the finest violinists of his generation.",
@@ -384,7 +384,7 @@
     "examples": [
       {
         "en": "Mortal creatures have no ultimate escape from death.",
-        "bn": "মরণশীল প্রাণীর মৃত্যু থেকে চূড়ান্ত কোনো নিস্তার নেই।"
+        "bn": "মরণশীল প্রাণীর মৃত্যু থেকে চূড়ান্ত কোনো নিস্তার নেই।"
       },
       {
         "en": "There is still no easy escape from seasonal urban flooding.",
@@ -407,11 +407,11 @@
     "examples": [
       {
         "en": "Sincerity and discipline are essential to lasting success.",
-        "bn": "স্থায়ী সাফল্যের জন্য আন্তরিকতা ও শৃঙ্খলা অপরিহার্য।"
+        "bn": "স্থায়ী সাফল্যের জন্য আন্তরিকতা ও শৃঙ্খলা অপরিহার্য।"
       },
       {
         "en": "Clean drinking water is essential for public health.",
-        "bn": "নিরাপদ পানীয় জল জনস্বাস্থ্য রক্ষার জন্য অত্যাবশ্যক।"
+        "bn": "নিরাপদ পানীয় জল জনস্বাস্থ্য রক্ষার জন্য অত্যাবশ্যক।"
       }
     ],
     "sentenceCompletion": {
@@ -424,17 +424,17 @@
     "letter": "E",
     "pattern": "Excel {{in}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কোনো বিষয় বা শিল্পে দক্ষতায় শ্রেষ্ঠ হওয়া",
+    "meaningBn": "কোনো বিষয় বা শিল্পে দক্ষতায় শ্রেষ্ঠ হওয়া",
     "meaningEn": "To be exceptionally good or skilled at a subject or activity.",
     "synonyms": ["shine in", "surpass in"],
     "examples": [
       {
         "en": "The young student excels in watercolor painting and sketching.",
-        "bn": "তরুণ শিক্ষার্থীটি জলরঙের ছবি আঁকা ও স্কেচিংয়ে অসাধারণ দক্ষ।"
+        "bn": "তরুণ শিক্ষার্থীটি জলরঙের ছবি আঁকা ও স্কেচিংয়ে অসাধারণ দক্ষ।"
       },
       {
         "en": "With steady practice, she began to excel in analytical geometry.",
-        "bn": "নিয়মিত অনুশীলনের মাধ্যমে সে বিশ্লেষণাত্মক জ্যামিতিতে উৎকর্ষ অর্জন করতে লাগল।"
+        "bn": "নিয়মিত অনুশীলনের মাধ্যমে সে বিশ্লেষণাত্মক জ্যামিতিতে উৎকর্ষ অর্জন করতে লাগল।"
       }
     ],
     "sentenceCompletion": {
@@ -447,17 +447,17 @@
     "letter": "E",
     "pattern": "Except {{for}} (sth/sb)",
     "partOfSpeech": "preposition",
-    "meaningBn": "ব্যতীত, বাদে বা ছাড়া",
+    "meaningBn": "ব্যতীত, বাদে বা ছাড়া",
     "meaningEn": "With the exclusion of; apart from someone or something.",
     "synonyms": ["apart from", "aside from"],
     "examples": [
       {
         "en": "The garden was completely silent except for the chirping of birds.",
-        "bn": "পাখির কিচিরমিচির ছাড়া বাগানটি সম্পূর্ণ নীরব ছিল।"
+        "bn": "পাখির কিচিরমিচির ছাড়া বাগানটি সম্পূর্ণ নীরব ছিল।"
       },
       {
         "en": "Except for one absent member, the entire committee voted today.",
-        "bn": "একজন অনুপস্থিত সদস্য ছাড়া পুরো কমিটি আজ ভোট দিয়েছে।"
+        "bn": "একজন অনুপস্থিত সদস্য ছাড়া পুরো কমিটি আজ ভোট দিয়েছে।"
       }
     ],
     "sentenceCompletion": {
@@ -470,18 +470,18 @@
     "letter": "E",
     "pattern": "Exception {{to}} (rule)",
     "partOfSpeech": "noun",
-    "meaningBn": "কোনো সাধারণ নিয়মের ব্যতিক্রম",
+    "meaningBn": "কোনো সাধারণ নিয়মের ব্যতিক্রম",
     "meaningEn": "A person or case that does not follow a general rule.",
     "synonyms": ["deviation from"],
     "relatedForms": ["Compare: Make an exception for (sb)"],
     "examples": [
       {
         "en": "This special clause is a rare exception to the general rule.",
-        "bn": "এই বিশেষ ধারাটি সাধারণ নিয়মের একটি বিরল ব্যতিক্রম।"
+        "bn": "এই বিশেষ ধারাটি সাধারণ নিয়মের একটি বিরল ব্যতিক্রম।"
       },
       {
         "en": "Every grammar pattern seems to have at least one exception to it.",
-        "bn": "প্রতিটি ব্যাকরণগত নিয়মেরই অন্তত একটি ব্যতিক্রম থাকে বলে মনে হয়।"
+        "bn": "প্রতিটি ব্যাকরণগত নিয়মেরই অন্তত একটি ব্যতিক্রম থাকে বলে মনে হয়।"
       }
     ],
     "sentenceCompletion": {
@@ -494,18 +494,18 @@
     "letter": "E",
     "pattern": "Make an exception {{for}} (sb)",
     "partOfSpeech": "phrase",
-    "meaningBn": "কারও বিশেষ পরিস্থিতির জন্য নিয়মের ব্যতিক্রম করা",
+    "meaningBn": "কারও বিশেষ পরিস্থিতির জন্য নিয়মের ব্যতিক্রম করা",
     "meaningEn": "To allow someone not to follow a usual rule in a special case.",
     "synonyms": [],
     "relatedForms": ["Compare: Exception to (rule)"],
     "examples": [
       {
         "en": "The committee decided to make an exception for the injured athlete.",
-        "bn": "আহত ক্রীড়াবিদের জন্য কমিটি নিয়মের একটি ব্যতিক্রম করার সিদ্ধান্ত নিল।"
+        "bn": "আহত ক্রীড়াবিদের জন্য কমিটি নিয়মের একটি ব্যতিক্রম করার সিদ্ধান্ত নিল।"
       },
       {
         "en": "We cannot make an exception for late submissions without proof.",
-        "bn": "প্রমাণ ছাড়া দেরিতে জমা দেওয়ার ক্ষেত্রে আমরা কোনো ব্যতিক্রম করতে পারি না।"
+        "bn": "প্রমাণ ছাড়া দেরিতে জমা দেওয়ার ক্ষেত্রে আমরা কোনো ব্যতিক্রম করতে পারি না।"
       }
     ],
     "sentenceCompletion": {
@@ -524,11 +524,11 @@
     "examples": [
       {
         "en": "An excess of anything—even leisure—soon loses its charm.",
-        "bn": "যেকোনো কিছুর অতিরিক্ত—এমনকি অবসরও—শীঘ্রই তার আকর্ষণ হারায়।"
+        "bn": "যেকোনো কিছুর অতিরিক্ত—এমনকি অবসরও—শীঘ্রই তার আকর্ষণ হারায়।"
       },
       {
         "en": "An excess of salt in the diet raises blood pressure.",
-        "bn": "খাদ্যে অতিরিক্ত লবণ রক্তচাপ বাড়িয়ে দেয়।"
+        "bn": "খাদ্যে অতিরিক্ত লবণ রক্তচাপ বাড়িয়ে দেয়।"
       }
     ],
     "sentenceCompletion": {
@@ -541,17 +541,17 @@
     "letter": "E",
     "pattern": "Exchange (sth) {{for}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "একটি বস্তুর বিনিময়ে অন্য একটি বস্তু বদল করা",
+    "meaningBn": "একটি বস্তুর বিনিময়ে অন্য একটি বস্তু বদল করা",
     "meaningEn": "To give one thing and receive another thing in return.",
     "synonyms": ["trade for", "swap for"],
     "examples": [
       {
         "en": "Where can I exchange my Bangladeshi taka for foreign currency?",
-        "bn": "আমি কোথায় আমার বাংলাদেশি টাকা বিদেশি মুদ্রার সাথে বদল করতে পারি?"
+        "bn": "আমি কোথায় আমার বাংলাদেশি টাকা বিদেশি মুদ্রার সাথে বদল করতে পারি?"
       },
       {
         "en": "He exchanged his old bicycle for a sturdy desk.",
-        "bn": "সে তার পুরোনো সাইকেলটির বিনিময়ে একটি মজবুত ডেস্ক নিয়েছে।"
+        "bn": "সে তার পুরোনো সাইকেলটির বিনিময়ে একটি মজবুত ডেস্ক নিয়েছে।"
       }
     ],
     "sentenceCompletion": {
@@ -564,18 +564,18 @@
     "letter": "E",
     "pattern": "Exempt {{from}} (duty/payment)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কর, দায়িত্ব বা শুল্ক থেকে অব্যাহতিপ্রাপ্ত",
+    "meaningBn": "কর, দায়িত্ব বা শুল্ক থেকে অব্যাহতিপ্রাপ্ত",
     "meaningEn": "Freed from an obligation, fee, tax, or rule that applies to others.",
     "synonyms": ["excused from", "free from"],
     "relatedForms": ["Compare: Exemption from (sth) (n.)"],
     "examples": [
       {
         "en": "Small charitable clinics are exempt from municipal property tax.",
-        "bn": "ছোট দাতব্য চিকিৎসালয়গুলো পৌর সম্পত্তি কর থেকে অব্যাহতিপ্রাপ্ত।"
+        "bn": "ছোট দাতব্য চিকিৎসালয়গুলো পৌর সম্পত্তি কর থেকে অব্যাহতিপ্রাপ্ত।"
       },
       {
         "en": "Merit scholarship holders were exempt from paying tuition fees.",
-        "bn": "মেধাবৃত্তিপ্রাপ্ত শিক্ষার্থীদের টিউশন ফি দেওয়া থেকে অব্যাহতি দেওয়া হয়েছিল।"
+        "bn": "মেধাবৃত্তিপ্রাপ্ত শিক্ষার্থীদের টিউশন ফি দেওয়া থেকে অব্যাহতি দেওয়া হয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -588,14 +588,14 @@
     "letter": "E",
     "pattern": "Exemption {{from}} (sth)",
     "partOfSpeech": "noun",
-    "meaningBn": "কোনো নিয়ম, কর বা বাধ্যবাধকতা থেকে অব্যাহতি",
+    "meaningBn": "কোনো নিয়ম, কর বা বাধ্যবাধকতা থেকে অব্যাহতি",
     "meaningEn": "Official freedom or release from a duty, rule, or tax.",
     "synonyms": ["immunity from", "release from"],
     "relatedForms": ["Compare: Exempt from (duty/payment) (adj.)"],
     "examples": [
       {
         "en": "The school granted an exemption from the physical drill due to injury.",
-        "bn": "আঘাতের কারণে বিদ্যালয় তাঁকে শরীরচর্চা থেকে অব্যাহতি দিয়েছে।"
+        "bn": "আঘাতের কারণে বিদ্যালয় তাঁকে শরীরচর্চা থেকে অব্যাহতি দিয়েছে।"
       },
       {
         "en": "Section twelve provides a narrow exemption from customs inspection.",
@@ -618,11 +618,11 @@
     "examples": [
       {
         "en": "The deposed ruler was exiled from his homeland for twenty years.",
-        "bn": "ক্ষমতাচ্যুত শাসককে বিশ বছরের জন্য স্বদেশ থেকে নির্বাসিত করা হয়েছিল।"
+        "bn": "ক্ষমতাচ্যুত শাসককে বিশ বছরের জন্য স্বদেশ থেকে নির্বাসিত করা হয়েছিল।"
       },
       {
         "en": "Many poets wrote moving verses while exiled from their native land.",
-        "bn": "নিজ ভূমি থেকে নির্বাসিত অবস্থায় অনেক কবি হৃদয়স্পর্শী কবিতা লিখেছিলেন।"
+        "bn": "নিজ ভূমি থেকে নির্বাসিত অবস্থায় অনেক কবি হৃদয়স্পর্শী কবিতা লিখেছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -642,11 +642,11 @@
     "examples": [
       {
         "en": "The young girl is remarkably expert at drawing architectural sketches.",
-        "bn": "মেয়েটি স্থাপত্যের নকশা আঁকায় অসাধারণ দক্ষ।"
+        "bn": "মেয়েটি স্থাপত্যের নকশা আঁকায় অসাধারণ দক্ষ।"
       },
       {
         "en": "He grew expert at repairing vintage mechanical watches.",
-        "bn": "তিনি পুরোনো যান্ত্রিক ঘড়ি মেরামত করায় অত্যন্ত দক্ষ হয়ে উঠেছিলেন।"
+        "bn": "তিনি পুরোনো যান্ত্রিক ঘড়ি মেরামত করায় অত্যন্ত দক্ষ হয়ে উঠেছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -659,14 +659,14 @@
     "letter": "E",
     "pattern": "Expert {{in}} (subject)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কোনো একাডেমিক বিষয় বা শাস্ত্রে বিশেষজ্ঞ/দক্ষ",
+    "meaningBn": "কোনো একাডেমিক বিষয় বা শাস্ত্রে বিশেষজ্ঞ/দক্ষ",
     "meaningEn": "Having deep, authoritative knowledge in a field or subject.",
     "synonyms": ["proficient in", "well-versed in"],
     "relatedForms": ["Compare: Expert at (doing sth)"],
     "examples": [
       {
         "en": "Mr. Anwar is widely respected as an expert in theoretical physics.",
-        "bn": "জনাব আনোয়ার তাত্ত্বিক পদার্থবিজ্ঞানে একজন বিশেষজ্ঞ হিসেবে সুপরিচিত।"
+        "bn": "জনাব আনোয়ার তাত্ত্বিক পদার্থবিজ্ঞানে একজন বিশেষজ্ঞ হিসেবে সুপরিচিত।"
       },
       {
         "en": "Our advisor is expert in constitutional law and public policy.",
@@ -689,11 +689,11 @@
     "examples": [
       {
         "en": "The host university extended a warm welcome to the visiting scholars.",
-        "bn": "স্বাগতিক বিশ্ববিদ্যালয় আগত গবেষকদের উষ্ণ অভ্যর্থনা জানিয়েছে।"
+        "bn": "স্বাগতিক বিশ্ববিদ্যালয় আগত গবেষকদের উষ্ণ অভ্যর্থনা জানিয়েছে।"
       },
       {
         "en": "We extend our sincere gratitude to everyone who volunteered.",
-        "bn": "যাঁরা স্বেচ্ছাশ্রম দিয়েছেন তাঁদের সবার প্রতি আমরা আন্তরিক কৃতজ্ঞতা জানাই।"
+        "bn": "যাঁরা স্বেচ্ছাশ্রম দিয়েছেন তাঁদের সবার প্রতি আমরা আন্তরিক কৃতজ্ঞতা জানাই।"
       }
     ],
     "sentenceCompletion": {
@@ -717,7 +717,7 @@
       },
       {
         "en": "Fans exulted at the striker's decisive goal in stoppage time.",
-        "bn": "অতিরিক্ত সময়ে স্ট্রাইকারের জয়সূচক গোলে সমর্থকেরা উল্লাসে ফেটে পড়েন।"
+        "bn": "অতিরিক্ত সময়ে স্ট্রাইকারের জয়সূচক গোলে সমর্থকেরা উল্লাসে ফেটে পড়েন।"
       }
     ],
     "sentenceCompletion": {
@@ -737,7 +737,7 @@
     "examples": [
       {
         "en": "A noble victor will never exult over a fallen opponent.",
-        "bn": "একজন মহৎ বিজয়ী কখনোই পরাজিত প্রতিপক্ষের পতনে উল্লাস করেন না।"
+        "bn": "একজন মহৎ বিজয়ী কখনোই পরাজিত প্রতিপক্ষের পতনে উল্লাস করেন না।"
       },
       {
         "en": "Do not exult over a rival who has suffered a setback.",
@@ -754,17 +754,17 @@
     "letter": "F",
     "pattern": "Faced {{with}} (difficulties/sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কঠিন পরিস্থিতি বা সমস্যার মুখোমুখি হওয়া",
+    "meaningBn": "কঠিন পরিস্থিতি বা সমস্যার মুখোমুখি হওয়া",
     "meaningEn": "Confronted by a difficult problem, challenge, or choice.",
     "synonyms": ["confronted with"],
     "examples": [
       {
         "en": "Faced with unexpected financial hurdles, the team revised its plan.",
-        "bn": "অপ্রত্যাশিত আর্থিক বাধার মুখোমুখি হয়ে দলটি তার পরিকল্পনা সংশোধন করল।"
+        "bn": "অপ্রত্যাশিত আর্থিক বাধার মুখোমুখি হয়ে দলটি তার পরিকল্পনা সংশোধন করল।"
       },
       {
         "en": "Young entrepreneurs are often faced with steep initial costs.",
-        "bn": "তরুণ উদ্যোক্তাদের প্রায়ই শুরুতে বড় খরচের মুখোমুখি হতে হয়।"
+        "bn": "তরুণ উদ্যোক্তাদের প্রায়ই শুরুতে বড় খরচের মুখোমুখি হতে হয়।"
       }
     ],
     "sentenceCompletion": {
@@ -777,17 +777,17 @@
     "letter": "F",
     "pattern": "Fail {{in}} (exam/sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "পরীক্ষায় বা কোনো প্রচেষ্টায় অকৃতকার্য বা ব্যর্থ হওয়া",
+    "meaningBn": "পরীক্ষায় বা কোনো প্রচেষ্টায় অকৃতকার্য বা ব্যর্থ হওয়া",
     "meaningEn": "To be unsuccessful in passing a test or achieving a standard.",
     "synonyms": ["flunk in"],
     "examples": [
       {
         "en": "He failed in mathematics last semester because he skipped practice.",
-        "bn": "অনুশীলন না করায় গত সেমিস্টারে সে গণিতে অকৃতকার্য হয়েছিল।"
+        "bn": "অনুশীলন না করায় গত সেমিস্টারে সে গণিতে অকৃতকার্য হয়েছিল।"
       },
       {
         "en": "Do not lose heart even if you fail in your first attempt.",
-        "bn": "প্রথম চেষ্টায় ব্যর্থ হলেও মনোবল হারিয়ো না।"
+        "bn": "প্রথম চেষ্টায় ব্যর্থ হলেও মনোবল হারিয়ো না।"
       }
     ],
     "sentenceCompletion": {
@@ -800,17 +800,17 @@
     "letter": "F",
     "pattern": "Fall {{into}} (sleep/state)",
     "partOfSpeech": "verb",
-    "meaningBn": "গভীর ঘুম, অভ্যাস বা কোনো অবস্থায় পতিত হওয়া",
+    "meaningBn": "গভীর ঘুম, অভ্যাস বা কোনো অবস্থায় পতিত হওয়া",
     "meaningEn": "To enter suddenly or gradually into a state, habit, or condition.",
     "synonyms": ["slip into", "lapse into"],
     "examples": [
       {
         "en": "Exhausted from the long train ride, the old man fell into a deep sleep.",
-        "bn": "দীর্ঘ ট্রেন ভ্রমণে ক্লান্ত বৃদ্ধ লোকটি গভীর ঘুমে তলিয়ে গেলেন।"
+        "bn": "দীর্ঘ ট্রেন ভ্রমণে ক্লান্ত বৃদ্ধ লোকটি গভীর ঘুমে তলিয়ে গেলেন।"
       },
       {
         "en": "Several historic buildings have fallen into disrepair over the decades.",
-        "bn": "কয়েক দশকে বেশ কিছু ঐতিহাসিক ভবন জরাজীর্ণ অবস্থায় পতিত হয়েছে।"
+        "bn": "কয়েক দশকে বেশ কিছু ঐতিহাসিক ভবন জরাজীর্ণ অবস্থায় পতিত হয়েছে।"
       }
     ],
     "sentenceCompletion": {
@@ -830,7 +830,7 @@
     "examples": [
       {
         "en": "That cheerful melody is familiar to almost every villager.",
-        "bn": "ওই আনন্দময় সুরটি প্রায় প্রতিটি গ্রামবাসীর কাছেই সুপরিচিত।"
+        "bn": "ওই আনন্দময় সুরটি প্রায় প্রতিটি গ্রামবাসীর কাছেই সুপরিচিত।"
       },
       {
         "en": "Her handwriting was immediately familiar to her former professor.",
@@ -847,14 +847,14 @@
     "letter": "F",
     "pattern": "Familiar {{with}} (sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কোনো বিষয় সম্পর্কে ভালো জ্ঞান বা পরিচিতি থাকা",
+    "meaningBn": "কোনো বিষয় সম্পর্কে ভালো জ্ঞান বা পরিচিতি থাকা",
     "meaningEn": "Having good knowledge or practical experience of something.",
     "synonyms": ["acquainted with", "conversant with"],
     "relatedForms": ["Compare: Familiar to (sb)"],
     "examples": [
       {
         "en": "I think he is already familiar with this accounting procedure.",
-        "bn": "আমার মনে হয় তিনি ইতিমধ্যেই এই হিসাবরক্ষণ পদ্ধতির সাথে পরিচিত।"
+        "bn": "আমার মনে হয় তিনি ইতিমধ্যেই এই হিসাবরক্ষণ পদ্ধতির সাথে পরিচিত।"
       },
       {
         "en": "Candidates should be familiar with basic spreadsheet tools.",
@@ -871,17 +871,17 @@
     "letter": "F",
     "pattern": "Fantasize {{about}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কোনো অবাস্তব বা আকর্ষণীয় বিষয় নিয়ে কল্পনা করা",
+    "meaningBn": "কোনো অবাস্তব বা আকর্ষণীয় বিষয় নিয়ে কল্পনা করা",
     "meaningEn": "To imagine or daydream vividly about something desired.",
     "synonyms": ["dream about", "daydream about"],
     "examples": [
       {
         "en": "He fantasized about winning the national lottery overnight.",
-        "bn": "রাতারাতি জাতীয় লটারি জেতার উদ্ভট কল্পনা সে করত।"
+        "bn": "রাতারাতি জাতীয় লটারি জেতার উদ্ভট কল্পনা সে করত।"
       },
       {
         "en": "During dull lectures, students sometimes fantasize about summer break.",
-        "bn": "একঘেয়ে বক্তৃতার সময় শিক্ষার্থীরা কখনো কখনো গ্রীষ্মের ছুটির কথা কল্পনা করে।"
+        "bn": "একঘেয়ে বক্তৃতার সময় শিক্ষার্থীরা কখনো কখনো গ্রীষ্মের ছুটির কথা কল্পনা করে।"
       }
     ],
     "sentenceCompletion": {
@@ -904,7 +904,7 @@
       },
       {
         "en": "The volunteers were fatigued with hauling sandbags all afternoon.",
-        "bn": "সারা বিকেল বালির বস্তা টানতে টানতে স্বেচ্ছাসেবকেরা ক্লান্ত হয়ে পড়েছিলেন।"
+        "bn": "সারা বিকেল বালির বস্তা টানতে টানতে স্বেচ্ছাসেবকেরা ক্লান্ত হয়ে পড়েছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -917,13 +917,13 @@
     "letter": "F",
     "pattern": "Favour (sb) {{with}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কাউকে কোনো কিছু দিয়ে অনুগ্রহ বা সাহায্য করা",
+    "meaningBn": "কাউকে কোনো কিছু দিয়ে অনুগ্রহ বা সাহায্য করা",
     "meaningEn": "To kindly grant someone a request, reply, or opportunity.",
     "synonyms": ["oblige with", "accommodate with"],
     "examples": [
       {
         "en": "Will you favour us with a brief interview after the ceremony?",
-        "bn": "অনুষ্ঠানের পর আপনি কি আমাদের একটি সংক্ষিপ্ত সাক্ষাৎকার দিয়ে বাধিত করবেন?"
+        "bn": "অনুষ্ঠানের পর আপনি কি আমাদের একটি সংক্ষিপ্ত সাক্ষাৎকার দিয়ে বাধিত করবেন?"
       },
       {
         "en": "The guest singer favoured the audience with one last classical piece.",
@@ -951,7 +951,7 @@
       },
       {
         "en": "Everyone was asked to fill in the attendance sheet before the test.",
-        "bn": "পরীক্ষার আগে সবাইকে উপস্থিতির পাতাটি পূরণ করতে বলা হয়েছিল।"
+        "bn": "পরীক্ষার আগে সবাইকে উপস্থিতির পাতাটি পূরণ করতে বলা হয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -971,7 +971,7 @@
     "examples": [
       {
         "en": "The mason told us to fill up the wall cracks before painting.",
-        "bn": "রং করার আগে দেয়ালের ফাটলগুলো ভরাট করে নিতে রাজমিস্ত্রি আমাদের বললেন।"
+        "bn": "রং করার আগে দেয়ালের ফাটলগুলো ভরাট করে নিতে রাজমিস্ত্রি আমাদের বললেন।"
       },
       {
         "en": "We stopped at the station to fill up the fuel tank.",
@@ -988,18 +988,18 @@
     "letter": "F",
     "pattern": "Flow {{into}} (sea/river)",
     "partOfSpeech": "verb",
-    "meaningBn": "প্রবাহিত হয়ে সাগর বা বড় নদীতে পতিত হওয়া",
+    "meaningBn": "প্রবাহিত হয়ে সাগর বা বড় নদীতে পতিত হওয়া",
     "meaningEn": "To move continuously as water into a larger river, lake, or sea.",
     "synonyms": ["empty into", "drain into"],
     "relatedForms": ["Compare: Flow over (sth)"],
     "examples": [
       {
         "en": "The Karnaphuli flows steadily into the Bay of Bengal.",
-        "bn": "কর্ণফুলী নদী অবিরত প্রবাহিত হয়ে বঙ্গোপসাগরে গিয়ে মিশেছে।"
+        "bn": "কর্ণফুলী নদী অবিরত প্রবাহিত হয়ে বঙ্গোপসাগরে গিয়ে মিশেছে।"
       },
       {
         "en": "Several mountain streams flow into the clear valley lake.",
-        "bn": "বেশ কয়েকটি পাহাড়ি ঝরনা উপত্যকার স্বচ্ছ হ্রদে গিয়ে পড়েছে।"
+        "bn": "বেশ কয়েকটি পাহাড়ি ঝরনা উপত্যকার স্বচ্ছ হ্রদে গিয়ে পড়েছে।"
       }
     ],
     "sentenceCompletion": {
@@ -1012,18 +1012,18 @@
     "letter": "F",
     "pattern": "Flow {{over}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কোনো কিছুর উপর দিয়ে বা তীর ছাপিয়ে প্রবাহিত হওয়া",
+    "meaningBn": "কোনো কিছুর উপর দিয়ে বা তীর ছাপিয়ে প্রবাহিত হওয়া",
     "meaningEn": "To surge or run across the top or banks of something.",
     "synonyms": ["overflow"],
     "relatedForms": ["Compare: Flow into (sea/river)"],
     "examples": [
       {
         "en": "Monsoon water was flowing over the danger mark of the embankment.",
-        "bn": "বর্ষার পানি বাঁধের বিপৎসীমার উপর দিয়ে প্রবাহিত হচ্ছিল।"
+        "bn": "বর্ষার পানি বাঁধের বিপৎসীমার উপর দিয়ে প্রবাহিত হচ্ছিল।"
       },
       {
         "en": "Cool spring water flowed smoothly over the mossy stones.",
-        "bn": "শীতল ঝরনার পানি শ্যাওলা ধরা পাথরের উপর দিয়ে মসৃণভাবে বয়ে যাচ্ছিল।"
+        "bn": "শীতল ঝরনার পানি শ্যাওলা ধরা পাথরের উপর দিয়ে মসৃণভাবে বয়ে যাচ্ছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -1036,7 +1036,7 @@
     "letter": "F",
     "pattern": "Focus {{on}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কোনো বিষয়ে আলোকপাত করা বা মনোযোগ কেন্দ্রীভূত করা",
+    "meaningBn": "কোনো বিষয়ে আলোকপাত করা বা মনোযোগ কেন্দ্রীভূত করা",
     "meaningEn": "To concentrate attention or effort on a particular subject.",
     "synonyms": ["concentrate on", "center on"],
     "examples": [
@@ -1066,11 +1066,11 @@
     "examples": [
       {
         "en": "A curious student is naturally fond of reading good books.",
-        "bn": "একজন কৌতূহলী শিক্ষার্থী স্বাভাবিকভাবেই ভালো বই পড়তে ভালোবাসে।"
+        "bn": "একজন কৌতূহলী শিক্ষার্থী স্বাভাবিকভাবেই ভালো বই পড়তে ভালোবাসে।"
       },
       {
         "en": "We are very fond of sampling regional delicacies while traveling.",
-        "bn": "ভ্রমণের সময় আঞ্চলিক সুস্বাদু খাবার চেখে দেখতে আমরা খুব ভালোবাসি।"
+        "bn": "ভ্রমণের সময় আঞ্চলিক সুস্বাদু খাবার চেখে দেখতে আমরা খুব ভালোবাসি।"
       }
     ],
     "sentenceCompletion": {
@@ -1090,7 +1090,7 @@
     "examples": [
       {
         "en": "She has a lifelong fondness for classical sitar music.",
-        "bn": "ধ্রুপদি সেতার সংগীতের প্রতি তাঁর আজীবনের ভালোবাসা রয়েছে।"
+        "bn": "ধ্রুপদি সেতার সংগীতের প্রতি তাঁর আজীবনের ভালোবাসা রয়েছে।"
       },
       {
         "en": "The retired teacher showed great fondness for young children.",
@@ -1114,11 +1114,11 @@
     "examples": [
       {
         "en": "Students learn best in an environment free from unnecessary fear.",
-        "bn": "অহেতুক ভয়ভীতিমুক্ত পরিবেশে শিক্ষার্থীরা সবচেয়ে ভালো শেখে।"
+        "bn": "অহেতুক ভয়ভীতিমুক্ত পরিবেশে শিক্ষার্থীরা সবচেয়ে ভালো শেখে।"
       },
       {
         "en": "No human society is completely free from occasional conflict.",
-        "bn": "কোনো মানবসমাজই সাময়িক দ্বন্দ্ব থেকে সম্পূর্ণ মুক্ত নয়।"
+        "bn": "কোনো মানবসমাজই সাময়িক দ্বন্দ্ব থেকে সম্পূর্ণ মুক্ত নয়।"
       }
     ],
     "sentenceCompletion": {
@@ -1131,7 +1131,7 @@
     "letter": "F",
     "pattern": "Free {{of}} (tax/charge)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কর, শুল্ক বা মূল্য ব্যতীত/ছাড়া/বিহীন",
+    "meaningBn": "কর, শুল্ক বা মূল্য ব্যতীত/ছাড়া/বিহীন",
     "meaningEn": "Without having to pay a tax, fee, or charge; devoid of.",
     "synonyms": ["exclusive of", "exempt from"],
     "relatedForms": ["Compare: Free from (pressure/danger)"],
@@ -1142,7 +1142,7 @@
       },
       {
         "en": "Library membership for local students is free of charge.",
-        "bn": "স্থানীয় শিক্ষার্থীদের জন্য গ্রন্থাগারের সদস্যপদ সম্পূর্ণ বিনামূল্যে।"
+        "bn": "স্থানীয় শিক্ষার্থীদের জন্য গ্রন্থাগারের সদস্যপদ সম্পূর্ণ বিনামূল্যে।"
       }
     ],
     "sentenceCompletion": {
@@ -1165,7 +1165,7 @@
       },
       {
         "en": "Traditional mentors frown on cutting corners in research.",
-        "bn": "অভিজ্ঞ শিক্ষকেরা গবেষণায় ফাঁকিবাজিকে মোটেই অনুমোদন করেন না।"
+        "bn": "অভিজ্ঞ শিক্ষকেরা গবেষণায় ফাঁকিবাজিকে মোটেই অনুমোদন করেন না।"
       }
     ],
     "sentenceCompletion": {

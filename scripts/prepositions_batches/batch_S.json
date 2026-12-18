@@ -3,7 +3,7 @@
     "letter": "S",
     "pattern": "Sacred {{to}} (sb/deity)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কারও নিকট পবিত্র, পূজনীয় বা দেবতার নামে উৎসর্গীকৃত",
+    "meaningBn": "কারও নিকট পবিত্র, পূজনীয় বা দেবতার নামে উৎসর্গীকৃত",
     "meaningEn": "Dedicated to a deity or deeply revered and holy to someone.",
     "synonyms": ["dedicated to", "holy to"],
     "examples": [
@@ -13,7 +13,7 @@
       },
       {
         "en": "The quiet riverside memorial remains sacred to every citizen.",
-        "bn": "নদীর তীরের শান্ত স্মৃতিসৌধটি প্রতিটি নাগরিকের কাছে শ্রদ্ধেয়।"
+        "bn": "নদীর তীরের শান্ত স্মৃতিসৌধটি প্রতিটি নাগরিকের কাছে শ্রদ্ধেয়।"
       }
     ],
     "sentenceCompletion": {
@@ -32,7 +32,7 @@
     "examples": [
       {
         "en": "Short-sighted manufacturers often sacrifice product quality for quick profit.",
-        "bn": "অদূরদর্শী নির্মাতারা প্রায়ই দ্রুত মুনাফার জন্য পণ্যের মান বিসর্জন দেয়।"
+        "bn": "অদূরদর্শী নির্মাতারা প্রায়ই দ্রুত মুনাফার জন্য পণ্যের মান বিসর্জন দেয়।"
       },
       {
         "en": "Parents willingly sacrifice personal comfort for their children's education.",
@@ -78,7 +78,7 @@
     "examples": [
       {
         "en": "Mita is particularly sensitive to sudden weather changes.",
-        "bn": "আবহাওয়ার হঠাৎ পরিবর্তনের ব্যাপারে মিতা বিশেষভাবে সংবেদনশীল।"
+        "bn": "আবহাওয়ার হঠাৎ পরিবর্তনের ব্যাপারে মিতা বিশেষভাবে সংবেদনশীল।"
       },
       {
         "en": "Delicate photographic film is highly sensitive to bright light.",
@@ -105,7 +105,7 @@
       },
       {
         "en": "Readers eagerly awaited the sequel to her prize-winning novel.",
-        "bn": "পাঠকেরা তাঁর পুরস্কারপ্রাপ্ত উপন্যাসের পরবর্তী খণ্ডের জন্য অধীর অপেক্ষায় ছিলেন।"
+        "bn": "পাঠকেরা তাঁর পুরস্কারপ্রাপ্ত উপন্যাসের পরবর্তী খণ্ডের জন্য অধীর অপেক্ষায় ছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -118,17 +118,17 @@
     "letter": "S",
     "pattern": "Settle (oneself) {{on}} (chair/sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "আরাম করে বসা বা কোনো বিষয়ে স্থির হওয়া",
+    "meaningBn": "আরাম করে বসা বা কোনো বিষয়ে স্থির হওয়া",
     "meaningEn": "To sit or rest comfortably on a chair or surface, or decide on something.",
     "synonyms": ["sit comfortably on"],
     "examples": [
       {
         "en": "After tea, the grandfather settled himself on his favorite cane armchair.",
-        "bn": "চা পান করার পর দাদা তাঁর প্রিয় বেতের হাতলওয়ালা চেয়ারে আরাম করে বসলেন।"
+        "bn": "চা পান করার পর দাদা তাঁর প্রিয় বেতের হাতলওয়ালা চেয়ারে আরাম করে বসলেন।"
       },
       {
         "en": "The flock of sparrows settled quietly on the courtyard banyan branch.",
-        "bn": "চড়ুই পাখির ঝাঁক উঠানের বটগাছের ডালে শান্তভাবে বসে পড়ল।"
+        "bn": "চড়ুই পাখির ঝাঁক উঠানের বটগাছের ডালে শান্তভাবে বসে পড়ল।"
       }
     ],
     "sentenceCompletion": {
@@ -141,7 +141,7 @@
     "letter": "S",
     "pattern": "(Feel) Shame {{at}} (sth)",
     "partOfSpeech": "noun",
-    "meaningBn": "কারও আচরণ বা ঘটনায় লজ্জা পাওয়া বা লজ্জাবোধ করা",
+    "meaningBn": "কারও আচরণ বা ঘটনায় লজ্জা পাওয়া বা লজ্জাবোধ করা",
     "meaningEn": "A painful feeling of humiliation or embarrassment caused by conduct.",
     "synonyms": ["embarrassment at"],
     "examples": [
@@ -151,7 +151,7 @@
       },
       {
         "en": "Everyone felt shame at the needless waste of clean food.",
-        "bn": "খাবারের অহেতুক অপচয় দেখে সবাই লজ্জা অনুভব করেছিলেন।"
+        "bn": "খাবারের অহেতুক অপচয় দেখে সবাই লজ্জা অনুভব করেছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -174,7 +174,7 @@
       },
       {
         "en": "A calm supervisor never shouts at junior trainees.",
-        "bn": "একজন শান্ত তত্ত্বাবধায়ক কখনোই নবীন প্রশিক্ষণার্থীদের ওপর চিৎকার করেন না।"
+        "bn": "একজন শান্ত তত্ত্বাবধায়ক কখনোই নবীন প্রশিক্ষণার্থীদের ওপর চিৎকার করেন না।"
       }
     ],
     "sentenceCompletion": {
@@ -187,13 +187,13 @@
     "letter": "S",
     "pattern": "Sick {{of}} (sb/sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কোনো আচরণ বা অবস্থায় বিরক্ত ও বীতশ্রদ্ধ",
+    "meaningBn": "কোনো আচরণ বা অবস্থায় বিরক্ত ও বীতশ্রদ্ধ",
     "meaningEn": "Thoroughly tired, annoyed, or disgusted by something repeated.",
     "synonyms": ["tired of", "fed up with"],
     "examples": [
       {
         "en": "I am really sick of this kind of petty dishonesty.",
-        "bn": "এই ধরনের ক্ষুদ্র অসততায় আমি সত্যিই বিরক্ত হয়ে গেছি।"
+        "bn": "এই ধরনের ক্ষুদ্র অসততায় আমি সত্যিই বিরক্ত হয়ে গেছি।"
       },
       {
         "en": "Commuters are sick of waiting in endless morning gridlock.",
@@ -216,11 +216,11 @@
     "examples": [
       {
         "en": "Their brick courtyard house is quite similar to ours.",
-        "bn": "তাঁদের ইটের উঠানওয়ালা বাড়িটি দেখতে অনেকটা আমাদের বাড়িরই মতো।"
+        "bn": "তাঁদের ইটের উঠানওয়ালা বাড়িটি দেখতে অনেকটা আমাদের বাড়িরই মতো।"
       },
       {
         "en": "This coastal proverb is remarkably similar to an old Bengali saying.",
-        "bn": "এই উপকূলীয় প্রবাদটি একটি প্রাচীন বাংলা প্রবাদের সাথে আশ্চর্যজনকভাবে সাদৃশ্যপূর্ণ।"
+        "bn": "এই উপকূলীয় প্রবাদটি একটি প্রাচীন বাংলা প্রবাদের সাথে আশ্চর্যজনকভাবে সাদৃশ্যপূর্ণ।"
       }
     ],
     "sentenceCompletion": {
@@ -233,17 +233,17 @@
     "letter": "S",
     "pattern": "Skim {{through}} (paper/book)",
     "partOfSpeech": "verb",
-    "meaningBn": "বিস্তারিত না পড়ে মূল বিষয়গুলোতে দ্রুত চোখ বুলিয়ে নেওয়া",
+    "meaningBn": "বিস্তারিত না পড়ে মূল বিষয়গুলোতে দ্রুত চোখ বুলিয়ে নেওয়া",
     "meaningEn": "To read quickly through a text to catch the main points.",
     "synonyms": ["glance through", "scan"],
     "examples": [
       {
         "en": "He likes to skim through two morning newspapers over breakfast.",
-        "bn": "সকালের নাশতার সময় তিনি দুটি দৈনিক পত্রিকায় দ্রুত চোখ বুলিয়ে নিতে পছন্দ করেন।"
+        "bn": "সকালের নাশতার সময় তিনি দুটি দৈনিক পত্রিকায় দ্রুত চোখ বুলিয়ে নিতে পছন্দ করেন।"
       },
       {
         "en": "Before the viva, she skimmed through her summary flashcards.",
-        "bn": "মৌখিক পরীক্ষার আগে সে তার সংক্ষিপ্ত ফ্ল্যাশকার্ডগুলোতে চোখ বুলিয়ে নিল।"
+        "bn": "মৌখিক পরীক্ষার আগে সে তার সংক্ষিপ্ত ফ্ল্যাশকার্ডগুলোতে চোখ বুলিয়ে নিল।"
       }
     ],
     "sentenceCompletion": {
@@ -256,17 +256,17 @@
     "letter": "S",
     "pattern": "Smile {{on/upon}} (sb)",
     "partOfSpeech": "verb",
-    "meaningBn": "ভাগ্য বা কারও প্রতি প্রসন্ন ও অনুকূল হওয়া",
+    "meaningBn": "ভাগ্য বা কারও প্রতি প্রসন্ন ও অনুকূল হওয়া",
     "meaningEn": "To favor, bless, or bring good fortune to someone.",
     "synonyms": ["favor"],
     "examples": [
       {
         "en": "Fortune rarely smiles on those who refuse to make an effort.",
-        "bn": "যারা চেষ্টা করতে চায় না, ভাগ্য খুব কমই তাদের প্রতি প্রসন্ন হয়।"
+        "bn": "যারা চেষ্টা করতে চায় না, ভাগ্য খুব কমই তাদের প্রতি প্রসন্ন হয়।"
       },
       {
         "en": "After years of quiet perseverance, luck finally smiled upon him.",
-        "bn": "বছরের পর বছর নীরব অধ্যবসায়ের পর অবশেষে ভাগ্য তাঁর প্রতি প্রসন্ন হলো।"
+        "bn": "বছরের পর বছর নীরব অধ্যবসায়ের পর অবশেষে ভাগ্য তাঁর প্রতি প্রসন্ন হলো।"
       }
     ],
     "sentenceCompletion": {
@@ -285,11 +285,11 @@
     "examples": [
       {
         "en": "Does anybody know a lasting solution to urban waterlogging?",
-        "bn": "শহরের জলাবদ্ধতার স্থায়ী কোনো সমাধান কি কারও জানা আছে?"
+        "bn": "শহরের জলাবদ্ধতার স্থায়ী কোনো সমাধান কি কারও জানা আছে?"
       },
       {
         "en": "Extra buses alone are not the complete solution to traffic congestion.",
-        "bn": "শুধু অতিরিক্ত বাসই যানজট সমস্যার সম্পূর্ণ সমাধান নয়।"
+        "bn": "শুধু অতিরিক্ত বাসই যানজট সমস্যার সম্পূর্ণ সমাধান নয়।"
       }
     ],
     "sentenceCompletion": {
@@ -308,7 +308,7 @@
     "examples": [
       {
         "en": "I felt genuinely sorry for the stranded travelers at the ferry pier.",
-        "bn": "ফেরিঘাটে আটকে পড়া যাত্রীদের জন্য আমার সত্যিই খুব কষ্ট হচ্ছিল।"
+        "bn": "ফেরিঘাটে আটকে পড়া যাত্রীদের জন্য আমার সত্যিই খুব কষ্ট হচ্ছিল।"
       },
       {
         "en": "She was deeply sorry for missing her friend's graduation recital.",
@@ -325,17 +325,17 @@
     "letter": "S",
     "pattern": "Specialize {{in}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কোনো নির্দিষ্ট বিষয়ে বিশেষজ্ঞ হওয়া বা উচ্চতর পড়াশোনা করা",
+    "meaningBn": "কোনো নির্দিষ্ট বিষয়ে বিশেষজ্ঞ হওয়া বা উচ্চতর পড়াশোনা করা",
     "meaningEn": "To concentrate one's study or work on a specific field or skill.",
     "synonyms": ["focus on"],
     "examples": [
       {
         "en": "My elder brother specializes in developmental economics.",
-        "bn": "আমার বড় ভাই উন্নয়ন অর্থনীতিতে বিশেষজ্ঞ।"
+        "bn": "আমার বড় ভাই উন্নয়ন অর্থনীতিতে বিশেষজ্ঞ।"
       },
       {
         "en": "This regional clinic specializes in pediatric respiratory care.",
-        "bn": "এই আঞ্চলিক ক্লিনিকটি শিশুদের শ্বাসযন্ত্রের চিকিৎসায় বিশেষায়িত।"
+        "bn": "এই আঞ্চলিক ক্লিনিকটি শিশুদের শ্বাসযন্ত্রের চিকিৎসায় বিশেষায়িত।"
       }
     ],
     "sentenceCompletion": {
@@ -348,17 +348,17 @@
     "letter": "S",
     "pattern": "Spend (sth) {{on}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কোনো কিছুর পেছনে অর্থ বা সময় ব্যয় করা",
+    "meaningBn": "কোনো কিছুর পেছনে অর্থ বা সময় ব্যয় করা",
     "meaningEn": "To pay money or devote time for a particular item or purpose.",
     "synonyms": ["expend on", "waste on"],
     "examples": [
       {
         "en": "Our students prefer to spend pocket money on good books.",
-        "bn": "আমাদের শিক্ষার্থীরা হাতখরচের টাকা ভালো বই কেনায় ব্যয় করতে পছন্দ করে।"
+        "bn": "আমাদের শিক্ষার্থীরা হাতখরচের টাকা ভালো বই কেনায় ব্যয় করতে পছন্দ করে।"
       },
       {
         "en": "He spent far too much time on trivial formatting details.",
-        "bn": "তুচ্ছ বিন্যাস ঠিক করতে তিনি প্রয়োজনের চেয়ে অনেক বেশি সময় ব্যয় করেছেন।"
+        "bn": "তুচ্ছ বিন্যাস ঠিক করতে তিনি প্রয়োজনের চেয়ে অনেক বেশি সময় ব্যয় করেছেন।"
       }
     ],
     "sentenceCompletion": {
@@ -371,17 +371,17 @@
     "letter": "S",
     "pattern": "Spread {{over}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কোনো কিছুর উপর ছড়িয়ে পড়া বা বিস্তৃত হওয়া",
+    "meaningBn": "কোনো কিছুর উপর ছড়িয়ে পড়া বা বিস্তৃত হওয়া",
     "meaningEn": "To cover, extend across, or gradually appear over a surface or period.",
     "synonyms": ["extend across"],
     "examples": [
       {
         "en": "A warm, happy smile spread over her face upon hearing the news.",
-        "bn": "খবরটি শুনে তাঁর মুখজুড়ে একটি উষ্ণ ও আনন্দের হাসি ছড়িয়ে পড়ল।"
+        "bn": "খবরটি শুনে তাঁর মুখজুড়ে একটি উষ্ণ ও আনন্দের হাসি ছড়িয়ে পড়ল।"
       },
       {
         "en": "The training workshops are spread over six consecutive Saturdays.",
-        "bn": "প্রশিক্ষণ কর্মশালাগুলো টানা ছয়টি শনিবার জুড়ে অনুষ্ঠিত হবে।"
+        "bn": "প্রশিক্ষণ কর্মশালাগুলো টানা ছয়টি শনিবার জুড়ে অনুষ্ঠিত হবে।"
       }
     ],
     "sentenceCompletion": {
@@ -394,17 +394,17 @@
     "letter": "S",
     "pattern": "Sprinkle (sth) {{on}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "খাবার বা কোনো কিছুর উপর মসলা বা জল ছিটিয়ে দেওয়া",
+    "meaningBn": "খাবার বা কোনো কিছুর উপর মসলা বা জল ছিটিয়ে দেওয়া",
     "meaningEn": "To scatter small drops or particles lightly onto a surface.",
     "synonyms": ["scatter over"],
     "examples": [
       {
         "en": "We sprinkled chopped coriander on the roasted tomatoes.",
-        "bn": "ভাজা টমেটোগুলোর উপর আমরা কুচানো ধনেপাতা ছিটিয়ে দিলাম।"
+        "bn": "ভাজা টমেটোগুলোর উপর আমরা কুচানো ধনেপাতা ছিটিয়ে দিলাম।"
       },
       {
         "en": "Sprinkle a pinch of sea salt lightly on the fresh fruit.",
-        "bn": "তাজা ফলের উপর সামান্য সামুদ্রিক লবণ ছিটিয়ে দিন।"
+        "bn": "তাজা ফলের উপর সামান্য সামুদ্রিক লবণ ছিটিয়ে দিন।"
       }
     ],
     "sentenceCompletion": {
@@ -417,18 +417,18 @@
     "letter": "S",
     "pattern": "Stare {{at}} (a person/sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কারও বা কোনো কিছুর দিকে এক দৃষ্টিতে তাকিয়ে থাকা",
+    "meaningBn": "কারও বা কোনো কিছুর দিকে এক দৃষ্টিতে তাকিয়ে থাকা",
     "meaningEn": "To look fixedly and steadily at someone or something with wide eyes.",
     "synonyms": ["gaze at"],
     "relatedForms": ["Compare: Stare (sb) in (the face)"],
     "examples": [
       {
         "en": "He stared at me in utter disbelief when I explained the shortcut.",
-        "bn": "সহজ উপায়টি ব্যাখ্যা করলে তিনি অবিশ্বাস ভরা চোখে আমার দিকে তাকিয়ে রইলেন।"
+        "bn": "সহজ উপায়টি ব্যাখ্যা করলে তিনি অবিশ্বাস ভরা চোখে আমার দিকে তাকিয়ে রইলেন।"
       },
       {
         "en": "It is impolite to stare at strangers in public transit.",
-        "bn": "গণপরিবহনে অপরিচিতদের দিকে একদৃষ্টে তাকিয়ে থাকা অভদ্রতা।"
+        "bn": "গণপরিবহনে অপরিচিতদের দিকে একদৃষ্টে তাকিয়ে থাকা অভদ্রতা।"
       }
     ],
     "sentenceCompletion": {
@@ -441,18 +441,18 @@
     "letter": "S",
     "pattern": "Stare (sb) {{in}} (the face)",
     "partOfSpeech": "verb",
-    "meaningBn": "সরাসরি চোখে-মুখে তাকানো বা বিপদ একদম সামনে এসে দাঁড়ানো",
+    "meaningBn": "সরাসরি চোখে-মুখে তাকানো বা বিপদ একদম সামনে এসে দাঁড়ানো",
     "meaningEn": "To look directly into someone's face, or (of danger) be unmistakably imminent.",
     "synonyms": ["look in the face"],
     "relatedForms": ["Compare: Stare at (a person/sth)"],
     "examples": [
       {
         "en": "Severe starvation stared the drought-hit villagers in the face.",
-        "bn": "খরা-কবলিত গ্রামবাসীর সামনে তীব্র দুর্ভিক্ষ মুখোমুখি এসে দাঁড়িয়েছিল।"
+        "bn": "খরা-কবলিত গ্রামবাসীর সামনে তীব্র দুর্ভিক্ষ মুখোমুখি এসে দাঁড়িয়েছিল।"
       },
       {
         "en": "Do not stare anyone rudely in the face.",
-        "bn": "কারও মুখের দিকে অভদ্রভাবে একদৃষ্টে তাকিয়ো না।"
+        "bn": "কারও মুখের দিকে অভদ্রভাবে একদৃষ্টে তাকিয়ো না।"
       }
     ],
     "sentenceCompletion": {
@@ -475,7 +475,7 @@
       },
       {
         "en": "We need to step up our daily revision schedule this month.",
-        "bn": "এই মাসে আমাদের দৈনিক পুনরালোচনার গতি আরও বাড়াতে হবে।"
+        "bn": "এই মাসে আমাদের দৈনিক পুনরালোচনার গতি আরও বাড়াতে হবে।"
       }
     ],
     "sentenceCompletion": {
@@ -494,7 +494,7 @@
     "examples": [
       {
         "en": "Rural cooperatives struggled for fairer market access.",
-        "bn": "গ্রামীণ সমবায়গুলো ন্যায্য বাজার সুবিধার জন্য সংগ্রাম করেছিল।"
+        "bn": "গ্রামীণ সমবায়গুলো ন্যায্য বাজার সুবিধার জন্য সংগ্রাম করেছিল।"
       },
       {
         "en": "Generations struggled for universal access to clean schooling.",
@@ -517,11 +517,11 @@
     "examples": [
       {
         "en": "The antique silver locket was studded with tiny turquoise stones.",
-        "bn": "প্রাচীন রুপার লকেটটি ছোট ছোট ফিরোজা পাথর দিয়ে খচিত ছিল।"
+        "bn": "প্রাচীন রুপার লকেটটি ছোট ছোট ফিরোজা পাথর দিয়ে খচিত ছিল।"
       },
       {
         "en": "On clear winter nights, the desert sky is studded with bright stars.",
-        "bn": "শীতের পরিষ্কার রাতে মরুভূমির আকাশ উজ্জ্বল তারায় ভরে থাকে।"
+        "bn": "শীতের পরিষ্কার রাতে মরুভূমির আকাশ উজ্জ্বল তারায় ভরে থাকে।"
       }
     ],
     "sentenceCompletion": {
@@ -534,7 +534,7 @@
     "letter": "S",
     "pattern": "Subject {{to}} (rule/sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কোনো নিয়ম বা শর্তের অধীন, বাধ্য বা অনুবর্তী",
+    "meaningBn": "কোনো নিয়ম বা শর্তের অধীন, বাধ্য বা অনুবর্তী",
     "meaningEn": "Governed by, dependent upon, or likely to experience a rule or restriction.",
     "synonyms": ["bound by", "governed by"],
     "examples": [
@@ -544,7 +544,7 @@
       },
       {
         "en": "Outdoor ferry schedules are always subject to river weather.",
-        "bn": "নৌপথে ফেরির সময়সূচি সর্বদা নদীর আবহাওয়ার উপর নির্ভরশীল।"
+        "bn": "নৌপথে ফেরির সময়সূচি সর্বদা নদীর আবহাওয়ার উপর নির্ভরশীল।"
       }
     ],
     "sentenceCompletion": {
@@ -557,17 +557,17 @@
     "letter": "S",
     "pattern": "Succeed {{in}} (doing sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কোনো কাজে বা পরীক্ষায় সফল ও কৃতকার্য হওয়া",
+    "meaningBn": "কোনো কাজে বা পরীক্ষায় সফল ও কৃতকার্য হওয়া",
     "meaningEn": "To achieve the desired aim or pass an examination.",
     "synonyms": ["triumph in"],
     "examples": [
       {
         "en": "She succeeded in passing the competitive bar examination.",
-        "bn": "তিনি প্রতিযোগিতামূলক বার পরীক্ষায় উত্তীর্ণ হতে সফল হয়েছেন।"
+        "bn": "তিনি প্রতিযোগিতামূলক বার পরীক্ষায় উত্তীর্ণ হতে সফল হয়েছেন।"
       },
       {
         "en": "With teamwork, the volunteers succeeded in restoring the old library.",
-        "bn": "সম্মিলিত প্রচেষ্টায় স্বেচ্ছাসেবকেরা পুরোনো গ্রন্থাগারটি পুনরুদ্ধার করতে সফল হয়েছেন।"
+        "bn": "সম্মিলিত প্রচেষ্টায় স্বেচ্ছাসেবকেরা পুরোনো গ্রন্থাগারটি পুনরুদ্ধার করতে সফল হয়েছেন।"
       }
     ],
     "sentenceCompletion": {
@@ -590,7 +590,7 @@
       },
       {
         "en": "Many urban dwellers suffer from chronic sleep deprivation.",
-        "bn": "অনেক শহরবাসী দীর্ঘস্থায়ী ঘুমের ঘাটতিতে ভোগেন।"
+        "bn": "অনেক শহরবাসী দীর্ঘস্থায়ী ঘুমের ঘাটতিতে ভোগেন।"
       }
     ],
     "sentenceCompletion": {
@@ -603,17 +603,17 @@
     "letter": "S",
     "pattern": "Sure {{of}} (sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কোনো বিষয় বা সাফল্য সম্পর্কে সম্পূর্ণ নিশ্চিত",
+    "meaningBn": "কোনো বিষয় বা সাফল্য সম্পর্কে সম্পূর্ণ নিশ্চিত",
     "meaningEn": "Completely certain or confident about a fact or outcome.",
     "synonyms": ["certain of", "confident of"],
     "examples": [
       {
         "en": "I am sure of my steady preparation before tomorrow's test.",
-        "bn": "আগামীকালের পরীক্ষার আগে আমার নিয়মিত প্রস্তুতি সম্পর্কে আমি নিশ্চিত।"
+        "bn": "আগামীকালের পরীক্ষার আগে আমার নিয়মিত প্রস্তুতি সম্পর্কে আমি নিশ্চিত।"
       },
       {
         "en": "Double-check the figures before saying you are sure of the total.",
-        "bn": "মোট হিসাব নিয়ে নিশ্চিত বলার আগে সংখ্যাগুলো আবার যাচাই করে নিন।"
+        "bn": "মোট হিসাব নিয়ে নিশ্চিত বলার আগে সংখ্যাগুলো আবার যাচাই করে নিন।"
       }
     ],
     "sentenceCompletion": {
@@ -632,11 +632,11 @@
     "examples": [
       {
         "en": "We were pleasantly surprised at her rapid mastery of Bangla.",
-        "bn": "তাঁর বাংলা ভাষায় দ্রুত দক্ষতা অর্জনে আমরা আনন্দিত ও বিস্মিত হয়েছিলাম।"
+        "bn": "তাঁর বাংলা ভাষায় দ্রুত দক্ষতা অর্জনে আমরা আনন্দিত ও বিস্মিত হয়েছিলাম।"
       },
       {
         "en": "He was surprised at the unexpected news of an early holiday.",
-        "bn": "আগাম ছুটির অপ্রত্যাশিত খবরে তিনি অবাক হয়েছিলেন।"
+        "bn": "আগাম ছুটির অপ্রত্যাশিত খবরে তিনি অবাক হয়েছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -659,7 +659,7 @@
       },
       {
         "en": "The hillside cottage was surrounded with tall pine trees.",
-        "bn": "পাহাড়ি কুটিরটি উঁচু পাইন গাছে ঘেরা ছিল।"
+        "bn": "পাহাড়ি কুটিরটি উঁচু পাইন গাছে ঘেরা ছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -672,7 +672,7 @@
     "letter": "S",
     "pattern": "Suspect (sb) {{of}} (sth/doing sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কাউকে কোনো অন্যায় বা অপরাধের জন্য সন্দেহ করা",
+    "meaningBn": "কাউকে কোনো অন্যায় বা অপরাধের জন্য সন্দেহ করা",
     "meaningEn": "To believe someone may be guilty of an offense or dishonesty.",
     "synonyms": ["distrust for"],
     "examples": [
@@ -682,7 +682,7 @@
       },
       {
         "en": "He was suspected of receiving undocumented shipments.",
-        "bn": "তাঁকে নথিপত্রহীন চালান গ্রহণের জন্য সন্দেহ করা হয়েছিল।"
+        "bn": "তাঁকে নথিপত্রহীন চালান গ্রহণের জন্য সন্দেহ করা হয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -695,14 +695,14 @@
     "letter": "S",
     "pattern": "Susceptible {{of}} (proof/sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কোনো কিছু সম্ভবপর বা গ্রহণযোগ্য হওয়া (যেমন প্রমাণযোগ্য)",
+    "meaningBn": "কোনো কিছু সম্ভবপর বা গ্রহণযোগ্য হওয়া (যেমন প্রমাণযোগ্য)",
     "meaningEn": "Capable of admitting, undergoing, or allowing a process such as proof.",
     "synonyms": ["capable of"],
     "relatedForms": ["Compare: Susceptible to (flattery/cold)"],
     "examples": [
       {
         "en": "Every mathematical theorem in this chapter is susceptible of proof.",
-        "bn": "এই অধ্যায়ের প্রতিটি গাণিতিক উপপাদ্যই প্রমাণযোগ্য।"
+        "bn": "এই অধ্যায়ের প্রতিটি গাণিতিক উপপাদ্যই প্রমাণযোগ্য।"
       },
       {
         "en": "The ambiguous treaty clause is susceptible of two interpretations.",
@@ -719,7 +719,7 @@
     "letter": "S",
     "pattern": "Susceptible {{to}} (flattery/cold)",
     "partOfSpeech": "adjective",
-    "meaningBn": "সহজে প্রভাবিত বা রোগে আক্রান্ত হয় এমন",
+    "meaningBn": "সহজে প্রভাবিত বা রোগে আক্রান্ত হয় এমন",
     "meaningEn": "Easily influenced, harmed, or affected by something.",
     "synonyms": ["sensitive to", "prone to", "vulnerable to"],
     "relatedForms": ["Compare: Susceptible of (proof/sth)"],
@@ -730,7 +730,7 @@
       },
       {
         "en": "Newborn infants are especially susceptible to sudden winter chills.",
-        "bn": "নবজাতক শিশুরা হঠাৎ শীতের ঠান্ডায় বিশেষভাবে সংবেদনশীল।"
+        "bn": "নবজাতক শিশুরা হঠাৎ শীতের ঠান্ডায় বিশেষভাবে সংবেদনশীল।"
       }
     ],
     "sentenceCompletion": {
@@ -743,7 +743,7 @@
     "letter": "S",
     "pattern": "Sympathize {{in}} (misery/sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কারও দুঃখ বা দুর্দশায় সমবেদনা ও সহানুভূতি প্রকাশ করা",
+    "meaningBn": "কারও দুঃখ বা দুর্দশায় সমবেদনা ও সহানুভূতি প্রকাশ করা",
     "meaningEn": "To share feelings of sorrow or compassion regarding someone's trouble.",
     "synonyms": ["condole on"],
     "relatedForms": ["Compare: Sympathize with (sb)", "Sympathy for (sb)"],
@@ -774,7 +774,7 @@
     "examples": [
       {
         "en": "It is natural to sympathize with an honest person facing hardship.",
-        "bn": "কষ্টের মুখোমুখি একজন সৎ মানুষের প্রতি সহানুভূতিশীল হওয়া স্বাভাবিক।"
+        "bn": "কষ্টের মুখোমুখি একজন সৎ মানুষের প্রতি সহানুভূতিশীল হওয়া স্বাভাবিক।"
       },
       {
         "en": "She listened patiently and sympathized with the anxious student.",
@@ -802,7 +802,7 @@
       },
       {
         "en": "Good citizens feel deep sympathy for flood-displaced families.",
-        "bn": "সুনাগরিকেরা বন্যায় বাস্তুচ্যুত পরিবারগুলোর জন্য গভীর সহানুভূতি অনুভব করেন।"
+        "bn": "সুনাগরিকেরা বন্যায় বাস্তুচ্যুত পরিবারগুলোর জন্য গভীর সহানুভূতি অনুভব করেন।"
       }
     ],
     "sentenceCompletion": {

@@ -57,9 +57,8 @@ DECOMPOSED_PATTERNS = [
 
 # Contextual/orthographic exam stems matching canonical headwords
 STEM_VARIANT_MAP = {
-    "অপাঙ্ক্তেয়": "অপাংক্তেয়",
-    "অহ্": "অহঃ",
-    "অহঃ / দিন": "অহ্",
+    "অপাঙ্‌ক্তেয়": "অপাংক্তেয়",
+    "অহঃ / দিন": "অহঃ",
     "ক্ষীয়মাণ": "ক্ষীয়মান",
     "সুরভি": "সুরভী",
 }

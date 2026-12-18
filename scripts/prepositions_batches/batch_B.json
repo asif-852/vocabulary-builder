@@ -3,17 +3,17 @@
     "letter": "B",
     "pattern": "Baffled {{by}} (sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কোনো কিছুতে হতবুদ্ধি হওয়া বা ধাঁধায় পড়া",
+    "meaningBn": "কোনো কিছুতে হতবুদ্ধি হওয়া বা ধাঁধায় পড়া",
     "meaningEn": "Completely puzzled or perplexed by something hard to understand.",
     "synonyms": ["perplexed by", "puzzled by"],
     "examples": [
       {
         "en": "I was totally baffled by Nina's sudden change in behaviour.",
-        "bn": "নিনার আচরণের আকস্মিক পরিবর্তনে আমি একেবারে হতবুদ্ধি হয়ে গিয়েছিলাম।"
+        "bn": "নিনার আচরণের আকস্মিক পরিবর্তনে আমি একেবারে হতবুদ্ধি হয়ে গিয়েছিলাম।"
       },
       {
         "en": "Investigators remained baffled by the lack of clues at the scene.",
-        "bn": "ঘটনাস্থলে কোনো সূত্র না পেয়ে তদন্তকারীরা ধাঁধায় পড়ে ছিলেন।"
+        "bn": "ঘটনাস্থলে কোনো সূত্র না পেয়ে তদন্তকারীরা ধাঁধায় পড়ে ছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -49,17 +49,17 @@
     "letter": "B",
     "pattern": "Been {{to}} (a place)",
     "partOfSpeech": "verb",
-    "meaningBn": "কোনো স্থান পরিদর্শন করা হয়েছে এমন বোঝাতে",
+    "meaningBn": "কোনো স্থান পরিদর্শন করা হয়েছে এমন বোঝাতে",
     "meaningEn": "Having visited or traveled to a place and returned.",
     "synonyms": ["visited"],
     "examples": [
       {
         "en": "Have you ever been to the longest sea beach in the world?",
-        "bn": "আপনি কি কখনো বিশ্বের দীর্ঘতম সমুদ্রসৈকতে গিয়েছেন?"
+        "bn": "আপনি কি কখনো বিশ্বের দীর্ঘতম সমুদ্রসৈকতে গিয়েছেন?"
       },
       {
         "en": "She has been to New York twice for academic conferences.",
-        "bn": "একাডেমিক সম্মেলনের জন্য তিনি দুবার নিউইয়র্কে গিয়েছেন।"
+        "bn": "একাডেমিক সম্মেলনের জন্য তিনি দুবার নিউইয়র্কে গিয়েছেন।"
       }
     ],
     "sentenceCompletion": {
@@ -79,11 +79,11 @@
     "examples": [
       {
         "en": "He begged the favour of a few minutes from the busy director.",
-        "bn": "ব্যস্ত পরিচালকের কাছ থেকে সে কয়েক মিনিট সময়ের অনুগ্রহ চাইল।"
+        "bn": "ব্যস্ত পরিচালকের কাছ থেকে সে কয়েক মিনিট সময়ের অনুগ্রহ চাইল।"
       },
       {
         "en": "May I beg a small favor of you before you leave?",
-        "bn": "যাওয়ার আগে আমি কি আপনার কাছে একটি ছোট অনুগ্রহ চাইতে পারি?"
+        "bn": "যাওয়ার আগে আমি কি আপনার কাছে একটি ছোট অনুগ্রহ চাইতে পারি?"
       }
     ],
     "sentenceCompletion": {
@@ -96,14 +96,14 @@
     "letter": "B",
     "pattern": "Beg {{for}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কোনো কিছু ভিক্ষা চাওয়া বা কাতরভাবে প্রার্থনা করা",
+    "meaningBn": "কোনো কিছু ভিক্ষা চাওয়া বা কাতরভাবে প্রার্থনা করা",
     "meaningEn": "To ask earnestly or humbly for food, money, or mercy.",
     "synonyms": ["plead for", "ask for"],
     "relatedForms": ["Compare: Beg (sth) of (sb)"],
     "examples": [
       {
         "en": "The displaced family was forced to beg for food from strangers.",
-        "bn": "বাস্তুচ্যুত পরিবারটি অপরিচিতদের কাছে খাবার ভিক্ষা চাইতে বাধ্য হয়েছিল।"
+        "bn": "বাস্তুচ্যুত পরিবারটি অপরিচিতদের কাছে খাবার ভিক্ষা চাইতে বাধ্য হয়েছিল।"
       },
       {
         "en": "The prisoner begged for mercy before the sentence was read.",
@@ -120,13 +120,13 @@
     "letter": "B",
     "pattern": "Belong {{to}} (sb/sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কারও স্বত্বাধীন বা কোনো কিছুর অংশস্বরূপ হওয়া",
+    "meaningBn": "কারও স্বত্বাধীন বা কোনো কিছুর অংশস্বরূপ হওয়া",
     "meaningEn": "To be the property of someone or be a member/part of something.",
     "synonyms": ["pertain to"],
     "examples": [
       {
         "en": "This is not my notebook; it belongs to a colleague of mine.",
-        "bn": "এটি আমার খাতা নয়; এটি আমার এক সহকর্মীর।"
+        "bn": "এটি আমার খাতা নয়; এটি আমার এক সহকর্মীর।"
       },
       {
         "en": "Those ancient coins belong to the museum's archaeological wing.",
@@ -143,7 +143,7 @@
     "letter": "B",
     "pattern": "Bent {{upon/on}} (doing sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কোনো কিছু করতে দৃঢ়সংকল্পবদ্ধ বা বদ্ধপরিকর",
+    "meaningBn": "কোনো কিছু করতে দৃঢ়সংকল্পবদ্ধ বা বদ্ধপরিকর",
     "meaningEn": "Strongly determined or resolved to do something.",
     "synonyms": ["determined on", "resolved upon", "intent on"],
     "examples": [
@@ -199,7 +199,7 @@
       },
       {
         "en": "After the crisis, the displaced family was bereft of all hope.",
-        "bn": "সংকটের পর বাস্তুচ্যুত পরিবারটি সকল আশা থেকে বঞ্চিত হয়েছিল।"
+        "bn": "সংকটের পর বাস্তুচ্যুত পরিবারটি সকল আশা থেকে বঞ্চিত হয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -218,11 +218,11 @@
     "examples": [
       {
         "en": "Our path toward reform is beset with numerous difficulties.",
-        "bn": "সংস্কারের পথে আমাদের যাত্রা অসংখ্য সমস্যায় আকীর্ণ।"
+        "bn": "সংস্কারের পথে আমাদের যাত্রা অসংখ্য সমস্যায় আকীর্ণ।"
       },
       {
         "en": "The coastal project was beset by severe seasonal storms.",
-        "bn": "উপকূলীয় প্রকল্পটি তীব্র মৌসুমি ঝড়ের কবলে পড়েছিল।"
+        "bn": "উপকূলীয় প্রকল্পটি তীব্র মৌসুমি ঝড়ের কবলে পড়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -235,13 +235,13 @@
     "letter": "B",
     "pattern": "Bestow (sth) {{on}} (sb)",
     "partOfSpeech": "verb",
-    "meaningBn": "সম্মানার্থে কাউকে কিছু প্রদান করা বা দেওয়া",
+    "meaningBn": "সম্মানার্থে কাউকে কিছু প্রদান করা বা দেওয়া",
     "meaningEn": "To present an honor, gift, or right upon someone.",
     "synonyms": ["confer on", "grant to"],
     "examples": [
       {
         "en": "The awards will be bestowed on the top researchers tomorrow.",
-        "bn": "আগামীকাল শীর্ষ গবেষকদের হাতে পুরস্কারগুলো তুলে দেওয়া হবে।"
+        "bn": "আগামীকাল শীর্ষ গবেষকদের হাতে পুরস্কারগুলো তুলে দেওয়া হবে।"
       },
       {
         "en": "The academy bestowed honorary fellowships on three writers.",
@@ -266,11 +266,11 @@
     "examples": [
       {
         "en": "An impartial judge must never hold a bias against any party.",
-        "bn": "একজন নিরপেক্ষ বিচারকের কোনো পক্ষের বিরুদ্ধে পক্ষপাত থাকা উচিত নয়।"
+        "bn": "একজন নিরপেক্ষ বিচারকের কোনো পক্ষের বিরুদ্ধে পক্ষপাত থাকা উচিত নয়।"
       },
       {
         "en": "Journalists should guard against bias against minority viewpoints.",
-        "bn": "সাংবাদিকদের সংখ্যালঘু মতামতের বিরুদ্ধে পক্ষপাত এড়িয়ে চলা উচিত।"
+        "bn": "সাংবাদিকদের সংখ্যালঘু মতামতের বিরুদ্ধে পক্ষপাত এড়িয়ে চলা উচিত।"
       }
     ],
     "sentenceCompletion": {
@@ -295,7 +295,7 @@
       },
       {
         "en": "The curriculum shows a clear bias towards practical science.",
-        "bn": "পাঠ্যক্রমটিতে ব্যবহারিক বিজ্ঞানের প্রতি স্পষ্ট ঝোঁক দেখা যায়।"
+        "bn": "পাঠ্যক্রমটিতে ব্যবহারিক বিজ্ঞানের প্রতি স্পষ্ট ঝোঁক দেখা যায়।"
       }
     ],
     "sentenceCompletion": {
@@ -308,17 +308,17 @@
     "letter": "B",
     "pattern": "Blame (sth) {{on}} (sb)",
     "partOfSpeech": "verb",
-    "meaningBn": "কারও উপর দোষ বা দায় চাপিয়ে দেওয়া",
+    "meaningBn": "কারও উপর দোষ বা দায় চাপিয়ে দেওয়া",
     "meaningEn": "To hold someone responsible for a fault, mistake, or accident.",
     "synonyms": ["impute to"],
     "examples": [
       {
         "en": "The careless driver tried to blame the accident on the pedestrian.",
-        "bn": "অসতর্ক চালক দুর্ঘটনার দায় পথচারীর উপর চাপাতে চেষ্টা করেছিল।"
+        "bn": "অসতর্ক চালক দুর্ঘটনার দায় পথচারীর উপর চাপাতে চেষ্টা করেছিল।"
       },
       {
         "en": "Do not blame your own procrastination on bad luck.",
-        "bn": "তোমার নিজের গড়িমসির দোষ দুর্ভাগ্যের ঘাড়ে চাপিও না।"
+        "bn": "তোমার নিজের গড়িমসির দোষ দুর্ভাগ্যের ঘাড়ে চাপিও না।"
       }
     ],
     "sentenceCompletion": {
@@ -331,14 +331,14 @@
     "letter": "B",
     "pattern": "Blessed {{in}} (children/sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "কোনো কিছু নিয়ে সুখী বা ভাগ্যবান",
+    "meaningBn": "কোনো কিছু নিয়ে সুখী বা ভাগ্যবান",
     "meaningEn": "Fortunate or happy regarding someone or something.",
     "synonyms": ["happy with"],
     "relatedForms": ["Compare: Blessed with (sth)"],
     "examples": [
       {
         "en": "Tolstoy was blessed with thirteen children, though not blessed in all of them.",
-        "bn": "টলস্টয় তেরো সন্তানের জনক হলেও সবার ক্ষেত্রে তিনি সুখী ছিলেন না।"
+        "bn": "টলস্টয় তেরো সন্তানের জনক হলেও সবার ক্ষেত্রে তিনি সুখী ছিলেন না।"
       },
       {
         "en": "The couple felt truly blessed in their peaceful retirement.",
@@ -355,7 +355,7 @@
     "letter": "B",
     "pattern": "Blessed {{with}} (sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "সুস্বাস্থ্য, সন্তান বা কোনো গুণের অধিকারী হওয়া",
+    "meaningBn": "সুস্বাস্থ্য, সন্তান বা কোনো গুণের অধিকারী হওয়া",
     "meaningEn": "Endowed with or fortunate to possess something good.",
     "synonyms": ["endowed with", "gifted with"],
     "relatedForms": ["Compare: Blessed in (children/sth)"],
@@ -379,7 +379,7 @@
     "letter": "B",
     "pattern": "Blind {{of/in}} (eye)",
     "partOfSpeech": "adjective",
-    "meaningBn": "দৃষ্টিশক্তিতে অন্ধ (এক বা উভয় চোখে)",
+    "meaningBn": "দৃষ্টিশক্তিতে অন্ধ (এক বা উভয় চোখে)",
     "meaningEn": "Unable to see in one or both eyes.",
     "synonyms": ["sightless in"],
     "relatedForms": ["Compare: Blind to (fault)"],
@@ -390,7 +390,7 @@
       },
       {
         "en": "He has been blind in one eye since a childhood injury.",
-        "bn": "শৈশবের এক আঘাতের পর থেকে সে এক চোখে দেখতে পায় না।"
+        "bn": "শৈশবের এক আঘাতের পর থেকে সে এক চোখে দেখতে পায় না।"
       }
     ],
     "sentenceCompletion": {
@@ -427,17 +427,17 @@
     "letter": "B",
     "pattern": "Blush {{with}} (shame)",
     "partOfSpeech": "verb",
-    "meaningBn": "লজ্জায় লাল হওয়া বা আরক্তিম বদন হওয়া",
+    "meaningBn": "লজ্জায় লাল হওয়া বা আরক্তিম বদন হওয়া",
     "meaningEn": "To turn red in the face out of embarrassment or shyness.",
     "synonyms": ["flush with"],
     "examples": [
       {
         "en": "You should blush with shame at your own careless mistake.",
-        "bn": "তোমার নিজের অসতর্ক ভুলের জন্য লজ্জায় মুখ লাল হওয়া উচিত।"
+        "bn": "তোমার নিজের অসতর্ক ভুলের জন্য লজ্জায় মুখ লাল হওয়া উচিত।"
       },
       {
         "en": "The young actor blushed with pride when the audience applauded.",
-        "bn": "দর্শকের করতালিতে তরুণ অভিনেতার মুখ গর্বে রক্তিম হয়ে উঠল।"
+        "bn": "দর্শকের করতালিতে তরুণ অভিনেতার মুখ গর্বে রক্তিম হয়ে উঠল।"
       }
     ],
     "sentenceCompletion": {
@@ -456,11 +456,11 @@
     "examples": [
       {
         "en": "A genuinely modest person never boasts of his own merit.",
-        "bn": "একজন প্রকৃত বিনয়ী মানুষ কখনো নিজের গুণ নিয়ে গর্ব করেন না।"
+        "bn": "একজন প্রকৃত বিনয়ী মানুষ কখনো নিজের গুণ নিয়ে গর্ব করেন না।"
       },
       {
         "en": "He always boasts of his family wealth wherever he goes.",
-        "bn": "যেখানেই সে যায়, সব সময় নিজের পারিবারিক সম্পদের অহংকার করে।"
+        "bn": "যেখানেই সে যায়, সব সময় নিজের পারিবারিক সম্পদের অহংকার করে।"
       }
     ],
     "sentenceCompletion": {
@@ -473,13 +473,13 @@
     "letter": "B",
     "pattern": "Bound {{by}} (contract/sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "চুক্তি বা নিয়মে বাধ্য বা আবদ্ধ",
+    "meaningBn": "চুক্তি বা নিয়মে বাধ্য বা আবদ্ধ",
     "meaningEn": "Legally or morally obliged by an agreement, duty, or rule.",
     "synonyms": ["obliged by", "constrained by"],
     "examples": [
       {
         "en": "I was bound by contract to deliver the manuscript by Friday.",
-        "bn": "শুক্রবারের মধ্যে পাণ্ডুলিপি জমা দিতে আমি চুক্তি অনুযায়ী বাধ্য ছিলাম।"
+        "bn": "শুক্রবারের মধ্যে পাণ্ডুলিপি জমা দিতে আমি চুক্তি অনুযায়ী বাধ্য ছিলাম।"
       },
       {
         "en": "Every member is bound by the club's strict code of honor.",
@@ -496,17 +496,17 @@
     "letter": "B",
     "pattern": "Brood {{over/on}} (misfortune/sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "বিষন্নভাবে অনবরত কোনো বিষয় নিয়ে চিন্তা করা",
+    "meaningBn": "বিষন্নভাবে অনবরত কোনো বিষয় নিয়ে চিন্তা করা",
     "meaningEn": "To think deeply and unhappily for a long time about something.",
     "synonyms": ["dwell on", "ponder over"],
     "examples": [
       {
         "en": "He sat quietly by the window brooding over whether life was fair.",
-        "bn": "জীবন ন্যায়সংগত কি না তা নিয়ে বিষন্নভাবে ভাবতে ভাবতে সে জানালার পাশে বসে রইল।"
+        "bn": "জীবন ন্যায়সংগত কি না তা নিয়ে বিষন্নভাবে ভাবতে ভাবতে সে জানালার পাশে বসে রইল।"
       },
       {
         "en": "Do not brood so much on your past misfortune; focus on tomorrow.",
-        "bn": "অতীতের দুর্ভাগ্য নিয়ে এত ভেবো না; আগামীকালের দিকে মনোযোগ দাও।"
+        "bn": "অতীতের দুর্ভাগ্য নিয়ে এত ভেবো না; আগামীকালের দিকে মনোযোগ দাও।"
       }
     ],
     "sentenceCompletion": {
@@ -519,18 +519,18 @@
     "letter": "B",
     "pattern": "Burst {{into}} (tears/laughter)",
     "partOfSpeech": "verb",
-    "meaningBn": "হঠাৎ কান্নায় বা হাসিতে ভেঙে পড়া",
+    "meaningBn": "হঠাৎ কান্নায় বা হাসিতে ভেঙে পড়া",
     "meaningEn": "To suddenly begin crying, laughing, or showing strong emotion.",
     "synonyms": ["break into"],
     "relatedForms": ["Compare: Burst out (laughing/crying)"],
     "examples": [
       {
         "en": "Upon hearing the sad news, the child suddenly burst into tears.",
-        "bn": "দুঃসংবাদটি শুনেই শিশুটি হঠাৎ কান্নায় ভেঙে পড়ল।"
+        "bn": "দুঃসংবাদটি শুনেই শিশুটি হঠাৎ কান্নায় ভেঙে পড়ল।"
       },
       {
         "en": "The dry brushwood burst into flames within seconds.",
-        "bn": "শুকনো ঝোপঝাড়ে কয়েক সেকেন্ডের মধ্যেই দাউদাউ করে আগুন ধরে গেল।"
+        "bn": "শুকনো ঝোপঝাড়ে কয়েক সেকেন্ডের মধ্যেই দাউদাউ করে আগুন ধরে গেল।"
       }
     ],
     "sentenceCompletion": {
@@ -543,14 +543,14 @@
     "letter": "B",
     "pattern": "Burst {{out}} (laughing/crying)",
     "partOfSpeech": "verb",
-    "meaningBn": "হঠাৎ হাসিতে বা কান্নায় ফেটে পড়া",
+    "meaningBn": "হঠাৎ হাসিতে বা কান্নায় ফেটে পড়া",
     "meaningEn": "To suddenly start laughing or crying loudly.",
     "synonyms": [],
     "relatedForms": ["Compare: Burst into (tears/laughter)"],
     "examples": [
       {
         "en": "The entire classroom burst out laughing at the witty remark.",
-        "bn": "রসিকতাপূর্ণ মন্তব্যটি শুনে পুরো শ্রেণিকক্ষ হাসিতে ফেটে পড়ল।"
+        "bn": "রসিকতাপূর্ণ মন্তব্যটি শুনে পুরো শ্রেণিকক্ষ হাসিতে ফেটে পড়ল।"
       },
       {
         "en": "Unable to hold back her relief, she burst out crying.",

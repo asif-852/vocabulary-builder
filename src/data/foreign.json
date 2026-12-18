@@ -7,7 +7,7 @@
     "word": "À la mode",
     "origin": "French",
     "grammarRole": "adverb",
-    "meaningBn": "চলতি ফ্যাশন বা রীতি অনুযায়ী; আধুনিক ও কেতাদুরস্ত",
+    "meaningBn": "চলতি ফ্যাশন বা রীতি অনুযায়ী; আধুনিক ও কেতাদুরস্ত",
     "meaningEn": "In or according to the current fashion; stylish and up to date",
     "synonyms": [
       "fashionable",
@@ -17,11 +17,11 @@
     "examples": [
       {
         "en": "She always dresses à la mode, keeping up with every seasonal trend.",
-        "bn": "তিনি প্রতিটি মৌসুমি ধারার সাথে তাল মিলিয়ে সবসময় চলতি ফ্যাশন অনুযায়ী পোশাক পরেন।"
+        "bn": "তিনি প্রতিটি মৌসুমি ধারার সাথে তাল মিলিয়ে সবসময় চলতি ফ্যাশন অনুযায়ী পোশাক পরেন।"
       },
       {
         "en": "The boutique is famous for designing evening gowns that are thoroughly à la mode.",
-        "bn": "বুটিকটি পুরোপুরি চলতি ফ্যাশন অনুযায়ী সান্ধ্য পোশাক নকশা করার জন্য বিখ্যাত।"
+        "bn": "বুটিকটি পুরোপুরি চলতি ফ্যাশন অনুযায়ী সান্ধ্য পোশাক নকশা করার জন্য বিখ্যাত।"
       }
     ]
   },
@@ -33,7 +33,7 @@
     "word": "A posteriori",
     "origin": "Latin",
     "grammarRole": "adverb",
-    "meaningBn": "কার্য থেকে কারণের দিকে যুক্তি প্রয়োগ করে প্রাপ্ত; পূর্বানুমানের বদলে প্রত্যক্ষ অভিজ্ঞতা বা পর্যবেক্ষণলব্ধ",
+    "meaningBn": "কার্য থেকে কারণের দিকে যুক্তি প্রয়োগ করে প্রাপ্ত; পূর্বানুমানের বদলে প্রত্যক্ষ অভিজ্ঞতা বা পর্যবেক্ষণলব্ধ",
     "meaningEn": "Reasoning from observed facts or effects back to their causes; based on experience or empirical observation rather than prior theory",
     "synonyms": [
       "empirical",
@@ -46,7 +46,7 @@
       },
       {
         "en": "By examining the damage at the site, the investigators formed an a posteriori explanation of how the fire started.",
-        "bn": "ঘটনাস্থলের ক্ষয়ক্ষতি পরীক্ষা করে তদন্তকারীরা কার্য থেকে কারণ অনুসন্ধানের মাধ্যমে আগুন লাগার একটি ব্যাখ্যা দাঁড় করান।"
+        "bn": "ঘটনাস্থলের ক্ষয়ক্ষতি পরীক্ষা করে তদন্তকারীরা কার্য থেকে কারণ অনুসন্ধানের মাধ্যমে আগুন লাগার একটি ব্যাখ্যা দাঁড় করান।"
       }
     ]
   },
@@ -58,7 +58,7 @@
     "word": "A priori",
     "origin": "Latin",
     "grammarRole": "adverb",
-    "meaningBn": "কারণ থেকে কার্যের দিকে যুক্তি প্রয়োগ করে প্রাপ্ত; প্রত্যক্ষ অভিজ্ঞতা বা প্রমাণের আগেই তত্ত্ব বা অনুমানের ভিত্তিতে গৃহীত",
+    "meaningBn": "কারণ থেকে কার্যের দিকে যুক্তি প্রয়োগ করে প্রাপ্ত; প্রত্যক্ষ অভিজ্ঞতা বা প্রমাণের আগেই তত্ত্ব বা অনুমানের ভিত্তিতে গৃহীত",
     "meaningEn": "Reasoning from general principles or causes to expected effects; known or assumed prior to empirical observation or experience",
     "synonyms": [
       "deductive",
@@ -67,11 +67,11 @@
     "examples": [
       {
         "en": "Mathematical truths such as two plus two equaling four are known a priori, without needing physical experiments.",
-        "bn": "দুই যোগ দুই সমান চার—এ ধরনের গাণিতিক সত্যগুলো কোনো ভৌত পরীক্ষা ছাড়াই পূর্বসিদ্ধ যুক্তির মাধ্যমে জানা যায়।"
+        "bn": "দুই যোগ দুই সমান চার—এ ধরনের গাণিতিক সত্যগুলো কোনো ভৌত পরীক্ষা ছাড়াই পূর্বসিদ্ধ যুক্তির মাধ্যমে জানা যায়।"
       },
       {
         "en": "The committee warned against making a priori judgments before reviewing the actual financial records.",
-        "bn": "কমিটি প্রকৃত আর্থিক নথিপত্র পর্যালোচনা করার আগেই পূর্বানুমানভিত্তিক সিদ্ধান্ত না নেওয়ার বিষয়ে সতর্ক করেছে।"
+        "bn": "কমিটি প্রকৃত আর্থিক নথিপত্র পর্যালোচনা করার আগেই পূর্বানুমানভিত্তিক সিদ্ধান্ত না নেওয়ার বিষয়ে সতর্ক করেছে।"
       }
     ]
   },
@@ -83,7 +83,7 @@
     "word": "À propos",
     "origin": "French",
     "grammarRole": "adjective",
-    "meaningBn": "প্রাসঙ্গিক, যথাযথ ও সুসঙ্গত; কোনো বিষয়ে বা প্রসঙ্গে",
+    "meaningBn": "প্রাসঙ্গিক, যথাযথ ও সুসঙ্গত; কোনো বিষয়ে বা প্রসঙ্গে",
     "meaningEn": "Relevant, appropriate, and directly to the point; with reference to or concerning",
     "synonyms": [
       "pertinent",
@@ -93,11 +93,11 @@
     "examples": [
       {
         "en": "Her remarks about budget discipline were entirely à propos during the crisis meeting.",
-        "bn": "সংকটকালীন বৈঠকে বাজেট শৃঙ্খলা নিয়ে তাঁর মন্তব্যগুলো ছিল সম্পূর্ণ প্রাসঙ্গিক।"
+        "bn": "সংকটকালীন বৈঠকে বাজেট শৃঙ্খলা নিয়ে তাঁর মন্তব্যগুলো ছিল সম্পূর্ণ প্রাসঙ্গিক।"
       },
       {
         "en": "His timely example was quite à propos and helped clarify the complex legal point.",
-        "bn": "তাঁর সময়োপযোগী উদাহরণটি ছিল বেশ প্রাসঙ্গিক এবং এটি জটিল আইনি বিষয়টি স্পষ্ট করতে সাহায্য করেছিল।"
+        "bn": "তাঁর সময়োপযোগী উদাহরণটি ছিল বেশ প্রাসঙ্গিক এবং এটি জটিল আইনি বিষয়টি স্পষ্ট করতে সাহায্য করেছিল।"
       }
     ]
   },
@@ -119,11 +119,11 @@
     "examples": [
       {
         "en": "Because the applicant forged the guarantor's signature, the contract was declared void ab initio.",
-        "bn": "আবেদনকারী জামিনদারের স্বাক্ষর জাল করায় চুক্তিটি শুরু থেকেই বাতিল বলে ঘোষিত হয়েছিল।"
+        "bn": "আবেদনকারী জামিনদারের স্বাক্ষর জাল করায় চুক্তিটি শুরু থেকেই বাতিল বলে ঘোষিত হয়েছিল।"
       },
       {
         "en": "Rather than patching the flawed system, the engineers decided to rebuild the software ab initio.",
-        "bn": "ত্রুটিপূর্ণ ব্যবস্থাটি জোড়াতালি দিয়ে ঠিক করার বদলে প্রকৌশলীরা সফটওয়্যারটি একেবারে শুরু থেকে নতুন করে গড়ার সিদ্ধান্ত নিলেন।"
+        "bn": "ত্রুটিপূর্ণ ব্যবস্থাটি জোড়াতালি দিয়ে ঠিক করার বদলে প্রকৌশলীরা সফটওয়্যারটি একেবারে শুরু থেকে নতুন করে গড়ার সিদ্ধান্ত নিলেন।"
       }
     ]
   },
@@ -144,11 +144,11 @@
     "examples": [
       {
         "en": "Lasting institutional reform must arise ab intra rather than being forced solely by outside pressure.",
-        "bn": "টেকসই প্রাতিষ্ঠানিক সংস্কার কেবল বাইরের চাপে আরোপিত না হয়ে ভেতর থেকেই গড়ে উঠতে হবে।"
+        "bn": "টেকসই প্রাতিষ্ঠানিক সংস্কার কেবল বাইরের চাপে আরোপিত না হয়ে ভেতর থেকেই গড়ে উঠতে হবে।"
       },
       {
         "en": "The philosopher argued that genuine moral strength develops ab intra through self-reflection.",
-        "bn": "দার্শনিক যুক্তি দিয়েছিলেন যে প্রকৃত নৈতিক শক্তি আত্মচিন্তার মাধ্যমে ভেতর থেকেই বিকশিত হয়।"
+        "bn": "দার্শনিক যুক্তি দিয়েছিলেন যে প্রকৃত নৈতিক শক্তি আত্মচিন্তার মাধ্যমে ভেতর থেকেই বিকশিত হয়।"
       }
     ]
   },
@@ -170,11 +170,11 @@
     "examples": [
       {
         "en": "Unable to afford a prolonged legal battle, the small landowner signed the settlement ab invito.",
-        "bn": "দীর্ঘ আইনি লড়াইয়ের ব্যয় বহন করতে না পেরে ক্ষুদ্র জমির মালিক অনিচ্ছা সত্ত্বেও মীমাংসাপত্রে স্বাক্ষর করেন।"
+        "bn": "দীর্ঘ আইনি লড়াইয়ের ব্যয় বহন করতে না পেরে ক্ষুদ্র জমির মালিক অনিচ্ছা সত্ত্বেও মীমাংসাপত্রে স্বাক্ষর করেন।"
       },
       {
         "en": "She agreed to testify ab invito only after receiving a formal court order.",
-        "bn": "কেবল আদালতের আনুষ্ঠানিক আদেশ পাওয়ার পরই তিনি অনিচ্ছা সত্ত্বেও সাক্ষ্য দিতে রাজি হয়েছিলেন।"
+        "bn": "কেবল আদালতের আনুষ্ঠানিক আদেশ পাওয়ার পরই তিনি অনিচ্ছা সত্ত্বেও সাক্ষ্য দিতে রাজি হয়েছিলেন।"
       }
     ]
   },
@@ -195,11 +195,11 @@
     "examples": [
       {
         "en": "Historians examined the folk tradition ab origine, starting from its roots in ancient river-valley settlements.",
-        "bn": "ইতিহাসবিদেরা প্রাচীন নদীতীরবর্তী জনপদগুলোর শিকড় ধরে একেবারে আদি উৎস থেকে লোকঐতিহ্যটি পর্যালোচনা করেছেন।"
+        "bn": "ইতিহাসবিদেরা প্রাচীন নদীতীরবর্তী জনপদগুলোর শিকড় ধরে একেবারে আদি উৎস থেকে লোকঐতিহ্যটি পর্যালোচনা করেছেন।"
       },
       {
         "en": "The indigenous community has inhabited these forested hills ab origine.",
-        "bn": "আদিবাসী সম্প্রদায়টি একেবারে আদি থেকেই এই অরণ্যঘেরা পাহাড়ে বসবাস করে আসছে।"
+        "bn": "আদিবাসী সম্প্রদায়টি একেবারে আদি থেকেই এই অরণ্যঘেরা পাহাড়ে বসবাস করে আসছে।"
       }
     ]
   },
@@ -211,7 +211,7 @@
     "word": "Ab ovo",
     "origin": "Latin",
     "grammarRole": "adverb",
-    "meaningBn": "একেবারে গোড়া বা শুরু থেকে (অনেক সময় বিরক্তিকরভাবে অতি দূর অতীত থেকে)",
+    "meaningBn": "একেবারে গোড়া বা শুরু থেকে (অনেক সময় বিরক্তিকরভাবে অতি দূর অতীত থেকে)",
     "meaningEn": "From the very beginning (literally 'from the egg'); often used of an account or narrative started tediously far back",
     "synonyms": [
       "from the very beginning",
@@ -221,11 +221,11 @@
     "examples": [
       {
         "en": "Instead of plunging straight into the main plot, the author began the novel ab ovo, detailing three generations of ancestors.",
-        "bn": "সরাসরি মূল কাহিনিতে না ঢুকে লেখক তিন প্রজন্মের পূর্বপুরুষদের বিবরণ দিয়ে উপন্যাসটি একেবারে গোড়া থেকে শুরু করলেন।"
+        "bn": "সরাসরি মূল কাহিনিতে না ঢুকে লেখক তিন প্রজন্মের পূর্বপুরুষদের বিবরণ দিয়ে উপন্যাসটি একেবারে গোড়া থেকে শুরু করলেন।"
       },
       {
         "en": "We did not have time to hear the entire dispute ab ovo, so we asked him to focus on recent events.",
-        "bn": "পুরো বিবাদটি একেবারে শুরু থেকে শোনার সময় আমাদের ছিল না, তাই আমরা তাঁকে সাম্প্রতিক ঘটনাগুলোর ওপর আলোকপাত করতে বললাম।"
+        "bn": "পুরো বিবাদটি একেবারে শুরু থেকে শোনার সময় আমাদের ছিল না, তাই আমরা তাঁকে সাম্প্রতিক ঘটনাগুলোর ওপর আলোকপাত করতে বললাম।"
       }
     ]
   },
@@ -237,7 +237,7 @@
     "word": "Ad hoc",
     "origin": "Latin",
     "grammarRole": "adjective",
-    "meaningBn": "কোনো বিশেষ বা তাৎক্ষণিক উদ্দেশ্যে গঠিত বা গৃহীত; তদর্থক (স্থায়ী ব্যবস্থার অংশ নয় এমন)",
+    "meaningBn": "কোনো বিশেষ বা তাৎক্ষণিক উদ্দেশ্যে গঠিত বা গৃহীত; তদর্থক (স্থায়ী ব্যবস্থার অংশ নয় এমন)",
     "meaningEn": "Created, arranged, or done for a particular, immediate purpose only, rather than as part of a permanent plan",
     "synonyms": [
       "special-purpose",
@@ -246,11 +246,11 @@
     "examples": [
       {
         "en": "The university formed an ad hoc committee to investigate the recent examination irregularities.",
-        "bn": "সাম্প্রতিক পরীক্ষার অনিয়মগুলো তদন্ত করার জন্য বিশ্ববিদ্যালয় একটি তদর্থক কমিটি গঠন করেছে।"
+        "bn": "সাম্প্রতিক পরীক্ষার অনিয়মগুলো তদন্ত করার জন্য বিশ্ববিদ্যালয় একটি তদর্থক কমিটি গঠন করেছে।"
       },
       {
         "en": "Instead of following a long-term policy, the manager made ad hoc decisions whenever a problem arose.",
-        "bn": "দীর্ঘমেয়াদি নীতিমালা অনুসরণ করার পরিবর্তে ব্যবস্থাপক যখনই কোনো সমস্যা দেখা দিত তখনই তাৎক্ষণিক উদ্দেশ্যে সিদ্ধান্ত নিতেন।"
+        "bn": "দীর্ঘমেয়াদি নীতিমালা অনুসরণ করার পরিবর্তে ব্যবস্থাপক যখনই কোনো সমস্যা দেখা দিত তখনই তাৎক্ষণিক উদ্দেশ্যে সিদ্ধান্ত নিতেন।"
       }
     ]
   },
@@ -262,7 +262,7 @@
     "word": "Ad hominem",
     "origin": "Latin",
     "grammarRole": "adjective",
-    "meaningBn": "যুক্তির বিষয়বস্তুর বদলে ব্যক্তির চরিত্র, উদ্দেশ্য বা ব্যক্তিগত বৈশিষ্ট্যকে আক্রমণ করে এমন; ব্যক্তিগত বা ব্যক্তিকেন্দ্রিক",
+    "meaningBn": "যুক্তির বিষয়বস্তুর বদলে ব্যক্তির চরিত্র, উদ্দেশ্য বা ব্যক্তিগত বৈশিষ্ট্যকে আক্রমণ করে এমন; ব্যক্তিগত বা ব্যক্তিকেন্দ্রিক",
     "meaningEn": "Directed against a person's character or motives rather than the position or argument they are maintaining; personal",
     "synonyms": [
       "personal"
@@ -270,11 +270,11 @@
     "examples": [
       {
         "en": "Rather than refuting his opponent's economic data, the candidate resorted to ad hominem attacks during the debate.",
-        "bn": "প্রতিপক্ষের অর্থনৈতিক তথ্য খণ্ডন করার বদলে প্রার্থী বিতর্কের সময় ব্যক্তিগত আক্রমণের আশ্রয় নেন।"
+        "bn": "প্রতিপক্ষের অর্থনৈতিক তথ্য খণ্ডন করার বদলে প্রার্থী বিতর্কের সময় ব্যক্তিগত আক্রমণের আশ্রয় নেন।"
       },
       {
         "en": "The judges warned the debaters to avoid ad hominem remarks and focus strictly on the motion.",
-        "bn": "বিচারকেরা বিতার্কিকদের ব্যক্তিকেন্দ্রিক মন্তব্য পরিহার করে কেবল প্রস্তাবটির ওপর মনোযোগ দেওয়ার জন্য সতর্ক করেন।"
+        "bn": "বিচারকেরা বিতার্কিকদের ব্যক্তিকেন্দ্রিক মন্তব্য পরিহার করে কেবল প্রস্তাবটির ওপর মনোযোগ দেওয়ার জন্য সতর্ক করেন।"
       }
     ]
   },
@@ -300,7 +300,7 @@
       },
       {
         "en": "A line segment can theoretically be divided into smaller parts ad infinitum.",
-        "bn": "তাত্ত্বিকভাবে একটি রেখাংশকে সীমাহীনভাবে আরও ক্ষুদ্রতর অংশে বিভক্ত করা যায়।"
+        "bn": "তাত্ত্বিকভাবে একটি রেখাংশকে সীমাহীনভাবে আরও ক্ষুদ্রতর অংশে বিভক্ত করা যায়।"
       }
     ]
   },
@@ -312,7 +312,7 @@
     "word": "Ad interim",
     "origin": "Latin",
     "grammarRole": "adverb",
-    "meaningBn": "অন্তর্বর্তীকালীন; মধ্যবর্তী সময়ের জন্য বা আপাতত",
+    "meaningBn": "অন্তর্বর্তীকালীন; মধ্যবর্তী সময়ের জন্য বা আপাতত",
     "meaningEn": "For the intervening time; in the meantime; temporary or provisional until a permanent arrangement is made",
     "synonyms": [
       "meanwhile",
@@ -322,11 +322,11 @@
     "examples": [
       {
         "en": "A permanent director will be appointed next month; ad interim, the deputy will oversee daily operations.",
-        "bn": "আগামী মাসে একজন স্থায়ী পরিচালক নিয়োগ দেওয়া হবে; মধ্যবর্তী সময়ে উপপরিচালক দৈনন্দিন কার্যক্রম তদারকি করবেন।"
+        "bn": "আগামী মাসে একজন স্থায়ী পরিচালক নিয়োগ দেওয়া হবে; মধ্যবর্তী সময়ে উপপরিচালক দৈনন্দিন কার্যক্রম তদারকি করবেন।"
       },
       {
         "en": "The ministry issued an ad interim directive to keep emergency clinics open during the holiday.",
-        "bn": "ছুটির সময়ে জরুরি ক্লিনিকগুলো খোলা রাখার জন্য মন্ত্রণালয় একটি অন্তর্বর্তীকালীন নির্দেশনা জারি করেছে।"
+        "bn": "ছুটির সময়ে জরুরি ক্লিনিকগুলো খোলা রাখার জন্য মন্ত্রণালয় একটি অন্তর্বর্তীকালীন নির্দেশনা জারি করেছে।"
       }
     ]
   },
@@ -338,7 +338,7 @@
     "word": "Ad libitum (ad lib.)",
     "origin": "Latin",
     "grammarRole": "adverb",
-    "meaningBn": "নিজের ইচ্ছামতো, যতটুকু খুশি ততটুকু; তাৎক্ষণিকভাবে বা পূর্বপ্রস্তুতি ছাড়াই স্বতঃস্ফূর্তভাবে",
+    "meaningBn": "নিজের ইচ্ছামতো, যতটুকু খুশি ততটুকু; তাৎক্ষণিকভাবে বা পূর্বপ্রস্তুতি ছাড়াই স্বতঃস্ফূর্তভাবে",
     "meaningEn": "At one's pleasure; as much or as often as desired; spoken or performed spontaneously without prior preparation",
     "synonyms": [
       "as desired",
@@ -348,11 +348,11 @@
     "examples": [
       {
         "en": "In the nutrition study, the laboratory mice were given access to food and water ad libitum.",
-        "bn": "পুষ্টি-সংক্রান্ত গবেষণায় পরীক্ষাগারের ইঁদুরগুলোকে ইচ্ছামতো খাবার ও পানি গ্রহণের সুযোগ দেওয়া হয়েছিল।"
+        "bn": "পুষ্টি-সংক্রান্ত গবেষণায় পরীক্ষাগারের ইঁদুরগুলোকে ইচ্ছামতো খাবার ও পানি গ্রহণের সুযোগ দেওয়া হয়েছিল।"
       },
       {
         "en": "When the teleprompter failed, the experienced anchor spoke ad lib. for several minutes without losing composure.",
-        "bn": "টেলিপ্রম্পটার বিকল হয়ে গেলে অভিজ্ঞ উপস্থাপক বিচলিত না হয়ে কয়েক মিনিট ধরে পূর্বপ্রস্তুতি ছাড়াই স্বতঃস্ফূর্তভাবে কথা বলে যান।"
+        "bn": "টেলিপ্রম্পটার বিকল হয়ে গেলে অভিজ্ঞ উপস্থাপক বিচলিত না হয়ে কয়েক মিনিট ধরে পূর্বপ্রস্তুতি ছাড়াই স্বতঃস্ফূর্তভাবে কথা বলে যান।"
       }
     ]
   },
@@ -364,7 +364,7 @@
     "word": "Ad nauseam",
     "origin": "Latin",
     "grammarRole": "adverb",
-    "meaningBn": "অসহ্য বা বিরক্তিকর পর্যায় পর্যন্ত; বারবার পুনরাবৃত্তির ফলে বিতৃষ্ণা জন্মানো পর্যন্ত",
+    "meaningBn": "অসহ্য বা বিরক্তিকর পর্যায় পর্যন্ত; বারবার পুনরাবৃত্তির ফলে বিতৃষ্ণা জন্মানো পর্যন্ত",
     "meaningEn": "To a sickening, tedious, or excessive degree, especially through constant repetition",
     "synonyms": [
       "to excess"
@@ -372,11 +372,11 @@
     "examples": [
       {
         "en": "The television channel replayed the same political advertisement ad nauseam throughout the election week.",
-        "bn": "নির্বাচনী সপ্তাহজুড়ে টেলিভিশন চ্যানেলটি একই রাজনৈতিক বিজ্ঞাপন বিরক্তিকর পর্যায় পর্যন্ত বারবার প্রচার করেছে।"
+        "bn": "নির্বাচনী সপ্তাহজুড়ে টেলিভিশন চ্যানেলটি একই রাজনৈতিক বিজ্ঞাপন বিরক্তিকর পর্যায় পর্যন্ত বারবার প্রচার করেছে।"
       },
       {
         "en": "He boasted about his minor achievement ad nauseam until everyone at the table changed the subject.",
-        "bn": "তিনি তাঁর সামান্য সাফল্য নিয়ে অসহ্য পর্যায় পর্যন্ত বড়াই করতে থাকলেন, যতক্ষণ না টেবিলের সবাই প্রসঙ্গ বদলে ফেলল।"
+        "bn": "তিনি তাঁর সামান্য সাফল্য নিয়ে অসহ্য পর্যায় পর্যন্ত বড়াই করতে থাকলেন, যতক্ষণ না টেবিলের সবাই প্রসঙ্গ বদলে ফেলল।"
       }
     ]
   },
@@ -388,7 +388,7 @@
     "word": "Ad referendum",
     "origin": "Latin",
     "grammarRole": "adverb",
-    "meaningBn": "অধিকতর বিবেচনা বা উচ্চতর কর্তৃপক্ষের চূড়ান্ত অনুমোদনের সাপেক্ষে; পরবর্তী বিবেচনার জন্য",
+    "meaningBn": "অধিকতর বিবেচনা বা উচ্চতর কর্তৃপক্ষের চূড়ান্ত অনুমোদনের সাপেক্ষে; পরবর্তী বিবেচনার জন্য",
     "meaningEn": "For further consideration; accepted or signed provisionally, subject to referral and final approval by a higher authority",
     "synonyms": [
       "for further consideration",
@@ -398,7 +398,7 @@
     "examples": [
       {
         "en": "The envoy signed the trade draft ad referendum, as the cabinet still had to ratify its terms.",
-        "bn": "মন্ত্রিসভার অনুমোদন বাকি থাকায় দূত বাণিজ্য খসড়াটি পরবর্তী বিবেচনা ও অনুমোদনের সাপেক্ষে স্বাক্ষর করেন।"
+        "bn": "মন্ত্রিসভার অনুমোদন বাকি থাকায় দূত বাণিজ্য খসড়াটি পরবর্তী বিবেচনা ও অনুমোদনের সাপেক্ষে স্বাক্ষর করেন।"
       },
       {
         "en": "The delegate accepted the amended clause ad referendum so that her government could examine it further.",
@@ -427,7 +427,7 @@
       },
       {
         "en": "Unlike a fixed fee per item, an ad valorem duty increases when the market price of goods rises.",
-        "bn": "প্রতিটি পণ্যে নির্দিষ্ট ফির বিপরীতে, পণ্যের বাজারদর বাড়লে মূল্য অনুপাতে আরোপিত শুল্ক বৃদ্ধি পায়।"
+        "bn": "প্রতিটি পণ্যে নির্দিষ্ট ফির বিপরীতে, পণ্যের বাজারদর বাড়লে মূল্য অনুপাতে আরোপিত শুল্ক বৃদ্ধি পায়।"
       }
     ]
   },
@@ -452,7 +452,7 @@
       },
       {
         "en": "Journalists are expected to reproduce official statements ad verbum when placing them inside quotation marks.",
-        "bn": "উদ্ধৃতিচিহ্নের ভেতরে ব্যবহারের সময় সাংবাদিকেরা দাপ্তরিক বিবৃতি হুবহু বা অক্ষরে অক্ষরে তুলে ধরবেন বলে প্রত্যাশা করা হয়।"
+        "bn": "উদ্ধৃতিচিহ্নের ভেতরে ব্যবহারের সময় সাংবাদিকেরা দাপ্তরিক বিবৃতি হুবহু বা অক্ষরে অক্ষরে তুলে ধরবেন বলে প্রত্যাশা করা হয়।"
       }
     ]
   },
@@ -464,7 +464,7 @@
     "word": "Adieu",
     "origin": "French",
     "grammarRole": "clause",
-    "meaningBn": "বিদায়; বিদায় সম্ভাষণ ('bid adieu' অর্থে বিদায় জানানো)",
+    "meaningBn": "বিদায়; বিদায় সম্ভাষণ ('bid adieu' অর্থে বিদায় জানানো)",
     "meaningEn": "Goodbye or farewell, used either at parting or as a noun meaning a farewell (as in 'bid adieu')",
     "synonyms": [
       "farewell",
@@ -473,11 +473,11 @@
     "examples": [
       {
         "en": "Before boarding the evening train, she waved from the platform and called out adieu to her friends.",
-        "bn": "সন্ধ্যার ট্রেনে ওঠার আগে তিনি প্ল্যাটফর্ম থেকে হাত নেড়ে বন্ধুদের বিদায় জানালেন।"
+        "bn": "সন্ধ্যার ট্রেনে ওঠার আগে তিনি প্ল্যাটফর্ম থেকে হাত নেড়ে বন্ধুদের বিদায় জানালেন।"
       },
       {
         "en": "After thirty years of dedicated teaching, the retiring professor bade a warm adieu to his students.",
-        "bn": "ত্রিশ বছর নিষ্ঠার সাথে শিক্ষকতা করার পর অবসরগ্রহণকারী অধ্যাপক তাঁর শিক্ষার্থীদের আন্তরিক বিদায় জানালেন।"
+        "bn": "ত্রিশ বছর নিষ্ঠার সাথে শিক্ষকতা করার পর অবসরগ্রহণকারী অধ্যাপক তাঁর শিক্ষার্থীদের আন্তরিক বিদায় জানালেন।"
       }
     ]
   },
@@ -497,11 +497,11 @@
     "examples": [
       {
         "en": "All candidates are required to submit a signed affidavit declaring their assets and liabilities.",
-        "bn": "সব প্রার্থীকে তাঁদের সম্পদ ও দায়ের হিসাব ঘোষণা করে একটি স্বাক্ষরিত হলফনামা জমা দিতে হয়।"
+        "bn": "সব প্রার্থীকে তাঁদের সম্পদ ও দায়ের হিসাব ঘোষণা করে একটি স্বাক্ষরিত হলফনামা জমা দিতে হয়।"
       },
       {
         "en": "Because the key eyewitness could not attend the hearing, the lawyer submitted her notarized affidavit to the court.",
-        "bn": "প্রধান প্রত্যক্ষদর্শী শুনানিতে উপস্থিত হতে না পারায় আইনজীবী আদালতে তাঁর নোটারিকৃত হলফনামা জমা দেন।"
+        "bn": "প্রধান প্রত্যক্ষদর্শী শুনানিতে উপস্থিত হতে না পারায় আইনজীবী আদালতে তাঁর নোটারিকৃত হলফনামা জমা দেন।"
       }
     ]
   },
@@ -513,17 +513,17 @@
     "word": "Alma mater",
     "origin": "Latin",
     "grammarRole": "noun",
-    "meaningBn": "যে স্কুল, কলেজ বা বিশ্ববিদ্যালয়ে কেউ আগে পড়াশোনা করেছে (নিজের প্রাক্তন শিক্ষাপ্রতিষ্ঠান); আক্ষরিক অর্থে ধাত্রীমাতা বা লালনকারী জননী",
+    "meaningBn": "যে স্কুল, কলেজ বা বিশ্ববিদ্যালয়ে কেউ আগে পড়াশোনা করেছে (নিজের প্রাক্তন শিক্ষাপ্রতিষ্ঠান); আক্ষরিক অর্থে ধাত্রীমাতা বা লালনকারী জননী",
     "meaningEn": "The school, college, or university that one once attended; literally, a nourishing or fostering mother",
     "synonyms": [],
     "examples": [
       {
         "en": "Every autumn, the renowned scientist returns to Dhaka University, his beloved alma mater, to deliver a guest lecture.",
-        "bn": "প্রতি শরতে খ্যাতিমান বিজ্ঞানী অতিথি বক্তৃতা দেওয়ার জন্য তাঁর প্রিয় প্রাক্তন শিক্ষাপ্রতিষ্ঠান ঢাকা বিশ্ববিদ্যালয়ে ফিরে আসেন।"
+        "bn": "প্রতি শরতে খ্যাতিমান বিজ্ঞানী অতিথি বক্তৃতা দেওয়ার জন্য তাঁর প্রিয় প্রাক্তন শিক্ষাপ্রতিষ্ঠান ঢাকা বিশ্ববিদ্যালয়ে ফিরে আসেন।"
       },
       {
         "en": "She donated a generous scholarship fund to her alma mater to support underprivileged students.",
-        "bn": "সুবিধাবঞ্চিত শিক্ষার্থীদের সহায়তার জন্য তিনি তাঁর প্রাক্তন শিক্ষাপ্রতিষ্ঠানে বড় অঙ্কের একটি বৃত্তি তহবিল দান করেন।"
+        "bn": "সুবিধাবঞ্চিত শিক্ষার্থীদের সহায়তার জন্য তিনি তাঁর প্রাক্তন শিক্ষাপ্রতিষ্ঠানে বড় অঙ্কের একটি বৃত্তি তহবিল দান করেন।"
       }
     ]
   },
@@ -535,7 +535,7 @@
     "word": "Alter ego",
     "origin": "Latin",
     "grammarRole": "noun",
-    "meaningBn": "নিজের দ্বিতীয় সত্তা বা বিকল্প ব্যক্তিত্ব; একান্ত অন্তরঙ্গ ও প্রাণের বন্ধু",
+    "meaningBn": "নিজের দ্বিতীয় সত্তা বা বিকল্প ব্যক্তিত্ব; একান্ত অন্তরঙ্গ ও প্রাণের বন্ধু",
     "meaningEn": "A second self or alternative personality; an intimate and trusted friend who feels like another version of oneself",
     "synonyms": [
       "second self",
@@ -545,11 +545,11 @@
     "examples": [
       {
         "en": "In the classic novel, the mild-mannered narrator serves as the author's literary alter ego.",
-        "bn": "ধ্রুপদি উপন্যাসটিতে শান্ত স্বভাবের কথক লেখকের সাহিত্যিক দ্বিতীয় সত্তা হিসেবে কাজ করেন।"
+        "bn": "ধ্রুপদি উপন্যাসটিতে শান্ত স্বভাবের কথক লেখকের সাহিত্যিক দ্বিতীয় সত্তা হিসেবে কাজ করেন।"
       },
       {
         "en": "Having grown up together, Tariq and Rafiq are so alike in thought that each is the other's alter ego.",
-        "bn": "একসাথে বড় হওয়ায় তারিক ও রফিক চিন্তাধারায় এতটাই একরকম যে একজন যেন আরেকজনের দ্বিতীয় সত্তা বা প্রাণের বন্ধু।"
+        "bn": "একসাথে বড় হওয়ায় তারিক ও রফিক চিন্তাধারায় এতটাই একরকম যে একজন যেন আরেকজনের দ্বিতীয় সত্তা বা প্রাণের বন্ধু।"
       }
     ]
   },
@@ -570,11 +570,11 @@
     "examples": [
       {
         "en": "The newly discovered manuscript turned out to be an alter idem of the lost seventeenth-century treatise.",
-        "bn": "নতুন আবিষ্কৃত পাণ্ডুলিপিটি সপ্তদশ শতাব্দীর হারিয়ে যাওয়া গবেষণাপত্রের ঠিক অনুরূপ আরেকটি প্রতিরূপ হিসেবে প্রমাণিত হলো।"
+        "bn": "নতুন আবিষ্কৃত পাণ্ডুলিপিটি সপ্তদশ শতাব্দীর হারিয়ে যাওয়া গবেষণাপত্রের ঠিক অনুরূপ আরেকটি প্রতিরূপ হিসেবে প্রমাণিত হলো।"
       },
       {
         "en": "Rather than presenting anything new, the second draft was merely an alter idem of the original plan.",
-        "bn": "নতুন কিছু তুলে ধরার বদলে দ্বিতীয় খসড়াটি ছিল কেবল মূল পরিকল্পনার হুবহু অনুরূপ আরেকটি রূপ।"
+        "bn": "নতুন কিছু তুলে ধরার বদলে দ্বিতীয় খসড়াটি ছিল কেবল মূল পরিকল্পনার হুবহু অনুরূপ আরেকটি রূপ।"
       }
     ]
   },
@@ -586,7 +586,7 @@
     "word": "Amicus curiae",
     "origin": "Latin",
     "grammarRole": "noun",
-    "meaningBn": "আদালতের বন্ধু; মামলার পক্ষভুক্ত না থেকেও আদালতকে আইনি মতামত বা তথ্য দিয়ে সহায়তাকারী নিরপেক্ষ পরামর্শদাতা (আইনজ্ঞ, ব্যক্তি বা সংস্থা)",
+    "meaningBn": "আদালতের বন্ধু; মামলার পক্ষভুক্ত না থেকেও আদালতকে আইনি মতামত বা তথ্য দিয়ে সহায়তাকারী নিরপেক্ষ পরামর্শদাতা (আইনজ্ঞ, ব্যক্তি বা সংস্থা)",
     "meaningEn": "An impartial adviser (literally 'friend of the court'), not a party to a case, invited or permitted by a court to assist it with legal expertise or information",
     "synonyms": [],
     "examples": [
@@ -596,7 +596,7 @@
       },
       {
         "en": "A human rights organization submitted an amicus curiae brief highlighting the international legal precedents involved.",
-        "bn": "একটি মানবাধিকার সংস্থা সংশ্লিষ্ট আন্তর্জাতিক আইনি নজিরগুলো তুলে ধরে আদালতের বন্ধু হিসেবে একটি লিখিত বক্তব্য জমা দিয়েছে।"
+        "bn": "একটি মানবাধিকার সংস্থা সংশ্লিষ্ট আন্তর্জাতিক আইনি নজিরগুলো তুলে ধরে আদালতের বন্ধু হিসেবে একটি লিখিত বক্তব্য জমা দিয়েছে।"
       }
     ]
   },
@@ -614,11 +614,11 @@
     "examples": [
       {
         "en": "The Latin inscription above the cathedral doorway bears the date Anno Christi 1542.",
-        "bn": "ক্যাথেড্রালের প্রবেশদ্বারের ওপরের লাতিন শিলালিপিতে ১৫৪২ খ্রিস্টাব্দ লেখা রয়েছে।"
+        "bn": "ক্যাথেড্রালের প্রবেশদ্বারের ওপরের লাতিন শিলালিপিতে ১৫৪২ খ্রিস্টাব্দ লেখা রয়েছে।"
       },
       {
         "en": "On the title page of the rare seventeenth-century chronicle, the publication year is printed as Anno Christi 1688.",
-        "bn": "সপ্তদশ শতাব্দীর দুর্লভ ইতিহাসগ্রন্থটির নামপত্রে প্রকাশকাল হিসেবে ১৬৮৮ খ্রিস্টাব্দ মুদ্রিত রয়েছে।"
+        "bn": "সপ্তদশ শতাব্দীর দুর্লভ ইতিহাসগ্রন্থটির নামপত্রে প্রকাশকাল হিসেবে ১৬৮৮ খ্রিস্টাব্দ মুদ্রিত রয়েছে।"
       }
     ]
   },
@@ -640,7 +640,7 @@
       },
       {
         "en": "The silver coin unearthed near the ancient harbor dates back to Anno Domini 1190.",
-        "bn": "প্রাচীন বন্দরের কাছে মাটি খুঁড়ে পাওয়া রৌপ্যমুদ্রাটি ১১৯০ খ্রিস্টাব্দের।"
+        "bn": "প্রাচীন বন্দরের কাছে মাটি খুঁড়ে পাওয়া রৌপ্যমুদ্রাটি ১১৯০ খ্রিস্টাব্দের।"
       }
     ]
   },
@@ -652,13 +652,13 @@
     "word": "Ante meridiem (a.m.)",
     "origin": "Latin",
     "grammarRole": "adverb",
-    "meaningBn": "দুপুরের আগে; মধ্যরাত থেকে মধ্যাহ্নের মধ্যবর্তী সময়।",
+    "meaningBn": "দুপুরের আগে; মধ্যরাত থেকে মধ্যাহ্নের মধ্যবর্তী সময়।",
     "meaningEn": "Before noon; in the period between midnight and midday.",
     "synonyms": [],
     "examples": [
       {
         "en": "The court session is scheduled to commence at 10:00 ante meridiem.",
-        "bn": "আদালতের অধিবেশন সকাল ১০:০০টায় শুরু হওয়ার কথা রয়েছে।"
+        "bn": "আদালতের অধিবেশন সকাল ১০:০০টায় শুরু হওয়ার কথা রয়েছে।"
       },
       {
         "en": "Applicants must report to the examination center before 9:00 a.m.",
@@ -683,11 +683,11 @@
     "examples": [
       {
         "en": "He did not seem angry at all; au contraire, he greeted us with a warm smile.",
-        "bn": "তাঁকে মোটেও রাগান্বিত মনে হয়নি; বরং এর বিপরীতে তিনি উষ্ণ হাসি দিয়ে আমাদের অভ্যর্থনা জানালেন।"
+        "bn": "তাঁকে মোটেও রাগান্বিত মনে হয়নি; বরং এর বিপরীতে তিনি উষ্ণ হাসি দিয়ে আমাদের অভ্যর্থনা জানালেন।"
       },
       {
         "en": "You assume the task is easy; au contraire, it demands months of careful research.",
-        "bn": "আপনি মনে করছেন কাজটি সহজ; বিপরীতপক্ষে, এর জন্য কয়েক মাসের নিবিড় গবেষণা প্রয়োজন।"
+        "bn": "আপনি মনে করছেন কাজটি সহজ; বিপরীতপক্ষে, এর জন্য কয়েক মাসের নিবিড় গবেষণা প্রয়োজন।"
       }
     ]
   },
@@ -699,7 +699,7 @@
     "word": "Au fait",
     "origin": "French",
     "grammarRole": "adjective",
-    "meaningBn": "কোনো বিষয়ে সম্যক অবগত ও ওয়াকিবহাল; নিপুণ বা সুদক্ষ।",
+    "meaningBn": "কোনো বিষয়ে সম্যক অবগত ও ওয়াকিবহাল; নিপুণ বা সুদক্ষ।",
     "meaningEn": "Well-informed and thoroughly familiar with a subject; skilled or up to date.",
     "synonyms": [
       "well-informed",
@@ -709,11 +709,11 @@
     "examples": [
       {
         "en": "Before attending the policy summit, the diplomat made sure she was completely au fait with the new trade regulations.",
-        "bn": "নীতি-সম্মেলনে যোগ দেওয়ার আগে কূটনীতিক নিশ্চিত হয়ে নিলেন যে তিনি নতুন বাণিজ্য বিধিমালা সম্পর্কে পুরোপুরি ওয়াকিবহাল আছেন।"
+        "bn": "নীতি-সম্মেলনে যোগ দেওয়ার আগে কূটনীতিক নিশ্চিত হয়ে নিলেন যে তিনি নতুন বাণিজ্য বিধিমালা সম্পর্কে পুরোপুরি ওয়াকিবহাল আছেন।"
       },
       {
         "en": "Our new financial analyst is thoroughly au fait with international banking standards.",
-        "bn": "আমাদের নতুন আর্থিক বিশ্লেষক আন্তর্জাতিক ব্যাংকিং মানদণ্ড সম্পর্কে পুরোপুরি ওয়াকিবহাল।"
+        "bn": "আমাদের নতুন আর্থিক বিশ্লেষক আন্তর্জাতিক ব্যাংকিং মানদণ্ড সম্পর্কে পুরোপুরি ওয়াকিবহাল।"
       }
     ]
   },
@@ -725,7 +725,7 @@
     "word": "Au fond",
     "origin": "French",
     "grammarRole": "adverb",
-    "meaningBn": "মূলত বা গোড়ায়; অন্তর্নিহিতভাবে বা প্রকৃতপক্ষে।",
+    "meaningBn": "মূলত বা গোড়ায়; অন্তর্নিহিতভাবে বা প্রকৃতপক্ষে।",
     "meaningEn": "Basically or fundamentally; in essence, at bottom.",
     "synonyms": [
       "fundamentally",
@@ -735,11 +735,11 @@
     "examples": [
       {
         "en": "Although his manner seems strict, he is a generous and kind-hearted person au fond.",
-        "bn": "তাঁর আচরণ কঠোর মনে হলেও মূলত তিনি একজন উদার ও দয়ালু মানুষ।"
+        "bn": "তাঁর আচরণ কঠোর মনে হলেও মূলত তিনি একজন উদার ও দয়ালু মানুষ।"
       },
       {
         "en": "The dispute appears to be about money, yet au fond it is a question of mutual trust.",
-        "bn": "বিবাদটি অর্থ নিয়ে মনে হলেও গোড়ায় এটি পারস্পরিক আস্থার প্রশ্ন।"
+        "bn": "বিবাদটি অর্থ নিয়ে মনে হলেও গোড়ায় এটি পারস্পরিক আস্থার প্রশ্ন।"
       }
     ]
   },
@@ -751,7 +751,7 @@
     "word": "Au revoir",
     "origin": "French",
     "grammarRole": "clause",
-    "meaningBn": "আবার সাক্ষাৎ না হওয়া পর্যন্ত বিদায়; আবার দেখা হবে।",
+    "meaningBn": "আবার সাক্ষাৎ না হওয়া পর্যন্ত বিদায়; আবার দেখা হবে।",
     "meaningEn": "Goodbye until we meet again.",
     "synonyms": [
       "goodbye",
@@ -760,11 +760,11 @@
     "examples": [
       {
         "en": "Before boarding her flight to London, she smiled and bade her colleagues au revoir.",
-        "bn": "লন্ডনের ফ্লাইটে ওঠার আগে তিনি হেসে সহকর্মীদের 'আবার দেখা হবে' বলে বিদায় জানালেন।"
+        "bn": "লন্ডনের ফ্লাইটে ওঠার আগে তিনি হেসে সহকর্মীদের 'আবার দেখা হবে' বলে বিদায় জানালেন।"
       },
       {
         "en": "Rather than saying a final goodbye, the retiring professor preferred a cheerful au revoir.",
-        "bn": "চূড়ান্ত বিদায়ের বদলে অবসরপ্রাপ্ত অধ্যাপক হাসিমুখে পুনরায় দেখা হওয়ার প্রত্যাশায় বিদায় নেওয়াটাই বেছে নিলেন।"
+        "bn": "চূড়ান্ত বিদায়ের বদলে অবসরপ্রাপ্ত অধ্যাপক হাসিমুখে পুনরায় দেখা হওয়ার প্রত্যাশায় বিদায় নেওয়াটাই বেছে নিলেন।"
       }
     ]
   },
@@ -786,11 +786,11 @@
     "examples": [
       {
         "en": "During the eighteenth century, every literary salon in Paris hoped to host a celebrated bel esprit.",
-        "bn": "অষ্টাদশ শতাব্দীতে প্যারিসের প্রতিটি সাহিত্য আসর কোনো খ্যাতিমান প্রতিভাসম্পন্ন ব্যক্তিকে আতিথ্য দেওয়ার আশা করত।"
+        "bn": "অষ্টাদশ শতাব্দীতে প্যারিসের প্রতিটি সাহিত্য আসর কোনো খ্যাতিমান প্রতিভাসম্পন্ন ব্যক্তিকে আতিথ্য দেওয়ার আশা করত।"
       },
       {
         "en": "Known across the university as a bel esprit, he could turn any dull debate into a lively exchange.",
-        "bn": "বিশ্ববিদ্যালয়জুড়ে একজন বুদ্ধিদীপ্ত প্রতিভা হিসেবে পরিচিত হওয়ায় তিনি যেকোনো নিষ্প্রাণ বিতর্ককে প্রাণবন্ত আলোচনায় পরিণত করতে পারতেন।"
+        "bn": "বিশ্ববিদ্যালয়জুড়ে একজন বুদ্ধিদীপ্ত প্রতিভা হিসেবে পরিচিত হওয়ায় তিনি যেকোনো নিষ্প্রাণ বিতর্ককে প্রাণবন্ত আলোচনায় পরিণত করতে পারতেন।"
       }
     ]
   },
@@ -811,11 +811,11 @@
     "examples": [
       {
         "en": "Through every hardship in his career, Karim proved himself to be a true bon ami.",
-        "bn": "কর্মজীবনের প্রতিটি কঠিন সময়ে করিম নিজেকে একজন সত্যিকারের ভালো বন্ধু হিসেবে প্রমাণ করেছেন।"
+        "bn": "কর্মজীবনের প্রতিটি কঠিন সময়ে করিম নিজেকে একজন সত্যিকারের ভালো বন্ধু হিসেবে প্রমাণ করেছেন।"
       },
       {
         "en": "She turned to her oldest bon ami for honest advice before accepting the overseas posting.",
-        "bn": "বিদেশে নিয়োগ গ্রহণের আগে তিনি সৎ পরামর্শের জন্য তাঁর সবচেয়ে পুরোনো ভালো বন্ধুর শরণাপন্ন হলেন।"
+        "bn": "বিদেশে নিয়োগ গ্রহণের আগে তিনি সৎ পরামর্শের জন্য তাঁর সবচেয়ে পুরোনো ভালো বন্ধুর শরণাপন্ন হলেন।"
       }
     ]
   },
@@ -837,11 +837,11 @@
     "examples": [
       {
         "en": "The speaker opened her keynote address with a charming bon mot that immediately won over the audience.",
-        "bn": "বক্তা তাঁর মূল বক্তব্যের শুরুতে এমন একটি চমৎকার সরস উক্তি করলেন যা তাৎক্ষণিকভাবে শ্রোতাদের মন জয় করে নিল।"
+        "bn": "বক্তা তাঁর মূল বক্তব্যের শুরুতে এমন একটি চমৎকার সরস উক্তি করলেন যা তাৎক্ষণিকভাবে শ্রোতাদের মন জয় করে নিল।"
       },
       {
         "en": "Journalists waited eagerly after every press briefing for the veteran minister's latest bon mot.",
-        "bn": "প্রতিটি সংবাদ ব্রিফিংয়ের পর সাংবাদিকেরা প্রবীণ মন্ত্রীর সর্বশেষ সরস উক্তির জন্য আগ্রহের সঙ্গে অপেক্ষা করতেন।"
+        "bn": "প্রতিটি সংবাদ ব্রিফিংয়ের পর সাংবাদিকেরা প্রবীণ মন্ত্রীর সর্বশেষ সরস উক্তির জন্য আগ্রহের সঙ্গে অপেক্ষা করতেন।"
       }
     ]
   },
@@ -862,11 +862,11 @@
     "examples": [
       {
         "en": "Friends gathered at the airport departure gate to wish the newlyweds bon voyage.",
-        "bn": "নবদম্পতিকে শুভ যাত্রার শুভেচ্ছা জানাতে বন্ধুরা বিমানবন্দরের প্রস্থান ফটকে সমবেত হয়েছিলেন।"
+        "bn": "নবদম্পতিকে শুভ যাত্রার শুভেচ্ছা জানাতে বন্ধুরা বিমানবন্দরের প্রস্থান ফটকে সমবেত হয়েছিলেন।"
       },
       {
         "en": "They sent a bouquet of flowers with a small card reading 'Bon voyage!' before the ship set sail.",
-        "bn": "জাহাজ ছাড়ার আগে তাঁরা 'যাত্রা শুভ হোক' লেখা একটি ছোট কার্ডসহ ফুলের তোড়া পাঠিয়েছিলেন।"
+        "bn": "জাহাজ ছাড়ার আগে তাঁরা 'যাত্রা শুভ হোক' লেখা একটি ছোট কার্ডসহ ফুলের তোড়া পাঠিয়েছিলেন।"
       }
     ]
   },
@@ -888,11 +888,11 @@
     "examples": [
       {
         "en": "Only bona fide students carrying valid university identity cards are permitted inside the central library.",
-        "bn": "কেবল বিশ্ববিদ্যালয়ের বৈধ পরিচয়পত্রধারী প্রকৃত শিক্ষার্থীদেরই কেন্দ্রীয় গ্রন্থাগারে প্রবেশের অনুমতি দেওয়া হয়।"
+        "bn": "কেবল বিশ্ববিদ্যালয়ের বৈধ পরিচয়পত্রধারী প্রকৃত শিক্ষার্থীদেরই কেন্দ্রীয় গ্রন্থাগারে প্রবেশের অনুমতি দেওয়া হয়।"
       },
       {
         "en": "The company made a bona fide offer to compensate all workers affected by the factory closure.",
-        "bn": "কারখানা বন্ধের ফলে ক্ষতিগ্রস্ত সব শ্রমিককে ক্ষতিপূরণ দেওয়ার জন্য কোম্পানিটি সৎ উদ্দেশ্যে একটি প্রস্তাব দিয়েছিল।"
+        "bn": "কারখানা বন্ধের ফলে ক্ষতিগ্রস্ত সব শ্রমিককে ক্ষতিপূরণ দেওয়ার জন্য কোম্পানিটি সৎ উদ্দেশ্যে একটি প্রস্তাব দিয়েছিল।"
       }
     ]
   },
@@ -904,7 +904,7 @@
     "word": "Bourgeoisie",
     "origin": "French",
     "grammarRole": "noun",
-    "meaningBn": "মধ্যবিত্ত শ্রেণি; বিশেষত পুঁজি ও সম্পত্তির মালিক বুর্জোয়া শ্রেণি।",
+    "meaningBn": "মধ্যবিত্ত শ্রেণি; বিশেষত পুঁজি ও সম্পত্তির মালিক বুর্জোয়া শ্রেণি।",
     "meaningEn": "The middle class, typically associated with conventional values or the ownership of capital and property.",
     "synonyms": [
       "middle class",
@@ -913,11 +913,11 @@
     "examples": [
       {
         "en": "Nineteenth-century European novels frequently satirized the tastes and anxieties of the rising bourgeoisie.",
-        "bn": "উনিশ শতকের ইউরোপীয় উপন্যাসগুলোতে প্রায়ই উদীয়মান মধ্যবিত্ত শ্রেণির রুচি ও উদ্বেগকে ব্যঙ্গ করা হতো।"
+        "bn": "উনিশ শতকের ইউরোপীয় উপন্যাসগুলোতে প্রায়ই উদীয়মান মধ্যবিত্ত শ্রেণির রুচি ও উদ্বেগকে ব্যঙ্গ করা হতো।"
       },
       {
         "en": "In Marxist theory, conflict between the bourgeoisie and the working class drives historical change.",
-        "bn": "মার্ক্সীয় তত্ত্বে বুর্জোয়া শ্রেণি ও শ্রমজীবী শ্রেণির মধ্যকার দ্বন্দ্ব ঐতিহাসিক পরিবর্তনের চালিকাশক্তি।"
+        "bn": "মার্ক্সীয় তত্ত্বে বুর্জোয়া শ্রেণি ও শ্রমজীবী শ্রেণির মধ্যকার দ্বন্দ্ব ঐতিহাসিক পরিবর্তনের চালিকাশক্তি।"
       }
     ]
   },
@@ -929,7 +929,7 @@
     "word": "Carpe diem",
     "origin": "Latin",
     "grammarRole": "clause",
-    "meaningBn": "বর্তমান সময়কে কাজে লাগাও বা উপভোগ করো; আজকের দিনটিকে সার্থক করে তোলো।",
+    "meaningBn": "বর্তমান সময়কে কাজে লাগাও বা উপভোগ করো; আজকের দিনটিকে সার্থক করে তোলো।",
     "meaningEn": "Seize the day; enjoy and make the most of the present moment without worrying overly about the future.",
     "synonyms": [
       "seize the day",
@@ -942,7 +942,7 @@
       },
       {
         "en": "The graduation speaker urged the students to embrace carpe diem and never postpone meaningful opportunities.",
-        "bn": "সমাবর্তন বক্তা শিক্ষার্থীদের বর্তমান মুহূর্তকে কাজে লাগাতে এবং কোনো অর্থবহ সুযোগ কখনো পিছিয়ে না দিতে আহ্বান জানান।"
+        "bn": "সমাবর্তন বক্তা শিক্ষার্থীদের বর্তমান মুহূর্তকে কাজে লাগাতে এবং কোনো অর্থবহ সুযোগ কখনো পিছিয়ে না দিতে আহ্বান জানান।"
       }
     ]
   },
@@ -964,7 +964,7 @@
       },
       {
         "en": "The magistrate warned that inciting a riot in the marketplace was clearly contra pacem and punishable by law.",
-        "bn": "ম্যাজিস্ট্রেট সতর্ক করে দেন যে বাজারে দাঙ্গা উসকে দেওয়া স্পষ্টতই জনশান্তির পরিপন্থী এবং আইনত দণ্ডনীয়।"
+        "bn": "ম্যাজিস্ট্রেট সতর্ক করে দেন যে বাজারে দাঙ্গা উসকে দেওয়া স্পষ্টতই জনশান্তির পরিপন্থী এবং আইনত দণ্ডনীয়।"
       }
     ]
   },
@@ -976,7 +976,7 @@
     "word": "Coup d'état",
     "origin": "French",
     "grammarRole": "noun",
-    "meaningBn": "বলপ্রয়োগ বা অবৈধ উপায়ে হঠাৎ সরকার পরিবর্তন; সামরিক বা রাষ্ট্রীয় অভ্যুত্থান।",
+    "meaningBn": "বলপ্রয়োগ বা অবৈধ উপায়ে হঠাৎ সরকার পরিবর্তন; সামরিক বা রাষ্ট্রীয় অভ্যুত্থান।",
     "meaningEn": "A sudden, violent, or unlawful overthrow of an existing government by a small group, often the military.",
     "synonyms": [
       "coup",
@@ -985,11 +985,11 @@
     "examples": [
       {
         "en": "General elections were suspended indefinitely after a military faction seized power in a bloodless coup d'état.",
-        "bn": "একটি সামরিক গোষ্ঠী রক্তপাতহীন অভ্যুত্থানের মাধ্যমে ক্ষমতা দখল করার পর সাধারণ নির্বাচন অনির্দিষ্টকালের জন্য স্থগিত করা হয়।"
+        "bn": "একটি সামরিক গোষ্ঠী রক্তপাতহীন অভ্যুত্থানের মাধ্যমে ক্ষমতা দখল করার পর সাধারণ নির্বাচন অনির্দিষ্টকালের জন্য স্থগিত করা হয়।"
       },
       {
         "en": "The constitutional court declared the attempted coup d'état a direct assault on democratic governance.",
-        "bn": "সাংবিধানিক আদালত রাষ্ট্রীয় অভ্যুত্থানের প্রচেষ্টাকে গণতান্ত্রিক শাসনব্যবস্থার ওপর সরাসরি আঘাত হিসেবে ঘোষণা করেছে।"
+        "bn": "সাংবিধানিক আদালত রাষ্ট্রীয় অভ্যুত্থানের প্রচেষ্টাকে গণতান্ত্রিক শাসনব্যবস্থার ওপর সরাসরি আঘাত হিসেবে ঘোষণা করেছে।"
       }
     ]
   },
@@ -1011,11 +1011,11 @@
     "examples": [
       {
         "en": "Because their house sits at the end of a quiet cul-de-sac, very little traffic passes by.",
-        "bn": "তাঁদের বাড়িটি একটি শান্ত কানাগলির শেষে অবস্থিত হওয়ায় সেখানে খুব কম যানবাহন চলাচল করে।"
+        "bn": "তাঁদের বাড়িটি একটি শান্ত কানাগলির শেষে অবস্থিত হওয়ায় সেখানে খুব কম যানবাহন চলাচল করে।"
       },
       {
         "en": "Years of unproductive negotiations eventually led the peace talks into a diplomatic cul-de-sac.",
-        "bn": "বছরের পর বছর ধরে চলা নিষ্ফল আলোচনা শেষ পর্যন্ত শান্তি সংলাপকে একটি কূটনৈতিক অচলাবস্থায় নিয়ে গিয়েছিল।"
+        "bn": "বছরের পর বছর ধরে চলা নিষ্ফল আলোচনা শেষ পর্যন্ত শান্তি সংলাপকে একটি কূটনৈতিক অচলাবস্থায় নিয়ে গিয়েছিল।"
       }
     ]
   },
@@ -1040,7 +1040,7 @@
       },
       {
         "en": "Her curriculum vitae listed three peer-reviewed publications and five years of university teaching experience.",
-        "bn": "তাঁর জীবনবৃত্তান্তে তিনটি পিয়ার-রিভিউড প্রকাশনা এবং পাঁচ বছরের বিশ্ববিদ্যালয়ে শিক্ষকতার অভিজ্ঞতার উল্লেখ ছিল।"
+        "bn": "তাঁর জীবনবৃত্তান্তে তিনটি পিয়ার-রিভিউড প্রকাশনা এবং পাঁচ বছরের বিশ্ববিদ্যালয়ে শিক্ষকতার অভিজ্ঞতার উল্লেখ ছিল।"
       }
     ]
   },
@@ -1062,11 +1062,11 @@
     "examples": [
       {
         "en": "Although English is not the sole official language, it remains the de facto medium of international business.",
-        "bn": "একমাত্র দাপ্তরিক ভাষা না হলেও ইংরেজি এখনো আন্তর্জাতিক ব্যবসার কার্যত মাধ্যম হিসেবে রয়ে গেছে।"
+        "bn": "একমাত্র দাপ্তরিক ভাষা না হলেও ইংরেজি এখনো আন্তর্জাতিক ব্যবসার কার্যত মাধ্যম হিসেবে রয়ে গেছে।"
       },
       {
         "en": "Following the constitutional crisis, the committee chairman became the de facto leader of the administration.",
-        "bn": "সাংবিধানিক সংকটের পর কমিটির সভাপতি প্রশাসনের কার্যত নেতা হয়ে ওঠেন।"
+        "bn": "সাংবিধানিক সংকটের পর কমিটির সভাপতি প্রশাসনের কার্যত নেতা হয়ে ওঠেন।"
       }
     ]
   },
@@ -1088,11 +1088,11 @@
     "examples": [
       {
         "en": "Even while living in exile, the deposed monarch remained the de jure head of state under the old constitution.",
-        "bn": "নির্বাসনে থাকা সত্ত্বেও পুরোনো সংবিধান অনুযায়ী ক্ষমতাচ্যুত সম্রাট আইনত রাষ্ট্রপ্রধান হিসেবে বহাল ছিলেন।"
+        "bn": "নির্বাসনে থাকা সত্ত্বেও পুরোনো সংবিধান অনুযায়ী ক্ষমতাচ্যুত সম্রাট আইনত রাষ্ট্রপ্রধান হিসেবে বহাল ছিলেন।"
       },
       {
         "en": "The newly signed treaty granted de jure recognition to the border changes agreed upon last year.",
-        "bn": "সদ্য স্বাক্ষরিত চুক্তিটি গত বছর সম্মত হওয়া সীমান্ত পরিবর্তনগুলোকে আইনগত স্বীকৃতি দিয়েছে।"
+        "bn": "সদ্য স্বাক্ষরিত চুক্তিটি গত বছর সম্মত হওয়া সীমান্ত পরিবর্তনগুলোকে আইনগত স্বীকৃতি দিয়েছে।"
       }
     ]
   },
@@ -1104,7 +1104,7 @@
     "word": "De novo",
     "origin": "Latin",
     "grammarRole": "adverb",
-    "meaningBn": "নতুন করে; একেবারে শুরু থেকে পুনরায়।",
+    "meaningBn": "নতুন করে; একেবারে শুরু থেকে পুনরায়।",
     "meaningEn": "Afresh or anew; starting again from the beginning.",
     "synonyms": [
       "afresh",
@@ -1114,11 +1114,11 @@
     "examples": [
       {
         "en": "After discovering flawed data in the initial experiment, the researchers decided to run the entire study de novo.",
-        "bn": "প্রাথমিক পরীক্ষায় ত্রুটিপূর্ণ তথ্য পাওয়ার পর গবেষকেরা পুরো গবেষণাটি নতুন করে করার সিদ্ধান্ত নিলেন।"
+        "bn": "প্রাথমিক পরীক্ষায় ত্রুটিপূর্ণ তথ্য পাওয়ার পর গবেষকেরা পুরো গবেষণাটি নতুন করে করার সিদ্ধান্ত নিলেন।"
       },
       {
         "en": "The appellate court ordered a trial de novo because procedural errors had compromised the first verdict.",
-        "bn": "প্রক্রিয়াগত ত্রুটির কারণে প্রথম রায় প্রশ্নবিদ্ধ হওয়ায় আপিল আদালত নতুন করে বিচারের নির্দেশ দিয়েছেন।"
+        "bn": "প্রক্রিয়াগত ত্রুটির কারণে প্রথম রায় প্রশ্নবিদ্ধ হওয়ায় আপিল আদালত নতুন করে বিচারের নির্দেশ দিয়েছেন।"
       }
     ]
   },
@@ -1130,7 +1130,7 @@
     "word": "Début",
     "origin": "French",
     "grammarRole": "noun",
-    "meaningBn": "কোনো শিল্পী, খেলোয়াড় বা ব্যক্তির প্রথম প্রকাশ্য আবির্ভাব; অভিষেক বা প্রথম প্রকাশ।",
+    "meaningBn": "কোনো শিল্পী, খেলোয়াড় বা ব্যক্তির প্রথম প্রকাশ্য আবির্ভাব; অভিষেক বা প্রথম প্রকাশ।",
     "meaningEn": "A person's first public appearance in a role, sport, or performance; a formal first launch or presentation.",
     "synonyms": [
       "first appearance",
@@ -1140,11 +1140,11 @@
     "examples": [
       {
         "en": "The young fast bowler made a memorable international début by taking five wickets against a top-ranked team.",
-        "bn": "তরুণ ফাস্ট বোলার শীর্ষস্থানীয় একটি দলের বিপক্ষে পাঁচটি উইকেট নিয়ে স্মরণীয় আন্তর্জাতিক অভিষেক ঘটান।"
+        "bn": "তরুণ ফাস্ট বোলার শীর্ষস্থানীয় একটি দলের বিপক্ষে পাঁচটি উইকেট নিয়ে স্মরণীয় আন্তর্জাতিক অভিষেক ঘটান।"
       },
       {
         "en": "Her début novel received glowing reviews from literary critics across South Asia.",
-        "bn": "তাঁর প্রথম উপন্যাসটি দক্ষিণ এশিয়াজুড়ে সাহিত্য সমালোচকদের কাছ থেকে উচ্ছ্বসিত প্রশংসা পেয়েছিল।"
+        "bn": "তাঁর প্রথম উপন্যাসটি দক্ষিণ এশিয়াজুড়ে সাহিত্য সমালোচকদের কাছ থেকে উচ্ছ্বসিত প্রশংসা পেয়েছিল।"
       }
     ]
   },
@@ -1166,7 +1166,7 @@
     "examples": [
       {
         "en": "During the independence movement, hundreds of writers and activists were held without trial as political détenus.",
-        "bn": "স্বাধীনতা আন্দোলনের সময় শত শত লেখক ও কর্মীকে বিনা বিচারে রাজবন্দী হিসেবে আটক রাখা হয়েছিল।"
+        "bn": "স্বাধীনতা আন্দোলনের সময় শত শত লেখক ও কর্মীকে বিনা বিচারে রাজবন্দী হিসেবে আটক রাখা হয়েছিল।"
       },
       {
         "en": "Human rights observers visited the facility to verify that every détenu was receiving proper medical care.",
@@ -1191,11 +1191,11 @@
     "examples": [
       {
         "en": "Before the first act begins, Shakespeare's plays provide a dramatis personae listing each character's rank and relationship.",
-        "bn": "প্রথম অঙ্ক শুরু হওয়ার আগে শেকসপিয়রের নাটকগুলোতে প্রতিটি চরিত্রের পদমর্যাদা ও পারস্পরিক সম্পর্ক উল্লেখ করে একটি চরিত্রতালিকা দেওয়া থাকে।"
+        "bn": "প্রথম অঙ্ক শুরু হওয়ার আগে শেকসপিয়রের নাটকগুলোতে প্রতিটি চরিত্রের পদমর্যাদা ও পারস্পরিক সম্পর্ক উল্লেখ করে একটি চরিত্রতালিকা দেওয়া থাকে।"
       },
       {
         "en": "Historians carefully studied the dramatis personae behind the treaty negotiations to understand each diplomat's motive.",
-        "bn": "প্রত্যেক কূটনীতিকের উদ্দেশ্য বোঝার জন্য ইতিহাসবিদেরা চুক্তি আলোচনার নেপথ্যের প্রধান কুশীলবদের নিবিড়ভাবে বিশ্লেষণ করেছেন।"
+        "bn": "প্রত্যেক কূটনীতিকের উদ্দেশ্য বোঝার জন্য ইতিহাসবিদেরা চুক্তি আলোচনার নেপথ্যের প্রধান কুশীলবদের নিবিড়ভাবে বিশ্লেষণ করেছেন।"
       }
     ]
   },
@@ -1207,7 +1207,7 @@
     "word": "Édition de luxe",
     "origin": "French",
     "grammarRole": "noun",
-    "meaningBn": "রাজসংস্করণ; কোনো বই বা প্রকাশনার জাঁকালো, উচ্চমানের ও ব্যয়বহুল বিশেষ সংস্করণ।",
+    "meaningBn": "রাজসংস্করণ; কোনো বই বা প্রকাশনার জাঁকালো, উচ্চমানের ও ব্যয়বহুল বিশেষ সংস্করণ।",
     "meaningEn": "A lavishly produced, high-quality, and expensive special edition of a book or publication.",
     "synonyms": [
       "deluxe edition",
@@ -1217,11 +1217,11 @@
     "examples": [
       {
         "en": "To celebrate the poet's centenary, the publisher released a leather-bound édition de luxe with gilded illustrations.",
-        "bn": "কবির শতবর্ষ উদযাপন উপলক্ষে প্রকাশক সোনালি অলংকরণসহ চামড়ায় বাঁধানো একটি রাজসংস্করণ প্রকাশ করেছেন।"
+        "bn": "কবির শতবর্ষ উদযাপন উপলক্ষে প্রকাশক সোনালি অলংকরণসহ চামড়ায় বাঁধানো একটি রাজসংস্করণ প্রকাশ করেছেন।"
       },
       {
         "en": "Only three hundred numbered copies of the édition de luxe were printed for dedicated collectors.",
-        "bn": "নিবেদিতপ্রাণ সংগ্রাহকদের জন্য ওই জাঁকালো বিশেষ সংস্করণটির মাত্র তিনশোটি নম্বরযুক্ত কপি ছাপা হয়েছিল।"
+        "bn": "নিবেদিতপ্রাণ সংগ্রাহকদের জন্য ওই জাঁকালো বিশেষ সংস্করণটির মাত্র তিনশোটি নম্বরযুক্ত কপি ছাপা হয়েছিল।"
       }
     ]
   },
@@ -1233,17 +1233,17 @@
     "word": "El Dorado",
     "origin": "Spanish",
     "grammarRole": "noun",
-    "meaningBn": "কিংবদন্তির স্বর্ণরাজ্য বা সোনার দেশ; রূপক অর্থে বিপুল সম্পদ বা সমৃদ্ধির প্রভূত সম্ভাবনাময় স্থান।",
+    "meaningBn": "কিংবদন্তির স্বর্ণরাজ্য বা সোনার দেশ; রূপক অর্থে বিপুল সম্পদ বা সমৃদ্ধির প্রভূত সম্ভাবনাময় স্থান।",
     "meaningEn": "A legendary land or city of fabulous gold and wealth; figuratively, any place or venture offering extraordinary riches or opportunity.",
     "synonyms": [],
     "examples": [
       {
         "en": "For centuries, European explorers braved dense jungles in search of the mythical city of El Dorado.",
-        "bn": "শতাব্দীর পর শতাব্দী ধরে ইউরোপীয় অভিযাত্রীরা কিংবদন্তির শহর এল ডোরাডোর সন্ধানে গহিন জঙ্গল পাড়ি দিয়েছেন।"
+        "bn": "শতাব্দীর পর শতাব্দী ধরে ইউরোপীয় অভিযাত্রীরা কিংবদন্তির শহর এল ডোরাডোর সন্ধানে গহিন জঙ্গল পাড়ি দিয়েছেন।"
       },
       {
         "en": "Many young software engineers view Silicon Valley as a modern El Dorado of innovation and fortune.",
-        "bn": "অনেক তরুণ সফটওয়্যার প্রকৌশলী সিলিকন ভ্যালিকে উদ্ভাবন ও সম্পদের আধুনিক স্বর্ণরাজ্য হিসেবে দেখেন।"
+        "bn": "অনেক তরুণ সফটওয়্যার প্রকৌশলী সিলিকন ভ্যালিকে উদ্ভাবন ও সম্পদের আধুনিক স্বর্ণরাজ্য হিসেবে দেখেন।"
       }
     ]
   },
@@ -1265,11 +1265,11 @@
     "examples": [
       {
         "en": "Only an élite group of athletes qualified to represent the nation at the Olympic finals.",
-        "bn": "অলিম্পিক ফাইনালে দেশের প্রতিনিধিত্ব করার যোগ্যতা কেবল সেরা ক্রীড়াবিদদের একটি বাছাইকৃত দলই অর্জন করেছে।"
+        "bn": "অলিম্পিক ফাইনালে দেশের প্রতিনিধিত্ব করার যোগ্যতা কেবল সেরা ক্রীড়াবিদদের একটি বাছাইকৃত দলই অর্জন করেছে।"
       },
       {
         "en": "The country's political élite attended the state banquet at the presidential palace.",
-        "bn": "দেশের রাজনৈতিক অভিজাত শ্রেণির সদস্যরা রাষ্ট্রপতির প্রাসাদে আয়োজিত রাষ্ট্রীয় ভোজসভায় যোগ দিয়েছিলেন।"
+        "bn": "দেশের রাজনৈতিক অভিজাত শ্রেণির সদস্যরা রাষ্ট্রপতির প্রাসাদে আয়োজিত রাষ্ট্রীয় ভোজসভায় যোগ দিয়েছিলেন।"
       }
     ]
   },
@@ -1291,11 +1291,11 @@
     "examples": [
       {
         "en": "Protesting the controversial policy, the entire editorial board resigned en bloc.",
-        "bn": "বিতর্কিত নীতিটির প্রতিবাদে পুরো সম্পাদকীয় পর্ষদ একযোগে পদত্যাগ করেছে।"
+        "bn": "বিতর্কিত নীতিটির প্রতিবাদে পুরো সম্পাদকীয় পর্ষদ একযোগে পদত্যাগ করেছে।"
       },
       {
         "en": "Instead of voting on each clause separately, the committee approved the amendments en bloc.",
-        "bn": "প্রতিটি ধারার ওপর আলাদাভাবে ভোট নেওয়ার পরিবর্তে কমিটি সংশোধনীগুলো একযোগে অনুমোদন করেছে।"
+        "bn": "প্রতিটি ধারার ওপর আলাদাভাবে ভোট নেওয়ার পরিবর্তে কমিটি সংশোধনীগুলো একযোগে অনুমোদন করেছে।"
       }
     ]
   },
@@ -1307,7 +1307,7 @@
     "word": "En brosse",
     "origin": "French",
     "grammarRole": "adjective",
-    "meaningBn": "(চুলের ক্ষেত্রে) ব্রাশের মতো খাটো ও খাড়া ছাঁটে কাটা; কদমছাঁট",
+    "meaningBn": "(চুলের ক্ষেত্রে) ব্রাশের মতো খাটো ও খাড়া ছাঁটে কাটা; কদমছাঁট",
     "meaningEn": "(of hair) cut short and stiff like the bristles of a brush; styled in a crew cut",
     "synonyms": [
       "crew-cut"
@@ -1319,7 +1319,7 @@
       },
       {
         "en": "During the scorching summer months, many athletes prefer to have their hair cut en brosse.",
-        "bn": "তীব্র গরমের মাসগুলোতে অনেক ক্রীড়াবিদই তাদের চুল কদমছাঁটে কাটাতে পছন্দ করেন।"
+        "bn": "তীব্র গরমের মাসগুলোতে অনেক ক্রীড়াবিদই তাদের চুল কদমছাঁটে কাটাতে পছন্দ করেন।"
       }
     ]
   },
@@ -1341,7 +1341,7 @@
     "examples": [
       {
         "en": "Protesting the sudden fare hike, commuters walked out of the station en masse.",
-        "bn": "হঠাৎ ভাড়া বৃদ্ধির প্রতিবাদে যাত্রীরা দলবেঁধে স্টেশন থেকে বেরিয়ে যান।"
+        "bn": "হঠাৎ ভাড়া বৃদ্ধির প্রতিবাদে যাত্রীরা দলবেঁধে স্টেশন থেকে বেরিয়ে যান।"
       },
       {
         "en": "The factory workers decided to resign en masse after their demands were ignored.",
@@ -1371,7 +1371,7 @@
       },
       {
         "en": "The author notes en passant that the manuscript was lost for over a century.",
-        "bn": "লেখক প্রসঙ্গক্রমে উল্লেখ করেন যে পাণ্ডুলিপিটি এক শতাব্দীরও বেশি সময় ধরে হারিয়ে গিয়েছিল।"
+        "bn": "লেখক প্রসঙ্গক্রমে উল্লেখ করেন যে পাণ্ডুলিপিটি এক শতাব্দীরও বেশি সময় ধরে হারিয়ে গিয়েছিল।"
       }
     ]
   },
@@ -1397,7 +1397,7 @@
       },
       {
         "en": "A great conductor must remain closely en rapport with every musician in the orchestra.",
-        "bn": "একজন অসাধারণ সংগীত পরিচালককে অর্কেস্ট্রার প্রতিটি যন্ত্রশিল্পীর সাথে নিবিড় সদ্ভাব বজায় রাখতে হয়।"
+        "bn": "একজন অসাধারণ সংগীত পরিচালককে অর্কেস্ট্রার প্রতিটি যন্ত্রশিল্পীর সাথে নিবিড় সদ্ভাব বজায় রাখতে হয়।"
       }
     ]
   },
@@ -1470,7 +1470,7 @@
     "examples": [
       {
         "en": "All mammals are warm-blooded, and whales are mammals; ergo, whales are warm-blooded.",
-        "bn": "সব স্তন্যপায়ী প্রাণীই উষ্ণরক্তবিশিষ্ট, আর তিমি হলো স্তন্যপায়ী; অতএব, তিমি উষ্ণরক্তবিশিষ্ট।"
+        "bn": "সব স্তন্যপায়ী প্রাণীই উষ্ণরক্তবিশিষ্ট, আর তিমি হলো স্তন্যপায়ী; অতএব, তিমি উষ্ণরক্তবিশিষ্ট।"
       },
       {
         "en": "The witness was abroad on the night of the robbery; ergo, he could not have been at the scene.",
@@ -1571,7 +1571,7 @@
     "examples": [
       {
         "en": "Classical theologians debated the doctrine of creation ex nihilo, which holds that the universe was not shaped from pre-existing matter.",
-        "bn": "ধ্রুপদী ধর্মতাত্ত্বিকেরা শূন্য থেকে সৃষ্টির তত্ত্ব নিয়ে বিতর্ক করেছিলেন, যে মতবাদ অনুসারে মহাবিশ্ব পূর্ববিদ্যমান কোনো পদার্থ থেকে গঠিত হয়নি।"
+        "bn": "ধ্রুপদী ধর্মতাত্ত্বিকেরা শূন্য থেকে সৃষ্টির তত্ত্ব নিয়ে বিতর্ক করেছিলেন, যে মতবাদ অনুসারে মহাবিশ্ব পূর্ববিদ্যমান কোনো পদার্থ থেকে গঠিত হয়নি।"
       },
       {
         "en": "Successful startups rarely emerge ex nihilo; they usually build on years of quiet research.",
@@ -1595,7 +1595,7 @@
     "examples": [
       {
         "en": "The Dean serves as an ex officio member of the university's academic council.",
-        "bn": "ডিন পদাধিকারবলে বিশ্ববিদ্যালয়ের একাডেমিক কাউন্সিলের একজন সদস্য হিসেবে দায়িত্ব পালন করেন।"
+        "bn": "ডিন পদাধিকারবলে বিশ্ববিদ্যালয়ের একাডেমিক কাউন্সিলের একজন সদস্য হিসেবে দায়িত্ব পালন করেন।"
       },
       {
         "en": "As the district magistrate, she chairs the disaster relief committee ex officio.",
@@ -1620,11 +1620,11 @@
     "examples": [
       {
         "en": "The judge granted an ex parte injunction after the plaintiff demonstrated an immediate risk of irreparable harm.",
-        "bn": "বাদী অপূরণীয় ক্ষতির তাৎক্ষণিক ঝুঁকি প্রমাণ করার পর বিচারক একপাক্ষিক নিষেধাজ্ঞা মঞ্জুর করেন।"
+        "bn": "বাদী অপূরণীয় ক্ষতির তাৎক্ষণিক ঝুঁকি প্রমাণ করার পর বিচারক একপাক্ষিক নিষেধাজ্ঞা মঞ্জুর করেন।"
       },
       {
         "en": "Because the defendant failed to appear despite repeated summonses, the court decided the matter ex parte.",
-        "bn": "একাধিকবার সমন জারি সত্ত্বেও বিবাদী হাজির না হওয়ায় আদালত একতরফাভাবে বিষয়টি নিষ্পত্তি করেন।"
+        "bn": "একাধিকবার সমন জারি সত্ত্বেও বিবাদী হাজির না হওয়ায় আদালত একতরফাভাবে বিষয়টি নিষ্পত্তি করেন।"
       }
     ]
   },
@@ -1650,7 +1650,7 @@
       },
       {
         "en": "The committee ratified the emergency expenditure ex post facto at its next general meeting.",
-        "bn": "কমিটি তাদের পরবর্তী সাধারণ সভায় জরুরি ব্যয়টি ভূতাপেক্ষভাবে অনুমোদন করেছিল।"
+        "bn": "কমিটি তাদের পরবর্তী সাধারণ সভায় জরুরি ব্যয়টি ভূতাপেক্ষভাবে অনুমোদন করেছিল।"
       }
     ]
   },
@@ -1778,7 +1778,7 @@
       },
       {
         "en": "By signing the agreement overnight, the negotiators confronted the parliament with a fait accompli.",
-        "bn": "রাতারাতি চুক্তিতে স্বাক্ষর করে আলোচকেরা সংসদকে একটি নিষ্পন্ন ঘটনার মুখোমুখি দাঁড় করিয়ে দিলেন।"
+        "bn": "রাতারাতি চুক্তিতে স্বাক্ষর করে আলোচকেরা সংসদকে একটি নিষ্পন্ন ঘটনার মুখোমুখি দাঁড় করিয়ে দিলেন।"
       }
     ]
   },
@@ -1865,7 +1865,7 @@
     "examples": [
       {
         "en": "The detainee's lawyer filed a writ of habeas corpus in the High Court to challenge the unlawful detention.",
-        "bn": "বেআইনি আটকাদেশকে চ্যালেঞ্জ করে আটক ব্যক্তির আইনজীবী হাইকোর্টে একটি বন্দিপ্রত্যক্ষীকরণ রিট দায়ের করেন।"
+        "bn": "বেআইনি আটকাদেশকে চ্যালেঞ্জ করে আটক ব্যক্তির আইনজীবী হাইকোর্টে একটি বন্দিপ্রত্যক্ষীকরণ রিট দায়ের করেন।"
       },
       {
         "en": "Constitutional scholars regard habeas corpus as a cornerstone safeguard of individual liberty against arbitrary arrest.",
@@ -1890,11 +1890,11 @@
     "examples": [
       {
         "en": "Rather than repeating the full citation in footnote 12, the historian simply wrote 'Ibid., p. 204.'",
-        "bn": "১২ নম্বর পাদটীকায় পূর্ণ তথ্যসূত্রের পুনরাবৃত্তি না করে ইতিহাসবিদ কেবল 'তদেব, পৃ. ২০৪' লিখেছিলেন।"
+        "bn": "১২ নম্বর পাদটীকায় পূর্ণ তথ্যসূত্রের পুনরাবৃত্তি না করে ইতিহাসবিদ কেবল 'তদেব, পৃ. ২০৪' লিখেছিলেন।"
       },
       {
         "en": "When two consecutive endnotes cite the same monograph, you may use ibidem for the second entry instead of repeating the title.",
-        "bn": "পরপর দুটি প্রান্তটীকায় একই গবেষণাগ্রন্থের উল্লেখ থাকলে শিরোনামটির পুনরাবৃত্তি না করে দ্বিতীয় ভুক্তির ক্ষেত্রে 'তদেব' ব্যবহার করতে পারেন।"
+        "bn": "পরপর দুটি প্রান্তটীকায় একই গবেষণাগ্রন্থের উল্লেখ থাকলে শিরোনামটির পুনরাবৃত্তি না করে দ্বিতীয় ভুক্তির ক্ষেত্রে 'তদেব' ব্যবহার করতে পারেন।"
       }
     ]
   },

@@ -13060,23 +13060,23 @@
     "source": "ekkothay",
     "setNumber": 20,
     "indexInSource": 545,
-    "word": "অপাঙ্ক্তেয়",
+    "word": "অপাঙ্‌ক্তেয়",
     "bucketId": "p_m",
     "bucketSetNumber": 4,
     "themeBn": "বিবিধ",
-    "meaningBn": "পঙ্ক্তিতে বসার অনুপযুক্ত",
-    "meaningEn": "পঙ্ক্তিতে বসার অনুপযুক্ত",
+    "meaningBn": "পঙ্‌ক্তিতে বসার অনুপযুক্ত",
+    "meaningEn": "পঙ্‌ক্তিতে বসার অনুপযুক্ত",
     "synonyms": [],
     "examples": [],
     "sentenceCompletion": {
-      "sentenceWithBlank": "'পঙ্ক্তিতে বসার অনুপযুক্ত' এর বাক্য সংকোচন কোনটি?",
+      "sentenceWithBlank": "'পঙ্‌ক্তিতে বসার অনুপযুক্ত' এর বাক্য সংকোচন কোনটি?",
       "options": [
-        "অনুপবিষ্ট",
-        "অবাঞ্ছিত",
+        "অপাঙ্‌ক্তেয়",
         "ব্রাত্য",
-        "অপাঙ্ক্তেয়"
+        "অবাঞ্ছিত",
+        "অনুপবিষ্ট"
       ],
-      "correctIndex": 3
+      "correctIndex": 0
     }
   },
   {

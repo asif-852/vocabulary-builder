@@ -1335,7 +1335,7 @@
     "source": "biporit",
     "setNumber": 2,
     "indexInSource": 49,
-    "word": "অপাঙ্ক্তেয়",
+    "word": "অপাঙ্‌ক্তেয়",
     "bucketId": "o_a",
     "bucketSetNumber": 2,
     "meaningBn": "অতুলনীয়",
@@ -1343,7 +1343,7 @@
     "synonyms": [],
     "examples": [],
     "antonymPair": {
-      "left": "অপাঙ্ক্তেয়",
+      "left": "অপাঙ্‌ক্তেয়",
       "right": "অতুলনীয়",
       "leftGloss": "সমাজে অগ্রহণযোগ্য",
       "rightGloss": "তুলনাহীন শ্রেষ্ঠ"
@@ -2437,14 +2437,14 @@
       "leftGloss": "দিন বা দিবস"
     },
     "sentenceCompletion": {
-      "sentenceWithBlank": "'অহ্' শব্দের বিপরীত শব্দ কোনটি?",
+      "sentenceWithBlank": "'অহঃ' শব্দের বিপরীত শব্দ কোনটি?",
       "options": [
         "প্রহর",
-        "অপরাহ্ণ",
         "প্রভাত",
-        "রাত"
+        "রাত",
+        "অপরাহ্ণ"
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     }
   },
   {
@@ -17364,13 +17364,13 @@
     "word": "নীরোগ",
     "bucketId": "t_n",
     "bucketSetNumber": 7,
-    "meaningBn": "রুগ্ণ",
-    "meaningEn": "রুগ্ণ",
+    "meaningBn": "রুগ্‌ণ",
+    "meaningEn": "রুগ্‌ণ",
     "synonyms": [],
     "examples": [],
     "antonymPair": {
       "left": "নীরোগ",
-      "right": "রুগ্ণ",
+      "right": "রুগ্‌ণ",
       "rightGloss": "রোগাক্রান্ত, অসুস্থ"
     },
     "sentenceCompletion": {
@@ -17378,7 +17378,7 @@
       "options": [
         "সুস্থ",
         "সবল",
-        "রুগ্ণ",
+        "রুগ্‌ণ",
         "রোগমুক্ত"
       ],
       "correctIndex": 2
@@ -24614,7 +24614,7 @@
     "source": "biporit",
     "setNumber": 41,
     "indexInSource": 888,
-    "word": "রুগ্ণ",
+    "word": "রুগ্‌ণ",
     "bucketId": "bh_l",
     "bucketSetNumber": 5,
     "meaningBn": "সুস্থ",
@@ -24622,19 +24622,19 @@
     "synonyms": [],
     "examples": [],
     "antonymPair": {
-      "left": "রুগ্ণ",
+      "left": "রুগ্‌ণ",
       "right": "সুস্থ",
       "leftGloss": "অসুস্থ"
     },
     "sentenceCompletion": {
-      "sentenceWithBlank": "'রুগ্ণ' শব্দের বিপরীত শব্দ কোনটি?",
+      "sentenceWithBlank": "'রুগ্‌ণ' শব্দের বিপরীত শব্দ কোনটি?",
       "options": [
-        "সুস্থ",
         "দুর্বল",
+        "সুস্থ",
         "ব্যাধিগ্রস্ত",
         "অসুস্থ"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     }
   },
   {
@@ -24741,7 +24741,7 @@
         "ব্যাধিগ্রস্ত",
         "নীরোগ",
         "অসুস্থ",
-        "রুগ্ণ"
+        "রুগ্‌ণ"
       ],
       "correctIndex": 1
     }

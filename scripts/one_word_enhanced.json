@@ -2063,7 +2063,7 @@
           "headword": "Neurologist",
           "pos": "n.",
           "definition": "A doctor who specializes in disorders of the brain, spinal cord, and nervous system",
-          "meaningBn": "স্নায়ুরোগ বিশেষজ্ঞ চিকিৎসক",
+          "meaningBn": "স্নায়ুরোগ বিশেষজ্ঞ চিকিৎসক",
           "example": "Frequent migraines and nerve tingling led her to consult an experienced neurologist.",
           "isCoreExam": true
         },
@@ -2231,7 +2231,7 @@
           "headword": "Sedative",
           "pos": "n. / adj.",
           "definition": "A drug used to calm an agitated person or animal and induce sleep",
-          "meaningBn": "স্নায়ু শান্তকারী বা ঘুম পাড়ানোর ওষুধ",
+          "meaningBn": "স্নায়ু শান্তকারী বা ঘুম পাড়ানোর ওষুধ",
           "example": "The veterinarian administered a mild sedative before dressing the injured animal's wound.",
           "isCoreExam": true
         },
@@ -3207,7 +3207,7 @@
           "headword": "Neurology",
           "pos": "n.",
           "definition": "The branch of medical science dealing with the nervous system and its disorders",
-          "meaningBn": "স্নায়ুবিজ্ঞান",
+          "meaningBn": "স্নায়ুবিজ্ঞান",
           "example": "Rapid imaging in neurology helps doctors treat strokes within the critical first hours.",
           "isCoreExam": true
         },
@@ -8159,7 +8159,7 @@
           "headword": "Neurotic",
           "pos": "adj. / n.",
           "definition": "Suffering from excessive anxiety, nervous distress, or obsessive worry",
-          "meaningBn": "স্নায়বিক পীড়াগ্রস্ত বা অতিরিক্ত দুশ্চিন্তাগ্রস্ত",
+          "meaningBn": "স্নায়বিক পীড়াগ্রস্ত বা অতিরিক্ত দুশ্চিন্তাগ্রস্ত",
           "example": "Relaxation breathing helped calm his neurotic fear of missing routine deadlines.",
           "isCoreExam": true
         },
@@ -12534,7 +12534,7 @@
             },
             {
               "subjectEn": "Peacocks",
-              "subjectBn": "ময়ূর",
+              "subjectBn": "ময়ূর",
               "termEn": "Scream",
               "termBn": "কেকা রব / তীক্ষ্ণ চিৎকার",
               "isCoreExam": true
@@ -12893,9 +12893,9 @@
             },
             {
               "subjectEn": "Peacock",
-              "subjectBn": "ময়ূর",
+              "subjectBn": "ময়ূর",
               "termEn": "Peachick",
-              "termBn": "ময়ূরের ছানা",
+              "termBn": "ময়ূরের ছানা",
               "isCoreExam": false
             },
             {
@@ -13584,7 +13584,7 @@
       "root": "Neuro-",
       "origin": "Greek",
       "meaningEn": "nerve, nervous system",
-      "meaningBn": "স্নায়ু",
+      "meaningBn": "স্নায়ু",
       "examples": "Neurology, Neurologist, Neurotic",
       "isCoreExam": false
     },

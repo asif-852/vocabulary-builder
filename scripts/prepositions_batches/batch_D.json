@@ -9,11 +9,11 @@
     "examples": [
       {
         "en": "The cyclone caused extensive damage to coastal crops.",
-        "bn": "ঘূর্ণিঝড় উপকূলীয় ফসলের ব্যাপক ক্ষতি করেছে।"
+        "bn": "ঘূর্ণিঝড় উপকূলীয় ফসলের ব্যাপক ক্ষতি করেছে।"
       },
       {
         "en": "Because the accident was my fault, I paid for the damage to the other car.",
-        "bn": "দুর্ঘটনাটি আমার ভুলে হওয়ায় অন্য গাড়িটির ক্ষতির মূল্য আমাকে দিতে হয়েছিল।"
+        "bn": "দুর্ঘটনাটি আমার ভুলে হওয়ায় অন্য গাড়িটির ক্ষতির মূল্য আমাকে দিতে হয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -37,7 +37,7 @@
       },
       {
         "en": "The elderly storyteller was deaf of one ear after an infection.",
-        "bn": "সংক্রমণের পর প্রবীণ গল্পকার এক কানে বধির হয়ে পড়েছিলেন।"
+        "bn": "সংক্রমণের পর প্রবীণ গল্পকার এক কানে বধির হয়ে পড়েছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -81,11 +81,11 @@
     "examples": [
       {
         "en": "His family has dealt in wholesale rice and grains for decades.",
-        "bn": "তাঁর পরিবার কয়েক দশক ধরে পাইকারি চাল ও শস্যের ব্যবসা করছে।"
+        "bn": "তাঁর পরিবার কয়েক দশক ধরে পাইকারি চাল ও শস্যের ব্যবসা করছে।"
       },
       {
         "en": "The new technology firm deals in cloud accounting software.",
-        "bn": "নতুন প্রযুক্তি প্রতিষ্ঠানটি ক্লাউড অ্যাকাউন্টিং সফটওয়্যারের ব্যবসা করে।"
+        "bn": "নতুন প্রযুক্তি প্রতিষ্ঠানটি ক্লাউড অ্যাকাউন্টিং সফটওয়্যারের ব্যবসা করে।"
       }
     ],
     "sentenceCompletion": {
@@ -109,7 +109,7 @@
       },
       {
         "en": "A good manager knows how to deal with customers politely.",
-        "bn": "একজন ভালো ব্যবস্থাপক জানেন কীভাবে গ্রাহকদের সাথে ভদ্রভাবে আচরণ করতে হয়।"
+        "bn": "একজন ভালো ব্যবস্থাপক জানেন কীভাবে গ্রাহকদের সাথে ভদ্রভাবে আচরণ করতে হয়।"
       }
     ],
     "sentenceCompletion": {
@@ -128,11 +128,11 @@
     "examples": [
       {
         "en": "The physician dedicated her career to rural maternal healthcare.",
-        "bn": "চিকিৎসক তাঁর কর্মজীবন গ্রামীণ মাতৃস্বাস্থ্য সেবায় উৎসর্গ করেছিলেন।"
+        "bn": "চিকিৎসক তাঁর কর্মজীবন গ্রামীণ মাতৃস্বাস্থ্য সেবায় উৎসর্গ করেছিলেন।"
       },
       {
         "en": "The author dedicated his first novel to his supportive parents.",
-        "bn": "লেখক তাঁর প্রথম উপন্যাসটি তাঁর সহায়ক মা-বাবাকে উৎসর্গ করেছেন।"
+        "bn": "লেখক তাঁর প্রথম উপন্যাসটি তাঁর সহায়ক মা-বাবাকে উৎসর্গ করেছেন।"
       }
     ],
     "sentenceCompletion": {
@@ -155,7 +155,7 @@
       },
       {
         "en": "The lab instructor gave a live demonstration of safe wiring.",
-        "bn": "ল্যাব প্রশিক্ষক নিরাপদ তার সংযোগের একটি সরাসরি প্রদর্শনী দেখিয়েছেন।"
+        "bn": "ল্যাব প্রশিক্ষক নিরাপদ তার সংযোগের একটি সরাসরি প্রদর্শনী দেখিয়েছেন।"
       }
     ],
     "sentenceCompletion": {
@@ -168,14 +168,14 @@
     "letter": "D",
     "pattern": "Depart {{from}} (place/truth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কোনো স্থান থেকে প্রস্থান করা বা সত্য/নীতি থেকে বিচ্যুত হওয়া",
+    "meaningBn": "কোনো স্থান থেকে প্রস্থান করা বা সত্য/নীতি থেকে বিচ্যুত হওয়া",
     "meaningEn": "To leave a place or turn away from an established truth or standard.",
     "synonyms": ["deviate from", "stray from"],
     "relatedForms": ["Compare: Departure from (norm/place) (n.)"],
     "examples": [
       {
         "en": "The express train to Rajshahi departed from platform four on time.",
-        "bn": "রাজশাহীগামী এক্সপ্রেস ট্রেনটি সময়মতো চার নম্বর প্ল্যাটফর্ম থেকে ছেড়ে গেল।"
+        "bn": "রাজশাহীগামী এক্সপ্রেস ট্রেনটি সময়মতো চার নম্বর প্ল্যাটফর্ম থেকে ছেড়ে গেল।"
       },
       {
         "en": "An honest witness will never depart from the truth.",
@@ -192,7 +192,7 @@
     "letter": "D",
     "pattern": "Departure {{from}} (norm/place)",
     "partOfSpeech": "noun",
-    "meaningBn": "প্রতিষ্ঠিত নিয়ম থেকে বিচ্যুতি বা স্থান থেকে প্রস্থান",
+    "meaningBn": "প্রতিষ্ঠিত নিয়ম থেকে বিচ্যুতি বা স্থান থেকে প্রস্থান",
     "meaningEn": "A deviation from an accepted rule, or the act of leaving.",
     "synonyms": ["deviation from"],
     "relatedForms": ["Compare: Depart from (place/truth) (v.)"],
@@ -216,17 +216,17 @@
     "letter": "D",
     "pattern": "Deprived {{of}} (sth)",
     "partOfSpeech": "adjective",
-    "meaningBn": "অধিকার বা প্রয়োজনীয় সুবিধা থেকে বঞ্চিত",
+    "meaningBn": "অধিকার বা প্রয়োজনীয় সুবিধা থেকে বঞ্চিত",
     "meaningEn": "Lacking or denied something essential or rightful.",
     "synonyms": ["bereft of", "robbed of"],
     "examples": [
       {
         "en": "No child should be deprived of basic primary education.",
-        "bn": "কোনো শিশুরই মৌলিক প্রাথমিক শিক্ষা থেকে বঞ্চিত হওয়া উচিত নয়।"
+        "bn": "কোনো শিশুরই মৌলিক প্রাথমিক শিক্ষা থেকে বঞ্চিত হওয়া উচিত নয়।"
       },
       {
         "en": "He was unfairly deprived of his rightful share of the property.",
-        "bn": "তাঁকে সম্পত্তির ন্যায্য অংশ থেকে অন্যায়ভাবে বঞ্চিত করা হয়েছিল।"
+        "bn": "তাঁকে সম্পত্তির ন্যায্য অংশ থেকে অন্যায়ভাবে বঞ্চিত করা হয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -249,7 +249,7 @@
       },
       {
         "en": "Spreading unverified gossip is derogatory to professional ethics.",
-        "bn": "যাচাইহীন গুজব ছড়ানো পেশাগত নৈতিকতার জন্য হানিকর।"
+        "bn": "যাচাইহীন গুজব ছড়ানো পেশাগত নৈতিকতার জন্য হানিকর।"
       }
     ],
     "sentenceCompletion": {
@@ -262,7 +262,7 @@
     "letter": "D",
     "pattern": "Descend {{on}} (sb/place)",
     "partOfSpeech": "verb",
-    "meaningBn": "হঠাৎ আক্রমণ করা বা চড়াও হওয়া",
+    "meaningBn": "হঠাৎ আক্রমণ করা বা চড়াও হওয়া",
     "meaningEn": "To attack suddenly or arrive unexpectedly in large numbers.",
     "synonyms": ["fall on", "set upon"],
     "examples": [
@@ -272,7 +272,7 @@
       },
       {
         "en": "Swarms of locusts descended on the green fields within hours.",
-        "bn": "কয়েক ঘণ্টার মধ্যেই পঙ্গপালের ঝাঁক সবুজ ক্ষেতের উপর ঝাঁপিয়ে পড়ল।"
+        "bn": "কয়েক ঘণ্টার মধ্যেই পঙ্গপালের ঝাঁক সবুজ ক্ষেতের উপর ঝাঁপিয়ে পড়ল।"
       }
     ],
     "sentenceCompletion": {
@@ -295,7 +295,7 @@
       },
       {
         "en": "Please describe the missing suitcase clearly to the station clerk.",
-        "bn": "অনুগ্রহ করে স্টেশনের কেরানির কাছে হারিয়ে যাওয়া সুটকেসটির স্পষ্ট বর্ণনা দিন।"
+        "bn": "অনুগ্রহ করে স্টেশনের কেরানির কাছে হারিয়ে যাওয়া সুটকেসটির স্পষ্ট বর্ণনা দিন।"
       }
     ],
     "sentenceCompletion": {
@@ -308,17 +308,17 @@
     "letter": "D",
     "pattern": "Despaired {{of}} (success/sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "সাফল্য বা কোনো কিছুর ব্যাপারে আশা হারিয়ে হতাশ হওয়া",
+    "meaningBn": "সাফল্য বা কোনো কিছুর ব্যাপারে আশা হারিয়ে হতাশ হওয়া",
     "meaningEn": "Lost all hope or confidence regarding a desired outcome.",
     "synonyms": ["hopeless of"],
     "examples": [
       {
         "en": "Even after repeated setbacks, he never despaired of ultimate success.",
-        "bn": "বারবার বাধার মুখে পড়েও তিনি কখনো চূড়ান্ত সাফল্যের আশা ছাড়েননি।"
+        "bn": "বারবার বাধার মুখে পড়েও তিনি কখনো চূড়ান্ত সাফল্যের আশা ছাড়েননি।"
       },
       {
         "en": "The stranded sailors almost despaired of being rescued before dawn.",
-        "bn": "আটকে পড়া নাবিকেরা ভোরের আগে উদ্ধার পাওয়ার আশা প্রায় ছেড়েই দিয়েছিলেন।"
+        "bn": "আটকে পড়া নাবিকেরা ভোরের আগে উদ্ধার পাওয়ার আশা প্রায় ছেড়েই দিয়েছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -337,11 +337,11 @@
     "examples": [
       {
         "en": "During the strike, many students became detached from library work.",
-        "bn": "ধর্মঘটের সময় অনেক শিক্ষার্থী গ্রন্থাগারের কাজ থেকে বিচ্ছিন্ন হয়ে পড়েছিল।"
+        "bn": "ধর্মঘটের সময় অনেক শিক্ষার্থী গ্রন্থাগারের কাজ থেকে বিচ্ছিন্ন হয়ে পড়েছিল।"
       },
       {
         "en": "The outer railing became detached from the balcony after the storm.",
-        "bn": "ঝড়ের পর বাইরের রেলিংটি বারান্দা থেকে বিচ্ছিন্ন হয়ে গিয়েছিল।"
+        "bn": "ঝড়ের পর বাইরের রেলিংটি বারান্দা থেকে বিচ্ছিন্ন হয়ে গিয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -354,18 +354,18 @@
     "letter": "D",
     "pattern": "Deviate {{from}} (truth/path)",
     "partOfSpeech": "verb",
-    "meaningBn": "সত্য, নিয়ম বা নির্ধারিত পথ থেকে বিচ্যুত হওয়া",
+    "meaningBn": "সত্য, নিয়ম বা নির্ধারিত পথ থেকে বিচ্যুত হওয়া",
     "meaningEn": "To depart or stray from an established path, rule, or truth.",
     "synonyms": ["depart from", "stray from", "divert from"],
     "relatedForms": ["Compare: Deviation from (norm/rule) (n.)"],
     "examples": [
       {
         "en": "A principled judge will never deviate from fairness.",
-        "bn": "একজন নীতিবান বিচারক কখনোই ন্যায়পরায়ণতা থেকে বিচ্যুত হবেন না।"
+        "bn": "একজন নীতিবান বিচারক কখনোই ন্যায়পরায়ণতা থেকে বিচ্যুত হবেন না।"
       },
       {
         "en": "Because of fog, the pilot had to deviate from the usual flight path.",
-        "bn": "কুয়াশার কারণে পাইলটকে স্বাভাবিক উড্ডয়ন পথ থেকে সরে আসতে হয়েছিল।"
+        "bn": "কুয়াশার কারণে পাইলটকে স্বাভাবিক উড্ডয়ন পথ থেকে সরে আসতে হয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -385,7 +385,7 @@
     "examples": [
       {
         "en": "Any deliberate deviation from the code of conduct will be penalized.",
-        "bn": "আচরণবিধি থেকে যেকোনো ইচ্ছাকৃত বিচ্যুতির জন্য শাস্তি দেওয়া হবে।"
+        "bn": "আচরণবিধি থেকে যেকোনো ইচ্ছাকৃত বিচ্যুতির জন্য শাস্তি দেওয়া হবে।"
       },
       {
         "en": "Slight deviation from the recipe can change the texture of the bread.",
@@ -425,17 +425,17 @@
     "letter": "D",
     "pattern": "Devote (oneself/sth) {{to}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "নিজেকে, সময় বা শক্তিকে কোনো কাজে নিয়োজিত করা",
+    "meaningBn": "নিজেকে, সময় বা শক্তিকে কোনো কাজে নিয়োজিত করা",
     "meaningEn": "To give all or most of one's time, energy, or attention to something.",
     "synonyms": ["dedicate to"],
     "examples": [
       {
         "en": "He devotes much of his evening time to reading history.",
-        "bn": "তিনি তাঁর সন্ধ্যার বেশিরভাগ সময় ইতিহাস পড়ায় ব্যয় করেন।"
+        "bn": "তিনি তাঁর সন্ধ্যার বেশিরভাগ সময় ইতিহাস পড়ায় ব্যয় করেন।"
       },
       {
         "en": "She devoted her energy to mentoring first-generation students.",
-        "bn": "প্রথম প্রজন্মের শিক্ষার্থীদের দিকনির্দেশনায় তিনি তাঁর শক্তি নিয়োজিত করেছিলেন।"
+        "bn": "প্রথম প্রজন্মের শিক্ষার্থীদের দিকনির্দেশনায় তিনি তাঁর শক্তি নিয়োজিত করেছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -448,14 +448,14 @@
     "letter": "D",
     "pattern": "Differ {{from}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "আকার, গুণ বা প্রকৃতিতে ভিন্নরূপ হওয়া",
+    "meaningBn": "আকার, গুণ বা প্রকৃতিতে ভিন্নরূপ হওয়া",
     "meaningEn": "To be unlike or distinct from another thing in quality or appearance.",
     "synonyms": ["vary from"],
     "relatedForms": ["Compare: Differ with (sb)", "Differ in (opinion)"],
     "examples": [
       {
         "en": "A dolphin differs from a porpoise in having a longer snout.",
-        "bn": "দীর্ঘতর নাকের কারণে একটি ডলফিন পর্পয়েজ থেকে আলাদা।"
+        "bn": "দীর্ঘতর নাকের কারণে একটি ডলফিন পর্পয়েজ থেকে আলাদা।"
       },
       {
         "en": "His thoughtful analysis differs sharply from yesterday's report.",
@@ -472,18 +472,18 @@
     "letter": "D",
     "pattern": "Differ {{in}} (opinion)",
     "partOfSpeech": "verb",
-    "meaningBn": "মতামত বা দৃষ্টিভঙ্গির ক্ষেত্রে ভিন্ন হওয়া",
+    "meaningBn": "মতামত বা দৃষ্টিভঙ্গির ক্ষেত্রে ভিন্ন হওয়া",
     "meaningEn": "To vary or hold contrasting views in respect of opinion or taste.",
     "synonyms": ["vary in"],
     "relatedForms": ["Compare: Differ with (sb)", "Differ from (sth)"],
     "examples": [
       {
         "en": "Scholars naturally differ in opinion on how to interpret the poem.",
-        "bn": "কবিতাটির ব্যাখ্যা নিয়ে পণ্ডিতদের মতামতে স্বাভাবিকভাবেই ভিন্নতা থাকে।"
+        "bn": "কবিতাটির ব্যাখ্যা নিয়ে পণ্ডিতদের মতামতে স্বাভাবিকভাবেই ভিন্নতা থাকে।"
       },
       {
         "en": "Citizens often differ in their priorities for local development.",
-        "bn": "স্থানীয় উন্নয়নের অগ্রাধিকার নিয়ে নাগরিকদের মধ্যে প্রায়ই মতভেদ দেখা যায়।"
+        "bn": "স্থানীয় উন্নয়নের অগ্রাধিকার নিয়ে নাগরিকদের মধ্যে প্রায়ই মতভেদ দেখা যায়।"
       }
     ],
     "sentenceCompletion": {
@@ -503,11 +503,11 @@
     "examples": [
       {
         "en": "I respectfully differ with you on this economic policy.",
-        "bn": "এই অর্থনৈতিক নীতির বিষয়ে আমি সসম্মানে আপনার সাথে দ্বিমত পোষণ করি।"
+        "bn": "এই অর্থনৈতিক নীতির বিষয়ে আমি সসম্মানে আপনার সাথে দ্বিমত পোষণ করি।"
       },
       {
         "en": "She dared to differ with the senior editor over the headline.",
-        "bn": "শিরোনাম নিয়ে তিনি জ্যেষ্ঠ সম্পাদকের সাথে দ্বিমত পোষণ করার সাহস দেখিয়েছিলেন।"
+        "bn": "শিরোনাম নিয়ে তিনি জ্যেষ্ঠ সম্পাদকের সাথে দ্বিমত পোষণ করার সাহস দেখিয়েছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -530,7 +530,7 @@
       },
       {
         "en": "His calm temperament is quite different from his brother's.",
-        "bn": "তাঁর শান্ত স্বভাব তাঁর ভাইয়ের স্বভাবের চেয়ে বেশ আলাদা।"
+        "bn": "তাঁর শান্ত স্বভাব তাঁর ভাইয়ের স্বভাবের চেয়ে বেশ আলাদা।"
       }
     ],
     "sentenceCompletion": {
@@ -567,18 +567,18 @@
     "letter": "D",
     "pattern": "Difficulty {{in}} (doing sth)",
     "partOfSpeech": "noun",
-    "meaningBn": "কোনো কিছু করতে গিয়ে সমস্যা বা জটিলতা",
+    "meaningBn": "কোনো কিছু করতে গিয়ে সমস্যা বা জটিলতা",
     "meaningEn": "Trouble or a struggle experienced while doing something.",
     "synonyms": ["trouble in"],
     "relatedForms": ["Compare: Difficult to (do) (adj.)"],
     "examples": [
       {
         "en": "Did you have any difficulty in obtaining your travel visa?",
-        "bn": "ভ্রমণ ভিসা পেতে তোমার কি কোনো সমস্যা হয়েছিল?"
+        "bn": "ভ্রমণ ভিসা পেতে তোমার কি কোনো সমস্যা হয়েছিল?"
       },
       {
         "en": "After the sprain, she had difficulty in walking up the stairs.",
-        "bn": "মচকে যাওয়ার পর সিঁড়ি বেয়ে উঠতে তাঁর কষ্ট হচ্ছিল।"
+        "bn": "মচকে যাওয়ার পর সিঁড়ি বেয়ে উঠতে তাঁর কষ্ট হচ্ছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -601,7 +601,7 @@
       },
       {
         "en": "High fees should never discourage talented students from applying.",
-        "bn": "উচ্চ ফি কখনোই মেধাবী শিক্ষার্থীদের আবেদন করা থেকে নিরুৎসাহিত করা উচিত নয়।"
+        "bn": "উচ্চ ফি কখনোই মেধাবী শিক্ষার্থীদের আবেদন করা থেকে নিরুৎসাহিত করা উচিত নয়।"
       }
     ],
     "sentenceCompletion": {
@@ -620,11 +620,11 @@
     "examples": [
       {
         "en": "Scientists announced the discovery of a new deep-sea organism.",
-        "bn": "বিজ্ঞানীরা গভীর সমুদ্রের একটি নতুন জীবের আবিষ্কারের ঘোষণা দিয়েছেন।"
+        "bn": "বিজ্ঞানীরা গভীর সমুদ্রের একটি নতুন জীবের আবিষ্কারের ঘোষণা দিয়েছেন।"
       },
       {
         "en": "The discovery of penicillin transformed modern medicine.",
-        "bn": "পেনিসিলিনের আবিষ্কার আধুনিক চিকিৎসাবিজ্ঞানে বিপ্লব ঘটিয়েছিল।"
+        "bn": "পেনিসিলিনের আবিষ্কার আধুনিক চিকিৎসাবিজ্ঞানে বিপ্লব ঘটিয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -643,11 +643,11 @@
     "examples": [
       {
         "en": "Neglected slums are a disgrace to careless civic authorities.",
-        "bn": "অবহেলিত বস্তিগুলো উদাসীন নগর কর্তৃপক্ষের জন্য লজ্জার বিষয়।"
+        "bn": "অবহেলিত বস্তিগুলো উদাসীন নগর কর্তৃপক্ষের জন্য লজ্জার বিষয়।"
       },
       {
         "en": "Cheating in an exam is a disgrace to the entire school.",
-        "bn": "পরীক্ষায় অসদুপায় অবলম্বন পুরো বিদ্যালয়ের জন্য কলঙ্কজনক।"
+        "bn": "পরীক্ষায় অসদুপায় অবলম্বন পুরো বিদ্যালয়ের জন্য কলঙ্কজনক।"
       }
     ],
     "sentenceCompletion": {
@@ -660,17 +660,17 @@
     "letter": "D",
     "pattern": "Dispense {{with}} (sb/sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কারও বা কোনো কিছুর সেবা ছাড়া চলা বা মুক্ত হওয়া",
+    "meaningBn": "কারও বা কোনো কিছুর সেবা ছাড়া চলা বা মুক্ত হওয়া",
     "meaningEn": "To manage without someone or something no longer needed.",
     "synonyms": ["do without", "get rid of"],
     "examples": [
       {
         "en": "We cannot dispense with his technical expertise during the launch.",
-        "bn": "উদ্বোধনের সময় তাঁর কারিগরি দক্ষতা ছাড়া আমরা চলতে পারব না।"
+        "bn": "উদ্বোধনের সময় তাঁর কারিগরি দক্ষতা ছাড়া আমরা চলতে পারব না।"
       },
       {
         "en": "Let us dispense with unnecessary formalities and start the meeting.",
-        "bn": "অপ্রয়োজনীয় আনুষ্ঠানিকতা বাদ দিয়ে চলুন সভা শুরু করি।"
+        "bn": "অপ্রয়োজনীয় আনুষ্ঠানিকতা বাদ দিয়ে চলুন সভা শুরু করি।"
       }
     ],
     "sentenceCompletion": {
@@ -683,13 +683,13 @@
     "letter": "D",
     "pattern": "Dissociate (oneself) {{from}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কোনো কিছু থেকে সংশ্লিষ্টতা বা দায় অস্বীকার করে নিজেকে আলাদা করা",
+    "meaningBn": "কোনো কিছু থেকে সংশ্লিষ্টতা বা দায় অস্বীকার করে নিজেকে আলাদা করা",
     "meaningEn": "To disconnect or distance oneself from a group, statement, or action.",
     "synonyms": ["distance from", "detach from"],
     "examples": [
       {
         "en": "He tried to dissociate himself from the controversial remark he made.",
-        "bn": "তিনি আগে যে বিতর্কিত মন্তব্য করেছিলেন তা থেকে নিজেকে আলাদা করতে চেয়েছিলেন।"
+        "bn": "তিনি আগে যে বিতর্কিত মন্তব্য করেছিলেন তা থেকে নিজেকে আলাদা করতে চেয়েছিলেন।"
       },
       {
         "en": "The board immediately dissociated itself from the unauthorized flyer.",
@@ -712,7 +712,7 @@
     "examples": [
       {
         "en": "I have a strong distaste for loud, sensational publicity.",
-        "bn": "উচ্চকিত, চটকদার প্রচারণার প্রতি আমার তীব্র অরুচি রয়েছে।"
+        "bn": "উচ্চকিত, চটকদার প্রচারণার প্রতি আমার তীব্র অরুচি রয়েছে।"
       },
       {
         "en": "He never hid his distaste for bureaucratic red tape.",
@@ -729,14 +729,14 @@
     "letter": "D",
     "pattern": "Distinguish {{between}} (two things)",
     "partOfSpeech": "verb",
-    "meaningBn": "দুটি বিষয় বা শ্রেণির মধ্যে পার্থক্য নিরূপণ করা",
+    "meaningBn": "দুটি বিষয় বা শ্রেণির মধ্যে পার্থক্য নিরূপণ করা",
     "meaningEn": "To recognize or point out the difference between two things.",
     "synonyms": ["differentiate between"],
     "relatedForms": ["Compare: Distinguish (sth) from (sth)"],
     "examples": [
       {
         "en": "It is vital to distinguish between right and wrong early in life.",
-        "bn": "জীবনের শুরুতেই ন্যায় ও অন্যায়ের মধ্যে পার্থক্য বোঝা অত্যন্ত জরুরি।"
+        "bn": "জীবনের শুরুতেই ন্যায় ও অন্যায়ের মধ্যে পার্থক্য বোঝা অত্যন্ত জরুরি।"
       },
       {
         "en": "Colorblind viewers sometimes cannot distinguish between red and green.",
@@ -800,7 +800,7 @@
     "letter": "D",
     "pattern": "Do {{up}} (dress/parcel)",
     "partOfSpeech": "verb",
-    "meaningBn": "বোতাম বা ফিতা দিয়ে আটকে রাখা বা বেঁধে দেওয়া",
+    "meaningBn": "বোতাম বা ফিতা দিয়ে আটকে রাখা বা বেঁধে দেওয়া",
     "meaningEn": "To fasten, button, zip, or tie up clothing or a parcel.",
     "synonyms": ["fasten up", "tie up"],
     "examples": [
@@ -810,7 +810,7 @@
       },
       {
         "en": "Please do up your coat before stepping out into the wind.",
-        "bn": "বাতাসে বের হওয়ার আগে অনুগ্রহ করে কোটের বোতাম আটকে নাও।"
+        "bn": "বাতাসে বের হওয়ার আগে অনুগ্রহ করে কোটের বোতাম আটকে নাও।"
       }
     ],
     "sentenceCompletion": {
@@ -823,17 +823,17 @@
     "letter": "D",
     "pattern": "Dream {{of/about}} (sth)",
     "partOfSpeech": "verb",
-    "meaningBn": "কোনো কিছু নিয়ে স্বপ্ন দেখা বা কল্পনা করা",
+    "meaningBn": "কোনো কিছু নিয়ে স্বপ্ন দেখা বা কল্পনা করা",
     "meaningEn": "To imagine or hope for something while awake or asleep.",
     "synonyms": ["fantasize about"],
     "examples": [
       {
         "en": "She dreams of launching an independent bookstore in her hometown.",
-        "bn": "নিজের শহরে একটি স্বাধীন বইয়ের দোকান খোলার স্বপ্ন সে দেখে।"
+        "bn": "নিজের শহরে একটি স্বাধীন বইয়ের দোকান খোলার স্বপ্ন সে দেখে।"
       },
       {
         "en": "As a child, he often dreamed about sailing across the ocean.",
-        "bn": "শৈশবে সে প্রায়ই সমুদ্র পাড়ি দেওয়ার স্বপ্ন দেখত।"
+        "bn": "শৈশবে সে প্রায়ই সমুদ্র পাড়ি দেওয়ার স্বপ্ন দেখত।"
       }
     ],
     "sentenceCompletion": {
