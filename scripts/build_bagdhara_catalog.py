@@ -15,6 +15,7 @@ from bagdhara_mcqs import AUTHORED_MCQS, PREVIOUS_EXAM_MCQS
 ROOT = os.path.dirname(SCRIPT_DIR)
 OUT_JSON = os.path.join(ROOT, "src", "data", "bagdhara.json")
 OUT_META = os.path.join(ROOT, "src", "data", "bagdharaMeta.ts")
+CANONICAL_IDS_JSON = os.path.join(SCRIPT_DIR, "bagdhara_canonical_ids.json")
 
 CARD_SIZE = 5
 PERMS_3 = list(itertools.permutations([0, 1, 2]))
@@ -80,6 +81,16 @@ def build_mcq(entry_id: str, word: str) -> dict:
 
 
 def main() -> None:
+    canonical_id: dict[str, str] = {}
+    if os.path.exists(CANONICAL_IDS_JSON):
+        with open(CANONICAL_IDS_JSON, encoding="utf-8") as f:
+            canonical_id = json.load(f)
+    elif os.path.exists(OUT_JSON):
+        with open(OUT_JSON, encoding="utf-8") as f:
+            canonical_id = {e["word"]: e["id"] for e in json.load(f)}
+    next_id_num = max((int(v.split("-")[1]) for v in canonical_id.values()), default=0) + 1
+
+    active_canonical: dict[str, str] = {}
     final_entries: list[dict] = []
     buckets_meta: list[dict] = []
     all_sets_meta: list[dict] = []
@@ -106,7 +117,14 @@ def main() -> None:
                 start_idx = global_index
 
                 for word, meaning_bn, example_bn in chunk:
-                    entry_id = f"bagdhara-{global_index:04d}"
+                    if word in active_canonical:
+                        raise ValueError(f"Duplicate canonical word in BUCKETS: {word!r}")
+                    if word in canonical_id:
+                        entry_id = canonical_id[word]
+                    else:
+                        entry_id = f"bagdhara-{next_id_num:04d}"
+                        next_id_num += 1
+                    active_canonical[word] = entry_id
                     mcq = build_mcq(entry_id, word)
                     clean_ex = example_bn.strip()
                     if clean_ex.startswith("(") and clean_ex.endswith(")"):
@@ -168,6 +186,11 @@ def main() -> None:
             "totalSets": bucket_total_sets,
             "tiers": tiers_meta,
         })
+
+    ordered_canon = dict(sorted(active_canonical.items(), key=lambda kv: int(kv[1].split("-")[1])))
+    with open(CANONICAL_IDS_JSON, "w", encoding="utf-8") as f:
+        json.dump(ordered_canon, f, ensure_ascii=False, indent=2)
+        f.write("\n")
 
     os.makedirs(os.path.dirname(OUT_JSON), exist_ok=True)
     with open(OUT_JSON, "w", encoding="utf-8") as f:

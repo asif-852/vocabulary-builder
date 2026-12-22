@@ -17,6 +17,7 @@ from bagdhara_mcqs import AUTHORED_MCQS, PREVIOUS_EXAM_MCQS
 ROOT = os.path.dirname(SCRIPT_DIR)
 DATA_JSON = os.path.join(ROOT, "src", "data", "bagdhara.json")
 META_TS = os.path.join(ROOT, "src", "data", "bagdharaMeta.ts")
+CANONICAL_IDS_JSON = os.path.join(SCRIPT_DIR, "bagdhara_canonical_ids.json")
 
 # SHA-256 hashes of lowercased internal source tokens so the validator checks
 # for leaks without embedding confidential names in tracked files.
@@ -102,6 +103,13 @@ def main() -> None:
             open(os.path.join(SCRIPT_DIR, "bagdhara_catalog_data.py"), encoding="utf-8").read(),
         ),
     ]
+    if os.path.exists(CANONICAL_IDS_JSON):
+        check_texts.append(
+            (
+                "bagdhara_canonical_ids.json",
+                open(CANONICAL_IDS_JSON, encoding="utf-8").read(),
+            )
+        )
     for script_path in sorted(glob.glob(os.path.join(SCRIPT_DIR, "bagdhara_mcqs", "*.py"))):
         with open(script_path, encoding="utf-8") as sf:
             check_texts.append((os.path.relpath(script_path, ROOT), sf.read()))
@@ -150,21 +158,37 @@ def main() -> None:
             if not b["tiers"].get(t):
                 errors.append(f"Bucket {b['bucketId']} missing Tier {t} entries")
 
-    # 4. Entry & MCQ structural validation
+    # 4. Entry & MCQ structural validation (with canonical ID persistence)
+    canon_ids: dict[str, str] = {}
+    if not os.path.exists(CANONICAL_IDS_JSON):
+        errors.append("Missing scripts/bagdhara_canonical_ids.json")
+    else:
+        with open(CANONICAL_IDS_JSON, encoding="utf-8") as f:
+            canon_ids = json.load(f)
+        if len(canon_ids) != len(data):
+            errors.append(f"canonical_ids count {len(canon_ids)} != {len(data)}")
+
+    seen_ids: set[str] = set()
     seen_words: set[str] = set()
     correct_idx_counts: Counter[int] = Counter()
     tier_counts: Counter[int] = Counter()
 
     for i, entry in enumerate(data, start=1):
-        expected_id = f"bagdhara-{i:04d}"
-        if entry.get("id") != expected_id:
-            errors.append(f"Row {i}: id={entry.get('id')!r}, expected {expected_id!r}")
+        eid = entry.get("id") or ""
+        w = (entry.get("word") or "").strip()
+        if not re.match(r"^bagdhara-\d{4}$", eid):
+            errors.append(f"Row {i}: invalid canonical id={eid!r}")
+        if eid in seen_ids:
+            errors.append(f"Row {i}: duplicate canonical id={eid!r}")
+        seen_ids.add(eid)
+        if canon_ids and canon_ids.get(w) != eid:
+            errors.append(f"Row {i}: canonical id mismatch for {w!r}: {eid!r} vs {canon_ids.get(w)!r}")
+        expected_id = eid
         if entry.get("source") != "bagdhara":
             errors.append(f"{expected_id}: invalid source={entry.get('source')!r}")
         if entry.get("indexInSource") != i:
             errors.append(f"{expected_id}: indexInSource={entry.get('indexInSource')}, expected {i}")
 
-        w = (entry.get("word") or "").strip()
         m = (entry.get("meaningBn") or "").strip()
         me = (entry.get("meaningEn") or "").strip()
         tier = entry.get("tier")
