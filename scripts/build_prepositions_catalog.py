@@ -139,6 +139,8 @@ def main():
                     entry["disambiguator"] = raw["disambiguator"].strip()
                 if raw.get("relatedForms"):
                     entry["relatedForms"] = [r.strip() for r in raw["relatedForms"] if r.strip()]
+                if raw.get("preferenceNote"):
+                    entry["preferenceNote"] = raw["preferenceNote"].strip()
 
                 final_entries.append(entry)
                 set_word_ids.append(eid)

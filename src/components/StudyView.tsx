@@ -3672,12 +3672,16 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
               </div>
             )}
 
-            {/* Related / Compare Forms (Appropriate Preposition) */}
-            {isPrep && currentWord.relatedForms && currentWord.relatedForms.length > 0 && (
+            {/* Exam Preference Note (higher priority than Compare) or Related Forms (Appropriate Preposition) */}
+            {isPrep && currentWord.preferenceNote ? (
+              <div className="prep-preference-note">
+                Note: {currentWord.preferenceNote}
+              </div>
+            ) : isPrep && currentWord.relatedForms && currentWord.relatedForms.length > 0 ? (
               <div style={{ fontSize: '0.88rem', color: 'var(--text-secondary)', lineHeight: 1.45 }}>
                 {currentWord.relatedForms.join(' · ')}
               </div>
-            )}
+            ) : null}
 
             {/* Contextual Demo Sentences with Audio (collapsible independently on mobile <= 640px) */}
             {currentWord.examples.length > 0 && (

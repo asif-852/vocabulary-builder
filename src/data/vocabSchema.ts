@@ -104,6 +104,7 @@ export interface VocabWord {
   word: string;               // e.g., "Admonish", "At daggers drawn", "Prima facie", "Accuse (sb) of (sth)"
   baseVerb?: string;          // Root verb in lowercase for phrasal verbs, e.g., "break"
   partOfSpeech?: string;      // e.g., "verb" | "noun" | "adjective" (omitted for idioms/foreign/oneword)
+  isContronym?: boolean;      // True for auto-antonyms (e.g., "Sanction", "Cleave") so opposite-sense traps are omitted in single syn/ant drills
   grammarRole?: PhraseGrammarRole; // Internal-only grammatical bucket for phrase Mode 1 distractor matching (never displayed in UI)
   pronunciationEn?: string;   // e.g., "ad-MON-ish" (omitted for idioms/foreign/prepositions)
   pronunciationBn?: string;   // e.g., "অ্যাড-মনিশ" (omitted for idioms/foreign/prepositions)
@@ -119,6 +120,7 @@ export interface VocabWord {
   pattern?: string;           // e.g., "Accuse (sb) {{of}} (sth)" (for prepositions)
   disambiguator?: string;     // Optional short cue shown in Explanation OFF when headword+slot collide
   relatedForms?: string[];    // Optional 1-line notes, e.g. ["Compare: Abhorrent to (sb) (adj.)"]
+  preferenceNote?: string;    // Short exam-preference note when an alternative preposition is also valid
   meaningBn: string;          // e.g., "সতর্ক করা বা মৃদু তিরস্কার করা"
   meaningEn: string;          // Concise source meaning
   otherMeanings?: GroupVerbSecondaryMeaning[]; // Additional senses (English + Bangla) for multi-meaning phrasal verbs

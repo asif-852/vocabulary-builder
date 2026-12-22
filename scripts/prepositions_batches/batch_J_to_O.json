@@ -5,7 +5,9 @@
     "partOfSpeech": "adjective",
     "meaningBn": "অন্যের সাফল্য বা খ্যাতিতে ঈর্ষান্বিত বা পরশ্রীকাতর",
     "meaningEn": "Feeling resentment or envy of someone else's success or advantages.",
-    "synonyms": ["envious of"],
+    "synonyms": [
+      "envious of"
+    ],
     "examples": [
       {
         "en": "He has always been secretly jealous of his colleague's fame.",
@@ -18,7 +20,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "He is unreasonably jealous _____ his brother's prosperity.",
-      "options": ["on", "for", "of", "with"],
+      "options": [
+        "on",
+        "for",
+        "of",
+        "with"
+      ],
       "correctIndex": 2
     }
   },
@@ -28,7 +35,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কাউকে নিয়ে উপহাস বা বিদ্রূপ করা",
     "meaningEn": "To make rude, mocking remarks at someone.",
-    "synonyms": ["laugh at", "mock at"],
+    "synonyms": [
+      "laugh at",
+      "mock at"
+    ],
     "examples": [
       {
         "en": "It is cruel to jeer at someone who is making an honest effort.",
@@ -41,7 +51,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Do not jeer _____ the nervous beginner on stage.",
-      "options": ["at", "for", "by", "from"],
+      "options": [
+        "at",
+        "for",
+        "by",
+        "from"
+      ],
       "correctIndex": 0
     }
   },
@@ -51,8 +66,12 @@
     "partOfSpeech": "verb",
     "meaningBn": "সুযোগ বা প্রস্তাব আগ্রহের সাথে লুফে নেওয়া",
     "meaningEn": "To accept an offer, invitation, or opportunity eagerly.",
-    "synonyms": ["seize eagerly"],
-    "relatedForms": ["Compare: Jump to (a conclusion)"],
+    "synonyms": [
+      "seize eagerly"
+    ],
+    "relatedForms": [
+      "Compare: Jump to (a conclusion)"
+    ],
     "examples": [
       {
         "en": "She jumped at the chance to intern at the botanical institute.",
@@ -65,7 +84,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "He immediately jumped _____ the opportunity to study abroad.",
-      "options": ["to", "at", "on", "for"],
+      "options": [
+        "to",
+        "at",
+        "in",
+        "for"
+      ],
       "correctIndex": 1
     }
   },
@@ -75,8 +99,12 @@
     "partOfSpeech": "verb",
     "meaningBn": "যথেষ্ট চিন্তা না করেই তড়িঘড়ি করে কোনো সিদ্ধান্তে আসা",
     "meaningEn": "To make a hasty judgment before knowing all the facts.",
-    "synonyms": ["rush to"],
-    "relatedForms": ["Compare: Jump at (offer/chance)"],
+    "synonyms": [
+      "rush to"
+    ],
+    "relatedForms": [
+      "Compare: Jump at (offer/chance)"
+    ],
     "examples": [
       {
         "en": "A careful judge never jumps to a conclusion without evidence.",
@@ -89,7 +117,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Being impulsive, she always jumps _____ a conclusion too quickly.",
-      "options": ["at", "on", "for", "to"],
+      "options": [
+        "at",
+        "on",
+        "for",
+        "to"
+      ],
       "correctIndex": 3
     }
   },
@@ -99,7 +132,10 @@
     "partOfSpeech": "noun",
     "meaningBn": "আইনি কর্তৃত্ব, শাসনক্ষমতা বা এখতিয়ার",
     "meaningEn": "Official legal authority or power to govern or make decisions over something.",
-    "synonyms": ["authority over", "control over"],
+    "synonyms": [
+      "authority over",
+      "control over"
+    ],
     "examples": [
       {
         "en": "The local court has no jurisdiction over foreign diplomats.",
@@ -112,7 +148,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The municipal council has jurisdiction _____ all city parks.",
-      "options": ["in", "for", "of", "over"],
+      "options": [
+        "to",
+        "for",
+        "at",
+        "over"
+      ],
       "correctIndex": 3
     }
   },
@@ -122,7 +163,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো বিষয়ে অত্যন্ত আগ্রহী বা উৎসুক",
     "meaningEn": "Enthusiastic, eager, or very interested in something.",
-    "synonyms": ["eager for", "enthusiastic about"],
+    "synonyms": [
+      "eager for",
+      "enthusiastic about"
+    ],
     "examples": [
       {
         "en": "To master spoken English, you should first be keen on practicing daily.",
@@ -135,7 +179,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The students are very keen _____ learning traditional calligraphy.",
-      "options": ["to", "on", "of", "for"],
+      "options": [
+        "to",
+        "on",
+        "of",
+        "for"
+      ],
       "correctIndex": 1
     }
   },
@@ -145,7 +194,10 @@
     "partOfSpeech": "noun",
     "meaningBn": "চাবি, চাবিকাঠি বা সমস্যার শ্রেষ্ঠ উপায়",
     "meaningEn": "A crucial means of achieving success or unlocking something.",
-    "synonyms": ["solution to", "clue to"],
+    "synonyms": [
+      "solution to",
+      "clue to"
+    ],
     "examples": [
       {
         "en": "Steady industry and patience are the key to lasting success.",
@@ -158,7 +210,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Consistent hard work is the key _____ success.",
-      "options": ["in", "at", "to", "for"],
+      "options": [
+        "in",
+        "at",
+        "to",
+        "for"
+      ],
       "correctIndex": 2
     }
   },
@@ -169,8 +226,13 @@
     "disambiguator": "verb / adj. (be deficient)",
     "meaningBn": "কোনো গুণ বা উপাদানের অভাব বা ঘাটতি থাকা",
     "meaningEn": "To be short of or deficient in a desirable quality or nutrient.",
-    "synonyms": ["be wanting in", "be deficient in"],
-    "relatedForms": ["Compare: Lack of (sth) (n.)"],
+    "synonyms": [
+      "be wanting in",
+      "be deficient in"
+    ],
+    "relatedForms": [
+      "Compare: Lack of (sth) (n.)"
+    ],
     "examples": [
       {
         "en": "Tests showed that her daily diet was lacking in iron and vitamin B.",
@@ -183,7 +245,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "His polite speech was never lacking _____ sincerity.",
-      "options": ["of", "for", "at", "in"],
+      "options": [
+        "of",
+        "for",
+        "at",
+        "in"
+      ],
       "correctIndex": 3
     }
   },
@@ -194,8 +261,13 @@
     "disambiguator": "noun (a shortage)",
     "meaningBn": "কোনো কিছুর অভাব বা স্বল্পতা",
     "meaningEn": "A shortage or absence of something needed.",
-    "synonyms": ["shortage of", "want of"],
-    "relatedForms": ["Compare: Lack in (sth) (v.)"],
+    "synonyms": [
+      "shortage of",
+      "want of"
+    ],
+    "relatedForms": [
+      "Compare: Lack in (sth) (v.)"
+    ],
     "examples": [
       {
         "en": "The rural clinic closed briefly for lack of trained technicians.",
@@ -208,7 +280,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Many promising plans fail simply from a lack _____ funding.",
-      "options": ["in", "with", "of", "to"],
+      "options": [
+        "in",
+        "with",
+        "of",
+        "to"
+      ],
       "correctIndex": 2
     }
   },
@@ -218,7 +295,9 @@
     "partOfSpeech": "adjective",
     "meaningBn": "পায়ে পঙ্গু বা খোঁড়া",
     "meaningEn": "Unable to walk normally because of an injury or defect in a leg.",
-    "synonyms": ["crippled in"],
+    "synonyms": [
+      "crippled in"
+    ],
     "examples": [
       {
         "en": "The rescued stray horse was lame in its left hind leg.",
@@ -231,7 +310,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The old shepherd walked slowly because he was lame _____ one leg.",
-      "options": ["in", "to", "for", "with"],
+      "options": [
+        "in",
+        "to",
+        "for",
+        "with"
+      ],
       "correctIndex": 0
     }
   },
@@ -241,7 +325,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "ক্ষতি বা অতীতের ঘটনার জন্য বিলাপ, অনুতাপ বা অনুশোচনা করা",
     "meaningEn": "To express deep sorrow, grief, or regret for someone or something.",
-    "synonyms": ["mourn for", "grieve over"],
+    "synonyms": [
+      "mourn for",
+      "grieve over"
+    ],
     "examples": [
       {
         "en": "One should not endlessly lament for wasted opportunities.",
@@ -254,7 +341,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "It does no good to lament _____ past mistakes forever.",
-      "options": ["with", "for", "to", "in"],
+      "options": [
+        "with",
+        "for",
+        "to",
+        "in"
+      ],
       "correctIndex": 1
     }
   },
@@ -264,7 +356,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "পূর্বের খারাপ অবস্থায় ফিরে যাওয়া বা স্মৃতিতে তলিয়ে যাওয়া",
     "meaningEn": "To fall back gradually into a bad habit, silence, or past memories.",
-    "synonyms": ["slip into", "fall back into"],
+    "synonyms": [
+      "slip into",
+      "fall back into"
+    ],
     "examples": [
       {
         "en": "Sitting by the quiet river, the old man lapsed into fond memories.",
@@ -277,7 +372,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "After the crowd left, the quiet hall lapsed _____ silence.",
-      "options": ["in", "on", "into", "over"],
+      "options": [
+        "in",
+        "on",
+        "into",
+        "over"
+      ],
       "correctIndex": 2
     }
   },
@@ -287,11 +387,14 @@
     "partOfSpeech": "adjective",
     "meaningBn": "ক্লাস, অফিস বা নির্ধারিত অনুষ্ঠানে পৌঁছাতে বিলম্বিত",
     "meaningEn": "Arriving after the expected or scheduled time for something.",
-    "synonyms": ["tardy for", "behind time for"],
+    "synonyms": [
+      "tardy for",
+      "behind time for"
+    ],
     "examples": [
       {
-        "en": "Because of heavy rain, I am getting late for the morning office.",
-        "bn": "প্রবল বৃষ্টির কারণে সকালের অফিসে যেতে আমার দেরি হয়ে যাচ্ছে।"
+        "en": "Because of heavy rain, I am running late for the office.",
+        "bn": "প্রবল বৃষ্টির কারণে অফিসে যেতে আমার দেরি হয়ে যাচ্ছে।"
       },
       {
         "en": "Yesterday she was ten minutes late for school.",
@@ -300,7 +403,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Hurry up, or we shall be late _____ the opening lecture.",
-      "options": ["from", "for", "to", "in"],
+      "options": [
+        "from",
+        "for",
+        "to",
+        "in"
+      ],
       "correctIndex": 1
     }
   },
@@ -310,7 +418,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কাউকে বা কোনো কিছুকে নিয়ে উপহাস বা বিদ্রূপ করা",
     "meaningEn": "To mock, ridicule, or make fun of someone or something.",
-    "synonyms": ["jeer at", "mock at"],
+    "synonyms": [
+      "jeer at",
+      "mock at"
+    ],
     "examples": [
       {
         "en": "Never laugh at people struggling with physical disabilities.",
@@ -323,7 +434,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Kind-hearted people never laugh _____ the poor or unfortunate.",
-      "options": ["for", "against", "to", "at"],
+      "options": [
+        "for",
+        "against",
+        "to",
+        "at"
+      ],
       "correctIndex": 3
     }
   },
@@ -333,10 +449,12 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো ঘটনা সম্পর্কে জানা বা জ্ঞানার্জন করা",
     "meaningEn": "To hear about, discover, or gain knowledge of something.",
-    "synonyms": ["find out about"],
+    "synonyms": [
+      "find out about"
+    ],
     "examples": [
       {
-        "en": "The more she learnt about maritime history, the deeper her curiosity grew.",
+        "en": "The more she learned about maritime history, the deeper her curiosity grew.",
         "bn": "নৌ-ইতিহাস সম্পর্কে সে যতই জানল, তার কৌতূহল ততই বেড়ে গেল।"
       },
       {
@@ -346,7 +464,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The students were eager to learn _____ ancient river civilizations.",
-      "options": ["about", "in", "into", "at"],
+      "options": [
+        "about",
+        "in",
+        "into",
+        "at"
+      ],
       "correctIndex": 0
     }
   },
@@ -356,7 +479,9 @@
     "partOfSpeech": "noun",
     "meaningBn": "ক্ষয়ক্ষতির আইনগত দায়ভার বা দায়িত্ব",
     "meaningEn": "Legal responsibility for paying for a loss, debt, or damage.",
-    "synonyms": ["responsibility for"],
+    "synonyms": [
+      "responsibility for"
+    ],
     "examples": [
       {
         "en": "The warehouse policy clearly excludes liability for storm damage.",
@@ -369,18 +494,28 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The courier company denied liability _____ any damaged parcels.",
-      "options": ["at", "with", "of", "for"],
+      "options": [
+        "at",
+        "with",
+        "of",
+        "for"
+      ],
       "correctIndex": 3
     }
   },
   {
     "letter": "L",
-    "pattern": "Limit {{to/on}} (sth)",
+    "pattern": "Limit {{to}} (sth)",
     "partOfSpeech": "noun",
     "meaningBn": "কোনো কিছুর নির্দিষ্ট সীমা বা পরিধি",
     "meaningEn": "A restriction or boundary on the amount or extent of something.",
-    "synonyms": ["restriction on"],
-    "relatedForms": ["Also: Limited to (adj.)"],
+    "synonyms": [
+      "restriction on"
+    ],
+    "relatedForms": [
+      "Also: Limited to (adj.)"
+    ],
+    "preferenceNote": "'on' is also correct. Prefer 'to' over 'on' when both appear in options.",
     "examples": [
       {
         "en": "You should set a reasonable limit to your daily demands.",
@@ -393,7 +528,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "A wise person knows there is a sensible limit _____ everything.",
-      "options": ["to", "by", "for", "in"],
+      "options": [
+        "to",
+        "on",
+        "with",
+        "in"
+      ],
       "correctIndex": 0
     }
   },
@@ -403,7 +543,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "মনোযোগ দিয়ে কারও কথা বা কোনো কিছু শোনা",
     "meaningEn": "To pay close attention with one's ears to a speaker or sound.",
-    "synonyms": ["heed", "pay attention to"],
+    "synonyms": [
+      "heed",
+      "pay attention to"
+    ],
     "examples": [
       {
         "en": "Students should listen attentively to their instructor's advice.",
@@ -416,17 +559,25 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "I always listen _____ classical music while studying late.",
-      "options": ["of", "by", "to", "on"],
+      "options": [
+        "of",
+        "by",
+        "to",
+        "on"
+      ],
       "correctIndex": 2
     }
   },
   {
     "letter": "L",
-    "pattern": "Lit {{by/with}} (electricity/candles)",
+    "pattern": "Lit {{by}} (electricity/candles)",
     "partOfSpeech": "adjective",
     "meaningBn": "আলো বা প্রদীপ দ্বারা আলোকিত",
     "meaningEn": "Illuminated or supplied with light from a specified source.",
-    "synonyms": ["illuminated by"],
+    "synonyms": [
+      "illuminated by"
+    ],
+    "preferenceNote": "'with' is also correct. Prefer 'by' over 'with' when both appear in options.",
     "examples": [
       {
         "en": "Nowadays even remote villages are lit by solar electricity.",
@@ -438,8 +589,13 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Many rural homes are now cleanly lit _____ solar power.",
-      "options": ["into", "by", "from", "on"],
+      "sentenceWithBlank": "Many rural homes are now brightly lit _____ solar power.",
+      "options": [
+        "with",
+        "by",
+        "from",
+        "on"
+      ],
       "correctIndex": 1
     }
   },
@@ -450,21 +606,31 @@
     "disambiguator": "overspend or exceed income",
     "meaningBn": "আয় বা সামর্থ্যের গণ্ডির বাইরে ব্যয়বহুল জীবনযাপন করা",
     "meaningEn": "To spend more money or live more extravagantly than one can afford.",
-    "synonyms": ["overspend"],
-    "relatedForms": ["Compare: Live within (means)", "Live by (means)"],
+    "synonyms": [
+      "overspend"
+    ],
+    "relatedForms": [
+      "Compare: Live within (means)",
+      "Live by (means)"
+    ],
     "examples": [
       {
         "en": "People who live beyond their means often fall into serious debt.",
         "bn": "যারা নিজেদের আয়ের চেয়ে বেশি ব্যয় করে, তারা প্রায়ই গভীর ঋণে জড়িয়ে পড়ে।"
       },
       {
-        "en": "Modern intellectuals sometimes live beyond the conventional margins of society.",
-        "bn": "আধুনিক চিন্তাবিদেরা কখনো কখনো সমাজের প্রচলিত গণ্ডির বাইরে অবস্থান করেন।"
+        "en": "Trying to live beyond one's monthly income quickly leads to financial stress.",
+        "bn": "মাসিক আয়ের চেয়ে বেশি ব্যয় করে চলার চেষ্টা করলে দ্রুত আর্থিক চাপে পড়তে হয়।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "No prudent family should live _____ its monthly income.",
-      "options": ["against", "beyond", "inside", "before"],
+      "options": [
+        "against",
+        "beyond",
+        "behind",
+        "before"
+      ],
       "correctIndex": 1
     }
   },
@@ -474,8 +640,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো পেশা বা সৎ উপায়ে জীবিকা নির্বাহ করা",
     "meaningEn": "To earn one's living through a specified occupation or honest way.",
-    "synonyms": ["subsist by"],
-    "relatedForms": ["Compare: Live on (food/money)", "Live within (means)"],
+    "synonyms": [
+      "subsist by"
+    ],
+    "relatedForms": [
+      "Compare: Live on (food/money)",
+      "Live within (means)"
+    ],
     "examples": [
       {
         "en": "Mr. Nasir lives modestly by honest craftsmanship.",
@@ -488,7 +659,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The respected carpenter lives strictly _____ honest means.",
-      "options": ["by", "on", "for", "within"],
+      "options": [
+        "by",
+        "at",
+        "for",
+        "into"
+      ],
       "correctIndex": 0
     }
   },
@@ -498,8 +674,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো মহৎ আদর্শ বা লক্ষ্য অর্জনের জন্য বেঁচে থাকা",
     "meaningEn": "To dedicate one's life to a particular goal, person, or ideal.",
-    "synonyms": ["strive for"],
-    "relatedForms": ["Compare: Live on (food/money)", "Live by (means)"],
+    "synonyms": [
+      "strive for"
+    ],
+    "relatedForms": [
+      "Compare: Live on (food/money)",
+      "Live by (means)"
+    ],
     "examples": [
       {
         "en": "Selfless reformers live for the dignity and welfare of humanity.",
@@ -511,8 +692,13 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Idealists live _____ principles greater than personal comfort.",
-      "options": ["by", "for", "on", "at"],
+      "sentenceWithBlank": "Selfless reformers live _____ a nobler ideal than personal comfort.",
+      "options": [
+        "of",
+        "for",
+        "on",
+        "at"
+      ],
       "correctIndex": 1
     }
   },
@@ -522,8 +708,14 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো খাদ্য খেয়ে বা অর্থের উপর নির্ভর করে জীবনধারণ করা",
     "meaningEn": "To survive by eating a particular food or using a source of money.",
-    "synonyms": ["feed on", "subsist on"],
-    "relatedForms": ["Compare: Live by (means)", "Live within (means)"],
+    "synonyms": [
+      "feed on",
+      "subsist on"
+    ],
+    "relatedForms": [
+      "Compare: Live by (means)",
+      "Live within (means)"
+    ],
     "examples": [
       {
         "en": "Cows and goats live primarily on grass and green leaves.",
@@ -536,7 +728,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "During his college years, he lived _____ a modest scholarship.",
-      "options": ["with", "for", "on", "from"],
+      "options": [
+        "with",
+        "for",
+        "on",
+        "at"
+      ],
       "correctIndex": 2
     }
   },
@@ -547,8 +744,12 @@
     "disambiguator": "stay inside one's budget",
     "meaningBn": "নিজের আয় বা নির্ধারিত সীমার মধ্যে জীবনযাপন করা",
     "meaningEn": "To manage one's spending so that it does not exceed one's income.",
-    "synonyms": ["budget within"],
-    "relatedForms": ["Compare: Live beyond (means)"],
+    "synonyms": [
+      "budget within"
+    ],
+    "relatedForms": [
+      "Compare: Live beyond (means)"
+    ],
     "examples": [
       {
         "en": "Learning to live within your means brings lasting peace of mind.",
@@ -560,8 +761,13 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Economists advise households to live _____ their earned means.",
-      "options": ["beyond", "within", "on", "for"],
+      "sentenceWithBlank": "Economists advise every household to live _____ its own means.",
+      "options": [
+        "beyond",
+        "within",
+        "at",
+        "for"
+      ],
       "correctIndex": 1
     }
   },
@@ -571,7 +777,10 @@
     "partOfSpeech": "noun",
     "meaningBn": "কারও জন্য বা কোনো কিছুর প্রতি ভালোবাসা ও মমতা",
     "meaningEn": "Deep affection, fondness, or devotion toward someone or something.",
-    "synonyms": ["affection for", "fondness for"],
+    "synonyms": [
+      "affection for",
+      "fondness for"
+    ],
     "examples": [
       {
         "en": "Her love for classic literature inspired all of her students.",
@@ -584,7 +793,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "His deep love _____ rural folk music shaped his career.",
-      "options": ["to", "with", "for", "on"],
+      "options": [
+        "to",
+        "with",
+        "for",
+        "on"
+      ],
       "correctIndex": 2
     }
   },
@@ -594,7 +808,11 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কারও বা কোনো দেশের প্রতি অনুগত ও বিশ্বস্ত",
     "meaningEn": "Faithful, devoted, and firm in allegiance to a person or cause.",
-    "synonyms": ["faithful to", "true to", "constant to"],
+    "synonyms": [
+      "faithful to",
+      "true to",
+      "constant to"
+    ],
     "examples": [
       {
         "en": "Good citizens remain loyal to their country's constitution.",
@@ -607,7 +825,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "We must always remain loyal _____ our principles and our parents.",
-      "options": ["to", "as", "with", "for"],
+      "options": [
+        "to",
+        "as",
+        "with",
+        "for"
+      ],
       "correctIndex": 0
     }
   },
@@ -617,8 +840,12 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কারও সাথে বিবাহবন্ধনে আবদ্ধ",
     "meaningEn": "Joined in marriage to a particular person.",
-    "synonyms": ["wedded to"],
-    "relatedForms": ["Compare: Marry off (sb)"],
+    "synonyms": [
+      "wedded to"
+    ],
+    "relatedForms": [
+      "Compare: Marry off (sb)"
+    ],
     "examples": [
       {
         "en": "Emperor Shah Jahan was married to Mumtaz Mahal.",
@@ -631,7 +858,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "My elder cousin is married _____ a civil servant.",
-      "options": ["with", "to", "for", "of"],
+      "options": [
+        "with",
+        "to",
+        "for",
+        "of"
+      ],
       "correctIndex": 1
     }
   },
@@ -642,7 +874,9 @@
     "meaningBn": "পারিবারিকভাবে কাউকে বিয়ে দেওয়া",
     "meaningEn": "To arrange a marriage for one's son, daughter, or dependent.",
     "synonyms": [],
-    "relatedForms": ["Compare: Married to (sb)"],
+    "relatedForms": [
+      "Compare: Married to (sb)"
+    ],
     "examples": [
       {
         "en": "Educated families refuse to marry off daughters before adulthood.",
@@ -655,7 +889,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Marrying _____ daughters at an early age harms their future.",
-      "options": ["with", "off", "of", "to"],
+      "options": [
+        "with",
+        "off",
+        "of",
+        "to"
+      ],
       "correctIndex": 1
     }
   },
@@ -678,7 +917,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The brave martyrs _____ freedom will always be remembered.",
-      "options": ["at", "to", "on", "for"],
+      "options": [
+        "at",
+        "to",
+        "on",
+        "with"
+      ],
       "correctIndex": 1
     }
   },
@@ -688,7 +932,10 @@
     "partOfSpeech": "noun",
     "meaningBn": "দক্ষতা বা শক্তিতে কারও সমকক্ষ বা উপযুক্ত প্রতিদ্বন্দ্বী",
     "meaningEn": "Someone equal in ability, strength, or skill to another person.",
-    "synonyms": ["equal to", "rival for"],
+    "synonyms": [
+      "equal to",
+      "rival for"
+    ],
     "examples": [
       {
         "en": "When it comes to quick mental arithmetic, he is no match for her.",
@@ -701,7 +948,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "In chess strategy, the novice was no match _____ the grandmaster.",
-      "options": ["for", "to", "into", "with"],
+      "options": [
+        "for",
+        "to",
+        "into",
+        "with"
+      ],
       "correctIndex": 0
     }
   },
@@ -711,7 +963,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "দুর্ঘটনা, বাধা বা অপ্রত্যাশিত কিছুর সম্মুখীন হওয়া",
     "meaningEn": "To experience or suffer an unexpected event, especially an accident.",
-    "synonyms": ["encounter", "suffer"],
+    "synonyms": [
+      "encounter",
+      "suffer"
+    ],
     "examples": [
       {
         "en": "The cyclist met with a minor accident on the slippery curve.",
@@ -724,7 +979,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Unfortunately, he met _____ a serious road accident last week.",
-      "options": ["at", "on", "with", "into"],
+      "options": [
+        "at",
+        "on",
+        "with",
+        "into"
+      ],
       "correctIndex": 2
     }
   },
@@ -734,7 +994,11 @@
     "partOfSpeech": "adjective",
     "meaningBn": "দায়িত্ব বা অন্যের স্বাচ্ছন্দ্য সম্পর্কে মনোযোগী ও সতর্ক",
     "meaningEn": "Conscious, aware, and careful not to forget something.",
-    "synonyms": ["aware of", "attentive to", "conscious of"],
+    "synonyms": [
+      "aware of",
+      "attentive to",
+      "conscious of"
+    ],
     "examples": [
       {
         "en": "Every public servant should be mindful of his daily duties.",
@@ -747,7 +1011,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Be mindful _____ your duties at all times.",
-      "options": ["of", "on", "with", "to"],
+      "options": [
+        "of",
+        "on",
+        "with",
+        "to"
+      ],
       "correctIndex": 0
     }
   },
@@ -757,7 +1026,10 @@
     "partOfSpeech": "noun",
     "meaningBn": "কোনো কাজ বা ঘটনার পেছনের উদ্দেশ্য বা অভিপ্রায়",
     "meaningEn": "A reason or hidden purpose for doing something.",
-    "synonyms": ["reason for", "ground for"],
+    "synonyms": [
+      "reason for",
+      "ground for"
+    ],
     "examples": [
       {
         "en": "His real motive for calling the sudden meeting is still unknown.",
@@ -770,7 +1042,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The police could not establish any clear motive _____ the crime.",
-      "options": ["in", "for", "to", "at"],
+      "options": [
+        "in",
+        "for",
+        "to",
+        "at"
+      ],
       "correctIndex": 1
     }
   },
@@ -780,7 +1057,9 @@
     "partOfSpeech": "verb",
     "meaningBn": "কারও নাম অনুসারে নামকরণ করা বা নাম রাখা",
     "meaningEn": "To give someone or something the same name as another person or place.",
-    "synonyms": ["call after"],
+    "synonyms": [
+      "call after"
+    ],
     "examples": [
       {
         "en": "My youngest cousin was named after his beloved grandfather.",
@@ -793,7 +1072,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "She was affectionately named _____ her maternal grandmother.",
-      "options": ["to", "of", "with", "after"],
+      "options": [
+        "to",
+        "of",
+        "with",
+        "after"
+      ],
       "correctIndex": 3
     }
   },
@@ -803,8 +1087,12 @@
     "partOfSpeech": "noun",
     "meaningBn": "কোনো কিছুর জন্য জরুরি প্রয়োজন বা আবশ্যকতা",
     "meaningEn": "An urgent need or requirement for something.",
-    "synonyms": ["need for"],
-    "relatedForms": ["Compare: Necessity to (sb)"],
+    "synonyms": [
+      "need for"
+    ],
+    "relatedForms": [
+      "Compare: Necessity to (sb)"
+    ],
     "examples": [
       {
         "en": "In outer space, the primary necessities for survival are air and water.",
@@ -816,8 +1104,13 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Clean air and water are basic necessities _____ human life.",
-      "options": ["in", "to", "for", "by"],
+      "sentenceWithBlank": "There is an urgent necessity _____ stronger flood embankments.",
+      "options": [
+        "at",
+        "with",
+        "for",
+        "by"
+      ],
       "correctIndex": 2
     }
   },
@@ -827,8 +1120,12 @@
     "partOfSpeech": "noun",
     "meaningBn": "কারও কাছে অপরিহার্য প্রয়োজন",
     "meaningEn": "Something indispensable or urgently needed by someone.",
-    "synonyms": ["essential to"],
-    "relatedForms": ["Compare: Necessity for (sth)"],
+    "synonyms": [
+      "essential to"
+    ],
+    "relatedForms": [
+      "Compare: Necessity for (sth)"
+    ],
     "examples": [
       {
         "en": "Quiet rest is an absolute necessity to me after a long week.",
@@ -841,7 +1138,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Uninterrupted sleep is a vital necessity _____ recovering patients.",
-      "options": ["in", "to", "for", "by"],
+      "options": [
+        "in",
+        "to",
+        "for",
+        "by"
+      ],
       "correctIndex": 1
     }
   },
@@ -851,8 +1153,14 @@
     "partOfSpeech": "adjective",
     "meaningBn": "দায়িত্ব বা কর্তব্যের প্রতি অমনোযোগী ও উদাসীন",
     "meaningEn": "Careless or failing to pay proper attention to duties or obligations.",
-    "synonyms": ["heedless of", "remiss of", "careless of"],
-    "relatedForms": ["Compare: Negligent in (work/sth)"],
+    "synonyms": [
+      "heedless of",
+      "remiss of",
+      "careless of"
+    ],
+    "relatedForms": [
+      "Compare: Negligent in (work/sth)"
+    ],
     "examples": [
       {
         "en": "A responsible guardian is never neglectful of a child's safety.",
@@ -865,7 +1173,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "No guard can afford to be neglectful _____ his duty.",
-      "options": ["of", "in", "at", "with"],
+      "options": [
+        "of",
+        "in",
+        "at",
+        "with"
+      ],
       "correctIndex": 0
     }
   },
@@ -875,8 +1188,13 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কাজে অমনোযোগী বা অবহেলাকারী",
     "meaningEn": "Failing to take proper care or attention while performing work.",
-    "synonyms": ["careless in", "lax in"],
-    "relatedForms": ["Compare: Neglectful of (duty/sth)"],
+    "synonyms": [
+      "careless in",
+      "lax in"
+    ],
+    "relatedForms": [
+      "Compare: Neglectful of (duty/sth)"
+    ],
     "examples": [
       {
         "en": "His supervisor often found him negligent in his clerical work.",
@@ -889,7 +1207,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The auditor noticed that the clerk was negligent _____ keeping records.",
-      "options": ["of", "in", "at", "with"],
+      "options": [
+        "of",
+        "in",
+        "at",
+        "with"
+      ],
       "correctIndex": 1
     }
   },
@@ -899,8 +1222,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো বিষয়ে আপত্তি বা বিরোধিতা করা",
     "meaningEn": "To express disapproval of or opposition to something.",
-    "synonyms": ["demur to", "protest against"],
-    "relatedForms": ["Compare: Objection to/against (sth) (n.)"],
+    "synonyms": [
+      "demur to",
+      "protest against"
+    ],
+    "relatedForms": [
+      "Compare: Objection to/against (sth) (n.)"
+    ],
     "examples": [
       {
         "en": "I strongly object to your rude manner of speaking to juniors.",
@@ -913,7 +1241,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "She strongly objects _____ having to work without proper safety gear.",
-      "options": ["about", "to", "at", "on"],
+      "options": [
+        "about",
+        "to",
+        "at",
+        "on"
+      ],
       "correctIndex": 1
     }
   },
@@ -923,8 +1256,12 @@
     "partOfSpeech": "noun",
     "meaningBn": "কোনো প্রস্তাব বা কাজের বিরুদ্ধে আপত্তি",
     "meaningEn": "An expression or feeling of disapproval or opposition.",
-    "synonyms": ["protest against"],
-    "relatedForms": ["Compare: Object to (sth/doing sth) (v.)"],
+    "synonyms": [
+      "protest against"
+    ],
+    "relatedForms": [
+      "Compare: Object to (sth/doing sth) (v.)"
+    ],
     "examples": [
       {
         "en": "Nobody raised any objection to the proposed library hours.",
@@ -937,7 +1274,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "If you have no objection _____ the schedule, let us begin.",
-      "options": ["for", "to", "with", "on"],
+      "options": [
+        "for",
+        "to",
+        "with",
+        "on"
+      ],
       "correctIndex": 1
     }
   },
@@ -947,8 +1289,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "কাউকে কিছু দিয়ে সাহায্য বা বাধিত করা",
     "meaningEn": "To do someone a helpful favor by giving or doing something.",
-    "synonyms": ["favor with", "accommodate with"],
-    "relatedForms": ["Compare: Obliged to (sb)"],
+    "synonyms": [
+      "favor with",
+      "accommodate with"
+    ],
+    "relatedForms": [
+      "Compare: Obliged to (sb)"
+    ],
     "examples": [
       {
         "en": "He kindly obliged me with a small loan until payday.",
@@ -961,7 +1308,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The generous librarian obliged me _____ a rare reference volume.",
-      "options": ["to", "with", "for", "at"],
+      "options": [
+        "to",
+        "with",
+        "for",
+        "at"
+      ],
       "correctIndex": 1
     }
   },
@@ -971,8 +1323,14 @@
     "partOfSpeech": "adjective",
     "meaningBn": "সাহায্যের জন্য কারও নিকট কৃতজ্ঞ বা ঋণী থাকা",
     "meaningEn": "Grateful or indebted to someone for a kindness or service.",
-    "synonyms": ["grateful to", "indebted to", "thankful to"],
-    "relatedForms": ["Compare: Oblige (sb) with/by (sth)"],
+    "synonyms": [
+      "grateful to",
+      "indebted to",
+      "thankful to"
+    ],
+    "relatedForms": [
+      "Compare: Oblige (sb) with/by (sth)"
+    ],
     "examples": [
       {
         "en": "I am deeply obliged to you for your timely help.",
@@ -985,7 +1343,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "I am greatly obliged _____ him for his steady cooperation.",
-      "options": ["at", "to", "with", "for"],
+      "options": [
+        "at",
+        "to",
+        "with",
+        "for"
+      ],
       "correctIndex": 1
     }
   },
@@ -995,7 +1358,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "চারপাশ বা কোনো বিষয় সম্পর্কে বিস্মৃত, অচেতন বা অনবগত",
     "meaningEn": "Unaware of or unconcerned about what is happening around one.",
-    "synonyms": ["unaware of", "ignorant of"],
+    "synonyms": [
+      "unaware of",
+      "ignorant of"
+    ],
     "examples": [
       {
         "en": "Lost in her novel, she was completely oblivious of her surroundings.",
@@ -1008,7 +1374,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Absorbed in the painting, he was oblivious _____ the passing hours.",
-      "options": ["of", "about", "for", "on"],
+      "options": [
+        "of",
+        "about",
+        "for",
+        "on"
+      ],
       "correctIndex": 0
     }
   },
@@ -1018,7 +1389,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "সূক্ষ্মভাবে পর্যবেক্ষণকারী, মনোযোগী বা নিয়মপালনকারী",
     "meaningEn": "Quick to notice details or careful to follow customs and rules.",
-    "synonyms": ["attentive to", "mindful of"],
+    "synonyms": [
+      "attentive to",
+      "mindful of"
+    ],
     "examples": [
       {
         "en": "A great novelist is keenly observant of everyday human emotions.",
@@ -1031,7 +1405,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The experienced reporter is keenly observant _____ public sentiment.",
-      "options": ["in", "with", "for", "of"],
+      "options": [
+        "in",
+        "with",
+        "for",
+        "of"
+      ],
       "correctIndex": 3
     }
   },
@@ -1041,7 +1420,11 @@
     "partOfSpeech": "noun",
     "meaningBn": "অগ্রগতি বা সাফল্যের পথে প্রতিবন্ধক বা বাধা",
     "meaningEn": "Something that blocks progress or makes achievement harder.",
-    "synonyms": ["barrier to", "hindrance to", "bar to"],
+    "synonyms": [
+      "barrier to",
+      "hindrance to",
+      "bar to"
+    ],
     "examples": [
       {
         "en": "Lack of clean roads is a major obstacle to rural trade.",
@@ -1054,7 +1437,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Poverty is often an obstacle _____ higher education.",
-      "options": ["at", "to", "of", "in"],
+      "options": [
+        "at",
+        "to",
+        "of",
+        "with"
+      ],
       "correctIndex": 1
     }
   },
@@ -1064,7 +1452,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো উপায় বা প্রক্রিয়ার মাধ্যমে প্রাপ্ত",
     "meaningEn": "Acquired or gained through a specified method or effort.",
-    "synonyms": ["gained by", "acquired through"],
+    "synonyms": [
+      "gained by",
+      "acquired through"
+    ],
     "examples": [
       {
         "en": "Access to this academic journal is obtained only by subscription.",
@@ -1077,7 +1468,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Membership in the archive is obtained solely _____ written application.",
-      "options": ["by", "for", "to", "against"],
+      "options": [
+        "by",
+        "for",
+        "to",
+        "against"
+      ],
       "correctIndex": 0
     }
   },
@@ -1087,7 +1483,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "হঠাৎ মনে পড়া বা স্মরণে আসা",
     "meaningEn": "To come suddenly into someone's thoughts or memory.",
-    "synonyms": ["come to", "dawn upon"],
+    "synonyms": [
+      "come to",
+      "dawn upon"
+    ],
     "examples": [
       {
         "en": "It never occurred to my mind that he might have missed the ferry.",
@@ -1100,7 +1499,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "It did not occur _____ me at the time to double-check the address.",
-      "options": ["to", "at", "with", "by"],
+      "options": [
+        "to",
+        "at",
+        "with",
+        "by"
+      ],
       "correctIndex": 0
     }
   },
@@ -1110,7 +1514,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "আইন, রীতি বা বিশ্বাস লঙ্ঘন করা বা আঘাত করা",
     "meaningEn": "To violate a law, moral code, or deeply held belief.",
-    "synonyms": ["violate", "transgress"],
+    "synonyms": [
+      "violate",
+      "transgress"
+    ],
     "examples": [
       {
         "en": "Your careless remarks offended against local customs.",
@@ -1123,7 +1530,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The new regulation clearly offends _____ long-standing privacy norms.",
-      "options": ["against", "with", "at", "by"],
+      "options": [
+        "against",
+        "with",
+        "at",
+        "by"
+      ],
       "correctIndex": 0
     }
   },
@@ -1133,7 +1545,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "সবার জন্য উন্মুক্ত বা সমালোচনা/প্রস্তাব গ্রহণে প্রস্তুত",
     "meaningEn": "Accessible to everyone, or willing to consider suggestions or criticism.",
-    "synonyms": ["accessible to", "receptive to"],
+    "synonyms": [
+      "accessible to",
+      "receptive to"
+    ],
     "examples": [
       {
         "en": "The botanical museum is open to the public six days a week.",
@@ -1146,7 +1561,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "This public reading room is open _____ students of all faculties.",
-      "options": ["for", "to", "by", "with"],
+      "options": [
+        "for",
+        "to",
+        "by",
+        "with"
+      ],
       "correctIndex": 1
     }
   },
@@ -1156,7 +1576,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো প্রস্তাব বা কর্মকাণ্ডের বিরুদ্ধে বা বিরোধী",
     "meaningEn": "Strongly against or in disagreement with an idea or action.",
-    "synonyms": ["hostile to", "averse to"],
+    "synonyms": [
+      "hostile to",
+      "averse to"
+    ],
     "examples": [
       {
         "en": "Many villagers are in favor of tree planting but opposed to logging.",
@@ -1169,7 +1592,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Most residents are strongly opposed _____ filling in the neighborhood pond.",
-      "options": ["of", "by", "to", "at"],
+      "options": [
+        "of",
+        "by",
+        "to",
+        "at"
+      ],
       "correctIndex": 2
     }
   },
@@ -1178,8 +1606,11 @@
     "pattern": "Opt {{for/against}} (sth)",
     "partOfSpeech": "verb",
     "meaningBn": "কোনো বিকল্প বেছে নেওয়া বা প্রত্যাখ্যানের সিদ্ধান্ত নেওয়া",
-    "meaningEn": "To choose one option (`for`) or decide against another (`against`).",
-    "synonyms": ["choose", "decide on"],
+    "meaningEn": "To choose one option (for) or decide against another (against).",
+    "synonyms": [
+      "choose",
+      "decide on"
+    ],
     "examples": [
       {
         "en": "After graduating, he opted for a career in acoustic engineering.",
@@ -1192,7 +1623,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Both parties eventually opted _____ a peaceful reconciliation.",
-      "options": ["in", "for", "with", "at"],
+      "options": [
+        "in",
+        "for",
+        "with",
+        "at"
+      ],
       "correctIndex": 1
     }
   },
@@ -1202,7 +1638,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কাউকে পদ বা স্থান থেকে বহিষ্কার বা বিতাড়িত করা",
     "meaningEn": "To force someone out of a position of power, job, or place.",
-    "synonyms": ["expel from", "remove from"],
+    "synonyms": [
+      "expel from",
+      "remove from"
+    ],
     "examples": [
       {
         "en": "Shareholders voted to oust the negligent director from office.",
@@ -1214,8 +1653,13 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The corrupt treasurer was swiftly ousted _____ the committee.",
-      "options": ["of", "out", "from", "by"],
+      "sentenceWithBlank": "The corrupt treasurer was swiftly ousted _____ office.",
+      "options": [
+        "of",
+        "out",
+        "from",
+        "at"
+      ],
       "correctIndex": 2
     }
   }

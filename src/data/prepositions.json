@@ -227,7 +227,7 @@
         "bn": "বর্ষাকালে পদ্মা নদীতে প্রচুর ইলিশ মাছ পাওয়া যায়।"
       },
       {
-        "en": "Tropical rainforests abound in rare medicinal plants.",
+        "en": "Rare medicinal plants abound in tropical rainforests.",
         "bn": "ক্রান্তীয় চিরহরিৎ অরণ্যে দুর্লভ ভেষজ উদ্ভিদ প্রচুর পরিমাণে থাকে।"
       }
     ],
@@ -947,7 +947,8 @@
         "to"
       ],
       "correctIndex": 2
-    }
+    },
+    "preferenceNote": "'to' is also correct. Prefer 'in' over 'to' when both appear in options."
   },
   {
     "id": "prepositions-0025",
@@ -971,8 +972,8 @@
         "bn": "আদালত আসামিকে চুরির সকল অভিযোগ থেকে খালাস দিয়েছেন।"
       },
       {
-        "en": "Strong alibi evidence helped acquit him of wrongdoing.",
-        "bn": "দৃঢ় প্রমাণ তাঁকে অন্যায়ের অভিযোগ থেকে অব্যাহতি পেতে সাহায্য করেছে।"
+        "en": "Clear documentary evidence helped acquit him of wrongdoing.",
+        "bn": "স্পষ্ট দালিলিক প্রমাণ তাঁকে অন্যায়ের অভিযোগ থেকে অব্যাহতি পেতে সাহায্য করেছে।"
       }
     ],
     "sentenceCompletion": {
@@ -1134,7 +1135,8 @@
         "with"
       ],
       "correctIndex": 2
-    }
+    },
+    "preferenceNote": "'for' is also correct. Prefer 'to' over 'for' when both appear in options."
   },
   {
     "id": "prepositions-0030",
@@ -1247,7 +1249,8 @@
     },
     "relatedForms": [
       "Compare: Admit of (excuse/sth)"
-    ]
+    ],
+    "preferenceNote": "'into' is also correct. Prefer 'to' over 'into' when both appear in options."
   },
   {
     "id": "prepositions-0033",
@@ -1310,8 +1313,8 @@
         "bn": "অফিসে আমার অনুপস্থিতির পূর্ণ সুযোগ হাবিব নিয়েছিল।"
       },
       {
-        "en": "Good communication skills give candidates an advantage of confidence.",
-        "bn": "ভালো যোগাযোগ দক্ষতা প্রার্থীদের আত্মবিশ্বাসের সুবিধা এনে দেয়।"
+        "en": "A small class offers the advantage of individual attention from the teacher.",
+        "bn": "ছোট শ্রেণিকক্ষে শিক্ষকের ব্যক্তিগত মনোযোগ পাওয়ার সুবিধা থাকে।"
       }
     ],
     "sentenceCompletion": {
@@ -1358,7 +1361,7 @@
       "sentenceWithBlank": "The new tax rule is advantageous _____ small business owners.",
       "options": [
         "with",
-        "for",
+        "at",
         "to",
         "of"
       ],
@@ -1440,7 +1443,8 @@
         "to"
       ],
       "correctIndex": 0
-    }
+    },
+    "preferenceNote": "'to' is also correct. Prefer 'with' over 'to' when both appear in options."
   },
   {
     "id": "prepositions-0038",
@@ -1474,7 +1478,7 @@
       "options": [
         "to",
         "for",
-        "with",
+        "of",
         "towards"
       ],
       "correctIndex": 1
@@ -1510,7 +1514,7 @@
       "sentenceWithBlank": "The whole community was afflicted _____ the veteran teacher's death.",
       "options": [
         "at",
-        "by",
+        "in",
         "from",
         "with"
       ],
@@ -1552,7 +1556,7 @@
         "of",
         "with",
         "since",
-        "by"
+        "in"
       ],
       "correctIndex": 1
     },
@@ -1669,7 +1673,7 @@
         "to",
         "for",
         "with",
-        "upon"
+        "at"
       ],
       "correctIndex": 0
     },
@@ -1862,7 +1866,7 @@
       "options": [
         "with",
         "to",
-        "upon",
+        "in",
         "on"
       ],
       "correctIndex": 1
@@ -1935,7 +1939,7 @@
       "sentenceWithBlank": "Three plots of land were allotted _____ the displaced families.",
       "options": [
         "with",
-        "by",
+        "on",
         "in",
         "to"
       ],
@@ -2093,7 +2097,8 @@
     },
     "relatedForms": [
       "Compare: Ambition for (sth) (n.)"
-    ]
+    ],
+    "preferenceNote": "'for' is also correct. Prefer 'of' over 'for' when both appear in options."
   },
   {
     "id": "prepositions-0055",
@@ -2664,8 +2669,8 @@
         "bn": "বন্যাকবলিত গ্রামবাসীরা জরুরি খাদ্য ও ওষুধের জন্য আবেদন জানালেন।"
       },
       {
-        "en": "His appeal for mercy was carefully reviewed by the panel.",
-        "bn": "ক্ষমার জন্য তাঁর আবেদনটি প্যানেল কর্তৃক সতর্কতার সাথে পর্যালোচিত হয়েছিল।"
+        "en": "The defense lawyer appealed for mercy before the sentencing.",
+        "bn": "দণ্ডাদেশের আগে আসামিপক্ষের আইনজীবী ক্ষমার জন্য আবেদন জানিয়েছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -2742,8 +2747,8 @@
     ],
     "examples": [
       {
-        "en": "She appeared at the SSC examination last year with great confidence.",
-        "bn": "তিনি গত বছর অত্যন্ত আত্মবিশ্বাসের সাথে এসএসসি পরীক্ষায় অংশ নিয়েছিলেন।"
+        "en": "She appeared at the secondary board examination last year with great confidence.",
+        "bn": "তিনি গত বছর অত্যন্ত আত্মবিশ্বাসের সাথে মাধ্যমিক বোর্ড পরীক্ষায় অংশ নিয়েছিলেন।"
       },
       {
         "en": "Over five thousand candidates will appear at the admission test.",
@@ -3175,11 +3180,11 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Many economists argued _____ stronger investment in rural schools.",
+      "sentenceWithBlank": "Supporting the education reform, many economists argued _____ stronger investment in rural schools.",
       "options": [
         "for",
         "from",
-        "against",
+        "at",
         "with"
       ],
       "correctIndex": 0
@@ -3220,7 +3225,7 @@
       "sentenceWithBlank": "Mithila argued _____ me about the seating arrangement.",
       "options": [
         "to",
-        "for",
+        "at",
         "from",
         "with"
       ],
@@ -3299,7 +3304,7 @@
       "sentenceWithBlank": "The envoy has just arrived _____ Dhaka for the summit.",
       "options": [
         "at",
-        "from",
+        "on",
         "to",
         "in"
       ],
@@ -3335,12 +3340,12 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "He felt ashamed _____ his cousin's impolite remarks.",
+      "sentenceWithBlank": "He felt deeply ashamed _____ his cousin when the boy behaved rudely.",
       "options": [
         "for",
         "at",
         "with",
-        "of"
+        "by"
       ],
       "correctIndex": 0
     },
@@ -3456,7 +3461,7 @@
       "sentenceWithBlank": "The financial aid we asked _____ was approved promptly.",
       "options": [
         "for",
-        "about",
+        "on",
         "around",
         "after"
       ],
@@ -3606,7 +3611,7 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "I can give you no assurance _____ timely help under these rules.",
       "options": [
-        "about",
+        "at",
         "of",
         "for",
         "to"
@@ -3795,7 +3800,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "I always attend _____ office on time.",
+      "sentenceWithBlank": "I always attend _____ my office on time.",
       "options": [
         "on",
         "to",
@@ -3806,7 +3811,7 @@
     },
     "relatedForms": [
       "Compare: Attend to (lesson/work)",
-      "Attend upon/on (a patient)"
+      "Attend upon (a patient)"
     ]
   },
   {
@@ -3847,7 +3852,7 @@
     },
     "relatedForms": [
       "Compare: Attend at (a place)",
-      "Attend upon/on (a patient)"
+      "Attend upon (a patient)"
     ]
   },
   {
@@ -3857,8 +3862,8 @@
     "letterSetNumber": 4,
     "setNumber": 4,
     "indexInSource": 100,
-    "word": "Attend upon/on (a patient)",
-    "pattern": "Attend {{upon/on}} (a patient)",
+    "word": "Attend upon (a patient)",
+    "pattern": "Attend {{upon}} (a patient)",
     "partOfSpeech": "verb",
     "meaningBn": "রোগী বা কারও সেবা করা বা পরিচর্যা করা",
     "meaningEn": "To serve, nurse, or look after someone such as a patient.",
@@ -3879,17 +3884,18 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "The nurse carefully attended _____ the elderly patient.",
       "options": [
-        "in",
-        "to",
         "at",
-        "upon"
+        "on",
+        "upon",
+        "in"
       ],
-      "correctIndex": 3
+      "correctIndex": 2
     },
     "relatedForms": [
       "Compare: Attend to (lesson/work)",
       "Attend at (a place)"
-    ]
+    ],
+    "preferenceNote": "'on' is also correct. Prefer 'upon' over 'on' when both appear in options."
   },
   {
     "id": "prepositions-0101",
@@ -3950,8 +3956,8 @@
         "bn": "যারা কঠোর পরিশ্রমে বিমুখ, তারা খুব কমই স্থায়ী সাফল্য অর্জন করে।"
       },
       {
-        "en": "He is not averse to constructive feedback from colleagues.",
-        "bn": "সহকর্মীদের গঠনমূলক মতামতের প্রতি তিনি বিরূপ নন।"
+        "en": "The cautious leader was averse from taking unnecessary risks.",
+        "bn": "সতর্ক নেতা অপ্রয়োজনীয় ঝুঁকি নেওয়া থেকে বিমুখ ছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -4174,11 +4180,11 @@
     ],
     "examples": [
       {
-        "en": "He begged the favour of a few minutes from the busy director.",
-        "bn": "ব্যস্ত পরিচালকের কাছ থেকে সে কয়েক মিনিট সময়ের অনুগ্রহ চাইল।"
+        "en": "He humbly begged a favour of his senior colleague.",
+        "bn": "তিনি বিনীতভাবে তাঁর জ্যেষ্ঠ সহকর্মীর কাছে একটি অনুগ্রহ প্রার্থনা করলেন।"
       },
       {
-        "en": "May I beg a small favor of you before you leave?",
+        "en": "May I beg a small favour of you before you leave?",
         "bn": "যাওয়ার আগে আমি কি আপনার কাছে একটি ছোট অনুগ্রহ চাইতে পারি?"
       }
     ],
@@ -4265,7 +4271,7 @@
       "sentenceWithBlank": "This leather briefcase belongs _____ our visiting professor.",
       "options": [
         "on",
-        "with",
+        "at",
         "to",
         "in"
       ],
@@ -4279,8 +4285,8 @@
     "letterSetNumber": 1,
     "setNumber": 6,
     "indexInSource": 111,
-    "word": "Bent upon/on (doing sth)",
-    "pattern": "Bent {{upon/on}} (doing sth)",
+    "word": "Bent upon (doing sth)",
+    "pattern": "Bent {{upon}} (doing sth)",
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো কিছু করতে দৃঢ়সংকল্পবদ্ধ বা বদ্ধপরিকর",
     "meaningEn": "Strongly determined or resolved to do something.",
@@ -4302,13 +4308,14 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "He is bent _____ going to the conference despite the storm.",
       "options": [
-        "for",
-        "about",
         "at",
+        "for",
+        "on",
         "upon"
       ],
       "correctIndex": 3
-    }
+    },
+    "preferenceNote": "'on' is also correct. Prefer 'upon' over 'on' when both appear in options."
   },
   {
     "id": "prepositions-0112",
@@ -4480,16 +4487,16 @@
         "bn": "একজন নিরপেক্ষ বিচারকের কোনো পক্ষের বিরুদ্ধে পক্ষপাত থাকা উচিত নয়।"
       },
       {
-        "en": "Journalists should guard against bias against minority viewpoints.",
-        "bn": "সাংবাদিকদের সংখ্যালঘু মতামতের বিরুদ্ধে পক্ষপাত এড়িয়ে চলা উচিত।"
+        "en": "Journalists must avoid showing any bias against minority viewpoints.",
+        "bn": "সাংবাদিকদের সংখ্যালঘু মতামতের বিরুদ্ধে কোনো পক্ষপাত দেখানো এড়িয়ে চলা উচিত।"
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "A fair recruitment board shows no bias _____ any applicant.",
+      "sentenceWithBlank": "A fair recruitment board never allows unfair bias _____ disadvantaged applicants.",
       "options": [
         "against",
         "in",
-        "towards",
+        "from",
         "by"
       ],
       "correctIndex": 0
@@ -4561,12 +4568,12 @@
         "bn": "অসতর্ক চালক দুর্ঘটনার দায় পথচারীর উপর চাপাতে চেষ্টা করেছিল।"
       },
       {
-        "en": "Do not blame your own procrastination on bad luck.",
-        "bn": "তোমার নিজের গড়িমসির দোষ দুর্ভাগ্যের ঘাড়ে চাপিও না।"
+        "en": "Do not blame your own mistake on your teammates.",
+        "bn": "তোমার নিজের ভুলের দোষ সতীর্থদের উপর চাপিও না।"
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The contractor tried to blame the delay _____ poor weather.",
+      "sentenceWithBlank": "The contractor tried to blame the delay _____ the subcontractor.",
       "options": [
         "to",
         "over",
@@ -4633,7 +4640,7 @@
     ],
     "examples": [
       {
-        "en": "Boby is blessed with good health and boundless energy.",
+        "en": "Bobby is blessed with good health and boundless energy.",
         "bn": "ববি সুস্বাস্থ্য ও অসীম কর্মশক্তির অধিকারী।"
       },
       {
@@ -4645,7 +4652,7 @@
       "sentenceWithBlank": "She was blessed _____ a remarkably sharp memory.",
       "options": [
         "with",
-        "by",
+        "at",
         "for",
         "in"
       ],
@@ -4662,8 +4669,8 @@
     "letterSetNumber": 1,
     "setNumber": 6,
     "indexInSource": 121,
-    "word": "Blind of/in (eye)",
-    "pattern": "Blind {{of/in}} (eye)",
+    "word": "Blind of (eye)",
+    "pattern": "Blind {{of}} (eye)",
     "partOfSpeech": "adjective",
     "meaningBn": "দৃষ্টিশক্তিতে অন্ধ (এক বা উভয় চোখে)",
     "meaningEn": "Unable to see in one or both eyes.",
@@ -4684,15 +4691,16 @@
       "sentenceWithBlank": "The old man is blind _____ one eye.",
       "options": [
         "to",
-        "of",
         "with",
-        "on"
+        "of",
+        "in"
       ],
-      "correctIndex": 1
+      "correctIndex": 2
     },
     "relatedForms": [
       "Compare: Blind to (fault)"
-    ]
+    ],
+    "preferenceNote": "'in' is also correct. Prefer 'of' over 'in' when both appear in options."
   },
   {
     "id": "prepositions-0122",
@@ -4716,7 +4724,7 @@
         "bn": "সে তার স্বামীর স্পষ্ট দোষগুলোর প্রতি একেবারেই অন্ধ।"
       },
       {
-        "en": "Doty parents are sometimes blind to their children's mistakes.",
+        "en": "Doting parents are sometimes blind to their children's mistakes.",
         "bn": "অতিরিক্ত স্নেহশীল মা-বাবা কখনো কখনো সন্তানের ভুল দেখতে পান না।"
       }
     ],
@@ -4731,7 +4739,7 @@
       "correctIndex": 2
     },
     "relatedForms": [
-      "Compare: Blind of/in (eye)"
+      "Compare: Blind of (eye)"
     ]
   },
   {
@@ -4755,8 +4763,8 @@
         "bn": "তোমার নিজের অসতর্ক ভুলের জন্য লজ্জায় মুখ লাল হওয়া উচিত।"
       },
       {
-        "en": "The young actor blushed with pride when the audience applauded.",
-        "bn": "দর্শকের করতালিতে তরুণ অভিনেতার মুখ গর্বে রক্তিম হয়ে উঠল।"
+        "en": "The young student blushed with embarrassment when he forgot his lines.",
+        "bn": "সংলাপ ভুলে যাওয়ায় তরুণ শিক্ষার্থীটির মুখ লজ্জায় লাল হয়ে উঠল।"
       }
     ],
     "sentenceCompletion": {
@@ -4765,7 +4773,7 @@
         "on",
         "at",
         "with",
-        "upon"
+        "by"
       ],
       "correctIndex": 2
     }
@@ -4805,7 +4813,8 @@
         "with"
       ],
       "correctIndex": 0
-    }
+    },
+    "preferenceNote": "'about' is also correct. Prefer 'of' over 'about' when both appear in options."
   },
   {
     "id": "prepositions-0125",
@@ -4902,8 +4911,8 @@
         "bn": "দুঃসংবাদটি শুনেই শিশুটি হঠাৎ কান্নায় ভেঙে পড়ল।"
       },
       {
-        "en": "The dry brushwood burst into flames within seconds.",
-        "bn": "শুকনো ঝোপঝাড়ে কয়েক সেকেন্ডের মধ্যেই দাউদাউ করে আগুন ধরে গেল।"
+        "en": "The whole room suddenly burst into laughter at the funny story.",
+        "bn": "মজাদার গল্পটি শুনে পুরো কক্ষ হঠাৎ হাসিতে ভেঙে পড়ল।"
       }
     ],
     "sentenceCompletion": {
@@ -5058,8 +5067,8 @@
         "bn": "ব্যস্ত রাস্তায় পা রাখার আগেই আমি শিশুটির হাত চেপে ধরলাম।"
       },
       {
-        "en": "The goalkeeper caught the ball cleanly by the seams.",
-        "bn": "গোলরক্ষক সেলাই বরাবর বলটি ঠিকমতো ধরে ফেললেন।"
+        "en": "His uncle playfully caught the boy by the ear for hiding his glasses.",
+        "bn": "চশমা লুকিয়ে রাখার জন্য চাচা মজা করে ছেলেটির কান চেপে ধরলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -5219,7 +5228,7 @@
       },
       {
         "en": "Fossils offer an important clue to ancient climate patterns.",
-        "bn": "জীবাশ্ম প্রাচীন জলবায়ু পরিবর্তনের গুরুত্বপূর্ণ ধারণা দেয়।"
+        "bn": "জীবাশ্ম প্রাচীন জলবায়ুর ধরন বোঝার গুরুত্বপূর্ণ সূত্র দেয়।"
       }
     ],
     "sentenceCompletion": {
@@ -5227,7 +5236,7 @@
       "options": [
         "of",
         "to",
-        "about",
+        "in",
         "on"
       ],
       "correctIndex": 1
@@ -5299,7 +5308,7 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "Please come _____ my office whenever you are free this week.",
       "options": [
-        "into",
+        "of",
         "at",
         "by",
         "on"
@@ -5402,8 +5411,8 @@
         "bn": "পরিবেশ বিষয়ক প্রতিবেদনটির উপর মন্তব্য করার জন্য বিশেষজ্ঞকে আমন্ত্রণ জানানো হয়েছিল।"
       },
       {
-        "en": "I have no further comment on this sensitive subject.",
-        "bn": "এই সংবেদনশীল বিষয়ে আমার আর কোনো মন্তব্য নেই।"
+        "en": "The spokesperson refused to comment on the confidential negotiations.",
+        "bn": "মুখপাত্র গোপন আলোচনাটি নিয়ে মন্তব্য করতে অস্বীকৃতি জানান।"
       }
     ],
     "sentenceCompletion": {
@@ -5651,8 +5660,8 @@
     "letterSetNumber": 1,
     "setNumber": 7,
     "indexInSource": 147,
-    "word": "Complain of/about (sth)",
-    "pattern": "Complain {{of/about}} (sth)",
+    "word": "Complain of (sth)",
+    "pattern": "Complain {{of}} (sth)",
     "partOfSpeech": "verb",
     "meaningBn": "কোনো অসুবিধা, ব্যথা বা আচরণ সম্পর্কে অভিযোগ করা",
     "meaningEn": "To express dissatisfaction, pain, or annoyance about something.",
@@ -5672,16 +5681,17 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "He often complains _____ chronic pain in his knee.",
       "options": [
-        "against",
-        "at",
         "of",
-        "for"
+        "about",
+        "for",
+        "at"
       ],
-      "correctIndex": 2
+      "correctIndex": 0
     },
     "relatedForms": [
       "Compare: Complain to (sb)"
-    ]
+    ],
+    "preferenceNote": "'about' is also correct. Prefer 'of' over 'about' when both appear in options."
   },
   {
     "id": "prepositions-0148",
@@ -5719,7 +5729,7 @@
       "correctIndex": 3
     },
     "relatedForms": [
-      "Compare: Complain of/about (sth)"
+      "Compare: Complain of (sth)"
     ]
   },
   {
@@ -5742,7 +5752,7 @@
     "examples": [
       {
         "en": "Safety measures in factories must fully comply with labor standards.",
-        "bn": "কারখানার নিরাপত্তা ব্যবস্থাগুলো অবশ্যই শ্রম মানদণ্ডের সাথে সামঞ্জস্যপূর্ণ হতে হবে।"
+        "bn": "কারখানার নিরাপত্তা ব্যবস্থাগুলোকে অবশ্যই শ্রম মানদণ্ড মেনে চলতে হবে।"
       },
       {
         "en": "He readily complied with my request for extra reference books.",
@@ -5864,7 +5874,7 @@
       "options": [
         "to",
         "for",
-        "with",
+        "of",
         "in"
       ],
       "correctIndex": 1
@@ -5944,7 +5954,7 @@
         "in",
         "against",
         "by",
-        "with"
+        "to"
       ],
       "correctIndex": 0
     },
@@ -6050,7 +6060,7 @@
     ],
     "examples": [
       {
-        "en": "Neighbors gathered to condole on his sudden bereavement.",
+        "en": "Neighbors gathered to condole with him on his sudden bereavement.",
         "bn": "তাঁর আকস্মিক শোকে সমবেদনা জানাতে প্রতিবেশীরা সমবেত হয়েছিলেন।"
       },
       {
@@ -6210,8 +6220,8 @@
         "bn": "যখনই আমি কোনো দ্বিধায় পড়ি, সব সময় বড় বোনের উপর ভরসা করি।"
       },
       {
-        "en": "True friends are those in whom you can safely confide.",
-        "bn": "প্রকৃত বন্ধু তারাই যাদের উপর আপনি নিশ্চিন্তে আস্থা রাখতে পারেন।"
+        "en": "Students often confide in a trusted teacher when facing personal troubles.",
+        "bn": "ব্যক্তিগত সমস্যায় পড়লে শিক্ষার্থীরা প্রায়ই একজন বিশ্বস্ত শিক্ষকের উপর আস্থা রাখে।"
       }
     ],
     "sentenceCompletion": {
@@ -6450,8 +6460,8 @@
         "bn": "জুনিয়র অংশীদারেরা জ্যেষ্ঠ আইনজীবীর সাথে একমত হতে সম্মত হলেন।"
       },
       {
-        "en": "Does this new draft conform with the chairperson on key points?",
-        "bn": "নতুন খসড়াটি কি মূল বিষয়গুলোতে সভাপতির মতের সাথে সংগতিপূর্ণ?"
+        "en": "Our delegates chose to conform with the senior advisor on the final resolution.",
+        "bn": "চূড়ান্ত প্রস্তাবের বিষয়ে আমাদের প্রতিনিধিরা জ্যেষ্ঠ উপদেষ্টার সাথে একমত হওয়ার সিদ্ধান্ত নিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -6537,7 +6547,7 @@
         "for",
         "with",
         "in",
-        "to"
+        "of"
       ],
       "correctIndex": 1
     }
@@ -6914,7 +6924,7 @@
       "sentenceWithBlank": "He has no control _____ his own temper when stressed.",
       "options": [
         "for",
-        "of",
+        "at",
         "over",
         "to"
       ],
@@ -7057,7 +7067,7 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "The hall was convulsed _____ laughter during the play.",
       "options": [
-        "in",
+        "for",
         "on",
         "with",
         "at"
@@ -7344,12 +7354,12 @@
     ],
     "examples": [
       {
-        "en": "Pedestrians should use the zebra crossing to cross over safely.",
-        "bn": "নিরাপদে পার হওয়ার জন্য পথচারীদের জেব্রা ক্রসিং ব্যবহার করা উচিত।"
+        "en": "Pedestrians should use the footbridge to cross over the busy road safely.",
+        "bn": "ব্যস্ত রাস্তা নিরাপদে পার হওয়ার জন্য পথচারীদের ফুটওভারব্রিজ ব্যবহার করা উচিত।"
       },
       {
-        "en": "Wait until the traffic light turns green before you cross over.",
-        "bn": "পার হওয়ার আগে ট্রাফিক বাতি সবুজ হওয়া পর্যন্ত অপেক্ষা করো।"
+        "en": "The hikers waited for the mist to clear before crossing over the narrow bridge.",
+        "bn": "সরু সেতুটি পার হওয়ার আগে অভিযাত্রীরা কুয়াশা কাটার জন্য অপেক্ষা করলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -7504,8 +7514,8 @@
         "bn": "গবেষকেরা রোগটির স্থায়ী প্রতিকার খুঁজে পেতে কাজ চালিয়ে যাচ্ছেন।"
       },
       {
-        "en": "Prevention is always better than searching for a late cure.",
-        "bn": "বিলম্বে প্রতিকার খোঁজার চেয়ে প্রতিরোধ সর্বদা উত্তম।"
+        "en": "Doctors have yet to discover a guaranteed cure for the common cold.",
+        "bn": "চিকিৎসকেরা এখনো সাধারণ সর্দি-কাশির কোনো নিশ্চিত প্রতিকার আবিষ্কার করতে পারেননি।"
       }
     ],
     "sentenceCompletion": {
@@ -7620,8 +7630,8 @@
         "bn": "সাহায্যের জন্য আমাদের বারবার অনুরোধেও সে কর্ণপাত করেনি।"
       },
       {
-        "en": "Do not turn deaf to constructive advice from experienced mentors.",
-        "bn": "অভিজ্ঞ পরামর্শদাতাদের গঠনমূলক উপদেশের প্রতি উদাসীন থেকো না।"
+        "en": "Never be deaf to constructive advice from experienced mentors.",
+        "bn": "অভিজ্ঞ পরামর্শদাতাদের গঠনমূলক উপদেশের প্রতি কখনো উদাসীন থেকো না।"
       }
     ],
     "sentenceCompletion": {
@@ -7745,7 +7755,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "He is completely dedicated _____ his teaching profession.",
+      "sentenceWithBlank": "He dedicated his entire career _____ rural public health.",
       "options": [
         "to",
         "with",
@@ -8011,10 +8021,10 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "Can you describe the incident _____ the investigating officer?",
       "options": [
-        "about",
+        "on",
         "into",
         "to",
-        "for"
+        "at"
       ],
       "correctIndex": 2
     }
@@ -8154,8 +8164,8 @@
         "bn": "আচরণবিধি থেকে যেকোনো ইচ্ছাকৃত বিচ্যুতির জন্য শাস্তি দেওয়া হবে।"
       },
       {
-        "en": "Slight deviation from the recipe can change the texture of the bread.",
-        "bn": "রেসিপি থেকে সামান্য বিচ্যুতি পাউরুটির গঠন বদলে দিতে পারে।"
+        "en": "Even a slight deviation from the recipe can change the texture of the bread.",
+        "bn": "রেসিপি থেকে সামান্য বিচ্যুতিও পাউরুটির গঠন বদলে দিতে পারে।"
       }
     ],
     "sentenceCompletion": {
@@ -8236,7 +8246,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "She devotes two hours every morning _____ practicing violin.",
+      "sentenceWithBlank": "She devotes two hours every morning _____ practicing the violin.",
       "options": [
         "to",
         "about",
@@ -8424,7 +8434,7 @@
         "bn": "পুরোনো অভ্যাস রাতারাতি ভেঙে ফেলা বেশ কঠিন।"
       },
       {
-        "en": "The tiny handwriting at the margin was difficult to decipher.",
+        "en": "The tiny handwriting in the margin was difficult to decipher.",
         "bn": "মার্জিনের ক্ষুদ্র হাতের লেখাটি পাঠোদ্ধার করা কঠিন ছিল।"
       }
     ],
@@ -8646,7 +8656,7 @@
     ],
     "examples": [
       {
-        "en": "He tried to dissociate himself from the controversial remark he made.",
+        "en": "He tried to dissociate himself from the controversial remark he had made.",
         "bn": "তিনি আগে যে বিতর্কিত মন্তব্য করেছিলেন তা থেকে নিজেকে আলাদা করতে চেয়েছিলেন।"
       },
       {
@@ -8994,7 +9004,7 @@
       "sentenceWithBlank": "The young musician was deeply enamored _____ classic folk melodies.",
       "options": [
         "over",
-        "by",
+        "for",
         "at",
         "of"
       ],
@@ -9028,12 +9038,12 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "All our efforts at compromise eventually ended _____ a tie.",
+      "sentenceWithBlank": "All his reckless schemes eventually ended _____ failure.",
       "options": [
+        "on",
         "at",
-        "with",
         "in",
-        "on"
+        "by"
       ],
       "correctIndex": 2
     }
@@ -9142,7 +9152,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "His elder sister is engaged _____ a physician.",
+      "sentenceWithBlank": "His elder sister got engaged _____ a physician last winter.",
       "options": [
         "to",
         "by",
@@ -9182,9 +9192,9 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Police inspectors are enquiring _____ the missing shipment.",
+      "sentenceWithBlank": "Police inspectors are enquiring _____ the cause of the train derailment.",
       "options": [
-        "for",
+        "at",
         "over",
         "on",
         "into"
@@ -9220,7 +9230,7 @@
       "options": [
         "in",
         "by",
-        "upon",
+        "with",
         "into"
       ],
       "correctIndex": 3
@@ -9289,7 +9299,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The delicate archive keys were entrusted _____ the senior librarian.",
+      "sentenceWithBlank": "The rare archive manuscripts were entrusted _____ the senior librarian.",
       "options": [
         "at",
         "with",
@@ -9484,12 +9494,12 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "In academic standing, she is equal _____ the top scholars.",
+      "sentenceWithBlank": "She is equal in rank _____ the top scholars in her faculty.",
       "options": [
         "at",
         "of",
         "with",
-        "to"
+        "by"
       ],
       "correctIndex": 2
     },
@@ -9541,8 +9551,8 @@
     "letterSetNumber": 1,
     "setNumber": 12,
     "indexInSource": 249,
-    "word": "Essential to/for (sth)",
-    "pattern": "Essential {{to/for}} (sth)",
+    "word": "Essential to (sth)",
+    "pattern": "Essential {{to}} (sth)",
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো কিছুর জন্য অপরিহার্য বা অত্যাবশ্যক",
     "meaningEn": "Absolutely necessary or indispensable for something.",
@@ -9561,15 +9571,16 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Independent education is essential _____ a healthy democracy.",
+      "sentenceWithBlank": "Quality education is essential _____ a healthy democracy.",
       "options": [
+        "with",
+        "for",
         "by",
-        "about",
-        "to",
-        "with"
+        "to"
       ],
-      "correctIndex": 2
-    }
+      "correctIndex": 3
+    },
+    "preferenceNote": "'for' is also correct. Prefer 'to' over 'for' when both appear in options."
   },
   {
     "id": "prepositions-0250",
@@ -9702,8 +9713,8 @@
     ],
     "examples": [
       {
-        "en": "An excess of anything—even leisure—soon loses its charm.",
-        "bn": "যেকোনো কিছুর অতিরিক্ত—এমনকি অবসরও—শীঘ্রই তার আকর্ষণ হারায়।"
+        "en": "An excess of anything, even leisure, soon loses its charm.",
+        "bn": "যেকোনো কিছুর আধিক্য, এমনকি অবসরের ক্ষেত্রেও, শীঘ্রই তার আকর্ষণ হারায়।"
       },
       {
         "en": "An excess of salt in the diet raises blood pressure.",
@@ -9865,12 +9876,12 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The political dissident was exiled _____ his country.",
+      "sentenceWithBlank": "The political dissident was exiled _____ his homeland for ten years.",
       "options": [
         "under",
         "from",
-        "by",
-        "to"
+        "at",
+        "of"
       ],
       "correctIndex": 1
     }
@@ -9933,8 +9944,8 @@
     ],
     "examples": [
       {
-        "en": "Mr. Anwar is widely respected as an expert in theoretical physics.",
-        "bn": "জনাব আনোয়ার তাত্ত্বিক পদার্থবিজ্ঞানে একজন বিশেষজ্ঞ হিসেবে সুপরিচিত।"
+        "en": "Professor Anwar is remarkably expert in theoretical physics.",
+        "bn": "অধ্যাপক আনোয়ার তাত্ত্বিক পদার্থবিজ্ঞানে অসাধারণ দক্ষ।"
       },
       {
         "en": "Our advisor is expert in constitutional law and public policy.",
@@ -9942,7 +9953,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Dr. Rahman is an acknowledged expert _____ agricultural economics.",
+      "sentenceWithBlank": "Dr. Rahman is remarkably expert _____ agricultural economics.",
       "options": [
         "to",
         "at",
@@ -10090,8 +10101,8 @@
         "bn": "আহত ক্রীড়াবিদের জন্য কমিটি নিয়মের একটি ব্যতিক্রম করার সিদ্ধান্ত নিল।"
       },
       {
-        "en": "We cannot make an exception for late submissions without proof.",
-        "bn": "প্রমাণ ছাড়া দেরিতে জমা দেওয়ার ক্ষেত্রে আমরা কোনো ব্যতিক্রম করতে পারি না।"
+        "en": "We cannot make an exception for late applicants without valid medical proof.",
+        "bn": "বৈধ চিকিৎসা প্রমাণ ছাড়া বিলম্বিত আবেদনকারীদের জন্য আমরা কোনো ব্যতিক্রম করতে পারি না।"
       }
     ],
     "sentenceCompletion": {
@@ -10138,7 +10149,7 @@
       "options": [
         "in",
         "with",
-        "by",
+        "to",
         "of"
       ],
       "correctIndex": 1
@@ -10363,7 +10374,7 @@
       "sentenceWithBlank": "The hikers were fatigued _____ climbing the steep ridge all morning.",
       "options": [
         "in",
-        "by",
+        "at",
         "with",
         "for"
       ],
@@ -10414,8 +10425,8 @@
     "letterSetNumber": 1,
     "setNumber": 14,
     "indexInSource": 272,
-    "word": "Fill in/out (a form)",
-    "pattern": "Fill {{in/out}} (a form)",
+    "word": "Fill in (a form)",
+    "pattern": "Fill {{in}} (a form)",
     "partOfSpeech": "verb",
     "meaningBn": "তথ্য লিখে ফরম বা আবেদনপত্র পূরণ করা",
     "meaningEn": "To complete an application form or document by writing required details.",
@@ -10435,16 +10446,17 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "Please fill _____ this application form in block letters.",
       "options": [
-        "in",
         "by",
+        "in",
         "about",
-        "against"
+        "out"
       ],
-      "correctIndex": 0
+      "correctIndex": 1
     },
     "relatedForms": [
-      "Compare: Fill up (sth) with (sth)"
-    ]
+      "Compare: Fill up (sth)"
+    ],
+    "preferenceNote": "'out' is also correct. Prefer 'in' over 'out' when both appear in options."
   },
   {
     "id": "prepositions-0273",
@@ -10478,12 +10490,12 @@
         "against",
         "up",
         "about",
-        "out"
+        "on"
       ],
       "correctIndex": 1
     },
     "relatedForms": [
-      "Compare: Fill in/out (a form)"
+      "Compare: Fill in (a form)"
     ]
   },
   {
@@ -10769,8 +10781,8 @@
     "letterSetNumber": 1,
     "setNumber": 14,
     "indexInSource": 281,
-    "word": "Frown upon/on (sth)",
-    "pattern": "Frown {{upon/on}} (sth)",
+    "word": "Frown upon (sth)",
+    "pattern": "Frown {{upon}} (sth)",
     "partOfSpeech": "verb",
     "meaningBn": "কোনো আচরণে ভ্রুকুটি করা বা অনুমোদন না করা",
     "meaningEn": "To disapprove of or look unfavorably upon a behavior or practice.",
@@ -10793,10 +10805,11 @@
         "upon",
         "against",
         "with",
-        "down"
+        "on"
       ],
       "correctIndex": 0
-    }
+    },
+    "preferenceNote": "'on' is also correct. Prefer 'upon' over 'on' when both appear in options."
   },
   {
     "id": "prepositions-0282",
@@ -10827,7 +10840,7 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "Could you tell me the quickest way to get _____ the museum?",
       "options": [
-        "in",
+        "of",
         "to",
         "at",
         "on"
@@ -10930,17 +10943,17 @@
         "bn": "পিছলে যাওয়া গাড়িটি ভেজা রাস্তা থেকে ছিটকে গিয়ে একটি গাছে ধাক্কা খেল।"
       },
       {
-        "en": "A delivery truck lost brakes and went into the garden wall.",
-        "bn": "একটি পণ্যবাহী ট্রাক ব্রেক হারিয়ে বাগানের দেয়ালে ধাক্কা মেরেছিল।"
+        "en": "A delivery truck lost its brakes and went into the garden wall.",
+        "bn": "একটি পণ্যবাহী ট্রাক ব্রেক বিকল হয়ে বাগানের দেয়ালে ধাক্কা মেরেছিল।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The bus skidded on the muddy curve and went _____ a lamppost.",
       "options": [
         "into",
-        "against",
+        "with",
         "at",
-        "to"
+        "from"
       ],
       "correctIndex": 0
     }
@@ -11015,7 +11028,7 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "Our mentors have always been very good _____ us.",
       "options": [
-        "with",
+        "in",
         "to",
         "on",
         "at"
@@ -11125,7 +11138,7 @@
     "examples": [
       {
         "en": "The disgruntled clerk often grumbled at his modest workload.",
-        "bn": "অসন্তুষ্ট কেরানি প্রায়ই তাঁর সামান্য কাজের চাপ নিয়ে অসন্তোষ প্রকাশ করত।"
+        "bn": "অসন্তুষ্ট কেরানি প্রায়ই তার সামান্য কাজের চাপ নিয়ে গজগজ করত।"
       },
       {
         "en": "Instead of grumbling at fate, take practical steps to improve.",
@@ -11136,7 +11149,7 @@
       "sentenceWithBlank": "The dissatisfied customer grumbled _____ the slow service.",
       "options": [
         "to",
-        "against",
+        "with",
         "on",
         "at"
       ],
@@ -11187,8 +11200,8 @@
     "letterSetNumber": 1,
     "setNumber": 16,
     "indexInSource": 292,
-    "word": "Hanker after/for (sth)",
-    "pattern": "Hanker {{after/for}} (sth)",
+    "word": "Hanker after (sth)",
+    "pattern": "Hanker {{after}} (sth)",
     "partOfSpeech": "verb",
     "meaningBn": "কোনো কিছুর জন্য তীব্র আকাঙ্ক্ষা করা বা লালায়িত হওয়া",
     "meaningEn": "To feel a strong, persistent longing for something.",
@@ -11203,20 +11216,21 @@
         "bn": "একজন মহৎ ব্যক্তি কখনোই অসাধু সম্পদের পেছনে লালায়িত হন না।"
       },
       {
-        "en": "I don't like people who endlessly hanker after empty praise.",
-        "bn": "যারা সারাক্ষণ ফাঁকা প্রশংসার পেছনে ছোটে তাদের আমার পছন্দ নয়।"
+        "en": "I dislike how some people endlessly hanker for empty praise.",
+        "bn": "কিছু মানুষ যেভাবে সারাক্ষণ ফাঁকা প্রশংসার জন্য লালায়িত থাকে তা আমার পছন্দ নয়।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Wise people seldom hanker _____ fleeting fame.",
       "options": [
-        "after",
         "on",
-        "over",
-        "with"
+        "with",
+        "for",
+        "after"
       ],
-      "correctIndex": 0
-    }
+      "correctIndex": 3
+    },
+    "preferenceNote": "'for' is also correct. Prefer 'after' over 'for' when both appear in options."
   },
   {
     "id": "prepositions-0293",
@@ -11285,8 +11299,8 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "After stopping briefly at Dubai, the flight headed _____ London.",
       "options": [
-        "over",
-        "to",
+        "with",
+        "at",
         "for",
         "into"
       ],
@@ -11510,7 +11524,7 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "Severe frost is hostile _____ tender young blossoms.",
       "options": [
-        "upon",
+        "with",
         "to",
         "above",
         "on"
@@ -11569,8 +11583,7 @@
     "meaningEn": "To search persistently and thoroughly for someone or something.",
     "synonyms": [
       "search for",
-      "look for",
-      "seek for"
+      "look for"
     ],
     "examples": [
       {
@@ -11585,7 +11598,7 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "She spent all morning hunting _____ her missing passport.",
       "options": [
-        "after",
+        "at",
         "on",
         "for",
         "into"
@@ -11622,7 +11635,7 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "He claimed to be completely ignorant _____ the new regulation.",
       "options": [
-        "about",
+        "to",
         "of",
         "in",
         "on"
@@ -11659,7 +11672,7 @@
       "sentenceWithBlank": "Restless youth are often impatient _____ unnecessary restraint.",
       "options": [
         "of",
-        "at",
+        "in",
         "on",
         "from"
       ],
@@ -11699,7 +11712,7 @@
       "options": [
         "below",
         "under",
-        "at",
+        "into",
         "for"
       ],
       "correctIndex": 1
@@ -11763,12 +11776,12 @@
     ],
     "examples": [
       {
-        "en": "Do not unfairly impute selfish motives to his generous offer.",
-        "bn": "তাঁর উদার প্রস্তাবের পেছনে অন্যায়ভাবে স্বার্থপর উদ্দেশ্য আরোপ কোরো না।"
+        "en": "Do not unfairly impute selfish motives to the generous donor.",
+        "bn": "উদার দাতার প্রতি অন্যায়ভাবে স্বার্থপর উদ্দেশ্য আরোপ কোরো না।"
       },
       {
-        "en": "The delay was imputed to faulty communication between offices.",
-        "bn": "দপ্তরগুলোর মধ্যে ত্রুটিপূর্ণ যোগাযোগকে বিলম্বের কারণ হিসেবে দায়ী করা হয়েছিল।"
+        "en": "The committee refused to impute the accounting error to the junior clerk.",
+        "bn": "কমিটি হিসাবের ভুলের দায় কনিষ্ঠ কেরানির উপর আরোপ করতে অস্বীকৃতি জানাল।"
       }
     ],
     "sentenceCompletion": {
@@ -11917,8 +11930,8 @@
         "bn": "আমার উদ্যোগে সমর্থন দেওয়ার জন্য আমি আমার বাবার কাছে অত্যন্ত ঋণী।"
       },
       {
-        "en": "Modern medicine is indebted to centuries of patient observation.",
-        "bn": "আধুনিক চিকিৎসাবিজ্ঞান শতাব্দীর পর শতাব্দী ধরে ধৈর্যশীল পর্যবেক্ষণের কাছে ঋণী।"
+        "en": "Modern medicine is deeply indebted to generations of dedicated researchers.",
+        "bn": "আধুনিক চিকিৎসাবিজ্ঞান প্রজন্মের পর প্রজন্মের নিবেদিতপ্রাণ গবেষকদের কাছে গভীরভাবে ঋণী।"
       }
     ],
     "sentenceCompletion": {
@@ -11966,7 +11979,7 @@
       "options": [
         "of",
         "to",
-        "about",
+        "with",
         "for"
       ],
       "correctIndex": 1
@@ -12071,7 +12084,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Ensure the drinking water is not infected _____ harmful bacteria.",
+      "sentenceWithBlank": "Several patients at the clinic were infected _____ a seasonal virus.",
       "options": [
         "with",
         "to",
@@ -12192,7 +12205,7 @@
       "options": [
         "to",
         "into",
-        "in",
+        "at",
         "upon"
       ],
       "correctIndex": 1
@@ -12226,7 +12239,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Such divisive rumours are inimical _____ community harmony.",
+      "sentenceWithBlank": "Such divisive rumors are inimical _____ community harmony.",
       "options": [
         "for",
         "from",
@@ -12258,7 +12271,7 @@
         "bn": "দুর্ঘটনার কারণ অনুসন্ধানে আমাদের একটি স্বচ্ছ তদন্ত শুরু করতে হবে।"
       },
       {
-        "en": "The principal ordered an immediate enquiry into the missing funds.",
+        "en": "The principal ordered an immediate inquiry into the missing funds.",
         "bn": "অধ্যক্ষ হারানো তহবিলের বিষয়ে অবিলম্বে তদন্তের নির্দেশ দিয়েছেন।"
       }
     ],
@@ -12267,7 +12280,7 @@
       "options": [
         "at",
         "into",
-        "on",
+        "with",
         "in"
       ],
       "correctIndex": 1
@@ -12280,8 +12293,8 @@
     "letterSetNumber": 1,
     "setNumber": 17,
     "indexInSource": 321,
-    "word": "Insist on/upon (doing sth)",
-    "pattern": "Insist {{on/upon}} (doing sth)",
+    "word": "Insist upon (doing sth)",
+    "pattern": "Insist {{upon}} (doing sth)",
     "partOfSpeech": "verb",
     "meaningBn": "কোনো কিছুর জন্য জেদ করা বা পীড়াপীড়ি করা",
     "meaningEn": "To demand forcefully and persistently that something happen.",
@@ -12295,19 +12308,20 @@
       },
       {
         "en": "She insisted upon paying her own share of the travel expenses.",
-        "bn": "ভ্রমণ খরচের নিজের অংশটি নিজেই দেয়ার জন্য তিনি পীড়াপীড়ি করেছিলেন।"
+        "bn": "ভ্রমণ খরচের নিজের অংশটি নিজেই দেওয়ার জন্য তিনি পীড়াপীড়ি করেছিলেন।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "He insisted _____ seeing the original receipt before signing.",
       "options": [
-        "with",
+        "to",
+        "upon",
         "on",
-        "in",
-        "to"
+        "in"
       ],
       "correctIndex": 1
-    }
+    },
+    "preferenceNote": "'on' is also correct. Prefer 'upon' over 'on' when both appear in options."
   },
   {
     "id": "prepositions-0322",
@@ -12373,7 +12387,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "She is deeply interested _____ environmental science.",
+      "sentenceWithBlank": "She has a deep interest _____ environmental science.",
       "options": [
         "of",
         "in",
@@ -12493,7 +12507,7 @@
       "options": [
         "about",
         "on",
-        "in",
+        "at",
         "of"
       ],
       "correctIndex": 1
@@ -12637,8 +12651,8 @@
         "bn": "স্নাতক সম্পন্নকারী সকল জ্যেষ্ঠ শিক্ষার্থীকে বিদায় নৈশভোজে আমন্ত্রণ জানানো হয়েছিল।"
       },
       {
-        "en": "Did you receive an invitation to the annual science exhibition?",
-        "bn": "বার্ষিক বিজ্ঞান প্রদর্শনীর আমন্ত্রণপত্র কি আপনি পেয়েছেন?"
+        "en": "Were you invited to the annual science exhibition this year?",
+        "bn": "এ বছরের বার্ষিক বিজ্ঞান প্রদর্শনীতে কি আপনাকে আমন্ত্রণ জানানো হয়েছিল?"
       }
     ],
     "sentenceCompletion": {
@@ -12662,8 +12676,8 @@
     "letterSetNumber": 2,
     "setNumber": 18,
     "indexInSource": 331,
-    "word": "Irritated at/by/with (sth/sb)",
-    "pattern": "Irritated {{at/by/with}} (sth/sb)",
+    "word": "Irritated at/with (sth/sb)",
+    "pattern": "Irritated {{at/with}} (sth/sb)",
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো আচরণে বা ব্যক্তির প্রতি বিরক্ত ও রুষ্ট",
     "meaningEn": "Annoyed, impatient, or angered by someone or something.",
@@ -12685,12 +12699,13 @@
       "sentenceWithBlank": "The teacher was irritated _____ the student's repeated interruptions.",
       "options": [
         "on",
-        "into",
-        "for",
-        "at"
+        "by",
+        "at",
+        "for"
       ],
-      "correctIndex": 3
-    }
+      "correctIndex": 2
+    },
+    "preferenceNote": "'by' is also correct. Prefer 'at' over 'by' when both appear in options."
   },
   {
     "id": "prepositions-0332",
@@ -12794,7 +12809,7 @@
       "sentenceWithBlank": "He immediately jumped _____ the opportunity to study abroad.",
       "options": [
         "at",
-        "on",
+        "in",
         "to",
         "for"
       ],
@@ -12874,8 +12889,8 @@
       "options": [
         "for",
         "over",
-        "in",
-        "of"
+        "to",
+        "at"
       ],
       "correctIndex": 1
     }
@@ -13164,8 +13179,8 @@
     ],
     "examples": [
       {
-        "en": "Because of heavy rain, I am getting late for the morning office.",
-        "bn": "প্রবল বৃষ্টির কারণে সকালের অফিসে যেতে আমার দেরি হয়ে যাচ্ছে।"
+        "en": "Because of heavy rain, I am running late for the office.",
+        "bn": "প্রবল বৃষ্টির কারণে অফিসে যেতে আমার দেরি হয়ে যাচ্ছে।"
       },
       {
         "en": "Yesterday she was ten minutes late for school.",
@@ -13237,7 +13252,7 @@
     ],
     "examples": [
       {
-        "en": "The more she learnt about maritime history, the deeper her curiosity grew.",
+        "en": "The more she learned about maritime history, the deeper her curiosity grew.",
         "bn": "নৌ-ইতিহাস সম্পর্কে সে যতই জানল, তার কৌতূহল ততই বেড়ে গেল।"
       },
       {
@@ -13299,8 +13314,8 @@
     "letterSetNumber": 1,
     "setNumber": 21,
     "indexInSource": 348,
-    "word": "Limit to/on (sth)",
-    "pattern": "Limit {{to/on}} (sth)",
+    "word": "Limit to (sth)",
+    "pattern": "Limit {{to}} (sth)",
     "partOfSpeech": "noun",
     "meaningBn": "কোনো কিছুর নির্দিষ্ট সীমা বা পরিধি",
     "meaningEn": "A restriction or boundary on the amount or extent of something.",
@@ -13320,16 +13335,17 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "A wise person knows there is a sensible limit _____ everything.",
       "options": [
-        "for",
         "in",
+        "on",
         "to",
-        "by"
+        "with"
       ],
       "correctIndex": 2
     },
     "relatedForms": [
       "Also: Limited to (adj.)"
-    ]
+    ],
+    "preferenceNote": "'on' is also correct. Prefer 'to' over 'on' when both appear in options."
   },
   {
     "id": "prepositions-0349",
@@ -13375,8 +13391,8 @@
     "letterSetNumber": 1,
     "setNumber": 21,
     "indexInSource": 350,
-    "word": "Lit by/with (electricity/candles)",
-    "pattern": "Lit {{by/with}} (electricity/candles)",
+    "word": "Lit by (electricity/candles)",
+    "pattern": "Lit {{by}} (electricity/candles)",
     "partOfSpeech": "adjective",
     "meaningBn": "আলো বা প্রদীপ দ্বারা আলোকিত",
     "meaningEn": "Illuminated or supplied with light from a specified source.",
@@ -13394,15 +13410,16 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Many rural homes are now cleanly lit _____ solar power.",
+      "sentenceWithBlank": "Many rural homes are now brightly lit _____ solar power.",
       "options": [
-        "into",
+        "from",
         "on",
-        "by",
-        "from"
+        "with",
+        "by"
       ],
-      "correctIndex": 2
-    }
+      "correctIndex": 3
+    },
+    "preferenceNote": "'with' is also correct. Prefer 'by' over 'with' when both appear in options."
   },
   {
     "id": "prepositions-0351",
@@ -13425,14 +13442,14 @@
         "bn": "যারা নিজেদের আয়ের চেয়ে বেশি ব্যয় করে, তারা প্রায়ই গভীর ঋণে জড়িয়ে পড়ে।"
       },
       {
-        "en": "Modern intellectuals sometimes live beyond the conventional margins of society.",
-        "bn": "আধুনিক চিন্তাবিদেরা কখনো কখনো সমাজের প্রচলিত গণ্ডির বাইরে অবস্থান করেন।"
+        "en": "Trying to live beyond one's monthly income quickly leads to financial stress.",
+        "bn": "মাসিক আয়ের চেয়ে বেশি ব্যয় করে চলার চেষ্টা করলে দ্রুত আর্থিক চাপে পড়তে হয়।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "No prudent family should live _____ its monthly income.",
       "options": [
-        "inside",
+        "behind",
         "beyond",
         "against",
         "before"
@@ -13473,9 +13490,9 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "The respected carpenter lives strictly _____ honest means.",
       "options": [
-        "on",
+        "at",
         "for",
-        "within",
+        "into",
         "by"
       ],
       "correctIndex": 3
@@ -13511,12 +13528,12 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Idealists live _____ principles greater than personal comfort.",
+      "sentenceWithBlank": "Selfless reformers live _____ a nobler ideal than personal comfort.",
       "options": [
         "on",
         "for",
         "at",
-        "by"
+        "of"
       ],
       "correctIndex": 1
     },
@@ -13556,7 +13573,7 @@
       "options": [
         "with",
         "for",
-        "from",
+        "at",
         "on"
       ],
       "correctIndex": 3
@@ -13592,12 +13609,12 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Economists advise households to live _____ their earned means.",
+      "sentenceWithBlank": "Economists advise every household to live _____ its own means.",
       "options": [
         "for",
         "within",
         "beyond",
-        "on"
+        "at"
       ],
       "correctIndex": 1
     },
@@ -13784,7 +13801,7 @@
       "sentenceWithBlank": "The brave martyrs _____ freedom will always be remembered.",
       "options": [
         "at",
-        "for",
+        "with",
         "on",
         "to"
       ],
@@ -14002,10 +14019,10 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Clean air and water are basic necessities _____ human life.",
+      "sentenceWithBlank": "There is an urgent necessity _____ stronger flood embankments.",
       "options": [
-        "in",
-        "to",
+        "at",
+        "with",
         "for",
         "by"
       ],
@@ -14402,7 +14419,7 @@
         "of",
         "to",
         "at",
-        "in"
+        "with"
       ],
       "correctIndex": 1
     }
@@ -14603,7 +14620,7 @@
     "pattern": "Opt {{for/against}} (sth)",
     "partOfSpeech": "verb",
     "meaningBn": "কোনো বিকল্প বেছে নেওয়া বা প্রত্যাখ্যানের সিদ্ধান্ত নেওয়া",
-    "meaningEn": "To choose one option (`for`) or decide against another (`against`).",
+    "meaningEn": "To choose one option (for) or decide against another (against).",
     "synonyms": [
       "choose",
       "decide on"
@@ -14656,12 +14673,12 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The corrupt treasurer was swiftly ousted _____ the committee.",
+      "sentenceWithBlank": "The corrupt treasurer was swiftly ousted _____ office.",
       "options": [
         "from",
         "of",
         "out",
-        "by"
+        "at"
       ],
       "correctIndex": 0
     }
@@ -14688,7 +14705,7 @@
         "bn": "অনেকে ভুলবশত মধুকে সর্বরোগের মহৌষধ মনে করেন।"
       },
       {
-        "en": "Higher technology alone is no panacea for social inequality.",
+        "en": "Advanced technology alone is no panacea for social inequality.",
         "bn": "শুধু উন্নত প্রযুক্তিই সামাজিক বৈষম্যের একমাত্র সমাধান নয়।"
       }
     ],
@@ -14714,7 +14731,7 @@
     "pattern": "Part {{from}} (person)",
     "partOfSpeech": "verb",
     "meaningBn": "কোনো প্রিয়জন বা ব্যক্তির কাছ থেকে বিচ্ছিন্ন হওয়া বা বিদায় নেওয়া",
-    "meaningEn": "To separate or say goodbye to someone.",
+    "meaningEn": "To separate from or say goodbye to someone.",
     "synonyms": [
       "separate from",
       "take leave of"
@@ -14805,8 +14822,8 @@
         "bn": "তাঁর প্রবন্ধগুলোতে ধ্রুপদি লেখকদের ঝরঝরে গদ্যশৈলীর ছাপ রয়েছে।"
       },
       {
-        "en": "Guests warmly partook of the simple village feast.",
-        "bn": "অতিথিরা সাদাসিধে গ্রামীণ ভোজে সানন্দে অংশ নিয়েছিলেন।"
+        "en": "Guests warmly partook in the lively village celebration.",
+        "bn": "অতিথিরা প্রাণবন্ত গ্রামীণ উৎসবে সানন্দে অংশ নিয়েছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -14842,7 +14859,7 @@
       },
       {
         "en": "Critics suspected the judge was partial to his former student.",
-        "bn": "সমালোচকদের সন্দেহ ছিল বিচারক তাঁর প্রাক্তন ছাত্রের প্রতি পক্ষপাতিত্ব করেছেন।"
+        "bn": "সমালোচকদের সন্দেহ ছিল বিচারক তাঁর প্রাক্তন ছাত্রের প্রতি পক্ষপাতদুষ্ট ছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -14952,8 +14969,8 @@
     ],
     "examples": [
       {
-        "en": "He passed by quickly in the crowd and did not notice me.",
-        "bn": "ভিড়ের মধ্যে সে পাশ কাটিয়ে চলে গেল এবং আমাকে লক্ষ্যই করেনি।"
+        "en": "He passed by me quickly in the crowd without noticing.",
+        "bn": "ভিড়ের মধ্যে সে আমাকে লক্ষ্য না করেই দ্রুত পাশ কাটিয়ে চলে গেল।"
       },
       {
         "en": "Do not pass by an opportunity to help a struggling neighbor.",
@@ -14961,11 +14978,11 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "He passed _____ without saying a word because he was in a rush.",
+      "sentenceWithBlank": "He passed _____ me in the corridor without saying a word because he was in a rush.",
       "options": [
         "out",
         "by",
-        "on",
+        "from",
         "at"
       ],
       "correctIndex": 1
@@ -14995,7 +15012,7 @@
       },
       {
         "en": "His passion for outdoor photography took him across the hills.",
-        "bn": "বহিঃস্থ আলোকচিত্রের প্রতি তাঁর আবেগ তাঁকে পাহাড়ে নিয়ে গিয়েছিল।"
+        "bn": "উন্মুক্ত প্রকৃতির আলোকচিত্র ধারণের প্রতি তাঁর গভীর অনুরাগ তাঁকে পাহাড়ে নিয়ে গিয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -15064,7 +15081,7 @@
     ],
     "examples": [
       {
-        "en": "Please pen through the first redundant sentence on the draft.",
+        "en": "Please pen through the first redundant sentence in the draft.",
         "bn": "অনুগ্রহ করে খসড়ার প্রথম অপ্রয়োজনীয় বাক্যটি কেটে দিন।"
       },
       {
@@ -15106,7 +15123,7 @@
       },
       {
         "en": "If he persists in making noise during class, he will lose marks.",
-        "bn": "ক্লাসে গোলমাল চালিয়ে গেলে তাঁর নম্বর কাটা যাবে।"
+        "bn": "সে ক্লাসে গোলমাল চালিয়ে গেলে তার নম্বর কাটা যাবে।"
       }
     ],
     "sentenceCompletion": {
@@ -15143,7 +15160,7 @@
       },
       {
         "en": "He failed the viva because his answers were not pertinent to the questions.",
-        "bn": "তাঁর উত্তরগুলো প্রশ্নের সাথে প্রাসঙ্গিক না হওয়ায় তিনি পরীক্ষায় অকৃতকার্য হয়েছেন।"
+        "bn": "তাঁর উত্তরগুলো প্রশ্নের সাথে প্রাসঙ্গিক না হওয়ায় তিনি মৌখিক পরীক্ষায় অকৃতকার্য হয়েছেন।"
       }
     ],
     "sentenceCompletion": {
@@ -15184,10 +15201,10 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Alert guards managed to pick _____ the fleeing intruder from the ridge.",
+      "sentenceWithBlank": "Trained marksmen managed to pick _____ the escaping armed bandit from the ridge.",
       "options": [
         "off",
-        "out",
+        "at",
         "of",
         "in"
       ],
@@ -15216,7 +15233,7 @@
         "bn": "ন্যায়বিচারের জন্য তিনি ম্যাজিস্ট্রেটের কাছে আকুল মিনতি করলেন।"
       },
       {
-        "en": "Community leaders pleaded for extra flood shelters before monsoon.",
+        "en": "Community leaders pleaded for extra flood shelters before the monsoon.",
         "bn": "বর্ষার আগে সমাজনেতারা অতিরিক্ত আশ্রয়কেন্দ্রের জন্য আবেদন জানালেন।"
       }
     ],
@@ -15329,7 +15346,7 @@
     ],
     "examples": [
       {
-        "en": "Calculational mistakes should be pointed out clearly in student work.",
+        "en": "Calculation mistakes should be pointed out clearly in student work.",
         "bn": "শিক্ষার্থীদের খাতায় হিসাবের ভুলগুলো স্পষ্টভাবে চিহ্নিত করে দেওয়া উচিত।"
       },
       {
@@ -15342,7 +15359,7 @@
       "options": [
         "in",
         "on",
-        "up",
+        "for",
         "out"
       ],
       "correctIndex": 3
@@ -15367,7 +15384,7 @@
     "examples": [
       {
         "en": "The novelist was immensely popular with young university readers.",
-        "bn": "ঔপন্যাসিকটি তরুণ বিশ্ববিদ্যালয় পাঠকদের কাছে অত্যন্ত জনপ্রিয় ছিলেন।"
+        "bn": "সেই ঔপন্যাসিক তরুণ বিশ্ববিদ্যালয় পাঠকদের কাছে অত্যন্ত জনপ্রিয় ছিলেন।"
       },
       {
         "en": "He is popular with all his neighbors for his helpfulness.",
@@ -15648,7 +15665,8 @@
         "at"
       ],
       "correctIndex": 1
-    }
+    },
+    "preferenceNote": "'at' is also correct. Prefer 'over' over 'at' when both appear in options."
   },
   {
     "id": "prepositions-0410",
@@ -15687,7 +15705,7 @@
       "correctIndex": 1
     },
     "relatedForms": [
-      "Compare: Prevail upon/on (sb)"
+      "Compare: Prevail upon (sb)"
     ]
   },
   {
@@ -15697,8 +15715,8 @@
     "letterSetNumber": 2,
     "setNumber": 26,
     "indexInSource": 411,
-    "word": "Prevail upon/on (sb)",
-    "pattern": "Prevail {{upon/on}} (sb)",
+    "word": "Prevail upon (sb)",
+    "pattern": "Prevail {{upon}} (sb)",
     "partOfSpeech": "verb",
     "meaningBn": "কাউকে বুঝিয়ে-শুনিয়ে কোনো কিছু করতে রাজি করানো",
     "meaningEn": "To persuade someone to agree or do something.",
@@ -15719,16 +15737,17 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "We finally prevailed _____ the reluctant speaker to attend.",
       "options": [
+        "on",
         "over",
-        "upon",
         "against",
-        "with"
+        "upon"
       ],
-      "correctIndex": 1
+      "correctIndex": 3
     },
     "relatedForms": [
       "Compare: Prevail over/against (sb/sth)"
-    ]
+    ],
+    "preferenceNote": "'on' is also correct. Prefer 'upon' over 'on' when both appear in options."
   },
   {
     "id": "prepositions-0412",
@@ -16050,7 +16069,7 @@
     "examples": [
       {
         "en": "Sheela is quick of understanding and rarely needs a hint twice.",
-        "bn": "শীলা খুব দ্রুত বুঝতে পারে এবং খুব কমই দুবার ইঙ্গিতের প্রয়োজন হয়।"
+        "bn": "শীলা খুব দ্রুত বুঝতে পারে এবং তার খুব কমই দুবার ইঙ্গিতের প্রয়োজন হয়।"
       },
       {
         "en": "Children who read widely grow quick of comprehension.",
@@ -16058,7 +16077,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "My younger cousin is notably quick _____ understanding complex rules.",
+      "sentenceWithBlank": "My younger cousin is notably quick _____ understanding and grasps new ideas effortlessly.",
       "options": [
         "of",
         "at",
@@ -16137,7 +16156,7 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "The tired traveler reclined _____ the cushioned sofa.",
       "options": [
-        "in",
+        "at",
         "on",
         "by",
         "to"
@@ -16175,7 +16194,7 @@
       "sentenceWithBlank": "The panel recommended the revised charter _____ the board.",
       "options": [
         "to",
-        "for",
+        "with",
         "of",
         "in"
       ],
@@ -16476,7 +16495,7 @@
       "options": [
         "to",
         "into",
-        "in",
+        "at",
         "on"
       ],
       "correctIndex": 1
@@ -16628,12 +16647,13 @@
       "sentenceWithBlank": "She was firmly resolved _____ going ahead with the field study.",
       "options": [
         "to",
-        "at",
+        "on",
         "upon",
         "for"
       ],
       "correctIndex": 2
-    }
+    },
+    "preferenceNote": "'on' is also correct. Prefer 'upon' over 'on' when both appear in options."
   },
   {
     "id": "prepositions-0436",
@@ -16702,7 +16722,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Junior analysts are responsible _____ the division director.",
+      "sentenceWithBlank": "Junior analysts are directly responsible _____ the division director for their weekly reports.",
       "options": [
         "into",
         "of",
@@ -16733,8 +16753,8 @@
     ],
     "examples": [
       {
-        "en": "I rest upon your solemn promise to arrive on schedule.",
-        "bn": "সময়মতো পৌঁছানোর বিষয়ে আপনার দৃঢ় প্রতিশ্রুতির উপর আমি নির্ভর করছি।"
+        "en": "Our confidence rests upon your solemn promise to arrive on schedule.",
+        "bn": "সময়মতো পৌঁছানোর বিষয়ে আপনার দৃঢ় প্রতিশ্রুতির উপর আমাদের আস্থা নির্ভর করছে।"
       },
       {
         "en": "The entire legal argument rests upon two verified documents.",
@@ -16745,7 +16765,7 @@
       "sentenceWithBlank": "Their scientific claim rests _____ solid experimental data.",
       "options": [
         "in",
-        "for",
+        "on",
         "upon",
         "with"
       ],
@@ -16753,7 +16773,8 @@
     },
     "relatedForms": [
       "Compare: Rest with (sb)"
-    ]
+    ],
+    "preferenceNote": "'on' is also correct. Prefer 'upon' over 'on' when both appear in options."
   },
   {
     "id": "prepositions-0439",
@@ -17053,12 +17074,12 @@
         "bn": "দুই বছরের মাঠ পর্যায়ের কাজ শেষে তিনি সবেমাত্র ব্রাজিল থেকে ফিরেছেন।"
       },
       {
-        "en": "Kajal returned to Dhaka by plane from London.",
+        "en": "Kajal returned from London to Dhaka by plane.",
         "bn": "কাজল লন্ডন থেকে বিমানে করে ঢাকায় ফিরেছে।"
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The researchers returned _____ the island before the storm hit.",
+      "sentenceWithBlank": "The visiting delegates returned _____ Geneva to Dhaka after the summit.",
       "options": [
         "to",
         "at",
@@ -17143,7 +17164,7 @@
         "on",
         "over",
         "in",
-        "upon"
+        "for"
       ],
       "correctIndex": 2
     }
@@ -17370,7 +17391,7 @@
         "to",
         "of",
         "with",
-        "for"
+        "at"
       ],
       "correctIndex": 0
     }
@@ -17406,7 +17427,7 @@
         "at",
         "for",
         "with",
-        "to"
+        "by"
       ],
       "correctIndex": 1
     }
@@ -17434,14 +17455,14 @@
       },
       {
         "en": "The examiner seemed satisfied with the candidate's clear answers.",
-        "bn": "পরীক্ষার্থীর স্পষ্ট উত্তরে পরীক্ষক সন্তুষ্ট মনে হলো।"
+        "bn": "পরীক্ষার্থীর স্পষ্ট উত্তরে পরীক্ষককে সন্তুষ্ট মনে হলো।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Are you satisfied _____ the progress made by the committee?",
       "options": [
         "of",
-        "by",
+        "on",
         "for",
         "with"
       ],
@@ -17503,8 +17524,8 @@
     ],
     "examples": [
       {
-        "en": "The peaceful division of assets was a sequel to the accord.",
-        "bn": "সম্পদের শান্তিপূর্ণ বণ্টন ছিল ওই চুক্তিরই অনুবর্তী ফল।"
+        "en": "Famine often follows as a tragic sequel of prolonged drought.",
+        "bn": "দীর্ঘস্থায়ী খরার করুণ অনুফল হিসেবে প্রায়ই দুর্ভিক্ষ দেখা দেয়।"
       },
       {
         "en": "Readers eagerly awaited the sequel to her prize-winning novel.",
@@ -17548,12 +17569,12 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "After returning home, he settled himself _____ his wooden armchair.",
+      "sentenceWithBlank": "After returning home, he settled himself _____ his wooden chair.",
       "options": [
         "on",
         "at",
         "over",
-        "into"
+        "with"
       ],
       "correctIndex": 0
     }
@@ -17604,15 +17625,15 @@
     "word": "Shout at (sb)",
     "pattern": "Shout {{at}} (sb)",
     "partOfSpeech": "verb",
-    "meaningBn": "কাউকে চিৎকার করে ডাকা বা রাগতস্বরে চেঁচানো",
-    "meaningEn": "To call out loudly or speak angrily in a raised voice at someone.",
+    "meaningBn": "কারও ওপর রাগতস্বরে চিৎকার করা বা চেঁচানো",
+    "meaningEn": "To yell or speak angrily in a raised voice at someone.",
     "synonyms": [
       "yell at"
     ],
     "examples": [
       {
-        "en": "If passengers cannot hear from afar, do you shout at them?",
-        "bn": "দূর থেকে যাত্রীরা শুনতে না পেলে তুমি কি তাদের উদ্দেশ্যে চিৎকার করো?"
+        "en": "The frustrated coach shouted at the careless players from the sideline.",
+        "bn": "হতাশ কোচ মাঠের ধার থেকে অসতর্ক খেলোয়াড়দের ওপর চিৎকার করলেন।"
       },
       {
         "en": "A calm supervisor never shouts at junior trainees.",
@@ -17622,7 +17643,7 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "It is rude to shout _____ service staff over minor delays.",
       "options": [
-        "down",
+        "by",
         "to",
         "for",
         "at"
@@ -17986,10 +18007,10 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The chef sprinkled freshly ground pepper _____ the soup.",
+      "sentenceWithBlank": "The chef sprinkled freshly ground pepper _____ the roasted vegetables.",
       "options": [
         "on",
-        "in",
+        "by",
         "at",
         "of"
       ],
@@ -18250,7 +18271,7 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "He finally succeeded _____ convincing the skeptical committee.",
       "options": [
-        "by",
+        "of",
         "on",
         "to",
         "in"
@@ -18312,8 +18333,8 @@
     ],
     "examples": [
       {
-        "en": "I am sure of my steady preparation before tomorrow's test.",
-        "bn": "আগামীকালের পরীক্ষার আগে আমার নিয়মিত প্রস্তুতি সম্পর্কে আমি নিশ্চিত।"
+        "en": "I am sure of my success in tomorrow's test after months of practice.",
+        "bn": "মাসের পর মাস অনুশীলনের পর আগামীকালের পরীক্ষায় আমার সাফল্য সম্পর্কে আমি নিশ্চিত।"
       },
       {
         "en": "Double-check the figures before saying you are sure of the total.",
@@ -18366,7 +18387,8 @@
         "on"
       ],
       "correctIndex": 2
-    }
+    },
+    "preferenceNote": "'by' is also correct. Prefer 'at' over 'by' when both appear in options."
   },
   {
     "id": "prepositions-0482",
@@ -18375,8 +18397,8 @@
     "letterSetNumber": 2,
     "setNumber": 31,
     "indexInSource": 482,
-    "word": "Surrounded by/with (sth)",
-    "pattern": "Surrounded {{by/with}} (sth)",
+    "word": "Surrounded by (sth)",
+    "pattern": "Surrounded {{by}} (sth)",
     "partOfSpeech": "adjective",
     "meaningBn": "চারদিকে কোনো কিছু দ্বারা পরিবেষ্টিত",
     "meaningEn": "Enclosed or encircled on all sides by something.",
@@ -18397,13 +18419,14 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "The quiet campus lake is surrounded _____ shady rain trees.",
       "options": [
-        "from",
+        "by",
+        "with",
         "to",
-        "beside",
-        "by"
+        "from"
       ],
-      "correctIndex": 3
-    }
+      "correctIndex": 0
+    },
+    "preferenceNote": "'with' is also correct. Prefer 'by' over 'with' when both appear in options."
   },
   {
     "id": "prepositions-0483",
@@ -18849,8 +18872,8 @@
         "bn": "আগত বিজ্ঞানী তাঁর নতুন নবায়নযোগ্য জ্বালানি তত্ত্ব নিয়ে কথা বললেন।"
       },
       {
-        "en": "Her talk about language and communication captivated the hall.",
-        "bn": "ভাষা ও যোগাযোগ বিষয়ক তাঁর বক্তব্য পুরো হলকে মুগ্ধ করেছিল।"
+        "en": "She talked about language and communication so vividly that she captivated the hall.",
+        "bn": "ভাষা ও যোগাযোগ নিয়ে তিনি এত প্রাণবন্তভাবে কথা বললেন যে পুরো হল মুগ্ধ হয়ে গিয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -18865,7 +18888,8 @@
     },
     "relatedForms": [
       "Compare: Talk to (sb)"
-    ]
+    ],
+    "preferenceNote": "'of' is also correct. Prefer 'about' over 'of' when both appear in options."
   },
   {
     "id": "prepositions-0495",
@@ -18885,8 +18909,8 @@
     ],
     "examples": [
       {
-        "en": "To improve spoken fluency, you should talk to native and fluent speakers.",
-        "bn": "কথ্য ভাষায় সাবলীল হতে হলে দক্ষ বক্তাদের সাথে কথা বলা উচিত।"
+        "en": "To improve spoken fluency, you should talk to fluent speakers regularly.",
+        "bn": "কথ্য ভাষায় সাবলীল হতে হলে নিয়মিত দক্ষ বক্তাদের সাথে কথা বলা উচিত।"
       },
       {
         "en": "The woman I am talking to on the phone is my aunt.",
@@ -18894,10 +18918,10 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Who were you talking _____ outside the library gate?",
+      "sentenceWithBlank": "Please talk directly _____ the supervisor before submitting your request.",
       "options": [
         "to",
-        "about",
+        "from",
         "in",
         "before"
       ],
@@ -19161,9 +19185,9 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "She grew tired _____ waiting in line every morning.",
+      "sentenceWithBlank": "She grew tired _____ hearing the same empty excuses every week.",
       "options": [
-        "from",
+        "at",
         "by",
         "with",
         "of"
@@ -19192,8 +19216,8 @@
     ],
     "examples": [
       {
-        "en": "The tired passerby rested under a banyan tree after the long walk.",
-        "bn": "দীর্ঘ পথ হেঁটে ক্লান্ত পথিক একটি বটগাছের নিচে বিশ্রাম নিলেন।"
+        "en": "Tired with the long walk, the traveler rested under a banyan tree.",
+        "bn": "দীর্ঘ পথ হাঁটার পরিশ্রমে ক্লান্ত হয়ে পথিক একটি বটগাছের নিচে বিশ্রাম নিলেন।"
       },
       {
         "en": "Tired by hours of gardening, he sat down with cool water.",
@@ -19205,7 +19229,7 @@
       "options": [
         "of",
         "for",
-        "from",
+        "at",
         "by"
       ],
       "correctIndex": 3
@@ -19245,7 +19269,7 @@
       "options": [
         "with",
         "of",
-        "towards",
+        "for",
         "at"
       ],
       "correctIndex": 1
@@ -19428,7 +19452,7 @@
       "options": [
         "on",
         "for",
-        "in",
+        "by",
         "at"
       ],
       "correctIndex": 1
@@ -19538,8 +19562,8 @@
       "options": [
         "about",
         "for",
-        "at",
-        "by"
+        "in",
+        "from"
       ],
       "correctIndex": 0
     }
@@ -19651,7 +19675,7 @@
       "sentenceWithBlank": "Medical science won a lasting victory _____ smallpox.",
       "options": [
         "against",
-        "over",
+        "by",
         "off",
         "from"
       ],
@@ -19837,7 +19861,7 @@
         "bn": "অস্পষ্ট যুক্তিগুলো সব সময়ই তীব্র সমালোচনার জন্য উন্মুক্ত থাকে।"
       },
       {
-        "en": "Unvaccinated saplings are vulnerable to early frost.",
+        "en": "Unprotected saplings are vulnerable to early frost.",
         "bn": "অসুরক্ষিত চারাগাছগুলো আগাম শৈত্যপ্রবাহে ক্ষতিগ্রস্ত হওয়ার ঝুঁকিতে থাকে।"
       }
     ],
@@ -19888,7 +19912,7 @@
       "correctIndex": 1
     },
     "relatedForms": [
-      "Compare: Wait on/upon (sb)"
+      "Compare: Wait upon (sb)"
     ]
   },
   {
@@ -19898,8 +19922,8 @@
     "letterSetNumber": 1,
     "setNumber": 33,
     "indexInSource": 522,
-    "word": "Wait on/upon (sb)",
-    "pattern": "Wait {{on/upon}} (sb)",
+    "word": "Wait upon (sb)",
+    "pattern": "Wait {{upon}} (sb)",
     "partOfSpeech": "verb",
     "meaningBn": "রোগী বা অতিথির সেবা ও পরিচর্যা করা",
     "meaningEn": "To serve, attend to, or look after someone's needs.",
@@ -19918,18 +19942,19 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Two dedicated nurses waited _____ the elderly patient.",
+      "sentenceWithBlank": "Two dedicated nurses waited _____ the recovering patient throughout the night, attending to his every need.",
       "options": [
+        "on",
         "at",
         "to",
-        "on",
-        "for"
+        "upon"
       ],
-      "correctIndex": 2
+      "correctIndex": 3
     },
     "relatedForms": [
       "Compare: Wait for (sb/sth)"
-    ]
+    ],
+    "preferenceNote": "'on' is also correct. Prefer 'upon' over 'on' when both appear in options."
   },
   {
     "id": "prepositions-0523",
@@ -19996,7 +20021,7 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "After school, the stray puppy wandered _____ the quiet lanes.",
       "options": [
-        "into",
+        "for",
         "at",
         "of",
         "about"
@@ -20119,7 +20144,8 @@
         "for"
       ],
       "correctIndex": 2
-    }
+    },
+    "preferenceNote": "'about' is also correct. Prefer 'of' over 'about' when both appear in options."
   },
   {
     "id": "prepositions-0528",
@@ -20151,7 +20177,7 @@
       "options": [
         "on",
         "to",
-        "in",
+        "at",
         "off"
       ],
       "correctIndex": 0
@@ -20215,8 +20241,8 @@
         "bn": "তাঁর আসন্ন অক্সফোর্ড ফেলোশিপ সফর নিয়ে আমি ভাবছিলাম।"
       },
       {
-        "en": "Students often wonder about how ancient bridges withstood floods.",
-        "bn": "প্রাচীন সেতুগুলো কীভাবে বন্যা সহ্য করত, তা নিয়ে শিক্ষার্থীরা প্রায়ই বিস্মিত হয়ে ভাবে।"
+        "en": "Students often wonder about the secret behind the durability of ancient bridges.",
+        "bn": "প্রাচীন সেতুগুলোর স্থায়িত্বের রহস্য নিয়ে শিক্ষার্থীরা প্রায়ই কৌতূহলবশত ভাবে।"
       }
     ],
     "sentenceCompletion": {
@@ -20438,12 +20464,12 @@
     ],
     "examples": [
       {
-        "en": "Volunteers were zealous for completing the flood-shelter repairs on time.",
-        "bn": "সময়মতো বন্যা আশ্রয়কেন্দ্রের মেরামত শেষ করতে স্বেচ্ছাসেবকেরা অত্যন্ত উৎসাহী ছিলেন।"
+        "en": "The volunteers were zealous for the timely repair of the flood shelters.",
+        "bn": "বন্যা আশ্রয়কেন্দ্রগুলোর সময়মতো মেরামতের ব্যাপারে স্বেচ্ছাসেবকেরা অত্যন্ত উৎসাহী ছিলেন।"
       },
       {
-        "en": "She is zealous for protecting local wetlands and bird habitats.",
-        "bn": "স্থানীয় জলাভূমি ও পাখির আবাসস্থল রক্ষায় তিনি অত্যন্ত আগ্রহী।"
+        "en": "She is zealous for the protection of local wetlands and bird habitats.",
+        "bn": "স্থানীয় জলাভূমি ও পাখির আবাসস্থল রক্ষায় তিনি অত্যন্ত নিবেদিতপ্রাণ।"
       }
     ],
     "sentenceCompletion": {

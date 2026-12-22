@@ -418,8 +418,8 @@ export function getSingleSynonymQuestion(targetWord: VocabWord): {
   const targetAnts = targetWord.antonyms ?? [];
   const lowerAnts = new Set(targetAnts.map(a => a.toLowerCase()));
 
-  // Trap: 1 antonym if available, with authentic Bengali meaning
-  if (targetAnts.length > 0) {
+  // Trap: 1 antonym if available (omitted for contronyms, where opposite-sense traps are ambiguous)
+  if (targetAnts.length > 0 && !targetWord.isContronym) {
     const trapWord = targetAnts[0];
     distractorWords.push({
       word: capitalizeWord(trapWord),
@@ -456,6 +456,8 @@ export function getSingleSynonymQuestion(targetWord: VocabWord): {
     const excludeInitials = new Set<string>([targetWord.word.charAt(0).toUpperCase()]);
     if (distractorWords.length > 0) {
       excludeInitials.add(distractorWords[0].word.charAt(0).toUpperCase());
+    } else if (targetWord.isContronym) {
+      excludeInitials.add(correctSynonym.charAt(0).toUpperCase());
     }
     const seed = hashString(targetWord.word, targetWord.indexInSource + 101);
     const diverse = selectDiverseDistractors(candidates, 3 - distractorWords.length, seed, excludeInitials);
@@ -502,8 +504,8 @@ export function getSingleAntonymQuestion(targetWord: VocabWord): {
 
   const lowerSyns = new Set(targetWord.synonyms.map(s => s.toLowerCase()));
 
-  // Trap: 1 synonym if available, with authentic Bengali meaning
-  if (targetWord.synonyms.length > 0) {
+  // Trap: 1 synonym if available (omitted for contronyms, where opposite-sense traps are ambiguous)
+  if (targetWord.synonyms.length > 0 && !targetWord.isContronym) {
     const trapWord = targetWord.synonyms[0];
     distractorWords.push({
       word: capitalizeWord(trapWord),
@@ -541,6 +543,8 @@ export function getSingleAntonymQuestion(targetWord: VocabWord): {
     const excludeInitials = new Set<string>([targetWord.word.charAt(0).toUpperCase()]);
     if (distractorWords.length > 0) {
       excludeInitials.add(distractorWords[0].word.charAt(0).toUpperCase());
+    } else if (targetWord.isContronym) {
+      excludeInitials.add(correctAntonym.charAt(0).toUpperCase());
     }
     const seed = hashString(targetWord.word, targetWord.indexInSource + 203);
     const diverse = selectDiverseDistractors(candidates, 3 - distractorWords.length, seed, excludeInitials);

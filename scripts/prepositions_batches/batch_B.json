@@ -5,7 +5,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো কিছুতে হতবুদ্ধি হওয়া বা ধাঁধায় পড়া",
     "meaningEn": "Completely puzzled or perplexed by something hard to understand.",
-    "synonyms": ["perplexed by", "puzzled by"],
+    "synonyms": [
+      "perplexed by",
+      "puzzled by"
+    ],
     "examples": [
       {
         "en": "I was totally baffled by Nina's sudden change in behaviour.",
@@ -18,7 +21,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Detectives were completely baffled _____ the mysterious disappearance.",
-      "options": ["by", "for", "of", "on"],
+      "options": [
+        "by",
+        "for",
+        "of",
+        "on"
+      ],
       "correctIndex": 0
     }
   },
@@ -28,7 +36,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো কিছুর উপর ভিত্তি স্থাপন করা",
     "meaningEn": "To use something as the foundation or starting point for an idea or plan.",
-    "synonyms": ["found on", "ground on"],
+    "synonyms": [
+      "found on",
+      "ground on"
+    ],
     "examples": [
       {
         "en": "I base my conclusions strictly on verified market research.",
@@ -41,7 +52,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Scientists base their conclusions _____ observable evidence.",
-      "options": ["with", "on", "from", "to"],
+      "options": [
+        "with",
+        "on",
+        "from",
+        "to"
+      ],
       "correctIndex": 1
     }
   },
@@ -51,7 +67,9 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো স্থান পরিদর্শন করা হয়েছে এমন বোঝাতে",
     "meaningEn": "Having visited or traveled to a place and returned.",
-    "synonyms": ["visited"],
+    "synonyms": [
+      "visited"
+    ],
     "examples": [
       {
         "en": "Have you ever been to the longest sea beach in the world?",
@@ -64,7 +82,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Have you ever been _____ the Sundarbans mangrove forest?",
-      "options": ["up", "to", "in", "on"],
+      "options": [
+        "up",
+        "to",
+        "in",
+        "on"
+      ],
       "correctIndex": 1
     }
   },
@@ -74,21 +97,31 @@
     "partOfSpeech": "verb",
     "meaningBn": "কারও নিকট অনুগ্রহ বা সাহায্য প্রার্থনা করা",
     "meaningEn": "To ask someone earnestly for a favor or pardon.",
-    "synonyms": ["request of", "entreat of"],
-    "relatedForms": ["Compare: Beg for (sth) from (sb)"],
+    "synonyms": [
+      "request of",
+      "entreat of"
+    ],
+    "relatedForms": [
+      "Compare: Beg for (sth) from (sb)"
+    ],
     "examples": [
       {
-        "en": "He begged the favour of a few minutes from the busy director.",
-        "bn": "ব্যস্ত পরিচালকের কাছ থেকে সে কয়েক মিনিট সময়ের অনুগ্রহ চাইল।"
+        "en": "He humbly begged a favour of his senior colleague.",
+        "bn": "তিনি বিনীতভাবে তাঁর জ্যেষ্ঠ সহকর্মীর কাছে একটি অনুগ্রহ প্রার্থনা করলেন।"
       },
       {
-        "en": "May I beg a small favor of you before you leave?",
+        "en": "May I beg a small favour of you before you leave?",
         "bn": "যাওয়ার আগে আমি কি আপনার কাছে একটি ছোট অনুগ্রহ চাইতে পারি?"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "He humbly begged the favour _____ me.",
-      "options": ["from", "of", "by", "to"],
+      "options": [
+        "from",
+        "of",
+        "by",
+        "to"
+      ],
       "correctIndex": 1
     }
   },
@@ -98,8 +131,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো কিছু ভিক্ষা চাওয়া বা কাতরভাবে প্রার্থনা করা",
     "meaningEn": "To ask earnestly or humbly for food, money, or mercy.",
-    "synonyms": ["plead for", "ask for"],
-    "relatedForms": ["Compare: Beg (sth) of (sb)"],
+    "synonyms": [
+      "plead for",
+      "ask for"
+    ],
+    "relatedForms": [
+      "Compare: Beg (sth) of (sb)"
+    ],
     "examples": [
       {
         "en": "The displaced family was forced to beg for food from strangers.",
@@ -112,7 +150,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The starving traveler had to beg _____ bread from door to door.",
-      "options": ["for", "of", "with", "at"],
+      "options": [
+        "for",
+        "of",
+        "with",
+        "at"
+      ],
       "correctIndex": 0
     }
   },
@@ -122,7 +165,9 @@
     "partOfSpeech": "verb",
     "meaningBn": "কারও স্বত্বাধীন বা কোনো কিছুর অংশস্বরূপ হওয়া",
     "meaningEn": "To be the property of someone or be a member/part of something.",
-    "synonyms": ["pertain to"],
+    "synonyms": [
+      "pertain to"
+    ],
     "examples": [
       {
         "en": "This is not my notebook; it belongs to a colleague of mine.",
@@ -135,17 +180,27 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "This leather briefcase belongs _____ our visiting professor.",
-      "options": ["with", "on", "to", "in"],
+      "options": [
+        "at",
+        "on",
+        "to",
+        "in"
+      ],
       "correctIndex": 2
     }
   },
   {
     "letter": "B",
-    "pattern": "Bent {{upon/on}} (doing sth)",
+    "pattern": "Bent {{upon}} (doing sth)",
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো কিছু করতে দৃঢ়সংকল্পবদ্ধ বা বদ্ধপরিকর",
     "meaningEn": "Strongly determined or resolved to do something.",
-    "synonyms": ["determined on", "resolved upon", "intent on"],
+    "synonyms": [
+      "determined on",
+      "resolved upon",
+      "intent on"
+    ],
+    "preferenceNote": "'on' is also correct. Prefer 'upon' over 'on' when both appear in options.",
     "examples": [
       {
         "en": "He was bent upon walking the entire distance on foot.",
@@ -158,7 +213,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "He is bent _____ going to the conference despite the storm.",
-      "options": ["for", "about", "upon", "at"],
+      "options": [
+        "for",
+        "on",
+        "upon",
+        "at"
+      ],
       "correctIndex": 2
     }
   },
@@ -168,7 +228,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "উইল মারফত কাউকে সম্পত্তি বা কিছু দান করা",
     "meaningEn": "To leave property or personal belongings to someone by a will.",
-    "synonyms": ["leave to", "will to"],
+    "synonyms": [
+      "leave to",
+      "will to"
+    ],
     "examples": [
       {
         "en": "The philanthropist bequeathed his entire library to the town.",
@@ -181,7 +244,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The late scholar bequeathed his rare manuscripts _____ the university.",
-      "options": ["for", "to", "at", "with"],
+      "options": [
+        "for",
+        "to",
+        "at",
+        "with"
+      ],
       "correctIndex": 1
     }
   },
@@ -191,7 +259,11 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো কিছু থেকে বঞ্চিত বা বিহীন",
     "meaningEn": "Deprived of or lacking something valuable or essential.",
-    "synonyms": ["deprived of", "devoid of", "destitute of"],
+    "synonyms": [
+      "deprived of",
+      "devoid of",
+      "destitute of"
+    ],
     "examples": [
       {
         "en": "Many remote villagers are still bereft of modern healthcare facilities.",
@@ -204,7 +276,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The villagers are bereft _____ basic modern amenities.",
-      "options": ["from", "at", "of", "for"],
+      "options": [
+        "from",
+        "at",
+        "of",
+        "for"
+      ],
       "correctIndex": 2
     }
   },
@@ -214,7 +291,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "সমস্যা বা বিপদ দ্বারা আকীর্ণ বা বেষ্টিত",
     "meaningEn": "Troubled or surrounded persistently by difficulties or dangers.",
-    "synonyms": ["plagued by", "surrounded by"],
+    "synonyms": [
+      "plagued by",
+      "surrounded by"
+    ],
     "examples": [
       {
         "en": "Our path toward reform is beset with numerous difficulties.",
@@ -227,7 +307,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Our journey through the mountains was beset _____ unforeseen hazards.",
-      "options": ["with", "under", "of", "against"],
+      "options": [
+        "with",
+        "under",
+        "of",
+        "against"
+      ],
       "correctIndex": 0
     }
   },
@@ -237,7 +322,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "সম্মানার্থে কাউকে কিছু প্রদান করা বা দেওয়া",
     "meaningEn": "To present an honor, gift, or right upon someone.",
-    "synonyms": ["confer on", "grant to"],
+    "synonyms": [
+      "confer on",
+      "grant to"
+    ],
     "examples": [
       {
         "en": "The awards will be bestowed on the top researchers tomorrow.",
@@ -250,7 +338,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The ceremonial gifts will be bestowed _____ the honored guests.",
-      "options": ["over", "at", "on", "for"],
+      "options": [
+        "over",
+        "at",
+        "on",
+        "for"
+      ],
       "correctIndex": 2
     }
   },
@@ -261,21 +354,30 @@
     "disambiguator": "prejudice or opposition",
     "meaningBn": "কারও বা কোনো কিছুর বিরুদ্ধে পক্ষপাত বা বিরূপ মনোভাব",
     "meaningEn": "An unfair prejudice or inclination against someone or something.",
-    "synonyms": ["prejudice against"],
-    "relatedForms": ["Compare: Bias towards (sb/sth)"],
+    "synonyms": [
+      "prejudice against"
+    ],
+    "relatedForms": [
+      "Compare: Bias towards (sb/sth)"
+    ],
     "examples": [
       {
         "en": "An impartial judge must never hold a bias against any party.",
         "bn": "একজন নিরপেক্ষ বিচারকের কোনো পক্ষের বিরুদ্ধে পক্ষপাত থাকা উচিত নয়।"
       },
       {
-        "en": "Journalists should guard against bias against minority viewpoints.",
-        "bn": "সাংবাদিকদের সংখ্যালঘু মতামতের বিরুদ্ধে পক্ষপাত এড়িয়ে চলা উচিত।"
+        "en": "Journalists must avoid showing any bias against minority viewpoints.",
+        "bn": "সাংবাদিকদের সংখ্যালঘু মতামতের বিরুদ্ধে কোনো পক্ষপাত দেখানো এড়িয়ে চলা উচিত।"
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "A fair recruitment board shows no bias _____ any applicant.",
-      "options": ["towards", "against", "in", "by"],
+      "sentenceWithBlank": "A fair recruitment board never allows unfair bias _____ disadvantaged applicants.",
+      "options": [
+        "from",
+        "against",
+        "in",
+        "by"
+      ],
       "correctIndex": 1
     }
   },
@@ -286,8 +388,13 @@
     "disambiguator": "favouritism or leaning",
     "meaningBn": "কারও বা কোনো কিছুর পক্ষে পক্ষপাতিত্ব বা ঝোঁক",
     "meaningEn": "A tendency or preference in favor of someone or something.",
-    "synonyms": ["partiality for", "inclination towards"],
-    "relatedForms": ["Compare: Bias against (sb/sth)"],
+    "synonyms": [
+      "partiality for",
+      "inclination towards"
+    ],
+    "relatedForms": [
+      "Compare: Bias against (sb/sth)"
+    ],
     "examples": [
       {
         "en": "I have no bias towards either candidate in this election.",
@@ -300,7 +407,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The reviewer showed a slight bias _____ traditional architecture.",
-      "options": ["towards", "from", "of", "at"],
+      "options": [
+        "towards",
+        "from",
+        "of",
+        "at"
+      ],
       "correctIndex": 0
     }
   },
@@ -310,20 +422,27 @@
     "partOfSpeech": "verb",
     "meaningBn": "কারও উপর দোষ বা দায় চাপিয়ে দেওয়া",
     "meaningEn": "To hold someone responsible for a fault, mistake, or accident.",
-    "synonyms": ["impute to"],
+    "synonyms": [
+      "impute to"
+    ],
     "examples": [
       {
         "en": "The careless driver tried to blame the accident on the pedestrian.",
         "bn": "অসতর্ক চালক দুর্ঘটনার দায় পথচারীর উপর চাপাতে চেষ্টা করেছিল।"
       },
       {
-        "en": "Do not blame your own procrastination on bad luck.",
-        "bn": "তোমার নিজের গড়িমসির দোষ দুর্ভাগ্যের ঘাড়ে চাপিও না।"
+        "en": "Do not blame your own mistake on your teammates.",
+        "bn": "তোমার নিজের ভুলের দোষ সতীর্থদের উপর চাপিও না।"
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The contractor tried to blame the delay _____ poor weather.",
-      "options": ["for", "to", "over", "on"],
+      "sentenceWithBlank": "The contractor tried to blame the delay _____ the subcontractor.",
+      "options": [
+        "for",
+        "to",
+        "over",
+        "on"
+      ],
       "correctIndex": 3
     }
   },
@@ -333,8 +452,12 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো কিছু নিয়ে সুখী বা ভাগ্যবান",
     "meaningEn": "Fortunate or happy regarding someone or something.",
-    "synonyms": ["happy with"],
-    "relatedForms": ["Compare: Blessed with (sth)"],
+    "synonyms": [
+      "happy with"
+    ],
+    "relatedForms": [
+      "Compare: Blessed with (sth)"
+    ],
     "examples": [
       {
         "en": "Tolstoy was blessed with thirteen children, though not blessed in all of them.",
@@ -347,7 +470,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "He was blessed with wealth, yet not blessed _____ peace of mind.",
-      "options": ["for", "in", "by", "on"],
+      "options": [
+        "for",
+        "in",
+        "by",
+        "on"
+      ],
       "correctIndex": 1
     }
   },
@@ -357,11 +485,16 @@
     "partOfSpeech": "adjective",
     "meaningBn": "সুস্বাস্থ্য, সন্তান বা কোনো গুণের অধিকারী হওয়া",
     "meaningEn": "Endowed with or fortunate to possess something good.",
-    "synonyms": ["endowed with", "gifted with"],
-    "relatedForms": ["Compare: Blessed in (children/sth)"],
+    "synonyms": [
+      "endowed with",
+      "gifted with"
+    ],
+    "relatedForms": [
+      "Compare: Blessed in (children/sth)"
+    ],
     "examples": [
       {
-        "en": "Boby is blessed with good health and boundless energy.",
+        "en": "Bobby is blessed with good health and boundless energy.",
         "bn": "ববি সুস্বাস্থ্য ও অসীম কর্মশক্তির অধিকারী।"
       },
       {
@@ -371,18 +504,28 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "She was blessed _____ a remarkably sharp memory.",
-      "options": ["by", "for", "in", "with"],
+      "options": [
+        "at",
+        "for",
+        "in",
+        "with"
+      ],
       "correctIndex": 3
     }
   },
   {
     "letter": "B",
-    "pattern": "Blind {{of/in}} (eye)",
+    "pattern": "Blind {{of}} (eye)",
     "partOfSpeech": "adjective",
     "meaningBn": "দৃষ্টিশক্তিতে অন্ধ (এক বা উভয় চোখে)",
     "meaningEn": "Unable to see in one or both eyes.",
-    "synonyms": ["sightless in"],
-    "relatedForms": ["Compare: Blind to (fault)"],
+    "synonyms": [
+      "sightless in"
+    ],
+    "relatedForms": [
+      "Compare: Blind to (fault)"
+    ],
+    "preferenceNote": "'in' is also correct. Prefer 'of' over 'in' when both appear in options.",
     "examples": [
       {
         "en": "The elderly beggar was blind of his left eye.",
@@ -395,7 +538,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The old man is blind _____ one eye.",
-      "options": ["of", "on", "to", "with"],
+      "options": [
+        "of",
+        "in",
+        "to",
+        "with"
+      ],
       "correctIndex": 0
     }
   },
@@ -405,21 +553,31 @@
     "partOfSpeech": "adjective",
     "meaningBn": "দোষ বা ত্রুটির প্রতি অন্ধ (দেখেও না দেখা)",
     "meaningEn": "Unwilling or unable to notice or acknowledge a fault or reality.",
-    "synonyms": ["oblivious of", "unmindful of"],
-    "relatedForms": ["Compare: Blind of/in (eye)"],
+    "synonyms": [
+      "oblivious of",
+      "unmindful of"
+    ],
+    "relatedForms": [
+      "Compare: Blind of (eye)"
+    ],
     "examples": [
       {
         "en": "She is completely blind to her husband's obvious faults.",
         "bn": "সে তার স্বামীর স্পষ্ট দোষগুলোর প্রতি একেবারেই অন্ধ।"
       },
       {
-        "en": "Doty parents are sometimes blind to their children's mistakes.",
+        "en": "Doting parents are sometimes blind to their children's mistakes.",
         "bn": "অতিরিক্ত স্নেহশীল মা-বাবা কখনো কখনো সন্তানের ভুল দেখতে পান না।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Most biased critics are blind _____ their own errors.",
-      "options": ["in", "with", "of", "to"],
+      "options": [
+        "in",
+        "with",
+        "of",
+        "to"
+      ],
       "correctIndex": 3
     }
   },
@@ -429,20 +587,27 @@
     "partOfSpeech": "verb",
     "meaningBn": "লজ্জায় লাল হওয়া বা আরক্তিম বদন হওয়া",
     "meaningEn": "To turn red in the face out of embarrassment or shyness.",
-    "synonyms": ["flush with"],
+    "synonyms": [
+      "flush with"
+    ],
     "examples": [
       {
         "en": "You should blush with shame at your own careless mistake.",
         "bn": "তোমার নিজের অসতর্ক ভুলের জন্য লজ্জায় মুখ লাল হওয়া উচিত।"
       },
       {
-        "en": "The young actor blushed with pride when the audience applauded.",
-        "bn": "দর্শকের করতালিতে তরুণ অভিনেতার মুখ গর্বে রক্তিম হয়ে উঠল।"
+        "en": "The young student blushed with embarrassment when he forgot his lines.",
+        "bn": "সংলাপ ভুলে যাওয়ায় তরুণ শিক্ষার্থীটির মুখ লজ্জায় লাল হয়ে উঠল।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "She blushed _____ shame when her falsehood was exposed.",
-      "options": ["at", "on", "upon", "with"],
+      "options": [
+        "at",
+        "on",
+        "by",
+        "with"
+      ],
       "correctIndex": 3
     }
   },
@@ -452,7 +617,11 @@
     "partOfSpeech": "verb",
     "meaningBn": "গর্ব করা, অহংকার করা বা দেমাক করা",
     "meaningEn": "To talk with excessive pride and self-satisfaction about something.",
-    "synonyms": ["brag about", "pride oneself on"],
+    "synonyms": [
+      "brag about",
+      "pride oneself on"
+    ],
+    "preferenceNote": "'about' is also correct. Prefer 'of' over 'about' when both appear in options.",
     "examples": [
       {
         "en": "A genuinely modest person never boasts of his own merit.",
@@ -465,7 +634,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Do not boast _____ your wealth or accomplishments.",
-      "options": ["with", "about", "in", "of"],
+      "options": [
+        "with",
+        "about",
+        "in",
+        "of"
+      ],
       "correctIndex": 3
     }
   },
@@ -475,7 +649,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "চুক্তি বা নিয়মে বাধ্য বা আবদ্ধ",
     "meaningEn": "Legally or morally obliged by an agreement, duty, or rule.",
-    "synonyms": ["obliged by", "constrained by"],
+    "synonyms": [
+      "obliged by",
+      "constrained by"
+    ],
     "examples": [
       {
         "en": "I was bound by contract to deliver the manuscript by Friday.",
@@ -488,7 +665,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The tenant is bound _____ the lease agreement to pay on time.",
-      "options": ["with", "by", "to", "for"],
+      "options": [
+        "with",
+        "by",
+        "to",
+        "for"
+      ],
       "correctIndex": 1
     }
   },
@@ -498,7 +680,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "বিষন্নভাবে অনবরত কোনো বিষয় নিয়ে চিন্তা করা",
     "meaningEn": "To think deeply and unhappily for a long time about something.",
-    "synonyms": ["dwell on", "ponder over"],
+    "synonyms": [
+      "dwell on",
+      "ponder over"
+    ],
     "examples": [
       {
         "en": "He sat quietly by the window brooding over whether life was fair.",
@@ -511,7 +696,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "It is unhealthy to brood _____ past failures for too long.",
-      "options": ["over", "of", "to", "for"],
+      "options": [
+        "over",
+        "of",
+        "to",
+        "for"
+      ],
       "correctIndex": 0
     }
   },
@@ -521,21 +711,30 @@
     "partOfSpeech": "verb",
     "meaningBn": "হঠাৎ কান্নায় বা হাসিতে ভেঙে পড়া",
     "meaningEn": "To suddenly begin crying, laughing, or showing strong emotion.",
-    "synonyms": ["break into"],
-    "relatedForms": ["Compare: Burst out (laughing/crying)"],
+    "synonyms": [
+      "break into"
+    ],
+    "relatedForms": [
+      "Compare: Burst out (laughing/crying)"
+    ],
     "examples": [
       {
         "en": "Upon hearing the sad news, the child suddenly burst into tears.",
         "bn": "দুঃসংবাদটি শুনেই শিশুটি হঠাৎ কান্নায় ভেঙে পড়ল।"
       },
       {
-        "en": "The dry brushwood burst into flames within seconds.",
-        "bn": "শুকনো ঝোপঝাড়ে কয়েক সেকেন্ডের মধ্যেই দাউদাউ করে আগুন ধরে গেল।"
+        "en": "The whole room suddenly burst into laughter at the funny story.",
+        "bn": "মজাদার গল্পটি শুনে পুরো কক্ষ হঠাৎ হাসিতে ভেঙে পড়ল।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Suddenly she burst _____ tears after reading the letter.",
-      "options": ["into", "of", "with", "on"],
+      "options": [
+        "into",
+        "of",
+        "with",
+        "on"
+      ],
       "correctIndex": 0
     }
   },
@@ -546,7 +745,9 @@
     "meaningBn": "হঠাৎ হাসিতে বা কান্নায় ফেটে পড়া",
     "meaningEn": "To suddenly start laughing or crying loudly.",
     "synonyms": [],
-    "relatedForms": ["Compare: Burst into (tears/laughter)"],
+    "relatedForms": [
+      "Compare: Burst into (tears/laughter)"
+    ],
     "examples": [
       {
         "en": "The entire classroom burst out laughing at the witty remark.",
@@ -559,7 +760,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Everybody burst _____ laughing when the comedian entered.",
-      "options": ["into", "out", "over", "up"],
+      "options": [
+        "into",
+        "out",
+        "over",
+        "up"
+      ],
       "correctIndex": 1
     }
   }

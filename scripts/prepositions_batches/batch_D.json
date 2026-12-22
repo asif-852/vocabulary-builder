@@ -60,8 +60,8 @@
         "bn": "সাহায্যের জন্য আমাদের বারবার অনুরোধেও সে কর্ণপাত করেনি।"
       },
       {
-        "en": "Do not turn deaf to constructive advice from experienced mentors.",
-        "bn": "অভিজ্ঞ পরামর্শদাতাদের গঠনমূলক উপদেশের প্রতি উদাসীন থেকো না।"
+        "en": "Never be deaf to constructive advice from experienced mentors.",
+        "bn": "অভিজ্ঞ পরামর্শদাতাদের গঠনমূলক উপদেশের প্রতি কখনো উদাসীন থেকো না।"
       }
     ],
     "sentenceCompletion": {
@@ -136,7 +136,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "He is completely dedicated _____ his teaching profession.",
+      "sentenceWithBlank": "He dedicated his entire career _____ rural public health.",
       "options": ["at", "to", "for", "with"],
       "correctIndex": 1
     }
@@ -300,7 +300,7 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Can you describe the incident _____ the investigating officer?",
-      "options": ["into", "to", "for", "about"],
+      "options": ["into", "to", "at", "on"],
       "correctIndex": 1
     }
   },
@@ -388,8 +388,8 @@
         "bn": "আচরণবিধি থেকে যেকোনো ইচ্ছাকৃত বিচ্যুতির জন্য শাস্তি দেওয়া হবে।"
       },
       {
-        "en": "Slight deviation from the recipe can change the texture of the bread.",
-        "bn": "রেসিপি থেকে সামান্য বিচ্যুতি পাউরুটির গঠন বদলে দিতে পারে।"
+        "en": "Even a slight deviation from the recipe can change the texture of the bread.",
+        "bn": "রেসিপি থেকে সামান্য বিচ্যুতিও পাউরুটির গঠন বদলে দিতে পারে।"
       }
     ],
     "sentenceCompletion": {
@@ -439,7 +439,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "She devotes two hours every morning _____ practicing violin.",
+      "sentenceWithBlank": "She devotes two hours every morning _____ practicing the violin.",
       "options": ["in", "of", "about", "to"],
       "correctIndex": 3
     }
@@ -553,7 +553,7 @@
         "bn": "পুরোনো অভ্যাস রাতারাতি ভেঙে ফেলা বেশ কঠিন।"
       },
       {
-        "en": "The tiny handwriting at the margin was difficult to decipher.",
+        "en": "The tiny handwriting in the margin was difficult to decipher.",
         "bn": "মার্জিনের ক্ষুদ্র হাতের লেখাটি পাঠোদ্ধার করা কঠিন ছিল।"
       }
     ],
@@ -688,7 +688,7 @@
     "synonyms": ["distance from", "detach from"],
     "examples": [
       {
-        "en": "He tried to dissociate himself from the controversial remark he made.",
+        "en": "He tried to dissociate himself from the controversial remark he had made.",
         "bn": "তিনি আগে যে বিতর্কিত মন্তব্য করেছিলেন তা থেকে নিজেকে আলাদা করতে চেয়েছিলেন।"
       },
       {

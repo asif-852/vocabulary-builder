@@ -5,8 +5,12 @@
     "partOfSpeech": "verb",
     "meaningBn": "উদ্বিগ্ন হওয়া, গুরুত্ব দেওয়া বা পরোয়া করা",
     "meaningEn": "To feel concern, interest, or worry about someone or something.",
-    "synonyms": ["be concerned about"],
-    "relatedForms": ["Compare: Care for (sb/sth)"],
+    "synonyms": [
+      "be concerned about"
+    ],
+    "relatedForms": [
+      "Compare: Care for (sb/sth)"
+    ],
     "examples": [
       {
         "en": "I don't care about trivial rumours or idle gossip.",
@@ -19,7 +23,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Don't you care _____ your country's future?",
-      "options": ["for", "of", "about", "at"],
+      "options": [
+        "for",
+        "of",
+        "about",
+        "at"
+      ],
       "correctIndex": 2
     }
   },
@@ -29,8 +38,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "যত্ন নেওয়া, দেখাশোনা করা বা পছন্দ করা",
     "meaningEn": "To look after someone or to feel fondness for something.",
-    "synonyms": ["look after", "tend to"],
-    "relatedForms": ["Compare: Care about (sth)"],
+    "synonyms": [
+      "look after",
+      "tend to"
+    ],
+    "relatedForms": [
+      "Compare: Care about (sth)"
+    ],
     "examples": [
       {
         "en": "Nurses stayed overnight to care for the recovering patients.",
@@ -43,7 +57,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Volunteers helped care _____ the elderly residents after the storm.",
-      "options": ["of", "for", "on", "at"],
+      "options": [
+        "of",
+        "for",
+        "on",
+        "at"
+      ],
       "correctIndex": 1
     }
   },
@@ -53,8 +72,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো কিছু আঁকড়ে ধরতে চেষ্টা করা",
     "meaningEn": "To try eagerly to seize or hold onto something.",
-    "synonyms": ["grasp at", "snatch at"],
-    "relatedForms": ["Compare: Catch (sb) by (the ear/hand)"],
+    "synonyms": [
+      "grasp at",
+      "snatch at"
+    ],
+    "relatedForms": [
+      "Compare: Catch (sb) by (the ear/hand)"
+    ],
     "examples": [
       {
         "en": "A drowning man catches at a straw in desperation.",
@@ -67,7 +91,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "A drowning man catches _____ a straw.",
-      "options": ["with", "at", "of", "on"],
+      "options": [
+        "with",
+        "at",
+        "of",
+        "on"
+      ],
       "correctIndex": 1
     }
   },
@@ -77,21 +106,31 @@
     "partOfSpeech": "verb",
     "meaningBn": "হাত, কান বা কোনো অংশ চেপে ধরা",
     "meaningEn": "To take hold of someone firmly by a specific part.",
-    "synonyms": ["seize by", "grab by"],
-    "relatedForms": ["Compare: Catch at (sb/sth)"],
+    "synonyms": [
+      "seize by",
+      "grab by"
+    ],
+    "relatedForms": [
+      "Compare: Catch at (sb/sth)"
+    ],
     "examples": [
       {
         "en": "I caught the child by the hand before he stepped onto the busy road.",
         "bn": "ব্যস্ত রাস্তায় পা রাখার আগেই আমি শিশুটির হাত চেপে ধরলাম।"
       },
       {
-        "en": "The goalkeeper caught the ball cleanly by the seams.",
-        "bn": "গোলরক্ষক সেলাই বরাবর বলটি ঠিকমতো ধরে ফেললেন।"
+        "en": "His uncle playfully caught the boy by the ear for hiding his glasses.",
+        "bn": "চশমা লুকিয়ে রাখার জন্য চাচা মজা করে ছেলেটির কান চেপে ধরলেন।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "I caught the little boy _____ the hand as he crossed the street.",
-      "options": ["by", "with", "in", "of"],
+      "options": [
+        "by",
+        "with",
+        "in",
+        "of"
+      ],
       "correctIndex": 0
     }
   },
@@ -101,8 +140,13 @@
     "partOfSpeech": "noun",
     "meaningBn": "দুশ্চিন্তা বা অভিযোগের ন্যায্য ভিত্তি বা উপযুক্ত কারণ",
     "meaningEn": "A valid reason or justification for feeling an emotion or taking action.",
-    "synonyms": ["grounds for", "reason for"],
-    "relatedForms": ["Compare: Cause of (preceding event)"],
+    "synonyms": [
+      "grounds for",
+      "reason for"
+    ],
+    "relatedForms": [
+      "Compare: Cause of (preceding event)"
+    ],
     "examples": [
       {
         "en": "The doctor assured us there is no cause for undue anxiety.",
@@ -115,7 +159,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "I see no cause _____ anxiety regarding the test results.",
-      "options": ["of", "to", "for", "against"],
+      "options": [
+        "of",
+        "to",
+        "for",
+        "against"
+      ],
       "correctIndex": 2
     }
   },
@@ -125,8 +174,13 @@
     "partOfSpeech": "noun",
     "meaningBn": "কোনো পূর্ববর্তী বা ঘটে যাওয়া ঘটনার মূল কারণ",
     "meaningEn": "The factor or event that directly produces a specific result.",
-    "synonyms": ["source of", "origin of"],
-    "relatedForms": ["Compare: Cause for (anxiety/complaint)"],
+    "synonyms": [
+      "source of",
+      "origin of"
+    ],
+    "relatedForms": [
+      "Compare: Cause for (anxiety/complaint)"
+    ],
     "examples": [
       {
         "en": "Darkness was the main cause of his losing his way in the forest.",
@@ -139,7 +193,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Carelessness was the primary cause _____ his repeated failures.",
-      "options": ["for", "of", "with", "to"],
+      "options": [
+        "for",
+        "of",
+        "with",
+        "to"
+      ],
       "correctIndex": 1
     }
   },
@@ -149,7 +208,10 @@
     "partOfSpeech": "noun",
     "meaningBn": "রহস্য সমাধানের যোগসূত্র বা সূত্র",
     "meaningEn": "A piece of evidence or hint that helps solve a problem or mystery.",
-    "synonyms": ["key to", "hint to"],
+    "synonyms": [
+      "key to",
+      "hint to"
+    ],
     "examples": [
       {
         "en": "The detective finally found a crucial clue to the mystery.",
@@ -157,12 +219,17 @@
       },
       {
         "en": "Fossils offer an important clue to ancient climate patterns.",
-        "bn": "জীবাশ্ম প্রাচীন জলবায়ু পরিবর্তনের গুরুত্বপূর্ণ ধারণা দেয়।"
+        "bn": "জীবাশ্ম প্রাচীন জলবায়ুর ধরন বোঝার গুরুত্বপূর্ণ সূত্র দেয়।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Scientists discovered a new clue _____ the origin of the disease.",
-      "options": ["of", "to", "on", "about"],
+      "options": [
+        "of",
+        "to",
+        "on",
+        "in"
+      ],
       "correctIndex": 1
     }
   },
@@ -172,7 +239,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো কিছুর সাথে মিলে যাওয়া বা একই সময়ে ঘটা",
     "meaningEn": "To agree in opinion or happen at the same time as something else.",
-    "synonyms": ["accord with", "correspond with"],
+    "synonyms": [
+      "accord with",
+      "correspond with"
+    ],
     "examples": [
       {
         "en": "His views on economic reform do not coincide with mine.",
@@ -185,7 +255,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "His statement coincides completely _____ mine.",
-      "options": ["to", "on", "for", "with"],
+      "options": [
+        "to",
+        "on",
+        "for",
+        "with"
+      ],
       "correctIndex": 3
     }
   },
@@ -195,7 +270,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো স্থানে আসা, দেখা করা বা কোনো কিছু সংগ্রহ করা",
     "meaningEn": "To visit briefly or to obtain/acquire something.",
-    "synonyms": ["drop by", "obtain"],
+    "synonyms": [
+      "drop by",
+      "obtain"
+    ],
     "examples": [
       {
         "en": "Please come by my office tomorrow afternoon to collect the forms.",
@@ -208,7 +286,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Please come _____ my office whenever you are free this week.",
-      "options": ["by", "at", "on", "into"],
+      "options": [
+        "by",
+        "at",
+        "on",
+        "of"
+      ],
       "correctIndex": 0
     }
   },
@@ -218,7 +301,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো কিছু দিয়ে শুরু বা আরম্ভ করা",
     "meaningEn": "To begin or start an event or speech with something.",
-    "synonyms": ["begin with", "open with"],
+    "synonyms": [
+      "begin with",
+      "open with"
+    ],
     "examples": [
       {
         "en": "She commenced her keynote speech with a short prayer.",
@@ -231,7 +317,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The speaker commenced her address _____ a brief anecdote.",
-      "options": ["upon", "into", "with", "to"],
+      "options": [
+        "upon",
+        "into",
+        "with",
+        "to"
+      ],
       "correctIndex": 2
     }
   },
@@ -241,7 +332,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো কিছুর সমপরিমাণ বা সামঞ্জস্যপূর্ণ",
     "meaningEn": "Corresponding in size, degree, or proportion to something.",
-    "synonyms": ["proportionate to", "equivalent to"],
+    "synonyms": [
+      "proportionate to",
+      "equivalent to"
+    ],
     "examples": [
       {
         "en": "Your salary should be commensurate with your responsibilities.",
@@ -254,7 +348,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The compensation offered was not commensurate _____ the work done.",
-      "options": ["to", "for", "at", "with"],
+      "options": [
+        "to",
+        "for",
+        "at",
+        "with"
+      ],
       "correctIndex": 3
     }
   },
@@ -264,20 +363,27 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো বিষয়ের উপর মন্তব্য বা পর্যালোচনা করা",
     "meaningEn": "To express an opinion or remark about a subject or report.",
-    "synonyms": ["remark on"],
+    "synonyms": [
+      "remark on"
+    ],
     "examples": [
       {
         "en": "The expert was invited to comment on the environmental report.",
         "bn": "পরিবেশ বিষয়ক প্রতিবেদনটির উপর মন্তব্য করার জন্য বিশেষজ্ঞকে আমন্ত্রণ জানানো হয়েছিল।"
       },
       {
-        "en": "I have no further comment on this sensitive subject.",
-        "bn": "এই সংবেদনশীল বিষয়ে আমার আর কোনো মন্তব্য নেই।"
+        "en": "The spokesperson refused to comment on the confidential negotiations.",
+        "bn": "মুখপাত্র গোপন আলোচনাটি নিয়ে মন্তব্য করতে অস্বীকৃতি জানান।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The analyst declined to comment _____ the leaked document.",
-      "options": ["about", "for", "on", "with"],
+      "options": [
+        "about",
+        "for",
+        "on",
+        "with"
+      ],
       "correctIndex": 2
     }
   },
@@ -287,7 +393,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো নীতি বা কাজে অঙ্গীকারবদ্ধ ও প্রতিশ্রুতিবদ্ধ",
     "meaningEn": "Dedicated and firmly pledged to a cause, policy, or action.",
-    "synonyms": ["dedicated to", "devoted to"],
+    "synonyms": [
+      "dedicated to",
+      "devoted to"
+    ],
     "examples": [
       {
         "en": "Our country is committed to a policy of peaceful coexistence.",
@@ -300,7 +409,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The organization is committed _____ promoting clean energy.",
-      "options": ["with", "for", "to", "by"],
+      "options": [
+        "with",
+        "for",
+        "to",
+        "by"
+      ],
       "correctIndex": 2
     }
   },
@@ -310,8 +424,12 @@
     "partOfSpeech": "verb",
     "meaningBn": "ভিন্ন বা অসম বস্তুর মধ্যে সাদৃশ্য বোঝাতে তুলনা করা",
     "meaningEn": "To liken one thing to a completely different kind of thing.",
-    "synonyms": ["liken to"],
-    "relatedForms": ["Compare: Compare with (similar things)"],
+    "synonyms": [
+      "liken to"
+    ],
+    "relatedForms": [
+      "Compare: Compare with (similar things)"
+    ],
     "examples": [
       {
         "en": "Poets often compare human life to a fleeting blossom.",
@@ -324,7 +442,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Knowledge is often compared _____ a guiding light.",
-      "options": ["with", "to", "of", "by"],
+      "options": [
+        "with",
+        "to",
+        "of",
+        "by"
+      ],
       "correctIndex": 1
     }
   },
@@ -334,8 +457,12 @@
     "partOfSpeech": "verb",
     "meaningBn": "একই জাতীয় দুটি জিনিস বা ব্যক্তির তুলনা করা",
     "meaningEn": "To examine similarities and differences between things of the same kind.",
-    "synonyms": ["contrast with"],
-    "relatedForms": ["Compare: Compare to (dissimilar things)"],
+    "synonyms": [
+      "contrast with"
+    ],
+    "relatedForms": [
+      "Compare: Compare to (dissimilar things)"
+    ],
     "examples": [
       {
         "en": "Nazrul is frequently compared with Shelley for his fiery spirit.",
@@ -348,7 +475,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Shelley can rightly be compared _____ Nazrul in poetic passion.",
-      "options": ["to", "with", "at", "upon"],
+      "options": [
+        "to",
+        "with",
+        "at",
+        "upon"
+      ],
       "correctIndex": 1
     }
   },
@@ -358,7 +490,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো কিছুর সাথে সামঞ্জস্যপূর্ণ বা সংগতিপূর্ণ",
     "meaningEn": "Able to exist, work, or fit together harmoniously without conflict.",
-    "synonyms": ["consistent with", "in harmony with"],
+    "synonyms": [
+      "consistent with",
+      "in harmony with"
+    ],
     "examples": [
       {
         "en": "You should drive at a speed compatible with road safety.",
@@ -371,7 +506,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Your hasty comment was not compatible _____ your official role.",
-      "options": ["with", "at", "to", "for"],
+      "options": [
+        "with",
+        "at",
+        "to",
+        "for"
+      ],
       "correctIndex": 0
     }
   },
@@ -381,7 +521,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "ক্ষতির জন্য ক্ষতিপূরণ করা বা দেওয়া",
     "meaningEn": "To pay or make up for a loss, injury, or damage.",
-    "synonyms": ["make up for", "reimburse for"],
+    "synonyms": [
+      "make up for",
+      "reimburse for"
+    ],
     "examples": [
       {
         "en": "The bank promised to compensate the customer for his financial loss.",
@@ -394,7 +537,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "If you suffer any damage, the insurer will compensate you _____ it.",
-      "options": ["to", "against", "with", "for"],
+      "options": [
+        "to",
+        "against",
+        "with",
+        "for"
+      ],
       "correctIndex": 3
     }
   },
@@ -404,7 +552,11 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো পদ বা কাজের জন্য উপযুক্ত ও যোগ্য",
     "meaningEn": "Having the necessary skill, knowledge, or qualification for a role.",
-    "synonyms": ["fit for", "qualified for", "suitable for"],
+    "synonyms": [
+      "fit for",
+      "qualified for",
+      "suitable for"
+    ],
     "examples": [
       {
         "en": "Every applicant must prove they are competent for the engineering post.",
@@ -417,18 +569,28 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The selection panel found him fully competent _____ the senior post.",
-      "options": ["with", "in", "to", "for"],
+      "options": [
+        "with",
+        "in",
+        "to",
+        "for"
+      ],
       "correctIndex": 3
     }
   },
   {
     "letter": "C",
-    "pattern": "Complain {{of/about}} (sth)",
+    "pattern": "Complain {{of}} (sth)",
     "partOfSpeech": "verb",
     "meaningBn": "কোনো অসুবিধা, ব্যথা বা আচরণ সম্পর্কে অভিযোগ করা",
     "meaningEn": "To express dissatisfaction, pain, or annoyance about something.",
-    "synonyms": ["grumble about"],
-    "relatedForms": ["Compare: Complain to (sb)"],
+    "synonyms": [
+      "grumble about"
+    ],
+    "relatedForms": [
+      "Compare: Complain to (sb)"
+    ],
+    "preferenceNote": "'about' is also correct. Prefer 'of' over 'about' when both appear in options.",
     "examples": [
       {
         "en": "He complained to the teacher of a severe headache.",
@@ -441,7 +603,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "He often complains _____ chronic pain in his knee.",
-      "options": ["for", "against", "of", "at"],
+      "options": [
+        "for",
+        "about",
+        "of",
+        "at"
+      ],
       "correctIndex": 2
     }
   },
@@ -451,8 +618,12 @@
     "partOfSpeech": "verb",
     "meaningBn": "কারও কাছে নালিশ বা অভিযোগ জানানো",
     "meaningEn": "To report a grievance or dissatisfaction to someone in authority.",
-    "synonyms": ["report to"],
-    "relatedForms": ["Compare: Complain of/about (sth)"],
+    "synonyms": [
+      "report to"
+    ],
+    "relatedForms": [
+      "Compare: Complain of (sth)"
+    ],
     "examples": [
       {
         "en": "He complained to me about the rude service at the counter.",
@@ -465,7 +636,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The passengers complained _____ the stationmaster about the delay.",
-      "options": ["to", "of", "for", "with"],
+      "options": [
+        "to",
+        "of",
+        "for",
+        "with"
+      ],
       "correctIndex": 0
     }
   },
@@ -475,11 +651,15 @@
     "partOfSpeech": "verb",
     "meaningBn": "অনুরোধ বা নিয়ম মেনে নেওয়া বা সম্মত হওয়া",
     "meaningEn": "To act in accordance with a request, order, or regulation.",
-    "synonyms": ["abide by", "obey", "conform to"],
+    "synonyms": [
+      "abide by",
+      "obey",
+      "conform to"
+    ],
     "examples": [
       {
         "en": "Safety measures in factories must fully comply with labor standards.",
-        "bn": "কারখানার নিরাপত্তা ব্যবস্থাগুলো অবশ্যই শ্রম মানদণ্ডের সাথে সামঞ্জস্যপূর্ণ হতে হবে।"
+        "bn": "কারখানার নিরাপত্তা ব্যবস্থাগুলোকে অবশ্যই শ্রম মানদণ্ড মেনে চলতে হবে।"
       },
       {
         "en": "He readily complied with my request for extra reference books.",
@@ -488,7 +668,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "We regret that we cannot comply _____ your unusual request.",
-      "options": ["at", "on", "with", "in"],
+      "options": [
+        "at",
+        "on",
+        "with",
+        "in"
+      ],
       "correctIndex": 2
     }
   },
@@ -498,7 +683,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো কিছু চিন্তা করা, ধারণা করা বা কল্পনা করা",
     "meaningEn": "To imagine, understand, or form a mental idea of something.",
-    "synonyms": ["imagine", "envisage"],
+    "synonyms": [
+      "imagine",
+      "envisage"
+    ],
     "examples": [
       {
         "en": "I cannot conceive of such deliberate cruelty toward innocent animals.",
@@ -511,7 +699,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "It is hard to conceive _____ a world without clean drinking water.",
-      "options": ["to", "for", "of", "from"],
+      "options": [
+        "to",
+        "for",
+        "of",
+        "from"
+      ],
       "correctIndex": 2
     }
   },
@@ -521,7 +714,9 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো কাজে বা বিষয়ে গভীর মনোযোগ দেওয়া",
     "meaningEn": "To focus all one's attention or mental effort on something.",
-    "synonyms": ["focus on"],
+    "synonyms": [
+      "focus on"
+    ],
     "examples": [
       {
         "en": "It is so noisy outside that I cannot concentrate on my homework.",
@@ -534,7 +729,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "I find it difficult to concentrate _____ my studies in a noisy room.",
-      "options": ["in", "into", "at", "on"],
+      "options": [
+        "in",
+        "into",
+        "at",
+        "on"
+      ],
       "correctIndex": 3
     }
   },
@@ -544,8 +744,13 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো বিষয় বা ব্যক্তির কল্যাণ নিয়ে উদ্বিগ্ন",
     "meaningEn": "Worried, anxious, or caring about someone's safety or welfare.",
-    "synonyms": ["anxious about", "worried about"],
-    "relatedForms": ["Compare: Concerned in (a plot)"],
+    "synonyms": [
+      "anxious about",
+      "worried about"
+    ],
+    "relatedForms": [
+      "Compare: Concerned in (a plot)"
+    ],
     "examples": [
       {
         "en": "He was deeply concerned for his elderly father's welfare.",
@@ -558,7 +763,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Parents are always concerned _____ their children's well-being.",
-      "options": ["to", "in", "with", "for"],
+      "options": [
+        "to",
+        "in",
+        "of",
+        "for"
+      ],
       "correctIndex": 3
     }
   },
@@ -568,8 +778,13 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো ষড়যন্ত্র বা কর্মকাণ্ডে জড়িত বা সংশ্লিষ্ট",
     "meaningEn": "Involved or implicated in an affair, plot, or undertaking.",
-    "synonyms": ["involved in", "implicated in"],
-    "relatedForms": ["Compare: Concerned for/about (sth)"],
+    "synonyms": [
+      "involved in",
+      "implicated in"
+    ],
+    "relatedForms": [
+      "Compare: Concerned for/about (sth)"
+    ],
     "examples": [
       {
         "en": "Eight men were allegedly concerned in the smuggling plot.",
@@ -582,7 +797,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Nine suspects were concerned _____ the fraudulent plot.",
-      "options": ["at", "with", "in", "for"],
+      "options": [
+        "at",
+        "with",
+        "in",
+        "for"
+      ],
       "correctIndex": 2
     }
   },
@@ -592,8 +812,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো সিদ্ধান্ত বা প্রস্তাবে একমত হওয়া",
     "meaningEn": "To agree with a decision, verdict, or plan.",
-    "synonyms": ["agree to"],
-    "relatedForms": ["Compare: Concur with (person)", "Concur on (point)"],
+    "synonyms": [
+      "agree to"
+    ],
+    "relatedForms": [
+      "Compare: Concur with (person)",
+      "Concur on (point)"
+    ],
     "examples": [
       {
         "en": "The senior judges concurred in the appellate court's verdict.",
@@ -606,7 +831,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "All five judges concurred _____ the landmark decision.",
-      "options": ["in", "with", "by", "against"],
+      "options": [
+        "in",
+        "to",
+        "by",
+        "against"
+      ],
       "correctIndex": 0
     }
   },
@@ -616,8 +846,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো নির্দিষ্ট বিষয়ে একমত হওয়া",
     "meaningEn": "To be in agreement regarding a particular point or issue.",
-    "synonyms": ["agree on"],
-    "relatedForms": ["Compare: Concur with (person)", "Concur in (decision)"],
+    "synonyms": [
+      "agree on"
+    ],
+    "relatedForms": [
+      "Compare: Concur with (person)",
+      "Concur in (decision)"
+    ],
     "examples": [
       {
         "en": "Both researchers concur on that fundamental point.",
@@ -630,7 +865,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "I do not concur with you _____ that particular point.",
-      "options": ["in", "on", "of", "by"],
+      "options": [
+        "in",
+        "on",
+        "of",
+        "by"
+      ],
       "correctIndex": 1
     }
   },
@@ -640,8 +880,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো ব্যক্তির সাথে একমত হওয়া",
     "meaningEn": "To agree with another person in opinion or judgment.",
-    "synonyms": ["agree with"],
-    "relatedForms": ["Compare: Concur in (decision)", "Concur on (point)"],
+    "synonyms": [
+      "agree with"
+    ],
+    "relatedForms": [
+      "Compare: Concur in (decision)",
+      "Concur on (point)"
+    ],
     "examples": [
       {
         "en": "I fully concur with you on your thoughtful decision.",
@@ -654,7 +899,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "I concur _____ you on the need for stricter deadlines.",
-      "options": ["to", "by", "with", "upon"],
+      "options": [
+        "to",
+        "by",
+        "with",
+        "upon"
+      ],
       "correctIndex": 2
     }
   },
@@ -664,11 +914,15 @@
     "partOfSpeech": "verb",
     "meaningBn": "কারও ক্ষতি বা শোকের ঘটনায় সমবেদনা জানানো",
     "meaningEn": "To express sympathy regarding someone's bereavement or loss.",
-    "synonyms": ["sympathize over"],
-    "relatedForms": ["Compare: Condole with (sb)"],
+    "synonyms": [
+      "sympathize over"
+    ],
+    "relatedForms": [
+      "Compare: Condole with (sb)"
+    ],
     "examples": [
       {
-        "en": "Neighbors gathered to condole on his sudden bereavement.",
+        "en": "Neighbors gathered to condole with him on his sudden bereavement.",
         "bn": "তাঁর আকস্মিক শোকে সমবেদনা জানাতে প্রতিবেশীরা সমবেত হয়েছিলেন।"
       },
       {
@@ -678,7 +932,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "We visited the family to condole with them _____ their great loss.",
-      "options": ["about", "at", "on", "for"],
+      "options": [
+        "about",
+        "at",
+        "on",
+        "for"
+      ],
       "correctIndex": 2
     }
   },
@@ -688,8 +947,12 @@
     "partOfSpeech": "verb",
     "meaningBn": "শোকাহত ব্যক্তির প্রতি সমবেদনা বা শোক প্রকাশ করা",
     "meaningEn": "To express personal sympathy to someone experiencing grief.",
-    "synonyms": ["sympathize with"],
-    "relatedForms": ["Compare: Condole on (one's loss)"],
+    "synonyms": [
+      "sympathize with"
+    ],
+    "relatedForms": [
+      "Compare: Condole on (one's loss)"
+    ],
     "examples": [
       {
         "en": "Colleagues came by to condole with him after the funeral.",
@@ -702,7 +965,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "All of us came to condole _____ him in his hour of grief.",
-      "options": ["against", "with", "for", "upon"],
+      "options": [
+        "against",
+        "with",
+        "for",
+        "upon"
+      ],
       "correctIndex": 1
     }
   },
@@ -712,7 +980,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো অপরাধ বা ভুল স্বীকার করা",
     "meaningEn": "To admit openly that one has committed a fault or crime.",
-    "synonyms": ["admit to", "own up to"],
+    "synonyms": [
+      "admit to",
+      "own up to"
+    ],
     "examples": [
       {
         "en": "During questioning, the suspect confessed to his guilt.",
@@ -725,7 +996,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "He finally confessed _____ his part in the wrongdoing.",
-      "options": ["at", "to", "with", "for"],
+      "options": [
+        "at",
+        "to",
+        "with",
+        "for"
+      ],
       "correctIndex": 1
     }
   },
@@ -735,21 +1011,31 @@
     "partOfSpeech": "verb",
     "meaningBn": "কারও উপর বিশ্বাস বা আস্থা রাখা",
     "meaningEn": "To trust someone enough to share private thoughts or rely on them.",
-    "synonyms": ["trust in", "rely on"],
-    "relatedForms": ["Compare: Confide (sth) to (sb)"],
+    "synonyms": [
+      "trust in",
+      "rely on"
+    ],
+    "relatedForms": [
+      "Compare: Confide (sth) to (sb)"
+    ],
     "examples": [
       {
         "en": "I always confide in my elder sister whenever I face a dilemma.",
         "bn": "যখনই আমি কোনো দ্বিধায় পড়ি, সব সময় বড় বোনের উপর ভরসা করি।"
       },
       {
-        "en": "True friends are those in whom you can safely confide.",
-        "bn": "প্রকৃত বন্ধু তারাই যাদের উপর আপনি নিশ্চিন্তে আস্থা রাখতে পারেন।"
+        "en": "Students often confide in a trusted teacher when facing personal troubles.",
+        "bn": "ব্যক্তিগত সমস্যায় পড়লে শিক্ষার্থীরা প্রায়ই একজন বিশ্বস্ত শিক্ষকের উপর আস্থা রাখে।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "She knows she can always confide _____ her closest friend.",
-      "options": ["in", "at", "on", "to"],
+      "options": [
+        "in",
+        "at",
+        "on",
+        "to"
+      ],
       "correctIndex": 0
     }
   },
@@ -759,8 +1045,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "কাউকে বিশ্বাস করে গোপন কোনো কথা বলা বা অর্পণ করা",
     "meaningEn": "To tell a secret or entrust something private to someone.",
-    "synonyms": ["entrust to", "disclose to"],
-    "relatedForms": ["Compare: Confide in (sb)"],
+    "synonyms": [
+      "entrust to",
+      "disclose to"
+    ],
+    "relatedForms": [
+      "Compare: Confide in (sb)"
+    ],
     "examples": [
       {
         "en": "I confided the secret plan to him because I trusted his discretion.",
@@ -773,7 +1064,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "He confided the whole story _____ his trusted mentor.",
-      "options": ["with", "to", "on", "in"],
+      "options": [
+        "with",
+        "to",
+        "on",
+        "in"
+      ],
       "correctIndex": 1
     }
   },
@@ -783,8 +1079,13 @@
     "partOfSpeech": "noun",
     "meaningBn": "কারও বা কোনো কিছুর উপর আত্মবিশ্বাস বা আস্থা",
     "meaningEn": "Firm trust or faith in someone's ability or reliability.",
-    "synonyms": ["trust in", "faith in"],
-    "relatedForms": ["Compare: Confident of (sth)"],
+    "synonyms": [
+      "trust in",
+      "faith in"
+    ],
+    "relatedForms": [
+      "Compare: Confident of (sth)"
+    ],
     "examples": [
       {
         "en": "The manager has complete confidence in his senior assistant.",
@@ -797,7 +1098,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "I have full confidence _____ my team's ability to deliver.",
-      "options": ["to", "in", "of", "off"],
+      "options": [
+        "to",
+        "in",
+        "of",
+        "off"
+      ],
       "correctIndex": 1
     }
   },
@@ -807,8 +1113,14 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো সাফল্য বা ফলাফলের বিষয়ে আত্মবিশ্বাসী ও নিশ্চিত",
     "meaningEn": "Feeling certain and assured about achieving something.",
-    "synonyms": ["hopeful of", "sanguine of", "sure of"],
-    "relatedForms": ["Compare: Confidence in (sb/sth)"],
+    "synonyms": [
+      "hopeful of",
+      "sanguine of",
+      "sure of"
+    ],
+    "relatedForms": [
+      "Compare: Confidence in (sb/sth)"
+    ],
     "examples": [
       {
         "en": "After months of disciplined practice, he is confident of success.",
@@ -821,7 +1133,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "She is confident _____ winning the scholarship this year.",
-      "options": ["of", "by", "in", "for"],
+      "options": [
+        "of",
+        "by",
+        "in",
+        "for"
+      ],
       "correctIndex": 0
     }
   },
@@ -831,8 +1148,13 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কারাগারে বা বদ্ধ স্থানে আটকে রাখা",
     "meaningEn": "Kept shut up or imprisoned inside a building or cell.",
-    "synonyms": ["imprisoned in", "locked in"],
-    "relatedForms": ["Compare: Confined to (bed)"],
+    "synonyms": [
+      "imprisoned in",
+      "locked in"
+    ],
+    "relatedForms": [
+      "Compare: Confined to (bed)"
+    ],
     "examples": [
       {
         "en": "The captured rebel was confined in a high-security prison.",
@@ -845,7 +1167,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The convicted thief was confined _____ prison for three years.",
-      "options": ["on", "with", "in", "to"],
+      "options": [
+        "on",
+        "with",
+        "in",
+        "to"
+      ],
       "correctIndex": 2
     }
   },
@@ -855,8 +1182,13 @@
     "partOfSpeech": "adjective",
     "meaningBn": "অসুস্থতার কারণে শয্যাগত বা সীমাবদ্ধ থাকা",
     "meaningEn": "Restricted to a bed, room, or narrow area because of illness or limits.",
-    "synonyms": ["restricted to", "limited to"],
-    "relatedForms": ["Compare: Confined in (prison)"],
+    "synonyms": [
+      "restricted to",
+      "limited to"
+    ],
+    "relatedForms": [
+      "Compare: Confined in (prison)"
+    ],
     "examples": [
       {
         "en": "Owing to high fever, the patient was confined to bed for a week.",
@@ -869,7 +1201,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Karim has been confined _____ bed since Monday due to illness.",
-      "options": ["on", "with", "to", "in"],
+      "options": [
+        "on",
+        "with",
+        "to",
+        "in"
+      ],
       "correctIndex": 2
     }
   },
@@ -879,8 +1216,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "নিয়ম, মানদণ্ড বা রীতি মেনে চলা ও সংগতিপূর্ণ হওয়া",
     "meaningEn": "To obey or match established rules, standards, or practices.",
-    "synonyms": ["comply with", "accord with"],
-    "relatedForms": ["Compare: Conform with (sb)"],
+    "synonyms": [
+      "comply with",
+      "accord with"
+    ],
+    "relatedForms": [
+      "Compare: Conform with (sb)"
+    ],
     "examples": [
       {
         "en": "A formal style of reporting must conform to prevailing practice.",
@@ -893,7 +1235,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "All imported electronics must conform _____ national safety standards.",
-      "options": ["into", "to", "in", "upon"],
+      "options": [
+        "into",
+        "to",
+        "in",
+        "upon"
+      ],
       "correctIndex": 1
     }
   },
@@ -903,21 +1250,30 @@
     "partOfSpeech": "verb",
     "meaningBn": "কারও সাথে একমত বা অভিন্ন মত পোষণ করা",
     "meaningEn": "To be in agreement with another person's view or principle.",
-    "synonyms": ["agree with"],
-    "relatedForms": ["Compare: Conform to (rule/practice)"],
+    "synonyms": [
+      "agree with"
+    ],
+    "relatedForms": [
+      "Compare: Conform to (rule/practice)"
+    ],
     "examples": [
       {
         "en": "The junior partners agreed to conform with the senior counsel.",
         "bn": "জুনিয়র অংশীদারেরা জ্যেষ্ঠ আইনজীবীর সাথে একমত হতে সম্মত হলেন।"
       },
       {
-        "en": "Does this new draft conform with the chairperson on key points?",
-        "bn": "নতুন খসড়াটি কি মূল বিষয়গুলোতে সভাপতির মতের সাথে সংগতিপূর্ণ?"
+        "en": "Our delegates chose to conform with the senior advisor on the final resolution.",
+        "bn": "চূড়ান্ত প্রস্তাবের বিষয়ে আমাদের প্রতিনিধিরা জ্যেষ্ঠ উপদেষ্টার সাথে একমত হওয়ার সিদ্ধান্ত নিলেন।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The committee members chose to conform _____ their leader on the vote.",
-      "options": ["with", "to", "in", "by"],
+      "options": [
+        "with",
+        "to",
+        "in",
+        "by"
+      ],
       "correctIndex": 0
     }
   },
@@ -927,7 +1283,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "সাফল্যের জন্য কাউকে অভিনন্দন জানানো",
     "meaningEn": "To express praise and good wishes to someone for an achievement.",
-    "synonyms": ["compliment on", "felicitate on"],
+    "synonyms": [
+      "compliment on",
+      "felicitate on"
+    ],
     "examples": [
       {
         "en": "I warmly congratulate you on your brilliant examination result.",
@@ -940,7 +1299,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Medha congratulated me _____ my promotion.",
-      "options": ["out", "from", "for", "on"],
+      "options": [
+        "out",
+        "from",
+        "for",
+        "on"
+      ],
       "correctIndex": 3
     }
   },
@@ -950,7 +1314,10 @@
     "partOfSpeech": "noun",
     "meaningBn": "কারও বা কোনো বিষয়ের সাথে সম্পর্ক বা যোগসূত্র",
     "meaningEn": "A relationship, link, or involvement with someone or something.",
-    "synonyms": ["link with", "association with"],
+    "synonyms": [
+      "link with",
+      "association with"
+    ],
     "examples": [
       {
         "en": "He proved that he had no connection with the fraudulent scheme.",
@@ -963,7 +1330,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The witness denied having any connection _____ that affair.",
-      "options": ["for", "to", "with", "in"],
+      "options": [
+        "for",
+        "of",
+        "with",
+        "in"
+      ],
       "correctIndex": 2
     }
   },
@@ -973,7 +1345,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "অন্যায় বা ত্রুটি দেখেও না দেখার ভান করা",
     "meaningEn": "To deliberately ignore or secretly allow a fault or wrongdoing.",
-    "synonyms": ["wink at", "overlook"],
+    "synonyms": [
+      "wink at",
+      "overlook"
+    ],
     "examples": [
       {
         "en": "A parent who connives at his children's faults harms their character.",
@@ -986,7 +1361,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "An upright supervisor will never connive _____ minor dishonesty.",
-      "options": ["with", "to", "at", "for"],
+      "options": [
+        "with",
+        "to",
+        "at",
+        "for"
+      ],
       "correctIndex": 2
     }
   },
@@ -996,8 +1376,12 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো কিছুর মধ্যে নিহিত বা বিদ্যমান থাকা",
     "meaningEn": "To have something as its essential feature, core, or nature.",
-    "synonyms": ["lie in"],
-    "relatedForms": ["Compare: Consist of (parts)"],
+    "synonyms": [
+      "lie in"
+    ],
+    "relatedForms": [
+      "Compare: Consist of (parts)"
+    ],
     "examples": [
       {
         "en": "True happiness consists in contentment rather than excess wealth.",
@@ -1010,7 +1394,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Real joy consists _____ serving others sincerely.",
-      "options": ["of", "in", "with", "for"],
+      "options": [
+        "of",
+        "in",
+        "with",
+        "for"
+      ],
       "correctIndex": 1
     }
   },
@@ -1020,8 +1409,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "বিভিন্ন অংশ বা সদস্য নিয়ে গঠিত হওয়া",
     "meaningEn": "To be composed or made up of specific parts or members.",
-    "synonyms": ["comprise", "be composed of"],
-    "relatedForms": ["Compare: Consist in (sth)"],
+    "synonyms": [
+      "comprise",
+      "be composed of"
+    ],
+    "relatedForms": [
+      "Compare: Consist in (sth)"
+    ],
     "examples": [
       {
         "en": "The investigation committee consists of five senior specialists.",
@@ -1034,7 +1428,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Our family consists _____ five members.",
-      "options": ["on", "with", "to", "of"],
+      "options": [
+        "on",
+        "with",
+        "to",
+        "of"
+      ],
       "correctIndex": 3
     }
   },
@@ -1044,7 +1443,9 @@
     "partOfSpeech": "verb",
     "meaningBn": "ভালো উদ্দেশ্যে একত্রিত বা সুসংহত করা",
     "meaningEn": "To combine or unite resources for a stronger shared purpose.",
-    "synonyms": ["unite for"],
+    "synonyms": [
+      "unite for"
+    ],
     "examples": [
       {
         "en": "The two regional firms consolidated for greater operational efficiency.",
@@ -1057,7 +1458,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The two companies consolidated _____ greater efficiency.",
-      "options": ["on", "for", "with", "up"],
+      "options": [
+        "on",
+        "for",
+        "with",
+        "up"
+      ],
       "correctIndex": 1
     }
   },
@@ -1067,7 +1473,11 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কারও প্রতি বিশ্বস্ত, অবিচল বা অনুগত",
     "meaningEn": "Faithful, loyal, and unwavering toward someone or a cause.",
-    "synonyms": ["faithful to", "loyal to", "true to"],
+    "synonyms": [
+      "faithful to",
+      "loyal to",
+      "true to"
+    ],
     "examples": [
       {
         "en": "She remained constant to her childhood friends throughout her life.",
@@ -1080,7 +1490,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "She was remarkably constant _____ her principles.",
-      "options": ["off", "of", "with", "to"],
+      "options": [
+        "off",
+        "of",
+        "with",
+        "to"
+      ],
       "correctIndex": 3
     }
   },
@@ -1090,7 +1505,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো পাত্র বা বিষয়ের মধ্যে থাকা বা ধরা",
     "meaningEn": "Held, enclosed, or included within something.",
-    "synonyms": ["enclosed in", "included in"],
+    "synonyms": [
+      "enclosed in",
+      "included in"
+    ],
     "examples": [
       {
         "en": "Five liters of fresh milk are contained in the steel pot.",
@@ -1103,7 +1521,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Important safety instructions are contained _____ the user manual.",
-      "options": ["by", "to", "in", "at"],
+      "options": [
+        "by",
+        "to",
+        "in",
+        "at"
+      ],
       "correctIndex": 2
     }
   },
@@ -1115,7 +1538,9 @@
     "meaningBn": "কারও সমসাময়িক ব্যক্তি (বিশেষ্য)",
     "meaningEn": "A person living or active at the same historical time as another.",
     "synonyms": [],
-    "relatedForms": ["Compare: Contemporary with (sb) (adj.)"],
+    "relatedForms": [
+      "Compare: Contemporary with (sb) (adj.)"
+    ],
     "examples": [
       {
         "en": "Christopher Marlowe was a brilliant contemporary of Shakespeare.",
@@ -1128,7 +1553,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Christopher Marlowe was a contemporary _____ William Shakespeare.",
-      "options": ["to", "of", "with", "on"],
+      "options": [
+        "to",
+        "of",
+        "with",
+        "on"
+      ],
       "correctIndex": 1
     }
   },
@@ -1139,8 +1569,12 @@
     "disambiguator": "adjective (existing at the same time)",
     "meaningBn": "কারও বা কোনো যুগের সমসাময়িক (বিশেষণ)",
     "meaningEn": "Existing, living, or occurring at the same time as someone else.",
-    "synonyms": ["coeval with"],
-    "relatedForms": ["Compare: Contemporary of (sb) (n.)"],
+    "synonyms": [
+      "coeval with"
+    ],
+    "relatedForms": [
+      "Compare: Contemporary of (sb) (n.)"
+    ],
     "examples": [
       {
         "en": "These pottery fragments are contemporary with the Mughal era.",
@@ -1153,7 +1587,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The poet Keats was contemporary _____ the novelist Jane Austen.",
-      "options": ["of", "to", "with", "by"],
+      "options": [
+        "of",
+        "to",
+        "with",
+        "by"
+      ],
       "correctIndex": 2
     }
   },
@@ -1163,7 +1602,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "তহবিল বা কোনো কাজে দান বা অবদান রাখা",
     "meaningEn": "To give money, effort, or support toward a fund or outcome.",
-    "synonyms": ["donate to", "subscribe to"],
+    "synonyms": [
+      "donate to",
+      "subscribe to"
+    ],
     "examples": [
       {
         "en": "She generously contributed a thousand taka to the flood relief fund.",
@@ -1176,7 +1618,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Everyone should contribute _____ the community library fund.",
-      "options": ["for", "on", "to", "with"],
+      "options": [
+        "for",
+        "on",
+        "to",
+        "with"
+      ],
       "correctIndex": 2
     }
   },
@@ -1186,7 +1633,10 @@
     "partOfSpeech": "noun",
     "meaningBn": "কারও বা কোনো কিছুর উপরে নিয়ন্ত্রণ বা কর্তৃত্ব",
     "meaningEn": "The power or authority to manage, direct, or restrain someone or something.",
-    "synonyms": ["authority over", "command over"],
+    "synonyms": [
+      "authority over",
+      "command over"
+    ],
     "examples": [
       {
         "en": "The inexperienced teacher had very little control over his class.",
@@ -1199,7 +1649,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "He has no control _____ his own temper when stressed.",
-      "options": ["for", "over", "to", "of"],
+      "options": [
+        "for",
+        "over",
+        "to",
+        "at"
+      ],
       "correctIndex": 1
     }
   },
@@ -1209,7 +1664,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো বিষয়ে সুপরিচিত বা সম্যক অবগত",
     "meaningEn": "Familiar with and knowledgeable about a subject or plan.",
-    "synonyms": ["familiar with", "acquainted with"],
+    "synonyms": [
+      "familiar with",
+      "acquainted with"
+    ],
     "examples": [
       {
         "en": "He was not conversant with the updated evacuation plan.",
@@ -1222,7 +1680,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The new auditor is thoroughly conversant _____ tax regulations.",
-      "options": ["of", "to", "with", "in"],
+      "options": [
+        "of",
+        "to",
+        "with",
+        "in"
+      ],
       "correctIndex": 2
     }
   },
@@ -1245,7 +1708,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "He was eventually converted _____ his mentor's viewpoint.",
-      "options": ["to", "for", "with", "by"],
+      "options": [
+        "to",
+        "for",
+        "with",
+        "by"
+      ],
       "correctIndex": 0
     }
   },
@@ -1255,7 +1723,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কারও মনে কোনো বিষয়ে দৃঢ় বিশ্বাস জন্মানো বা বোঝানো",
     "meaningEn": "To persuade someone to believe firmly in the truth of something.",
-    "synonyms": ["assure of", "persuade of"],
+    "synonyms": [
+      "assure of",
+      "persuade of"
+    ],
     "examples": [
       {
         "en": "I am completely convinced of the necessity of careful planning.",
@@ -1268,7 +1739,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "I am convinced _____ his sincerity and honesty.",
-      "options": ["with", "on", "in", "of"],
+      "options": [
+        "with",
+        "on",
+        "in",
+        "of"
+      ],
       "correctIndex": 3
     }
   },
@@ -1278,7 +1754,9 @@
     "partOfSpeech": "adjective",
     "meaningBn": "হাসি বা বেদনায় প্রচণ্ড আলোড়িত বা প্রকম্পিত",
     "meaningEn": "Shaken violently by uncontrollable laughter, crying, or pain.",
-    "synonyms": ["shaken with"],
+    "synonyms": [
+      "shaken with"
+    ],
     "examples": [
       {
         "en": "At the sight of the comic scene, the audience was convulsed with laughter.",
@@ -1291,7 +1769,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The hall was convulsed _____ laughter during the play.",
-      "options": ["in", "on", "with", "at"],
+      "options": [
+        "for",
+        "on",
+        "with",
+        "at"
+      ],
       "correctIndex": 2
     }
   },
@@ -1301,7 +1784,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কঠিন পরিস্থিতি বা কাজের সাথে পেরে ওঠা বা সামলানো",
     "meaningEn": "To deal effectively with something difficult or demanding.",
-    "synonyms": ["deal with", "handle"],
+    "synonyms": [
+      "deal with",
+      "handle"
+    ],
     "examples": [
       {
         "en": "I cannot cope with such heavy administrative work alone.",
@@ -1314,7 +1800,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The team struggled to cope _____ the sudden surge in orders.",
-      "options": ["with", "to", "on", "of"],
+      "options": [
+        "with",
+        "to",
+        "on",
+        "of"
+      ],
       "correctIndex": 0
     }
   },
@@ -1324,7 +1815,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "যানবাহনের সজোরে ধাক্কা লাগা",
     "meaningEn": "To collide violently with an obstacle or another vehicle.",
-    "synonyms": ["run into", "go into"],
+    "synonyms": [
+      "run into",
+      "go into"
+    ],
     "examples": [
       {
         "en": "Nizam lost control of the skidding car and crashed into a wall.",
@@ -1337,7 +1831,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The speeding truck skidded and crashed _____ a roadside tree.",
-      "options": ["on", "into", "to", "with"],
+      "options": [
+        "on",
+        "into",
+        "to",
+        "with"
+      ],
       "correctIndex": 1
     }
   },
@@ -1347,7 +1846,11 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো কিছুর জন্য আকুলভাবে কামনা বা আকাঙ্ক্ষা করা",
     "meaningEn": "To feel a powerful longing or desire for something.",
-    "synonyms": ["long for", "yearn for", "hanker after"],
+    "synonyms": [
+      "long for",
+      "yearn for",
+      "hanker after"
+    ],
     "examples": [
       {
         "en": "A contented scholar does not crave for luxury or applause.",
@@ -1360,7 +1863,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Munir does not crave _____ material wealth.",
-      "options": ["for", "about", "over", "to"],
+      "options": [
+        "for",
+        "about",
+        "over",
+        "to"
+      ],
       "correctIndex": 0
     }
   },
@@ -1370,7 +1878,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো কিছুর ব্যাপারে অতি উৎসাহী বা পাগল",
     "meaningEn": "Extremely enthusiastic or passionate about something.",
-    "synonyms": ["enthusiastic about", "wild about"],
+    "synonyms": [
+      "enthusiastic about",
+      "wild about"
+    ],
     "examples": [
       {
         "en": "My friend is crazy about classic black-and-white films.",
@@ -1383,7 +1894,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "My younger brother is crazy _____ astronomy.",
-      "options": ["with", "on", "about", "by"],
+      "options": [
+        "with",
+        "on",
+        "about",
+        "by"
+      ],
       "correctIndex": 2
     }
   },
@@ -1393,8 +1909,12 @@
     "partOfSpeech": "verb",
     "meaningBn": "কারও ব্যাংক হিসাবে অর্থ বা চেক জমা করা",
     "meaningEn": "To add an amount of money to a bank account.",
-    "synonyms": ["deposit to"],
-    "relatedForms": ["Compare: Credit (account) with (amount)"],
+    "synonyms": [
+      "deposit to"
+    ],
+    "relatedForms": [
+      "Compare: Credit (account) with (amount)"
+    ],
     "examples": [
       {
         "en": "Please credit five thousand taka to my savings account.",
@@ -1407,7 +1927,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Please credit this cheque _____ my account.",
-      "options": ["in", "against", "with", "to"],
+      "options": [
+        "in",
+        "against",
+        "with",
+        "to"
+      ],
       "correctIndex": 3
     }
   },
@@ -1418,7 +1943,9 @@
     "meaningBn": "হিসাবটিকে নির্দিষ্ট পরিমাণ অর্থ দ্বারা সমৃদ্ধ বা জমা করা",
     "meaningEn": "To record a sum of money as added into a specified account.",
     "synonyms": [],
-    "relatedForms": ["Compare: Credit (amount) to (account)"],
+    "relatedForms": [
+      "Compare: Credit (amount) to (account)"
+    ],
     "examples": [
       {
         "en": "The bank credited her account with the quarterly dividend.",
@@ -1431,7 +1958,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The bank promptly credited my account _____ the refunded amount.",
-      "options": ["to", "with", "for", "at"],
+      "options": [
+        "to",
+        "with",
+        "for",
+        "at"
+      ],
       "correctIndex": 1
     }
   },
@@ -1441,7 +1973,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "মূল্য বা পরিমাণ ধীরগতিতে বৃদ্ধি পাওয়া",
     "meaningEn": "To increase gradually and steadily in price, level, or amount.",
-    "synonyms": ["edge up", "rise gradually"],
+    "synonyms": [
+      "edge up",
+      "rise gradually"
+    ],
     "examples": [
       {
         "en": "Essential food prices are creeping up again before the festival.",
@@ -1454,7 +1989,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Grocery prices are creeping _____ again this season.",
-      "options": ["on", "off", "up", "over"],
+      "options": [
+        "on",
+        "off",
+        "up",
+        "over"
+      ],
       "correctIndex": 2
     }
   },
@@ -1464,20 +2004,27 @@
     "partOfSpeech": "verb",
     "meaningBn": "রাস্তা, সেতু বা সীমা পার হওয়া",
     "meaningEn": "To go from one side of a road, river, or bridge to the other.",
-    "synonyms": ["go across"],
+    "synonyms": [
+      "go across"
+    ],
     "examples": [
       {
-        "en": "Pedestrians should use the zebra crossing to cross over safely.",
-        "bn": "নিরাপদে পার হওয়ার জন্য পথচারীদের জেব্রা ক্রসিং ব্যবহার করা উচিত।"
+        "en": "Pedestrians should use the footbridge to cross over the busy road safely.",
+        "bn": "ব্যস্ত রাস্তা নিরাপদে পার হওয়ার জন্য পথচারীদের ফুটওভারব্রিজ ব্যবহার করা উচিত।"
       },
       {
-        "en": "Wait until the traffic light turns green before you cross over.",
-        "bn": "পার হওয়ার আগে ট্রাফিক বাতি সবুজ হওয়া পর্যন্ত অপেক্ষা করো।"
+        "en": "The hikers waited for the mist to clear before crossing over the narrow bridge.",
+        "bn": "সরু সেতুটি পার হওয়ার আগে অভিযাত্রীরা কুয়াশা কাটার জন্য অপেক্ষা করলেন।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Never cross _____ a busy highway without looking both ways.",
-      "options": ["out", "into", "over", "at"],
+      "options": [
+        "out",
+        "into",
+        "over",
+        "at"
+      ],
       "correctIndex": 2
     }
   },
@@ -1487,8 +2034,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো কিছুর নিন্দা করা বা তুচ্ছ-তাচ্ছিল্য করা",
     "meaningEn": "To disparage, belittle, or criticize something publicly.",
-    "synonyms": ["belittle", "disparage"],
-    "relatedForms": ["Compare: Cry over (spilt milk)"],
+    "synonyms": [
+      "belittle",
+      "disparage"
+    ],
+    "relatedForms": [
+      "Compare: Cry over (spilt milk)"
+    ],
     "examples": [
       {
         "en": "Do not cry down an initiative without knowing its full details.",
@@ -1501,7 +2053,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "It is unfair to cry _____ someone's effort without knowing the facts.",
-      "options": ["out", "down", "up", "at"],
+      "options": [
+        "out",
+        "down",
+        "up",
+        "at"
+      ],
       "correctIndex": 1
     }
   },
@@ -1511,8 +2068,13 @@
     "partOfSpeech": "verb",
     "meaningBn": "যা ঘটে গেছে তা নিয়ে বৃথা অনুশোচনা করা",
     "meaningEn": "To weep or feel useless regret over an irreversible loss.",
-    "synonyms": ["lament over", "regret"],
-    "relatedForms": ["Compare: Cry down (sth)"],
+    "synonyms": [
+      "lament over",
+      "regret"
+    ],
+    "relatedForms": [
+      "Compare: Cry down (sth)"
+    ],
     "examples": [
       {
         "en": "It is no use crying over spilt milk; learn from the mistake.",
@@ -1525,7 +2087,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "There is no point crying _____ spilt milk.",
-      "options": ["for", "over", "at", "with"],
+      "options": [
+        "for",
+        "over",
+        "at",
+        "with"
+      ],
       "correctIndex": 1
     }
   },
@@ -1535,21 +2102,31 @@
     "partOfSpeech": "noun",
     "meaningBn": "রোগের প্রতিকার বা নিরাময়কারী ঔষধ",
     "meaningEn": "A medicine, treatment, or remedy that heals a disease or problem.",
-    "synonyms": ["remedy for", "treatment for"],
-    "relatedForms": ["Compare: Cure (sb) of (disease) (v.)"],
+    "synonyms": [
+      "remedy for",
+      "treatment for"
+    ],
+    "relatedForms": [
+      "Compare: Cure (sb) of (disease) (v.)"
+    ],
     "examples": [
       {
         "en": "Researchers continue working to find a permanent cure for the illness.",
         "bn": "গবেষকেরা রোগটির স্থায়ী প্রতিকার খুঁজে পেতে কাজ চালিয়ে যাচ্ছেন।"
       },
       {
-        "en": "Prevention is always better than searching for a late cure.",
-        "bn": "বিলম্বে প্রতিকার খোঁজার চেয়ে প্রতিরোধ সর্বদা উত্তম।"
+        "en": "Doctors have yet to discover a guaranteed cure for the common cold.",
+        "bn": "চিকিৎসকেরা এখনো সাধারণ সর্দি-কাশির কোনো নিশ্চিত প্রতিকার আবিষ্কার করতে পারেননি।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Medical science is still seeking a complete cure _____ that rare disorder.",
-      "options": ["to", "of", "on", "for"],
+      "options": [
+        "to",
+        "of",
+        "on",
+        "for"
+      ],
       "correctIndex": 3
     }
   },
@@ -1559,8 +2136,12 @@
     "partOfSpeech": "verb",
     "meaningBn": "রোগ বা বদভ্যাস থেকে আরোগ্য লাভ করা বা সুস্থ করা",
     "meaningEn": "To restore someone to health from an illness or bad habit.",
-    "synonyms": ["heal of"],
-    "relatedForms": ["Compare: Cure for (disease) (n.)"],
+    "synonyms": [
+      "heal of"
+    ],
+    "relatedForms": [
+      "Compare: Cure for (disease) (n.)"
+    ],
     "examples": [
       {
         "en": "The new therapy completely cured him of his chronic skin allergy.",
@@ -1573,7 +2154,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The patient was finally cured _____ his long-standing ailment.",
-      "options": ["of", "with", "to", "from"],
+      "options": [
+        "of",
+        "with",
+        "to",
+        "from"
+      ],
       "correctIndex": 0
     }
   }

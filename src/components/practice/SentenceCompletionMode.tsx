@@ -417,6 +417,11 @@ const SentenceCompletionContent: React.FC<{
                         ({meaningBn})
                       </span>
                     )}
+                    {isPrep && currentWord.preferenceNote && (
+                      <div className="prep-practice-note">
+                        Note: {currentWord.preferenceNote}
+                      </div>
+                    )}
                   </div>
                 );
               })()

@@ -5,7 +5,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো বিষয়ে কথা বলার ক্ষেত্রে সতর্ক, বিচক্ষণ ও কৌশলী",
     "meaningEn": "Careful and considerate in dealing with sensitive matters so as not to offend.",
-    "synonyms": ["diplomatic about", "discreet about"],
+    "synonyms": [
+      "diplomatic about",
+      "discreet about"
+    ],
     "examples": [
       {
         "en": "He was very tactful about pointing out the clerical oversight.",
@@ -18,7 +21,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "She was remarkably tactful _____ broaching the delicate topic.",
-      "options": ["for", "about", "off", "of"],
+      "options": [
+        "for",
+        "about",
+        "off",
+        "of"
+      ],
       "correctIndex": 1
     }
   },
@@ -28,7 +36,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কারও বা কোনো কিছুর যত্ন নেওয়া, দায়িত্ব নেওয়া বা দেখাশোনা করা",
     "meaningEn": "To look after, protect, or assume responsibility for someone or something.",
-    "synonyms": ["look after", "care for"],
+    "synonyms": [
+      "look after",
+      "care for"
+    ],
     "examples": [
       {
         "en": "At fourteen, he is responsible enough to take care of himself.",
@@ -41,7 +52,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Neighbors kindly took care _____ her garden while she was away.",
-      "options": ["of", "at", "to", "for"],
+      "options": [
+        "of",
+        "at",
+        "to",
+        "for"
+      ],
       "correctIndex": 0
     }
   },
@@ -51,7 +67,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "খেলা, অনুষ্ঠান বা প্রতিযোগিতায় অংশগ্রহণ করা",
     "meaningEn": "To join with others in an activity, game, or event.",
-    "synonyms": ["participate in", "join in"],
+    "synonyms": [
+      "participate in",
+      "join in"
+    ],
     "examples": [
       {
         "en": "Students from twenty colleges love to take part in inter-varsity sports.",
@@ -64,7 +83,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Our debating club decided to take part _____ the national tournament.",
-      "options": ["for", "with", "in", "on"],
+      "options": [
+        "for",
+        "with",
+        "in",
+        "on"
+      ],
       "correctIndex": 2
     }
   },
@@ -74,7 +98,9 @@
     "partOfSpeech": "verb",
     "meaningBn": "কারও দুর্দশায় অনুগ্রহ, দয়া বা করুণা করা",
     "meaningEn": "To feel compassion for someone in distress and show mercy.",
-    "synonyms": ["have mercy on"],
+    "synonyms": [
+      "have mercy on"
+    ],
     "examples": [
       {
         "en": "The kind shopkeeper took pity on the shivering stray puppy.",
@@ -87,7 +113,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The generous villagers took pity _____ the exhausted wanderer.",
-      "options": ["over", "on", "into", "for"],
+      "options": [
+        "over",
+        "on",
+        "into",
+        "for"
+      ],
       "correctIndex": 1
     }
   },
@@ -97,7 +128,10 @@
     "partOfSpeech": "noun",
     "meaningBn": "কোনো কাজ বা শিল্পে বিশেষ সহজাত দক্ষতা ও প্রতিভা",
     "meaningEn": "A natural aptitude, gift, or skill for doing something well.",
-    "synonyms": ["aptitude for", "gift for"],
+    "synonyms": [
+      "aptitude for",
+      "gift for"
+    ],
     "examples": [
       {
         "en": "Anis had a natural talent for making tense audiences laugh.",
@@ -110,7 +144,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The young pianist has an extraordinary talent _____ composition.",
-      "options": ["on", "for", "of", "in"],
+      "options": [
+        "on",
+        "for",
+        "of",
+        "in"
+      ],
       "correctIndex": 1
     }
   },
@@ -120,21 +159,32 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো বিষয় নিয়ে আলোচনা বা কথাবার্তা বলা",
     "meaningEn": "To discuss or speak with someone regarding a topic or idea.",
-    "synonyms": ["discuss", "speak about"],
-    "relatedForms": ["Compare: Talk to (sb)"],
+    "synonyms": [
+      "discuss",
+      "speak about"
+    ],
+    "relatedForms": [
+      "Compare: Talk to (sb)"
+    ],
+    "preferenceNote": "'of' is also correct. Prefer 'about' over 'of' when both appear in options.",
     "examples": [
       {
         "en": "The visiting scientist talked about his new renewable-energy theory.",
         "bn": "আগত বিজ্ঞানী তাঁর নতুন নবায়নযোগ্য জ্বালানি তত্ত্ব নিয়ে কথা বললেন।"
       },
       {
-        "en": "Her talk about language and communication captivated the hall.",
-        "bn": "ভাষা ও যোগাযোগ বিষয়ক তাঁর বক্তব্য পুরো হলকে মুগ্ধ করেছিল।"
+        "en": "She talked about language and communication so vividly that she captivated the hall.",
+        "bn": "ভাষা ও যোগাযোগ নিয়ে তিনি এত প্রাণবন্তভাবে কথা বললেন যে পুরো হল মুগ্ধ হয়ে গিয়েছিল।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "What topic are the panelists talking _____ in the auditorium?",
-      "options": ["to", "about", "at", "of"],
+      "options": [
+        "to",
+        "about",
+        "at",
+        "of"
+      ],
       "correctIndex": 1
     }
   },
@@ -144,12 +194,17 @@
     "partOfSpeech": "verb",
     "meaningBn": "কারও সাথে সরাসরি কথা বলা বা আলোচনা করা",
     "meaningEn": "To converse or speak directly with another person.",
-    "synonyms": ["speak to", "converse with"],
-    "relatedForms": ["Compare: Talk about (sth)"],
+    "synonyms": [
+      "speak to",
+      "converse with"
+    ],
+    "relatedForms": [
+      "Compare: Talk about (sth)"
+    ],
     "examples": [
       {
-        "en": "To improve spoken fluency, you should talk to native and fluent speakers.",
-        "bn": "কথ্য ভাষায় সাবলীল হতে হলে দক্ষ বক্তাদের সাথে কথা বলা উচিত।"
+        "en": "To improve spoken fluency, you should talk to fluent speakers regularly.",
+        "bn": "কথ্য ভাষায় সাবলীল হতে হলে নিয়মিত দক্ষ বক্তাদের সাথে কথা বলা উচিত।"
       },
       {
         "en": "The woman I am talking to on the phone is my aunt.",
@@ -157,8 +212,13 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Who were you talking _____ outside the library gate?",
-      "options": ["to", "before", "about", "in"],
+      "sentenceWithBlank": "Please talk directly _____ the supervisor before submitting your request.",
+      "options": [
+        "to",
+        "before",
+        "from",
+        "in"
+      ],
       "correctIndex": 0
     }
   },
@@ -168,7 +228,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো কিছুর সত্যতা বা অস্তিত্বের ব্যাপারে সাক্ষ্য বা প্রমাণ দেওয়া",
     "meaningEn": "To serve as clear evidence of something or give formal testimony.",
-    "synonyms": ["attest to", "bear witness to"],
+    "synonyms": [
+      "attest to",
+      "bear witness to"
+    ],
     "examples": [
       {
         "en": "His calm conduct testifies to his honesty under pressure.",
@@ -181,7 +244,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "His gloomy countenance testifies _____ his hidden guilt.",
-      "options": ["for", "to", "on", "with"],
+      "options": [
+        "for",
+        "to",
+        "on",
+        "with"
+      ],
       "correctIndex": 1
     }
   },
@@ -191,8 +259,12 @@
     "partOfSpeech": "noun",
     "meaningBn": "কোনো সাহায্য বা কাজের জন্য ধন্যবাদ ও কৃতজ্ঞতা",
     "meaningEn": "Gratitude or appreciation expressed for a kind deed or gift.",
-    "synonyms": ["gratitude for"],
-    "relatedForms": ["Compare: Thanks to (sb/sth)"],
+    "synonyms": [
+      "gratitude for"
+    ],
+    "relatedForms": [
+      "Compare: Thanks to (sb/sth)"
+    ],
     "examples": [
       {
         "en": "Please accept our sincere thanks for hosting the workshop.",
@@ -205,7 +277,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "We owe heartfelt thanks _____ your timely generosity.",
-      "options": ["to", "for", "with", "at"],
+      "options": [
+        "to",
+        "for",
+        "with",
+        "at"
+      ],
       "correctIndex": 1
     }
   },
@@ -215,8 +292,13 @@
     "partOfSpeech": "preposition",
     "meaningBn": "কারও বা কোনো কিছুর কল্যাণে বা সৌজন্যে",
     "meaningEn": "As a result of the help, skill, or favorable action of someone or something.",
-    "synonyms": ["owing to", "because of"],
-    "relatedForms": ["Compare: Thanks for (sth)"],
+    "synonyms": [
+      "owing to",
+      "because of"
+    ],
+    "relatedForms": [
+      "Compare: Thanks for (sth)"
+    ],
     "examples": [
       {
         "en": "Thanks to his timely rescue, the child escaped unharmed.",
@@ -229,7 +311,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Thanks _____ the lifeguards' quick action, every swimmer reached shore safely.",
-      "options": ["by", "for", "to", "with"],
+      "options": [
+        "by",
+        "for",
+        "to",
+        "with"
+      ],
       "correctIndex": 2
     }
   },
@@ -239,7 +326,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো ব্যক্তি বা বিষয় নিয়ে গভীরভাবে চিন্তা করা বা ভাবা",
     "meaningEn": "To consider, reflect on, or recall someone or something in the mind.",
-    "synonyms": ["consider", "ponder over"],
+    "synonyms": [
+      "consider",
+      "ponder over"
+    ],
     "examples": [
       {
         "en": "Could you not think of a simpler solution to the scheduling puzzle?",
@@ -252,7 +342,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Can you think _____ a practical excuse for the missed deadline?",
-      "options": ["of", "with", "for", "on"],
+      "options": [
+        "of",
+        "with",
+        "for",
+        "on"
+      ],
       "correctIndex": 0
     }
   },
@@ -262,7 +357,10 @@
     "partOfSpeech": "noun",
     "meaningBn": "জ্ঞান বা কোনো কিছুর প্রতি আকুল আকাঙ্ক্ষা ও তৃষ্ণা",
     "meaningEn": "A strong, eager desire or craving for knowledge, justice, or success.",
-    "synonyms": ["craving for", "hunger for"],
+    "synonyms": [
+      "craving for",
+      "hunger for"
+    ],
     "examples": [
       {
         "en": "True scholars share an unquenchable thirst for knowledge.",
@@ -275,7 +373,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "She maintained a lifelong thirst _____ scientific discovery.",
-      "options": ["after", "by", "for", "upon"],
+      "options": [
+        "after",
+        "by",
+        "for",
+        "upon"
+      ],
       "correctIndex": 2
     }
   },
@@ -285,7 +388,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "বিপদ, সংকট বা সাময়িক সমস্যা কাটিয়ে ওঠা",
     "meaningEn": "To help survive or overcome a temporary difficulty or crisis.",
-    "synonyms": ["overcome", "get through"],
+    "synonyms": [
+      "overcome",
+      "get through"
+    ],
     "examples": [
       {
         "en": "With mutual support, the family will soon tide over this difficulty.",
@@ -298,7 +404,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The community rallied together to tide _____ the flood aftermath.",
-      "options": ["on", "in", "over", "of"],
+      "options": [
+        "on",
+        "in",
+        "over",
+        "of"
+      ],
       "correctIndex": 2
     }
   },
@@ -308,8 +419,13 @@
     "partOfSpeech": "adjective",
     "meaningBn": "একঘেয়ে কিছু করতে করতে বিরক্ত ও হয়রান",
     "meaningEn": "Bored, annoyed, or fed up with having to do or endure something.",
-    "synonyms": ["sick of", "fed up with"],
-    "relatedForms": ["Compare: Tired with/by (walk/exertion)"],
+    "synonyms": [
+      "sick of",
+      "fed up with"
+    ],
+    "relatedForms": [
+      "Compare: Tired with/by (walk/exertion)"
+    ],
     "examples": [
       {
         "en": "I am tired of answering the exact same unfounded questions.",
@@ -321,8 +437,13 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "She grew tired _____ waiting in line every morning.",
-      "options": ["with", "by", "of", "from"],
+      "sentenceWithBlank": "She grew tired _____ hearing the same empty excuses every week.",
+      "options": [
+        "with",
+        "by",
+        "of",
+        "at"
+      ],
       "correctIndex": 2
     }
   },
@@ -332,12 +453,17 @@
     "partOfSpeech": "adjective",
     "meaningBn": "দীর্ঘ হাঁটা বা শারীরিক পরিশ্রমে ক্লান্ত",
     "meaningEn": "Physically exhausted or worn out from hard work or a long walk.",
-    "synonyms": ["fatigued with", "exhausted by"],
-    "relatedForms": ["Compare: Tired of (doing sth)"],
+    "synonyms": [
+      "fatigued with",
+      "exhausted by"
+    ],
+    "relatedForms": [
+      "Compare: Tired of (doing sth)"
+    ],
     "examples": [
       {
-        "en": "The tired passerby rested under a banyan tree after the long walk.",
-        "bn": "দীর্ঘ পথ হেঁটে ক্লান্ত পথিক একটি বটগাছের নিচে বিশ্রাম নিলেন।"
+        "en": "Tired with the long walk, the traveler rested under a banyan tree.",
+        "bn": "দীর্ঘ পথ হাঁটার পরিশ্রমে ক্লান্ত হয়ে পথিক একটি বটগাছের নিচে বিশ্রাম নিলেন।"
       },
       {
         "en": "Tired by hours of gardening, he sat down with cool water.",
@@ -346,7 +472,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The mountain hikers were visibly tired _____ the steep afternoon climb.",
-      "options": ["of", "for", "from", "by"],
+      "options": [
+        "of",
+        "for",
+        "at",
+        "by"
+      ],
       "correctIndex": 3
     }
   },
@@ -356,7 +487,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "ভিন্নমত বা সমালোচনার প্রতি সহিষ্ণু ও সহনশীল",
     "meaningEn": "Willing to accept opinions, behavior, or criticism different from one's own.",
-    "synonyms": ["patient of", "forbearing toward"],
+    "synonyms": [
+      "patient of",
+      "forbearing toward"
+    ],
     "examples": [
       {
         "en": "Healthy democracies should be tolerant of peaceful opposition.",
@@ -369,7 +503,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Good leaders must always be tolerant _____ honest disagreement.",
-      "options": ["at", "with", "of", "towards"],
+      "options": [
+        "at",
+        "with",
+        "of",
+        "for"
+      ],
       "correctIndex": 2
     }
   },
@@ -379,7 +518,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "বক্তব্যে বা লেখায় কোনো বিষয় সংক্ষেপে আলোচনা বা উল্লেখ করা",
     "meaningEn": "To mention or deal briefly with a topic in speech or writing.",
-    "synonyms": ["mention briefly", "allude to"],
+    "synonyms": [
+      "mention briefly",
+      "allude to"
+    ],
     "examples": [
       {
         "en": "In his closing remarks, the speaker touched upon rural literacy.",
@@ -392,7 +534,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The professor briefly touched _____ this important point near the end.",
-      "options": ["upon", "up", "to", "with"],
+      "options": [
+        "upon",
+        "up",
+        "to",
+        "with"
+      ],
       "correctIndex": 0
     }
   },
@@ -402,7 +549,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "একটি রূপ থেকে অন্য সম্পূর্ণ ভিন্ন রূপে রূপান্তরিত করা",
     "meaningEn": "To change the form, appearance, or character of something completely.",
-    "synonyms": ["convert into", "turn into"],
+    "synonyms": [
+      "convert into",
+      "turn into"
+    ],
     "examples": [
       {
         "en": "Across some regions, dense forests have been transformed into farmland.",
@@ -415,7 +565,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Coastal marshes were gradually transformed _____ thriving mangrove reserves.",
-      "options": ["on", "into", "for", "with"],
+      "options": [
+        "on",
+        "into",
+        "for",
+        "with"
+      ],
       "correctIndex": 1
     }
   },
@@ -425,7 +580,9 @@
     "partOfSpeech": "verb",
     "meaningBn": "এক ভাষা থেকে অন্য ভাষায় অনুবাদ বা ভাষান্তর করা",
     "meaningEn": "To express the meaning of words or text in another language.",
-    "synonyms": ["render into"],
+    "synonyms": [
+      "render into"
+    ],
     "examples": [
       {
         "en": "I need an experienced editor to help translate this handbook into Japanese.",
@@ -438,7 +595,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "She translated the classic Bengali short story _____ Spanish.",
-      "options": ["into", "to", "towards", "for"],
+      "options": [
+        "into",
+        "to",
+        "towards",
+        "for"
+      ],
       "correctIndex": 0
     }
   },
@@ -448,7 +610,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "অন্যের জমি বা ব্যক্তিগত বিষয়ে অনধিকার প্রবেশ করা",
     "meaningEn": "To enter someone's land or property unlawfully without permission.",
-    "synonyms": ["intrude on", "encroach on"],
+    "synonyms": [
+      "intrude on",
+      "encroach on"
+    ],
     "examples": [
       {
         "en": "Warning signs forbid passersby to trespass on the private orchard.",
@@ -461,7 +626,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "No unauthorized visitors may trespass _____ protected farmland.",
-      "options": ["in", "into", "on", "over"],
+      "options": [
+        "in",
+        "into",
+        "on",
+        "over"
+      ],
       "correctIndex": 2
     }
   },
@@ -471,7 +641,9 @@
     "partOfSpeech": "noun",
     "meaningBn": "কোনো কাজের বা পরীক্ষার ব্যাপারে অসুবিধা বা দুশ্চিন্তা",
     "meaningEn": "Difficulty, inconvenience, or worry in preparing or accomplishing something.",
-    "synonyms": ["difficulty for"],
+    "synonyms": [
+      "difficulty for"
+    ],
     "examples": [
       {
         "en": "If you review steadily, you will have no trouble for the entrance exam.",
@@ -484,7 +656,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "If you study consistently, you will have no trouble _____ the admission test.",
-      "options": ["in", "at", "for", "on"],
+      "options": [
+        "by",
+        "at",
+        "for",
+        "on"
+      ],
       "correctIndex": 2
     }
   },
@@ -494,7 +671,9 @@
     "partOfSpeech": "verb",
     "meaningBn": "কাউকে বিশ্বাসভরে কোনো দায়িত্ব বা অর্থ অর্পণ করা",
     "meaningEn": "To rely on someone safely to hold or take care of something valuable.",
-    "synonyms": ["entrust with"],
+    "synonyms": [
+      "entrust with"
+    ],
     "examples": [
       {
         "en": "I trusted my longtime friend with the club's cash box.",
@@ -507,7 +686,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "I trusted him _____ the travel funds for the student trip.",
-      "options": ["from", "with", "for", "at"],
+      "options": [
+        "from",
+        "with",
+        "for",
+        "at"
+      ],
       "correctIndex": 1
     }
   },
@@ -517,7 +701,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "আত্মবিশ্বাসহীন, সন্দিহান বা অনিশ্চিত",
     "meaningEn": "Lacking confidence or certainty about oneself or a fact.",
-    "synonyms": ["uncertain of", "doubtful of"],
+    "synonyms": [
+      "uncertain of",
+      "doubtful of"
+    ],
     "examples": [
       {
         "en": "At the start of the debate, he felt slightly unsure of himself.",
@@ -530,7 +717,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Before practicing aloud, he was quite unsure _____ himself on stage.",
-      "options": ["in", "for", "of", "to"],
+      "options": [
+        "in",
+        "for",
+        "of",
+        "to"
+      ],
       "correctIndex": 2
     }
   },
@@ -540,7 +732,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো ঘটনায় বা ব্যাপারে অসুখী, বিচলিত বা হতাশ",
     "meaningEn": "Unhappy, worried, or disappointed because of something.",
-    "synonyms": ["distressed about", "worried about"],
+    "synonyms": [
+      "distressed about",
+      "worried about"
+    ],
     "examples": [
       {
         "en": "We should not get overly upset about things beyond our control.",
@@ -553,7 +748,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Try not to get upset _____ setbacks that cannot be changed.",
-      "options": ["for", "by", "at", "about"],
+      "options": [
+        "for",
+        "from",
+        "in",
+        "about"
+      ],
       "correctIndex": 3
     }
   },
@@ -563,8 +763,12 @@
     "partOfSpeech": "noun",
     "meaningBn": "পরিস্থিতি, দুর্ঘটনা বা রোগের শিকার বা আক্রান্ত ব্যক্তি",
     "meaningEn": "Someone harmed, injured, or ruined by an event, disease, or crime.",
-    "synonyms": ["casualty of"],
-    "relatedForms": ["Compare: (Fall) victim to (sth/folly)"],
+    "synonyms": [
+      "casualty of"
+    ],
+    "relatedForms": [
+      "Compare: (Fall) victim to (sth/folly)"
+    ],
     "examples": [
       {
         "en": "The honest shopkeeper was an unfortunate victim of circumstances.",
@@ -577,7 +781,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The child was a tragic victim _____ a seasonal virus.",
-      "options": ["of", "for", "in", "at"],
+      "options": [
+        "of",
+        "for",
+        "in",
+        "at"
+      ],
       "correctIndex": 0
     }
   },
@@ -587,8 +796,12 @@
     "partOfSpeech": "phrase",
     "meaningBn": "কোনো দুর্যোগ, প্রতারণা বা ভুলের বলি হওয়া",
     "meaningEn": "To suffer harm, defeat, or ruin from something dangerous or foolish.",
-    "synonyms": ["succumb to"],
-    "relatedForms": ["Compare: Victim of (circumstance/disease)"],
+    "synonyms": [
+      "succumb to"
+    ],
+    "relatedForms": [
+      "Compare: Victim of (circumstance/disease)"
+    ],
     "examples": [
       {
         "en": "Low-lying coastal villages fall victim to river erosion every monsoon.",
@@ -601,7 +814,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Coastal farmland falls victim _____ seasonal flooding every year.",
-      "options": ["to", "in", "for", "with"],
+      "options": [
+        "to",
+        "in",
+        "for",
+        "with"
+      ],
       "correctIndex": 0
     }
   },
@@ -611,8 +829,12 @@
     "partOfSpeech": "noun",
     "meaningBn": "কোনো অন্যায়, রোগ বা প্রতিকূলতার বিরুদ্ধে জয়লাভ",
     "meaningEn": "Success in overcoming a disease, injustice, or difficult obstacle.",
-    "synonyms": ["triumph against"],
-    "relatedForms": ["Compare: (Win) victory over (sb)"],
+    "synonyms": [
+      "triumph against"
+    ],
+    "relatedForms": [
+      "Compare: (Win) victory over (sb)"
+    ],
     "examples": [
       {
         "en": "Universal literacy is a decisive victory against poverty.",
@@ -625,7 +847,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Medical science won a lasting victory _____ smallpox.",
-      "options": ["over", "against", "from", "off"],
+      "options": [
+        "by",
+        "against",
+        "from",
+        "off"
+      ],
       "correctIndex": 1
     }
   },
@@ -635,8 +862,12 @@
     "partOfSpeech": "noun",
     "meaningBn": "খেলা বা প্রতিযোগিতায় প্রতিপক্ষের উপর জয়লাভ করা",
     "meaningEn": "Defeating an opponent or rival team in a contest, match, or battle.",
-    "synonyms": ["triumph over"],
-    "relatedForms": ["Compare: (Win) victory against (sth)"],
+    "synonyms": [
+      "triumph over"
+    ],
+    "relatedForms": [
+      "Compare: (Win) victory against (sth)"
+    ],
     "examples": [
       {
         "en": "He won a convincing victory over his main rivals in the final.",
@@ -649,7 +880,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Our college chess team won a narrow victory _____ the defending champions.",
-      "options": ["over", "against", "from", "off"],
+      "options": [
+        "over",
+        "against",
+        "from",
+        "off"
+      ],
       "correctIndex": 0
     }
   },
@@ -659,8 +895,12 @@
     "partOfSpeech": "verb",
     "meaningBn": "নির্বাচনে কাউকে বা কোনো প্রস্তাবের পক্ষে ভোট দেওয়া",
     "meaningEn": "To cast one's ballot in support of a candidate or proposal.",
-    "synonyms": ["cast ballot for"],
-    "relatedForms": ["Compare: Vote to (do sth)"],
+    "synonyms": [
+      "cast ballot for"
+    ],
+    "relatedForms": [
+      "Compare: Vote to (do sth)"
+    ],
     "examples": [
       {
         "en": "We would like to vote for the most conscientious candidate.",
@@ -673,7 +913,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Citizens turned out early to vote _____ their preferred candidate.",
-      "options": ["with", "for", "to", "of"],
+      "options": [
+        "with",
+        "for",
+        "to",
+        "of"
+      ],
       "correctIndex": 1
     }
   },
@@ -683,8 +928,12 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো নির্দিষ্ট পদক্ষেপ গ্রহণের পক্ষে ভোট দেওয়া",
     "meaningEn": "To decide by formal vote to take a particular action.",
-    "synonyms": ["resolve to"],
-    "relatedForms": ["Compare: Vote for (sb/sth)"],
+    "synonyms": [
+      "resolve to"
+    ],
+    "relatedForms": [
+      "Compare: Vote for (sb/sth)"
+    ],
     "examples": [
       {
         "en": "The assembly voted to adopt the revised annual education budget.",
@@ -697,7 +946,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The trustees voted _____ fund two new science laboratories.",
-      "options": ["to", "for", "without", "in"],
+      "options": [
+        "to",
+        "for",
+        "without",
+        "in"
+      ],
       "correctIndex": 0
     }
   },
@@ -707,7 +961,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "জামিন হওয়া বা কারও সততা ও সত্যতার পক্ষে আস্থা প্রকাশ করা",
     "meaningEn": "To confirm from personal knowledge that someone or something is true or reliable.",
-    "synonyms": ["attest to", "guarantee"],
+    "synonyms": [
+      "attest to",
+      "guarantee"
+    ],
     "examples": [
       {
         "en": "I have worked with him for years and can gladly vouch for his honesty.",
@@ -720,7 +977,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "I can personally vouch _____ her integrity and reliability.",
-      "options": ["to", "of", "at", "for"],
+      "options": [
+        "to",
+        "of",
+        "at",
+        "for"
+      ],
       "correctIndex": 3
     }
   },
@@ -730,20 +992,28 @@
     "partOfSpeech": "adjective",
     "meaningBn": "আক্রমণ, ক্ষতি বা সমালোচনার প্রতি অরক্ষিত ও উন্মুক্ত",
     "meaningEn": "Exposed to the possibility of being attacked, harmed, or criticized.",
-    "synonyms": ["exposed to", "susceptible to"],
+    "synonyms": [
+      "exposed to",
+      "susceptible to"
+    ],
     "examples": [
       {
         "en": "Vague arguments remain vulnerable to sharp criticism.",
         "bn": "অস্পষ্ট যুক্তিগুলো সব সময়ই তীব্র সমালোচনার জন্য উন্মুক্ত থাকে।"
       },
       {
-        "en": "Unvaccinated saplings are vulnerable to early frost.",
+        "en": "Unprotected saplings are vulnerable to early frost.",
         "bn": "অসুরক্ষিত চারাগাছগুলো আগাম শৈত্যপ্রবাহে ক্ষতিগ্রস্ত হওয়ার ঝুঁকিতে থাকে।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Low-lying islands are highly vulnerable _____ rising sea levels.",
-      "options": ["on", "at", "for", "to"],
+      "options": [
+        "on",
+        "at",
+        "for",
+        "to"
+      ],
       "correctIndex": 3
     }
   },
@@ -753,8 +1023,12 @@
     "partOfSpeech": "verb",
     "meaningBn": "কারও বা কোনো কিছুর আগমনের জন্য অপেক্ষা করা",
     "meaningEn": "To stay in one place until someone arrives or something happens.",
-    "synonyms": ["await"],
-    "relatedForms": ["Compare: Wait on/upon (sb)"],
+    "synonyms": [
+      "await"
+    ],
+    "relatedForms": [
+      "Compare: Wait upon (sb)"
+    ],
     "examples": [
       {
         "en": "Having missed the express bus, Shaila waited for the next one.",
@@ -767,18 +1041,29 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "We waited _____ the morning train for nearly forty minutes.",
-      "options": ["to", "on", "for", "after"],
+      "options": [
+        "to",
+        "on",
+        "for",
+        "after"
+      ],
       "correctIndex": 2
     }
   },
   {
     "letter": "U-Z",
-    "pattern": "Wait {{on/upon}} (sb)",
+    "pattern": "Wait {{upon}} (sb)",
     "partOfSpeech": "verb",
     "meaningBn": "রোগী বা অতিথির সেবা ও পরিচর্যা করা",
     "meaningEn": "To serve, attend to, or look after someone's needs.",
-    "synonyms": ["attend on/upon", "serve"],
-    "relatedForms": ["Compare: Wait for (sb/sth)"],
+    "synonyms": [
+      "attend on/upon",
+      "serve"
+    ],
+    "relatedForms": [
+      "Compare: Wait for (sb/sth)"
+    ],
+    "preferenceNote": "'on' is also correct. Prefer 'upon' over 'on' when both appear in options.",
     "examples": [
       {
         "en": "The attentive nurse waited on the recovering patient throughout the night.",
@@ -790,9 +1075,14 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Two dedicated nurses waited _____ the elderly patient.",
-      "options": ["at", "to", "for", "on"],
-      "correctIndex": 3
+      "sentenceWithBlank": "Two dedicated nurses waited _____ the recovering patient throughout the night, attending to his every need.",
+      "options": [
+        "at",
+        "to",
+        "upon",
+        "on"
+      ],
+      "correctIndex": 2
     }
   },
   {
@@ -801,7 +1091,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "ঘুম থেকে ওঠা বা ঘুম ভাঙা",
     "meaningEn": "To stop sleeping or cause someone to become awake.",
-    "synonyms": ["awaken", "rise"],
+    "synonyms": [
+      "awaken",
+      "rise"
+    ],
     "examples": [
       {
         "en": "He always wakes up early in the morning to water his plants.",
@@ -814,7 +1107,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "During exam season, she wakes _____ at dawn to revise.",
-      "options": ["up", "in", "on", "at"],
+      "options": [
+        "up",
+        "in",
+        "on",
+        "at"
+      ],
       "correctIndex": 0
     }
   },
@@ -824,7 +1122,9 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো নির্দিষ্ট উদ্দেশ্য ছাড়াই এদিক-ওদিক ঘুরে বেড়ানো",
     "meaningEn": "To walk or roam slowly without a fixed destination or purpose.",
-    "synonyms": ["roam around"],
+    "synonyms": [
+      "roam around"
+    ],
     "examples": [
       {
         "en": "During vacation, the curious child wandered about the quiet orchard.",
@@ -837,7 +1137,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "After school, the stray puppy wandered _____ the quiet lanes.",
-      "options": ["about", "into", "of", "at"],
+      "options": [
+        "about",
+        "for",
+        "of",
+        "at"
+      ],
       "correctIndex": 0
     }
   },
@@ -847,8 +1152,13 @@
     "partOfSpeech": "noun",
     "meaningBn": "কোনো প্রয়োজনীয় কিছুর অভাব বা ঘাটতি",
     "meaningEn": "A lack, scarcity, or absence of something needed.",
-    "synonyms": ["lack of", "shortage of"],
-    "relatedForms": ["Compare: Wanting in (sth) (adj.)"],
+    "synonyms": [
+      "lack of",
+      "shortage of"
+    ],
+    "relatedForms": [
+      "Compare: Wanting in (sth) (adj.)"
+    ],
     "examples": [
       {
         "en": "The rural clinic struggled for want of basic diagnostic equipment.",
@@ -861,7 +1171,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The library roof leaked for want _____ timely repair.",
-      "options": ["of", "in", "from", "at"],
+      "options": [
+        "of",
+        "in",
+        "from",
+        "at"
+      ],
       "correctIndex": 0
     }
   },
@@ -871,8 +1186,13 @@
     "partOfSpeech": "adjective",
     "meaningBn": "টাকা, গুণ বা কোনো প্রয়োজনের অভাবগ্রস্ত",
     "meaningEn": "Lacking or deficient in a quality, skill, or resource.",
-    "synonyms": ["lacking in", "deficient in"],
-    "relatedForms": ["Compare: Want of (sth) (n.)"],
+    "synonyms": [
+      "lacking in",
+      "deficient in"
+    ],
+    "relatedForms": [
+      "Compare: Want of (sth) (n.)"
+    ],
     "examples": [
       {
         "en": "Although talented, he was sadly wanting in financial discipline.",
@@ -885,7 +1205,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Though polite, the hasty draft was wanting _____ clarity.",
-      "options": ["of", "at", "for", "in"],
+      "options": [
+        "of",
+        "at",
+        "for",
+        "in"
+      ],
       "correctIndex": 3
     }
   },
@@ -895,7 +1220,11 @@
     "partOfSpeech": "verb",
     "meaningBn": "কাউকে সম্ভাব্য বিপদ সম্পর্কে সতর্ক করা",
     "meaningEn": "To alert or caution someone in advance about a danger or mistake.",
-    "synonyms": ["caution against", "alert to"],
+    "synonyms": [
+      "caution against",
+      "alert to"
+    ],
+    "preferenceNote": "'about' is also correct. Prefer 'of' over 'about' when both appear in options.",
     "examples": [
       {
         "en": "Coastal radio stations warned fishermen of the approaching cyclone.",
@@ -908,7 +1237,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The guide warned the hikers _____ slippery stones along the ridge.",
-      "options": ["about", "on", "of", "for"],
+      "options": [
+        "about",
+        "on",
+        "of",
+        "for"
+      ],
       "correctIndex": 2
     }
   },
@@ -918,7 +1252,9 @@
     "partOfSpeech": "verb",
     "meaningBn": "অহেতুক বা অকাজে সময়, অর্থ বা শক্তি অপচয় করা",
     "meaningEn": "To spend time, money, or effort carelessly on something useless.",
-    "synonyms": ["squander on"],
+    "synonyms": [
+      "squander on"
+    ],
     "examples": [
       {
         "en": "Do not waste your precious study hours on idle arguments.",
@@ -931,7 +1267,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "A disciplined student never wastes time _____ useless distractions.",
-      "options": ["off", "on", "to", "in"],
+      "options": [
+        "off",
+        "on",
+        "to",
+        "at"
+      ],
       "correctIndex": 1
     }
   },
@@ -941,7 +1282,10 @@
     "partOfSpeech": "noun",
     "meaningBn": "কোনো ঘটনার সাক্ষী বা প্রত্যক্ষ প্রমাণ",
     "meaningEn": "Someone or something that saw or provides proof of an event.",
-    "synonyms": ["evidence of", "testimony to"],
+    "synonyms": [
+      "evidence of",
+      "testimony to"
+    ],
     "examples": [
       {
         "en": "His polite manners are a clear witness to his upbringing.",
@@ -954,7 +1298,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "His calm humility is a living witness _____ his noble character.",
-      "options": ["of", "to", "with", "for"],
+      "options": [
+        "of",
+        "to",
+        "with",
+        "for"
+      ],
       "correctIndex": 1
     }
   },
@@ -964,20 +1313,27 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো বিষয় নিয়ে কৌতূহলবশত ভাবা বা বিবেচনা করা",
     "meaningEn": "To feel curious or think thoughtfully about a future event or question.",
-    "synonyms": ["ponder about"],
+    "synonyms": [
+      "ponder about"
+    ],
     "examples": [
       {
         "en": "I have been wondering about his upcoming fellowship visit to Oxford.",
         "bn": "তাঁর আসন্ন অক্সফোর্ড ফেলোশিপ সফর নিয়ে আমি ভাবছিলাম।"
       },
       {
-        "en": "Students often wonder about how ancient bridges withstood floods.",
-        "bn": "প্রাচীন সেতুগুলো কীভাবে বন্যা সহ্য করত, তা নিয়ে শিক্ষার্থীরা প্রায়ই বিস্মিত হয়ে ভাবে।"
+        "en": "Students often wonder about the secret behind the durability of ancient bridges.",
+        "bn": "প্রাচীন সেতুগুলোর স্থায়িত্বের রহস্য নিয়ে শিক্ষার্থীরা প্রায়ই কৌতূহলবশত ভাবে।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "She kept wondering _____ the outcome of her scholarship interview.",
-      "options": ["on", "about", "over", "at"],
+      "options": [
+        "on",
+        "about",
+        "over",
+        "at"
+      ],
       "correctIndex": 1
     }
   },
@@ -987,7 +1343,10 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো মহৎ উদ্দেশ্যে বা প্রতিষ্ঠানের জন্য কাজ করা",
     "meaningEn": "To make sustained efforts toward a goal or be employed by someone.",
-    "synonyms": ["strive for", "labor for"],
+    "synonyms": [
+      "strive for",
+      "labor for"
+    ],
     "examples": [
       {
         "en": "Dedicated volunteers are working tirelessly for lasting community peace.",
@@ -1000,7 +1359,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Citizens everywhere should work together _____ cleaner rivers.",
-      "options": ["for", "of", "to", "in"],
+      "options": [
+        "for",
+        "of",
+        "to",
+        "in"
+      ],
       "correctIndex": 0
     }
   },
@@ -1010,7 +1374,10 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো ব্যক্তি বা বিষয় নিয়ে উদ্বিগ্ন ও দুশ্চিন্তিত",
     "meaningEn": "Anxious or troubled because of actual or potential problems.",
-    "synonyms": ["anxious about", "concerned about"],
+    "synonyms": [
+      "anxious about",
+      "concerned about"
+    ],
     "examples": [
       {
         "en": "The doctor was worried about the patient's slow overnight recovery.",
@@ -1023,7 +1390,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Parents naturally feel worried _____ their children's safety during storms.",
-      "options": ["to", "with", "about", "at"],
+      "options": [
+        "to",
+        "with",
+        "about",
+        "at"
+      ],
       "correctIndex": 2
     }
   },
@@ -1033,7 +1405,11 @@
     "partOfSpeech": "verb",
     "meaningBn": "ভুলে না যাওয়ার জন্য কাগজে বা খাতায় লিখে নেওয়া",
     "meaningEn": "To record information, numbers, or notes on paper.",
-    "synonyms": ["get down", "take down", "note down"],
+    "synonyms": [
+      "get down",
+      "take down",
+      "note down"
+    ],
     "examples": [
       {
         "en": "Let me write down your office phone number before I forget.",
@@ -1046,7 +1422,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Please write _____ the library call number so we can locate the volume.",
-      "options": ["off", "in", "on", "down"],
+      "options": [
+        "off",
+        "in",
+        "on",
+        "down"
+      ],
       "correctIndex": 3
     }
   },
@@ -1056,7 +1437,11 @@
     "partOfSpeech": "verb",
     "meaningBn": "কোনো ব্যক্তি বা বস্তুর জন্য অন্তর থেকে আকুল আকাঙ্ক্ষা করা",
     "meaningEn": "To feel a deep, tender longing or intense desire for someone or something.",
-    "synonyms": ["long for", "crave for", "hanker after"],
+    "synonyms": [
+      "long for",
+      "crave for",
+      "hanker after"
+    ],
     "examples": [
       {
         "en": "Every caring mother yearns for her child's happiness and safety.",
@@ -1069,7 +1454,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Every loving parent yearns _____ their child's well-being.",
-      "options": ["to", "of", "with", "for"],
+      "options": [
+        "to",
+        "of",
+        "with",
+        "for"
+      ],
       "correctIndex": 3
     }
   },
@@ -1079,8 +1469,13 @@
     "partOfSpeech": "noun",
     "meaningBn": "কোনো মহৎ কাজের প্রতি প্রবল উৎসাহ ও উদ্দীপনা",
     "meaningEn": "Great energy, passion, or enthusiasm in pursuit of a cause or objective.",
-    "synonyms": ["enthusiasm for", "passion for"],
-    "relatedForms": ["Compare: Zealous for (sth) (adj.)"],
+    "synonyms": [
+      "enthusiasm for",
+      "passion for"
+    ],
+    "relatedForms": [
+      "Compare: Zealous for (sth) (adj.)"
+    ],
     "examples": [
       {
         "en": "Begum Rokeya had an unfailing zeal for women's education.",
@@ -1093,7 +1488,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The pioneer showed lifelong zeal _____ universal literacy.",
-      "options": ["of", "to", "for", "over"],
+      "options": [
+        "of",
+        "to",
+        "for",
+        "over"
+      ],
       "correctIndex": 2
     }
   },
@@ -1103,21 +1503,31 @@
     "partOfSpeech": "adjective",
     "meaningBn": "কোনো লক্ষ্য বা কাজে অত্যন্ত উৎসাহী ও নিবেদিত",
     "meaningEn": "Showing passionate enthusiasm and devotion toward a goal or cause.",
-    "synonyms": ["eager for", "enthusiastic about"],
-    "relatedForms": ["Compare: Zeal for (sth) (n.)"],
+    "synonyms": [
+      "eager for",
+      "enthusiastic about"
+    ],
+    "relatedForms": [
+      "Compare: Zeal for (sth) (n.)"
+    ],
     "examples": [
       {
-        "en": "Volunteers were zealous for completing the flood-shelter repairs on time.",
-        "bn": "সময়মতো বন্যা আশ্রয়কেন্দ্রের মেরামত শেষ করতে স্বেচ্ছাসেবকেরা অত্যন্ত উৎসাহী ছিলেন।"
+        "en": "The volunteers were zealous for the timely repair of the flood shelters.",
+        "bn": "বন্যা আশ্রয়কেন্দ্রগুলোর সময়মতো মেরামতের ব্যাপারে স্বেচ্ছাসেবকেরা অত্যন্ত উৎসাহী ছিলেন।"
       },
       {
-        "en": "She is zealous for protecting local wetlands and bird habitats.",
-        "bn": "স্থানীয় জলাভূমি ও পাখির আবাসস্থল রক্ষায় তিনি অত্যন্ত আগ্রহী।"
+        "en": "She is zealous for the protection of local wetlands and bird habitats.",
+        "bn": "স্থানীয় জলাভূমি ও পাখির আবাসস্থল রক্ষায় তিনি অত্যন্ত নিবেদিতপ্রাণ।"
       }
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "The young reformers are zealous _____ transparent local governance.",
-      "options": ["of", "to", "against", "for"],
+      "options": [
+        "of",
+        "to",
+        "against",
+        "for"
+      ],
       "correctIndex": 3
     }
   },
@@ -1127,7 +1537,11 @@
     "partOfSpeech": "noun",
     "meaningBn": "কোনো কিছুর প্রতি প্রবল অভিরুচি, উৎসাহ ও ভালোলাগা",
     "meaningEn": "Great enthusiasm, enjoyment, or keen appetite for something.",
-    "synonyms": ["passion for", "liking for", "relish for"],
+    "synonyms": [
+      "passion for",
+      "liking for",
+      "relish for"
+    ],
     "examples": [
       {
         "en": "Though reserved, she has a remarkable zest for classical music.",
@@ -1140,7 +1554,12 @@
     ],
     "sentenceCompletion": {
       "sentenceWithBlank": "Even at seventy, he retains an infectious zest _____ outdoor travel.",
-      "options": ["to", "in", "on", "for"],
+      "options": [
+        "to",
+        "in",
+        "on",
+        "for"
+      ],
       "correctIndex": 3
     }
   }

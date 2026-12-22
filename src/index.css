@@ -1643,6 +1643,24 @@ button {
   color: var(--text-muted);
 }
 
+.prep-preference-note {
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+  overflow-wrap: break-word;
+}
+
+.prep-practice-note {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid #e2e8f0;
+  width: 100%;
+  font-size: 0.86rem;
+  line-height: 1.45;
+  color: var(--text-secondary);
+  overflow-wrap: break-word;
+}
+
 .prep-legend {
   font-size: 0.9rem;
   color: var(--text-muted);
@@ -1758,6 +1776,16 @@ button {
 
   .gv-other-item {
     font-size: 0.95rem;
+  }
+
+  .prep-preference-note {
+    font-size: 0.85rem;
+    line-height: 1.4;
+  }
+
+  .prep-practice-note {
+    font-size: 0.83rem;
+    line-height: 1.4;
   }
 }
 
