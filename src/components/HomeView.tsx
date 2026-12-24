@@ -37,6 +37,7 @@ import { useStudyProgress } from '../hooks/useStudyProgress';
 import type { FavouritesApi } from '../hooks/useFavourites';
 import { BackupControls } from './BackupControls';
 import { ResetConfirmButton } from './ResetConfirmButton';
+import { cardButtonProps } from '../utils/a11y';
 import { CheckCircle2, Lock, X, BookOpen, Star } from 'lucide-react';
 
 interface HomeViewProps {
@@ -81,6 +82,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape' && isDrawerOpen) {
+        e.preventDefault();
         onCloseDrawer();
       }
     };
@@ -467,6 +469,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                       className="card-hover-accent"
                       key={letterMeta.letter}
                       onClick={() => onSelectLetter('idioms', letterMeta.letter)}
+                      {...cardButtonProps(() => onSelectLetter('idioms', letterMeta.letter))}
                       onMouseEnter={warmSource}
                       onTouchStart={warmSource}
                       style={{
@@ -525,6 +528,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     <div
                       className="card-hover-fav"
                       onClick={() => onOpenFavourites('idioms')}
+                      {...cardButtonProps(() => onOpenFavourites('idioms'))}
                       style={{
                         backgroundColor: '#fffbeb',
                         border: '1px solid #fcd34d',
@@ -594,6 +598,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                       className="card-hover-accent"
                       key={s.setNumber}
                       onClick={() => onSelectSet('foreign', s.setNumber)}
+                      {...cardButtonProps(() => onSelectSet('foreign', s.setNumber))}
                       onMouseEnter={warmSource}
                       onTouchStart={warmSource}
                       style={{
@@ -653,6 +658,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     <div
                       className="card-hover-fav"
                       onClick={() => onOpenFavourites('foreign')}
+                      {...cardButtonProps(() => onOpenFavourites('foreign'))}
                       style={{
                         backgroundColor: '#fffbeb',
                         border: '1px solid #fcd34d',
@@ -711,6 +717,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                       className="card-hover-accent"
                       key={letterMeta.letter}
                       onClick={() => onSelectLetter(letterSourceId, letterMeta.letter)}
+                      {...cardButtonProps(() => onSelectLetter(letterSourceId, letterMeta.letter))}
                       onMouseEnter={warmSource}
                       onTouchStart={warmSource}
                       style={{
@@ -765,6 +772,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <div
                   className="card-hover-fav"
                   onClick={() => onOpenFavourites(letterSourceId)}
+                  {...cardButtonProps(() => onOpenFavourites(letterSourceId))}
                   style={{
                     backgroundColor: '#fffbeb',
                     border: '1px solid #fcd34d',
@@ -811,6 +819,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                       className="card-hover-accent"
                       key={g.genreId}
                       onClick={() => onSelectLetter('oneword', g.genreId)}
+                      {...cardButtonProps(() => onSelectLetter('oneword', g.genreId))}
                       onMouseEnter={warmSource}
                       onTouchStart={warmSource}
                       style={{
@@ -876,6 +885,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <div
                   className="card-hover-fav"
                   onClick={() => onOpenFavourites('oneword')}
+                  {...cardButtonProps(() => onOpenFavourites('oneword'))}
                   style={{
                     backgroundColor: '#fffbeb',
                     border: '1px solid #fcd34d',
@@ -923,6 +933,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                       className="card-hover-accent"
                       key={b.bucketId}
                       onClick={() => onSelectLetter('bagdhara', b.bucketId)}
+                      {...cardButtonProps(() => onSelectLetter('bagdhara', b.bucketId))}
                       onMouseEnter={warmSource}
                       onTouchStart={warmSource}
                       style={{
@@ -991,6 +1002,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <div
                   className="card-hover-fav"
                   onClick={() => onOpenFavourites('bagdhara')}
+                  {...cardButtonProps(() => onOpenFavourites('bagdhara'))}
                   style={{
                     backgroundColor: '#fffbeb',
                     border: '1px solid #fcd34d',
@@ -1038,6 +1050,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                       className="card-hover-accent"
                       key={b.bucketId}
                       onClick={() => onSelectLetter('ekkothay', b.bucketId)}
+                      {...cardButtonProps(() => onSelectLetter('ekkothay', b.bucketId))}
                       onMouseEnter={warmSource}
                       onTouchStart={warmSource}
                       style={{
@@ -1106,6 +1119,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <div
                   className="card-hover-fav"
                   onClick={() => onOpenFavourites('ekkothay')}
+                  {...cardButtonProps(() => onOpenFavourites('ekkothay'))}
                   style={{
                     backgroundColor: '#fffbeb',
                     border: '1px solid #fcd34d',
@@ -1153,6 +1167,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                       className="card-hover-accent"
                       key={b.bucketId}
                       onClick={() => onSelectLetter('biporit', b.bucketId)}
+                      {...cardButtonProps(() => onSelectLetter('biporit', b.bucketId))}
                       onMouseEnter={warmSource}
                       onTouchStart={warmSource}
                       style={{
@@ -1221,6 +1236,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <div
                   className="card-hover-fav"
                   onClick={() => onOpenFavourites('biporit')}
+                  {...cardButtonProps(() => onOpenFavourites('biporit'))}
                   style={{
                     backgroundColor: '#fffbeb',
                     border: '1px solid #fcd34d',
@@ -1268,6 +1284,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                       className="card-hover-accent"
                       key={b.bucketId}
                       onClick={() => onSelectLetter('shobdartho', b.bucketId)}
+                      {...cardButtonProps(() => onSelectLetter('shobdartho', b.bucketId))}
                       onMouseEnter={warmSource}
                       onTouchStart={warmSource}
                       style={{
@@ -1336,6 +1353,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <div
                   className="card-hover-fav"
                   onClick={() => onOpenFavourites('shobdartho')}
+                  {...cardButtonProps(() => onOpenFavourites('shobdartho'))}
                   style={{
                     backgroundColor: '#fffbeb',
                     border: '1px solid #fcd34d',
@@ -1383,6 +1401,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                       className="card-hover-accent"
                       key={b.bucketId}
                       onClick={() => onSelectLetter('somarthok', b.bucketId)}
+                      {...cardButtonProps(() => onSelectLetter('somarthok', b.bucketId))}
                       onMouseEnter={warmSource}
                       onTouchStart={warmSource}
                       style={{
@@ -1451,6 +1470,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <div
                   className="card-hover-fav"
                   onClick={() => onOpenFavourites('somarthok')}
+                  {...cardButtonProps(() => onOpenFavourites('somarthok'))}
                   style={{
                     backgroundColor: '#fffbeb',
                     border: '1px solid #fcd34d',
@@ -1498,6 +1518,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                       className="card-hover-accent"
                       key={b.bucketId}
                       onClick={() => onSelectLetter('somoccharito', b.bucketId)}
+                      {...cardButtonProps(() => onSelectLetter('somoccharito', b.bucketId))}
                       onMouseEnter={warmSource}
                       onTouchStart={warmSource}
                       style={{
@@ -1566,6 +1587,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <div
                   className="card-hover-fav"
                   onClick={() => onOpenFavourites('somoccharito')}
+                  {...cardButtonProps(() => onOpenFavourites('somoccharito'))}
                   style={{
                     backgroundColor: '#fffbeb',
                     border: '1px solid #fcd34d',
@@ -1608,6 +1630,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   className="card-hover-accent"
                   key={s.setNumber}
                   onClick={() => onSelectSet(activeTab, s.setNumber)}
+                  {...cardButtonProps(() => onSelectSet(activeTab, s.setNumber))}
                   style={{
                     backgroundColor: '#ffffff',
                     border: setProg.status === 'completed'
@@ -1666,6 +1689,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <div
                   className="card-hover-fav"
                   onClick={() => onOpenFavourites(activeTab)}
+                  {...cardButtonProps(() => onOpenFavourites(activeTab))}
                   style={{
                     backgroundColor: '#fffbeb',
                     border: '1px solid #fcd34d',

@@ -404,6 +404,9 @@ export const App: React.FC = () => {
 
   return (
     <div className={`app-container ${view.type === 'home' ? 'has-sidebar' : ''}`}>
+      <a href="#main-content" className="skip-link">
+        Skip to main content
+      </a>
       <Header
         onGoHome={handleGoHome}
         showMenuButton={view.type === 'home'}
@@ -414,7 +417,7 @@ export const App: React.FC = () => {
         onSelectUniverse={handleSelectUniverse}
       />
 
-      <main className="app-main">
+      <main id="main-content" tabIndex={-1} className="app-main">
         {view.type === 'home' && (
           <HomeView
             universe={universe}

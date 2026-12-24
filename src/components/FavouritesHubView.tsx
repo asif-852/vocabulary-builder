@@ -24,6 +24,7 @@ import {
 } from '../data/favourites';
 import { getSourceWords, isSourceLoaded, loadSourceWords } from '../data/index';
 import type { FavouritesApi } from '../hooks/useFavourites';
+import { cardButtonProps } from '../utils/a11y';
 
 interface FavouritesHubViewProps {
   sourceId: VocabSourceId;
@@ -132,6 +133,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
     <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
       <div>
         <button
+          type="button"
           onClick={onBackToHome}
           className="pill-button"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -228,6 +230,7 @@ export const FavouritesHubView: React.FC<FavouritesHubViewProps> = ({
                 key={k}
                 className="card-hover-fav"
                 onClick={() => onSelectFavSet(k)}
+                {...cardButtonProps(() => onSelectFavSet(k))}
                 style={{
                   backgroundColor: '#ffffff',
                   border: '1px solid var(--border-color)',

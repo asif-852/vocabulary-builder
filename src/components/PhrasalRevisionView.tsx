@@ -27,6 +27,27 @@ function toLowerRoman(n: number): string {
   return ROMAN_NUMERALS[n - 1] ?? String(n);
 }
 
+function isEditableTarget(target: EventTarget | null): boolean {
+  if (!(target instanceof Element)) return false;
+  const tag = target.tagName;
+  if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return true;
+  if (target instanceof HTMLElement && target.isContentEditable) return true;
+  return Boolean(
+    target.closest('input, textarea, select, [contenteditable=""], [contenteditable="true"]')
+  );
+}
+
+function isInteractiveTarget(target: EventTarget | null): boolean {
+  return (
+    target instanceof Element &&
+    Boolean(target.closest('button, a, [role="button"], [role="checkbox"]'))
+  );
+}
+
+function hasOpenOverlay(): boolean {
+  return Boolean(document.querySelector('[role="alertdialog"], [role="menu"]'));
+}
+
 export const PhrasalRevisionView: React.FC<PhrasalRevisionViewProps> = ({
   letter,
   backLabel,
@@ -190,8 +211,23 @@ const PhrasalRevisionContent: React.FC<PhrasalRevisionContentProps> = ({
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
-      if (e.key === ' ' || e.key === 'e' || e.key === 'E') {
+      if (
+        e.defaultPrevented ||
+        e.ctrlKey ||
+        e.metaKey ||
+        e.altKey ||
+        isEditableTarget(e.target) ||
+        hasOpenOverlay()
+      ) {
+        return;
+      }
+      if (e.key === ' ') {
+        if (isInteractiveTarget(e.target)) return;
+        if (e.repeat) return;
+        e.preventDefault();
+        toggleExplanation();
+      } else if (e.key === 'e' || e.key === 'E') {
+        if (e.repeat) return;
         e.preventDefault();
         toggleExplanation();
       } else if (e.key === 'ArrowRight') {
@@ -200,12 +236,20 @@ const PhrasalRevisionContent: React.FC<PhrasalRevisionContentProps> = ({
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault();
         handlePrev();
+      } else if (e.key >= '1' && e.key <= '5') {
+        if (e.repeat) return;
+        const idx = parseInt(e.key, 10) - 1;
+        const entry = currentCard?.entries[idx];
+        if (entry && !explanationOn) {
+          e.preventDefault();
+          handleRevealRow(entry.id);
+        }
       }
     };
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [toggleExplanation, handleNext, handlePrev]);
+  }, [toggleExplanation, handleNext, handlePrev, handleRevealRow, currentCard, explanationOn]);
 
   if (!currentCard) {
     return (
@@ -287,7 +331,20 @@ const PhrasalRevisionContent: React.FC<PhrasalRevisionContentProps> = ({
               <div
                 key={entry.id}
                 className={`ows-row ${!revealed ? 'is-clickable' : ''}`}
+                role={!revealed ? 'button' : undefined}
+                tabIndex={!revealed ? 0 : undefined}
+                aria-label={!revealed ? `Reveal ${entry.word}` : undefined}
                 onClick={!revealed ? () => handleRevealRow(entry.id) : undefined}
+                onKeyDown={
+                  !revealed
+                    ? (e) => {
+                        if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) {
+                          e.preventDefault();
+                          handleRevealRow(entry.id);
+                        }
+                      }
+                    : undefined
+                }
               >
                 <span className="ows-num gv-rev-num" aria-hidden="true">
                   {(currentCard.partNumber - 1) * REVISION_CARD_SIZE + idx + 1}
@@ -387,6 +444,10 @@ const PhrasalRevisionContent: React.FC<PhrasalRevisionContentProps> = ({
             <ArrowRight size={16} />
           </button>
         )}
+      </div>
+
+      <div className="practice-kbd-hint">
+        Keys: 1-5 to reveal row {'\u00b7'} Space or E to toggle all {'\u00b7'} {'\u2190'} / {'\u2192'} for cards
       </div>
     </div>
   );

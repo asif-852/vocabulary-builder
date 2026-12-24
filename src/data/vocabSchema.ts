@@ -105,6 +105,7 @@ export interface VocabWord {
   baseVerb?: string;          // Root verb in lowercase for phrasal verbs, e.g., "break"
   partOfSpeech?: string;      // e.g., "verb" | "noun" | "adjective" (omitted for idioms/foreign/oneword)
   isContronym?: boolean;      // True for auto-antonyms (e.g., "Sanction", "Cleave") so opposite-sense traps are omitted in single syn/ant drills
+  contronymNote?: string;     // Short study-card note for contronyms (vocab books)
   grammarRole?: PhraseGrammarRole; // Internal-only grammatical bucket for phrase Mode 1 distractor matching (never displayed in UI)
   pronunciationEn?: string;   // e.g., "ad-MON-ish" (omitted for idioms/foreign/prepositions)
   pronunciationBn?: string;   // e.g., "অ্যাড-মনিশ" (omitted for idioms/foreign/prepositions)

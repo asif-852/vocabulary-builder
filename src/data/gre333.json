@@ -301,7 +301,7 @@
       "optionMeaningsBn": [
         "নীরবে সম্মতি জানানো",
         "প্রমাণ দ্বারা সমর্থন করা",
-        "গোপনে বা গোপনে পালিয়ে যাওয়া",
+        "গোপনে পালিয়ে যাওয়া",
         "উন্নতি সাধন করা",
         "আত্মসমর্পণ করা"
       ],
@@ -907,7 +907,7 @@
         "উস্কানি দেওয়া",
         "প্ররোচিত করা"
       ],
-      "explanationEn": "The concession 'While... could not eradicate' contrasts eliminating the disease entirely with mitigating its symptoms—specifically making the acute breathing distress less severe or more bearable ('alleviate').",
+      "explanationEn": "The concession 'While... could not eradicate' contrasts eliminating the disease entirely with mitigating its symptoms: specifically making the acute breathing distress less severe or more bearable ('alleviate').",
       "sentenceTranslationBn": "পরীক্ষামূলক ওষুধটি দীর্ঘস্থায়ী ফুসফুসের রোগ পুরোপুরি নির্মূল করতে না পারলেও, ক্লিনিক্যাল ট্রায়ালে প্রমাণিত হয়েছে যে এটি ঝুঁকিপূর্ণ রোগীদের শ্বাসকষ্ট উল্লেখযোগ্যভাবে উপশম করতে পারে।"
     },
     "multiSynonyms": {
@@ -993,7 +993,7 @@
         "দূরে ঠেলে দেওয়া",
         "মেরুকরণ করা"
       ],
-      "explanationEn": "Combining separate resources—patents, personnel, and capital—'into a singular entity' to rival major conglomerates directly describes merging or consolidating into a single unit ('amalgamate').",
+      "explanationEn": "Combining separate resources (patents, personnel, and capital) 'into a singular entity' to rival major conglomerates directly describes merging or consolidating into a single unit ('amalgamate').",
       "sentenceTranslationBn": "শক্তিশালী প্রযুক্তিগত প্রতিষ্ঠানগুলোর বিরুদ্ধে কার্যকরভাবে প্রতিদ্বন্দ্বিতা করার জন্য, স্বাধীন সফটওয়্যার স্টুডিওগুলো তাদের পেটেন্ট, কর্মী এবং মূলধন একটি একক সত্তায় একত্রিত করতে সম্মত হয়েছিল।"
     },
     "multiSynonyms": {
@@ -1337,7 +1337,7 @@
         "স্বভাববিরুদ্ধ বিচ্যুতি",
         "আত্মিক মিল বা আকর্ষণ"
       ],
-      "explanationEn": "Featuring a modern wristwatch on a fourteenth-century medieval crusader represents a chronological inconsistency—placing an object outside its proper historical era ('anachronism').",
+      "explanationEn": "Featuring a modern wristwatch on a fourteenth-century medieval crusader represents a chronological inconsistency: placing an object outside its proper historical era ('anachronism').",
       "sentenceTranslationBn": "চতুর্দশ শতাব্দীর এক ক্রুসেড যোদ্ধার হাতে হাতঘড়ি স্পষ্টভাবে দৃশ্যমান হওয়ায় ঐতিহাসিকরা সেই চলচ্চিত্রের সুস্পষ্ট কালবৈষম্য তাৎক্ষণিকভাবে চিহ্নিত করেছিলেন।"
     },
     "multiSynonyms": {
@@ -1353,9 +1353,9 @@
           "meaningBn": "সেকেলে বা যুগ-অনুপযোগী বিষয়"
         },
         {
-          "word": "Prolepsis",
+          "word": "Incongruity",
           "isSynonym": true,
-          "meaningBn": "কালবৈষম্যমূলক অগ্রিম উল্লেখ"
+          "meaningBn": "অসামঞ্জস্য বা যুগ-অনুপযোগী অসঙ্গতি"
         },
         {
           "word": "Skeptic",
@@ -1987,7 +1987,7 @@
     "pronunciationEn": "ap-ruh-BAY-shun",
     "pronunciationBn": "অ্যাপ-রা-বেই-শান",
     "meaningBn": "অনুমোদন বা প্রশংসা",
-    "meaningEn": "Approval, praise, or official commendation.",
+    "meaningEn": "Official praise, endorsement, or commendation.",
     "synonyms": [
       "praise",
       "approval",
@@ -2353,7 +2353,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Renouncing his inherited fortune and aristocratic privileges, the devout mystic adopted an _____ monastic existence of austere prayer, fasts, and self-denial.",
+      "sentenceWithBlank": "Renouncing his inherited fortune and aristocratic privileges, the devout mystic adopted _____ monastic habits of austere prayer, fasts, and self-denial.",
       "options": [
         "Hedonistic",
         "Sybaritic",
@@ -2370,7 +2370,7 @@
         "বিলাসবহুল ও জাঁকজমকপূর্ণ"
       ],
       "explanationEn": "Renouncing aristocratic wealth in pursuit of 'austere prayer, fasts, and self-denial' defines a lifestyle characterized by rigorous self-discipline and abstinence ('ascetic').",
-      "sentenceTranslationBn": "পৈতৃক সম্পত্তি এবং অভিজাত সুযোগ-সুবিধা ত্যাগ করে ধর্মপ্রাণ সাধক কঠোর প্রার্থনা, উপবাস এবং আত্মত্যাগের এক তপস্বী জীবন বেছে নিয়েছিলেন।"
+      "sentenceTranslationBn": "পৈতৃক সম্পত্তি এবং অভিজাত সুযোগ-সুবিধা ত্যাগ করে ধর্মপ্রাণ সাধক কঠোর প্রার্থনা, উপবাস এবং আত্মত্যাগের এক তপস্বী জীবনাচরণ বেছে নিয়েছিলেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -3429,7 +3429,7 @@
         {
           "word": "Recalcitrant",
           "isSynonym": false,
-          "meaningBn": "অবাধ্য বা চরম অবাধ্য"
+          "meaningBn": "অবাধ্য বা একগুঁয়ে"
         },
         {
           "word": "Aesthetic",
@@ -4606,7 +4606,7 @@
         "বিদ্রোহী বা অবাধ্য"
       ],
       "explanationEn": "Fearing friction and choosing to 'concede immediately to every demand' depicts a manager who is excessively agreeable and eager to oblige ('complaisant').",
-      "sentenceTranslationBn": "আরেকটি বিতর্ক এড়ানোর ভয়ে, অতিরিক্ত অনুগত ও তোষণকারী ব্যবস্থাপক শ্রমিক নেতাদের উত্থাপিত প্রতিটি অযৌক্তিক দাবি সাথে সাথে মেনে নিয়েছিলেন।"
+      "sentenceTranslationBn": "আরেকটি বিতর্ক এড়ানোর ভয়ে, অতিরিক্ত অনুগত ও তোষণকারী ব্যবস্থাপক শ্রমিক নেতাদের উত্থাপিত প্রতিটি দাবি সাথে সাথে মেনে নিয়েছিলেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -5632,10 +5632,10 @@
       "correctIndex": 2,
       "optionMeaningsBn": [
         "স্বচ্ছ ও সহজবোধ্য",
-        "সুস্পষ্ট",
+        "স্বচ্ছ ও সুস্পষ্ট",
         "জটিল ও প্যাঁচালো",
         "সোজা বা সহজ",
-        "সুস্পষ্ট"
+        "সুনির্দিষ্ট ও প্রত্যক্ষ"
       ],
       "explanationEn": "The cause-and-effect clue 'so deliberately _____ that even veteran forensic auditors required over eighteen months to decipher' highlights a structure that is exceedingly intricate and tangled ('convoluted').",
       "sentenceTranslationBn": "করপোরেট কর ফাঁকির কাঠামোটি ইচ্ছাকৃতভাবে এতটাই জটিল ও প্যাঁচালো ছিল যে অভিজ্ঞ অডিটরদেরও শেল কোম্পানিগুলোর লেনদেন বুঝতে দেড় বছর সময় লেগেছিল।"
@@ -6027,7 +6027,7 @@
     "word": "Deference",
     "partOfSpeech": "noun",
     "pronunciationEn": "DEF-er-unss",
-    "pronunciationBn": "ডিফ-এর-অ্যান্স",
+    "pronunciationBn": "ডেফ-এর-অ্যান্স",
     "meaningBn": "শ্রদ্ধাপূর্ণ সম্মতি বা সম্মান প্রদর্শন",
     "meaningEn": "Polite submission and respect toward another’s wishes or judgment.",
     "synonyms": [
@@ -6669,7 +6669,7 @@
         "উত্তেজক",
         "চালিকাশক্তি"
       ],
-      "explanationEn": "The debate over whether capital punishment stops prospective criminals contrasts prevention—serving to discourage or hinder ('deterrent') future violent crimes—with mere retribution.",
+      "explanationEn": "The debate over whether capital punishment stops prospective criminals contrasts prevention (serving to discourage or hinder ('deterrent') future violent crimes) with mere retribution.",
       "sentenceTranslationBn": "অপরাধবিজ্ঞানীরা প্রায়ই বিতর্ক করেন যে মৃত্যুদণ্ড কি আসলেই সহিংস অপরাধের কার্যকর প্রতিরোধক হিসেবে কাজ করে, নাকি কেবল জনগণের প্রতিশোধমূলক আকাঙ্ক্ষা মেটায়।"
     },
     "multiSynonyms": {
@@ -7247,7 +7247,7 @@
     "examples": [
       {
         "en": "I must disabuse you of the notion that success requires no effort.",
-        "bn": "বিনা পরিশ্রমে সাফল্য অর্জিত হয়—এই ভুল ধারণা থেকে আপনাকে আমার মুক্ত করা দরকার।"
+        "bn": "বিনা পরিশ্রমে সাফল্য অর্জিত হয়, এই ভুল ধারণা থেকে আপনাকে আমার মুক্ত করা দরকার।"
       },
       {
         "en": "Facts will quickly disabuse anyone who doubts medical science.",
@@ -7599,7 +7599,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "A routine internal audit of the municipal logistics department revealed a glaring multivalent _____ between physical warehouse inventories and digital ledger valuations.",
+      "sentenceWithBlank": "A routine internal audit of the municipal logistics department revealed a glaring _____ between physical warehouse inventories and digital ledger valuations.",
       "options": [
         "Congruence",
         "Discrepancy",
@@ -8212,10 +8212,10 @@
       "correctIndex": 2,
       "optionMeaningsBn": [
         "একজাতীয় বা সমরূপ",
-        "অভিন্ন",
+        "হুবহু এক বা অভিন্ন",
         "সম্পূর্ণ অসদৃশ বা ভিন্নধর্মী",
         "সামঞ্জস্যপূর্ণ",
-        "অভিন্ন"
+        "সুষম ও একরূপ"
       ],
       "explanationEn": "Assembling scholars across fundamentally different fields like bioengineering, philosophy, and computational linguistics highlights the integration of diverse, distinct, and dissimilar ('disparate') disciplines.",
       "sentenceTranslationBn": "বিশ্ববিদ্যালয়ের বহুমুখী গবেষণা কার্যক্রম বায়ো-ইঞ্জিনিয়ারিং, দর্শন এবং কম্পিউটেশনাল ভাষাতত্ত্বের মতো সম্পূর্ণ ভিন্নধর্মী বিষয়ের পণ্ডিতদের একত্রিত করেছিল।"
@@ -8820,7 +8820,7 @@
         "দোদুল্যমান হওয়া"
       ],
       "explanationEn": "The contrast signal 'Although' opposes their initial identical systems with their subsequent split, as opposing economic policies caused their paths to separate and move in opposite directions ('diverge').",
-      "sentenceTranslationBn": "যদিও দুই প্রতিবেশী দেশের অর্থনীতি শুরুতে অভিন্ন আর্থিক প্রতিষ্ঠান দিয়ে যাত্রা শুরু করেছিল, একটি দেশ ব্যাপক মুক্তবাজার নীতি গ্রহণ এবং অন্যটি কঠোর সংরক্ষণশীল শুল্ক আরোপ করার পর তাদের নিয়ন্ত্রক গতিপথ দ্রুত ভিন্নমুখী হতে শুরু করে।"
+      "sentenceTranslationBn": "যদিও যমজ অর্থনীতির মতো অভিন্ন দুটি দেশের অর্থনীতি শুরুতে অভিন্ন আর্থিক প্রতিষ্ঠান দিয়ে যাত্রা শুরু করেছিল, একটি দেশ ব্যাপক মুক্তবাজার নীতি গ্রহণ এবং অন্যটি কঠোর সংরক্ষণশীল শুল্ক আরোপ করার পর তাদের নিয়ন্ত্রক গতিপথ দ্রুত ভিন্নমুখী হতে শুরু করে।"
     },
     "multiSynonyms": {
       "options": [
@@ -9581,7 +9581,7 @@
       "options": [
         "Timidity",
         "Effrontery",
-        "Deferentiality",
+        "Deference",
         "Equanimity",
         "Complaisance"
       ],
@@ -10257,7 +10257,7 @@
     "examples": [
       {
         "en": "Unfair policies can engender resentment among citizens.",
-        "bn": "অন্যায্য নীতিমালা নাগরিকদের মনে অসন্তো ষের জন্ম দিতে পারে।"
+        "bn": "অন্যায্য নীতিমালা নাগরিকদের মনে অসন্তোষের জন্ম দিতে পারে।"
       },
       {
         "en": "Open dialogue helps engender trust between the two rivals.",
@@ -10867,7 +10867,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "At the memorial service honoring the legendary civil rights pioneer, the former president delivered a moving _____ that movingly recounted the activist's lifelong crusade for human dignity.",
+      "sentenceWithBlank": "At the memorial service honoring the legendary civil rights pioneer, the former president delivered a moving _____ that eloquently recounted the activist's lifelong crusade for human dignity.",
       "options": [
         "Diatribe",
         "Eulogy",
@@ -10953,7 +10953,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Rather than admitting that hundreds of assembly-line workers were being abruptly terminated, corporate management euphemistically described the widespread layoffs as a strategic 'workforce optimization,' a sanitized _____ designed to pacify anxious investors.",
+      "sentenceWithBlank": "Rather than admitting that hundreds of assembly-line workers were being abruptly terminated, corporate management blandly described the widespread layoffs as a strategic 'workforce optimization,' a sanitized _____ designed to pacify anxious investors.",
       "options": [
         "Anachronism",
         "Hyperbole",
@@ -12088,7 +12088,7 @@
         "দানবাকৃতির সত্তা"
       ],
       "explanationEn": "Contrasted with 'established tech conglomerates,' an enterprise struggling to survive in 'its first year' is an immature, newly formed startup ('fledgling').",
-      "sentenceTranslationBn": "উদার ভেঞ্চার ক্যাপিটালের অনুদান এবং কৌশলগত দিকনির্দেশনা ছাড়া সেই নবীন সফটওয়্যার স্টার্টআপটি প্রথম বছরের মধ্যেই প্রতিষ্ঠিত প্রযুক্তি দানবদের তীব্র প্রতিযোগিতার মুখে মুখ থুবড়ে পড়ত।"
+      "sentenceTranslationBn": "উদার ভেঞ্চার ক্যাপিটালের অনুদান এবং কৌশলগত দিকনির্দেশনা ছাড়া সেই নবীন নতুন উদ্যোগটি প্রথম বছরের মধ্যেই প্রতিষ্ঠিত প্রযুক্তি দানবদের তীব্র প্রতিযোগিতার মুখে মুখ থুবড়ে পড়ত।"
     },
     "multiSynonyms": {
       "options": [
@@ -12604,7 +12604,7 @@
         "সমর্থন করা"
       ],
       "explanationEn": "Faced with unassailable forensic proof and corroborated witnesses, the defense found it impossible to deny, dispute, or contradict ('gainsay') the prosecution's claims.",
-      "sentenceTranslationBn": "অকাট্য ফরেনসিক প্রমাণ এবং বহু সমর্থিত প্রত্যক্ষদর্শী সাক্ষ্যের মুখে পড়ে আসামিপক্ষের আইনজীবী অপরাধ সংঘটনের ব্যাপারে রাষ্ট্রপক্ষের সময়পঞ্জি অস্বীকার বা অস্বীকার করার কোনো উপায়ই খুঁজে পাননি।"
+      "sentenceTranslationBn": "অকাট্য ফরেনসিক প্রমাণ এবং বহু সমর্থিত প্রত্যক্ষদর্শী সাক্ষ্যের মুখে পড়ে আসামিপক্ষের আইনজীবী অপরাধ সংঘটনের ব্যাপারে রাষ্ট্রপক্ষের সময়পঞ্জি অস্বীকার বা বিরোধিতা করার কোনো উপায়ই খুঁজে পাননি।"
     },
     "multiSynonyms": {
       "options": [
@@ -12769,11 +12769,11 @@
       ],
       "correctIndex": 1,
       "optionMeaningsBn": [
-        "শান্ত করা",
+        "তুষ্ট করে শান্ত করা",
         "উত্তেজিত বা প্ররোচিত করা",
         "নিবৃত্ত বা বাধা দেওয়া",
         "পরামর্শ দিয়ে বিরত রাখা",
-        "শান্ত করা"
+        "উপশম বা প্রশমিত করা"
       ],
       "explanationEn": "Deliberately hurling insults to trigger 'an unscripted, explosive temper tantrum' is an attempt to provoke, prod, or incite ('goad') someone into losing control.",
       "sentenceTranslationBn": "কপট রাজনৈতিক ভাষ্যকার বিতর্কের সময় প্রার্থীর ব্যক্তিগত সততাকে উদ্দেশ্যপ্রণোদিতভাবে আক্রমণ করেছিলেন, যাতে তাকে উত্তেজিত করে ক্ষোভের প্রকাশ ঘটাতে বাধ্য করা যায়।"
@@ -13081,7 +13081,7 @@
     "pronunciationEn": "GYL-lis",
     "pronunciationBn": "গাইল-লেস",
     "meaningBn": "অকপট বা নিষ্পাপ ও সরল",
-    "meaningEn": "Devoid of guile; completely innocent and without deception.",
+    "meaningEn": "Completely innocent, sincere, and free from deceit or cunning.",
     "synonyms": [
       "innocent",
       "naive",
@@ -13201,7 +13201,7 @@
       "optionMeaningsBn": [
         "বিচক্ষণ",
         "সংশয়বাদী",
-        "সহজবিশ্বাস্য বা অতিসরল",
+        "অতিবিশ্বাসপ্রবণ বা অতিসরল",
         "সতর্ক",
         "সুবিবেচক"
       ],
@@ -14027,7 +14027,7 @@
     "pronunciationEn": "im-PUR-mee-uh-bul",
     "pronunciationBn": "ইম-পার-মি-আ-বাল",
     "meaningBn": "অভেদ্য বা অপ্রবেশ্য",
-    "meaningEn": "Not allowing fluid or gas to pass through; impervious.",
+    "meaningEn": "Not allowing fluid or gas to pass through; completely impenetrable to liquids.",
     "synonyms": [
       "impenetrable",
       "waterproof",
@@ -14307,7 +14307,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Despite numerous territorial concessions and diplomatic compromises offered by the mediator, the insurgent general remained an _____ adversary, demanding total regime capitulation.",
+      "sentenceWithBlank": "Despite numerous territorial concessions and diplomatic compromises offered by the mediator, the insurgent general remained utterly _____ as an adversary, demanding total regime capitulation.",
       "options": [
         "Conciliatory",
         "Implacable",
@@ -14371,7 +14371,7 @@
     "pronunciationEn": "im-PLIS-it",
     "pronunciationBn": "ইম-প্লিস-ইট",
     "meaningBn": "অন্তর্নিহিত বা পরোক্ষ",
-    "meaningEn": "Implied though not plainly expressed; absolute and unreserved.",
+    "meaningEn": "Understood though not plainly expressed; absolute and unreserved.",
     "synonyms": [
       "implied",
       "hinted",
@@ -14393,7 +14393,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Although corporate bylaws contained no express requirement regarding mandatory weekend communication, there was an _____ consensus among senior executives that emails should be answered promptly.",
+      "sentenceWithBlank": "Although corporate bylaws contained no express requirement regarding mandatory weekend communication, there existed _____ consensus among senior executives that emails should be answered promptly.",
       "options": [
         "Overt",
         "Implicit",
@@ -14651,7 +14651,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "In the initial developmental phase of the technological revolution, early computer architectures were still an _____ patchwork of vacuum tubes and provisional wiring lacking standardized engineering protocols.",
+      "sentenceWithBlank": "In the initial developmental phase of the technological revolution, early computer architectures were still largely _____, consisting of vacuum tubes and provisional wiring lacking standardized engineering protocols.",
       "options": [
         "Consummate",
         "Inchoate",
@@ -15919,7 +15919,7 @@
     "pronunciationEn": "in-TRAK-tuh-bul",
     "pronunciationBn": "ইন-ট্র্যাক-টা-বাল",
     "meaningBn": "অবাধ্য বা নিয়ন্ত্রণ করা কঠিন এমন",
-    "meaningEn": "Hard to control, manage, or deal with; stubbornly stubborn.",
+    "meaningEn": "Hard to control, manage, or deal with; stubbornly resistant.",
     "synonyms": [
       "stubborn",
       "unmanageable",
@@ -16130,7 +16130,7 @@
         "সংক্ষিপ্ত করা"
       ],
       "explanationEn": "An overwhelming deluge of 'hundreds of thousands of error reports' hitting tech support portals describes being completely flooded and swamped ('inundated').",
-      "sentenceTranslationBn": "প্রত্যাশিত মোবাইল সফটওয়্যার প্যাচ হঠাৎ বিশ্বজুড়ে উন্মুক্ত করার পর প্রযুক্তিগত সহায়তা কেন্দ্রগুলো লক্ষ লক্ষ অভিযোগ ও ত্রুটির তথ্যে আক্ষরিক অর্থেই প্লাবিত হয়ে পড়েছিল।"
+      "sentenceTranslationBn": "ত্রুটিপূর্ণ মোবাইল সফটওয়্যার প্যাচ হঠাৎ বিশ্বজুড়ে উন্মুক্ত করার পর প্রযুক্তিগত সহায়তা কেন্দ্রগুলো লক্ষ লক্ষ অভিযোগ ও ত্রুটির তথ্যে আক্ষরিক অর্থেই প্লাবিত হয়ে পড়েছিল।"
     },
     "multiSynonyms": {
       "options": [
@@ -17235,18 +17235,18 @@
       "sentenceWithBlank": "To reconstruct the final harrowing moments before the aircraft vanished from radar, investigators meticulously examined the flight recorder and the navigator's official _____.",
       "options": [
         "Log",
-        "Ledger",
-        "Chronicle",
-        "Manifest",
-        "Archives"
+        "Erasure",
+        "Omission",
+        "Deletion",
+        "Guesswork"
       ],
       "correctIndex": 0,
       "optionMeaningsBn": [
         "দৈনন্দিন কার্যবিবরণী বা নথি",
-        "হিসাবের খাতা",
-        "কালানুক্রমিক ইতিহাস",
-        "যাত্রী বা পণ্যের তালিকা",
-        "ঐতিহাসিক নথিপত্র"
+        "মুছে ফেলা বা বিলুপ্তি",
+        "বাদ দেওয়া বা বিচ্যুতি",
+        "অপসারণ বা বর্জন",
+        "অনুমান বা আন্দাজ"
       ],
       "explanationEn": "Pairing with the aircraft's flight recorder, an official systematic written record kept by a navigator detailing events and coordinates is a formal record or logbook ('log').",
       "sentenceTranslationBn": "রাডার থেকে বিমানটি অদৃশ্য হওয়ার আগের শেষ ভয়াবহ মুহূর্তগুলো পুনর্নির্মাণ করতে তদন্তকারীরা ফ্লাইট রেকর্ডার এবং নেভিগেটরের দাপ্তরিক কার্যবিবরণী নথিটি খুঁটিয়ে পরীক্ষা করেছিলেন।"
@@ -17300,8 +17300,7 @@
     "synonyms": [
       "talkative",
       "garrulous",
-      "voluble",
-      "talky"
+      "voluble"
     ],
     "antonyms": [
       "reticent",
@@ -18168,8 +18167,7 @@
     "synonyms": [
       "cynic",
       "recluse",
-      "hater",
-      "misanthropist"
+      "hater"
     ],
     "antonyms": [
       "philanthropist",
@@ -18951,8 +18949,7 @@
     "synonyms": [
       "preclude",
       "prevent",
-      "eliminate",
-      "debar"
+      "eliminate"
     ],
     "antonyms": [
       "require",
@@ -19017,9 +19014,9 @@
           "meaningBn": "প্রমাণ দ্বারা সত্যতা প্রতিষ্ঠা করা"
         },
         {
-          "word": "Mitigate",
+          "word": "Amplify",
           "isSynonym": false,
-          "meaningBn": "কষ্ট বা তীব্রতা হ্রাস করা"
+          "meaningBn": "বাড়িয়ে তোলা বা তীব্রতর করা"
         }
       ]
     }
@@ -19736,8 +19733,7 @@
     "synonyms": [
       "morbid",
       "compulsive",
-      "diseased",
-      "pathologic"
+      "diseased"
     ],
     "antonyms": [
       "healthy",
@@ -20189,7 +20185,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Securing adequate fresh water remains a _____ geopolitical crisis in arid desert territories, sparking diplomatic skirmishes whenever river dams are constructed upstream.",
+      "sentenceWithBlank": "Securing adequate fresh water remains the most _____ geopolitical crisis in arid desert territories, sparking diplomatic skirmishes whenever river dams are constructed upstream.",
       "options": [
         "Ephemeral",
         "Evanescent",
@@ -20199,14 +20195,14 @@
       ],
       "correctIndex": 3,
       "optionMeaningsBn": [
-        "ক্ষণস্থায়ী",
+        "ক্ষণস্থায়ী ও স্বল্পজীবী",
         "বিলীয়মান",
-        "ক্ষণস্থায়ী",
+        "অল্পস্থায়ী ও বিলীয়মান",
         "চিরন্তন, চিরস্থায়ী বা বহুবর্ষজীবী",
         "মুহূর্তের"
       ],
       "explanationEn": "An enduring crisis in desert regions that repeatedly sparks skirmishes over river dams represents a persistent, continually recurring problem ('perennial').",
-      "sentenceTranslationBn": "শুষ্ক মরু অঞ্চলগুলোতে পর্যাপ্ত সুপেয় পানি নিশ্চিত করা একটি চিরন্তন ভূরাজনৈতিক সংকট হিসেবে রয়ে গেছে, যার ফলে উজান থেকে বাঁধ নির্মাণ করলেই কূটনৈতিক সংঘাত শুরু হয়।"
+      "sentenceTranslationBn": "শুষ্ক মরু অঞ্চলগুলোতে পর্যাপ্ত সুপেয় পানি নিশ্চিত করা সবচেয়ে চিরন্তন ভূরাজনৈতিক সংকট হিসেবে রয়ে গেছে, যার ফলে উজান থেকে বাঁধ নির্মাণ করলেই কূটনৈতিক সংঘাত শুরু হয়।"
     },
     "multiSynonyms": {
       "options": [
@@ -20257,8 +20253,7 @@
     "synonyms": [
       "treacherous",
       "disloyal",
-      "faithless",
-      "punic"
+      "faithless"
     ],
     "antonyms": [
       "loyal",
@@ -20363,7 +20358,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The inspector gave only a _____ glance at the construction scaffolding, failing completely to spot the loose structural bolts that later caused the disastrous collapse.",
+      "sentenceWithBlank": "The inspector gave only the most _____ glance at the construction scaffolding, failing completely to spot the loose structural bolts that later caused the disastrous collapse.",
       "options": [
         "Exhaustive",
         "Rigorous",
@@ -20380,7 +20375,7 @@
         "সম্পূর্ণ ও নিখুঁত"
       ],
       "explanationEn": "Failing to notice loose bolts because the inspection was reduced to a hasty glance describes an action carried out with minimal care, effort, or interest ('perfunctory').",
-      "sentenceTranslationBn": "পরিদর্শক ভবনের মাচার দিকে কেবল এক দায়সারা নজর দিয়েছিলেন, যার ফলে আলগা হয়ে থাকা কাঠামোগত নাটবল্টু তিনি দেখতে পাননি যা পরবর্তীতে ভয়াবহ দুর্ঘটনার কারণ হয়েছিল।"
+      "sentenceTranslationBn": "পরিদর্শক ভবনের মাচার দিকে কেবল নিতান্তই দায়সারা নজর দিয়েছিলেন, যার ফলে আলগা হয়ে থাকা কাঠামোগত নাটবল্টু তিনি দেখতে পাননি যা পরবর্তীতে ভয়াবহ দুর্ঘটনার কারণ হয়েছিল।"
     },
     "multiSynonyms": {
       "options": [
@@ -20604,13 +20599,13 @@
     "synonyms": [
       "calm",
       "unemotional",
-      "stoic",
-      "phlegmatical"
+      "stoic"
     ],
     "antonyms": [
       "excitable",
       "passionate",
-      "emotional"
+      "emotional",
+      "volatile"
     ],
     "examples": [
       {
@@ -20691,8 +20686,7 @@
     "synonyms": [
       "devotion",
       "reverence",
-      "godliness",
-      "piousness"
+      "godliness"
     ],
     "antonyms": [
       "impiety",
@@ -20715,7 +20709,7 @@
         "Piety",
         "Sacrilege",
         "Profanity",
-        "Impiousness",
+        "Impiety",
         "Blasphemy"
       ],
       "correctIndex": 0,
@@ -20870,8 +20864,7 @@
     "antonyms": [
       "rigidity",
       "brittleness",
-      "inflexibility",
-      "unmalleability"
+      "inflexibility"
     ],
     "examples": [
       {
@@ -21126,8 +21119,7 @@
     "synonyms": [
       "plunge",
       "dive",
-      "drop",
-      "plumb"
+      "drop"
     ],
     "antonyms": [
       "soar",
@@ -21736,8 +21728,7 @@
     "synonyms": [
       "arrogant",
       "brazen",
-      "audacious",
-      "assumptive"
+      "audacious"
     ],
     "antonyms": [
       "modest",
@@ -22344,8 +22335,7 @@
     "synonyms": [
       "exorbitant",
       "restrictive",
-      "excessive",
-      "prohibitory"
+      "excessive"
     ],
     "antonyms": [
       "affordable",
@@ -22696,8 +22686,7 @@
     "antonyms": [
       "impropriety",
       "indecency",
-      "rudeness",
-      "improperness"
+      "rudeness"
     ],
     "examples": [
       {
@@ -22789,7 +22778,7 @@
     "examples": [
       {
         "en": "State regulations proscribe the unauthorized dumping of toxic chemical waste.",
-        "bn": "সরকারি নিয়মে বিষাক্ত রাসায়নিক বর্জ্য যেখানে- সেখানে ফেলা সম্পূর্ণ নিষিদ্ধ।"
+        "bn": "সরকারি নিয়মে বিষাক্ত রাসায়নিক বর্জ্য যেখানে-সেখানে ফেলা সম্পূর্ণ নিষিদ্ধ।"
       },
       {
         "en": "The autocratic ruler moved quickly to proscribe opposition newspapers.",
@@ -22800,7 +22789,7 @@
       "sentenceWithBlank": "Following the tragic stadium fire, international football authorities moved swiftly to _____ the use of pyrotechnics and flares at all sanctioned athletic arenas.",
       "options": [
         "Endorse",
-        "Sanction",
+        "Permit",
         "Authorize",
         "Proscribe",
         "Mandate"
@@ -22808,8 +22797,8 @@
       "correctIndex": 3,
       "optionMeaningsBn": [
         "সমর্থন করা",
-        "অনুমোদন করা",
-        "অনুমতি দেওয়া",
+        "অনুমতি বা সম্মতি দেওয়া",
+        "আনুষ্ঠানিকভাবে অনুমোদন দেওয়া",
         "আইন দ্বারা নিষিদ্ধ বা বেআইনি ঘোষণা করা",
         "বাধ্যতামূলক করা"
       ],
@@ -22866,7 +22855,7 @@
       "sharp",
       "biting",
       "caustic",
-      "mordacious"
+      "acrid"
     ],
     "antonyms": [
       "mild",
@@ -22884,7 +22873,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "A _____ aroma of roasted garlic, crushed chillies, and fermented fish sauce wafted through the narrow alleys of the Bangkok night market, tantalizing hungry tourists.",
+      "sentenceWithBlank": "The _____ aroma of roasted garlic, crushed chillies, and fermented fish sauce wafted through the narrow alleys of the Bangkok night market, tantalizing hungry tourists.",
       "options": [
         "Pungent",
         "Bland",
@@ -22972,7 +22961,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Because long-term toxicity tests were still incomplete, the health ministry issued only a _____ authorization for the experimental antiviral medication, limiting its use to critical patients.",
+      "sentenceWithBlank": "Because long-term toxicity tests were still incomplete, the health ministry issued only _____ authorization for the experimental antiviral medication, limiting its use to critical patients.",
       "options": [
         "Absolute",
         "Unconditional",
@@ -23075,7 +23064,7 @@
         "সামঞ্জস্য বিধান করা",
         "তুচ্ছ বিষয়ে খুঁত ধরা বা অহেতুক তর্ক করা"
       ],
-      "explanationEn": "'Rather than addressing the overarching constitutional principles' contrasts major legal issues with arguing pettily over minor typographical ambiguities, which defines evading the point to quibble ('quibble').",
+      "explanationEn": "'Rather than addressing the overarching constitutional principles' contrasts major legal issues with arguing pettily over minor typographical ambiguities, which defines evading the point to raise petty objections ('quibble').",
       "sentenceTranslationBn": "যুগান্তকারী আপিল মামলাটিতে জড়িত মূল সাংবিধানিক নীতিগুলোর মুখোমুখি হওয়ার পরিবর্তে, আসামিপক্ষের আইনজীবীরা আইনের সামান্য মুদ্রণজনিত অস্পষ্টতা নিয়ে অহেতুক খুঁত ধরা ও তর্ক করার পথ বেছে নিয়েছিলেন।"
     },
     "multiSynonyms": {
@@ -23211,8 +23200,8 @@
     "meaningBn": "লঘু বা অভিজাত ভাবসম্পন্ন",
     "meaningEn": "Elevated, lofty, or esoteric in character; of thin density (of atmosphere).",
     "synonyms": [
-      "tenuous",
       "refined",
+      "thin",
       "esoteric",
       "lofty"
     ],
@@ -23243,8 +23232,8 @@
       "correctIndex": 3,
       "optionMeaningsBn": [
         "ঘন ও নিবিড়",
-        "ভারী",
-        "ভারী",
+        "ঘন বা পুরু",
+        "ভারী ও গুরুভার",
         "বাতাস হালকা বা পাতলা ও বিরল",
         "সম্পৃক্ত"
       ],
@@ -23295,7 +23284,7 @@
     "partOfSpeech": "adjective",
     "pronunciationEn": "rih-KAL-sih-trunt",
     "pronunciationBn": "রি-ক্যাল-সি-ট্র্যান্ট",
-    "meaningBn": "অবাধ্য বা চরম অবাধ্য",
+    "meaningBn": "অবাধ্য বা একগুঁয়ে",
     "meaningEn": "Stubbornly resistant to authority or control.",
     "synonyms": [
       "obstinate",
@@ -23319,7 +23308,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Faced with a _____ legislature that rejected every infrastructure compromise, the frustrated governor relied increasingly on executive orders to push key reforms.",
+      "sentenceWithBlank": "Faced with this _____ legislature that rejected every infrastructure compromise, the frustrated governor relied increasingly on executive orders to push key reforms.",
       "options": [
         "Recalcitrant",
         "Compliant",
@@ -23654,7 +23643,8 @@
     "antonyms": [
       "manageable",
       "responsive",
-      "amenable"
+      "amenable",
+      "compliant"
     ],
     "examples": [
       {
@@ -23822,8 +23812,7 @@
     "synonyms": [
       "demote",
       "downgrade",
-      "banish",
-      "classify"
+      "banish"
     ],
     "antonyms": [
       "promote",
@@ -24002,7 +23991,8 @@
     "antonyms": [
       "saint",
       "innocent",
-      "moralist"
+      "moralist",
+      "paragon"
     ],
     "examples": [
       {
@@ -24252,7 +24242,7 @@
     "pronunciationEn": "rez-uh-LOO-shun",
     "pronunciationBn": "রেজ-আ-লু-শান",
     "meaningBn": "দৃঢ় সংকল্প বা সমাধান",
-    "meaningEn": "A formal expression by a meeting; agreed to by a vote.",
+    "meaningEn": "A firm decision or steadfast determination to do something; a settlement or solution.",
     "synonyms": [
       "determination",
       "resolve",
@@ -24538,7 +24528,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "As they crossed the threshold of the centuries-old gothic cathedral, the rowdy tourists fell into a _____ hush, overcome by profound awe for the sacred architecture and solemn atmosphere.",
+      "sentenceWithBlank": "As they crossed the threshold of the centuries-old gothic cathedral, the rowdy tourists fell into _____ silence, overcome by profound awe for the sacred architecture and solemn atmosphere.",
       "options": [
         "Facetious",
         "Cavalier",
@@ -24775,6 +24765,7 @@
     "word": "Sanction",
     "partOfSpeech": "verb",
     "isContronym": true,
+    "contronymNote": "This is a contronym; it can mean both to approve and to penalize.",
     "pronunciationEn": "SANGK-shun",
     "pronunciationBn": "স্যাংক-শান",
     "meaningBn": "অনুমোদন দেওয়া বা নিষেধাজ্ঞা আরোপ করা",
@@ -24869,8 +24860,7 @@
     "synonyms": [
       "satisfy",
       "gorge",
-      "glut",
-      "binge"
+      "glut"
     ],
     "antonyms": [
       "starve",
@@ -25123,6 +25113,8 @@
     "indexInSource": 292,
     "word": "Secrete",
     "partOfSpeech": "verb",
+    "isContronym": true,
+    "contronymNote": "This is a contronym; it can mean both to release a substance and to hide something away.",
     "pronunciationEn": "sih-KREET",
     "pronunciationBn": "সি-ক্রিট",
     "meaningBn": "নিঃসরণ করা বা লুকিয়ে রাখা",
@@ -25217,8 +25209,7 @@
     "synonyms": [
       "fragment",
       "sliver",
-      "splinter",
-      "sherd"
+      "splinter"
     ],
     "antonyms": [
       "whole",
@@ -25304,8 +25295,7 @@
     "synonyms": [
       "doubter",
       "cynic",
-      "questioner",
-      "sceptic"
+      "questioner"
     ],
     "antonyms": [
       "believer",
@@ -25564,8 +25554,7 @@
     "synonyms": [
       "misleading",
       "deceptive",
-      "fallacious",
-      "gilded"
+      "fallacious"
     ],
     "antonyms": [
       "genuine",
@@ -25583,7 +25572,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Although the corporate lobbyist's statistical presentation appeared persuasive at first glance, forensic accountants quickly unmasked it as a _____ argument constructed upon cherry-picked anomalies.",
+      "sentenceWithBlank": "Although the corporate lobbyist's statistical presentation appeared persuasive at first glance, forensic accountants quickly unmasked the argument as wholly _____ constructed upon cherry-picked anomalies.",
       "options": [
         "Impeccable",
         "Unassailable",
@@ -25906,7 +25895,7 @@
     "partOfSpeech": "verb",
     "pronunciationEn": "STINT",
     "pronunciationBn": "স্টিন্ট",
-    "meaningBn": "সংকোচন করা বা নির্দিষ্ট মেয়াদের দায়িত্ব",
+    "meaningBn": "কৃপণতা করা বা সরবরাহ সংকুচিত করা",
     "meaningEn": "To restrict, supply in an ungenerous manner, or be frugal with.",
     "synonyms": [
       "skimp",
@@ -25925,8 +25914,8 @@
         "bn": "বন্ধুরা বাড়িতে এলে ভালো নিমন্ত্রণকর্তারা খাবার বা পানীয়তে কখনো কার্পণ্য করেন না।"
       },
       {
-        "en": "After a two-year stint in the navy, he returned to college.",
-        "bn": "নৌবাহিনীতে দুই বছরের মেয়াদী সেবা শেষে তিনি পুনরায় কলেজে ফিরে যান।"
+        "en": "She refused to stint on safety gear despite the tight budget.",
+        "bn": "সীমিত বাজেট থাকা সত্ত্বেও তিনি নিরাপত্তা সরঞ্জামে কোনো কার্পণ্য করতে অস্বীকার করেছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -26171,8 +26160,7 @@
     "synonyms": [
       "striped",
       "grooved",
-      "banded",
-      "striate"
+      "banded"
     ],
     "antonyms": [
       "smooth",
@@ -26553,7 +26541,7 @@
         "হ্রাস পাওয়া বা শান্ত হওয়া"
       ],
       "explanationEn": "Waiting to launch rescue boats until fierce gale-force winds die down and become less violent requires a verb meaning to abate or decrease in strength ('subside').",
-      "sentenceTranslationBn": "প্লাবিত এলাকাগুলোতে অগভীর উদ্ধাকারী নৌকা নামানোর আগে জরুরি চিকিৎসাকর্মী এবং বন্যা ত্রাণ স্বেচ্ছাসেবকদের তীব্র ঝড়ো হাওয়ার বেগ শান্ত ও হ্রাস না পাওয়া পর্যন্ত অপেক্ষা করতে হয়েছিল।"
+      "sentenceTranslationBn": "প্লাবিত এলাকাগুলোতে অগভীর উদ্ধারকারী নৌকা নামানোর আগে জরুরি চিকিৎসাকর্মী এবং বন্যা ত্রাণ স্বেচ্ছাসেবকদের তীব্র ঝড়ো হাওয়ার বেগ শান্ত ও হ্রাস না পাওয়া পর্যন্ত অপেক্ষা করতে হয়েছিল।"
     },
     "multiSynonyms": {
       "options": [
@@ -26604,8 +26592,7 @@
     "synonyms": [
       "verify",
       "corroborate",
-      "authenticate",
-      "realize"
+      "authenticate"
     ],
     "antonyms": [
       "disprove",
@@ -26885,7 +26872,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Although the treaty contained no explicit language surrendering maritime territory, the defense minister's persistent silence was interpreted by neighboring states as a _____ acquiescence to their claims.",
+      "sentenceWithBlank": "Although the treaty contained no explicit language surrendering maritime territory, the defense minister's persistent silence was interpreted by neighboring states as _____ acquiescence to their claims.",
       "options": [
         "Overt",
         "Explicit",
@@ -27035,7 +27022,7 @@
     "pronunciationEn": "TEN-yoo-us",
     "pronunciationBn": "টেন-ইউ-আস",
     "meaningBn": "দুর্বল বা কৃশকায় ও ক্ষীণ",
-    "meaningEn": "Very weak, slender, slight, or insubstantial; tenuous grasp.",
+    "meaningEn": "Very weak, slender, slight, or insubstantial.",
     "synonyms": [
       "flimsy",
       "fragile",
@@ -27319,7 +27306,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Transporting heavy relief supplies to the stranded mountain outpost required navigating a _____ unpaved route featuring dozens of treacherous switchbacks and blind precipices.",
+      "sentenceWithBlank": "Transporting heavy relief supplies to the stranded mountain outpost required navigating an unpaved, _____ route featuring dozens of treacherous switchbacks and blind precipices.",
       "options": [
         "Direct",
         "Unswerving",
@@ -27470,7 +27457,7 @@
     "pronunciationEn": "trans-GRESH-un",
     "pronunciationBn": "ট্র্যান্স-গ্রেশ-আন",
     "meaningBn": "আইন লঙ্ঘন বা পাপ",
-    "meaningEn": "The act of transgressing; the violation of a law or a duty or moral principle.",
+    "meaningEn": "The violation of a law, duty, or moral principle.",
     "synonyms": [
       "violation",
       "offense",
@@ -27561,8 +27548,7 @@
     "synonyms": [
       "ferocity",
       "aggressiveness",
-      "belligerence",
-      "truculency"
+      "belligerence"
     ],
     "antonyms": [
       "gentleness",
@@ -28015,7 +28001,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Without substantial state subsidies and widespread grid storage infrastructure, commercializing hydrogen fuel-cell haulage vehicles on an industrial scale was deemed economically not _____ by automotive analysts.",
+      "sentenceWithBlank": "Only with substantial state subsidies and widespread grid storage infrastructure could commercializing hydrogen fuel-cell haulage vehicles on an industrial scale be deemed economically _____ by automotive analysts.",
       "options": [
         "Futile",
         "Unfeasible",
@@ -28031,8 +28017,8 @@
         "কার্যকর বা টিকে থাকার যোগ্য ও বাস্তবায়নযোগ্য",
         "কাল্পনিক ও অসম্ভব"
       ],
-      "explanationEn": "Noting that commercialization could not succeed without subsidies requires an adjective meaning capable of working successfully and surviving, which here is negated as 'not _____' ('viable').",
-      "sentenceTranslationBn": "উল্লেখযোগ্য রাষ্ট্রীয় ভর্তুকি এবং গ্রিড স্টোরেজের ব্যাপক অবকাঠামো ছাড়া শিল্প পরিসরে হাইড্রোজেন ফুয়েল-সেল ভিত্তিক বাণিজ্যিক ভারী যানবাহন উৎপাদনকে অটোমোবাইল বিশ্লেষকেরা অর্থনৈতিকভাবে বাস্তবায়নযোগ্য বা কার্যকর নয় বলে বিবেচনা করেছিলেন।"
+      "explanationEn": "Stating that commercialization could succeed 'Only with substantial state subsidies' and infrastructure indicates what is required for the project to be deemed economically workable and capable of succeeding ('viable').",
+      "sentenceTranslationBn": "কেবল উল্লেখযোগ্য রাষ্ট্রীয় ভর্তুকি এবং গ্রিড স্টোরেজের ব্যাপক অবকাঠামো থাকলেই শিল্প পরিসরে হাইড্রোজেন ফুয়েল-সেল ভিত্তিক বাণিজ্যিক ভারী যানবাহন উৎপাদনকে অটোমোবাইল বিশ্লেষকেরা অর্থনৈতিকভাবে বাস্তবায়নযোগ্য বা কার্যকর বলে বিবেচনা করতে পারেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -28079,7 +28065,7 @@
     "pronunciationEn": "VIS-kus",
     "pronunciationBn": "ভিস-কাস",
     "meaningBn": "আঠালো বা ঘন আঠার মতো",
-    "meaningEn": "Having a thick, sticky consistency between solid and liquid; high viscosity.",
+    "meaningEn": "Having a thick, sticky consistency between solid and liquid.",
     "synonyms": [
       "sticky",
       "thick",
@@ -28468,7 +28454,7 @@
         "অসতর্ক"
       ],
       "explanationEn": "Having suffered past losses to fraud makes an investor cautious and vigilant, meaning they remain alert, suspicious, and watchful ('wary') of similar risks.",
-      "sentenceTranslationBn": "অতীতে অনিয়ন্ত্রিত পঞ্জি স্কিমে মারাত্মক আর্থিক ক্ষতির সম্মুখীন হওয়ায় অবসরপ্রাপ্ত হিসাবরক্ষক অনুমাননির্ভর বিদেশি বিনিয়োগের প্রস্তাবগুলোর ব্যাপারে অত্যন্ত সতর্ক ও সাবধানী ছিলেন।"
+      "sentenceTranslationBn": "অতীতে অনিয়ন্ত্রিত পিরামিড স্কিমে মারাত্মক আর্থিক ক্ষতির সম্মুখীন হওয়ায় অবসরপ্রাপ্ত হিসাবরক্ষক অনুমাননির্ভর বিদেশি বিনিয়োগের প্রস্তাবগুলোর ব্যাপারে অত্যন্ত সতর্ক ও সাবধানী ছিলেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -28490,7 +28476,7 @@
         {
           "word": "Pungent",
           "isSynonym": false,
-          "meaningBn": "ঝাঁঝালো ও তীক্ষ্ণ তীব্র"
+          "meaningBn": "তীব্র বা ঝাঁঝালো"
         },
         {
           "word": "Caustic",
@@ -28693,8 +28679,7 @@
     "synonyms": [
       "fanatic",
       "extremist",
-      "militant",
-      "drumbeater"
+      "militant"
     ],
     "antonyms": [
       "moderate",

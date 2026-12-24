@@ -28,6 +28,7 @@ export const ResetConfirmButton: React.FC<ResetConfirmButtonProps> = ({
   onConfirm
 }) => {
   const wrapRef = useRef<HTMLDivElement | null>(null);
+  const triggerRef = useRef<HTMLButtonElement | null>(null);
   const [confirmOpen, setConfirmOpen] = useState(false);
 
   useEffect(() => {
@@ -42,7 +43,11 @@ export const ResetConfirmButton: React.FC<ResetConfirmButtonProps> = ({
       }
     };
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setConfirmOpen(false);
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        setConfirmOpen(false);
+        triggerRef.current?.focus();
+      }
     };
     document.addEventListener('pointerdown', onPointerDown);
     window.addEventListener('keydown', onKeyDown);
@@ -57,6 +62,7 @@ export const ResetConfirmButton: React.FC<ResetConfirmButtonProps> = ({
   return (
     <div className="reset-action-wrap" ref={wrapRef}>
       <button
+        ref={triggerRef}
         type="button"
         disabled={disabled}
         onClick={() => setConfirmOpen(prev => !prev)}

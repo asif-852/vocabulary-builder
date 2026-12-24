@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { SentenceCompletionQuestion, VocabSourceId, VocabWord } from '../../data/vocabSchema';
 import { getWordSentenceQuestions, isBagdharaSource, isBiporitSource, isEkkothaySource, isShobdarthoSource, isSomarthokSource } from '../../data/catalog';
 import { useSetWords } from '../../hooks/useSetWords';
+import { usePracticeKeyboard } from '../../hooks/usePracticeKeyboard';
 import type { FavouritesApi } from '../../hooks/useFavourites';
 import { DataLoadState } from '../DataLoadState';
 import { MissedWordsPanel } from './MissedWordsPanel';
@@ -24,6 +25,17 @@ interface QuestionState {
 }
 
 const BN_OPTION_LABELS = ['ক', 'খ', 'গ', 'ঘ'];
+
+const BN_OPTION_KEY_MAP: Record<string, number> = {
+  '\u0995': 0,
+  '\u0996': 1,
+  '\u0997': 2,
+  '\u0998': 3,
+  '\u09e7': 0,
+  '\u09e8': 1,
+  '\u09e9': 2,
+  '\u09ea': 3
+};
 
 const formatEkkothayTheme = (theme?: string): string => {
   if (!theme) return 'বিবিধ';
@@ -74,7 +86,7 @@ export const BanglaQuizMode: React.FC<BanglaQuizModeProps> = ({
         <p style={{ color: 'var(--text-secondary)', marginBottom: '12px' }}>
           {isBagdhara || isEkkothay ? 'No entries in this set.' : isShobdartho || isSomarthok ? 'No words in this set.' : 'No pairs in this set.'}
         </p>
-        <button onClick={onBackToHub} className="pill-button">{fullBackLabel}</button>
+        <button type="button" onClick={onBackToHub} className="pill-button">{fullBackLabel}</button>
       </div>
     );
   }
@@ -149,7 +161,7 @@ const BanglaQuizContent: React.FC<{
   const isComplete = currentIndex >= questions.length;
 
   const handleSelectOption = (optIndex: number) => {
-    if (!sc || currentState.isAnswered) return;
+    if (!sc || currentState.isAnswered || optIndex < 0 || optIndex >= sc.options.length) return;
     const isCorrect = optIndex === sc.correctIndex;
     setAnswers(prev => ({
       ...prev,
@@ -174,6 +186,16 @@ const BanglaQuizContent: React.FC<{
       setCurrentIndex(prev => prev - 1);
     }
   };
+
+  usePracticeKeyboard({
+    enabled: !isComplete && Boolean(sc),
+    optionCount: !isComplete && sc ? sc.options.length : 0,
+    onSelect: handleSelectOption,
+    canAdvance: currentState.isAnswered,
+    onNext: handleNext,
+    onPrev: handlePrev,
+    extraKeyMap: BN_OPTION_KEY_MAP
+  });
 
   const handleRetry = () => {
     setAnswers({});
@@ -221,6 +243,7 @@ const BanglaQuizContent: React.FC<{
 
           <div className="practice-summary-actions">
             <button
+              type="button"
               onClick={handleRetry}
               className="pill-button"
               style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -229,6 +252,7 @@ const BanglaQuizContent: React.FC<{
               <span>Retry this set</span>
             </button>
             <button
+              type="button"
               onClick={onBackToHub}
               className="pill-button active"
               style={{ backgroundColor: 'var(--practice-accent)', borderColor: 'var(--practice-accent)' }}
@@ -271,6 +295,7 @@ const BanglaQuizContent: React.FC<{
       {/* Top Bar */}
       <div className="practice-top-bar">
         <button
+          type="button"
           onClick={onBackToHub}
           className="pill-button practice-top-back"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -342,7 +367,18 @@ const BanglaQuizContent: React.FC<{
             return (
               <div
                 key={optIdx}
+                className="practice-option"
+                role="button"
+                tabIndex={currentState.isAnswered ? -1 : 0}
+                aria-disabled={currentState.isAnswered}
+                aria-label={`Option ${BN_OPTION_LABELS[optIdx] ?? optIdx + 1}: ${opt}`}
                 onClick={() => handleSelectOption(optIdx)}
+                onKeyDown={e => {
+                  if (!currentState.isAnswered && !e.repeat && (e.key === 'Enter' || e.key === ' ')) {
+                    e.preventDefault();
+                    handleSelectOption(optIdx);
+                  }
+                }}
                 style={{
                   backgroundColor: bg,
                   border: `1.5px solid ${borderColor}`,
@@ -395,6 +431,7 @@ const BanglaQuizContent: React.FC<{
         {/* Post-Answer Twin Contrast Box */}
         {currentState.isAnswered && (
           <div
+            aria-live="polite"
             style={{
               backgroundColor: '#f8fafc',
               border: '1px solid #cbd5e1',
@@ -560,6 +597,7 @@ const BanglaQuizContent: React.FC<{
       {/* Bottom Nav */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <button
+          type="button"
           onClick={handlePrev}
           disabled={currentIndex === 0}
           className="pill-button"
@@ -570,6 +608,7 @@ const BanglaQuizContent: React.FC<{
         </button>
 
         <button
+          type="button"
           onClick={handleNext}
           className="pill-button active"
           style={{ backgroundColor: 'var(--practice-accent)', borderColor: 'var(--practice-accent)' }}
@@ -577,6 +616,10 @@ const BanglaQuizContent: React.FC<{
           <span>{currentIndex === questions.length - 1 ? 'Finish Drill' : 'Next'}</span>
           <ArrowRight size={16} />
         </button>
+      </div>
+
+      <div className="practice-kbd-hint">
+        {`Keys: 1-${sc.options.length} or A-${String.fromCharCode(64 + sc.options.length)} to answer · Enter or → for next`}
       </div>
     </div>
   );

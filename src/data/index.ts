@@ -178,6 +178,7 @@ export function wordsNeedAllCorporaForMeaning(
   if (corpus.length === 0 || setWords.length === 0) return false;
   return setWords.some(targetWord => {
     const targetLower = targetWord.word.toLowerCase();
+    const targetWordStartRe = new RegExp('\\b' + escapeRegExp(targetLower));
     const lowerSyns = new Set([
       targetLower,
       ...targetWord.synonyms.map(s => s.toLowerCase()),
@@ -188,7 +189,7 @@ export function wordsNeedAllCorporaForMeaning(
       const wLower = w.word.toLowerCase();
       if (wLower === targetLower || lowerSyns.has(wLower)) return false;
       if (w.synonyms.some(s => lowerSyns.has(s.toLowerCase()))) return false;
-      if (w.meaningEn.toLowerCase().includes(targetLower)) return false;
+      if (targetWordStartRe.test(w.meaningEn.toLowerCase())) return false;
       return true;
     });
     return samePos.length < count;
@@ -319,6 +320,49 @@ function selectLengthMatchedPool(candidates: VocabWord[], targetLen: number, cou
   return candidates;
 }
 
+function escapeRegExp(str: string): string {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+interface RarePosPoolEntry {
+  word: string;
+  meaningEn: string;
+  meaningBn: string;
+}
+
+const RARE_POS_POOLS: Record<'adverb' | 'preposition', RarePosPoolEntry[]> = {
+  adverb: [
+    { word: 'Ostensibly', meaningEn: 'apparently or purportedly, though not necessarily actually', meaningBn: 'আপাতদৃষ্টিতে বা বাহ্যত' },
+    { word: 'Invariably', meaningEn: 'in every case or on every occasion; without exception', meaningBn: 'সর্বদাই বা অপরিবর্তনীয়ভাবে' },
+    { word: 'Vehemently', meaningEn: 'in a forceful, passionate, or intensely emotional manner', meaningBn: 'তীব্রভাবে বা প্রবল আবেগের সাথে' },
+    { word: 'Deliberately', meaningEn: 'consciously and intentionally; in a careful, unhurried way', meaningBn: 'ইচ্ছাকৃতভাবে বা উদ্দেশ্যপ্রণোদিতভাবে' },
+    { word: 'Candidly', meaningEn: 'in an honest, frank, and straightforward manner', meaningBn: 'অকপটে বা স্পষ্টভাবে' },
+    { word: 'Reluctantly', meaningEn: 'in an unwilling, hesitant, or disinclined manner', meaningBn: 'অনিচ্ছার সাথে বা দ্বিধাভরে' },
+    { word: 'Furtively', meaningEn: 'in a secretive, stealthy way to avoid being noticed', meaningBn: 'গোপনে বা চুপিসারে' },
+    { word: 'Lavishly', meaningEn: 'in a rich, extravagant, or overly generous manner', meaningBn: 'অপব্যয়ীভাবে বা বিপুলভাবে' },
+    { word: 'Meticulously', meaningEn: 'with extreme care and close attention to every detail', meaningBn: 'খুঁটিনাটিসহ অত্যন্ত যত্নভাবে' },
+    { word: 'Abruptly', meaningEn: 'suddenly and unexpectedly; in a curt or brusque manner', meaningBn: 'হঠাৎ করে বা আকস্মিকভাবে' },
+    { word: 'Inexorably', meaningEn: 'in a way that cannot be stopped, altered, or resisted', meaningBn: 'অনিবার্যভাবে বা অপ্রতিরোধ্যভাবে' },
+    { word: 'Tacitly', meaningEn: 'in a manner understood or implied without being spoken', meaningBn: 'নীরবে বা মৌন সম্মতিতে' },
+    { word: 'Begrudgingly', meaningEn: 'in a resentful, envious, or unwilling manner', meaningBn: 'ক্ষোভের সাথে বা অনিচ্ছাকৃতভাবে' },
+    { word: 'Scarcely', meaningEn: 'only just; almost not at all; by a narrow margin', meaningBn: 'কদাচিৎ বা প্রায় না বললেই চলে' }
+  ],
+  preposition: [
+    { word: 'Beneath', meaningEn: 'extending or situated directly under something else', meaningBn: 'নিচে বা তলদেশে' },
+    { word: 'Throughout', meaningEn: 'in every part of a place; from start to finish of time', meaningBn: 'সর্বত্র বা সমগ্র সময় জুড়ে' },
+    { word: 'Despite', meaningEn: 'without being affected by; in spite of an obstacle', meaningBn: 'সত্ত্বেও বা উপেক্ষা করে' },
+    { word: 'Toward', meaningEn: 'in the direction of; approaching a place, time, or goal', meaningBn: 'দিকে বা অভিমুখে' },
+    { word: 'Notwithstanding', meaningEn: 'in spite of; without being prevented by a circumstance', meaningBn: 'তথাপি বা সত্ত্বেও' },
+    { word: 'Underneath', meaningEn: 'situated directly below or concealed beneath another surface', meaningBn: 'তলায় বা নিচে আবৃত অবস্থায়' },
+    { word: 'Alongside', meaningEn: 'close to the side of; together and in cooperation with', meaningBn: 'পাশাপাশি বা সংলগ্ন হয়ে' },
+    { word: 'Via', meaningEn: 'traveling through a place; by means of or using a method', meaningBn: 'মাধ্যমে বা হয়ে' }
+  ]
+};
+
+function isRarePos(pos?: string): pos is 'adverb' | 'preposition' {
+  return pos === 'adverb' || pos === 'preposition';
+}
+
 /**
  * Returns distractor definitions of the EXACT SAME part of speech (or grammarRole for phrases) from the corpus.
  * Guarantees no semantic overlap, synonym conflict, or mention of target word.
@@ -326,6 +370,7 @@ function selectLengthMatchedPool(candidates: VocabWord[], targetLen: number, cou
 export function getMeaningDistractors(targetWord: VocabWord, count = 3): VocabWord[] {
   const corpus = getSourceWords(targetWord.source);
   const targetLower = targetWord.word.toLowerCase();
+  const targetWordStartRe = new RegExp('\\b' + escapeRegExp(targetLower));
   const targetMeaningEn = targetWord.meaningEn.toLowerCase().trim();
   const targetMeaningBn = targetWord.meaningBn.toLowerCase().trim();
   const lowerSyns = new Set([
@@ -342,8 +387,8 @@ export function getMeaningDistractors(targetWord: VocabWord, count = 3): VocabWo
     if (w.synonyms.some(s => lowerSyns.has(s.toLowerCase()))) return false;
     const wMeaningEn = w.meaningEn.toLowerCase().trim();
     if (wMeaningEn === targetMeaningEn || w.meaningBn.toLowerCase().trim() === targetMeaningBn) return false;
-    // Disallow words whose definition contains the target word
-    if (wMeaningEn.includes(targetLower)) return false;
+    // Disallow words whose definition starts a word with the target word (catches derivatives, ignores substrings like "esteem" for "teem")
+    if (targetWordStartRe.test(wMeaningEn)) return false;
     return true;
   };
 
@@ -381,17 +426,44 @@ export function getMeaningDistractors(targetWord: VocabWord, count = 3): VocabWo
 
   const seed = hashString(targetWord.word, targetWord.indexInSource + 47);
   const targetInitial = targetWord.word.charAt(0).toUpperCase();
-  return selectDiverseDistractors(pool, count, seed, new Set([targetInitial]));
+  const selected = selectDiverseDistractors(pool, count, seed, new Set([targetInitial]));
+
+  if (selected.length < count && isRarePos(targetWord.partOfSpeech)) {
+    const pos = targetWord.partOfSpeech;
+    const excludedWords = new Set<string>([
+      ...lowerSyns,
+      ...selected.map(w => w.word.toLowerCase())
+    ]);
+    const fallbackPool = deterministicShuffle(
+      RARE_POS_POOLS[pos],
+      hashString(targetWord.word, targetWord.indexInSource + 409)
+    );
+    let n = 1;
+    for (const item of fallbackPool) {
+      if (selected.length >= count) break;
+      const lower = item.word.toLowerCase();
+      if (excludedWords.has(lower)) continue;
+      excludedWords.add(lower);
+      selected.push({
+        id: `fallback-${pos}-${n++}`,
+        source: targetWord.source,
+        setNumber: 0,
+        indexInSource: 0,
+        word: item.word,
+        partOfSpeech: pos,
+        meaningEn: item.meaningEn,
+        meaningBn: item.meaningBn,
+        synonyms: [],
+        antonyms: [],
+        examples: []
+      });
+    }
+  }
+
+  return selected;
 }
 
 const capitalizeWord = (s: string) => s ? s.charAt(0).toUpperCase() + s.slice(1).toLowerCase() : s;
-
-const ADVERB_POOL = [
-  { word: 'Ostensibly', meaningBn: 'আপাতদৃষ্টিতে বা বাহ্যত' },
-  { word: 'Invariably', meaningBn: 'সর্বদাই বা অপরিবর্তনীয়ভাবে' },
-  { word: 'Vehemently', meaningBn: 'তীব্রভাবে বা প্রবল আবেগের সাথে' },
-  { word: 'Deliberately', meaningBn: 'ইচ্ছাকৃতভাবে বা উদ্দেশ্যপ্রণোদিতভাবে' }
-];
 
 /**
  * Returns single synonym options (1 correct + 3 same-POS distractors, including traps)
@@ -427,15 +499,7 @@ export function getSingleSynonymQuestion(targetWord: VocabWord): {
     });
   }
 
-  if (targetWord.partOfSpeech === 'adverb') {
-    for (const adv of ADVERB_POOL) {
-      if (distractorWords.length >= 3) break;
-      const lower = adv.word.toLowerCase();
-      if (!lowerSyns.has(lower) && !distractorWords.some(d => d.word.toLowerCase() === lower)) {
-        distractorWords.push(adv);
-      }
-    }
-  } else {
+  if (!isRarePos(targetWord.partOfSpeech)) {
     // Filter candidates: same POS, no synonym or antonym intersection
     const candidates = corpus.filter(w => {
       const cName = w.word.toLowerCase();
@@ -466,6 +530,26 @@ export function getSingleSynonymQuestion(targetWord: VocabWord): {
         word: capitalizeWord(c.word),
         meaningBn: c.meaningBn
       });
+    }
+  }
+
+  // Use or top up from RARE_POS_POOLS when target POS has a pool and fewer than 3 distractors were found
+  if (distractorWords.length < 3 && isRarePos(targetWord.partOfSpeech)) {
+    const excludedWords = new Set<string>([
+      ...lowerSyns,
+      ...lowerAnts,
+      ...distractorWords.map(d => d.word.toLowerCase())
+    ]);
+    const pool = deterministicShuffle(
+      RARE_POS_POOLS[targetWord.partOfSpeech],
+      hashString(targetWord.word, targetWord.indexInSource + 109)
+    );
+    for (const item of pool) {
+      if (distractorWords.length >= 3) break;
+      const lower = item.word.toLowerCase();
+      if (excludedWords.has(lower)) continue;
+      excludedWords.add(lower);
+      distractorWords.push({ word: item.word, meaningBn: item.meaningBn });
     }
   }
 
@@ -513,15 +597,7 @@ export function getSingleAntonymQuestion(targetWord: VocabWord): {
     });
   }
 
-  if (targetWord.partOfSpeech === 'adverb') {
-    for (const adv of ADVERB_POOL) {
-      if (distractorWords.length >= 3) break;
-      const lower = adv.word.toLowerCase();
-      if (!lowerAnts.has(lower) && !distractorWords.some(d => d.word.toLowerCase() === lower)) {
-        distractorWords.push(adv);
-      }
-    }
-  } else {
+  if (!isRarePos(targetWord.partOfSpeech)) {
     const candidates = corpus.filter(w => {
       const cName = w.word.toLowerCase();
       if (lowerAnts.has(cName) || lowerSyns.has(cName)) return false;
@@ -553,6 +629,26 @@ export function getSingleAntonymQuestion(targetWord: VocabWord): {
         word: capitalizeWord(c.word),
         meaningBn: c.meaningBn
       });
+    }
+  }
+
+  // Use or top up from RARE_POS_POOLS when target POS has a pool and fewer than 3 distractors were found
+  if (distractorWords.length < 3 && isRarePos(targetWord.partOfSpeech)) {
+    const excludedWords = new Set<string>([
+      ...lowerAnts,
+      ...lowerSyns,
+      ...distractorWords.map(d => d.word.toLowerCase())
+    ]);
+    const pool = deterministicShuffle(
+      RARE_POS_POOLS[targetWord.partOfSpeech],
+      hashString(targetWord.word, targetWord.indexInSource + 211)
+    );
+    for (const item of pool) {
+      if (distractorWords.length >= 3) break;
+      const lower = item.word.toLowerCase();
+      if (excludedWords.has(lower)) continue;
+      excludedWords.add(lower);
+      distractorWords.push({ word: item.word, meaningBn: item.meaningBn });
     }
   }
 
@@ -604,9 +700,7 @@ export function getMultiSynonymOptions(targetWord: VocabWord): {
     w => w.partOfSpeech === targetWord.partOfSpeech &&
          !lowerSyns.has(w.word.toLowerCase()) &&
          !lowerAnts.has(w.word.toLowerCase()) &&
-         !w.synonyms.some(s => lowerSyns.has(s.toLowerCase())) &&
-         w.word.toLowerCase() !== 'abate' &&
-         w.word.toLowerCase() !== 'aberrant'
+         !w.synonyms.some(s => lowerSyns.has(s.toLowerCase()))
   );
 
   const excludeInitials = new Set<string>(trueSyns.map(s => s.charAt(0).toUpperCase()));

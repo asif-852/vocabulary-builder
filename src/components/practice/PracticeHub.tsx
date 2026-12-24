@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { PracticeModeId, VocabSourceId } from '../../data/vocabSchema';
 import {
   SOURCES_INFO,
@@ -123,9 +123,9 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
     {
       id: 'multi_synonym',
       title: 'Synonyms (Multiple)',
-      description: 'Select all correct synonyms among the checkboxes. Comprehensive test of lexical range.',
+      description: 'Select the 3 correct synonyms among 6 options. Comprehensive test of lexical range.',
       icon: <CheckSquare size={20} color="#d97706" />,
-      badge: '6–7 Checkboxes'
+      badge: '6 Options · 3 Correct'
     },
     {
       id: 'single_synonym',
@@ -168,11 +168,45 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
       title: `${idx + 1}. ${m.title}`
     }));
 
-  if (isFav && favouriteWordCount === 0) {
+  const isEmptyFav = isFav && favouriteWordCount === 0;
+  const kbdStateRef = useRef({ modes, onSelectMode });
+  kbdStateRef.current = { modes, onSelectMode };
+
+  useEffect(() => {
+    if (isEmptyFav || modes.length === 0) return;
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.defaultPrevented || e.repeat) return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const target = e.target;
+      if (target instanceof Element) {
+        const tag = target.tagName;
+        if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+        if (target instanceof HTMLElement && target.isContentEditable) return;
+        if (target.closest('input, textarea, select, [contenteditable=""], [contenteditable="true"]')) return;
+      }
+      if (document.querySelector('[role="alertdialog"], [role="menu"]')) return;
+
+      const { modes: currentModes, onSelectMode: selectMode } = kbdStateRef.current;
+      if (e.key.length === 1 && e.key >= '1' && e.key <= '9') {
+        const idx = Number(e.key) - 1;
+        if (idx < currentModes.length) {
+          e.preventDefault();
+          selectMode(currentModes[idx].id);
+        }
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isEmptyFav, modes.length]);
+
+  if (isEmptyFav) {
     return (
       <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
         <div>
           <button
+            type="button"
             onClick={onBackToSet}
             className="pill-button"
             style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -200,6 +234,7 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
     <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
       <div>
         <button
+          type="button"
           onClick={onBackToSet}
           className="pill-button"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -257,7 +292,16 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
             <div
               key={m.id}
               className="card-hover-practice"
+              role="button"
+              tabIndex={0}
+              aria-label={m.title}
               onClick={() => onSelectMode(m.id)}
+              onKeyDown={e => {
+                if (!e.repeat && (e.key === 'Enter' || e.key === ' ')) {
+                  e.preventDefault();
+                  onSelectMode(m.id);
+                }
+              }}
               style={{
                 backgroundColor: '#ffffff',
                 border: '1px solid var(--border-color)',
@@ -305,6 +349,12 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
             </div>
           ))}
         </div>
+
+        {modes.length > 1 && (
+          <div className="practice-kbd-hint">
+            {`Keys: 1-${modes.length} to choose practice mode`}
+          </div>
+        )}
       </div>
     </div>
   );

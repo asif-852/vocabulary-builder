@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { VocabWord, VocabSourceId } from '../../data/vocabSchema';
 import { getMultiSynonymOptions } from '../../data/index';
 import { useSetWords } from '../../hooks/useSetWords';
+import { usePracticeKeyboard } from '../../hooks/usePracticeKeyboard';
 import type { FavouritesApi } from '../../hooks/useFavourites';
 import { DataLoadState } from '../DataLoadState';
 import { MissedWordsPanel } from './MissedWordsPanel';
@@ -55,7 +56,7 @@ export const MultiSynonymMode: React.FC<MultiSynonymModeProps> = ({
     return (
       <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
         <p style={{ color: 'var(--text-secondary)', marginBottom: '12px' }}>No words in this set.</p>
-        <button onClick={onBackToHub} className="pill-button">Back to Practice Modes</button>
+        <button type="button" onClick={onBackToHub} className="pill-button">Back to Practice Modes</button>
       </div>
     );
   }
@@ -91,7 +92,6 @@ const MultiSynonymContent: React.FC<{
   const currentQ = questions[currentIndex];
   const currentState = answers[currentIndex] || { selectedIds: [], isSubmitted: false, isPerfect: false, isPartial: false };
 
-  const totalAnswered = Object.values(answers).filter(a => a.isSubmitted).length;
   const totalCorrect = Object.values(answers).filter(a => a.isPerfect).length;
   const isComplete = currentIndex >= questions.length;
 
@@ -117,7 +117,7 @@ const MultiSynonymContent: React.FC<{
   };
 
   const handleCheckAnswer = () => {
-    if (currentState.isSubmitted) return;
+    if (!currentQ || currentState.isSubmitted || currentState.selectedIds.length === 0) return;
 
     const selectedSet = new Set(currentState.selectedIds);
     const trueSynonymIds = currentQ.options.filter(o => o.isSynonym).map(o => o.id);
@@ -153,6 +153,21 @@ const MultiSynonymContent: React.FC<{
       setCurrentIndex(prev => prev - 1);
     }
   };
+
+  usePracticeKeyboard({
+    enabled: !isComplete,
+    optionCount: !isComplete && currentQ ? currentQ.options.length : 0,
+    onSelect: idx => {
+      if (!currentQ || currentState.isSubmitted) return;
+      const opt = currentQ.options[idx];
+      if (opt) handleToggleOption(opt.id);
+    },
+    onSubmit: handleCheckAnswer,
+    canSubmit: !currentState.isSubmitted && currentState.selectedIds.length > 0,
+    canAdvance: currentState.isSubmitted,
+    onNext: handleNext,
+    onPrev: handlePrev
+  });
 
   const handleRetry = () => {
     setAnswers({});
@@ -192,6 +207,7 @@ const MultiSynonymContent: React.FC<{
 
           <div className="practice-summary-actions">
             <button
+              type="button"
               onClick={handleRetry}
               className="pill-button"
               style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -200,6 +216,7 @@ const MultiSynonymContent: React.FC<{
               <span>Retry this set</span>
             </button>
             <button
+              type="button"
               onClick={onBackToHub}
               className="pill-button active"
               style={{ backgroundColor: 'var(--practice-accent)', borderColor: 'var(--practice-accent)' }}
@@ -214,11 +231,15 @@ const MultiSynonymContent: React.FC<{
     );
   }
 
+  const optionCount = currentQ.options.length;
+  const lastLetter = String.fromCharCode(64 + optionCount);
+
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', maxWidth: '720px', margin: '0 auto', width: '100%' }}>
       {/* Top Bar */}
       <div className="practice-top-bar">
         <button
+          type="button"
           onClick={onBackToHub}
           className="pill-button practice-top-back"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -246,7 +267,7 @@ const MultiSynonymContent: React.FC<{
         {/* Header & Prompt */}
         <div>
           <div style={{ fontSize: '0.8rem', color: 'var(--text-muted)', textTransform: 'uppercase', fontWeight: 600 }}>
-            Select all synonyms:
+            Select the 3 synonyms:
           </div>
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-start', gap: '4px', marginTop: '4px' }}>
             <div style={{ display: 'flex', alignItems: 'baseline', gap: '8px', flexWrap: 'wrap' }}>
@@ -260,17 +281,18 @@ const MultiSynonymContent: React.FC<{
               )}
             </div>
             {currentState.isSubmitted && currentQ.targetWord.meaningBn && (
-              <span className="bangla-text" style={{ fontSize: '1.1rem', color: '#15803d', fontWeight: 600 }}>
+              <span className="bangla-text" style={{ fontSize: '1.1rem', color: 'var(--text-primary)', fontWeight: 600 }}>
                 ({currentQ.targetWord.meaningBn})
               </span>
             )}
           </div>
         </div>
 
-        {/* 6 to 7 Checkbox Options */}
+        {/* 6 Checkbox Options */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-          {currentQ.options.map(opt => {
+          {currentQ.options.map((opt, optIdx) => {
             const isChecked = currentState.selectedIds.includes(opt.id);
+            const optLetter = String.fromCharCode(65 + optIdx);
 
             let bg = isChecked ? 'var(--practice-bg)' : '#ffffff';
             let borderColor = isChecked ? 'var(--practice-border)' : 'var(--border-color)';
@@ -310,8 +332,19 @@ const MultiSynonymContent: React.FC<{
             return (
               <div
                 key={opt.id}
-                className="multi-syn-option"
+                className="multi-syn-option practice-option"
+                role="checkbox"
+                aria-checked={isChecked}
+                tabIndex={currentState.isSubmitted ? -1 : 0}
+                aria-disabled={currentState.isSubmitted}
+                aria-label={`Option ${optLetter}: ${opt.word}`}
                 onClick={() => handleToggleOption(opt.id)}
+                onKeyDown={e => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    if (!currentState.isSubmitted) handleToggleOption(opt.id);
+                  }
+                }}
                 style={{
                   backgroundColor: bg,
                   border: `1.5px solid ${borderColor}`,
@@ -373,6 +406,7 @@ const MultiSynonymContent: React.FC<{
         {/* Check Answer Button */}
         {!currentState.isSubmitted ? (
           <button
+            type="button"
             onClick={handleCheckAnswer}
             disabled={currentState.selectedIds.length === 0}
             className="check-answer-btn pill-button active"
@@ -390,7 +424,7 @@ const MultiSynonymContent: React.FC<{
             Check Answer
           </button>
         ) : (
-          <div style={{
+          <div aria-live="polite" style={{
             backgroundColor: '#f8fafc',
             border: '1px solid #cbd5e1',
             borderRadius: 'var(--radius-md)',
@@ -422,8 +456,8 @@ const MultiSynonymContent: React.FC<{
               <strong>{currentQ.targetWord.word}</strong> means: {currentQ.targetWord.meaningEn}
             </div>
             <div style={{ fontSize: '0.9rem', color: '#334155' }}>
-              <span className="bangla-text"><strong>বাংলা অর্থ:</strong> {currentQ.targetWord.meaningBn} | <strong>সমার্থক শব্দ:</strong> </span>
-              <span style={{ color: '#15803d', fontWeight: 600 }}>
+              <span className="bangla-text"><strong>সমার্থক শব্দ:</strong> </span>
+              <span style={{ color: '#1e293b', fontWeight: 400 }}>
                 {currentQ.targetWord.synonyms.join(', ')}
               </span>
             </div>
@@ -434,6 +468,7 @@ const MultiSynonymContent: React.FC<{
       {/* Bottom Nav */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <button
+          type="button"
           onClick={handlePrev}
           disabled={currentIndex === 0}
           className="pill-button"
@@ -444,6 +479,7 @@ const MultiSynonymContent: React.FC<{
         </button>
 
         <button
+          type="button"
           onClick={handleNext}
           className="pill-button active"
           style={{ backgroundColor: 'var(--practice-accent)', borderColor: 'var(--practice-accent)' }}
@@ -451,6 +487,10 @@ const MultiSynonymContent: React.FC<{
           <span>{currentIndex === questions.length - 1 ? 'Finish Drill' : 'Next'}</span>
           <ArrowRight size={16} />
         </button>
+      </div>
+
+      <div className="practice-kbd-hint">
+        {`Keys: 1-${optionCount} or A-${lastLetter} to select · Enter to check, then Enter or → for next`}
       </div>
     </div>
   );

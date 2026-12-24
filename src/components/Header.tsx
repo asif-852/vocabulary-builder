@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { BookOpen, Check, Menu } from 'lucide-react';
 import type { AppUniverse } from '../data/vocabSchema';
+import { cardButtonProps } from '../utils/a11y';
 
 interface HeaderProps {
   onGoHome?: () => void;
@@ -26,6 +27,7 @@ export const Header: React.FC<HeaderProps> = ({
 }) => {
   const [moreOpen, setMoreOpen] = useState(false);
   const moreWrapRef = useRef<HTMLDivElement | null>(null);
+  const moreBtnRef = useRef<HTMLButtonElement | null>(null);
 
   useEffect(() => {
     const link = document.querySelector<HTMLLinkElement>("link[rel*='icon']");
@@ -51,7 +53,9 @@ export const Header: React.FC<HeaderProps> = ({
 
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
+        e.preventDefault();
         setMoreOpen(false);
+        moreBtnRef.current?.focus();
       }
     };
 
@@ -91,9 +95,11 @@ export const Header: React.FC<HeaderProps> = ({
             alignItems: 'center',
             gap: '10px',
             minWidth: 0,
-            cursor: onGoHome ? 'pointer' : 'default'
+            cursor: onGoHome ? 'pointer' : 'default',
+            borderRadius: '8px'
           }}
           onClick={onGoHome}
+          {...(onGoHome ? cardButtonProps(onGoHome, 'Vocabulary Pro, go to home') : {})}
         >
           <div style={{
             backgroundColor: '#2563eb',
@@ -121,6 +127,7 @@ export const Header: React.FC<HeaderProps> = ({
         {showUniverseSwitcher && (
           <div className="mobile-more-wrap" ref={moreWrapRef}>
             <button
+              ref={moreBtnRef}
               type="button"
               className={`mobile-icon-btn mobile-universe-btn ${moreOpen ? 'open' : ''}`}
               onClick={() => setMoreOpen(prev => !prev)}
@@ -180,8 +187,15 @@ export const Header: React.FC<HeaderProps> = ({
       <header className="site-header">
         <div className="site-header-inner">
           <div
-            style={{ display: 'inline-flex', alignItems: 'center', gap: '10px', cursor: onGoHome ? 'pointer' : 'default' }}
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '10px',
+              cursor: onGoHome ? 'pointer' : 'default',
+              borderRadius: '8px'
+            }}
             onClick={onGoHome}
+            {...(onGoHome ? cardButtonProps(onGoHome, 'Vocabulary Pro, go to home') : {})}
           >
             <div style={{
               backgroundColor: '#2563eb',

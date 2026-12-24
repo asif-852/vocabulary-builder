@@ -18,6 +18,7 @@
 - **Keep raw source materials untracked**: Never `git add` raw reference PDFs, extracted transcriptions, or internal source-comparison notes.
 - **No exam tags in questions**: Strip exam names and years from practice stems and options.
 - **Neutral terminology only**: In scripts, schemas, and metadata, use generic labels such as `coreExam`, `previousExam`, `authored`, or `extended`.
+- **Pure Vocabulary Libraries Exception**: Well-known public library/publisher names intentionally shown in the pure English word libraries (`gre333`, `wordsmart1`, `wordsmart2`, e.g., in `src/data/catalog.ts`) are kept intentionally and have no confidentiality restriction. Strict source confidentiality continues to apply to all other sections (Expressions & Usage, Bangla Birochon, internal prep books, websites, PDFs, and local folders).
 
 ---
 
@@ -45,6 +46,7 @@
   - Deterministically balance MCQ `correctIndex` across `0..3` via SHA-256 hashing.
   - Multi-meaning Group Verbs have `1` dedicated question per sense (`sentenceCompletions`) with exact `senseMeaningEn` / `senseMeaningBn` explanations and round-robin anti-adjacency ordering in `SentenceCompletionMode.tsx`.
 - **Pipeline & Validation Scripts**:
+  - Pure Vocabulary Libraries: `python scripts/validate_vocab_books.py`
   - Idioms & Foreign: `python scripts/validate_idioms_data.py`
   - Appropriate Preposition: `python scripts/build_prepositions_catalog.py` & `python scripts/validate_prepositions_data.py`
   - Group Verbs: `python scripts/validate_group_verbs.py`, `python scripts/build_group_verbs_catalog.py`, and `python scripts/validate_group_verbs_app.py`

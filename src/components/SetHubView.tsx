@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { VocabSourceId } from '../data/vocabSchema';
 import {
   SOURCES_INFO,
@@ -27,6 +27,7 @@ import { clearSavedStudyIndices, useStudyProgress } from '../hooks/useStudyProgr
 import type { FavouritesApi } from '../hooks/useFavourites';
 import { DataLoadState } from './DataLoadState';
 import { ResetConfirmButton } from './ResetConfirmButton';
+import { cardButtonProps, hasOpenOverlay, isEditableTarget } from '../utils/a11y';
 import { ArrowLeft, BookOpen, CheckCircle, GraduationCap, Star } from 'lucide-react';
 
 interface SetHubViewProps {
@@ -118,6 +119,28 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
             : expectedWordCount))
     : displayedWordCount;
 
+  const shortcutsDisabled = Boolean(error) || (isFavouritesSet && expectedWordCount === 0);
+
+  useEffect(() => {
+    if (shortcutsDisabled) return;
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
+      if (isEditableTarget(e.target) || hasOpenOverlay()) return;
+
+      if (e.key === '1' || e.key === 's' || e.key === 'S') {
+        e.preventDefault();
+        onStartStudy();
+      } else if (e.key === '2' || e.key === 'p' || e.key === 'P') {
+        e.preventDefault();
+        onStartPractice();
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [shortcutsDisabled, onStartStudy, onStartPractice]);
+
   if (error) {
     return (
       <DataLoadState
@@ -135,6 +158,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
       <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
         <div>
           <button
+            type="button"
             onClick={onBackToHome}
             className="pill-button"
             style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -163,6 +187,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
       {/* Top back navigation */}
       <div>
         <button
+          type="button"
           onClick={onBackToHome}
           className="pill-button"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -262,6 +287,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
           <div
             className="card-hover-action"
             onClick={onStartStudy}
+            {...cardButtonProps(onStartStudy, '1. Study')}
             style={{
               border: '2px solid #2563eb',
               backgroundColor: '#eff6ff',
@@ -328,6 +354,7 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
           <div
             className="card-hover-action"
             onClick={onStartPractice}
+            {...cardButtonProps(onStartPractice, '2. Practice')}
             style={{
               border: '2px solid var(--practice-border)',
               backgroundColor: 'var(--practice-bg)',
@@ -405,6 +432,8 @@ export const SetHubView: React.FC<SetHubViewProps> = ({
             </div>
           </div>
         </div>
+
+        <div className="practice-kbd-hint">Keys: 1 or S to study · 2 or P to practice</div>
 
         {/* Word preview list within set */}
         <div style={{ marginTop: '16px', borderTop: '1px solid #e2e8f0', paddingTop: '16px' }}>

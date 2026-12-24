@@ -23,6 +23,27 @@ import type { FavouritesApi } from '../hooks/useFavourites';
 import { DataLoadState } from './DataLoadState';
 import { AlertCircle, ArrowLeft, ArrowRight, Check, Eye, EyeOff, Minus, Plus, Star, Volume2 } from 'lucide-react';
 
+function isEditableTarget(target: EventTarget | null): boolean {
+  if (!(target instanceof Element)) return false;
+  const tag = target.tagName;
+  if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return true;
+  if (target instanceof HTMLElement && target.isContentEditable) return true;
+  return Boolean(
+    target.closest('input, textarea, select, [contenteditable=""], [contenteditable="true"]')
+  );
+}
+
+function isInteractiveTarget(target: EventTarget | null): boolean {
+  return (
+    target instanceof Element &&
+    Boolean(target.closest('button, a, [role="button"], [role="checkbox"]'))
+  );
+}
+
+function hasOpenOverlay(): boolean {
+  return Boolean(document.querySelector('[role="alertdialog"], [role="menu"]'));
+}
+
 interface StudyViewProps {
   sourceId: VocabSourceId;
   setNumber: number;
@@ -260,10 +281,23 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
+      if (
+        e.defaultPrevented ||
+        e.ctrlKey ||
+        e.metaKey ||
+        e.altKey ||
+        isEditableTarget(e.target) ||
+        hasOpenOverlay()
+      ) {
         return;
       }
-      if (e.key === ' ' || e.key === 'e' || e.key === 'E') {
+      if (e.key === ' ') {
+        if (isInteractiveTarget(e.target)) return;
+        if (e.repeat) return;
+        e.preventDefault();
+        toggleExplanation();
+      } else if (e.key === 'e' || e.key === 'E') {
+        if (e.repeat) return;
         e.preventDefault();
         toggleExplanation();
       } else if (e.key === 'ArrowRight') {
@@ -272,7 +306,8 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault();
         handlePrev();
-      } else if (!e.ctrlKey && !e.metaKey && !e.altKey && e.key >= '1' && e.key <= '5') {
+      } else if (e.key >= '1' && e.key <= '5') {
+        if (e.repeat) return;
         const idx = parseInt(e.key, 10) - 1;
         if (idx < cardWords.length) {
           e.preventDefault();
@@ -289,7 +324,7 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
     return (
       <div style={{ padding: '24px', textAlign: 'center' }}>
         <p>No entries found for this set.</p>
-        <button onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
+        <button type="button" onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
           Back to Set
         </button>
       </div>
@@ -306,6 +341,7 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
       {/* Top Control Bar */}
       <div className="study-top-bar">
         <button
+          type="button"
           onClick={onBackToSet}
           className="pill-button study-top-back"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -319,6 +355,7 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
         </div>
 
         <button
+          type="button"
           onClick={toggleExplanation}
           className={`pill-button study-top-toggle ${explanationOn ? 'active' : ''}`}
           style={{
@@ -386,7 +423,23 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
                   {startEntryNum + idx}
                 </span>
 
-                <div className="ows-row-main">
+                <div
+                  className="ows-row-main"
+                  role={!revealed ? 'button' : undefined}
+                  tabIndex={!revealed ? 0 : undefined}
+                  aria-label={!revealed ? `Reveal entry ${startEntryNum + idx}` : undefined}
+                  onKeyDown={
+                    !revealed
+                      ? (e) => {
+                          if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) {
+                            e.preventDefault();
+                            handleRevealRow(w.id);
+                          }
+                        }
+                      : undefined
+                  }
+                  style={!revealed ? { borderRadius: '6px' } : undefined}
+                >
                   {/* Line 1: Core Word + (Bangla meaning) */}
                   {recallMode === 'exam' ? (
                     <div className="ows-reveal-slot">
@@ -467,6 +520,7 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
       {/* Bottom Navigation & Card Studied Toggle */}
       <div className="study-bottom-nav">
         <button
+          type="button"
           onClick={handlePrev}
           disabled={cardIndex === 0}
           className="pill-button study-nav-prev"
@@ -483,6 +537,7 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
           <div aria-hidden="true" />
         ) : (
           <button
+            type="button"
             onClick={() => progress.markMultipleWordsStudied(cardWordIds, !isCardStudied)}
             className="pill-button study-nav-studied"
             style={{
@@ -516,6 +571,7 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
         )}
 
         <button
+          type="button"
           onClick={handleNext}
           className="pill-button active study-nav-next"
           style={{
@@ -531,6 +587,10 @@ const OneWordStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
           <span>{cardIndex === cards.length - 1 ? 'Finish Set' : 'Next'}</span>
           {cardIndex === cards.length - 1 ? <Check size={16} /> : <ArrowRight size={16} />}
         </button>
+      </div>
+
+      <div className="practice-kbd-hint">
+        Keys: 1-5 to reveal row {'\u00b7'} Space or E to toggle all {'\u00b7'} {'\u2190'} / {'\u2192'} for cards
       </div>
 
       {toast && (
@@ -796,10 +856,23 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
+      if (
+        e.defaultPrevented ||
+        e.ctrlKey ||
+        e.metaKey ||
+        e.altKey ||
+        isEditableTarget(e.target) ||
+        hasOpenOverlay()
+      ) {
         return;
       }
-      if (e.key === ' ' || e.key === 'e' || e.key === 'E') {
+      if (e.key === ' ') {
+        if (isInteractiveTarget(e.target)) return;
+        if (e.repeat) return;
+        e.preventDefault();
+        toggleExplanation();
+      } else if (e.key === 'e' || e.key === 'E') {
+        if (e.repeat) return;
         e.preventDefault();
         toggleExplanation();
       } else if (e.key === 'ArrowRight') {
@@ -808,7 +881,8 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault();
         handlePrev();
-      } else if (!e.ctrlKey && !e.metaKey && !e.altKey && e.key >= '1' && e.key <= '5') {
+      } else if (e.key >= '1' && e.key <= '5') {
+        if (e.repeat) return;
         const idx = parseInt(e.key, 10) - 1;
         if (idx < cardWords.length) {
           e.preventDefault();
@@ -825,7 +899,7 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
     return (
       <div style={{ padding: '24px', textAlign: 'center' }}>
         <p>No entries found for this set.</p>
-        <button onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
+        <button type="button" onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
           Back to Set
         </button>
       </div>
@@ -845,6 +919,7 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
       {/* Top Control Bar */}
       <div className="study-top-bar">
         <button
+          type="button"
           onClick={onBackToSet}
           className="pill-button study-top-back"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -858,6 +933,7 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
         </div>
 
         <button
+          type="button"
           onClick={toggleExplanation}
           className={`pill-button study-top-toggle ${explanationOn ? 'active' : ''}`}
           style={{
@@ -909,7 +985,23 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
                   {startEntryNum + idx}
                 </span>
 
-                <div className="ek-row-grid">
+                <div
+                  className="ek-row-grid"
+                  role={!revealed ? 'button' : undefined}
+                  tabIndex={!revealed ? 0 : undefined}
+                  aria-label={!revealed ? `Reveal entry ${startEntryNum + idx}` : undefined}
+                  onKeyDown={
+                    !revealed
+                      ? (e) => {
+                          if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) {
+                            e.preventDefault();
+                            handleRevealRow(w.id);
+                          }
+                        }
+                      : undefined
+                  }
+                  style={!revealed ? { borderRadius: '6px' } : undefined}
+                >
                   <div className="ek-phrase-col">
                     <div className="ek-phrase-text bangla-text">{w.meaningBn}</div>
                     {isMixedFavCard && w.themeBn && (
@@ -963,6 +1055,7 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
       {/* Bottom Navigation & Card Studied Toggle */}
       <div className="study-bottom-nav">
         <button
+          type="button"
           onClick={handlePrev}
           disabled={cardIndex === 0}
           className="pill-button study-nav-prev"
@@ -979,6 +1072,7 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
           <div aria-hidden="true" />
         ) : (
           <button
+            type="button"
             onClick={() => progress.markMultipleWordsStudied(cardWordIds, !isCardStudied)}
             className="pill-button study-nav-studied"
             style={{
@@ -1012,6 +1106,7 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
         )}
 
         <button
+          type="button"
           onClick={handleNext}
           className="pill-button active study-nav-next"
           style={{
@@ -1027,6 +1122,10 @@ const EkkothayStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
           <span>{cardIndex === cards.length - 1 ? 'Finish Set' : 'Next'}</span>
           {cardIndex === cards.length - 1 ? <Check size={16} /> : <ArrowRight size={16} />}
         </button>
+      </div>
+
+      <div className="practice-kbd-hint">
+        Keys: 1-5 to reveal row {'\u00b7'} Space or E to toggle all {'\u00b7'} {'\u2190'} / {'\u2192'} for cards
       </div>
 
       {toast && (
@@ -1180,10 +1279,23 @@ const BagdharaStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
+      if (
+        e.defaultPrevented ||
+        e.ctrlKey ||
+        e.metaKey ||
+        e.altKey ||
+        isEditableTarget(e.target) ||
+        hasOpenOverlay()
+      ) {
         return;
       }
-      if (e.key === ' ' || e.key === 'e' || e.key === 'E') {
+      if (e.key === ' ') {
+        if (isInteractiveTarget(e.target)) return;
+        if (e.repeat) return;
+        e.preventDefault();
+        toggleExplanation();
+      } else if (e.key === 'e' || e.key === 'E') {
+        if (e.repeat) return;
         e.preventDefault();
         toggleExplanation();
       } else if (e.key === 'ArrowRight') {
@@ -1192,7 +1304,8 @@ const BagdharaStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault();
         handlePrev();
-      } else if (!e.ctrlKey && !e.metaKey && !e.altKey && e.key >= '1' && e.key <= '5') {
+      } else if (e.key >= '1' && e.key <= '5') {
+        if (e.repeat) return;
         const idx = parseInt(e.key, 10) - 1;
         if (idx < cardWords.length) {
           e.preventDefault();
@@ -1209,7 +1322,7 @@ const BagdharaStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
     return (
       <div style={{ padding: '24px', textAlign: 'center' }}>
         <p>No entries found for this set.</p>
-        <button onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
+        <button type="button" onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
           Back to Set
         </button>
       </div>
@@ -1226,6 +1339,7 @@ const BagdharaStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
       {/* Top Control Bar */}
       <div className="study-top-bar">
         <button
+          type="button"
           onClick={onBackToSet}
           className="pill-button study-top-back"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -1239,6 +1353,7 @@ const BagdharaStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
         </div>
 
         <button
+          type="button"
           onClick={toggleExplanation}
           className={`pill-button study-top-toggle ${explanationOn ? 'active' : ''}`}
           style={{
@@ -1293,7 +1408,23 @@ const BagdharaStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
                   {startEntryNum + idx}
                 </span>
 
-                <div className="bag-row-grid">
+                <div
+                  className="bag-row-grid"
+                  role={!revealed ? 'button' : undefined}
+                  tabIndex={!revealed ? 0 : undefined}
+                  aria-label={!revealed ? `Reveal entry ${startEntryNum + idx}` : undefined}
+                  onKeyDown={
+                    !revealed
+                      ? (e) => {
+                          if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) {
+                            e.preventDefault();
+                            handleRevealRow(w.id);
+                          }
+                        }
+                      : undefined
+                  }
+                  style={!revealed ? { borderRadius: '6px' } : undefined}
+                >
                   <div className="bag-head-col">
                     <div className="bn-headword-sm bangla-text">{w.word}</div>
                   </div>
@@ -1345,6 +1476,7 @@ const BagdharaStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
       {/* Bottom Navigation & Card Studied Toggle */}
       <div className="study-bottom-nav">
         <button
+          type="button"
           onClick={handlePrev}
           disabled={cardIndex === 0}
           className="pill-button study-nav-prev"
@@ -1361,6 +1493,7 @@ const BagdharaStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
           <div aria-hidden="true" />
         ) : (
           <button
+            type="button"
             onClick={() => progress.markMultipleWordsStudied(cardWordIds, !isCardStudied)}
             className="pill-button study-nav-studied"
             style={{
@@ -1394,6 +1527,7 @@ const BagdharaStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
         )}
 
         <button
+          type="button"
           onClick={handleNext}
           className="pill-button active study-nav-next"
           style={{
@@ -1409,6 +1543,10 @@ const BagdharaStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }
           <span>{cardIndex === cards.length - 1 ? 'Finish Set' : 'Next'}</span>
           {cardIndex === cards.length - 1 ? <Check size={16} /> : <ArrowRight size={16} />}
         </button>
+      </div>
+
+      <div className="practice-kbd-hint">
+        Keys: 1-5 to reveal row {'\u00b7'} Space or E to toggle all {'\u00b7'} {'\u2190'} / {'\u2192'} for cards
       </div>
 
       {toast && (
@@ -1588,10 +1726,23 @@ const ShobdarthoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[]
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
+      if (
+        e.defaultPrevented ||
+        e.ctrlKey ||
+        e.metaKey ||
+        e.altKey ||
+        isEditableTarget(e.target) ||
+        hasOpenOverlay()
+      ) {
         return;
       }
-      if (e.key === ' ' || e.key === 'e' || e.key === 'E') {
+      if (e.key === ' ') {
+        if (isInteractiveTarget(e.target)) return;
+        if (e.repeat) return;
+        e.preventDefault();
+        toggleExplanation();
+      } else if (e.key === 'e' || e.key === 'E') {
+        if (e.repeat) return;
         e.preventDefault();
         toggleExplanation();
       } else if (e.key === 'ArrowRight') {
@@ -1600,7 +1751,8 @@ const ShobdarthoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[]
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault();
         handlePrev();
-      } else if (!e.ctrlKey && !e.metaKey && !e.altKey && e.key >= '1' && e.key <= '5') {
+      } else if (e.key >= '1' && e.key <= '5') {
+        if (e.repeat) return;
         const idx = parseInt(e.key, 10) - 1;
         if (idx < cardWords.length) {
           e.preventDefault();
@@ -1617,7 +1769,7 @@ const ShobdarthoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[]
     return (
       <div style={{ padding: '24px', textAlign: 'center' }}>
         <p>No words found for this set.</p>
-        <button onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
+        <button type="button" onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
           Back to Set
         </button>
       </div>
@@ -1634,6 +1786,7 @@ const ShobdarthoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[]
       {/* Top Control Bar */}
       <div className="study-top-bar">
         <button
+          type="button"
           onClick={onBackToSet}
           className="pill-button study-top-back"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -1647,6 +1800,7 @@ const ShobdarthoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[]
         </div>
 
         <button
+          type="button"
           onClick={toggleExplanation}
           className={`pill-button study-top-toggle ${explanationOn ? 'active' : ''}`}
           style={{
@@ -1689,7 +1843,23 @@ const ShobdarthoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[]
                   {startEntryNum + idx}
                 </span>
 
-                <div className="shob-row-grid">
+                <div
+                  className="shob-row-grid"
+                  role={!revealed ? 'button' : undefined}
+                  tabIndex={!revealed ? 0 : undefined}
+                  aria-label={!revealed ? `Reveal entry ${startEntryNum + idx}` : undefined}
+                  onKeyDown={
+                    !revealed
+                      ? (e) => {
+                          if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) {
+                            e.preventDefault();
+                            handleRevealRow(w.id);
+                          }
+                        }
+                      : undefined
+                  }
+                  style={!revealed ? { borderRadius: '6px' } : undefined}
+                >
                   <div className="shob-word-col">
                     <div className="bn-headword-sm bangla-text">{w.word}</div>
                   </div>
@@ -1736,6 +1906,7 @@ const ShobdarthoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[]
       {/* Bottom Navigation & Card Studied Toggle */}
       <div className="study-bottom-nav">
         <button
+          type="button"
           onClick={handlePrev}
           disabled={cardIndex === 0}
           className="pill-button study-nav-prev"
@@ -1752,6 +1923,7 @@ const ShobdarthoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[]
           <div aria-hidden="true" />
         ) : (
           <button
+            type="button"
             onClick={() => progress.markMultipleWordsStudied(cardWordIds, !isCardStudied)}
             className="pill-button study-nav-studied"
             style={{
@@ -1785,6 +1957,7 @@ const ShobdarthoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[]
         )}
 
         <button
+          type="button"
           onClick={handleNext}
           className="pill-button active study-nav-next"
           style={{
@@ -1800,6 +1973,10 @@ const ShobdarthoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[]
           <span>{cardIndex === cards.length - 1 ? 'Finish Set' : 'Next'}</span>
           {cardIndex === cards.length - 1 ? <Check size={16} /> : <ArrowRight size={16} />}
         </button>
+      </div>
+
+      <div className="practice-kbd-hint">
+        Keys: 1-5 to reveal row {'\u00b7'} Space or E to toggle all {'\u00b7'} {'\u2190'} / {'\u2192'} for cards
       </div>
 
       {toast && (
@@ -1999,10 +2176,23 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
+      if (
+        e.defaultPrevented ||
+        e.ctrlKey ||
+        e.metaKey ||
+        e.altKey ||
+        isEditableTarget(e.target) ||
+        hasOpenOverlay()
+      ) {
         return;
       }
-      if (e.key === ' ' || e.key === 'e' || e.key === 'E') {
+      if (e.key === ' ') {
+        if (isInteractiveTarget(e.target)) return;
+        if (e.repeat) return;
+        e.preventDefault();
+        toggleExplanation();
+      } else if (e.key === 'e' || e.key === 'E') {
+        if (e.repeat) return;
         e.preventDefault();
         toggleExplanation();
       } else if (e.key === 'ArrowRight') {
@@ -2011,7 +2201,8 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault();
         handlePrev();
-      } else if (!e.ctrlKey && !e.metaKey && !e.altKey && e.key >= '1' && e.key <= '5') {
+      } else if (e.key >= '1' && e.key <= '5') {
+        if (e.repeat) return;
         const idx = parseInt(e.key, 10) - 1;
         if (idx < cardWords.length) {
           e.preventDefault();
@@ -2028,7 +2219,7 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
     return (
       <div style={{ padding: '24px', textAlign: 'center' }}>
         <p>No pairs found for this set.</p>
-        <button onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
+        <button type="button" onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
           Back to Set
         </button>
       </div>
@@ -2061,6 +2252,7 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
       {/* Top Control Bar */}
       <div className="study-top-bar">
         <button
+          type="button"
           onClick={onBackToSet}
           className="pill-button study-top-back"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -2074,6 +2266,7 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
         </div>
 
         <button
+          type="button"
           onClick={toggleExplanation}
           className={`pill-button study-top-toggle ${explanationOn ? 'active' : ''}`}
           style={{
@@ -2130,7 +2323,23 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
                   {startEntryNum + idx}
                 </span>
 
-                <div className="som-pair-grid">
+                <div
+                  className="som-pair-grid"
+                  role={!revealed ? 'button' : undefined}
+                  tabIndex={!revealed ? 0 : undefined}
+                  aria-label={!revealed ? `Reveal entry ${startEntryNum + idx}` : undefined}
+                  onKeyDown={
+                    !revealed
+                      ? (e) => {
+                          if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) {
+                            e.preventDefault();
+                            handleRevealRow(w.id);
+                          }
+                        }
+                      : undefined
+                  }
+                  style={!revealed ? { borderRadius: '6px' } : undefined}
+                >
                   <div className="som-half">
                     <div className="som-word bangla-text">
                       {renderTwinWord(first?.word ?? w.word, first?.parts)}
@@ -2200,6 +2409,7 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
       {/* Bottom Navigation & Card Studied Toggle */}
       <div className="study-bottom-nav">
         <button
+          type="button"
           onClick={handlePrev}
           disabled={cardIndex === 0}
           className="pill-button study-nav-prev"
@@ -2216,6 +2426,7 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
           <div aria-hidden="true" />
         ) : (
           <button
+            type="button"
             onClick={() => progress.markMultipleWordsStudied(cardWordIds, !isCardStudied)}
             className="pill-button study-nav-studied"
             style={{
@@ -2249,6 +2460,7 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
         )}
 
         <button
+          type="button"
           onClick={handleNext}
           className="pill-button active study-nav-next"
           style={{
@@ -2264,6 +2476,10 @@ const SomoccharitoStudyViewContent: React.FC<StudyViewProps & { words: VocabWord
           <span>{cardIndex === cards.length - 1 ? 'Finish Set' : 'Next'}</span>
           {cardIndex === cards.length - 1 ? <Check size={16} /> : <ArrowRight size={16} />}
         </button>
+      </div>
+
+      <div className="practice-kbd-hint">
+        Keys: 1-5 to reveal row {'\u00b7'} Space or E to toggle all {'\u00b7'} {'\u2190'} / {'\u2192'} for cards
       </div>
 
       {toast && (
@@ -2463,10 +2679,23 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
+      if (
+        e.defaultPrevented ||
+        e.ctrlKey ||
+        e.metaKey ||
+        e.altKey ||
+        isEditableTarget(e.target) ||
+        hasOpenOverlay()
+      ) {
         return;
       }
-      if (e.key === ' ' || e.key === 'e' || e.key === 'E') {
+      if (e.key === ' ') {
+        if (isInteractiveTarget(e.target)) return;
+        if (e.repeat) return;
+        e.preventDefault();
+        toggleExplanation();
+      } else if (e.key === 'e' || e.key === 'E') {
+        if (e.repeat) return;
         e.preventDefault();
         toggleExplanation();
       } else if (e.key === 'ArrowRight') {
@@ -2475,7 +2704,8 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault();
         handlePrev();
-      } else if (!e.ctrlKey && !e.metaKey && !e.altKey && e.key >= '1' && e.key <= '5') {
+      } else if (e.key >= '1' && e.key <= '5') {
+        if (e.repeat) return;
         const idx = parseInt(e.key, 10) - 1;
         if (idx < cardWords.length) {
           e.preventDefault();
@@ -2492,7 +2722,7 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
     return (
       <div style={{ padding: '24px', textAlign: 'center' }}>
         <p>No pairs found for this set.</p>
-        <button onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
+        <button type="button" onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
           Back to Set
         </button>
       </div>
@@ -2514,6 +2744,7 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
       {/* Top Control Bar */}
       <div className="study-top-bar">
         <button
+          type="button"
           onClick={onBackToSet}
           className="pill-button study-top-back"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -2527,6 +2758,7 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
         </div>
 
         <button
+          type="button"
           onClick={toggleExplanation}
           className={`pill-button study-top-toggle ${explanationOn ? 'active' : ''}`}
           style={{
@@ -2615,7 +2847,23 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
 
                 <span className="bip-sep" aria-hidden="true">↔</span>
 
-                <div className="bip-cell">
+                <div
+                  className="bip-cell"
+                  role={!revealed ? 'button' : undefined}
+                  tabIndex={!revealed ? 0 : undefined}
+                  aria-label={!revealed ? `Reveal entry ${startEntryNum + idx}` : undefined}
+                  onKeyDown={
+                    !revealed
+                      ? (e) => {
+                          if ((e.key === 'Enter' || e.key === ' ') && !e.repeat) {
+                            e.preventDefault();
+                            handleRevealRow(w.id);
+                          }
+                        }
+                      : undefined
+                  }
+                  style={!revealed ? { borderRadius: '6px' } : undefined}
+                >
                   <div className="ows-reveal-slot">
                     <div
                       className={`ows-reveal-content ${!revealed ? 'is-hidden' : ''}`}
@@ -2657,6 +2905,7 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
       {/* Bottom Navigation & Card Studied Toggle */}
       <div className="study-bottom-nav">
         <button
+          type="button"
           onClick={handlePrev}
           disabled={cardIndex === 0}
           className="pill-button study-nav-prev"
@@ -2673,6 +2922,7 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
           <div aria-hidden="true" />
         ) : (
           <button
+            type="button"
             onClick={() => progress.markMultipleWordsStudied(cardWordIds, !isCardStudied)}
             className="pill-button study-nav-studied"
             style={{
@@ -2706,6 +2956,7 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
         )}
 
         <button
+          type="button"
           onClick={handleNext}
           className="pill-button active study-nav-next"
           style={{
@@ -2721,6 +2972,10 @@ const BiporitStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }>
           <span>{cardIndex === cards.length - 1 ? 'Finish Set' : 'Next'}</span>
           {cardIndex === cards.length - 1 ? <Check size={16} /> : <ArrowRight size={16} />}
         </button>
+      </div>
+
+      <div className="practice-kbd-hint">
+        Keys: 1-5 to reveal row {'\u00b7'} Space or E to toggle all {'\u00b7'} {'\u2190'} / {'\u2192'} for cards
       </div>
 
       {toast && (
@@ -2916,10 +3171,23 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
 
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
+      if (
+        e.defaultPrevented ||
+        e.ctrlKey ||
+        e.metaKey ||
+        e.altKey ||
+        isEditableTarget(e.target) ||
+        hasOpenOverlay()
+      ) {
         return;
       }
-      if (e.key === ' ' || e.key === 'e' || e.key === 'E') {
+      if (e.key === ' ') {
+        if (isInteractiveTarget(e.target)) return;
+        if (e.repeat) return;
+        e.preventDefault();
+        toggleExplanation();
+      } else if (e.key === 'e' || e.key === 'E') {
+        if (e.repeat) return;
         e.preventDefault();
         toggleExplanation();
       } else if (e.key === 'ArrowRight') {
@@ -2928,7 +3196,8 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
       } else if (e.key === 'ArrowLeft') {
         e.preventDefault();
         handlePrev();
-      } else if ((e.key === 'f' || e.key === 'F') && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      } else if (e.key === 'f' || e.key === 'F') {
+        if (e.repeat) return;
         e.preventDefault();
         handleToggleFavourite();
       }
@@ -2942,7 +3211,7 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
     return (
       <div style={{ padding: '24px', textAlign: 'center' }}>
         <p>No words found for this set.</p>
-        <button onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
+        <button type="button" onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
           Back to Set
         </button>
       </div>
@@ -2964,6 +3233,7 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
       {/* Top Control Bar */}
       <div className="study-top-bar">
         <button
+          type="button"
           onClick={onBackToSet}
           className="pill-button study-top-back"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -2977,6 +3247,7 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
         </div>
 
         <button
+          type="button"
           onClick={toggleExplanation}
           className={`pill-button study-top-toggle ${explanationOn ? 'active' : ''}`}
           style={{
@@ -3106,6 +3377,7 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
       {/* Bottom Navigation & Studied Toggle */}
       <div className="study-bottom-nav">
         <button
+          type="button"
           onClick={handlePrev}
           disabled={currentIndex === 0}
           className="pill-button study-nav-prev"
@@ -3122,6 +3394,7 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
           <div aria-hidden="true" />
         ) : (
           <button
+            type="button"
             onClick={() => progress.markWordStudied(currentWord.id, !isStudied)}
             className="pill-button study-nav-studied"
             style={{
@@ -3155,6 +3428,7 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
         )}
 
         <button
+          type="button"
           onClick={handleNext}
           className="pill-button active study-nav-next"
           style={{
@@ -3170,6 +3444,10 @@ const SomarthokStudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] 
           <span>{currentIndex === words.length - 1 ? 'Finish Set' : 'Next'}</span>
           {currentIndex === words.length - 1 ? <Check size={16} /> : <ArrowRight size={16} />}
         </button>
+      </div>
+
+      <div className="practice-kbd-hint">
+        Keys: Space or E to toggle {'\u00b7'} F to star {'\u00b7'} {'\u2190'} / {'\u2192'} for cards
       </div>
 
       {toast && (
@@ -3271,41 +3549,55 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
     }
   }, [sourceId, setNumber, currentIndex, isFavouritesSet]);
 
+  const ttsSupported = typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
+
   // Stop any ongoing speech when navigating between words or when unmounting
   useEffect(() => {
-    if ('speechSynthesis' in window) {
-      window.speechSynthesis.cancel();
+    if (ttsSupported) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch {
+        // ignore
+      }
     }
     setActiveAudioId(null);
-  }, [currentIndex, explanationOn]);
+  }, [currentIndex, explanationOn, ttsSupported]);
 
   const handleToggleAudio = useCallback((id: 'word' | number, textToSpeak: string) => {
-    if (!('speechSynthesis' in window)) return;
+    if (!ttsSupported) return;
 
     // If any audio is currently playing, clicking any button stops it and returns to idle
     if (activeAudioId !== null) {
-      window.speechSynthesis.cancel();
+      try {
+        window.speechSynthesis.cancel();
+      } catch {
+        // ignore
+      }
       setActiveAudioId(null);
       return;
     }
 
     // Otherwise (idle), start playing the clicked audio
-    window.speechSynthesis.cancel();
-    const utterance = new SpeechSynthesisUtterance(textToSpeak);
-    utterance.lang = 'en-US';
-    utterance.rate = id === 'word' ? 0.85 : 0.9;
+    try {
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(textToSpeak);
+      utterance.lang = 'en-US';
+      utterance.rate = id === 'word' ? 0.85 : 0.9;
 
-    utterance.onend = () => {
+      utterance.onend = () => {
+        setActiveAudioId(null);
+      };
+
+      utterance.onerror = () => {
+        setActiveAudioId(null);
+      };
+
+      setActiveAudioId(id);
+      window.speechSynthesis.speak(utterance);
+    } catch {
       setActiveAudioId(null);
-    };
-
-    utterance.onerror = () => {
-      setActiveAudioId(null);
-    };
-
-    setActiveAudioId(id);
-    window.speechSynthesis.speak(utterance);
-  }, [activeAudioId]);
+    }
+  }, [activeAudioId, ttsSupported]);
 
   const currentWord: VocabWord | undefined = words[currentIndex];
 
@@ -3378,18 +3670,47 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
     }
   }, [currentIndex]);
 
+  const isPhrase = isPhraseSource(sourceId);
+  const isPrep = isPrepositionSource(sourceId);
+  const isGroupVerb = isGroupVerbSource(sourceId);
+
   // Keyboard navigation
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) {
+      if (
+        e.defaultPrevented ||
+        e.ctrlKey ||
+        e.metaKey ||
+        e.altKey ||
+        isEditableTarget(e.target) ||
+        hasOpenOverlay()
+      ) {
         return;
       }
-      if (e.key === ' ' || e.key === 'e' || e.key === 'E') {
+      if (e.key === ' ') {
+        if (isInteractiveTarget(e.target)) return;
+        if (e.repeat) return;
         e.preventDefault();
         toggleExplanation();
-      } else if ((e.key === 'f' || e.key === 'F') && !e.ctrlKey && !e.metaKey && !e.altKey) {
+      } else if (e.key === 'e' || e.key === 'E') {
+        if (e.repeat) return;
+        e.preventDefault();
+        toggleExplanation();
+      } else if (e.key === 'f' || e.key === 'F') {
+        if (e.repeat) return;
         e.preventDefault();
         handleToggleFavourite();
+      } else if (e.key === 'a' || e.key === 'A') {
+        if (e.repeat) return;
+        if (
+          currentWord &&
+          explanationOn &&
+          ttsSupported &&
+          ((!isPhrase && !isPrep && !isGroupVerb) || Boolean(currentWord.origin))
+        ) {
+          e.preventDefault();
+          handleToggleAudio('word', currentWord.word);
+        }
       } else if (e.key === 'ArrowRight') {
         e.preventDefault();
         handleNext();
@@ -3401,34 +3722,50 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
 
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [toggleExplanation, handleToggleFavourite, handleNext, handlePrev]);
+  }, [
+    toggleExplanation,
+    handleToggleFavourite,
+    handleToggleAudio,
+    handleNext,
+    handlePrev,
+    currentWord,
+    explanationOn,
+    ttsSupported,
+    isPhrase,
+    isPrep,
+    isGroupVerb
+  ]);
 
   if (!currentWord) {
     return (
       <div style={{ padding: '24px', textAlign: 'center' }}>
         <p>No words found for this set.</p>
-        <button onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
+        <button type="button" onClick={onBackToSet} className="pill-button" style={{ marginTop: '12px' }}>
           Back to Set
         </button>
       </div>
     );
   }
 
-  const isPhrase = isPhraseSource(sourceId);
-  const isPrep = isPrepositionSource(sourceId);
-  const isGroupVerb = isGroupVerbSource(sourceId);
+  const hasWordAudio = (!isPhrase && !isPrep && !isGroupVerb) || Boolean(currentWord.origin);
   const isStudied = progress.isWordStudied(currentWord.id);
   const isFav = favourites.isFavourite(currentWord.id);
   const prepTokens = isPrep ? parsePrepositionPattern(currentWord.pattern, currentWord.word) : [];
 
   const renderAudioButton = (id: 'word' | number, text: string, label: string, marginTop = false) => {
     const isPlaying = activeAudioId === id;
+    const buttonLabel = !ttsSupported
+      ? 'Audio not supported in this browser'
+      : isPlaying
+      ? 'Stop audio'
+      : label;
     return (
       <button
         type="button"
+        disabled={!ttsSupported}
         onClick={() => handleToggleAudio(id, text)}
-        title={isPlaying ? 'Stop audio' : label}
-        aria-label={isPlaying ? 'Stop audio' : label}
+        title={buttonLabel}
+        aria-label={buttonLabel}
         style={{
           display: 'inline-flex',
           alignItems: 'center',
@@ -3439,7 +3776,8 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
           backgroundColor: isPlaying ? '#dbeafe' : '#f1f5f9',
           color: isPlaying ? '#2563eb' : '#64748b',
           border: isPlaying ? '1px solid #93c5fd' : '1px solid #e2e8f0',
-          cursor: 'pointer',
+          cursor: !ttsSupported ? 'not-allowed' : 'pointer',
+          opacity: !ttsSupported ? 0.45 : 1,
           flexShrink: 0,
           marginTop: marginTop ? '2px' : undefined,
           transition: 'background-color 0.15s, color 0.15s, border-color 0.15s'
@@ -3456,6 +3794,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
       <div className="study-top-bar">
         {/* Left: Back to Set */}
         <button
+          type="button"
           onClick={onBackToSet}
           className="pill-button study-top-back"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -3471,6 +3810,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
 
         {/* Right: Explanation / Answer Toggle Switch */}
         <button
+          type="button"
           onClick={toggleExplanation}
           className={`pill-button study-top-toggle ${explanationOn ? 'active' : ''}`}
           style={{
@@ -3683,6 +4023,13 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
               </div>
             ) : null}
 
+            {/* Contronym Note (vocab books only) */}
+            {!isPhrase && !isPrep && !isGroupVerb && currentWord.contronymNote && (
+              <div className="prep-preference-note">
+                Note: {currentWord.contronymNote}
+              </div>
+            )}
+
             {/* Contextual Demo Sentences with Audio (collapsible independently on mobile <= 640px) */}
             {currentWord.examples.length > 0 && (
               <div className="study-ex-block">
@@ -3779,6 +4126,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
       <div className="study-bottom-nav">
         {/* Previous Button */}
         <button
+          type="button"
           onClick={handlePrev}
           disabled={currentIndex === 0}
           className="pill-button study-nav-prev"
@@ -3796,6 +4144,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
           <div aria-hidden="true" />
         ) : (
           <button
+            type="button"
             onClick={() => progress.markWordStudied(currentWord.id, !isStudied)}
             className="pill-button study-nav-studied"
             style={{
@@ -3830,6 +4179,7 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
 
         {/* Next / Finish Button */}
         <button
+          type="button"
           onClick={handleNext}
           className="pill-button active study-nav-next"
           style={{
@@ -3845,6 +4195,12 @@ const StudyViewContent: React.FC<StudyViewProps & { words: VocabWord[] }> = ({
           <span>{currentIndex === words.length - 1 ? 'Finish Set' : 'Next'}</span>
           {currentIndex === words.length - 1 ? <Check size={16} /> : <ArrowRight size={16} />}
         </button>
+      </div>
+
+      <div className="practice-kbd-hint">
+        {hasWordAudio
+          ? `Keys: Space or E to toggle \u00b7 F to star \u00b7 A for audio \u00b7 \u2190 / \u2192 for cards`
+          : `Keys: Space or E to toggle \u00b7 F to star \u00b7 \u2190 / \u2192 for cards`}
       </div>
 
       {toast && (

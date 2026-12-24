@@ -25,6 +25,7 @@ import {
 import { prefetchSourceWords } from '../data/index';
 import { clearSavedStudyIndices, useStudyProgress } from '../hooks/useStudyProgress';
 import { ResetConfirmButton } from './ResetConfirmButton';
+import { cardButtonProps } from '../utils/a11y';
 
 interface LetterHubViewProps {
   sourceId: 'idioms' | 'prepositions' | 'groupverbs' | 'oneword' | 'bagdhara' | 'ekkothay' | 'biporit' | 'shobdartho' | 'somarthok' | 'somoccharito';
@@ -179,6 +180,7 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
                     key={s.setNumber}
                     className="card-hover-accent"
                     onClick={() => onSelectSet(s.setNumber)}
+                    {...cardButtonProps(() => onSelectSet(s.setNumber))}
                     onMouseEnter={() => prefetchSourceWords('bagdhara')}
                     onTouchStart={() => prefetchSourceWords('bagdhara')}
                     style={{
@@ -360,6 +362,7 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
                 key={s.setNumber}
                 className="card-hover-accent"
                 onClick={() => onSelectSet(s.setNumber)}
+                {...cardButtonProps(() => onSelectSet(s.setNumber))}
                 onMouseEnter={() => prefetchSourceWords(sourceId)}
                 onTouchStart={() => prefetchSourceWords(sourceId)}
                 style={{
@@ -519,6 +522,7 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
                 key={s.setNumber}
                 className="card-hover-accent"
                 onClick={() => onSelectSet(s.setNumber)}
+                {...cardButtonProps(() => onSelectSet(s.setNumber))}
                 onMouseEnter={() => prefetchSourceWords('prepositions')}
                 onTouchStart={() => prefetchSourceWords('prepositions')}
                 style={{
@@ -684,6 +688,7 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
                     key={s.setNumber}
                     className="card-hover-accent"
                     onClick={() => onSelectSet(s.setNumber)}
+                    {...cardButtonProps(() => onSelectSet(s.setNumber))}
                     onMouseEnter={() => prefetchSourceWords('oneword')}
                     onTouchStart={() => prefetchSourceWords('oneword')}
                     style={{
@@ -853,6 +858,7 @@ export const LetterHubView: React.FC<LetterHubViewProps> = ({
                     key={s.setNumber}
                     className="card-hover-accent"
                     onClick={() => onSelectSet(s.setNumber)}
+                    {...cardButtonProps(() => onSelectSet(s.setNumber))}
                     onMouseEnter={() => prefetchSourceWords(sourceId)}
                     onTouchStart={() => prefetchSourceWords(sourceId)}
                     style={{

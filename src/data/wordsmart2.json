@@ -97,9 +97,9 @@
     "meaningBn": "অপরাধ বা অপকর্মে প্ররোচনা বা সহায়তা দেওয়া",
     "meaningEn": "to encourage, assist, or support someone, especially in committing a wrongdoing",
     "synonyms": [
+      "assist",
       "incite",
-      "instigate",
-      "foment"
+      "instigate"
     ],
     "antonyms": [
       "deter",
@@ -1151,19 +1151,19 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "Disdaining the gilded carriages, velvet robes, and other ceremonial _____ of monarchy, the reformist ruler walked to parliament in a plain wool coat.",
       "options": [
-        "Privation",
-        "Penury",
-        "Austerity",
+        "Privations",
+        "Hardships",
+        "Deficiencies",
         "Accouterments",
-        "Asceticism"
+        "Austerities"
       ],
       "correctIndex": 3,
       "optionMeaningsBn": [
-        "অভাব বা বঞ্চনা",
-        "চরম দারিদ্র্য বা দীনতা",
-        "অনাড়ম্বরতা বা কঠোর মিতব্যয়িতা",
+        "অভাব বা বঞ্চনাসমূহ",
+        "কষ্ট বা দুর্দশাসমূহ",
+        "ঘাটতি বা অপূর্ণতাসমূহ",
         "বাহ্যিক সাজসরঞ্জাম বা আড়ম্বরপূর্ণ উপকরণ",
-        "কঠোর সন্ন্যাসব্রত বা আত্মসংযম"
+        "কঠোর অনাড়ম্বর জীবনযাপন বা সংযমসমূহ"
       ],
       "explanationEn": "'Gilded carriages, velvet robes, and other ceremonial _____ of monarchy' defines outward trappings and equipment ('accouterments').",
       "sentenceTranslationBn": "রাজতন্ত্রের সোনায় মোড়ানো ঘোড়ার গাড়ি, মখমলের জোব্বা এবং অন্যান্য আনুষ্ঠানিক সাজসরঞ্জাম উপেক্ষা করে সংস্কারপন্থী শাসক সাধারণ পশমি কোট পরে হেঁটে সংসদে গিয়েছিলেন।"
@@ -1299,7 +1299,7 @@
     "pronunciationEn": "uh-KWIZ-ih-tiv",
     "pronunciationBn": "আ-কুইজ-ই-টিভ",
     "meaningBn": "অর্জনলোভী, সম্পদলিপ্সু বা সংগ্রহপ্রবণ",
-    "meaningEn": "excessively interested in acquiring money, property, or material things; covetous",
+    "meaningEn": "excessively interested in obtaining money, property, or material things; covetous",
     "synonyms": [
       "covetous",
       "grasping",
@@ -1338,7 +1338,7 @@
         "জনহিতৈষী বা পরোপকারী"
       ],
       "explanationEn": "'Unlike his ascetic brother' and 'amassing estates, tapestries, and rare coin collections' directly define an eager desire to acquire possessions ('acquisitive').",
-      "sentenceTranslationBn": "তাঁর সন্ন্যাসব্রতী ভাই—যিনি নিজের উত্তরাধিকার মঠে দান করেছিলেন—তাঁর বিপরীতে ব্যারন ছিলেন নিরলসভাবে সম্পদলিপ্সু, যিনি জমিদারি, কারুকার্যময় পর্দা এবং দুষ্প্রাপ্য মুদ্রার সংগ্রহ গড়ে তুলেছিলেন।"
+      "sentenceTranslationBn": "তাঁর সন্ন্যাসব্রতী ভাই, যিনি নিজের উত্তরাধিকার মঠে দান করেছিলেন, তাঁর বিপরীতে ব্যারন ছিলেন নিরলসভাবে সম্পদলিপ্সু, যিনি জমিদারি, কারুকার্যময় পর্দা এবং দুষ্প্রাপ্য মুদ্রার সংগ্রহ গড়ে তুলেছিলেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -1473,9 +1473,9 @@
     "meaningBn": "একাধিক শব্দের আদ্যক্ষর নিয়ে গঠিত সংক্ষিপ্ত শব্দ",
     "meaningEn": "a word formed from the initial letters of other words and pronounced as a single word",
     "synonyms": [
-      "initialism",
       "abbreviation",
-      "shortening"
+      "shortening",
+      "contraction"
     ],
     "antonyms": [
       "expansion",
@@ -1682,7 +1682,7 @@
         "তীব্র নিন্দাসূচক দীর্ঘ বক্তৃতা"
       ],
       "explanationEn": "'Measure twice and cut once' is a classic traditional proverb or saying ('adage').",
-      "sentenceTranslationBn": "'দুইবার মাপো এবং একবার কাটো'—কাঠমিস্ত্রিদের এই চিরচেনা প্রবাদটির সত্যতা প্রমাণ করে শিক্ষানবিসের তাড়াহুড়ো করে চালানো করাতের কোপে মেহগনি কাঠের তক্তাটি নষ্ট হয়ে গেল।"
+      "sentenceTranslationBn": "'দুইবার মাপো এবং একবার কাটো': কাঠমিস্ত্রিদের এই চিরচেনা প্রবাদটির সত্যতা প্রমাণ করে শিক্ষানবিসের তাড়াহুড়ো করে চালানো করাতের কোপে মেহগনি কাঠের তক্তাটি নষ্ট হয়ে গেল।"
     },
     "multiSynonyms": {
       "options": [
@@ -2675,10 +2675,10 @@
     "pronunciationEn": "AF-ter-math",
     "pronunciationBn": "অ্যাফ-টার-ম্যাথ",
     "meaningBn": "পরবর্তী ফল, পরিণাম বা দুর্যোগোত্তর পরিস্থিতি",
-    "meaningEn": "the consequences or aftereffects of a significant, often unpleasant event or disaster",
+    "meaningEn": "the consequences or results of a significant, often unpleasant event or disaster",
     "synonyms": [
       "consequence",
-      "aftereffect",
+      "outcome",
       "repercussion"
     ],
     "antonyms": [
@@ -3467,7 +3467,7 @@
       },
       {
         "en": "Security guards intervened to separate the drivers before a minor fender bender escalated into a physical altercation.",
-        "bn": "গাড়ির সামান্য ধাক্কা লাগার ঘটনাটি শারীরিক হাতাহাতিতে রূপ নেওয়ার আগেই নিরাপত্তা প্রহরীরা হস্তক্ষেপে দুই চালককে আলাদা করে দিয়েছিল।"
+        "bn": "গাড়ির সামান্য ধাক্কা লাগার ঘটনাটি শারীরিক হাতাহাতিতে রূপ নেওয়ার আগেই নিরাপত্তা প্রহরীরা হস্তক্ষেপ করে দুই চালককে আলাদা করে দিয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -3534,7 +3534,7 @@
     "partOfSpeech": "verb",
     "pronunciationEn": "uh-MASS",
     "pronunciationBn": "আ-ম্যাস",
-    "meaningBn": "পুঞ্জীভূত করা, পুঞ্জীকরণ করা বা বিপুল পরিমাণে সঞ্চয় করা",
+    "meaningBn": "পুঞ্জীভূত করা, জড়ো করা বা বিপুল পরিমাণে সঞ্চয় করা",
     "meaningEn": "to gather together or accumulate a large amount or number of valuable material or things over a period of time",
     "synonyms": [
       "accumulate",
@@ -3630,7 +3630,7 @@
     "antonyms": [
       "beyond",
       "outside",
-      "away"
+      "without"
     ],
     "examples": [
       {
@@ -3962,8 +3962,8 @@
     "indexInSource": 47,
     "word": "Annex",
     "partOfSpeech": "verb",
-    "pronunciationEn": "AN-eks",
-    "pronunciationBn": "অ্যান-একস",
+    "pronunciationEn": "uh-NEKS",
+    "pronunciationBn": "আ-নেক্স",
     "meaningBn": "সংযুক্ত করা, অঙ্গীভূত করা বা বলপূর্বক কোনো অঞ্চল দখল করে অন্তর্ভুক্ত করা",
     "meaningEn": "to add or attach as an extra or subordinate part, especially to incorporate territory into an existing political unit",
     "synonyms": [
@@ -4150,7 +4150,7 @@
     ],
     "examples": [
       {
-        "en": "Radiocarbon dating revealed that cave paintings in the subterranean grotto antedate the earliest known Mesopotamian settlements by millenia.",
+        "en": "Radiocarbon dating revealed that cave paintings in the subterranean grotto antedate the earliest known Mesopotamian settlements by millennia.",
         "bn": "রেডিওকার্বন পরীক্ষায় জানা গেছে যে ভূগর্ভস্থ গুহার দেয়ালচিত্রগুলো মেসোপটেমিয়ার প্রাচীনতম জ্ঞাত জনবসতিগুলোর চেয়েও কয়েক সহস্রাব্দ আগের।"
       },
       {
@@ -4259,7 +4259,7 @@
         "পৃষ্ঠদেশীয় বা পিঠের দিকের",
         "সম্মুখবর্তী বা সামনের দিকের",
         "প্রান্তীয় বা শেষ সীমাসংক্রান্ত",
-        "পার্শ্বীয় বা পাশ্ববর্তী"
+        "পার্শ্বীয় বা পার্শ্ববর্তী"
       ],
       "explanationEn": "'While the posterior lobes of the cerebral cortex process visual data...' explicitly contrasts the back ('posterior') of the brain with its front ('anterior') prefrontal region.",
       "sentenceTranslationBn": "মস্তিষ্কের সেরিব্রাল কর্টেক্সের পেছনের লোবগুলো যখন চাক্ষুষ সংবেদনশীল তথ্য প্রক্রিয়াকরণ করে, তখন সামনের প্রিফ্রন্টাল অংশটি নির্বাহী চিন্তাভাবনা এবং দীর্ঘমেয়াদী পরিকল্পনার সমন্বয় সাধন করে।"
@@ -4913,9 +4913,9 @@
     "meaningBn": "মস্তিষ্কে রক্তক্ষরণজনিত সন্ন্যাস রোগ বা স্ট্রোক; চরম ক্রোধ ও ক্ষোভের অবস্থা",
     "meaningEn": "sudden loss of bodily function from a stroke or cerebral hemorrhage; a state of extreme, incapacitating rage",
     "synonyms": [
-      "stroke",
-      "seizure",
-      "fury"
+      "fury",
+      "paroxysm",
+      "stroke"
     ],
     "antonyms": [
       "calmness",
@@ -5264,7 +5264,7 @@
     "antonyms": [
       "namelessness",
       "anonymity",
-      "incognito"
+      "obscurity"
     ],
     "examples": [
       {
@@ -5778,8 +5778,8 @@
       "accouterment"
     ],
     "antonyms": [
-      "detriment",
       "core",
+      "essence",
       "substance"
     ],
     "examples": [
@@ -5896,7 +5896,7 @@
         "চাটুকার বা তোষামোদকারী"
       ],
       "explanationEn": "A quotation perfectly suited to resolving a dispute at the exact right moment is praised as remarkably 'apropos' (appropriate, pertinent, and opportune).",
-      "sentenceTranslationBn": "শ্রমিক ও ব্যবস্থাপনার মধ্যে তীব্র অচলাবস্থার মুখে মধ্যস্থতাকারীর সেই স্মরণ করিয়ে দেওয়া মন্তব্যটি অত্যন্ত যথার্থ ও সময়োপযোগী মনে হয়েছিল—'সমঝোতা হলো এমনভাবে একটি কেক ভাগ করার শিল্প যাতে প্রত্যেকে বিশ্বাস করে যে সে-ই সবচেয়ে বড় টুকরোটি পেয়েছে।' "
+      "sentenceTranslationBn": "শ্রমিক ও ব্যবস্থাপনার মধ্যে তীব্র অচলাবস্থার মুখে মধ্যস্থতাকারীর সেই স্মরণ করিয়ে দেওয়া মন্তব্যটি অত্যন্ত যথার্থ ও সময়োপযোগী মনে হয়েছিল: 'সমঝোতা হলো এমনভাবে একটি কেক ভাগ করার শিল্প যাতে প্রত্যেকে বিশ্বাস করে যে সে-ই সবচেয়ে বড় টুকরোটি পেয়েছে।'"
     },
     "multiSynonyms": {
       "options": [
@@ -6117,9 +6117,9 @@
     "meaningBn": "দ্বীপপুঞ্জ বা বিস্তৃত জলরাশি জুড়ে ছড়িয়ে থাকা বহু দ্বীপের সমষ্টি",
     "meaningEn": "a large group or cluster of scattered islands; a sea containing numerous islands",
     "synonyms": [
-      "islands",
       "cluster",
-      "atolls"
+      "chain",
+      "islands"
     ],
     "antonyms": [
       "continent",
@@ -6380,9 +6380,9 @@
       "weaponry"
     ],
     "antonyms": [
-      "disarmament",
       "demobilization",
-      "pacification"
+      "pacification",
+      "disarmament"
     ],
     "examples": [
       {
@@ -6439,7 +6439,7 @@
         {
           "word": "Megalopolis",
           "isSynonym": false,
-          "meaningBn": "মহাগরীয় অঞ্চল বা অতিবৃহৎ নগরী"
+          "meaningBn": "মহানগরীয় অঞ্চল বা অতিবৃহৎ নগরী"
         },
         {
           "word": "Tenacity",
@@ -7317,7 +7317,7 @@
     "word": "Aspersion",
     "partOfSpeech": "noun",
     "pronunciationEn": "uh-SPUR-zhun",
-    "pronunciationBn": "আ-স্পার-শন",
+    "pronunciationBn": "আ-স্পার-ঝান",
     "meaningBn": "কুৎসা, মানহানিকর উক্তি, অপবাদ বা চরিত্রহননের চেষ্টা",
     "meaningEn": "a damaging, derogatory, or defamatory remark or charge; slander or defamation",
     "synonyms": [
@@ -7677,7 +7677,7 @@
     "examples": [
       {
         "en": "The literary reviewer was famous for an astringent wit that skewered pretentious novelists with uncompromising precision.",
-        "bn": "সাহিত্য সমালোচক তাঁর তীব্র কটু বুদ্ধিমত্তার জন্য বিখ্যাত ছিলেন, যা আপসহীন নির্ভুলতার সাথে অহংকারী ঔপন্যাসিকদের ছিঁড়ে ফেলত।"
+        "bn": "সাহিত্য সমালোচক তাঁর তীব্র কটু বুদ্ধিমত্তার জন্য বিখ্যাত ছিলেন, যা আপসহীন নির্ভুলতার সাথে অহংকারী ঔপন্যাসিকদের তীক্ষ্ণভাবে বিঁধত।"
       },
       {
         "en": "Applying an astringent facial toner helped tighten the patient's pores and clear excess dermal oil.",
@@ -7943,7 +7943,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Without rigorous intellectual debate and regular problem-solving, cognitive facilities naturally begin to _____ as individuals advance into elderly retirement.",
+      "sentenceWithBlank": "Without rigorous intellectual debate and regular problem-solving, cognitive faculties naturally begin to _____ as individuals advance into elderly retirement.",
       "options": [
         "Flourish",
         "Burgeon",
@@ -8188,7 +8188,7 @@
     "antonyms": [
       "conceal",
       "hide",
-      "mask"
+      "belie"
     ],
     "examples": [
       {
@@ -8316,7 +8316,7 @@
         {
           "word": "Venerable",
           "isSynonym": true,
-          "meaningBn": "শ্রদ্ধাভাজন বা প্রাচ্যমর্যাদাপূর্ণ"
+          "meaningBn": "শ্রদ্ধাভাজন বা প্রাচীনমর্যাদাপূর্ণ"
         },
         {
           "word": "Lordly",
@@ -8351,7 +8351,7 @@
     "pronunciationEn": "AW-spih-sez",
     "pronunciationBn": "অস-পিসিজ",
     "meaningBn": "পৃষ্ঠপোষকতা, আনুকূল্য, তত্ত্বাবধান বা অভিভাবকত্ব",
-    "meaningEn": "patronage, sponsorship, protection, or supportive guidance (especially in the phrase 'under the auspices of')",
+    "meaningEn": "patronage, sponsorship, protection, or supportive guidance",
     "synonyms": [
       "patronage",
       "sponsorship",
@@ -8523,7 +8523,7 @@
     "pronunciationEn": "uh-VAYL",
     "pronunciationBn": "আ-ভেইল",
     "meaningBn": "সাহায্য করা, কাজে আসা, কার্যকর হওয়া বা সুফল প্রদান করা",
-    "meaningEn": "to be of help, benefit, use, or advantage to; to serve a useful purpose (often used in negative contexts or reflexively as 'to avail oneself of')",
+    "meaningEn": "to be of help, benefit, use, or advantage to; to serve a useful purpose (often used in negative contexts or reflexively)",
     "synonyms": [
       "benefit",
       "profit",
@@ -8885,7 +8885,7 @@
       },
       {
         "en": "Her avid appetite for investigative journalism led to several award-winning exposés of municipal corruption.",
-        "bn": "অনুসন্ধানী সাংবাদিকতার প্রতি তাঁর তীব্র আগ্রহ পৌর দুর্নীতির বেশ কয়েকটি পুরষ্কারপ্রাপ্ত উন্মোচনের পথ তৈরি করেছিল।"
+        "bn": "অনুসন্ধানী সাংবাদিকতার প্রতি তাঁর তীব্র আগ্রহ পৌর দুর্নীতির বেশ কয়েকটি পুরস্কারপ্রাপ্ত উন্মোচনের পথ তৈরি করেছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -8906,7 +8906,7 @@
         "খুঁতখুঁতে বা অতি সতর্ক"
       ],
       "explanationEn": "The phrase 'Unlike her brother who rarely glanced' creates a sharp contrast with Clara reading several foreign journals every morning, proving she was an 'Avid' reader.",
-      "sentenceTranslationBn": "তাঁর ভাইয়ের মতো না হয়ে—যে কদাচিৎ খবরের কাগজের দিকে তাকাত—ক্লারা ছিলেন আন্তর্জাতিক সংবাদের একজন অতি উৎসাহী পাঠক, যিনি প্রতিদিন সকালে বেশ কয়েকটি বিদেশী সাময়িকী পড়তেন।"
+      "sentenceTranslationBn": "তাঁর ভাইয়ের মতো না হয়ে, যে কদাচিৎ খবরের কাগজের দিকে তাকাত, ক্লারা ছিলেন আন্তর্জাতিক সংবাদের একজন অতি উৎসাহী পাঠক, যিনি প্রতিদিন সকালে বেশ কয়েকটি বিদেশি সাময়িকী পড়তেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -9437,9 +9437,9 @@
           "meaningBn": "ছড়িয়ে দেওয়া বা মুখে মুখে প্রচার করা"
         },
         {
-          "word": "Disport",
+          "word": "Trade",
           "isSynonym": true,
-          "meaningBn": "খেলাচ্ছলে বা হালকাভাবে নাড়াচাড়া করা"
+          "meaningBn": "পাল্টাপাল্টি বিনিময় বা আদান-প্রদান করা"
         },
         {
           "word": "Ponder",
@@ -10282,7 +10282,7 @@
         "বিচক্ষণ বা সুবিবেচক"
       ],
       "explanationEn": "Prejudices paired with 'archaic dogmas that had stifled scientific progress' characterize an ignorant, unenlightened condition, making 'Benighted' the exact descriptor.",
-      "sentenceTranslationBn": "জ্ঞানোদ্বেষের চিন্তাবিদরা সমাজকে সেই অন্ধকারাচ্ছন্ন কুসংস্কার এবং প্রাচীন গোঁড়ামি থেকে মুক্ত করতে চেয়েছিলেন যা শতাব্দী ধরে বৈজ্ঞানিক অগ্রগতিকে রুদ্ধ করে রেখেছিল।"
+      "sentenceTranslationBn": "আলোকায়নের চিন্তাবিদরা সমাজকে সেই অন্ধকারাচ্ছন্ন কুসংস্কার এবং প্রাচীন গোঁড়ামি থেকে মুক্ত করতে চেয়েছিলেন যা শতাব্দী ধরে বৈজ্ঞানিক অগ্রগতিকে রুদ্ধ করে রেখেছিল।"
     },
     "multiSynonyms": {
       "options": [
@@ -10368,7 +10368,7 @@
         "বঞ্চিত বা কেড়ে নেওয়া"
       ],
       "explanationEn": "Resolving to present an award 'To commemorate decades of philanthropic leadership' means to officially grant or present it, which is the meaning of 'Bestow'.",
-      "sentenceTranslationBn": "কয়েক দশকের জনকল্যাণমূলক নেতৃত্বের স্মরণে আন্তর্জাতিক ফাউন্ডেশন অবসরপ্রাপ্ত চিকিৎসকের ওপর তাদের সর্বোচ্চ মানবিক পুরষ্কারটি অর্পণ করার সিদ্ধান্ত নিয়েছিল।"
+      "sentenceTranslationBn": "কয়েক দশকের জনকল্যাণমূলক নেতৃত্বের স্মরণে আন্তর্জাতিক ফাউন্ডেশন অবসরপ্রাপ্ত চিকিৎসকের ওপর তাদের সর্বোচ্চ মানবিক পুরস্কারটি অর্পণ করার সিদ্ধান্ত নিয়েছিল।"
     },
     "multiSynonyms": {
       "options": [
@@ -10537,7 +10537,7 @@
         "সুরক্ষিত দুর্গ বা বুরুজ",
         "শহরের কেন্দ্রস্থ সুদৃঢ় দুর্গ",
         "বিশাল অখণ্ড স্তম্ভ বা পাথর",
-        "গোলকধাঁধা বা জটিল গোলকধাঁধা"
+        "গোলকধাঁধা বা জটিল পথ"
       ],
       "explanationEn": "Stranded by nightfall and needing a makeshift temporary encampment without standard shelters under a cliff, the soldiers erected a 'Bivouac'.",
       "sentenceTranslationBn": "পাথুরে শৈলশিরায় রাত নেমে আসায় পথরুদ্ধ নজরদারি দলের একটি ঝুলন্ত পাহাড়ের নিচে অস্থায়ী ছাউনি স্থাপন করা ছাড়া আর কোনো উপায় ছিল না।"
@@ -10881,7 +10881,7 @@
         "পরম আনন্দ বা চরম সুখ",
         "উদাসীনতা বা অনীহা",
         "তিক্ত বিদ্বেষ বা শত্রুতা",
-        "নির্জনতা বা একাকীত্ব"
+        "নির্জনতা বা একাকিত্ব"
       ],
       "explanationEn": "Being 'ignorant' of looming job layoffs allowed the celebratory team to revel in carefree happiness or 'bliss'.",
       "sentenceTranslationBn": "আসন্ন গণছাঁটাইয়ের বিষয়ে বেখবর হওয়ায় বিপণন দলটি একধরনের সরল পরম সুখে তাদের ত্রৈমাসিক বোনাস উদযাপন করেছিল।"
@@ -11100,7 +11100,7 @@
     "indexInSource": 130,
     "word": "Bon vivant",
     "partOfSpeech": "noun",
-    "pronunciationEn": "bon vee-VAHNT",
+    "pronunciationEn": "bon vee-VAHN",
     "pronunciationBn": "বন ভি-ভন্ট",
     "meaningBn": "বিলাসী ব্যক্তি, ভোজনরসিক বা আমোদপ্রিয় সুরা-খাদ্য রসিক",
     "meaningEn": "a person who enjoys good food, fine wine, and luxurious pleasures",
@@ -11116,7 +11116,7 @@
     ],
     "examples": [
       {
-        "en": "As a confirmed bon vivant, Julian spent his inheritances visiting Michelin-starred restaurants and collecting rare vintages.",
+        "en": "As a confirmed bon vivant, Julian spent his inheritance visiting Michelin-starred restaurants and collecting rare vintages.",
         "bn": "একজন পুরোদস্তুর বিলাসী ভোজনরসিক হিসেবে জুলিয়ান তাঁর উত্তরাধিকার সূত্রে পাওয়া অর্থ মিশেলিন তারকাখচিত রেস্তোরাঁ ভ্রমণ এবং দুর্লভ ভিন্টেজ ওয়াইন সংগ্রহে ব্যয় করেছিলেন।"
       },
       {
@@ -11187,7 +11187,7 @@
     "word": "Bona fide",
     "partOfSpeech": "adjective",
     "pronunciationEn": "BOH-nuh FYD",
-    "pronunciationBn": "বো-না ফাই-ডি",
+    "pronunciationBn": "বো-না ফাইড",
     "meaningBn": "খাঁটি, অকৃত্রিম, আসল বা সরল বিশ্বাসে কৃত",
     "meaningEn": "genuine, authentic, or made and conducted in good faith without deceit",
     "synonyms": [
@@ -11790,7 +11790,7 @@
     "partOfSpeech": "noun",
     "pronunciationEn": "bruh-VAH-doh",
     "pronunciationBn": "ব্রা-ভা-ডো",
-    "meaningBn": "মিথ্যাহিম্মত, ফাঁপা বীরত্ব প্রদর্শন বা বাহ্যিক আস্ফালন",
+    "meaningBn": "মিথ্যা হিম্মত, ফাঁপা বীরত্ব প্রদর্শন বা বাহ্যিক আস্ফালন",
     "meaningEn": "a swaggering, ostentatious display of courage or boldness intended to intimidate, often masking inner fear",
     "synonyms": [
       "swagger",
@@ -12153,7 +12153,7 @@
       },
       {
         "en": "Standing on the dizzying brink of the canyon, the geologist carefully recorded the stratifications below.",
-        "bn": "গিরিখাতের চোখ ধাঁধানো খাড়া কিনারায় দাঁড়িয়ে ভূতত্ত্ববিদ নিচের স্তরীভূত শিলার তথ্য সতর্কতার সাথে লিপিবদ্ধ করেন।"
+        "bn": "গিরিখাতের মাথা ঘুরিয়ে দেওয়া খাড়া কিনারায় দাঁড়িয়ে ভূতত্ত্ববিদ নিচের স্তরীভূত শিলার তথ্য সতর্কতার সাথে লিপিবদ্ধ করেন।"
       }
     ],
     "sentenceCompletion": {
@@ -12310,7 +12310,7 @@
     "meaningEn": "a trite, clichéd, or commonplace remark delivered as if it were original or profound",
     "synonyms": [
       "platitude",
-      "cliche",
+      "cliché",
       "truism"
     ],
     "antonyms": [
@@ -13028,13 +13028,13 @@
       "correctIndex": 3,
       "optionMeaningsBn": [
         "সর্বরোগের মহৌষধ বা সর্বজনীন সমাধান",
-        "প্রত্যাশিত অপ্রত্যাশিত অর্থলাভ বা অযাচিত সৌভাগ্য",
+        "অপ্রত্যাশিত অর্থলাভ বা অযাচিত সৌভাগ্য",
         "পৃষ্ঠপোষকতা, আশ্রয় বা সুরক্ষা",
         "চরম বিপর্যয় বা ধ্বংসাত্মক দুর্ঘটনা",
         "সাময়িক যুদ্ধবিরতি বা সন্ধি"
       ],
       "explanationEn": "The sudden torrential flooding submerging the valley after ignored warnings describes a catastrophic disaster, making 'calamity' the fitting noun.",
-      "sentenceTranslationBn": "যদিও পুরকৌশলবিদরা বারবার নগর কর্মকর্তাদের পুরোনো বাঁধটি শক্তিশালী করার তাগিদ দিয়েছিলেন, তবুও আকস্মিক পাহাড়ি ঢলে উপত্যকা প্লাবিত করে নজিরবিহীন এক মহাবিপর্যয় সৃষ্টির আগ পর্যন্ত তাঁদের সেই সতর্কতা উপেক্ষা করা হয়েছিল।"
+      "sentenceTranslationBn": "যদিও পুরকৌশলীরা বারবার নগর কর্মকর্তাদের পুরোনো বাঁধটি শক্তিশালী করার তাগিদ দিয়েছিলেন, তবুও আকস্মিক পাহাড়ি ঢলে উপত্যকা প্লাবিত করে নজিরবিহীন এক মহাবিপর্যয় সৃষ্টির আগ পর্যন্ত তাঁদের সেই সতর্কতা উপেক্ষা করা হয়েছিল।"
     },
     "multiSynonyms": {
       "options": [
@@ -13594,7 +13594,7 @@
     "indexInSource": 159,
     "word": "Capital",
     "partOfSpeech": "noun",
-    "pronunciationEn": "KAP-ut-ul",
+    "pronunciationEn": "KAP-ih-tul",
     "pronunciationBn": "ক্যাপ-আট-আল",
     "meaningBn": "মূলধন, ব্যবসায় বিনিয়োগকৃত অর্থসম্পদ বা সরকারের প্রশাসনিক রাজধানী",
     "meaningEn": "wealth in the form of money or other assets owned by a person or organization or contributed for a purpose such as starting a company or investing; the city that is the seat of government",
@@ -13771,9 +13771,9 @@
     "meaningBn": "ক্যান্সার সৃষ্টিকারী বা ম্যালিগন্যান্ট টিউমার উৎপাদক",
     "meaningEn": "having the potential to cause cancer; cancer-causing",
     "synonyms": [
-      "cancerous",
-      "malignant",
-      "toxic"
+      "oncogenic",
+      "tumorigenic",
+      "mutagenic"
     ],
     "antonyms": [
       "benign",
@@ -13813,9 +13813,9 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "Malignant",
+          "word": "Oncogenic",
           "isSynonym": true,
-          "meaningBn": "প্রাণঘাতী বা মরণব্যাধিসৃষ্টিকারী"
+          "meaningBn": "ক্যান্সার সৃষ্টিকারী"
         },
         {
           "word": "Tumorigenic",
@@ -13823,9 +13823,9 @@
           "meaningBn": "টিউমার সৃষ্টিকারী বা বৃদ্ধিকারক"
         },
         {
-          "word": "Harmful",
+          "word": "Mutagenic",
           "isSynonym": true,
-          "meaningBn": "স্বাস্থ্যের জন্য ক্ষতিকর"
+          "meaningBn": "জিনগত পরিবর্তন বা ক্যান্সারের ঝুঁকি সৃষ্টিকারী"
         },
         {
           "word": "Deft",
@@ -14081,9 +14081,9 @@
           "meaningBn": "ভূ-প্রাকৃতিক বিবরণ বা মানচিত্রাঙ্কন"
         },
         {
-          "word": "Surveying",
+          "word": "Charting",
           "isSynonym": true,
-          "meaningBn": "ভূমি জরিপ বা মানচিত্রের মাপজোখ"
+          "meaningBn": "নকশা বা মানচিত্র প্রণয়ন করা"
         },
         {
           "word": "Discourse",
@@ -14815,11 +14815,11 @@
     "examples": [
       {
         "en": "Civil engineers constructed massive subterranean aqueducts to channel floodwaters away from metropolitan neighborhoods into the reservoir.",
-        "bn": "মহানগরের এলাকাগুলো থেকে বন্যার পানি জলাধারে প্রবাহিত করতে পুরকৌশলবিদরা বিশাল ভূগর্ভস্থ নালা নির্মাণ করেছিলেন।"
+        "bn": "মহানগরের এলাকাগুলো থেকে বন্যার পানি জলাধারে প্রবাহিত করতে পুরকৌশলীরা বিশাল ভূগর্ভস্থ নালা নির্মাণ করেছিলেন।"
       },
       {
         "en": "The coach advised the aggressive striker to channel his intense competitive frustration into disciplined teamwork on the pitch.",
-        "bn": "কোচ আক্রমণাত্মক স্ট্রাইকারকে মাঠে তাঁর তীব্র ক্ষোভ ও প্রতিদ্বন্দিতাপূর্ণ মনোভাবকে সুশৃঙ্খল দলগত প্রচেষ্টায় রূপান্তরের পরামর্শ দিয়েছিলেন।"
+        "bn": "কোচ আক্রমণাত্মক স্ট্রাইকারকে মাঠে তাঁর তীব্র ক্ষোভ ও প্রতিদ্বন্দ্বিতাপূর্ণ মনোভাবকে সুশৃঙ্খল দলগত প্রচেষ্টায় রূপান্তরের পরামর্শ দিয়েছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -14909,7 +14909,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Rejecting the opulent ornamentation favored by baroque sculptors, the neoclassical artist embraced a austere and _____ aesthetic characterized by unadorned marble and symmetrical geometry.",
+      "sentenceWithBlank": "Rejecting the opulent ornamentation favored by baroque sculptors, the neoclassical artist embraced an austere and _____ aesthetic characterized by unadorned marble and symmetrical geometry.",
       "options": [
         "Gaudy",
         "Chaste",
@@ -15184,7 +15184,7 @@
         "পণ্ডিত বা প্রাজ্ঞ গবেষক"
       ],
       "explanationEn": "The description 'insulting the banquet staff and ignoring his guests' heartfelt congratulations' characterizes a boorish, ill-mannered person ('churl'), contrasting with the honor of having a gala hosted for him.",
-      "sentenceTranslationBn": "যদিও জমকালো ভোজটি বিশেষভাবে তাঁর সম্মানে আয়োজিত হয়েছিল, জুলিয়ান এক অসহ্য অভদ্র ব্যক্তির মতো আচরণ করেছিলেন—পরিবেশন কর্মীদের অপমান করেছিলেন এবং অতিথিদের আন্তরিক অভিনন্দন উপেক্ষা করেছিলেন।"
+      "sentenceTranslationBn": "যদিও জমকালো ভোজটি বিশেষভাবে তাঁর সম্মানে আয়োজিত হয়েছিল, জুলিয়ান এক অসহ্য অভদ্র ব্যক্তির মতো আচরণ করেছিলেন: পরিবেশন কর্মীদের অপমান করেছিলেন এবং অতিথিদের আন্তরিক অভিনন্দন উপেক্ষা করেছিলেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -15319,9 +15319,9 @@
     "meaningBn": "গোপন সংকেত বা সাংকেতিক লিপি; মূল্যহীন বা গুরুত্বহীন ব্যক্তি; শূন্য",
     "meaningEn": "a secret code or mathematical symbol for zero; a nonentity or person of no influence",
     "synonyms": [
-      "code",
       "nonentity",
-      "nobody"
+      "nobody",
+      "code"
     ],
     "antonyms": [
       "luminary",
@@ -15496,9 +15496,9 @@
       "bastion"
     ],
     "antonyms": [
-      "outpost",
+      "ruin",
       "hovel",
-      "ruin"
+      "shanty"
     ],
     "examples": [
       {
@@ -15745,6 +15745,7 @@
     "word": "Cleave",
     "partOfSpeech": "verb",
     "isContronym": true,
+    "contronymNote": "This is a contronym; it can mean both to split apart and to cling closely.",
     "pronunciationEn": "KLEEV",
     "pronunciationBn": "ক্লিভ",
     "meaningBn": "ছেদন করা বা চিরে ফেলা; দৃঢ়ভাবে লেগে থাকা বা আঁকড়ে থাকা",
@@ -15834,7 +15835,7 @@
     "pronunciationEn": "kly-MAT-ik",
     "pronunciationBn": "ক্লাই-ম্যা-টিক",
     "meaningBn": "জলবায়ু সংক্রান্ত বা জলবায়ুগত",
-    "meaningEn": "relating to or determined by climate or long-term meteorological weather patterns",
+    "meaningEn": "relating to or determined by long-term regional weather patterns or atmospheric conditions",
     "synonyms": [
       "meteorological",
       "atmospheric",
@@ -15873,7 +15874,7 @@
         "বাক্যরীতি বা ব্যাকরণ সংক্রান্ত"
       ],
       "explanationEn": "The context mentioning 'erratic monsoon rains and rising mean temperatures' directly points to weather and atmospheric patterns, which are 'climatic' factors.",
-      "sentenceTranslationBn": "কৃষিবিজ্ঞানীরা সতর্ক করে দিয়েছিলেন যে দীর্ঘস্থায়ী জলবায়ুগত ওঠানামা—যার মধ্যে রয়েছে অনিয়মিত মৌসুমি বৃষ্টিপাত এবং গড় তাপমাত্রা বৃদ্ধি—মাটির অবক্ষয়ের চেয়েও আঞ্চলিক ধানের ফলনকে অনেক বেশি হুমকির মুখে ফেলেছে।"
+      "sentenceTranslationBn": "কৃষিবিজ্ঞানীরা সতর্ক করে দিয়েছিলেন যে দীর্ঘস্থায়ী জলবায়ুগত ওঠানামা, যার মধ্যে রয়েছে অনিয়মিত মৌসুমি বৃষ্টিপাত এবং গড় তাপমাত্রা বৃদ্ধি, মাটির অবক্ষয়ের চেয়েও আঞ্চলিক ধানের ফলনকে অনেক বেশি হুমকির মুখে ফেলেছে।"
     },
     "multiSynonyms": {
       "options": [
@@ -16303,7 +16304,7 @@
         "দণ্ড দেওয়া বা শাস্তি প্রদান করা"
       ],
       "explanationEn": "Excusing star athletes from rigorous coursework to give them lenient treatment is an act of overprotective pampering ('coddle').",
-      "sentenceTranslationBn": "কোমল আচরণ দলনায়কদের মধ্যে অহমিকা তৈরি করতে পারে—এই আশঙ্কায় প্রধান শিক্ষক শিক্ষকদের সতর্ক করে দিয়েছিলেন যাতে তাঁরা কঠিন পড়াশোনা থেকে রেহাই দিয়ে তারকা ক্রীড়াবিদদের অতিমাত্রায় প্রশ্রয় না দেন।"
+      "sentenceTranslationBn": "কোমল আচরণ দলনায়কদের মধ্যে অহমিকা তৈরি করতে পারে, এই আশঙ্কায় প্রধান শিক্ষক শিক্ষকদের সতর্ক করে দিয়েছিলেন যাতে তাঁরা কঠিন পড়াশোনা থেকে রেহাই দিয়ে তারকা ক্রীড়াবিদদের অতিমাত্রায় প্রশ্রয় না দেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -16450,7 +16451,7 @@
     "examples": [
       {
         "en": "Epidemiologists tracked a cohort of ten thousand vaccinated subjects across four years to determine the longevity of immune response.",
-        "bn": "রোগতত্ত্ববিদরা রোগ প্রতিরোধ প্রতিক্রিয়ার স্থায়িত্ব নির্ণয় করতে চার বছর ধরে দশ হাজার টিকাপ্রাপ্ত বিষয়ের একটি দলকে পর্যবেক্ষণ করেছিলেন।"
+        "bn": "রোগতত্ত্ববিদরা রোগ প্রতিরোধ প্রতিক্রিয়ার স্থায়িত্ব নির্ণয় করতে চার বছর ধরে দশ হাজার টিকাপ্রাপ্ত অংশগ্রহণকারীর একটি দলকে পর্যবেক্ষণ করেছিলেন।"
       },
       {
         "en": "Federal prosecutors arrested the smuggling ringleader along with several of his closest criminal cohorts at an abandoned dockyard.",
@@ -16787,9 +16788,9 @@
       "consistent"
     ],
     "antonyms": [
-      "incompatible",
       "discordant",
-      "incongruous"
+      "incongruous",
+      "incompatible"
     ],
     "examples": [
       {
@@ -16873,9 +16874,9 @@
       "proficient"
     ],
     "antonyms": [
-      "incompetent",
       "inept",
-      "incapable"
+      "incapable",
+      "incompetent"
     ],
     "examples": [
       {
@@ -17142,7 +17143,7 @@
       },
       {
         "en": "Under intense cross-examination by the aggressive prosecutor, the defense witness gave calm, composed answers that swayed the jury.",
-        "bn": "আক্রমণাত্মক কৌঁসুলির তীব্র জেরা সত্ত্বেও বিবাদী পক্ষের সাক্ষী শান্ত ও স্থির উত্তর দিয়েছিলেন যা বিচারকমণ্ডলীকে মুগ্ধ করেছিল।"
+        "bn": "আক্রমণাত্মক কৌঁসুলির তীব্র জেরা সত্ত্বেও বিবাদী পক্ষের সাক্ষী শান্ত ও স্থির উত্তর দিয়েছিলেন যা বিচারকমণ্ডলীকে প্রভাবিত করেছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -17396,7 +17397,7 @@
     "examples": [
       {
         "en": "Astronomers polish the concave mirror of the reflecting telescope to ensure that incoming starlight focuses sharply onto the detector.",
-        "bn": "নভোচারী বিজ্ঞানীরা প্রতিফলক দূরবীক্ষণ যন্ত্রের অবতল দর্পণটি অত্যন্ত সতর্কতার সাথে পালিশ করেন যাতে দূরবর্তী নক্ষত্রের আলো সনাক্তকরণ যন্ত্রে স্পষ্টভাবে কেন্দ্রীভূত হয়।"
+        "bn": "জ্যোতির্বিজ্ঞানীরা প্রতিফলক দূরবীক্ষণ যন্ত্রের অবতল দর্পণটি অত্যন্ত সতর্কতার সাথে পালিশ করেন যাতে দূরবর্তী নক্ষত্রের আলো সনাক্তকরণ যন্ত্রে স্পষ্টভাবে কেন্দ্রীভূত হয়।"
       },
       {
         "en": "Years of soil erosion left a concave depression in the valley floor where rainwater pooled during summer thunderstorms.",
@@ -17608,9 +17609,9 @@
           "meaningBn": "অভিন্ন কেন্দ্রবিশিষ্ট"
         },
         {
-          "word": "Parallel",
+          "word": "Nested",
           "isSynonym": true,
-          "meaningBn": "সমান দূরত্ব বজায় রেখে চলমান বা সমান্তরাল"
+          "meaningBn": "একটির ভেতরে আরেকটি বিন্যস্ত"
         },
         {
           "word": "Blatant",
@@ -17673,7 +17674,7 @@
       "correctIndex": 2,
       "optionMeaningsBn": [
         "অনৈক্য বা মতবিরোধ",
-        "বিচ্ছিন্নতা বা একাকীত্ব",
+        "বিচ্ছিন্নতা বা একাকিত্ব",
         "যৌথ প্রয়াস বা সম্মিলিত পদক্ষেপ",
         "নির্জনতা বা লোকচক্ষুর অন্তরাল",
         "শত্রুতা বা বিদ্বেষ"
@@ -18124,9 +18125,9 @@
           "meaningBn": "বিশ্বস্ত উপদেষ্টা বা পরামর্শক"
         },
         {
-          "word": "Confidante",
+          "word": "Advisor",
           "isSynonym": true,
-          "meaningBn": "বিশ্বস্ত নারী সঙ্গী বা বান্ধবী"
+          "meaningBn": "বিশ্বস্ত উপদেষ্টা বা পরামর্শদাতা"
         },
         {
           "word": "Dynamo",
@@ -18604,7 +18605,7 @@
       },
       {
         "en": "In several state correctional systems, well-behaved inmates are granted private conjugal visits with their legally wedded spouses.",
-        "bn": "বেশ কয়েকটি রাজ্য কারাব্যবস্থায় সদাচারী বন্দীদের তাদের আইনগতভাবে বিবাহিত স্ত্রীর সাথে ব্যক্তিগত দাম্পত্য সাক্ষাতের অনুমতি দেওয়া হয়।"
+        "bn": "বেশ কয়েকটি রাজ্য কারাব্যবস্থায় সদাচারী বন্দীদের তাদের আইনগতভাবে বিবাহিত জীবনসঙ্গীর সাথে ব্যক্তিগত দাম্পত্য সাক্ষাতের অনুমতি দেওয়া হয়।"
       }
     ],
     "sentenceCompletion": {
@@ -19023,9 +19024,9 @@
       "salient"
     ],
     "antonyms": [
-      "inconspicuous",
       "obscure",
-      "hidden"
+      "hidden",
+      "inconspicuous"
     ],
     "examples": [
       {
@@ -19360,7 +19361,7 @@
     "pronunciationEn": "kun-TIN-yoo-um",
     "pronunciationBn": "কান-টিন-ইউ-আম",
     "meaningBn": "ধারাবাহিক অবিচ্ছিন্ন বিস্তার বা অখণ্ড ক্রম",
-    "meaningEn": "a continuous sequence in which adjacent elements are not perceptibly different, yet the extremes are distinct",
+    "meaningEn": "an unbroken sequence in which adjacent elements are not perceptibly different, yet the extremes are distinct",
     "synonyms": [
       "sequence",
       "progression",
@@ -19384,7 +19385,7 @@
     "sentenceCompletion": {
       "sentenceWithBlank": "Rather than treating health and illness as discrete binary states, modern medicine views human wellness along an expansive _____, ranging from optimal vitality to terminal infirmity.",
       "options": [
-        "Spectrum",
+        "Dichotomy",
         "Disparity",
         "Continuum",
         "Precipice",
@@ -19392,7 +19393,7 @@
       ],
       "correctIndex": 2,
       "optionMeaningsBn": [
-        "বর্ণালী বা বিস্তৃত পরিসর",
+        "দ্বিবিভাজন বা দুটি বিপরীত শ্রেণিতে ভাগ",
         "অসামঞ্জস্য বা বৈষম্য",
         "ধারাবাহিক অবিচ্ছিন্ন ক্রম বা বিস্তার",
         "বিপদসংকুল খাড়া পাহাড় বা খাদের কিনারা",
@@ -19495,14 +19496,14 @@
           "meaningBn": "অবৈধভাবে প্রস্তুত বা পাচারকৃত পণ্য"
         },
         {
-          "word": "Loot",
+          "word": "Smuggled goods",
           "isSynonym": true,
-          "meaningBn": "লুণ্ঠিত বা অবৈধভাবে অর্জিত সামগ্রী"
+          "meaningBn": "পাচারকৃত বা নিষিদ্ধ পণ্যসামগ্রী"
         },
         {
-          "word": "Booty",
+          "word": "Illicit cargo",
           "isSynonym": true,
-          "meaningBn": "যুদ্ধ বা ডাকাতিতে আটক নিষিদ্ধ মাল"
+          "meaningBn": "অবৈধ বা নিষিদ্ধ মালপত্র"
         },
         {
           "word": "Epithet",
@@ -19722,7 +19723,7 @@
       },
       {
         "en": "The sudden disappearance of the colony's founding documents remains a historic conundrum that continues to baffle archivists.",
-        "bn": "উপনিবেশটির মূল দলিলের আকস্মিক অন্তর্ধান আজও এক ঐতিহাসিক ধাঁধা হয়ে রয়েছে, যা প্রত্নতাত্ত্বিকদের বিস্মিত করে চলেছে।"
+        "bn": "উপনিবেশটির মূল দলিলের আকস্মিক অন্তর্ধান আজও এক ঐতিহাসিক ধাঁধা হয়ে রয়েছে, যা আর্কাইভিস্টদের বিস্মিত করে চলেছে।"
       }
     ],
     "sentenceCompletion": {
@@ -20173,7 +20174,7 @@
         "নির্লিপ্ততা বা গুরুত্বহীন ভাব"
       ],
       "explanationEn": "Championing a radical cosmology despite ostracism because one is confident of vindication demonstrates deep personal belief and firmness, which is 'conviction'.",
-      "sentenceTranslationBn": "বৈজ্ঞানিক মহলের নির্মম বর্জন সত্ত্বেও জ্যোতির্বিজ্ঞানী অটল প্রত্যয়ের সাথে তাঁর বৈপ্লবিক মহাজাগতিক তত্ত্বের পক্ষে লড়াই করে গেছেন, তিনি নিশ্চিত ছিলেন যে ভবিষ্যৎ তথ্যপ্রমাণ তাঁকে নির্দোষ ও সঠিক প্রমাণিত করবে।"
+      "sentenceTranslationBn": "বৈজ্ঞানিক মহলের নির্মম বর্জন সত্ত্বেও জ্যোতির্বিজ্ঞানী অটল প্রত্যয়ের সাথে তাঁর বৈপ্লবিক মহাজাগতিক তত্ত্বের পক্ষে লড়াই করে গেছেন, তিনি নিশ্চিত ছিলেন যে ভবিষ্যৎ তথ্যপ্রমাণ তাঁকে সঠিক প্রমাণিত করবে।"
     },
     "multiSynonyms": {
       "options": [
@@ -20836,7 +20837,7 @@
     "examples": [
       {
         "en": "Engineers reinforced the temporary field warehouse with galvanized corrugated steel to withstand tropical cyclones.",
-        "bn": "গ্রীষ্মমন্ডলীয় ঘূর্ণিঝড় প্রতিরোধ করার জন্য প্রকৌশলীরা গ্যালভানাইজড ঢেউখেলানো ইস্পাতের পাত দিয়ে অস্থায়ী মাঠপর্যায়ের গুদামটি শক্তিশালী করেছিলেন।"
+        "bn": "গ্রীষ্মমণ্ডলীয় ঘূর্ণিঝড় প্রতিরোধ করার জন্য প্রকৌশলীরা গ্যালভানাইজড ঢেউখেলানো ইস্পাতের পাত দিয়ে অস্থায়ী মাঠপর্যায়ের গুদামটি শক্তিশালী করেছিলেন।"
       },
       {
         "en": "Cardboard shipping boxes rely on an interior layer of corrugated fluting to absorb shocks during parcel transit.",
@@ -20854,7 +20855,7 @@
       ],
       "correctIndex": 1,
       "optionMeaningsBn": [
-        "ছিদ্রযুক্ত বা ঝাঝরা",
+        "ছিদ্রযুক্ত বা ঝাঁঝরা",
         "ঢেউখেলানো খাঁজযুক্ত",
         "সহজে ভঙ্গুর",
         "সহজে পিটিয়ে নমনীয় করা যায় এমন",
@@ -21733,7 +21734,7 @@
         {
           "word": "Essence",
           "isSynonym": true,
-          "meaningBn": "সারমর্ম বা মূল সত্ত্বা"
+          "meaningBn": "সারমর্ম বা মূল সত্তা"
         },
         {
           "word": "Gist",
@@ -22491,7 +22492,7 @@
         "নির্দোষ প্রমাণ করা বা সঠিক বলে রায় দেওয়া",
         "মহিমান্বিত করা বা উচ্চ প্রশংসা করা",
         "আনুষ্ঠানিকভাবে ঘোষণা বা জারি করা",
-        "অনুমোদন দেওয়া বা শাস্তি আরোপ করা",
+        "অনুমোদন বা সমর্থন দেওয়া",
         "প্রকাশ্যে নিন্দা করা বা তীব্র প্রতিবাদ জানানো"
       ],
       "explanationEn": "Scathing newspaper articles targeting corruption and fund misuse function to openly condemn and denounce the wrongdoing, perfectly matching 'Decry'.",
@@ -22632,7 +22633,7 @@
     "synonyms": [
       "shortfall",
       "shortage",
-      "deficiency"
+      "dearth"
     ],
     "antonyms": [
       "surplus",
@@ -22925,7 +22926,7 @@
         "অতিশয় উদগ্র বা খাই-খাই স্বভাবের"
       ],
       "explanationEn": "The contrast with 'once the nation's premier carrier' and the causal factors of deregulation and massive debt indicate that the company ceased operating and went out of business, meaning it became 'Defunct'.",
-      "sentenceTranslationBn": "যদিও বিমান সংস্থাটি একসময় দেশের শীর্ষস্থানীয় আন্তর্জাতিক পরিবহন ব্যবস্থা ছিল, কিন্তু বিধিনিষেধ শিথিলকরণ এবং পুঞ্জীভূত পরিচালন ব্যয় এক অস্থির দশকের মধ্যে এটিকে সম্পূর্ণরূপে অকার্যকর ও বিলুপ্ত করে ফেলেছিল।"
+      "sentenceTranslationBn": "যদিও বিমান সংস্থাটি একসময় দেশের শীর্ষস্থানীয় আন্তর্জাতিক পরিবহন ব্যবস্থা ছিল, কিন্তু বিধিনিষেধ শিথিলকরণ এবং পুঞ্জীভূত পরিচালন ঋণ এক অস্থির দশকের মধ্যে এটিকে সম্পূর্ণরূপে অকার্যকর ও বিলুপ্ত করে ফেলেছিল।"
     },
     "multiSynonyms": {
       "options": [
@@ -23065,9 +23066,9 @@
       "vouchsafe"
     ],
     "antonyms": [
-      "disdain",
-      "scorn",
-      "refuse"
+      "refuse",
+      "decline",
+      "disdain"
     ],
     "examples": [
       {
@@ -23355,7 +23356,7 @@
         "স্বল্পভাষী বা নীরব স্বভাবের"
       ],
       "explanationEn": "Described as infused with berries, topped with cream, and praised by critics as a culinary masterpiece, the tart is exceptionally pleasing to taste, which defines 'Delectable'.",
-      "sentenceTranslationBn": "বুনো পাহাড়ি বেরির নির্যাসযুক্ত এবং নরম মাখনের প্রলেপ দেওয়া পেস্ট্রির বিশেষ টার্টটি এতই মুখরোচক ছিল যে খাদ্য সমালোচকরা এটিকে রন্ধনশিল্পের একটি অনন্য মাস্টারপিস হিসেবে প্রশংসা করেছিলেন।"
+      "sentenceTranslationBn": "বুনো পাহাড়ি বেরির নির্যাসযুক্ত এবং মসৃণ ক্রিমের প্রলেপ দেওয়া পেস্ট্রির বিশেষ টার্টটি এতই মুখরোচক ছিল যে খাদ্য সমালোচকরা এটিকে রন্ধনশিল্পের একটি অনন্য মাস্টারপিস হিসেবে প্রশংসা করেছিলেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -23523,7 +23524,7 @@
         "দ্বিধাদ্বন্দ্বে দোলাচল করা",
         "কৌশলে সত্য এড়িয়ে যাওয়া বা ছলচাতুরী করা",
         "উৎসাহ বা পরামর্শ দেওয়া",
-        "মতামত সংগ্রহ করা বা পুঙ্খানুপুঙ্খ পরীক্ষা করা",
+        "ভোট বা জনমত সংগ্রহ করা",
         "গভীরভাবে অনুসন্ধান বা তদন্ত করা"
       ],
       "explanationEn": "Refusing a superficial explanation and wanting to investigate covert offshore banking transactions thoroughly requires digging deep, which is to 'Delve'.",
@@ -23748,9 +23749,9 @@
     "meaningBn": "জনসংখ্যাতত্ত্ব বা জনমিতি (জনসংখ্যার জন্ম, মৃত্যু ও বণ্টন সংক্রান্ত পরিসংখ্যানিক বিদ্যা)",
     "meaningEn": "the study of statistics such as births, deaths, income, or the incidence of disease, which illustrate the changing structure of human populations",
     "synonyms": [
-      "demographics",
       "census",
-      "sociometry"
+      "sociometry",
+      "population-study"
     ],
     "antonyms": [
       "individualism",
@@ -23790,9 +23791,9 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "Demographics",
+          "word": "Vital statistics",
           "isSynonym": true,
-          "meaningBn": "জনমিতিক পরিসংখ্যান"
+          "meaningBn": "জন্ম-মৃত্যু ও জনসংখ্যা বিষয়ক পরিসংখ্যান"
         },
         {
           "word": "Census",
@@ -23972,9 +23973,9 @@
           "meaningBn": "সংযত বা মিতভাষী"
         },
         {
-          "word": "Prudish",
+          "word": "Diffident",
           "isSynonym": true,
-          "meaningBn": "অতিসংবেদনশীল বা কৃত্রিম সংযমী"
+          "meaningBn": "লাজুক বা আত্মসংবরণকারী"
         },
         {
           "word": "Tenable",
@@ -24780,8 +24781,8 @@
     "meaningBn": "পরিত্যক্ত, জরাজীর্ণ বা ভগ্নদশাগ্রস্ত; কর্তব্যে চরম অবহেলাকারী বা দায়িত্বজ্ঞানহীন",
     "meaningEn": "in a very poor condition as a result of disuse and neglect; shamefully negligent of duty",
     "synonyms": [
-      "abandoned",
       "negligent",
+      "abandoned",
       "deserted"
     ],
     "antonyms": [
@@ -25308,7 +25309,7 @@
     "examples": [
       {
         "en": "A family of conservationists bought the dilapidated seventeenth-century manor and spent decades meticulously restoring its stone masonry.",
-        "bn": "এক সংরক্ষণবাদী পরিবার সপ্তদশ শতাব্দীর জরাজীর্ণ জমিদার বাড়িটি কিনেছিল এবং এর পাথরের গাঁথুনিকে যত্নসহকারে পুনঃপ্রতিষ্ঠা করতে কয়েক দশক কাটিয়েছিল।"
+        "bn": "এক সংরক্ষণবাদী পরিবার সপ্তদশ শতাব্দীর জরাজীর্ণ জমিদার বাড়িটি কিনেছিল এবং এর পাথরের গাঁথুনিকে যত্নসহকারে পুনঃসংস্কার করতে কয়েক দশক কাটিয়েছিল।"
       },
       {
         "en": "Tourists were warned against crossing the dilapidated suspension bridge because several timber planks had already rotted away.",
@@ -25552,7 +25553,7 @@
     "pronunciationEn": "dim-ih-NYOO-shun",
     "pronunciationBn": "ডিম-ই-নিউ-শান",
     "meaningBn": "হ্রাস, ক্ষয়, সংকোচন বা গুরুত্ব ও পরিমাণের ক্রমাবনতি",
-    "meaningEn": "a reduction in the size, extent, or importance of something; the act or process of diminishing",
+    "meaningEn": "a reduction in the size, extent, or importance of something; the act or process of lessening or shrinking",
     "synonyms": [
       "reduction",
       "decrease",
@@ -25989,9 +25990,9 @@
       "disavow"
     ],
     "antonyms": [
-      "claim",
       "acknowledge",
-      "assert"
+      "assert",
+      "claim"
     ],
     "examples": [
       {
@@ -26544,7 +26545,7 @@
         {
           "word": "Displease",
           "isSynonym": true,
-          "meaningBn": "অসন্তুষ্ট বা অসন্তুষ্ট করা"
+          "meaningBn": "অসন্তুষ্ট বা বিরক্ত করা"
         },
         {
           "word": "Alienate",
@@ -26606,7 +26607,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "To destabilize the neighboring government, the covert agency orchestrated a covert barrage of _____, fabricating fraudulent diplomatic cables and leaked videos.",
+      "sentenceWithBlank": "To destabilize the neighboring government, the covert agency orchestrated a barrage of _____, fabricating fraudulent diplomatic cables and leaked videos.",
       "options": [
         "Benevolence",
         "Disinformation",
@@ -27100,11 +27101,11 @@
     "pronunciationEn": "dis-puh-ZI-shun",
     "pronunciationBn": "ডিস-পা-জি-শান",
     "meaningBn": "স্বভাব, মেজাজ, চারিত্রিক প্রবণতা বা বিন্যাস",
-    "meaningEn": "a person's inherent qualities of mind and character; a natural tendency, inclination, or mental temperament",
+    "meaningEn": "a person's inherent qualities of mind and character; a natural tendency, inclination, or mental temperament; the way something is placed or arranged",
     "synonyms": [
-      "temperament",
       "inclination",
-      "propensity"
+      "propensity",
+      "temperament"
     ],
     "antonyms": [
       "aversion",
@@ -27156,7 +27157,7 @@
         {
           "word": "Propensity",
           "isSynonym": true,
-          "meaningBn": "সহজাত আকর্ষণ বা倾向"
+          "meaningBn": "সহজাত আকর্ষণ বা প্রবণতা"
         },
         {
           "word": "Latitude",
@@ -27537,8 +27538,8 @@
       "detriment"
     ],
     "antonyms": [
-      "favor",
       "benefit",
+      "favor",
       "service"
     ],
     "examples": [
@@ -27795,8 +27796,8 @@
       "explicit"
     ],
     "antonyms": [
-      "vague",
       "indistinct",
+      "vague",
       "obscure"
     ],
     "examples": [
@@ -27827,7 +27828,7 @@
         "সহজে পরিবর্তনযোগ্য বা নমনীয়"
       ],
       "explanationEn": "'Although' contrasts similar facial features with personalities that are completely separate, different, and distinguishable ('distinct').",
-      "sentenceTranslationBn": "যদিও যমজ ভাইদ্বয়ের মুখের বৈশিষ্ট্যে যথেষ্ট মিল ছিল, তবে তাদের ব্যক্তিত্ব ছিল সম্পূর্ণ ভিন্ন ও স্বতন্ত্র—একজন ছিল অন্তর্মুখী এবং অন্যজন ভীষণ মিশুক।"
+      "sentenceTranslationBn": "যদিও যমজ ভাইদ্বয়ের মুখের বৈশিষ্ট্যে যথেষ্ট মিল ছিল, তবে তাদের ব্যক্তিত্ব ছিল সম্পূর্ণ ভিন্ন ও স্বতন্ত্র: একজন ছিল অন্তর্মুখী এবং অন্যজন ভীষণ মিশুক।"
     },
     "multiSynonyms": {
       "options": [
@@ -27872,12 +27873,12 @@
     "word": "Diurnal",
     "partOfSpeech": "adjective",
     "pronunciationEn": "dy-UR-nul",
-    "pronunciationBn": "ডাই-উর-নাল",
+    "pronunciationBn": "ডাই-আর-নাল",
     "meaningBn": "দিবাচর, দিনের বেলা সক্রিয় বা দৈনিক",
     "meaningEn": "active during the daytime rather than at night; occurring or recurring every day; daily",
     "synonyms": [
-      "daily",
       "daytime",
+      "daily",
       "circadian"
     ],
     "antonyms": [
@@ -27913,7 +27914,7 @@
         "ভূগর্ভস্থ বা পাতালসংক্রান্ত"
       ],
       "explanationEn": "'While' contrasts creatures that thrive in darkness with songbirds that are active exclusively during daylight hours ('diurnal').",
-      "sentenceTranslationBn": "বাদুড় এবং পেঁচা যেখানে অন্ধকারের আশ্রয়ে সক্রিয় থাকে, গানের পাখিরা সেখানে কঠোরভাবে দিবাচর প্রাণী—তারা সূর্যোদয়ের সময় গান গায় এবং সন্ধ্যার আগেই নীড়ে ফেরে।"
+      "sentenceTranslationBn": "বাদুড় এবং পেঁচা যেখানে অন্ধকারের আশ্রয়ে সক্রিয় থাকে, গানের পাখিরা সেখানে কঠোরভাবে দিবাচর প্রাণী: তারা সূর্যোদয়ের সময় গান গায় এবং সন্ধ্যার আগেই নীড়ে ফেরে।"
     },
     "multiSynonyms": {
       "options": [
@@ -28139,9 +28140,9 @@
       "substantiate"
     ],
     "antonyms": [
-      "refute",
-      "fabricate",
-      "disprove"
+      "conceal",
+      "suppress",
+      "refute"
     ],
     "examples": [
       {
@@ -28515,7 +28516,7 @@
         "সহনশীলতা বা প্রতিকূলতা কাটিয়ে ওঠার ক্ষমতা"
       ],
       "explanationEn": "'While... sharp and ruthless visionary in his prime' sets up a direct contrast with elderly mental decline, where one becomes senile and easily deceived ('dotage').",
-      "sentenceTranslationBn": "প্রতিষ্ঠাতা তাঁর যৌবনে একজন তীক্ষ্ণবুদ্ধি ও নির্দয় স্বপ্নদ্রষ্টা থাকলেও আশির দশকের শেষভাগে তিনি মর্মান্তিক ভীমরতিতে পতিত হন এবং স্বার্থপর চাটুকারদের দ্বারা সহজেই প্রতারিত হতেন।"
+      "sentenceTranslationBn": "প্রতিষ্ঠাতা তাঁর যৌবনে একজন তীক্ষ্ণবুদ্ধি ও নির্দয় স্বপ্নদ্রষ্টা থাকলেও আশির কোঠার শেষভাগে তিনি মর্মান্তিক ভীমরতিতে পতিত হন এবং স্বার্থপর চাটুকারদের দ্বারা সহজেই প্রতারিত হতেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -28560,7 +28561,7 @@
     "word": "Double entendre",
     "partOfSpeech": "noun",
     "pronunciationEn": "DUB-ul-ahn-TAHN-druh",
-    "pronunciationBn": "ডাব-লান-তান-দ্র",
+    "pronunciationBn": "ডাব-উল-আন-তান-দ্রা",
     "meaningBn": "দ্ব্যর্থবোধক উক্তি বা বাক্য, যার দ্বিতীয় অর্থটি সাধারণত ইঙ্গিতপূর্ণ বা চটুল",
     "meaningEn": "a word, phrase, or figure of speech that has two interpretations, one of which is usually risqué or suggestive",
     "synonyms": [
@@ -28584,7 +28585,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The cabaret comedian's monologue was laced with ribald humor, relying heavily on subtle _____ to provoke titters from the audience without triggering police obscenity citations.",
+      "sentenceWithBlank": "The cabaret comedian's monologue was laced with ribald humor, relying heavily on a subtle _____ to provoke titters from the audience without triggering police obscenity citations.",
       "options": [
         "Tirade",
         "Double entendre",
@@ -28858,7 +28859,7 @@
         "কর্মতৎপর বা উদ্দীপ্ত করা",
         "ফাঁস করা বা প্রকাশ করা"
       ],
-      "explanationEn": "'Although... warned of catastrophic hazards' contrasts with depicting the event as 'an inconsequential minor leak'—the spokespersons tried to minimize or de-emphasize ('downplay') it.",
+      "explanationEn": "'Although... warned of catastrophic hazards' contrasts with depicting the event as 'an inconsequential minor leak'; the spokespersons tried to minimize or de-emphasize ('downplay') it.",
       "sentenceTranslationBn": "যদিও স্বাধীন পরিবেশবিজ্ঞানীরা সতর্ক করেছিলেন যে রাসায়নিক নির্গমন মারাত্মক দীর্ঘমেয়াদী বিপর্যয় ডেকে আনবে, প্রতিষ্ঠানের মুখপাত্ররা ঘটনাটিকে এক নগণ্য ক্ষুদ্র ছিদ্র হিসেবে খাটো করে দেখানোর অপচেষ্টা চালিয়েছিলেন।"
     },
     "multiSynonyms": {
@@ -28928,7 +28929,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Civil liberties advocates launched mass demonstrations against the emergency statute, condemning its mandatory life sentences for minor property infractions as excessively _____. ",
+      "sentenceWithBlank": "Civil liberties advocates launched mass demonstrations against the emergency statute, condemning its mandatory life sentences for minor property infractions as excessively _____.",
       "options": [
         "Altruistic",
         "Draconian",
@@ -29006,7 +29007,7 @@
     "examples": [
       {
         "en": "With a droll raise of his eyebrow and a dry aside, the playwright managed to turn a tense press conference into lighthearted comedy.",
-        "bn": "ভুরু সামান্য কুঁচকে এবং এক শুষ্ক সরস মন্তব্যের মাধ্যমে নাট্যকার একটি চরম উত্তেজনাকর সংবাদ সম্মেলনকে হালকা হাসির আসরে পরিণত করতে সক্ষম হন।"
+        "bn": "ভুরু সামান্য উঁচু করে এবং এক শুষ্ক সরস মন্তব্যের মাধ্যমে নাট্যকার একটি চরম উত্তেজনাকর সংবাদ সম্মেলনকে হালকা হাসির আসরে পরিণত করতে সক্ষম হন।"
       },
       {
         "en": "Readers adored her weekly column for its droll observations on the absurdities of suburban domestic life.",
@@ -29178,7 +29179,7 @@
     "examples": [
       {
         "en": "The appellate court voided the confession after defense attorneys proved the suspect had signed it under duress following forty hours of sleep deprivation.",
-        "bn": "চল্লিশ ঘণ্টা ঘুমাতে না দিয়ে বলপ্রয়োগ ও মানসিক চাপে ফেলে জবানবন্দিতে স্বাক্ষর নেওয়া হয়েছে—বিবাদী পক্ষের আইনজীবীরা তা প্রমাণ করার পর আপিল আদালত স্বীকারোক্তিটি বাতিল করে দেন।"
+        "bn": "চল্লিশ ঘণ্টা ঘুমাতে না দিয়ে বলপ্রয়োগ ও মানসিক চাপে ফেলে জবানবন্দিতে স্বাক্ষর নেওয়া হয়েছে, বিবাদী পক্ষের আইনজীবীরা তা প্রমাণ করার পর আপিল আদালত স্বীকারোক্তিটি বাতিল করে দেন।"
       },
       {
         "en": "Contract law firmly dictates that any promissory note signed under duress or imminent threat of physical violence is legally unenforceable.",
@@ -29421,7 +29422,7 @@
     "partOfSpeech": "verb",
     "pronunciationEn": "ih-KLIPS",
     "pronunciationBn": "ই-ক্লিপস",
-    "meaningBn": "ম্লান বা ম্লানপ্রভ করা, আড়াল করা বা ছাপিয়ে যাওয়া",
+    "meaningBn": "ম্লান করা, আড়াল করা, গ্রাস করা বা ছাপিয়ে যাওয়া",
     "meaningEn": "to obscure or darken; to overshadow, surpass, or outshine in prestige, talent, or importance",
     "synonyms": [
       "overshadow",
@@ -29773,9 +29774,9 @@
       "potent"
     ],
     "antonyms": [
-      "ineffectual",
       "futile",
-      "powerless"
+      "powerless",
+      "ineffectual"
     ],
     "examples": [
       {
@@ -29859,9 +29860,9 @@
       "competence"
     ],
     "antonyms": [
-      "inefficacy",
       "impotence",
-      "futility"
+      "futility",
+      "inefficacy"
     ],
     "examples": [
       {
@@ -29977,7 +29978,7 @@
         "ঝুঁকি বা মারাত্মক বিপদ"
       ],
       "explanationEn": "The standard idiom and historical practice of expressing hatred by mock-executing a figure of a person is 'hanging in effigy' (burning or hanging a crude likeness).",
-      "sentenceTranslationBn": "অশান্ত শ্রমিক ধর্মঘটের সময় ক্ষুব্ধ কারখানার শ্রমিকরা শহরের প্রধান চত্বরে মিছিল করে প্রধান নির্বাহীর কুশপুতুল ফাঁসি দিয়ে ব্যবস্থাপনার প্রতি তাদের তীব্র ক্ষোভ প্রকাশ করেছিল।"
+      "sentenceTranslationBn": "অশান্ত শ্রমিক ধর্মঘটের সময় ক্ষুব্ধ কারখানার শ্রমিকরা শহরের প্রধান চত্বরে মিছিল করে প্রধান নির্বাহীর কুশপুতুলকে ফাঁসিতে ঝুলিয়ে ব্যবস্থাপনার প্রতি তাদের তীব্র ক্ষোভ প্রকাশ করেছিল।"
     },
     "multiSynonyms": {
       "options": [
@@ -30042,7 +30043,7 @@
       },
       {
         "en": "The researcher felt intense elation upon receiving notification that her groundbreaking vaccine trial had been awarded the Nobel Prize.",
-        "bn": "তাঁর যুগান্তকারী ভ্যাকসিনের গবেষণা নোবেল পুরস্কারে ভূষিত হয়েছে—এমন বিজ্ঞপ্তি পেয়ে গবেষক এক অবর্ণনীয় আনন্দে উদ্বেলিত হয়েছিলেন।"
+        "bn": "তাঁর যুগান্তকারী ভ্যাকসিনের গবেষণা নোবেল পুরস্কারে ভূষিত হয়েছে, এমন বিজ্ঞপ্তি পেয়ে গবেষক এক অবর্ণনীয় আনন্দে উদ্বেলিত হয়েছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -30146,7 +30147,7 @@
         "মুষ্টিমেয় শাসকগোষ্ঠী",
         "ধনিকশ্রেণির শাসন বা ধনিকতন্ত্র",
         "আমলাতন্ত্র বা প্রশাসনিক কর্মকর্তা",
-        "ক্রমোচ্চ পদমর্যাদা বা যাজকতন্ত্র"
+        "ক্রমোচ্চ পদমর্যাদা বা স্তরবিন্যাস"
       ],
       "explanationEn": "The contrast trigger 'Although political pundits predicted... victory' pairs with the clause describing who voted to rebuke the mayor: the voting body or 'electorate'.",
       "sentenceTranslationBn": "যদিও রাজনৈতিক পণ্ডিতরা বর্তমান মেয়রের সহজ বিজয়ের ভবিষ্যদ্বাণী করেছিলেন, কিন্তু অসন্তুষ্ট ভোটারমণ্ডলী সংস্কারপন্থী প্রার্থীকে বিপুল ভোটে জয়ী করে এক অপ্রত্যাশিত জবাব দিয়েছিল।"
@@ -30164,9 +30165,9 @@
           "meaningBn": "ভোটারবৃন্দ বা ভোটদানকারী নাগরিক"
         },
         {
-          "word": "Franchise",
+          "word": "Electors",
           "isSynonym": true,
-          "meaningBn": "ভোটাধিকারপ্রাপ্ত সমগ্র নাগরিক"
+          "meaningBn": "নির্বাচকবৃন্দ বা ভোটারসমূহ"
         },
         {
           "word": "Monarchy",
@@ -30414,7 +30415,7 @@
         {
           "word": "Oratory",
           "isSynonym": true,
-          "meaningBn": "বাগ্মীতা বা বক্তৃতা প্রদানের শিল্প"
+          "meaningBn": "বাগ্মিতা বা বক্তৃতা প্রদানের শিল্প"
         },
         {
           "word": "Diction",
@@ -30891,9 +30892,9 @@
       "manifest"
     ],
     "antonyms": [
-      "disembody",
       "conceal",
-      "exclude"
+      "exclude",
+      "disembody"
     ],
     "examples": [
       {
@@ -31321,9 +31322,9 @@
       "sanction"
     ],
     "antonyms": [
-      "disempower",
       "paralyze",
-      "weaken"
+      "weaken",
+      "disempower"
     ],
     "examples": [
       {
@@ -31444,9 +31445,9 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "Ingratiate",
+          "word": "Charm",
           "isSynonym": true,
-          "meaningBn": "তোষণ বা প্রিয়ভাজন হওয়ার চেষ্টা করা"
+          "meaningBn": "মুগ্ধ বা আকৃষ্ট করা"
         },
         {
           "word": "Captivate",
@@ -31923,9 +31924,9 @@
       "body"
     ],
     "antonyms": [
-      "nonentity",
       "nothingness",
-      "void"
+      "void",
+      "nonentity"
     ],
     "examples": [
       {
@@ -32360,7 +32361,7 @@
     "examples": [
       {
         "en": "As a devoted epicure, Julian spent his vacations touring artisanal vineyards and Michelin-starred restaurants across France.",
-        "bn": "একজন একনিষ্ঠ ভোজনরসিক হিসেবে জুলিয়ান তাঁর ছুটির দিনগুলো ফ্রান্সে হস্তনির্মিত ওয়াইন বাগান এবং মিশেলিন-তারকাখচিত রেস্তোরাঁ পরিভ্রমণ করে কাটিয়েছিলেন।"
+        "bn": "একজন একনিষ্ঠ ভোজনরসিক হিসেবে জুলিয়ান তাঁর ছুটির দিনগুলো ফ্রান্সে ঐতিহ্যবাহী কারুশৈলীসমৃদ্ধ আঙুরবাগান এবং মিশেলিন-তারকাখচিত রেস্তোরাঁ পরিভ্রমণ করে কাটিয়েছিলেন।"
       },
       {
         "en": "The food critic evaluated dishes not merely as a hungry patron, but as an uncompromising epicure discerning delicate flavor notes.",
@@ -32604,7 +32605,7 @@
     "pronunciationEn": "ih-KWES-tree-un",
     "pronunciationBn": "ই-কোয়েস-ট্রি-আন",
     "meaningBn": "ঘোড়সওয়ার বা অশ্বারোহণ সংক্রান্ত",
-    "meaningEn": "relating to horseback riding, horses, or horse horsemanship",
+    "meaningEn": "relating to horseback riding, horses, or horsemanship",
     "synonyms": [
       "mounted",
       "equine",
@@ -32658,9 +32659,9 @@
           "meaningBn": "ঘোড়ায় সওয়ার বা আরোহী"
         },
         {
-          "word": "Horsemasterly",
+          "word": "Hippic",
           "isSynonym": true,
-          "meaningBn": "দক্ষ অশ্বচালনা সংক্রান্ত"
+          "meaningBn": "ঘোড়া বা অশ্বারোহণ সম্পর্কিত"
         },
         {
           "word": "Docile",
@@ -32741,7 +32742,7 @@
         {
           "word": "Commendable",
           "isSynonym": true,
-          "meaningBn": "প্রশংসাহ বা তারিফযোগ্য"
+          "meaningBn": "প্রশংসার্হ বা তারিফযোগ্য"
         },
         {
           "word": "Venerable",
@@ -33133,7 +33134,7 @@
     ],
     "examples": [
       {
-        "en": "The poet's evocative verses evoke the melancholic atmosphere of rainy autumn afternoons in rural Bengal.",
+        "en": "The poet's lyrical verses evoke the melancholic atmosphere of rainy autumn afternoons in rural Bengal.",
         "bn": "কবির আবেগঘন কবিতাগুলি গ্রামীণ বাংলায় বৃষ্টির শরতের বিকেলের বিষাদময় আবহাওয়া মনে জাগিয়ে তোলে।"
       },
       {
@@ -33203,8 +33204,8 @@
     "indexInSource": 387,
     "word": "Excise",
     "partOfSpeech": "verb",
-    "pronunciationEn": "EK-syz",
-    "pronunciationBn": "এক-সাইজ",
+    "pronunciationEn": "ek-SYZ",
+    "pronunciationBn": "ইক-সাইজ",
     "meaningBn": "কেটে বাদ দেওয়া বা সম্পূর্ণ ছেঁটে ফেলা",
     "meaningEn": "to remove or eliminate by cutting or as if by cutting",
     "synonyms": [
@@ -33568,7 +33569,7 @@
       },
       {
         "en": "Without price regulation, private monopolies inevitably demand exorbitant subscription fees from dependent consumers.",
-        "bn": "মূল্য নিয়ন্ত্রণ ছাড়া ব্যক্তিগত একচেটিয়া সংস্থাগুলি নির্ভরশীল ভোক্তাদের কাছ থেকে মাত্রাতিরিক্ত সাবস্ক্রিপশন ফি দাবি করে।"
+        "bn": "মূল্য নিয়ন্ত্রণ ছাড়া বেসরকারি একচেটিয়া সংস্থাগুলো নির্ভরশীল ভোক্তাদের কাছ থেকে মাত্রাতিরিক্ত সাবস্ক্রিপশন ফি দাবি করে।"
       }
     ],
     "sentenceCompletion": {
@@ -34019,7 +34020,7 @@
         "ব্যাপক প্রচার বা ছড়িয়ে দেওয়া"
       ],
       "explanationEn": "Discovering illegal wiretaps led the judge to command that the contaminated testimony be erased completely ('expunge') from the official record.",
-      "sentenceTranslationBn": "প্রসিকিউশন বেআইনিভাবে আড়িপাতার রেকর্ডের ওপর নির্ভর করেছিল এই সিদ্ধান্তে উপনীত হওয়ার পর সভাপতি বিচারক দায়িত্বপ্রাপ্ত কর্মকর্তাকে অফিশিয়াল রেকর্ড থেকে ওই সাক্ষ্য সম্পূর্ণ মুছে ফেলার নির্দেশ দিয়েছিলেন।"
+      "sentenceTranslationBn": "প্রসিকিউশন বেআইনিভাবে আড়িপাতার রেকর্ডের ওপর নির্ভর করেছিল এই সিদ্ধান্তে উপনীত হওয়ার পর সংশ্লিষ্ট বিচারক দায়িত্বপ্রাপ্ত কর্মকর্তাকে অফিশিয়াল রেকর্ড থেকে ওই সাক্ষ্য সম্পূর্ণ মুছে ফেলার নির্দেশ দিয়েছিলেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -34324,7 +34325,7 @@
     "pronunciationEn": "ek-STREM-ih-tee",
     "pronunciationBn": "এক-স্ট্রিম-ই-টি",
     "meaningBn": "চরম পর্যায়, শেষ প্রান্ত বা তীব্র সংকট",
-    "meaningEn": "the furthest point, limit, or edge of something; also a state of extreme adversity, danger, or desperation",
+    "meaningEn": "the furthest point, limit, or edge of something; also a state of severe adversity, danger, or desperation",
     "synonyms": [
       "verge",
       "apex",
@@ -34351,7 +34352,7 @@
         "Nadir",
         "Extremity",
         "Sanctuary",
-        "Apex",
+        "Mediocrity",
         "Plenitude"
       ],
       "correctIndex": 1,
@@ -34359,7 +34360,7 @@
         "নিম্নতম স্তর বা চরম অবনতি",
         "চরম পর্যায় বা তীব্র সংকট",
         "নিরাপদ আশ্রয়স্থল",
-        "শীর্ষবিন্দু বা সর্বোচ্চ চূড়া",
+        "সাধারণ মান বা মাঝারি অবস্থা",
         "প্রাচুর্য বা আধিক্য"
       ],
       "explanationEn": "Facing foreclosure and winter while having lost everything depicts being pushed to the greatest degree of suffering or acute crisis, fitting 'extremity' (a state of extreme adversity).",
@@ -34643,7 +34644,7 @@
         {
           "word": "Talisman",
           "isSynonym": false,
-          "meaningBn": "তিলিসম বা কবচ"
+          "meaningBn": "তাবিজ বা রক্ষাকবচ"
         },
         {
           "word": "Overture",
@@ -35714,7 +35715,7 @@
     "examples": [
       {
         "en": "The university established an incubator to mentor fledgling entrepreneurs as they developed their initial tech prototypes.",
-        "bn": "তরুণ ও সদ্য গঠিত উদ্যোক্তারা যাতে তাদের প্রাথমিক প্রযুক্তির নমুনা তৈরি করতে পারে সেজন্য বিশ্ববিদ্যালয় একটি ইনকিউবেটর স্থাপন করেছিল।"
+        "bn": "নবীন ও অনভিজ্ঞ উদ্যোক্তারা যাতে তাদের প্রাথমিক প্রযুক্তির নমুনা তৈরি করতে পারে সেজন্য বিশ্ববিদ্যালয় একটি ইনকিউবেটর স্থাপন করেছিল।"
       },
       {
         "en": "Though only a fledgling reporter on the metropolitan desk, Elena broke the investigative story that exposed local municipal corruption.",
@@ -35879,9 +35880,9 @@
       "flushed"
     ],
     "antonyms": [
+      "austere",
       "pale",
-      "pallid",
-      "austere"
+      "pallid"
     ],
     "examples": [
       {
@@ -36309,9 +36310,9 @@
       "bar"
     ],
     "antonyms": [
+      "allow",
       "redeem",
-      "restore",
-      "allow"
+      "restore"
     ],
     "examples": [
       {
@@ -36386,7 +36387,7 @@
     "word": "Forensic",
     "partOfSpeech": "adjective",
     "pronunciationEn": "fuh-REN-zik",
-    "pronunciationBn": "ফা-রেন-সিক",
+    "pronunciationBn": "ফা-রেন-জিক",
     "meaningBn": "আইন-আদালত বা বিচার-সংক্রান্ত; তর্কবিদ্যা বা ফরেনসিক প্রমাণাদি বিষয়ক",
     "meaningEn": "relating to or suitable for use in courts of law, or public debate and formal argumentation",
     "synonyms": [
@@ -36853,7 +36854,7 @@
         "প্রতিহত বা বাধাগ্রস্ত করা",
         "উৎসাহিত করা বা লালন-পালন করা",
         "ভেঙে ফেলা বা বাতিল করা",
-        "মূল্যোৎপাটন বা সমূলে নির্মূল করা",
+        "মূলোৎপাটন বা সমূলে নির্মূল করা",
         "উপহাস বা ব্যঙ্গ করা"
       ],
       "explanationEn": "Providing mentorship and funding to promising startups is intended to stimulate and promote growth; 'foster' (to encourage or cultivate development) matches this context.",
@@ -37696,7 +37697,7 @@
       },
       {
         "en": "Modern gastronomy often blends scientific principles of molecular chemistry with classic kitchen craftsmanship.",
-        "bn": "আধুনিক সুস্বাদু খাদ্যশিল্প প্রায়শই আনবিক রসায়নের বৈজ্ঞানিক নীতির সাথে চিরায়ত রন্ধনশিল্পের মেলবন্ধন ঘটায়।"
+        "bn": "আধুনিক সুস্বাদু খাদ্যশিল্প প্রায়শই আণবিক রসায়নের বৈজ্ঞানিক নীতির সাথে চিরায়ত রন্ধনশিল্পের মেলবন্ধন ঘটায়।"
       }
     ],
     "sentenceCompletion": {
@@ -37714,7 +37715,7 @@
         "উত্তম আহারের শিল্প বা রন্ধনবিদ্যা",
         "স্বল্পতা বা অপ্রতুলতা",
         "তলানি বা পলি",
-        "ভাষাতত্ত্ব বা ভাষা অধ্যায়ন"
+        "ভাষাতত্ত্ব বা ভাষা অধ্যয়ন"
       ],
       "explanationEn": "Contextual clues such as 'exquisite truffle dishes', 'vintage wines', and 'fine' point to gourmet food appreciation; 'gastronomy' (the art of good eating and fine dining) is the only logical choice.",
       "sentenceTranslationBn": "অনবদ্য ট্রাফল পদ এবং বহু পুরোনো উৎকৃষ্ট মদের ভাণ্ডারের জন্য পরিচিত এই অভিজাত হোটেলটি ভালো খাবার ও রন্ধনশিল্পের সমঝদারদের কাছে একটি নন্দিত তীর্থক্ষেত্রে পরিণত হয়েছিল।"
@@ -37797,7 +37798,7 @@
       "correctIndex": 0,
       "optionMeaningsBn": [
         "ব্র্যান্ডবিহীন বা সাধারণ",
-        "স্বত্বাধিকারী বা বিশেষ মালিকানাধীন",
+        "স্বত্বাধীন বা বিশেষ মালিকানাধীন",
         "একচেটিয়া বা অনন্য",
         "সম্পূর্ণ নিখুঁত বা অবিকৃত",
         "অত্যধিক বা আকাশচুম্বী"
@@ -37849,7 +37850,7 @@
     "partOfSpeech": "noun",
     "pronunciationEn": "JEN-uh-sis",
     "pronunciationBn": "জেন-আ-সিস",
-    "meaningBn": "উৎস, উৎপত্তি বা কোনো কিছুর শুভ সূচনা",
+    "meaningBn": "উৎস, উৎপত্তি বা কোনো কিছুর সূচনা",
     "meaningEn": "the origin, point of creation, or initial beginning of something",
     "synonyms": [
       "origin",
@@ -38248,9 +38249,9 @@
           "meaningBn": "অযাচিত বা মাগনা দেওয়া"
         },
         {
-          "word": "Unpaid",
+          "word": "Costless",
           "isSynonym": true,
-          "meaningBn": "মূল্যহীন বা পারিশ্রমিকহীন"
+          "meaningBn": "খরচবিহীন বা বিনামূল্যে প্রাপ্ত"
         },
         {
           "word": "Tenacious",
@@ -38364,7 +38365,7 @@
     "word": "Grimace",
     "partOfSpeech": "verb",
     "pronunciationEn": "GRIM-iss",
-    "pronunciationBn": "গ্রি-মেস",
+    "pronunciationBn": "গ্রিম-ইস",
     "meaningBn": "মুখ বিকৃত করা বা ব্যথায়/বিরক্তিতে মুখ কুঁচকানো",
     "meaningEn": "to distort one's facial features in an expression of disgust, pain, or disapproval",
     "synonyms": [
@@ -38749,7 +38750,7 @@
         "দায়মুক্তি দেওয়া বা নির্দোষ ঘোষণা করা"
       ],
       "explanationEn": "Cutting power and sending frivolous eviction notices are deliberate hostile actions meant to torment and pester ('harass') the tenant.",
-      "sentenceTranslationBn": "ভাড়া-নিয়ন্ত্রিত অ্যাপার্টমেন্ট থেকে একগুঁয়ে ভাড়াটিয়াকে উচ্ছেদ করতে বদ্ধপরিকর হয়ে নীতিহীন বাড়িওয়ালা বারবার বিদ্যুৎ সংযোগ বিচ্ছিন্ন করার এবং ভিত্তিহীন নোটিশ পাঠিয়ে তাঁকে হয়রান করার জন্য লোক নিয়োগ করেছিল।"
+      "sentenceTranslationBn": "ভাড়া-নিয়ন্ত্রিত অ্যাপার্টমেন্ট থেকে একগুঁয়ে ভাড়াটিয়াকে উচ্ছেদ করতে বদ্ধপরিকর হয়ে নীতিহীন বাড়িওয়ালা বারবার বিদ্যুৎ সংযোগ বিচ্ছিন্ন করার এবং ভিত্তিহীন উচ্ছেদ নোটিশ পাঠিয়ে তাঁকে হয়রান করার জন্য লোক নিয়োগ করেছিল।"
     },
     "multiSynonyms": {
       "options": [
@@ -38900,7 +38901,7 @@
       },
       {
         "en": "I understood my mistake immediately, so there was no need for my supervisor to harp on it for the entire week.",
-        "bn": "আমি তাৎক্ষণিকভাবেই আমার ভুলটি বুঝতে পেরেছিলাম, তাই আমার সুপারের পক্ষে পুরো সপ্তাহ ধরে সেই একই কথা বারবার মনে করিয়ে দেওয়ার কোনো প্রয়োজন ছিল না।"
+        "bn": "আমি তাৎক্ষণিকভাবেই আমার ভুলটি বুঝতে পেরেছিলাম, তাই আমার সুপারভাইজারের পক্ষে পুরো সপ্তাহ ধরে সেই একই কথা বারবার মনে করিয়ে দেওয়ার কোনো প্রয়োজন ছিল না।"
       }
     ],
     "sentenceCompletion": {
@@ -39240,7 +39241,7 @@
     "examples": [
       {
         "en": "The village elder, with his hoary beard and wrinkled brow, was revered as the living memory of the mountain community.",
-        "bn": "গ্রামের বয়োবৃদ্ধ ব্যক্তি, যাঁর দাড়ি ছিল পক্ক-শ্বেত এবং কপালে বলিরেখা, পাহাড়ি সম্প্রদায়ের কাছে জীবন্ত স্মৃতিস্তম্ভ হিসেবে শ্রদ্ধেয় ছিলেন।"
+        "bn": "গ্রামের বয়োবৃদ্ধ ব্যক্তি, যাঁর দাড়ি ছিল পক্ব-শ্বেত এবং কপালে বলিরেখা, পাহাড়ি সম্প্রদায়ের কাছে জীবন্ত স্মৃতিস্তম্ভ হিসেবে শ্রদ্ধেয় ছিলেন।"
       },
       {
         "en": "Tired of hearing the hoary jokes told at every holiday dinner, the children slipped away to watch a movie.",
@@ -39351,7 +39352,7 @@
         "উপহাস বা বিদ্রূপ"
       ],
       "explanationEn": "Gathering with candles and notes at a memorial describes publicly paying reverence and honor ('homage') to an artist.",
-      "sentenceTranslationBn": "সারা দেশ থেকে আগত শোকাহত ভক্তরা গণস্মৃতিসৌধে সমবেত হয়ে প্রজ্জ্বলিত মোমবাতি হাতে এবং হাতে লেখা চিরকুট রেখে কিংবদন্তি জ্যাজ সুরকারের প্রতি আন্তরিক শ্রদ্ধাঞ্জলি নিবেদন করলেন।"
+      "sentenceTranslationBn": "সারা দেশ থেকে আগত শোকাহত ভক্তরা গণস্মৃতিসৌধে সমবেত হয়ে প্রজ্বলিত মোমবাতি হাতে এবং হাতে লেখা চিরকুট রেখে কিংবদন্তি জ্যাজ সুরকারের প্রতি আন্তরিক শ্রদ্ধাঞ্জলি নিবেদন করলেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -39437,7 +39438,7 @@
         "উদ্ধত অহংকার বা চরম আত্মদম্ভ"
       ],
       "explanationEn": "Believing oneself invincible against nature is the classic manifestation of excessive pride and overconfidence ('hubris') that leads to ruin.",
-      "sentenceTranslationBn": "কঠোর রাশিয়ান শীতের মুখেও নিজের সামরিক প্রতিভা তাঁকে অপরাজিত রাখবে—এমন বিশ্বাসে তাড়িত নেপোলিয়নের মারাত্মক উদ্ধত অহংকারই তাঁর গ্র্যান্ড আর্মিকে বরফাবৃত প্রান্তরে চূড়ান্ত ধ্বংসের মুখে ঠেলে দিয়েছিল।"
+      "sentenceTranslationBn": "কঠোর রাশিয়ান শীতের মুখেও নিজের সামরিক প্রতিভা তাঁকে অপরাজিত রাখবে, এমন বিশ্বাসে তাড়িত নেপোলিয়নের মারাত্মক উদ্ধত অহংকারই তাঁর গ্র্যান্ড আর্মিকে বরফাবৃত প্রান্তরে চূড়ান্ত ধ্বংসের মুখে ঠেলে দিয়েছিল।"
     },
     "multiSynonyms": {
       "options": [
@@ -39777,7 +39778,7 @@
         "যুগান্তকারী অগ্রগতি বা সাফল্য",
         "অচলাবস্থা বা বন্ধ গলি",
         "প্রস্তাবনা বা ভূমিকা",
-        "সর্বসম্মত ঐক্যমত",
+        "সর্বসম্মত ঐকমত্য",
         "চূড়ান্ত শীর্ষবিন্দু বা পরিণতি"
       ],
       "explanationEn": "'Neither faction was willing to concede ground... forcing a recess' describes an unyielding deadlock ('impasse').",
@@ -39793,7 +39794,7 @@
         {
           "word": "Stalemate",
           "isSynonym": true,
-          "meaningBn": "দাবার মাতের মতো সমাধানহীন অবস্থা"
+          "meaningBn": "দাবার অচলাবস্থা বা সমাধানহীন অবস্থা"
         },
         {
           "word": "Standstill",
@@ -40702,7 +40703,7 @@
     "examples": [
       {
         "en": "Perched atop high sea cliffs and surrounded by deep moats, the ancient fortress was long deemed impregnable.",
-        "bn": "উঁচু সমুদ্রের খাড়া পাহাড়ের চূড়ায় অবস্থিত এবং গভীর পরিখা দিয়ে ঘেরা প্রাচীন দুর্গটিকে দীর্ঘদিন ধরে দুর্ভেদ্য বা অপরাজয় মনে করা হতো।"
+        "bn": "উঁচু সমুদ্রের খাড়া পাহাড়ের চূড়ায় অবস্থিত এবং গভীর পরিখা দিয়ে ঘেরা প্রাচীন দুর্গটিকে দীর্ঘদিন ধরে দুর্ভেদ্য বা অপরাজেয় মনে করা হতো।"
       },
       {
         "en": "Supported by verified documents and unassailable statistics, the defense attorney built an impregnable legal case.",
@@ -41211,9 +41212,9 @@
       "inherent"
     ],
     "antonyms": [
-      "alienable",
       "revocable",
-      "negotiable"
+      "negotiable",
+      "alienable"
     ],
     "examples": [
       {
@@ -41255,7 +41256,7 @@
         {
           "word": "Sacrosanct",
           "isSynonym": true,
-          "meaningBn": "পরম পবিত্র বা অপ্রতিরোধ্য"
+          "meaningBn": "পরম পবিত্র বা অলঙ্ঘনীয়"
         },
         {
           "word": "Untransferable",
@@ -41824,7 +41825,7 @@
       },
       {
         "en": "Special prosecutors found sufficient forensic records to indict three senior executives for insider trading.",
-        "bn": "বিশেষ আইনজীবীরা অভ্যন্তরীণ তথ্য পাচার করে শেয়ার কেনাবেচার দায়ে তিন ঊর্ধ্বতন কর্মকর্তার বিরুদ্ধে আনুষ্ঠানিক অভিযোগ আনার মতো পর্যাপ্ত প্রমাণ পেয়েছিলেন।"
+        "bn": "বিশেষ কৌঁসুলিরা অভ্যন্তরীণ তথ্য পাচার করে শেয়ার কেনাবেচার দায়ে তিন ঊর্ধ্বতন কর্মকর্তার বিরুদ্ধে আনুষ্ঠানিক অভিযোগ আনার মতো পর্যাপ্ত প্রমাণ পেয়েছিলেন।"
       }
     ],
     "sentenceCompletion": {
@@ -42071,9 +42072,9 @@
       "permanent"
     ],
     "antonyms": [
-      "eradicable",
       "removable",
-      "temporary"
+      "temporary",
+      "eradicable"
     ],
     "examples": [
       {
@@ -42526,7 +42527,7 @@
       ],
       "correctIndex": 4,
       "optionMeaningsBn": [
-        "উর্ধ্বে তুলে ধরা বা সমর্থন করা",
+        "ঊর্ধ্বে তুলে ধরা বা সমর্থন করা",
         "মেনে চলা বা বাধ্য থাকা",
         "পবিত্র করা বা বৈধতা দেওয়া",
         "তথ্যপ্রমাণ দিয়ে সত্য প্রমাণ করা",
@@ -42636,7 +42637,7 @@
         {
           "word": "Permeate",
           "isSynonym": true,
-          "meaningBn": "সর্বত্র ছড়িয়ে পড়া বা ব্যপ্ত হওয়া"
+          "meaningBn": "সর্বত্র ছড়িয়ে দেওয়া বা পরিব্যাপ্ত করা"
         },
         {
           "word": "Vacillate",
@@ -42864,7 +42865,7 @@
       "options": [
         "Pedestrian",
         "Mediocre",
-        "Derivatory",
+        "Derivative",
         "Inimitable",
         "Conventional"
       ],
@@ -43135,7 +43136,7 @@
         "বিষাদময় বা শোকাতুর"
       ],
       "explanationEn": "The contrast between the panicked analysts and the veteran trader casually sipping coffee shows that the trader was insouciant (carefree, nonchalant, and unconcerned).",
-      "sentenceTranslationBn": "শেয়ারের ভবিষ্যৎ সূচকের আকস্মিক ধসে কনিষ্ঠ বিশ্লেষকরা যখন আতঙ্কিত হয়ে পড়েছিলেন, তখন অভিজ্ঞ ব্যবসায়ী লক্ষণীয়ভাবে ভাবনাহীন ও নির্লিপ্ত রইলেন এবং টিকেরের দিকে না তাকিয়েই নিশ্চিন্তে কফি পান করতে লাগলেন।"
+      "sentenceTranslationBn": "শেয়ারের ভবিষ্যৎ সূচকের আকস্মিক ধসে কনিষ্ঠ বিশ্লেষকরা যখন আতঙ্কিত হয়ে পড়েছিলেন, তখন অভিজ্ঞ ব্যবসায়ী লক্ষণীয়ভাবে ভাবনাহীন ও নির্লিপ্ত রইলেন এবং টিকারের দিকে না তাকিয়েই নিশ্চিন্তে কফি পান করতে লাগলেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -44228,7 +44229,7 @@
     "examples": [
       {
         "en": "The hand-woven Persian rug displayed an intricate labyrinth of geometric and floral motifs.",
-        "bn": "হাতে বোনা পারস্য গালিচায় জ্যামিতিক এবং ফুলদানির মোটিফের এক জটিল ও সূক্ষ্ম নকশা ফুটে উঠেছিল।"
+        "bn": "হাতে বোনা পারস্য গালিচায় জ্যামিতিক এবং ফুলের মোটিফের এক জটিল ও সূক্ষ্ম নকশা ফুটে উঠেছিল।"
       },
       {
         "en": "Navigating the intricate tax codes of multinational corporations requires specialized legal counsel.",
@@ -44389,7 +44390,7 @@
     "meaningEn": "causing envy or resentment; offensively unfair; unjustly discriminating",
     "synonyms": [
       "offensive",
-      "resentful",
+      "discriminatory",
       "detestable"
     ],
     "antonyms": [
@@ -44690,7 +44691,7 @@
         {
           "word": "Opalescent",
           "isSynonym": true,
-          "meaningBn": "উপলের মতো বর্ণচ্ছটাময়"
+          "meaningBn": "ওপাল পাথরের মতো বর্ণচ্ছটাময়"
         },
         {
           "word": "Prismatic",
@@ -44732,8 +44733,8 @@
     "meaningBn": "পেশাগত পারিভাষিক শব্দাবলী বা দুর্বোধ্য পরিভাষা",
     "meaningEn": "specialized language of a particular trade or profession; technical phrasing",
     "synonyms": [
-      "vernacular",
       "terminology",
+      "lingo",
       "argot"
     ],
     "antonyms": [
@@ -44824,8 +44825,8 @@
     ],
     "antonyms": [
       "sojourn",
-      "trek",
-      "pilgrimage"
+      "stay",
+      "trek"
     ],
     "examples": [
       {
@@ -44870,9 +44871,9 @@
           "meaningBn": "আনন্দভ্রমণ বা বনভোজন"
         },
         {
-          "word": "Sashay",
+          "word": "Junket",
           "isSynonym": true,
-          "meaningBn": "প্রমোদভ্রমণ বা হালকা চালের পদচারণা"
+          "meaningBn": "প্রমোদভ্রমণ বা আনন্দযাত্রা"
         },
         {
           "word": "Demagogue",
@@ -45010,7 +45011,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Known for his inherently _____ temperament, the beloved comedy host could diffuse even the most volatile argument with a timely quip and an infectious grin.",
+      "sentenceWithBlank": "Known for his inherently _____ temperament, the beloved comedy host could defuse even the most volatile argument with a timely quip and an infectious grin.",
       "options": [
         "Morose",
         "Bellicose",
@@ -45026,7 +45027,7 @@
         "রসিক, পরিহাসপ্রিয় বা কৌতুকপূর্ণ",
         "কঠোর, কৃচ্ছ্রসাধনকারী বা নিরলঙ্কার"
       ],
-      "explanationEn": "Diffusing volatile arguments with quips and infectious grins demonstrates a jocular (humorous, joking, lighthearted) temperament.",
+      "explanationEn": "Defusing volatile arguments with quips and infectious grins demonstrates a jocular (humorous, joking, lighthearted) temperament.",
       "sentenceTranslationBn": "তার সহজাত রসিক ও পরিহাসপ্রিয় স্বভাবের জন্য সুপরিচিত সেই প্রিয় কৌতুক সঞ্চালক একটি মোক্ষম রসিকতা এবং হৃদয়গ্রাহী হাসির মাধ্যমে এমনকি সবচেয়ে চরম বাকবিতণ্ডাকেও শান্ত করে দিতে পারতেন।"
     },
     "multiSynonyms": {
@@ -45178,7 +45179,7 @@
       },
       {
         "en": "The town flourished economically because of its strategic position at the junction of two major navigable rivers.",
-        "bn": "দুটি প্রধান নাব্য নদীর মোহনায় বা সংযোগস্থলে কৌশলগত অবস্থানের কারণে শহরটি অর্থনৈতিকভাবে সমৃদ্ধ হয়েছিল।"
+        "bn": "দুটি প্রধান নাব্য নদীর সঙ্গমস্থলে বা সংযোগস্থলে কৌশলগত অবস্থানের কারণে শহরটি অর্থনৈতিকভাবে সমৃদ্ধ হয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -45417,7 +45418,7 @@
     "partOfSpeech": "noun",
     "pronunciationEn": "LAR-suh-nee",
     "pronunciationBn": "লার-সে-নি",
-    "meaningBn": "চুরি বা অপহরণ; অন্যের ব্যক্তিগত সম্পত্তি অন্যায়ভাবে আত্মসাৎ করার অপরাধ",
+    "meaningBn": "চুরি বা অন্যের ব্যক্তিগত সম্পত্তি অন্যায়ভাবে আত্মসাৎ করার অপরাধ",
     "meaningEn": "the wrongful taking and carrying away of the personal property of another; theft",
     "synonyms": [
       "theft",
@@ -45474,7 +45475,7 @@
         {
           "word": "Thievery",
           "isSynonym": true,
-          "meaningBn": "চৌর্যবৃত্তি বা অপহরণ"
+          "meaningBn": "চৌর্যবৃত্তি বা চুরি"
         },
         {
           "word": "Garrison",
@@ -45690,7 +45691,7 @@
     "examples": [
       {
         "en": "Lax security protocols at the loading dock allowed the unauthorized delivery truck to enter the facility undetected.",
-        "bn": "লোডিং ডকে শিথিল নিরাপত্তা ব্যবস্থার কারণে অননুমোদিত ডেলিভারি ট্রাকটি ধরা না পড়ে সুবিধায় প্রবেশ করতে পেরেছিল।"
+        "bn": "লোডিং ডকে শিথিল নিরাপত্তা ব্যবস্থার কারণে অননুমোদিত ডেলিভারি ট্রাকটি ধরা না পড়ে স্থাপনাটিতে প্রবেশ করতে পেরেছিল।"
       },
       {
         "en": "The regulatory commission penalized the pharmaceutical firm for its lax oversight of clinical manufacturing procedures.",
@@ -45801,7 +45802,7 @@
         "অন্ধ সমর্থক বা পক্ষপাতী ব্যক্তি"
       ],
       "explanationEn": "The clue 'intentionally stripped her public lecture of dense academic jargon so that even an uninitiated [person]' indicates someone without technical training. A 'Layman' is an ordinary person outside a specialized profession.",
-      "sentenceTranslationBn": "খ্যাতানামা জ্যোতির্বিজ্ঞানী তার সর্বজনীন বক্তৃতা থেকে জটিল প্রাতিষ্ঠানিক পরিভাষা সচেতনভাবেই পরিহার করেছিলেন, যাতে এমনকি কোনো অনভিজ্ঞ সাধারণ মানুষও মহাজাগতিক বিবর্তনের মৌলিক ধারণাগুলো বুঝতে পারে।"
+      "sentenceTranslationBn": "খ্যাতনামা জ্যোতির্বিজ্ঞানী তার সর্বজনীন বক্তৃতা থেকে জটিল প্রাতিষ্ঠানিক পরিভাষা সচেতনভাবেই পরিহার করেছিলেন, যাতে এমনকি কোনো অনভিজ্ঞ সাধারণ মানুষও মহাজাগতিক বিবর্তনের মৌলিক ধারণাগুলো বুঝতে পারে।"
     },
     "multiSynonyms": {
       "options": [
@@ -46816,7 +46817,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The audience chuckled when the earnest mayoral candidate committed a memorable _____, confidently proclaiming that he would 'suppress all allegations of corruption' when he clearly meant to say he would 'investigate' them.",
+      "sentenceWithBlank": "The audience chuckled when the earnest mayoral candidate committed a memorable _____, confidently proclaiming that he would 'instigate all allegations of corruption' when he clearly meant to say he would 'investigate' them.",
       "options": [
         "Paradox",
         "Platitude",
@@ -46833,7 +46834,7 @@
         "সদৃশ শব্দের হাস্যকর ভুল প্রয়োগ"
       ],
       "explanationEn": "The candidate made an unintentional slip by substituting an inappropriate, opposite word for what was intended, causing the audience to chuckle. 'Malapropism' is the humorous substitution of a word for a similar-sounding or misused one.",
-      "sentenceTranslationBn": "শ্রোতারা হেসে ফেলেছিলেন যখন আন্তরিক মেয়র প্রার্থী একটি স্মরণীয় শব্দের অপপ্রয়োগ করে আত্মবিশ্বাসের সাথে ঘোষণা করেছিলেন যে তিনি 'দুর্নীতির সমস্ত অভিযোগ দমন করবেন', যখন তিনি স্পষ্টতই বোঝাতে চেয়েছিলেন যে তিনি সেগুলোর 'তদন্ত' করবেন।"
+      "sentenceTranslationBn": "শ্রোতারা হেসে ফেলেছিলেন যখন আন্তরিক মেয়র প্রার্থী একটি স্মরণীয় শব্দের অপপ্রয়োগ করে আত্মবিশ্বাসের সাথে ঘোষণা করেছিলেন যে তিনি 'দুর্নীতির সমস্ত অভিযোগ উসকে দেবেন', যখন তিনি স্পষ্টতই বোঝাতে চেয়েছিলেন যে তিনি সেগুলোর 'তদন্ত' করবেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -46848,9 +46849,9 @@
           "meaningBn": "শব্দের অশুদ্ধ বা বিকৃত প্রয়োগ"
         },
         {
-          "word": "Spoonerism",
+          "word": "Misnomer",
           "isSynonym": true,
-          "meaningBn": "উচ্চারণে প্রথম ধ্বনিগুলোর হাস্যকর অদলবদল"
+          "meaningBn": "ভুল বা অনুপযুক্ত নামকরণ বা শব্দপ্রয়োগ"
         },
         {
           "word": "Bequest",
@@ -47137,7 +47138,7 @@
     "partOfSpeech": "adjective",
     "pronunciationEn": "MAW-kish",
     "pronunciationBn": "মা-কিশ",
-    "meaningBn": "অতিরিক্ত ভাবপ্রবণ, অতিনৈতিক বা মেকি আবেগপূর্ণ",
+    "meaningBn": "অতিরিক্ত ভাবপ্রবণ, অতিনাটকীয় বা মেকি আবেগপূর্ণ",
     "meaningEn": "sentimental in a feeble, sickly, or exaggerated way; maudlin",
     "synonyms": [
       "maudlin",
@@ -47567,7 +47568,7 @@
     "partOfSpeech": "noun",
     "pronunciationEn": "muh-NAJ-uh-ree",
     "pronunciationBn": "মে-নাজ-আ-রি",
-    "meaningBn": "পশুশালা, খাঁচায় সংরক্ষিত বন্য প্রাণীর সংগ্রহ বা বিচিত্র বস্তুর বিচিত্র সমাহার",
+    "meaningBn": "পশুশালা, খাঁচায় সংরক্ষিত বন্য প্রাণীর সংগ্রহ বা বিচিত্র বস্তুর সমাহার",
     "meaningEn": "a collection of wild or unusual animals kept for exhibition; an eclectic and diverse collection",
     "synonyms": [
       "collection",
@@ -47789,9 +47790,9 @@
           "meaningBn": "যুগ বা কাল"
         },
         {
-          "word": "Centenary",
+          "word": "Millenary",
           "isSynonym": true,
-          "meaningBn": "শতবার্ষিকী বা শতাব্দী"
+          "meaningBn": "সহস্রাব্দ বা এক হাজার বছরের সময়কাল"
         },
         {
           "word": "Chiliad",
@@ -47865,7 +47866,7 @@
         "শীর্ষবিন্দু বা পরাকাষ্ঠা"
       ],
       "explanationEn": "The sentence describes soldiers stepping into a 'treacherous peat bog' and sinking 'up to their waists', which identifies the terrain as a deep, muddy swamp or 'mire'.",
-      "sentenceTranslationBn": "নিরীহ দেখতে ঘাসজমিটির নিচে যে একটি বিশ্বাসঘাতক পিট বগ লুকিয়ে ছিল তা না জেনে, অগ্রসরমান সৈন্যরা পা ফেলে এবং ভিজে সিক্ত কর্দমাক্ত জলাভূমিতে কোমর পর্যন্ত দেবে যায়।"
+      "sentenceTranslationBn": "নিরীহ দেখতে ঘাসজমিটির নিচে যে একটি বিপজ্জনক দলদলে জলাভূমি লুকিয়ে ছিল তা না জেনে, অগ্রসরমান সৈন্যরা পা ফেলে এবং ভিজে সিক্ত কর্দমাক্ত জলাভূমিতে কোমর পর্যন্ত দেবে যায়।"
     },
     "multiSynonyms": {
       "options": [
@@ -48278,7 +48279,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Travelers living among remote highland villagers soon learned that violating local _____—such as pointing one's feet toward an elder—incurred grave social ostracism.",
+      "sentenceWithBlank": "Travelers living among remote highland villagers soon learned that violating local _____, such as pointing one's feet toward an elder, incurred grave social ostracism.",
       "options": [
         "Nuances",
         "Mores",
@@ -48295,7 +48296,7 @@
         "বুদ্ধিদীপ্ত সংক্ষিপ্ত উক্তি"
       ],
       "explanationEn": "The phrase 'violating local... such as pointing one's feet toward an elder' refers to customary social codes, traditions, and moral standards, which defines 'mores'.",
-      "sentenceTranslationBn": "দূরবর্তী পার্বত্য গ্রামবাসীদের মাঝে বসবাসকারী ভ্রমণকারীরা দ্রুত বুঝতে পেরেছিলেন যে স্থানীয় সমাজরীতি লঙ্ঘন করা—যেমন কোনো বয়োজ্যেষ্ঠ ব্যক্তির দিকে পা বাড়ানো—মারাত্মক সামাজিক বর্জনের কারণ হতো।"
+      "sentenceTranslationBn": "দূরবর্তী পার্বত্য গ্রামবাসীদের মাঝে বসবাসকারী ভ্রমণকারীরা দ্রুত বুঝতে পেরেছিলেন যে স্থানীয় সমাজরীতি লঙ্ঘন করা, যেমন কোনো বয়োজ্যেষ্ঠ ব্যক্তির দিকে পা বাড়ানো, মারাত্মক সামাজিক বর্জনের কারণ হতো।"
     },
     "multiSynonyms": {
       "options": [
@@ -49048,7 +49049,7 @@
       },
       {
         "en": "Monastic rules required every spiritual neophyte to observe six months of silent labor before taking formal vows.",
-        "bn": "মঠের নিয়মানুসারে প্রতিটি নতুন দীক্ষিত সন্যাসীকে আনুষ্ঠানিক শপথ গ্রহণের আগে ছয় মাস নীরব শ্রম পালন করতে হতো।"
+        "bn": "মঠের নিয়মানুসারে প্রতিটি নতুন দীক্ষিত সন্ন্যাসীকে আনুষ্ঠানিক শপথ গ্রহণের আগে ছয় মাস নীরব শ্রম পালন করতে হতো।"
       }
     ],
     "sentenceCompletion": {
@@ -49065,7 +49066,7 @@
         "অনভিজ্ঞ নতুন কর্মী বা শিক্ষানবিস",
         "শিল্পকলার শীর্ষ দক্ষ ব্যক্তি বা ওস্তাদ",
         "বিশেষজ্ঞ বা পণ্ডিত ব্যক্তি",
-        "সুক্ষ্ম রুচিসম্পন্ন সমঝদার",
+        "সূক্ষ্ম রুচিসম্পন্ন সমঝদার",
         "প্রবীণ ও শীর্ষ অভিজ্ঞ ব্যক্তি"
       ],
       "explanationEn": "The concession 'Although he was a complete... having worked solely as a public school teacher' contrasts with grasping markets quickly, showing he was an inexperienced beginner or 'neophyte', while the other four options mean expert or master.",
@@ -49224,7 +49225,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "When search crews cracked open the sealed vault of the flooded vessel, they were immediately driven back by a _____ stench of decaying provisions and stagnating bilge water.",
+      "sentenceWithBlank": "When search crews cracked open the sealed vault of the flooded vessel, they were immediately driven back by a(n) _____ stench of decaying provisions and stagnating bilge water.",
       "options": [
         "Redolent",
         "Aromatic",
@@ -49235,7 +49236,7 @@
       "correctIndex": 2,
       "optionMeaningsBn": [
         "সুগন্ধযুক্ত বা স্মৃতিজাগানিয়া",
-        "সুভাষিত বা সুবাসিত",
+        "সুগন্ধযুক্ত বা সুবাসিত",
         "অত্যন্ত দুর্গন্ধযুক্ত বা উৎকট",
         "স্বাস্থ্যকর বা হিতকর",
         "স্বর্গীয় সুস্বাদু বা মনমাতানো সুগন্ধী"
@@ -49310,7 +49311,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Unlike agricultural societies that built permanent stone storehouses, the steppe hunters led a _____ existence, packing their felt tents and moving on whenever game grew scarce.",
+      "sentenceWithBlank": "Unlike agricultural societies that built permanent stone storehouses, the steppe hunters led a(n) _____ existence, packing their felt tents and moving on whenever game grew scarce.",
       "options": [
         "Sedentary",
         "Immobile",
@@ -49381,9 +49382,9 @@
       "vocabulary"
     ],
     "antonyms": [
-      "anonymity",
-      "namelessness",
-      "obscurity"
+      "disorder",
+      "confusion",
+      "vagueness"
     ],
     "examples": [
       {
@@ -49811,9 +49812,9 @@
       "conspicuous"
     ],
     "antonyms": [
-      "unobtrusive",
       "modest",
-      "discreet"
+      "discreet",
+      "unobtrusive"
     ],
     "examples": [
       {
@@ -50236,14 +50237,14 @@
     "meaningBn": "ঘ্রাণসংক্রান্ত বা ঘ্রাণেন্দ্রিয়বিষয়ক",
     "meaningEn": "pertaining to or connected with the sense of smell",
     "synonyms": [
-      "aromatic",
-      "sensory",
-      "scented"
+      "nasal",
+      "smelling",
+      "osmic"
     ],
     "antonyms": [
-      "inodorous",
-      "odorless",
-      "scentless"
+      "anosmic",
+      "non-olfactory",
+      "unscented"
     ],
     "examples": [
       {
@@ -50278,19 +50279,19 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "Aromatic",
+          "word": "Nasal",
           "isSynonym": true,
-          "meaningBn": "সুগন্ধযুক্ত বা ঘ্রাণসম্পর্কিত"
+          "meaningBn": "নাসিকাসংক্রান্ত বা নাকের মাধ্যমে"
         },
         {
-          "word": "Sensory",
+          "word": "Osmic",
           "isSynonym": true,
-          "meaningBn": "ইন্দ্রিয়সংক্রান্ত"
+          "meaningBn": "ঘ্রাণ বা গন্ধসংক্রান্ত"
         },
         {
-          "word": "Odoriferous",
+          "word": "Smelling",
           "isSynonym": true,
-          "meaningBn": "ঘ্রাণযুক্ত বা সুবাসিত"
+          "meaningBn": "ঘ্রাণগ্রহণসংক্রান্ত"
         },
         {
           "word": "Capricious",
@@ -50322,9 +50323,9 @@
     "meaningBn": "ধনিকতন্ত্র, গোষ্ঠীতন্ত্র বা স্বল্পসংখ্যক প্রভাবশালী ব্যক্তির শাসন",
     "meaningEn": "a form of government in which all power is vested in a few dominant individuals or a small ruling class",
     "synonyms": [
-      "autocracy",
       "plutocracy",
-      "clique"
+      "junta",
+      "cabal"
     ],
     "antonyms": [
       "democracy",
@@ -50428,7 +50429,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The ship's captain observed the falling barometer and noted the eerie silence on the water, recognizing these atmospheric clues as an _____ warning of a violent tempest.",
+      "sentenceWithBlank": "The ship's captain observed the falling barometer and noted the eerie silence on the water, recognizing these atmospheric clues as a(n) _____ warning of a violent tempest.",
       "options": [
         "Auspicious",
         "Ominous",
@@ -50494,9 +50495,9 @@
     "meaningBn": "সর্বজ্ঞ, সর্বদর্শী বা অসীম জ্ঞানসম্পন্ন",
     "meaningEn": "having total, infinite, or boundless knowledge; all-knowing",
     "synonyms": [
-      "prescient",
-      "sagacious",
-      "wise"
+      "all-knowing",
+      "pansophic",
+      "prescient"
     ],
     "antonyms": [
       "ignorant",
@@ -50514,7 +50515,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Unlike modern detective stories where sleuths must gather clues piece by piece, the ancient epic features an _____ deity who sees into every human heart simultaneously.",
+      "sentenceWithBlank": "Unlike modern detective stories where sleuths must gather clues piece by piece, the ancient epic features a(n) _____ deity who sees into every human heart simultaneously.",
       "options": [
         "Myopic",
         "Fallible",
@@ -50528,7 +50529,7 @@
         "ভুলত্রুটিপ্রবণ বা ভ্রান্তিশীল",
         "সর্বজ্ঞ বা সর্বদর্শী",
         "অবিশ্বাসী বা সন্দেহপ্রবণ",
-        "সংকীর্ণ বা কূপেমণ্ডূক"
+        "সংকীর্ণ বা কূপমণ্ডূক"
       ],
       "explanationEn": "A deity who perceives into every human heart simultaneously without needing external clues possesses infinite knowledge and is 'omniscient'.",
       "sentenceTranslationBn": "আধুনিক গোয়েন্দা কাহিনীর মতো যেখানে গোয়েন্দাকে একে একে সূত্র সংগ্রহ করতে হয় তা না হয়ে, প্রাচীন মহাকাব্যে এমন এক সর্বজ্ঞ দেবতার বর্ণনা রয়েছে যিনি একযোগে প্রতিটি মানুষের অন্তরে দৃষ্টিপাত করতে পারেন।"
@@ -50600,7 +50601,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Instead of addressing the policy debate with facts and logic, the tabloid columnist resorted to an _____ screed filled with venomous personal insults.",
+      "sentenceWithBlank": "Instead of addressing the policy debate with facts and logic, the tabloid columnist resorted to a(n) _____ screed filled with venomous personal insults.",
       "options": [
         "Eulogistic",
         "Complimentary",
@@ -51219,7 +51220,7 @@
         "প্রত্যাখ্যান বা অস্বীকার"
       ],
       "explanationEn": "A conciliatory opening move intended to reopen dialogue and resolve an impending dispute is an 'overture'.",
-      "sentenceTranslationBn": "কারখানার ক্ষতিকর ধর্মঘট এড়ানোর আশায় শ্রমিক ইউনিয়ন পেনশন সুবিধার বিষয়ে পুনরায় আলোচনা শুরুর লক্ষ্যে কর্তৃপক্ষের সমঝোতামূলক উদ্যোগকে স্বাগত জানান।"
+      "sentenceTranslationBn": "কারখানার ক্ষতিকর ধর্মঘট এড়ানোর আশায় শ্রমিক ইউনিয়ন পেনশন সুবিধার বিষয়ে পুনরায় আলোচনা শুরুর লক্ষ্যে কর্তৃপক্ষের সমঝোতামূলক উদ্যোগকে স্বাগত জানায়।"
     },
     "multiSynonyms": {
       "options": [
@@ -51231,7 +51232,7 @@
         {
           "word": "Proposal",
           "isSynonym": true,
-          "meaningBn": "প্রস্তাব বা প্রণোদন"
+          "meaningBn": "প্রস্তাব বা আহ্বান"
         },
         {
           "word": "Feeler",
@@ -51280,7 +51281,7 @@
     "examples": [
       {
         "en": "The evocative phrase 'deafening silence' is a quintessential oxymoron that memorably conveys the unsettling tension in the room.",
-        "bn": "'বধিরাকারী নীরবতা' বাক্যবন্ধটি একটি খাঁটি বিরোধাভাস যা ঘরের ভেতরের অস্বস্তিকর স্তব্ধতাকে স্মরণীয়ভাবে ফুটিয়ে তোলে।"
+        "bn": "'বধিরকারী নীরবতা' বাক্যবন্ধটি একটি খাঁটি বিরোধাভাস যা ঘরের ভেতরের অস্বস্তিকর স্তব্ধতাকে স্মরণীয়ভাবে ফুটিয়ে তোলে।"
       },
       {
         "en": "Skeptical political analysts argued that the notion of 'military intelligence' was often treated as an involuntary oxymoron.",
@@ -51359,14 +51360,14 @@
       "appetizing"
     ],
     "antonyms": [
-      "unpalatable",
       "distasteful",
-      "disagreeable"
+      "disagreeable",
+      "unpalatable"
     ],
     "examples": [
       {
         "en": "The pastry chef drizzled dark caramel and crushed almonds over the tart to make its sour fruit filling more palatable.",
-        "bn": "পেস্ট্রি শেফ টক ফলের পুরটিকে আরও সুস্বাদু ও রুচিকর করতে টার Tart-এর ওপর ডার্ক ক্যারামেল ও গুঁড়ো বাদাম ছড়িয়ে দিয়েছিলেন।"
+        "bn": "পেস্ট্রি শেফ টক ফলের পুরটিকে আরও সুস্বাদু ও রুচিকর করতে টার্টের ওপর ডার্ক ক্যারামেল ও গুঁড়ো বাদাম ছড়িয়ে দিয়েছিলেন।"
       },
       {
         "en": "To make the proposed tax increases palatable to wary voters, the mayor pledged that all revenue would be ring-fenced for neighborhood schools.",
@@ -51447,7 +51448,7 @@
     "antonyms": [
       "bloom",
       "flush",
-      "rudiness"
+      "ruddiness"
     ],
     "examples": [
       {
@@ -52091,7 +52092,7 @@
         {
           "word": "Preternatural",
           "isSynonym": true,
-          "meaningBn": "স্বাভাবিকের চেয়ে ব্যতিক্রমী বা অদ্ভূত"
+          "meaningBn": "স্বাভাবিকের চেয়ে ব্যতিক্রমী বা অদ্ভুত"
         },
         {
           "word": "Occult",
@@ -53180,7 +53181,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "While the inexperienced traders panicked at the sudden market collapse, the veteran hedge fund manager remained utterly _____, calculating strategic hedges without shedding a bead of sweat.",
+      "sentenceWithBlank": "While the inexperienced traders panicked at the sudden market collapse, the veteran hedge fund manager remained utterly _____, calculating strategic hedges without breaking a sweat.",
       "options": [
         "Skittish",
         "Volatile",
@@ -53247,8 +53248,8 @@
     "meaningEn": "a journey to a holy place or shrine undertaken as an act of religious devotion; any long quest to a place of special historical or personal significance",
     "synonyms": [
       "journey",
-      "crusade",
-      "quest"
+      "quest",
+      "trek"
     ],
     "antonyms": [
       "sojourn",
@@ -53298,9 +53299,9 @@
           "meaningBn": "ধর্মযুদ্ধ বা মহৎ উদ্দেশ্যে অভিযান"
         },
         {
-          "word": "Hajj",
+          "word": "Quest",
           "isSynonym": true,
-          "meaningBn": "পবিত্র মক্কায় ফরজ তীর্থযাত্রা"
+          "meaningBn": "দীর্ঘ অনুসন্ধান বা ভক্তিমূলক অভিযান"
         },
         {
           "word": "Grit",
@@ -53366,7 +53367,7 @@
         "সর্বব্যাধিহর মহৌষধ বা রামবাণ",
         "ঘটনা দ্রুতকারী অনুঘটক",
         "হাতুড়ে ওষুধ বা গোপন ফর্মুলার মিশ্রণ",
-        "বিষনাশক বা রোগপ্রতিরোধক"
+        "বিষনাশক বা প্রতিষেধক"
       ],
       "explanationEn": "In clinical trials, an inert control substance given to volunteers instead of the real compound is termed a 'placebo'.",
       "sentenceTranslationBn": "ডাবল-ব্লাইন্ড পরীক্ষায় নিরপেক্ষ ফলাফল নিশ্চিত করতে চিকিৎসক বা স্বেচ্ছাসেবক কারও জানা ছিল না যে কে আসল ঔষধি উপাদান পেয়েছে আর কাকে নিষ্ক্রিয় প্লাসিবো বা নকল ওষুধ দেওয়া হয়েছে।"
@@ -53509,9 +53510,9 @@
       "reasonable"
     ],
     "antonyms": [
-      "implausible",
       "unbelievable",
-      "dubious"
+      "dubious",
+      "implausible"
     ],
     "examples": [
       {
@@ -54193,8 +54194,8 @@
     "meaningEn": "occurring, awarded, or published after a person's death",
     "synonyms": [
       "postmortem",
-      "postdeath",
-      "afterdeath"
+      "subsequent",
+      "post-death"
     ],
     "antonyms": [
       "prenatal",
@@ -54283,9 +54284,9 @@
       "parade"
     ],
     "antonyms": [
-      "behave",
-      "remain",
-      "recede"
+      "relax",
+      "yield",
+      "abstain"
     ],
     "examples": [
       {
@@ -54470,7 +54471,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Relying entirely on a single overseas supplier for critical semiconductor components placed the tech giant in a _____ supply-chain position that proved catastrophic when ports closed.",
+      "sentenceWithBlank": "Relying entirely on a single overseas supplier for critical semiconductor components placed the tech giant in a(n) _____ supply-chain position that proved catastrophic when ports closed.",
       "options": [
         "Resilient",
         "Formidable",
@@ -54740,7 +54741,7 @@
       "optionMeaningsBn": [
         "সর্বরোগহর মহৌষধ বা সমাধান",
         "কঠিন সংকট বা উভয়সংকট",
-        "সর্বসম্মত ঐক্যমত",
+        "সর্বসম্মত ঐকমত্য",
         "নিরাপদ আশ্রয়স্থল",
         "আকস্মিক অপ্রত্যাশিত লাভ"
       ],
@@ -54806,11 +54807,11 @@
     "examples": [
       {
         "en": "Epidemiological studies indicate that chronic sleep deprivation and stress predispose individuals to cardiovascular disease.",
-        "bn": "মহামারি সংক্রান্ত গবেষণা ইঙ্গিত দেয় যে দীর্ঘস্থায়ী ঘুমের ঘাটতি এবং মানসিক চাপ মানুষকে হৃদরোগের ঝুঁকিতে ফেলে দেয় (প্রবণ করে তোলে)।"
+        "bn": "মহামারি সংক্রান্ত গবেষণা ইঙ্গিত দেয় যে দীর্ঘস্থায়ী ঘুমের ঘাটতি এবং মানসিক চাপ মানুষকে হৃদরোগের ঝুঁকির প্রতি প্রবণ করে তোলে।"
       },
       {
         "en": "Her early exposure to classical literature predisposed her to pursue a lifelong academic career in comparative humanities.",
-        "bn": "শৈশবে ধ্রুপদী সাহিত্যের সংস্পর্শ তাঁকে তুলনামূলক মানবিক বিদ্যায় আজীবন প্রাতিষ্ঠানিক পেশা গড়ে তোলার দিকে আকৃষ্ট (প্রবণ) করেছিল।"
+        "bn": "শৈশবে ধ্রুপদী সাহিত্যের সংস্পর্শ তাঁকে তুলনামূলক মানবিক বিদ্যায় আজীবন প্রাতিষ্ঠানিক পেশা গড়ে তোলার দিকে প্রবণ ও আকৃষ্ট করেছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -54986,7 +54987,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "After the jury foreperson announced they had reached an extraordinary verdict, a _____ silence enveloped the courtroom as spectators braced for the historic decision.",
+      "sentenceWithBlank": "After the jury foreperson announced they had reached an extraordinary verdict, a(n) _____ silence enveloped the courtroom as spectators braced for the historic decision.",
       "options": [
         "Trivial",
         "Frivolous",
@@ -55064,7 +55065,7 @@
     "examples": [
       {
         "en": "The orchestra opened the evening with a delicate prelude that introduced the major harmonic motifs of the opera.",
-        "bn": "অর্কেস্ট্রা দলটি একটি সুক্ষ্ম প্রারম্ভিক সুরের মাধ্যমে সন্ধ্যার অনুষ্ঠান শুরু করেছিল, যা অপেরার মূল সুরগুলোর পূর্বাভাস দিয়েছিল।"
+        "bn": "অর্কেস্ট্রা দলটি একটি সূক্ষ্ম প্রারম্ভিক সুরের মাধ্যমে সন্ধ্যার অনুষ্ঠান শুরু করেছিল, যা অপেরার মূল সুরগুলোর পূর্বাভাস দিয়েছিল।"
       },
       {
         "en": "Historians viewed the minor border skirmish not as an isolated incident, but as the ominous prelude to a full-scale world war.",
@@ -55489,7 +55490,7 @@
     "antonyms": [
       "definitely",
       "certainly",
-      "doubtfully"
+      "unlikely"
     ],
     "examples": [
       {
@@ -56492,7 +56493,7 @@
         {
           "word": "Heresy",
           "isSynonym": false,
-          "meaningBn": "প্রচলিত মতবিরোধী বিশ্বাস বা কুসংস্কার"
+          "meaningBn": "প্রচলিত ধর্মমতের বিরোধী মতবাদ বা বিধর্ম"
         },
         {
           "word": "Nadir",
@@ -57050,7 +57051,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Known as a _____ proofreader, the senior editor refused to approve any publication until every comma and citation had been verified.",
+      "sentenceWithBlank": "Known as a(n) _____ proofreader, the senior editor refused to approve any publication until every comma and citation had been verified.",
       "options": [
         "Slipshod",
         "Vacuous",
@@ -57112,7 +57113,7 @@
     "word": "Pundit",
     "partOfSpeech": "noun",
     "pronunciationEn": "PUN-dit",
-    "pronunciationBn": "পান্ডিত",
+    "pronunciationBn": "পান-ডিট",
     "meaningBn": "বিশেষজ্ঞ, পণ্ডিত বা বিজ্ঞ বিশ্লেষক",
     "meaningEn": "an expert in a particular subject or field who is frequently called on to give opinions to the public",
     "synonyms": [
@@ -57504,7 +57505,7 @@
         {
           "word": "Austere",
           "isSynonym": true,
-          "meaningBn": "কঠোর বা অনারম্বর"
+          "meaningBn": "কঠোর বা অনাড়ম্বর"
         },
         {
           "word": "Prudish",
@@ -57738,7 +57739,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Although not an official branch of the state judiciary, the arbitration board exercised _____ authority over commercial contract disputes.",
+      "sentenceWithBlank": "Although not an official branch of the state judiciary, the arbitration board exercised _____-judicial authority over commercial contract disputes.",
       "options": [
         "Absolute",
         "Quasi",
@@ -57755,7 +57756,7 @@
         "খামখেয়ালী বা স্বেচ্ছাচারী"
       ],
       "explanationEn": "An unofficial board that possesses simulated, apparent, or partial judicial power operates with 'quasi' authority.",
-      "sentenceTranslationBn": "রাষ্ট্রীয় বিচার বিভাগের কোনো আনুষ্ঠানিক শাখা না হওয়া সত্ত্বেও সালিশি বোর্ড বাণিজ্যিক চুক্তি সংক্রান্ত বিরোধের ওপর আধা-বিচারিক ক্ষমতা প্রয়োগ করত।"
+      "sentenceTranslationBn": "রাষ্ট্রীয় বিচার বিভাগের কোনো আনুষ্ঠানিক শাখা না হওয়া সত্ত্বেও সালিশি বোর্ড বাণিজ্যিক চুক্তি সংক্রান্ত বিরোধের ওপর আধা বা আপাত ক্ষমতা প্রয়োগ করত।"
     },
     "multiSynonyms": {
       "options": [
@@ -57809,9 +57810,9 @@
       "dock"
     ],
     "antonyms": [
-      "ocean",
-      "sea",
-      "abyss"
+      "inland",
+      "interior",
+      "hinterland"
     ],
     "examples": [
       {
@@ -58317,7 +58318,7 @@
     "partOfSpeech": "adjective",
     "pronunciationEn": "KWIZ-ih-kul",
     "pronunciationBn": "কুইজ-ই-ক্যাল",
-    "meaningBn": "কৌতুকপূর্ণ সংশয়যুক্ত, প্রশ্নসূচক বা ধাঁধাঁগ্রস্ত",
+    "meaningBn": "কৌতুকপূর্ণ সংশয়যুক্ত, প্রশ্নসূচক বা ধাঁধাগ্রস্ত",
     "meaningEn": "expressing mild or amused perplexity, doubt, or curiosity; questioning",
     "synonyms": [
       "inquisitive",
@@ -58350,14 +58351,14 @@
       ],
       "correctIndex": 0,
       "optionMeaningsBn": [
-        "বিস্ময়যুক্ত প্রশ্নসূচক বা ধাঁধাঁগ্রস্ত",
+        "বিস্ময়যুক্ত প্রশ্নসূচক বা ধাঁধাগ্রস্ত",
         "প্রতিশোধপরায়ণ বা হিংসাপূর্ণ",
         "গোঁড়া বা একরোখা",
         "তোষামোদকারী বা চাটুকার",
         "যুদ্ধংদেহী বা কলহপ্রিয়"
       ],
       "explanationEn": "The judge being 'unable to decipher the tactical gambit' and staring over his spectacles describes a perplexed, questioning expression, or a 'quizzical' look.",
-      "sentenceTranslationBn": "বাদীপক্ষের সবচেয়ে জোরালো ফরেনসিক প্রমাণটি যখন আসামীপক্ষের আইনজীবী অপ্রত্যাশিতভাবে মেনে নিলেন, বিচারক চশমার ওপর দিয়ে এক ধাঁধাঁগ্রস্ত ও প্রশ্নসূচক দৃষ্টি নিক্ষেপ করলেন, কারণ তিনি এই চালের উদ্দেশ্য বুঝতে পারছিলেন না।"
+      "sentenceTranslationBn": "বাদীপক্ষের সবচেয়ে জোরালো ফরেনসিক প্রমাণটি যখন আসামীপক্ষের আইনজীবী অপ্রত্যাশিতভাবে মেনে নিলেন, বিচারক চশমার ওপর দিয়ে এক ধাঁধাগ্রস্ত ও প্রশ্নসূচক দৃষ্টি নিক্ষেপ করলেন, কারণ তিনি এই চালের উদ্দেশ্য বুঝতে পারছিলেন না।"
     },
     "multiSynonyms": {
       "options": [
@@ -58589,7 +58590,7 @@
     ],
     "examples": [
       {
-        "en": "The virtuoso violinist played the final crescendo with such emotional depth that the concert hall sat in rapturous silence before erupting into cheers.",
+        "en": "The virtuoso violinist played the final crescendo with such emotional depth that the concert hall sat in silent rapture before erupting into cheers.",
         "bn": "দক্ষ বেহালাবাদক শেষ সুরটি এমন আবেগ দিয়ে বাজিয়েছিলেন যে করতালিতে ফেটে পড়ার আগে পুরো কনসার্ট হল পরম আনন্দের স্তব্ধতায় ডুবে গিয়েছিল।"
       },
       {
@@ -58890,7 +58891,7 @@
         {
           "word": "Inference",
           "isSynonym": true,
-          "meaningBn": "অনুসিদ্ধান্ত বা সিদ্ধান্ত টানন"
+          "meaningBn": "অনুসিদ্ধান্ত বা সিদ্ধান্ত গ্রহণ"
         },
         {
           "word": "Lethargy",
@@ -59561,7 +59562,7 @@
         "আমল না দেওয়া বা উপেক্ষা করা"
       ],
       "explanationEn": "Passing reforms to compensate victims of historical disenfranchisement is designed to remedy or make amends for wrongs, which is to 'redress' injustice.",
-      "sentenceTranslationBn": "কয়েক শতাব্দীর সুপরিকল্পিত অর্থনৈতিক বৈষম্যের প্রতিকার নিশ্চিত করার লক্ষ্যে অন্তর্বর্তী সরকার বাস্তুচ্যুত কৃষক পরিবারগুলোকে ক্ষতিপূরণ দিতে সুনির্দিষ্ট ভূমি পুনর্বন্টন সংস্কার চালু করেছিল।"
+      "sentenceTranslationBn": "কয়েক শতাব্দীর সুপরিকল্পিত অর্থনৈতিক বৈষম্যের প্রতিকার নিশ্চিত করার লক্ষ্যে অন্তর্বর্তী সরকার বাস্তুচ্যুত কৃষক পরিবারগুলোকে ক্ষতিপূরণ দিতে সুনির্দিষ্ট ভূমি পুনর্বণ্টন সংস্কার চালু করেছিল।"
     },
     "multiSynonyms": {
       "options": [
@@ -60037,7 +60038,7 @@
     "partOfSpeech": "noun",
     "pronunciationEn": "rih-myoo-ner-AY-shun",
     "pronunciationBn": "রি-মিউ-নার-এ-শান",
-    "meaningBn": "পারিশ্রমিক, পারিশ্রমিকজনিত ক্ষতিপূরণ বা কাজের বিনিময়মূল্য",
+    "meaningBn": "পারিশ্রমিক, কাজের বিনিময়মূল্য বা আর্থিক ক্ষতিপূরণ",
     "meaningEn": "reward, compensation, or payment for work done or services rendered",
     "synonyms": [
       "compensation",
@@ -60099,7 +60100,7 @@
         {
           "word": "Conundrum",
           "isSynonym": false,
-          "meaningBn": "ধাঁধাঁ বা জটিল সমস্যা"
+          "meaningBn": "ধাঁধা বা জটিল সমস্যা"
         },
         {
           "word": "Fortitude",
@@ -60185,7 +60186,7 @@
         {
           "word": "Placate",
           "isSynonym": false,
-          "meaningBn": "শান্ত বা শান্ত্বনা দেওয়া"
+          "meaningBn": "শান্ত বা সান্ত্বনা দেওয়া"
         },
         {
           "word": "Galvanize",
@@ -60924,7 +60925,7 @@
       "options": [
         "Laudable",
         "Auspicious",
-        "Pernicious",
+        "Trivial",
         "Repugnant",
         "Ingenuous"
       ],
@@ -60932,7 +60933,7 @@
       "optionMeaningsBn": [
         "প্রশংসনীয় বা প্রশংসার যোগ্য",
         "শুভ বা মঙ্গলজনক",
-        "মারাত্মক ক্ষতিকর বা ধ্বংসাত্মক",
+        "তুচ্ছ বা নগণ্য",
         "চরম ঘৃণ্য, বিতৃষ্ণাজনক বা আপত্তিকর",
         "অকপট, সরল বা নিষ্কলুষ"
       ],
@@ -61097,7 +61098,7 @@
         "Resplendent",
         "Sordid",
         "Somber",
-        "Squashy",
+        "Gloomy",
         "Desolate"
       ],
       "correctIndex": 0,
@@ -61105,7 +61106,7 @@
         "দীপ্তিমান, চোখধাঁধানো উজ্জ্বল বা মহিমান্বিত",
         "নোংরা, হীন বা জঘন্য",
         "বিষণ্ণ, অন্ধকারাচ্ছন্ন বা গম্ভীর",
-        "নরম বা দলিত",
+        "মলিন, বিষাদময় বা নিষ্প্রভ",
         "জনমানবহীন, শূন্য বা ধ্বংসপ্রাপ্ত"
       ],
       "explanationEn": "Crystal chandeliers and thousands of orchids decorating a royal entrance create a dazzling, glowing atmosphere of vibrant splendor ('resplendent').",
@@ -61241,7 +61242,7 @@
     "partOfSpeech": "verb",
     "pronunciationEn": "rih-TORT",
     "pronunciationBn": "রি-টোর্ট",
-    "meaningBn": "চটজলদি ঝাঁজালো জবাব দেওয়া বা কড়া প্রত্যুত্তর করা",
+    "meaningBn": "চটজলদি ঝাঁঝালো জবাব দেওয়া বা কড়া প্রত্যুত্তর করা",
     "meaningEn": "to make a sharp, witty, or cutting reply; to answer back sharply",
     "synonyms": [
       "rejoin",
@@ -61251,7 +61252,7 @@
     "antonyms": [
       "accept",
       "concede",
-      "question"
+      "acquiesce"
     ],
     "examples": [
       {
@@ -61260,7 +61261,7 @@
       },
       {
         "en": "Rather than lose his temper, the diplomat would always retort calmly to provocative accusations.",
-        "bn": "মেজাজ হারানোর পরিবর্তে কূটনীতিক সবসময় উসকানিমূলক অভিযোগের শান্ত অথচ ঝাঁজালো প্রত্যুত্তর দিতেন।"
+        "bn": "মেজাজ হারানোর পরিবর্তে কূটনীতিক সবসময় উসকানিমূলক অভিযোগের শান্ত অথচ ঝাঁঝালো প্রত্যুত্তর দিতেন।"
       }
     ],
     "sentenceCompletion": {
@@ -61276,7 +61277,7 @@
       "optionMeaningsBn": [
         "শর্তসাপেক্ষে নতিস্বীকার করা",
         "মাটিতে লুটিয়ে নত হওয়া বা তোষামোদ করা",
-        "ঝাঁজালো প্রত্যুত্তর বা চটজলদি কড়া জবাব দেওয়া",
+        "ঝাঁঝালো প্রত্যুত্তর বা চটজলদি কড়া জবাব দেওয়া",
         "নীরবে বা অনিচ্ছাসত্ত্বেও মেনে নেওয়া",
         "দ্ব্যর্থবোধক কথা বলে সত্য এড়িয়ে যাওয়া"
       ],
@@ -61877,7 +61878,7 @@
       "correctIndex": 4,
       "optionMeaningsBn": [
         "গম্ভীর, শান্ত বা ধীরস্থির",
-        "কঠোর, সাদামাটা বা অনারম্বর",
+        "কঠোর, সাদামাটা বা অনাড়ম্বর",
         "মার্জিত, শোভন বা ভদ্র",
         "কঠোর নীতিবাগীশ বা শুচিবায়ুগ্রস্ত",
         "স্থূল রসাত্মক, কুরুচিপূর্ণ বা অশ্লীল"
@@ -61981,7 +61982,7 @@
         {
           "word": "Rampant",
           "isSynonym": true,
-          "meaningBn": "অনিবার্যভাবে ছড়িয়ে পড়া বা অপ্রতিরোধ্য"
+          "meaningBn": "অনিয়ন্ত্রিতভাবে ছড়িয়ে পড়া বা অপ্রতিরোধ্য"
         },
         {
           "word": "Prevalent",
@@ -62364,7 +62365,7 @@
     "synonyms": [
       "greeting",
       "welcome",
-      "salute"
+      "address"
     ],
     "antonyms": [
       "valediction",
@@ -62444,6 +62445,7 @@
     "word": "Sanction",
     "partOfSpeech": "noun",
     "isContronym": true,
+    "contronymNote": "This is a contronym; it can mean both official approval and a penalty.",
     "pronunciationEn": "SANK-shun",
     "pronunciationBn": "স্যাংক-শান",
     "meaningBn": "প্রাতিষ্ঠানিক অনুমোদন বা সম্মতি; অথবা আন্তর্জাতিক আইন ভঙ্গের দায়ে আরোপিত অর্থনৈতিক বা সামরিক নিষেধাজ্ঞা",
@@ -62451,7 +62453,7 @@
     "synonyms": [
       "approval",
       "endorsement",
-      "embargo"
+      "authorization"
     ],
     "antonyms": [
       "prohibition",
@@ -63415,7 +63417,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Unlike his wealthy business partners who inherited generational fortunes, the CEO took pride in being a _____ billionaire who had begun his career sweeping floors in a local warehouse.",
+      "sentenceWithBlank": "Unlike his wealthy business partners who inherited generational fortunes, the CEO took pride in being a(n) _____ billionaire who had begun his career sweeping floors in a local warehouse.",
       "options": [
         "Patrician",
         "Indolent",
@@ -63432,7 +63434,7 @@
         "অপব্যয়ী বা বেহিসাবি"
       ],
       "explanationEn": "The contrast with partners who 'inherited generational fortunes' and the background of 'sweeping floors' establishes that he achieved success through his own toil, which is 'Self-made'.",
-      "sentenceTranslationBn": "বংশপরম্পরায় অর্জিত অঢেল সম্পদের অধিকারী ধনী অংশীদারদের বিপরীত এই প্রধান নির্বাহী একজন স্বনির্মিত শতকোটিপতি হতে পেরে গর্ববোধ করতেন, যিনি স্থানীয় একটি গুদামের মেঝে ঝাড়ু দিয়ে তাঁর কর্মজীবন শুরু করেছিলেন।"
+      "sentenceTranslationBn": "বংশপরম্পরায় অর্জিত অঢেল সম্পদের অধিকারী ধনী অংশীদারদের বিপরীতে এই প্রধান নির্বাহী একজন স্বনির্মিত শতকোটিপতি হতে পেরে গর্ববোধ করতেন, যিনি স্থানীয় একটি গুদামের মেঝে ঝাড়ু দিয়ে তাঁর কর্মজীবন শুরু করেছিলেন।"
     },
     "multiSynonyms": {
       "options": [
@@ -63631,7 +63633,7 @@
         {
           "word": "Barren",
           "isSynonym": false,
-          "meaningBn": "অনূর্বর বা অনুর্বর"
+          "meaningBn": "অনুর্বর বা নিষ্ফলা"
         },
         {
           "word": "Heuristic",
@@ -64051,7 +64053,7 @@
         {
           "word": "Unprecedented",
           "isSynonym": true,
-          "meaningBn": "অভূতপূর্ব বা অভূতদৃষ্ট"
+          "meaningBn": "অভূতপূর্ব বা অদৃষ্টপূর্ব"
         },
         {
           "word": "Coherent",
@@ -64439,7 +64441,7 @@
     "examples": [
       {
         "en": "Tens of thousands of healthcare staff marched through the capital in an extraordinary display of union solidarity.",
-        "bn": "ইউনিয়ন সংহতির এক অসাধারণ প্রদর্শনীতে লক্ষাধিক স্বাস্থ্যকর্মী রাজধানীর রাজপথে পদযাত্রা করেছিলেন।"
+        "bn": "ইউনিয়ন সংহতির এক অসাধারণ প্রদর্শনীতে কয়েক দশ হাজার স্বাস্থ্যকর্মী রাজধানীর রাজপথে পদযাত্রা করেছিলেন।"
       },
       {
         "en": "International solidarity was demonstrated when neighboring nations dispatched search-and-rescue teams within hours of the earthquake.",
@@ -64619,7 +64621,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Behind the corporation's philanthropic public façade lay a _____ history of worker exploitation and illegal financial kickbacks.",
+      "sentenceWithBlank": "Behind the corporation's philanthropic public façade lay a(n) _____ history of worker exploitation and illegal financial kickbacks.",
       "options": [
         "Pristine",
         "Sordid",
@@ -64807,7 +64809,7 @@
         "আকস্মিক ঢল বা বিপুল প্রবাহ",
         "উগ্রতা বা হিংস্র ভাব"
       ],
-      "explanationEn": "Being 'overwhelmed' by numerous calls indicates an sudden rush or outpouring ('spate') of angry reactions.",
+      "explanationEn": "Being 'overwhelmed' by numerous calls indicates a sudden rush or outpouring ('spate') of angry reactions.",
       "sentenceTranslationBn": "হঠাৎ শুল্ক বৃদ্ধির ঘোষণার পর ক্ষুব্ধ গ্রাহকদের ফোনকলের আকস্মিক ঢলে গ্রাহক সেবা প্রতিনিধিরা দিশেহারা হয়ে পড়েছিলেন।"
     },
     "multiSynonyms": {
@@ -65145,7 +65147,7 @@
       ],
       "correctIndex": 2,
       "optionMeaningsBn": [
-        "স্বাদরে গ্রহণ করা",
+        "সাদরে গ্রহণ করা",
         "আনুষ্ঠানিকভাবে অনুমোদন করা",
         "ঘৃণাভরে প্রত্যাখ্যান করা",
         "অনুনয় করে চাওয়া",
@@ -65307,7 +65309,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The economic report presented a _____ assessment of the nation's manufacturing sector, warning of imminent bankruptcies and relentless job losses.",
+      "sentenceWithBlank": "The economic report presented a(n) _____ assessment of the nation's manufacturing sector, warning of imminent bankruptcies and relentless job losses.",
       "options": [
         "Sanguine",
         "Tenuous",
@@ -65754,7 +65756,7 @@
         "চতুর কৌশল বা ফন্দি"
       ],
       "explanationEn": "Lighting decoys to outwit scouts is a deceptive tactical scheme or ruse ('stratagem').",
-      "sentenceTranslationBn": " সামরিক সেনাপতি ফাঁকা উপত্যকাজুড়ে অগ্নিকুণ্ড জ্বালিয়ে শত্রুপক্ষের চরেদের বোকা বানিয়েছিলেন, যা ছিল এক চতুর রণকৌশল যার ফলে তাঁর মূল বাহিনী অলক্ষ্যে পাশ কাটিয়ে চলে যেতে পেরেছিল।"
+      "sentenceTranslationBn": "সামরিক সেনাপতি ফাঁকা উপত্যকাজুড়ে অগ্নিকুণ্ড জ্বালিয়ে শত্রুপক্ষের চরেদের বোকা বানিয়েছিলেন, যা ছিল এক চতুর রণকৌশল যার ফলে তাঁর মূল বাহিনী অলক্ষ্যে পাশ কাটিয়ে চলে যেতে পেরেছিল।"
     },
     "multiSynonyms": {
       "options": [
@@ -65823,7 +65825,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The groundbreaking discovery of an ancient underground necropolis was celebrated as a _____ archaeological achievement that redefined prehistoric chronology.",
+      "sentenceWithBlank": "The groundbreaking discovery of an ancient underground necropolis was celebrated as a(n) _____ archaeological achievement that redefined prehistoric chronology.",
       "options": [
         "Stupendous",
         "Pedestrian",
@@ -66012,7 +66014,7 @@
         "পুনরায় চাঙ্গা বা ফিরে আসা"
       ],
       "explanationEn": "The contrast with the violent gale rattling windows indicates that the wind speeds would diminish or abate ('subside').",
-      "sentenceTranslationBn": "যদিও প্রচণ্ড ঝড়ো বাতাস সন্ধ্যাজুড়ে জানালায় আছড়ে পড়েছিল, আবহাওয়া যন্ত্রাংশগুলো নির্দেশ করছিল যে ভোরের আগেই বাতাসের গতিবেগ অবশেষে হ্রাস পাবে।"
+      "sentenceTranslationBn": "যদিও প্রচণ্ড ঝড়ো বাতাস সন্ধ্যাজুড়ে জানালায় আছড়ে পড়েছিল, আবহাওয়া যন্ত্রগুলো নির্দেশ করছিল যে ভোরের আগেই বাতাসের গতিবেগ অবশেষে হ্রাস পাবে।"
     },
     "multiSynonyms": {
       "options": [
@@ -66405,9 +66407,9 @@
     "meaningBn": "পর্যাপ্ত হওয়া, যথেষ্ট হওয়া বা প্রয়োজন মেটানো",
     "meaningEn": "to be sufficient, adequate, or enough to meet a requirement",
     "synonyms": [
-      "serve",
       "satisfy",
-      "content"
+      "serve",
+      "meet"
     ],
     "antonyms": [
       "fail",
@@ -66683,7 +66685,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Despite the country's severe economic austerity, the visiting dignitaries were treated to a _____ feast served on gilded porcelain plates.",
+      "sentenceWithBlank": "Despite the country's severe economic austerity, the visiting dignitaries were treated to a(n) _____ feast served on gilded porcelain plates.",
       "options": [
         "Sumptuous",
         "Parsimonious",
@@ -66855,7 +66857,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Rather than challenging the authoritarian regime's unconstitutional decrees, the parliamentary majority adopted a _____ stance and rubber-stamped every edict.",
+      "sentenceWithBlank": "Rather than challenging the authoritarian regime's unconstitutional decrees, the parliamentary majority adopted a(n) _____ stance and rubber-stamped every edict.",
       "options": [
         "Vigorous",
         "Militant",
@@ -67521,7 +67523,7 @@
     "pronunciationEn": "sis-TEM-ik",
     "pronunciationBn": "সিস-টে-মিক",
     "meaningBn": "সমগ্র ব্যবস্থা বা সার্বিক কাঠামো-সংক্রান্ত; সম্পূর্ণ শরীর বা ব্যবস্থাজুড়ে বিস্তৃত",
-    "meaningEn": "pertaining to or affecting an entire system, organization, or the whole body, rather than individual parts",
+    "meaningEn": "pertaining to or affecting an entire network, organization, or the whole body, rather than individual parts",
     "synonyms": [
       "pervasive",
       "structural",
@@ -67778,7 +67780,7 @@
     "partOfSpeech": "noun",
     "pronunciationEn": "TEE-dee-um",
     "pronunciationBn": "টি-ডি-আম",
-    "meaningBn": "একঘেয়েমি, চরম বিরক্তি বা ক্লান্তিকর ক্লান্তি",
+    "meaningBn": "একঘেয়েমি, চরম বিরক্তি বা ক্লান্তিকর অবসাদ",
     "meaningEn": "the condition of being tedious, dull, or monotonous; wearying boredom",
     "synonyms": [
       "boredom",
@@ -68007,7 +68009,7 @@
         {
           "word": "Earthly",
           "isSynonym": true,
-          "meaningBn": "মর্তের বা জাগতিক"
+          "meaningBn": "মর্ত্যের বা জাগতিক"
         },
         {
           "word": "Munificent",
@@ -68145,7 +68147,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Despite the studio's multimillion-dollar advertising blitz, the formulaic superhero sequel received only a _____ reception from both moviegoers and film critics.",
+      "sentenceWithBlank": "Despite the studio's multimillion-dollar advertising blitz, the formulaic superhero sequel received only a(n) _____ reception from both moviegoers and film critics.",
       "options": [
         "Rapturous",
         "Ecstatic",
@@ -68216,9 +68218,9 @@
       "treatise"
     ],
     "antonyms": [
-      "antithesis",
       "counterclaim",
-      "refutation"
+      "refutation",
+      "antithesis"
     ],
     "examples": [
       {
@@ -68677,7 +68679,7 @@
         "ভীতু বা ভীরু প্রকৃতির",
         "নির্লজ্জ বা বেহায়া"
       ],
-      "explanationEn": "The contrast marker 'While seasoned investigative reporters aggressively pressed' indicates that the intern acted in the opposite manner—fearful, hesitant, and shy. 'Timorous' (fearful, timid, lacking courage) accurately fills the blank.",
+      "explanationEn": "The contrast marker 'While seasoned investigative reporters aggressively pressed' indicates that the intern acted in the opposite manner: fearful, hesitant, and shy. 'Timorous' (fearful, timid, lacking courage) accurately fills the blank.",
       "sentenceTranslationBn": "অভিজ্ঞ অনুসন্ধানী সাংবাদিকরা যেখানে আগ্রাসীভাবে ওই দুর্নীতিবাজ রাজনীতিবিদকে জেরা করেছিলেন, সেখানে ভীতু শিক্ষানবিশটি এমনকি ফিসফিস করেও কোনো প্রশ্ন করতে সাহস পায়নি।"
     },
     "multiSynonyms": {
@@ -68771,7 +68773,7 @@
         {
           "word": "Tantalize",
           "isSynonym": true,
-          "meaningBn": "আশায় রেখে উত্যক্ত করা বা আকাঙ্ক্ষা জাগানো"
+          "meaningBn": "আশায় রেখে উত্ত্যক্ত করা বা আকাঙ্ক্ষা জাগানো"
         },
         {
           "word": "Stimulate",
@@ -69005,7 +69007,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Instead of presenting a straightforward argument, the defense attorney offered a _____ explanation that confused the jury and undermined the case.",
+      "sentenceWithBlank": "Instead of presenting a straightforward argument, the defense attorney offered a(n) _____ explanation that confused the jury and undermined the case.",
       "options": [
         "Pithy",
         "Tortuous",
@@ -69349,7 +69351,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "The mock graduation ceremony—with a trained skunk posing as the college president—was a complete _____ that deeply offended faculty and trustees.",
+      "sentenceWithBlank": "The mock graduation ceremony (with a trained skunk posing as the college president) was a complete _____ that deeply offended faculty and trustees.",
       "options": [
         "Tempest",
         "Epitome",
@@ -69532,7 +69534,7 @@
       "correctIndex": 2,
       "optionMeaningsBn": [
         "বিশাল একক কাঠামো",
-        "গতানুগতিক নিরস মন্তব্য",
+        "গতানুগতিক নীরস মন্তব্য",
         "তিনজনের শাসনজোট",
         "মর্যাদাক্রম বা স্তরবিন্যাস",
         "কর্তৃত্ব বা আধিপত্য"
@@ -69968,7 +69970,7 @@
         "বিদ্বেষমূলক বা ঈর্ষাজনক"
       ],
       "explanationEn": "Sharing astonishing similarities despite being raised far apart is a mysterious, extraordinary, or supernatural-seeming ('uncanny') parallel.",
-      "sentenceTranslationBn": "যদিও তারা জন্মের পরপরই বিচ্ছিন্ন হয়ে হাজার মাইল দূরে বড় হয়েছিল, অভিন্ন জমজদের অদ্ভুত অভ্যাস ও শৈল্পিক প্রতিভায় এক অবিশ্বাস্য ও রহস্যময় মিল ছিল।"
+      "sentenceTranslationBn": "যদিও তারা জন্মের পরপরই বিচ্ছিন্ন হয়ে হাজার মাইল দূরে বড় হয়েছিল, অভিন্ন যমজদের অদ্ভুত অভ্যাস ও শৈল্পিক প্রতিভায় এক অবিশ্বাস্য ও রহস্যময় মিল ছিল।"
     },
     "multiSynonyms": {
       "options": [
@@ -70137,7 +70139,7 @@
         "উসকে দেওয়া বা প্ররোচিত করা",
         "প্রতিধ্বনিত বা অনুরণিত হওয়া",
         "শান্ত করা বা তুষ্ট করা",
-        "তলে তলে দুর্বল করা বা ক্ষুন্ন করা"
+        "তলে তলে দুর্বল করা বা ক্ষুণ্ণ করা"
       ],
       "explanationEn": "Negotiating terms behind the supervisor's back subverts and gradually impairs the supervisor's position and control ('undermine').",
       "sentenceTranslationBn": "অসন্তুষ্ট কর্মীরা সরাসরি ক্লায়েন্টদের সাথে চুক্তির শর্ত নিয়ে আলোচনা করে সুপারভাইজারের কর্তৃত্ব ক্ষুণ্ণ করার চেষ্টা করেছিল।"
@@ -70398,7 +70400,7 @@
         "তীব্র ভর্ৎসনা বা সমালোচনা করা"
       ],
       "explanationEn": "When a city has a constrained budget, it asks commercial banks to finance, subsidize, or sponsor ('underwrite') a massive infrastructure project.",
-      "sentenceTranslationBn": "পৌর বাজেট সীমিত থাকায় শহর কর্তৃপক্ষ বহুজাতিক বাণিজ্যিক ব্যাংকগুলোকে বহু বিলিয়ন ডলারের পাতাল রেল সম্প্রসারণ প্রকল্পের ব্যয়ভার বহন করার আহ্বান জানিয়েছিল।"
+      "sentenceTranslationBn": "পৌর বাজেট সীমিত থাকায় শহর কর্তৃপক্ষ বাণিজ্যিক ব্যাংকগুলোকে বহু বিলিয়ন ডলারের পাতাল রেল সম্প্রসারণ প্রকল্পের ব্যয়ভার বহন করার আহ্বান জানিয়েছিল।"
     },
     "multiSynonyms": {
       "options": [
@@ -70580,7 +70582,7 @@
           "meaningBn": "জোরজবরদস্তি করে অর্থ আদায়"
         },
         {
-          "word": "Shylocking",
+          "word": "Loan-sharking",
           "isSynonym": true,
           "meaningBn": "অত্যধিক সুদে অর্থ খাটানো"
         },
@@ -70651,7 +70653,7 @@
       "optionMeaningsBn": [
         "বিজ্ঞ বা প্রজ্ঞাবান",
         "উজ্জ্বল বা দীপ্তিমান",
-        "তীব্র ঝাঁজালো বা কটূ",
+        "তীব্র ঝাঁঝালো বা কটূ",
         "তীক্ষ্ণ বা মর্মভেদী",
         "শূন্যগর্ভ বা বুদ্ধিহীন"
       ],
@@ -70960,7 +70962,7 @@
     "partOfSpeech": "adjective",
     "pronunciationEn": "VUR-dunt",
     "pronunciationBn": "ভার-ডান্ট",
-    "meaningBn": "সবুজ গাছপালায় ঢাকা, পত্রবহুল বা সতেজ",
+    "meaningBn": "সবুজ গাছপালায় ঢাকা, পত্রবহুল বা সতেজ; অনভিজ্ঞ",
     "meaningEn": "covered with green plants; leafy; inexperienced",
     "synonyms": [
       "lush",
@@ -70991,7 +70993,6 @@
         "Bland",
         "Innocuous"
       ],
-      "correctAnswer": "Verdant",
       "correctIndex": 1,
       "optionMeaningsBn": [
         "নমনীয় বা সহজেই পরিবর্তনযোগ্য",
@@ -71006,28 +71007,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "leafy",
-          "isSynonym": true
+          "word": "Leafy",
+          "isSynonym": true,
+          "meaningBn": "পত্রবহুল বা পাতায় ঘেরা"
         },
         {
-          "word": "pliant",
-          "isSynonym": false
+          "word": "Pliant",
+          "isSynonym": false,
+          "meaningBn": "নমনীয় বা সহজে বাঁকানো যায় এমন"
         },
         {
-          "word": "lush",
-          "isSynonym": true
+          "word": "Lush",
+          "isSynonym": true,
+          "meaningBn": "সবুজ-শ্যামল ও সতেজ"
         },
         {
-          "word": "turbid",
-          "isSynonym": false
+          "word": "Turbid",
+          "isSynonym": false,
+          "meaningBn": "ঘোলাটে বা আবিল"
         },
         {
-          "word": "flourishing",
-          "isSynonym": true
+          "word": "Flourishing",
+          "isSynonym": true,
+          "meaningBn": "সমৃদ্ধ ও বেড়ে উঠছে এমন"
         },
         {
-          "word": "dormant",
-          "isSynonym": false
+          "word": "Dormant",
+          "isSynonym": false,
+          "meaningBn": "সুপ্ত বা নিষ্ক্রিয়"
         }
       ]
     }
@@ -71072,7 +71079,6 @@
         "Zenith",
         "Conundrum"
       ],
-      "correctAnswer": "Verge",
       "correctIndex": 0,
       "optionMeaningsBn": [
         "প্রান্ত বা উপক্রম",
@@ -71087,28 +71093,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "brink",
-          "isSynonym": true
+          "word": "Brink",
+          "isSynonym": true,
+          "meaningBn": "প্রান্ত বা চূড়ান্ত কিনারা"
         },
         {
-          "word": "pinnacle",
-          "isSynonym": false
+          "word": "Pinnacle",
+          "isSynonym": false,
+          "meaningBn": "শীর্ষবিন্দু বা চূড়া"
         },
         {
-          "word": "border",
-          "isSynonym": true
+          "word": "Border",
+          "isSynonym": true,
+          "meaningBn": "সীমানা বা প্রান্ত"
         },
         {
-          "word": "facade",
-          "isSynonym": false
+          "word": "Facade",
+          "isSynonym": false,
+          "meaningBn": "বাহ্যিক রূপ বা মুখোশ"
         },
         {
-          "word": "threshold",
-          "isSynonym": true
+          "word": "Threshold",
+          "isSynonym": true,
+          "meaningBn": "দ্বারপ্রান্ত বা সূচনাসন্ধি"
         },
         {
-          "word": "remedy",
-          "isSynonym": false
+          "word": "Remedy",
+          "isSynonym": false,
+          "meaningBn": "প্রতিকার বা ওষুধ"
         }
       ]
     }
@@ -71153,7 +71165,6 @@
         "Nadir",
         "Calamity"
       ],
-      "correctAnswer": "Verity",
       "correctIndex": 2,
       "optionMeaningsBn": [
         "নিরর্থকতা বা ব্যর্থতা",
@@ -71168,28 +71179,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "truth",
-          "isSynonym": true
+          "word": "Truth",
+          "isSynonym": true,
+          "meaningBn": "সত্য বা যথার্থতা"
         },
         {
-          "word": "legacy",
-          "isSynonym": false
+          "word": "Legacy",
+          "isSynonym": false,
+          "meaningBn": "উত্তরাধিকার বা ঐতিহ্য"
         },
         {
-          "word": "veracity",
-          "isSynonym": true
+          "word": "Veracity",
+          "isSynonym": true,
+          "meaningBn": "সত্যবাদিতা বা সত্যতা"
         },
         {
-          "word": "tribute",
-          "isSynonym": false
+          "word": "Tribute",
+          "isSynonym": false,
+          "meaningBn": "শ্রদ্ধাঞ্জলি বা সম্মাননা"
         },
         {
-          "word": "factuality",
-          "isSynonym": true
+          "word": "Factuality",
+          "isSynonym": true,
+          "meaningBn": "তথ্যগত সত্যতা বা বাস্তবতা"
         },
         {
-          "word": "mandate",
-          "isSynonym": false
+          "word": "Mandate",
+          "isSynonym": false,
+          "meaningBn": "কর্তৃত্বপূর্ণ আদেশ বা অনুমোদন"
         }
       ]
     }
@@ -71234,7 +71251,6 @@
         "Vie",
         "Dissemble"
       ],
-      "correctAnswer": "Vie",
       "correctIndex": 3,
       "optionMeaningsBn": [
         "দ্বিধাগ্রস্ত হওয়া বা ইতস্তত করা",
@@ -71249,28 +71265,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "compete",
-          "isSynonym": true
+          "word": "Compete",
+          "isSynonym": true,
+          "meaningBn": "প্রতিদ্বন্দ্বিতা করা"
         },
         {
-          "word": "galvanize",
-          "isSynonym": false
+          "word": "Galvanize",
+          "isSynonym": false,
+          "meaningBn": "উদ্দীপ্ত বা সক্রিয় করা"
         },
         {
-          "word": "contend",
-          "isSynonym": true
+          "word": "Contend",
+          "isSynonym": true,
+          "meaningBn": "লড়াই বা প্রতিযোগিতা করা"
         },
         {
-          "word": "reprove",
-          "isSynonym": false
+          "word": "Reprove",
+          "isSynonym": false,
+          "meaningBn": "তিরস্কার বা ভর্ৎসনা করা"
         },
         {
-          "word": "strive",
-          "isSynonym": true
+          "word": "Strive",
+          "isSynonym": true,
+          "meaningBn": "প্রাণপণ চেষ্টা করা"
         },
         {
-          "word": "foster",
-          "isSynonym": false
+          "word": "Foster",
+          "isSynonym": false,
+          "meaningBn": "লালন বা উৎসাহিত করা"
         }
       ]
     }
@@ -71315,7 +71337,6 @@
         "Lyrical",
         "Vigilant"
       ],
-      "correctAnswer": "Vigilant",
       "correctIndex": 4,
       "optionMeaningsBn": [
         "অনধিকার চর্চাকারী বা গায়ে-পড়া",
@@ -71330,28 +71351,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "watchful",
-          "isSynonym": true
+          "word": "Watchful",
+          "isSynonym": true,
+          "meaningBn": "সতর্ক বা প্রহরারত"
         },
         {
-          "word": "decorous",
-          "isSynonym": false
+          "word": "Decorous",
+          "isSynonym": false,
+          "meaningBn": "শালীন বা মার্জিত"
         },
         {
-          "word": "alert",
-          "isSynonym": true
+          "word": "Alert",
+          "isSynonym": true,
+          "meaningBn": "সজাগ বা হুঁশিয়ার"
         },
         {
-          "word": "tenacious",
-          "isSynonym": false
+          "word": "Tenacious",
+          "isSynonym": false,
+          "meaningBn": "দৃঢ়প্রতিজ্ঞ বা নাছোড়বান্দা"
         },
         {
-          "word": "attentive",
-          "isSynonym": true
+          "word": "Attentive",
+          "isSynonym": true,
+          "meaningBn": "মনোযোগী বা সতর্ক"
         },
         {
-          "word": "lucid",
-          "isSynonym": false
+          "word": "Lucid",
+          "isSynonym": false,
+          "meaningBn": "স্বচ্ছ বা সহজবোধ্য"
         }
       ]
     }
@@ -71396,7 +71423,6 @@
         "Discrepancy",
         "Plethora"
       ],
-      "correctAnswer": "Vignette",
       "correctIndex": 0,
       "optionMeaningsBn": [
         "সংক্ষিপ্ত চিত্র বা খণ্ডচিত্র",
@@ -71411,28 +71437,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "sketch",
-          "isSynonym": true
+          "word": "Sketch",
+          "isSynonym": true,
+          "meaningBn": "সংক্ষিপ্ত চিত্র বা নকশা"
         },
         {
-          "word": "cadence",
-          "isSynonym": false
+          "word": "Cadence",
+          "isSynonym": false,
+          "meaningBn": "ছন্দ বা সুরের ওঠানামা"
         },
         {
-          "word": "scene",
-          "isSynonym": true
+          "word": "Scene",
+          "isSynonym": true,
+          "meaningBn": "দৃশ্য বা সংক্ষিপ্ত পর্ব"
         },
         {
-          "word": "tribute",
-          "isSynonym": false
+          "word": "Tribute",
+          "isSynonym": false,
+          "meaningBn": "শ্রদ্ধাঞ্জলি বা সম্মাননা"
         },
         {
-          "word": "cameo",
-          "isSynonym": true
+          "word": "Cameo",
+          "isSynonym": true,
+          "meaningBn": "সংক্ষিপ্ত অথচ স্মরণীয় দৃশ্য বা চরিত্র"
         },
         {
-          "word": "prowess",
-          "isSynonym": false
+          "word": "Prowess",
+          "isSynonym": false,
+          "meaningBn": "অসাধারণ দক্ষতা বা বীরত্ব"
         }
       ]
     }
@@ -71469,7 +71501,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "As the temperature plummeted below freezing, the engine coolant transformed into a _____ sludge that choked the car's radiator tubes.",
+      "sentenceWithBlank": "As the temperature plummeted below freezing, the engine coolant transformed into a(n) _____ sludge that choked the car's radiator tubes.",
       "options": [
         "Decorous",
         "Viscous",
@@ -71477,7 +71509,6 @@
         "Hoary",
         "Ephemeral"
       ],
-      "correctAnswer": "Viscous",
       "correctIndex": 1,
       "optionMeaningsBn": [
         "শালীন বা শোভন",
@@ -71492,28 +71523,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "sticky",
-          "isSynonym": true
+          "word": "Sticky",
+          "isSynonym": true,
+          "meaningBn": "আঠালো বা চটচটে"
         },
         {
-          "word": "drastic",
-          "isSynonym": false
+          "word": "Drastic",
+          "isSynonym": false,
+          "meaningBn": "কঠোর বা চরম"
         },
         {
-          "word": "thick",
-          "isSynonym": true
+          "word": "Thick",
+          "isSynonym": true,
+          "meaningBn": "ঘন বা পুরু"
         },
         {
-          "word": "placid",
-          "isSynonym": false
+          "word": "Placid",
+          "isSynonym": false,
+          "meaningBn": "শান্ত বা অচঞ্চল"
         },
         {
-          "word": "glutinous",
-          "isSynonym": true
+          "word": "Glutinous",
+          "isSynonym": true,
+          "meaningBn": "আঠার মতো ঘন ও চটচটে"
         },
         {
-          "word": "fervent",
-          "isSynonym": false
+          "word": "Fervent",
+          "isSynonym": false,
+          "meaningBn": "আন্তরিক বা তীব্র আবেগপূর্ণ"
         }
       ]
     }
@@ -71558,10 +71595,9 @@
         "Fraternal",
         "Replete"
       ],
-      "correctAnswer": "Vivacious",
       "correctIndex": 2,
       "optionMeaningsBn": [
-        "সংক্ষিপ্ত বা অপ্রশস্ত",
+        "সংক্ষিপ্ত বা স্বল্পকথায় রূঢ়",
         "কলহপ্রিয় বা ঝগড়াটে",
         "প্রাণবন্ত বা সদা প্রফুল্ল",
         "ভ্রাতৃসুলভ",
@@ -71573,28 +71609,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "lively",
-          "isSynonym": true
+          "word": "Lively",
+          "isSynonym": true,
+          "meaningBn": "প্রাণবন্ত বা সজীব"
         },
         {
-          "word": "candid",
-          "isSynonym": false
+          "word": "Candid",
+          "isSynonym": false,
+          "meaningBn": "খোলামেলা বা অকপট"
         },
         {
-          "word": "animated",
-          "isSynonym": true
+          "word": "Animated",
+          "isSynonym": true,
+          "meaningBn": "প্রাণোচ্ছল বা উদ্দীপ্ত"
         },
         {
-          "word": "tactful",
-          "isSynonym": false
+          "word": "Tactful",
+          "isSynonym": false,
+          "meaningBn": "কৌশলী বা বিচক্ষণ"
         },
         {
-          "word": "spirited",
-          "isSynonym": true
+          "word": "Spirited",
+          "isSynonym": true,
+          "meaningBn": "তেজস্বী বা চনমনে"
         },
         {
-          "word": "resolute",
-          "isSynonym": false
+          "word": "Resolute",
+          "isSynonym": false,
+          "meaningBn": "দৃঢ়প্রতিজ্ঞ বা অটল"
         }
       ]
     }
@@ -71623,7 +71665,7 @@
     "examples": [
       {
         "en": "Minimalist interior design and neutral color palettes are very much in vogue among modern architects.",
-        "bn": "আধুনিক স্থপতিদের মাঝে ভাবলেশহীন ন্যূনতম আসবাবের নকশা এবং অনুজ্জ্বল রঙের সংমিশ্রণ বর্তমানে অত্যন্ত জনপ্রিয় ও ফ্যাশনেবল।"
+        "bn": "আধুনিক স্থপতিদের মাঝে ছিমছাম মিনিমালিস্ট অভ্যন্তরীণ নকশা এবং হালকা নিরপেক্ষ রঙের সংমিশ্রণ বর্তমানে অত্যন্ত জনপ্রিয় ও ফ্যাশনেবল।"
       },
       {
         "en": "Bell-bottom trousers enjoyed a massive vogue during the 1970s before falling completely out of favor.",
@@ -71639,7 +71681,6 @@
         "Vogue",
         "Gore"
       ],
-      "correctAnswer": "Vogue",
       "correctIndex": 3,
       "optionMeaningsBn": [
         "পরিমাপক বা মাপকাঠি",
@@ -71654,28 +71695,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "fashion",
-          "isSynonym": true
+          "word": "Fashion",
+          "isSynonym": true,
+          "meaningBn": "ফ্যাশন বা চলতি রীতি"
         },
         {
-          "word": "plaudit",
-          "isSynonym": false
+          "word": "Plaudit",
+          "isSynonym": false,
+          "meaningBn": "করতালি বা প্রশংসাসূচক স্বীকৃতি"
         },
         {
-          "word": "trend",
-          "isSynonym": true
+          "word": "Trend",
+          "isSynonym": true,
+          "meaningBn": "প্রবণতা বা জনপ্রিয় ধারা"
         },
         {
-          "word": "tribute",
-          "isSynonym": false
+          "word": "Tribute",
+          "isSynonym": false,
+          "meaningBn": "শ্রদ্ধাঞ্জলি বা সম্মাননা"
         },
         {
-          "word": "craze",
-          "isSynonym": true
+          "word": "Craze",
+          "isSynonym": true,
+          "meaningBn": "সাময়িক ব্যাপক উন্মাদনা"
         },
         {
-          "word": "legacy",
-          "isSynonym": false
+          "word": "Legacy",
+          "isSynonym": false,
+          "meaningBn": "উত্তরাধিকার বা ঐতিহ্য"
         }
       ]
     }
@@ -71720,7 +71767,6 @@
         "Punctilious",
         "Voluminous"
       ],
-      "correctAnswer": "Voluminous",
       "correctIndex": 4,
       "optionMeaningsBn": [
         "কুখ্যাত বা চরম পাপিষ্ঠ",
@@ -71730,33 +71776,39 @@
         "বিশাল বা সুবিপুল আয়তনের"
       ],
       "explanationEn": "The sentence refers to submitting thousands of pages of records and emails in a major lawsuit. 'Voluminous' means of great size, extent, or volume. 'Nefarious' means wicked; 'felicitous' means apt and well-chosen; 'incorrigible' means incapable of being reformed; 'punctilious' means strictly attentive to detail.",
-      "sentenceTranslationBn": "প্রযুক্তি প্রতিষ্ঠানের বিরুদ্ধে তাদের বিশ্বাসভঙ্গবিরোধী অভিযোগ প্রমাণ করতে সরকারি আইনজীবীরা হাজার হাজার অভ্যন্তরীণ ইমেল ও আর্থিক বিবরণী সম্বলিত সুবিশাল নথিপত্র দাখিল করেছিলেন।"
+      "sentenceTranslationBn": "প্রযুক্তি প্রতিষ্ঠানের বিরুদ্ধে তাদের একচেটিয়া ব্যবসা-বিরোধী অভিযোগ প্রমাণ করতে সরকারি আইনজীবীরা হাজার হাজার অভ্যন্তরীণ ইমেল ও আর্থিক বিবরণী সম্বলিত সুবিশাল নথিপত্র দাখিল করেছিলেন।"
     },
     "multiSynonyms": {
       "options": [
         {
-          "word": "copious",
-          "isSynonym": true
+          "word": "Copious",
+          "isSynonym": true,
+          "meaningBn": "প্রচুর বা বিপুল পরিমাণ"
         },
         {
-          "word": "tenacious",
-          "isSynonym": false
+          "word": "Tenacious",
+          "isSynonym": false,
+          "meaningBn": "দৃঢ়প্রতিজ্ঞ বা নাছোড়বান্দা"
         },
         {
-          "word": "massive",
-          "isSynonym": true
+          "word": "Massive",
+          "isSynonym": true,
+          "meaningBn": "বিশাল বা প্রকাণ্ড"
         },
         {
-          "word": "resolute",
-          "isSynonym": false
+          "word": "Resolute",
+          "isSynonym": false,
+          "meaningBn": "দৃঢ়সংকল্প বা অটল"
         },
         {
-          "word": "capacious",
-          "isSynonym": true
+          "word": "Capacious",
+          "isSynonym": true,
+          "meaningBn": "সুপরিসর বা বৃহৎ ধারণক্ষমতাসম্পন্ন"
         },
         {
-          "word": "lucid",
-          "isSynonym": false
+          "word": "Lucid",
+          "isSynonym": false,
+          "meaningBn": "স্বচ্ছ বা সহজবোধ্য"
         }
       ]
     }
@@ -71801,7 +71853,6 @@
         "Farcical",
         "Pertinent"
       ],
-      "correctAnswer": "Voluptuous",
       "correctIndex": 0,
       "optionMeaningsBn": [
         "ইন্দ্রিয়সুখকর বা বিলাসবহুল",
@@ -71816,28 +71867,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "sensuous",
-          "isSynonym": true
+          "word": "Sensuous",
+          "isSynonym": true,
+          "meaningBn": "ইন্দ্রিয়সুখকর বা মোহনীয়"
         },
         {
-          "word": "placid",
-          "isSynonym": false
+          "word": "Placid",
+          "isSynonym": false,
+          "meaningBn": "শান্ত বা অচঞ্চল"
         },
         {
-          "word": "luxurious",
-          "isSynonym": true
+          "word": "Luxurious",
+          "isSynonym": true,
+          "meaningBn": "বিলাসবহুল বা ঐশ্বর্যময়"
         },
         {
-          "word": "resolute",
-          "isSynonym": false
+          "word": "Resolute",
+          "isSynonym": false,
+          "meaningBn": "দৃঢ়প্রতিজ্ঞ বা অটল"
         },
         {
-          "word": "hedonistic",
-          "isSynonym": true
+          "word": "Hedonistic",
+          "isSynonym": true,
+          "meaningBn": "ভোগবাদী বা সুখসন্ধানী"
         },
         {
-          "word": "candid",
-          "isSynonym": false
+          "word": "Candid",
+          "isSynonym": false,
+          "meaningBn": "খোলামেলা বা অকপট"
         }
       ]
     }
@@ -71874,7 +71931,7 @@
       }
     ],
     "sentenceCompletion": {
-      "sentenceWithBlank": "Known among librarians as a _____ consumer of historical fiction, David typically borrowed half a dozen thick novels each Friday and finished them all before Monday morning.",
+      "sentenceWithBlank": "Known among librarians as a(n) _____ consumer of historical fiction, David typically borrowed half a dozen thick novels each Friday and finished them all before Monday morning.",
       "options": [
         "Punctilious",
         "Voracious",
@@ -71882,7 +71939,6 @@
         "Innocuous",
         "Transient"
       ],
-      "correctAnswer": "Voracious",
       "correctIndex": 1,
       "optionMeaningsBn": [
         "খুঁতখুঁতে বা অতি শিষ্টাচারনিষ্ঠ",
@@ -71897,28 +71953,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "ravenous",
-          "isSynonym": true
+          "word": "Ravenous",
+          "isSynonym": true,
+          "meaningBn": "প্রচণ্ড ক্ষুধার্ত বা রাক্ষুসে"
         },
         {
-          "word": "decorous",
-          "isSynonym": false
+          "word": "Decorous",
+          "isSynonym": false,
+          "meaningBn": "শালীন বা মার্জিত"
         },
         {
-          "word": "insatiable",
-          "isSynonym": true
+          "word": "Insatiable",
+          "isSynonym": true,
+          "meaningBn": "অতৃপ্ত বা অসীম আকাঙ্ক্ষী"
         },
         {
-          "word": "tenacious",
-          "isSynonym": false
+          "word": "Tenacious",
+          "isSynonym": false,
+          "meaningBn": "দৃঢ়প্রতিজ্ঞ বা নাছোড়বান্দা"
         },
         {
-          "word": "gluttonous",
-          "isSynonym": true
+          "word": "Gluttonous",
+          "isSynonym": true,
+          "meaningBn": "পেটুক বা অতিভোজী"
         },
         {
-          "word": "pliant",
-          "isSynonym": false
+          "word": "Pliant",
+          "isSynonym": false,
+          "meaningBn": "নমনীয় বা সহজে বাঁকানো যায় এমন"
         }
       ]
     }
@@ -71963,7 +72025,6 @@
         "Amass",
         "Subside"
       ],
-      "correctAnswer": "Waft",
       "correctIndex": 2,
       "optionMeaningsBn": [
         "ব্যঙ্গ বা পরিহাস করা",
@@ -71978,28 +72039,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "drift",
-          "isSynonym": true
+          "word": "Drift",
+          "isSynonym": true,
+          "meaningBn": "ধীরে ভেসে চলা"
         },
         {
-          "word": "galvanize",
-          "isSynonym": false
+          "word": "Galvanize",
+          "isSynonym": false,
+          "meaningBn": "উদ্দীপ্ত বা সক্রিয় করা"
         },
         {
-          "word": "float",
-          "isSynonym": true
+          "word": "Float",
+          "isSynonym": true,
+          "meaningBn": "বাতাস বা জলে ভেসে থাকা"
         },
         {
-          "word": "reprove",
-          "isSynonym": false
+          "word": "Reprove",
+          "isSynonym": false,
+          "meaningBn": "তিরস্কার বা ভর্ৎসনা করা"
         },
         {
-          "word": "glide",
-          "isSynonym": true
+          "word": "Glide",
+          "isSynonym": true,
+          "meaningBn": "অনায়াসে ভেসে যাওয়া"
         },
         {
-          "word": "foster",
-          "isSynonym": false
+          "word": "Foster",
+          "isSynonym": false,
+          "meaningBn": "লালন বা উৎসাহিত করা"
         }
       ]
     }
@@ -72044,7 +72111,6 @@
         "Waive",
         "Comply"
       ],
-      "correctAnswer": "Waive",
       "correctIndex": 3,
       "optionMeaningsBn": [
         "চিত্রিত বা বর্ণনা করা",
@@ -72059,28 +72125,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "relinquish",
-          "isSynonym": true
+          "word": "Relinquish",
+          "isSynonym": true,
+          "meaningBn": "স্বেচ্ছায় ত্যাগ বা ছেড়ে দেওয়া"
         },
         {
-          "word": "dissemble",
-          "isSynonym": false
+          "word": "Dissemble",
+          "isSynonym": false,
+          "meaningBn": "আসল মনোভাব গোপন করা"
         },
         {
-          "word": "forgo",
-          "isSynonym": true
+          "word": "Forgo",
+          "isSynonym": true,
+          "meaningBn": "বর্জন বা পরিহার করা"
         },
         {
-          "word": "placate",
-          "isSynonym": false
+          "word": "Placate",
+          "isSynonym": false,
+          "meaningBn": "শান্ত বা তুষ্ট করা"
         },
         {
-          "word": "surrender",
-          "isSynonym": true
+          "word": "Surrender",
+          "isSynonym": true,
+          "meaningBn": "ছেড়ে দেওয়া বা সমর্পণ করা"
         },
         {
-          "word": "revere",
-          "isSynonym": false
+          "word": "Revere",
+          "isSynonym": false,
+          "meaningBn": "গভীর শ্রদ্ধা করা"
         }
       ]
     }
@@ -72095,7 +72167,7 @@
     "pronunciationEn": "WAYK",
     "pronunciationBn": "ওয়েইক",
     "meaningBn": "মৃতদেহের পাশে শেষকৃত্য-পূর্ব নৈশপ্রহরা; অথবা জাহাজের পেছনে সৃষ্ট জলতরঙ্গ বা পশ্চাৎগতি",
-    "meaningEn": "an all-night vigil kept over a dead body before it is buried; a track left by a moving vessel",
+    "meaningEn": "an all-night vigil kept over a dead body before it is buried; a track left by a moving vessel; the aftermath or consequence of an event",
     "synonyms": [
       "vigil",
       "aftermath",
@@ -72125,7 +72197,6 @@
         "Classic",
         "Wake"
       ],
-      "correctAnswer": "Wake",
       "correctIndex": 4,
       "optionMeaningsBn": [
         "গুপ্ত মিলন বা গোপন সাক্ষাৎ",
@@ -72140,28 +72211,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "vigil",
-          "isSynonym": true
+          "word": "Vigil",
+          "isSynonym": true,
+          "meaningBn": "নৈশপ্রহরা বা রাতজাগা প্রার্থনা"
         },
         {
-          "word": "facade",
-          "isSynonym": false
+          "word": "Facade",
+          "isSynonym": false,
+          "meaningBn": "বাহ্যিক রূপ বা মুখোশ"
         },
         {
-          "word": "aftermath",
-          "isSynonym": true
+          "word": "Aftermath",
+          "isSynonym": true,
+          "meaningBn": "পরবর্তী পরিণতি বা রেশ"
         },
         {
-          "word": "tribute",
-          "isSynonym": false
+          "word": "Tribute",
+          "isSynonym": false,
+          "meaningBn": "শ্রদ্ধাঞ্জলি বা সম্মাননা"
         },
         {
-          "word": "aftereffect",
-          "isSynonym": true
+          "word": "Aftereffect",
+          "isSynonym": true,
+          "meaningBn": "পশ্চাৎপ্রতিক্রিয়া বা পরবর্তী ফল"
         },
         {
-          "word": "mandate",
-          "isSynonym": false
+          "word": "Mandate",
+          "isSynonym": false,
+          "meaningBn": "কর্তৃত্বপূর্ণ আদেশ বা অনুমোদন"
         }
       ]
     }
@@ -72206,7 +72283,6 @@
         "Importune",
         "Galvanize"
       ],
-      "correctAnswer": "Wane",
       "correctIndex": 0,
       "optionMeaningsBn": [
         "হ্রাস পাওয়া বা ম্লান হওয়া",
@@ -72221,28 +72297,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "decline",
-          "isSynonym": true
+          "word": "Decline",
+          "isSynonym": true,
+          "meaningBn": "হ্রাস পাওয়া বা অবনতি ঘটা"
         },
         {
-          "word": "placate",
-          "isSynonym": false
+          "word": "Placate",
+          "isSynonym": false,
+          "meaningBn": "শান্ত বা তুষ্ট করা"
         },
         {
-          "word": "diminish",
-          "isSynonym": true
+          "word": "Diminish",
+          "isSynonym": true,
+          "meaningBn": "কমে যাওয়া বা ক্ষীণ হওয়া"
         },
         {
-          "word": "reprove",
-          "isSynonym": false
+          "word": "Reprove",
+          "isSynonym": false,
+          "meaningBn": "তিরস্কার বা ভর্ৎসনা করা"
         },
         {
-          "word": "dwindle",
-          "isSynonym": true
+          "word": "Dwindle",
+          "isSynonym": true,
+          "meaningBn": "ক্রমে হ্রাস পাওয়া বা শুকিয়ে যাওয়া"
         },
         {
-          "word": "foster",
-          "isSynonym": false
+          "word": "Foster",
+          "isSynonym": false,
+          "meaningBn": "লালন বা উৎসাহিত করা"
         }
       ]
     }
@@ -72287,7 +72369,6 @@
         "Implode",
         "Lavish"
       ],
-      "correctAnswer": "Warrant",
       "correctIndex": 1,
       "optionMeaningsBn": [
         "ম্লান বা আড়াল করা",
@@ -72302,28 +72383,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "justify",
-          "isSynonym": true
+          "word": "Justify",
+          "isSynonym": true,
+          "meaningBn": "ন্যায্যতা বা যৌক্তিকতা প্রমাণ করা"
         },
         {
-          "word": "dissemble",
-          "isSynonym": false
+          "word": "Dissemble",
+          "isSynonym": false,
+          "meaningBn": "আসল মনোভাব গোপন করা"
         },
         {
-          "word": "authorize",
-          "isSynonym": true
+          "word": "Authorize",
+          "isSynonym": true,
+          "meaningBn": "অনুমোদন বা কর্তৃত্ব দেওয়া"
         },
         {
-          "word": "placate",
-          "isSynonym": false
+          "word": "Placate",
+          "isSynonym": false,
+          "meaningBn": "শান্ত বা তুষ্ট করা"
         },
         {
-          "word": "sanction",
-          "isSynonym": true
+          "word": "Sanction",
+          "isSynonym": true,
+          "meaningBn": "অনুমতি বা আনুষ্ঠানিক সম্মতি দেওয়া"
         },
         {
-          "word": "revere",
-          "isSynonym": false
+          "word": "Revere",
+          "isSynonym": false,
+          "meaningBn": "গভীর শ্রদ্ধা করা"
         }
       ]
     }
@@ -72368,7 +72455,6 @@
         "Tenable",
         "Gregarious"
       ],
-      "correctAnswer": "Wary",
       "correctIndex": 2,
       "optionMeaningsBn": [
         "উসকানিমূলক বা উত্তেজনাপূর্ণ",
@@ -72383,28 +72469,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "cautious",
-          "isSynonym": true
+          "word": "Cautious",
+          "isSynonym": true,
+          "meaningBn": "সতর্ক বা সাবধানী"
         },
         {
-          "word": "lucid",
-          "isSynonym": false
+          "word": "Lucid",
+          "isSynonym": false,
+          "meaningBn": "স্বচ্ছ বা সহজবোধ্য"
         },
         {
-          "word": "chary",
-          "isSynonym": true
+          "word": "Chary",
+          "isSynonym": true,
+          "meaningBn": "হুঁশিয়ার বা সতর্ক"
         },
         {
-          "word": "placid",
-          "isSynonym": false
+          "word": "Placid",
+          "isSynonym": false,
+          "meaningBn": "শান্ত বা অচঞ্চল"
         },
         {
-          "word": "circumspect",
-          "isSynonym": true
+          "word": "Circumspect",
+          "isSynonym": true,
+          "meaningBn": "বিচক্ষণ ও সতর্ক"
         },
         {
-          "word": "dormant",
-          "isSynonym": false
+          "word": "Dormant",
+          "isSynonym": false,
+          "meaningBn": "সুপ্ত বা নিষ্ক্রিয়"
         }
       ]
     }
@@ -72437,7 +72529,7 @@
       },
       {
         "en": "Left in the dry pantry for months, the unpicked apples became completely wizened and inedible.",
-        "bn": "শুষ্ক ভাণ্ডারঘরে কয়েকমাস পড়ে থাকায় না খাওয়া আপেলগুলো সম্পূর্ণ শুকিয়ে কুঁচকে খাবার অনুপযোগী হয়ে গিয়েছিল।"
+        "bn": "শুষ্ক ভাণ্ডারঘরে কয়েকমাস পড়ে থাকায় গাছ থেকে না তোলা আপেলগুলো সম্পূর্ণ শুকিয়ে কুঁচকে খাবার অনুপযোগী হয়ে গিয়েছিল।"
       }
     ],
     "sentenceCompletion": {
@@ -72449,7 +72541,6 @@
         "Wizened",
         "Truant"
       ],
-      "correctAnswer": "Wizened",
       "correctIndex": 3,
       "optionMeaningsBn": [
         "ধর্মনিরপেক্ষ",
@@ -72464,28 +72555,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "withered",
-          "isSynonym": true
+          "word": "Withered",
+          "isSynonym": true,
+          "meaningBn": "শুকিয়ে যাওয়া বা ম্রিয়মাণ"
         },
         {
-          "word": "placid",
-          "isSynonym": false
+          "word": "Placid",
+          "isSynonym": false,
+          "meaningBn": "শান্ত বা অচঞ্চল"
         },
         {
-          "word": "shriveled",
-          "isSynonym": true
+          "word": "Shriveled",
+          "isSynonym": true,
+          "meaningBn": "কুঁচকানো বা শুষ্ক"
         },
         {
-          "word": "tenacious",
-          "isSynonym": false
+          "word": "Tenacious",
+          "isSynonym": false,
+          "meaningBn": "দৃঢ়প্রতিজ্ঞ বা নাছোড়বান্দা"
         },
         {
-          "word": "wrinkled",
-          "isSynonym": true
+          "word": "Wrinkled",
+          "isSynonym": true,
+          "meaningBn": "ভাঁজ পড়া বা বলিরেখাময়"
         },
         {
-          "word": "decorous",
-          "isSynonym": false
+          "word": "Decorous",
+          "isSynonym": false,
+          "meaningBn": "শালীন বা মার্জিত"
         }
       ]
     }
@@ -72530,7 +72627,6 @@
         "Zenith",
         "Woe"
       ],
-      "correctAnswer": "Woe",
       "correctIndex": 4,
       "optionMeaningsBn": [
         "ব্যঙ্গাত্মক অনুকরণ বা প্রহসন",
@@ -72545,28 +72641,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "anguish",
-          "isSynonym": true
+          "word": "Anguish",
+          "isSynonym": true,
+          "meaningBn": "তীব্র মানসিক যন্ত্রণা বা শোক"
         },
         {
-          "word": "prowess",
-          "isSynonym": false
+          "word": "Prowess",
+          "isSynonym": false,
+          "meaningBn": "অসাধারণ দক্ষতা বা বীরত্ব"
         },
         {
-          "word": "sorrow",
-          "isSynonym": true
+          "word": "Sorrow",
+          "isSynonym": true,
+          "meaningBn": "দুঃখ বা বিষাদ"
         },
         {
-          "word": "tribute",
-          "isSynonym": false
+          "word": "Tribute",
+          "isSynonym": false,
+          "meaningBn": "শ্রদ্ধাঞ্জলি বা সম্মাননা"
         },
         {
-          "word": "affliction",
-          "isSynonym": true
+          "word": "Affliction",
+          "isSynonym": true,
+          "meaningBn": "দুর্দশা বা চরম কষ্ট"
         },
         {
-          "word": "mandate",
-          "isSynonym": false
+          "word": "Mandate",
+          "isSynonym": false,
+          "meaningBn": "কর্তৃত্বপূর্ণ আদেশ বা অনুমোদন"
         }
       ]
     }
@@ -72611,7 +72713,6 @@
         "Solace",
         "Precedent"
       ],
-      "correctAnswer": "Wrath",
       "correctIndex": 0,
       "optionMeaningsBn": [
         "তীব্র ক্রোধ বা রোষ",
@@ -72626,28 +72727,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "rage",
-          "isSynonym": true
+          "word": "Rage",
+          "isSynonym": true,
+          "meaningBn": "প্রচণ্ড ক্রোধ বা উন্মত্ত রাগ"
         },
         {
-          "word": "cadence",
-          "isSynonym": false
+          "word": "Cadence",
+          "isSynonym": false,
+          "meaningBn": "ছন্দ বা সুরের ওঠানামা"
         },
         {
-          "word": "fury",
-          "isSynonym": true
+          "word": "Fury",
+          "isSynonym": true,
+          "meaningBn": "তীব্র রোষ বা ক্ষোভ"
         },
         {
-          "word": "tribute",
-          "isSynonym": false
+          "word": "Tribute",
+          "isSynonym": false,
+          "meaningBn": "শ্রদ্ধাঞ্জলি বা সম্মাননা"
         },
         {
-          "word": "ire",
-          "isSynonym": true
+          "word": "Ire",
+          "isSynonym": true,
+          "meaningBn": "ক্রোধ বা রাগ"
         },
         {
-          "word": "legacy",
-          "isSynonym": false
+          "word": "Legacy",
+          "isSynonym": false,
+          "meaningBn": "উত্তরাধিকার বা ঐতিহ্য"
         }
       ]
     }
@@ -72660,7 +72767,7 @@
     "word": "Zeitgeist",
     "partOfSpeech": "noun",
     "pronunciationEn": "TSYT-gyst",
-    "pronunciationBn": "জাইট-গাইস্ট",
+    "pronunciationBn": "ৎসাইট-গাইস্ট (বা জাইট-গাইস্ট)",
     "meaningBn": "যুগচেতনা, যুগধর্ম বা কালের প্রবহমান মানসিকতা",
     "meaningEn": "the mood or spirit of the times",
     "synonyms": [
@@ -72692,7 +72799,6 @@
         "Vagary",
         "Pandemic"
       ],
-      "correctAnswer": "Zeitgeist",
       "correctIndex": 1,
       "optionMeaningsBn": [
         "বিশ্বস্ত বন্ধু বা অন্তরঙ্গ সহচর",
@@ -72707,28 +72813,34 @@
     "multiSynonyms": {
       "options": [
         {
-          "word": "ethos",
-          "isSynonym": true
+          "word": "Ethos",
+          "isSynonym": true,
+          "meaningBn": "কোনো যুগের মূল চেতনা বা আদর্শ"
         },
         {
-          "word": "prowess",
-          "isSynonym": false
+          "word": "Prowess",
+          "isSynonym": false,
+          "meaningBn": "অসাধারণ দক্ষতা বা বীরত্ব"
         },
         {
-          "word": "climate",
-          "isSynonym": true
+          "word": "Climate",
+          "isSynonym": true,
+          "meaningBn": "সামগ্রিক পরিবেশ বা মনোভাব"
         },
         {
-          "word": "facade",
-          "isSynonym": false
+          "word": "Facade",
+          "isSynonym": false,
+          "meaningBn": "বাহ্যিক রূপ বা মুখোশ"
         },
         {
-          "word": "spirit",
-          "isSynonym": true
+          "word": "Spirit",
+          "isSynonym": true,
+          "meaningBn": "মূল ভাব বা যুগচেতনা"
         },
         {
-          "word": "mandate",
-          "isSynonym": false
+          "word": "Mandate",
+          "isSynonym": false,
+          "meaningBn": "কর্তৃত্বপূর্ণ আদেশ বা অনুমোদন"
         }
       ]
     }
@@ -72741,7 +72853,7 @@
     "word": "Zenith",
     "partOfSpeech": "noun",
     "pronunciationEn": "ZEE-nith",
-    "pronunciationBn": "যে-নিথ",
+    "pronunciationBn": "জি-নিথ",
     "meaningBn": "শীর্ষবিন্দু, চরম শিখর বা সর্বোচ্চ সাফল্য",
     "meaningEn": "highest point; peak; pinnacle",
     "synonyms": [
@@ -72773,7 +72885,6 @@
         "Nocturne",
         "Vale"
       ],
-      "correctAnswer": "Zenith",
       "correctIndex": 2,
       "optionMeaningsBn": [
         "মৃদুমন্দ বাতাস",
@@ -72782,34 +72893,40 @@
         "নৈশসঙ্গীত বা রজনীর সুর",
         "উপত্যকা"
       ],
-      "explanationEn": "The sentence describes an entrepreneur achieving the highest point of career success as president and founder of a dominant company. 'Zenith' means the highest point reached by a celestial or other object, or the time at which something is most powerful or successful. 'Zephyr' means a gentle breeze; 'plethora' means an excess; 'nocturne' means a nighttime musical piece; 'vale' means a valley.",
+      "explanationEn": "The sentence describes an entrepreneur achieving the highest point of career success when his startup becomes the nation's leading software corporation. 'Zenith' means the highest point reached by a celestial or other object, or the time at which something is most powerful or successful. 'Zephyr' means a gentle breeze; 'plethora' means an excess; 'nocturne' means a nighttime musical piece; 'vale' means a valley.",
       "sentenceTranslationBn": "তিনি তাঁর উদ্যোক্তা জীবনের অবিসংবাদিত চরম শিখরে পৌঁছেছিলেন ত্রিশের কোঠার শুরুতেই, যখন তাঁর প্রতিষ্ঠিত নতুন কোম্পানিটি দেশের শীর্ষস্থানীয় সফটওয়্যার প্রতিষ্ঠানে পরিণত হয়।"
     },
     "multiSynonyms": {
       "options": [
         {
-          "word": "peak",
-          "isSynonym": true
+          "word": "Peak",
+          "isSynonym": true,
+          "meaningBn": "শিখর বা সর্বোচ্চ চূড়া"
         },
         {
-          "word": "cadence",
-          "isSynonym": false
+          "word": "Cadence",
+          "isSynonym": false,
+          "meaningBn": "ছন্দ বা সুরের ওঠানামা"
         },
         {
-          "word": "pinnacle",
-          "isSynonym": true
+          "word": "Pinnacle",
+          "isSynonym": true,
+          "meaningBn": "শীর্ষবিন্দু বা চরম উচ্চতা"
         },
         {
-          "word": "tribute",
-          "isSynonym": false
+          "word": "Tribute",
+          "isSynonym": false,
+          "meaningBn": "শ্রদ্ধাঞ্জলি বা সম্মাননা"
         },
         {
-          "word": "culmination",
-          "isSynonym": true
+          "word": "Culmination",
+          "isSynonym": true,
+          "meaningBn": "চূড়ান্ত পরিণতি বা পরাকাষ্ঠা"
         },
         {
-          "word": "mandate",
-          "isSynonym": false
+          "word": "Mandate",
+          "isSynonym": false,
+          "meaningBn": "কর্তৃত্বপূর্ণ আদেশ বা অনুমোদন"
         }
       ]
     }

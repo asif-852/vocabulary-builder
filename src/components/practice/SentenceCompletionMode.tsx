@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { SentenceCompletionQuestion, VocabWord, VocabSourceId } from '../../data/vocabSchema';
 import { getWordSentenceQuestions, isGroupVerbSource, isOneWordSource, isPrepositionSource } from '../../data/catalog';
 import { useSetWords } from '../../hooks/useSetWords';
+import { usePracticeKeyboard } from '../../hooks/usePracticeKeyboard';
 import type { FavouritesApi } from '../../hooks/useFavourites';
 import { DataLoadState } from '../DataLoadState';
 import { MissedWordsPanel } from './MissedWordsPanel';
@@ -58,7 +59,7 @@ export const SentenceCompletionMode: React.FC<SentenceCompletionModeProps> = ({
     return (
       <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
         <p style={{ color: 'var(--text-secondary)', marginBottom: '12px' }}>No words in this set.</p>
-        <button onClick={onBackToHub} className="pill-button">{fullBackLabel}</button>
+        <button type="button" onClick={onBackToHub} className="pill-button">{fullBackLabel}</button>
       </div>
     );
   }
@@ -128,12 +129,11 @@ const SentenceCompletionContent: React.FC<{
   const sc = currentItem ? currentItem.sc : null;
   const currentState = answers[currentIndex] || { selectedIndex: null, isAnswered: false, isCorrect: false };
 
-  const totalAnswered = Object.values(answers).filter(a => a.isAnswered).length;
   const totalCorrect = Object.values(answers).filter(a => a.isCorrect).length;
   const isComplete = currentIndex >= questions.length;
 
   const handleSelectOption = (optIndex: number) => {
-    if (!sc || currentState.isAnswered) return;
+    if (!sc || currentState.isAnswered || optIndex >= sc.options.length) return;
 
     const isCorrect = optIndex === sc.correctIndex;
     setAnswers(prev => ({
@@ -159,6 +159,15 @@ const SentenceCompletionContent: React.FC<{
       setCurrentIndex(prev => prev - 1);
     }
   };
+
+  usePracticeKeyboard({
+    enabled: !isComplete && Boolean(sc),
+    optionCount: !isComplete && sc ? sc.options.length : 0,
+    onSelect: handleSelectOption,
+    canAdvance: currentState.isAnswered,
+    onNext: handleNext,
+    onPrev: handlePrev
+  });
 
   const handleRetry = () => {
     setAnswers({});
@@ -203,6 +212,7 @@ const SentenceCompletionContent: React.FC<{
 
           <div className="practice-summary-actions">
             <button
+              type="button"
               onClick={handleRetry}
               className="pill-button"
               style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -211,6 +221,7 @@ const SentenceCompletionContent: React.FC<{
               <span>Retry this set</span>
             </button>
             <button
+              type="button"
               onClick={onBackToHub}
               className="pill-button active"
               style={{ backgroundColor: 'var(--practice-accent)', borderColor: 'var(--practice-accent)' }}
@@ -235,14 +246,16 @@ const SentenceCompletionContent: React.FC<{
     return null;
   }
 
+  const optionCount = sc.options.length;
   const letters = ['A', 'B', 'C', 'D', 'E'];
-  const correctLetter = letters[sc.correctIndex];
+  const lastLetter = letters[optionCount - 1] ?? String.fromCharCode(64 + optionCount);
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', maxWidth: '720px', margin: '0 auto', width: '100%' }}>
       {/* Top Bar */}
       <div className="practice-top-bar">
         <button
+          type="button"
           onClick={onBackToHub}
           className="pill-button practice-top-back"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -313,7 +326,18 @@ const SentenceCompletionContent: React.FC<{
             return (
               <div
                 key={optIdx}
+                className="practice-option"
+                role="button"
+                tabIndex={currentState.isAnswered ? -1 : 0}
+                aria-disabled={currentState.isAnswered}
+                aria-label={`Option ${letters[optIdx]}: ${opt}`}
                 onClick={() => handleSelectOption(optIdx)}
+                onKeyDown={e => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    if (!currentState.isAnswered) handleSelectOption(optIdx);
+                  }
+                }}
                 style={{
                   backgroundColor: bg,
                   border: `1.5px solid ${borderColor}`,
@@ -375,7 +399,7 @@ const SentenceCompletionContent: React.FC<{
 
         {/* 6.3 Post-Answer Explanation Box */}
         {currentState.isAnswered && (
-          <div style={{
+          <div aria-live="polite" style={{
             backgroundColor: '#f8fafc',
             border: '1px solid #cbd5e1',
             borderRadius: 'var(--radius-md)',
@@ -451,6 +475,7 @@ const SentenceCompletionContent: React.FC<{
       {/* Bottom Nav */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <button
+          type="button"
           onClick={handlePrev}
           disabled={currentIndex === 0}
           className="pill-button"
@@ -461,6 +486,7 @@ const SentenceCompletionContent: React.FC<{
         </button>
 
         <button
+          type="button"
           onClick={handleNext}
           className="pill-button active"
           style={{ backgroundColor: 'var(--practice-accent)', borderColor: 'var(--practice-accent)' }}
@@ -468,6 +494,10 @@ const SentenceCompletionContent: React.FC<{
           <span>{currentIndex === questions.length - 1 ? 'Finish Drill' : 'Next'}</span>
           <ArrowRight size={16} />
         </button>
+      </div>
+
+      <div className="practice-kbd-hint">
+        {`Keys: 1-${optionCount} or A-${lastLetter} to answer · Enter or → for next`}
       </div>
     </div>
   );

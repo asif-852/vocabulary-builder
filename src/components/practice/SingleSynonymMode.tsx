@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { VocabWord, VocabSourceId } from '../../data/vocabSchema';
 import { getSingleSynonymQuestion } from '../../data/index';
 import { useSetWords } from '../../hooks/useSetWords';
+import { usePracticeKeyboard } from '../../hooks/usePracticeKeyboard';
 import type { FavouritesApi } from '../../hooks/useFavourites';
 import { DataLoadState } from '../DataLoadState';
 import { MissedWordsPanel } from './MissedWordsPanel';
@@ -54,7 +55,7 @@ export const SingleSynonymMode: React.FC<SingleSynonymModeProps> = ({
     return (
       <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center', padding: '32px 16px' }}>
         <p style={{ color: 'var(--text-secondary)', marginBottom: '12px' }}>No words in this set.</p>
-        <button onClick={onBackToHub} className="pill-button">Back to Practice Modes</button>
+        <button type="button" onClick={onBackToHub} className="pill-button">Back to Practice Modes</button>
       </div>
     );
   }
@@ -90,14 +91,15 @@ const SingleSynonymContent: React.FC<{
   const currentQ = questions[currentIndex];
   const currentState = answers[currentIndex] || { selectedIndex: null, isAnswered: false, isCorrect: false };
 
-  const totalAnswered = Object.values(answers).filter(a => a.isAnswered).length;
   const totalCorrect = Object.values(answers).filter(a => a.isCorrect).length;
   const isComplete = currentIndex >= questions.length;
 
   const handleSelectOption = (optIndex: number) => {
-    if (currentState.isAnswered) return;
+    if (!currentQ || currentState.isAnswered) return;
+    const opt = currentQ.qData.options[optIndex];
+    if (!opt) return;
 
-    const isCorrect = currentQ.qData.options[optIndex].isCorrect;
+    const isCorrect = opt.isCorrect;
     setAnswers(prev => ({
       ...prev,
       [currentIndex]: {
@@ -121,6 +123,15 @@ const SingleSynonymContent: React.FC<{
       setCurrentIndex(prev => prev - 1);
     }
   };
+
+  usePracticeKeyboard({
+    enabled: !isComplete,
+    optionCount: !isComplete && currentQ ? currentQ.qData.options.length : 0,
+    onSelect: handleSelectOption,
+    canAdvance: currentState.isAnswered,
+    onNext: handleNext,
+    onPrev: handlePrev
+  });
 
   const handleRetry = () => {
     setAnswers({});
@@ -160,6 +171,7 @@ const SingleSynonymContent: React.FC<{
 
           <div className="practice-summary-actions">
             <button
+              type="button"
               onClick={handleRetry}
               className="pill-button"
               style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -168,6 +180,7 @@ const SingleSynonymContent: React.FC<{
               <span>Retry this set</span>
             </button>
             <button
+              type="button"
               onClick={onBackToHub}
               className="pill-button active"
               style={{ backgroundColor: 'var(--practice-accent)', borderColor: 'var(--practice-accent)' }}
@@ -182,13 +195,16 @@ const SingleSynonymContent: React.FC<{
     );
   }
 
+  const optionCount = currentQ.qData.options.length;
   const letters = ['A', 'B', 'C', 'D'];
+  const lastLetter = letters[optionCount - 1] ?? String.fromCharCode(64 + optionCount);
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', maxWidth: '720px', margin: '0 auto', width: '100%' }}>
       {/* Top Bar */}
       <div className="practice-top-bar">
         <button
+          type="button"
           onClick={onBackToHub}
           className="pill-button practice-top-back"
           style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
@@ -230,7 +246,7 @@ const SingleSynonymContent: React.FC<{
               )}
             </div>
             {currentState.isAnswered && currentQ.targetWord.meaningBn && (
-              <span className="bangla-text" style={{ fontSize: '1.1rem', color: '#15803d', fontWeight: 600 }}>
+              <span className="bangla-text" style={{ fontSize: '1.1rem', color: 'var(--text-primary)', fontWeight: 600 }}>
                 ({currentQ.targetWord.meaningBn})
               </span>
             )}
@@ -261,7 +277,18 @@ const SingleSynonymContent: React.FC<{
             return (
               <div
                 key={optIdx}
+                className="practice-option"
+                role="button"
+                tabIndex={currentState.isAnswered ? -1 : 0}
+                aria-disabled={currentState.isAnswered}
+                aria-label={`Option ${letters[optIdx]}: ${opt.word}`}
                 onClick={() => handleSelectOption(optIdx)}
+                onKeyDown={e => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    if (!currentState.isAnswered) handleSelectOption(optIdx);
+                  }
+                }}
                 style={{
                   backgroundColor: bg,
                   border: `1.5px solid ${borderColor}`,
@@ -306,7 +333,7 @@ const SingleSynonymContent: React.FC<{
 
         {/* Post-Answer Explanation Box */}
         {currentState.isAnswered && (
-          <div style={{
+          <div aria-live="polite" style={{
             backgroundColor: '#f8fafc',
             border: '1px solid #cbd5e1',
             borderRadius: 'var(--radius-md)',
@@ -333,8 +360,8 @@ const SingleSynonymContent: React.FC<{
               <strong>{currentQ.targetWord.word}</strong> means: {currentQ.targetWord.meaningEn}
             </div>
             <div style={{ fontSize: '0.9rem', color: '#334155' }}>
-              <span className="bangla-text"><strong>বাংলা অর্থ:</strong> {currentQ.targetWord.meaningBn} | <strong>সমার্থক শব্দ:</strong> </span>
-              <span style={{ color: '#15803d', fontWeight: 600 }}>
+              <span className="bangla-text"><strong>সমার্থক শব্দ:</strong> </span>
+              <span style={{ color: '#1e293b', fontWeight: 400 }}>
                 {currentQ.targetWord.synonyms.length > 0 ? currentQ.targetWord.synonyms.join(', ') : currentQ.qData.correctSynonym}
               </span>
             </div>
@@ -345,6 +372,7 @@ const SingleSynonymContent: React.FC<{
       {/* Bottom Nav */}
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
         <button
+          type="button"
           onClick={handlePrev}
           disabled={currentIndex === 0}
           className="pill-button"
@@ -355,6 +383,7 @@ const SingleSynonymContent: React.FC<{
         </button>
 
         <button
+          type="button"
           onClick={handleNext}
           className="pill-button active"
           style={{ backgroundColor: 'var(--practice-accent)', borderColor: 'var(--practice-accent)' }}
@@ -362,6 +391,10 @@ const SingleSynonymContent: React.FC<{
           <span>{currentIndex === questions.length - 1 ? 'Finish Drill' : 'Next'}</span>
           <ArrowRight size={16} />
         </button>
+      </div>
+
+      <div className="practice-kbd-hint">
+        {`Keys: 1-${optionCount} or A-${lastLetter} to answer · Enter or → for next`}
       </div>
     </div>
   );
