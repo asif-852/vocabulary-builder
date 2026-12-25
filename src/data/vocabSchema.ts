@@ -96,6 +96,12 @@ export interface MultiSynonymData {
   options: MultiSynonymOption[];
 }
 
+export interface SingleChoiceLexicalQuestion {
+  options: [string, string, string, string];
+  correctIndex: number;
+  optionMeaningsBn?: [string, string, string, string];
+}
+
 export interface VocabWord {
   id: string;                 // e.g., "gre333-006", "idioms-0001", "foreign-001", "prepositions-0001", "groupverbs-0001", "oneword-0001"
   source: VocabSourceId;      // "gre333" | "wordsmart1" | "wordsmart2" | "idioms" | "foreign" | "prepositions" | "groupverbs" | "oneword"
@@ -131,6 +137,8 @@ export interface VocabWord {
   sentenceCompletion?: SentenceCompletionQuestion; // Sentence completion question (vocab books, prepositions & groupverbs)
   sentenceCompletions?: SentenceCompletionQuestion[]; // One question per sense for multi-meaning group verbs
   multiSynonyms?: MultiSynonymData; // High-caliber multi-synonym question options (vocab books)
+  singleSynonymQuestion?: SingleChoiceLexicalQuestion; // Curated single-synonym MCQ (vocab books)
+  singleAntonymQuestion?: SingleChoiceLexicalQuestion; // Curated single-antonym MCQ (vocab books)
   confusablePair?: ConfusablePairData; // Twin confusable Bengali pair data
   antonymPair?: AntonymPairData; // Aligned Bengali antonym pair data
   synonymGroup?: SynonymGroupData; // Single-headword Bengali synonym chip cloud data

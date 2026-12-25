@@ -246,7 +246,7 @@ const SingleSynonymContent: React.FC<{
               )}
             </div>
             {currentState.isAnswered && currentQ.targetWord.meaningBn && (
-              <span className="bangla-text" style={{ fontSize: '1.1rem', color: 'var(--text-primary)', fontWeight: 600 }}>
+              <span className="bangla-text" style={{ fontSize: '1.1rem', color: 'var(--text-primary)', fontWeight: 400 }}>
                 ({currentQ.targetWord.meaningBn})
               </span>
             )}

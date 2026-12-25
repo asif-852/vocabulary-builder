@@ -465,6 +465,19 @@ export function getMeaningDistractors(targetWord: VocabWord, count = 3): VocabWo
 
 const capitalizeWord = (s: string) => s ? s.charAt(0).toUpperCase() + s.slice(1).toLowerCase() : s;
 
+function isValidCuratedSingleChoice(
+  curated: VocabWord['singleSynonymQuestion']
+): curated is NonNullable<VocabWord['singleSynonymQuestion']> {
+  return Boolean(
+    curated &&
+    Array.isArray(curated.options) &&
+    curated.options.length === 4 &&
+    Number.isInteger(curated.correctIndex) &&
+    curated.correctIndex >= 0 &&
+    curated.correctIndex < 4
+  );
+}
+
 /**
  * Returns single synonym options (1 correct + 3 same-POS distractors, including traps)
  */
@@ -472,6 +485,18 @@ export function getSingleSynonymQuestion(targetWord: VocabWord): {
   correctSynonym: string;
   options: { word: string; meaningBn: string; isCorrect: boolean }[];
 } {
+  const curated = targetWord.singleSynonymQuestion;
+  if (isValidCuratedSingleChoice(curated)) {
+    return {
+      correctSynonym: curated.options[curated.correctIndex],
+      options: curated.options.map((word, idx) => ({
+        word,
+        meaningBn: curated.optionMeaningsBn?.[idx] ?? '',
+        isCorrect: idx === curated.correctIndex
+      }))
+    };
+  }
+
   const corpus = getSourceWords(targetWord.source);
   const correctSynonym = targetWord.synonyms.length > 0
     ? capitalizeWord(targetWord.synonyms[0])
@@ -570,6 +595,18 @@ export function getSingleAntonymQuestion(targetWord: VocabWord): {
   correctAntonym: string;
   options: { word: string; meaningBn: string; isCorrect: boolean }[];
 } {
+  const curated = targetWord.singleAntonymQuestion;
+  if (isValidCuratedSingleChoice(curated)) {
+    return {
+      correctAntonym: curated.options[curated.correctIndex],
+      options: curated.options.map((word, idx) => ({
+        word,
+        meaningBn: curated.optionMeaningsBn?.[idx] ?? '',
+        isCorrect: idx === curated.correctIndex
+      }))
+    };
+  }
+
   const corpus = getSourceWords(targetWord.source);
   const targetAnts = targetWord.antonyms ?? [];
   const correctAntonym = targetAnts.length > 0

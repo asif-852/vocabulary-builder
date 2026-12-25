@@ -281,7 +281,7 @@ const FindMeaningContent: React.FC<{
               )}
             </div>
             {currentState.isAnswered && currentQ.targetWord.meaningBn && (
-              <span className="bangla-text" style={{ fontSize: '1.1rem', color: '#15803d', fontWeight: 600 }}>
+              <span className="bangla-text" style={{ fontSize: '1.1rem', color: '#15803d', fontWeight: 400 }}>
                 ({currentQ.targetWord.meaningBn})
               </span>
             )}

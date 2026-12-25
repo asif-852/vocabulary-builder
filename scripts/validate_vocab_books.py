@@ -45,6 +45,12 @@ from pathlib import Path
 from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
+SCRIPT_DIR = Path(__file__).resolve().parent
+if str(SCRIPT_DIR) not in sys.path:
+    sys.path.insert(0, str(SCRIPT_DIR))
+
+from apply_f1_curation import DUAL_POS_ALLOWLIST
+
 DATA_DIR = REPO_ROOT / "src" / "data"
 DEFAULT_REPORT_DIR = Path(
     r"C:\Users\asifa\.gemini\antigravity-cli\brain\e23e5a16-3e66-470c-97ed-09345ea99a96\scratch"
@@ -91,8 +97,14 @@ REQUIRED_ENTRY_KEYS = {
     "sentenceCompletion",
     "multiSynonyms",
 }
-OPTIONAL_ENTRY_KEYS = {"isContronym", "contronymNote"}
+OPTIONAL_ENTRY_KEYS = {
+    "isContronym",
+    "contronymNote",
+    "singleSynonymQuestion",
+    "singleAntonymQuestion",
+}
 ALLOWED_ENTRY_KEYS = REQUIRED_ENTRY_KEYS | OPTIONAL_ENTRY_KEYS
+ALLOWED_SINGLE_CHOICE_KEYS = {"options", "correctIndex", "optionMeaningsBn"}
 
 REQUIRED_SC_KEYS = {
     "sentenceWithBlank",
@@ -585,10 +597,45 @@ def get_meaning_distractors(
     return selected, used_cross_corpus
 
 
+def _is_valid_curated_single_choice(curated: Any) -> bool:
+    if not isinstance(curated, dict):
+        return False
+    opts = curated.get("options")
+    cidx = curated.get("correctIndex")
+    return (
+        isinstance(opts, list)
+        and len(opts) == 4
+        and type(cidx) is int
+        and 0 <= cidx < 4
+    )
+
+
 def get_single_synonym_question(
     target_word: dict[str, Any],
     sources_by_id: dict[str, list[dict[str, Any]]],
 ) -> dict[str, Any]:
+    curated = target_word.get("singleSynonymQuestion")
+    if _is_valid_curated_single_choice(curated):
+        opts = curated["options"]
+        cidx = curated["correctIndex"]
+        meanings = curated.get("optionMeaningsBn")
+        return {
+            "correctSynonym": opts[cidx],
+            "options": [
+                {
+                    "word": w,
+                    "meaningBn": meanings[i] if isinstance(meanings, list) and i < len(meanings) else "",
+                    "isCorrect": i == cidx,
+                    "isTrap": False,
+                }
+                for i, w in enumerate(opts)
+            ],
+            "trapWord": None,
+            "trapFoundInCorpus": True,
+            "usedAdverbPool": False,
+            "isCurated": True,
+        }
+
     corpus = sources_by_id[target_word["source"]]
     syns = target_word.get("synonyms", [])
     ants = target_word.get("antonyms", [])
@@ -673,6 +720,7 @@ def get_single_synonym_question(
         "trapWord": trap_word,
         "trapFoundInCorpus": trap_found_in_corpus,
         "usedAdverbPool": used_adverb_pool,
+        "isCurated": False,
     }
 
 
@@ -680,6 +728,29 @@ def get_single_antonym_question(
     target_word: dict[str, Any],
     sources_by_id: dict[str, list[dict[str, Any]]],
 ) -> dict[str, Any]:
+    curated = target_word.get("singleAntonymQuestion")
+    if _is_valid_curated_single_choice(curated):
+        opts = curated["options"]
+        cidx = curated["correctIndex"]
+        meanings = curated.get("optionMeaningsBn")
+        return {
+            "correctAntonym": opts[cidx],
+            "correctFoundInCorpus": True,
+            "options": [
+                {
+                    "word": w,
+                    "meaningBn": meanings[i] if isinstance(meanings, list) and i < len(meanings) else "",
+                    "isCorrect": i == cidx,
+                    "isTrap": False,
+                }
+                for i, w in enumerate(opts)
+            ],
+            "trapWord": None,
+            "trapFoundInCorpus": True,
+            "usedAdverbPool": False,
+            "isCurated": True,
+        }
+
     corpus = sources_by_id[target_word["source"]]
     syns = target_word.get("synonyms", [])
     ants = target_word.get("antonyms", [])
@@ -1101,7 +1172,8 @@ def check_common_text(
 # Main validation pipeline
 # ---------------------------------------------------------------------------
 
-def validate_all(report_dir: Path) -> int:
+def validate_all(report_dir: Path, strict_f4_sources: set[str] | None = None) -> int:
+    strict_f4 = strict_f4_sources or set()
     collector = Collector()
     sources_by_id: dict[str, list[dict[str, Any]]] = {}
     all_words: list[dict[str, Any]] = []
@@ -1137,15 +1209,32 @@ def validate_all(report_dir: Path) -> int:
     ant_usage_count: Counter[str] = Counter()
     syn_usage_entries: dict[str, list[str]] = defaultdict(list)
 
+    # POS-aware maps for F1 curated singleSynonymQuestion / singleAntonymQuestion validation
+    f1_fwd_syns: dict[tuple[str, str], set[str]] = defaultdict(set)
+    f1_fwd_multi_syns: dict[tuple[str, str], set[str]] = defaultdict(set)
+    f1_fwd_ants: dict[tuple[str, str], set[str]] = defaultdict(set)
+    f1_rev_syns: dict[tuple[str, str], set[str]] = defaultdict(set)
+    f1_rev_multi_syns: dict[tuple[str, str], set[str]] = defaultdict(set)
+    f1_rev_ants: dict[tuple[str, str], set[str]] = defaultdict(set)
+    f1_global_hw: set[str] = set()
+    f1_source_hw: dict[str, set[str]] = defaultdict(set)
+    f1_headword_pos: dict[str, set[str]] = defaultdict(set)
+
     for source_id, entries in sources_by_id.items():
         for w in entries:
             if not isinstance(w, dict):
                 continue
             wl = str(w.get("word", "")).lower().strip()
+            pos_l = str(w.get("partOfSpeech", "")).lower().strip()
+            is_contra = bool(w.get("isContronym"))
             eid = str(w.get("id", "?"))
             if wl:
                 headwords_by_source[source_id][wl].append(w)
                 headwords_global[wl].append(w)
+                f1_global_hw.add(wl)
+                f1_source_hw[source_id].add(wl)
+                if pos_l:
+                    f1_headword_pos[wl].add(pos_l)
             for s in w.get("synonyms", []) if isinstance(w.get("synonyms"), list) else []:
                 if isinstance(s, str):
                     sl = s.lower().strip()
@@ -1154,6 +1243,10 @@ def validate_all(report_dir: Path) -> int:
                         corp_direct_syns[sl].add(wl)
                         syn_usage_count[sl] += 1
                         syn_usage_entries[sl].append(eid)
+                        if pos_l:
+                            f1_fwd_syns[(wl, pos_l)].add(sl)
+                            if not is_contra:
+                                f1_rev_syns[(sl, pos_l)].add(wl)
             for a in w.get("antonyms", []) if isinstance(w.get("antonyms"), list) else []:
                 if isinstance(a, str):
                     al = a.lower().strip()
@@ -1161,6 +1254,10 @@ def validate_all(report_dir: Path) -> int:
                         corp_direct_ants[wl].add(al)
                         corp_direct_ants[al].add(wl)
                         ant_usage_count[al] += 1
+                        if pos_l:
+                            f1_fwd_ants[(wl, pos_l)].add(al)
+                            if not is_contra:
+                                f1_rev_ants[(al, pos_l)].add(wl)
             ms = w.get("multiSynonyms")
             if isinstance(ms, dict) and isinstance(ms.get("options"), list):
                 for opt in ms["options"]:
@@ -1170,8 +1267,24 @@ def validate_all(report_dir: Path) -> int:
                             if opt["isSynonym"]:
                                 corp_multi_syns[wl].add(ol)
                                 corp_multi_syns[ol].add(wl)
+                                if pos_l:
+                                    f1_fwd_multi_syns[(wl, pos_l)].add(ol)
+                                    if not is_contra:
+                                        f1_rev_multi_syns[(ol, pos_l)].add(wl)
                             else:
                                 corp_multi_non_syns[wl].add(ol)
+
+    def f1_same_pos_syns(wl: str, pos_l: str) -> set[str]:
+        k = (wl, pos_l)
+        out = f1_fwd_syns[k] | f1_fwd_multi_syns[k] | f1_rev_syns[k] | f1_rev_multi_syns[k]
+        out.discard(wl)
+        return out
+
+    def f1_same_pos_ants(wl: str, pos_l: str) -> set[str]:
+        k = (wl, pos_l)
+        out = f1_fwd_ants[k] | f1_rev_ants[k]
+        out.discard(wl)
+        return out
 
     # Report per-source stats containers
     source_summaries: dict[str, dict[str, Any]] = {}
@@ -1192,6 +1305,50 @@ def validate_all(report_dir: Path) -> int:
         multi_true_not_in_syns = 0
         multi_true_total = 0
         contronyms: list[str] = []
+
+        # F4 multiSynonyms trackers
+        f4_true_slots = 0
+        f4_dist_slots = 0
+        f4_true_same_init = 0
+        f4_dist_same_init = 0
+        f4_true_same_lib = 0
+        f4_dist_same_lib = 0
+        f4_true_all_corp = 0
+        f4_dist_all_corp = 0
+        f4_dist_freq: Counter[str] = Counter()
+        f4_dist_entries: dict[str, list[str]] = defaultdict(list)
+
+        # F1 curated singleSynonymQuestion / singleAntonymQuestion trackers
+        f1_stats: dict[str, dict[str, Any]] = {
+            "syn": {
+                "count": 0,
+                "non_contra": 0,
+                "traps": 0,
+                "same_initial": 0,
+                "dist_slots": 0,
+                "corr_global_hw": 0,
+                "corr_same_hw": 0,
+                "dist_global_hw": 0,
+                "dist_same_hw": 0,
+                "dist_freq": Counter(),
+                "correct_idx": Counter(),
+                "set_correct_idx": defaultdict(Counter),
+            },
+            "ant": {
+                "count": 0,
+                "non_contra": 0,
+                "traps": 0,
+                "same_initial": 0,
+                "dist_slots": 0,
+                "corr_global_hw": 0,
+                "corr_same_hw": 0,
+                "dist_global_hw": 0,
+                "dist_same_hw": 0,
+                "dist_freq": Counter(),
+                "correct_idx": Counter(),
+                "set_correct_idx": defaultdict(Counter),
+            },
+        }
 
         if len(entries) != expected_count:
             collector.error(
@@ -1560,6 +1717,9 @@ def validate_all(report_dir: Path) -> int:
                             collector.error(source_id, eid, "multi_synonyms", f"{mf}.meaningBn", "meaningBn missing or empty", word)
                         else:
                             check_common_text(collector, source_id, eid, word, f"{mf}.meaningBn", omb, is_bengali=True, is_prose=False, min_len=2, max_len=160)
+                            omb_s = omb.strip()
+                            if (omb_s.startswith("(") and omb_s.endswith(")")) or (omb_s.startswith("\uFF08") and omb_s.endswith("\uFF09")):
+                                collector.error(source_id, eid, "f4_meaning_outer_parens", f"{mf}.meaningBn", "multiSynonyms option meaningBn has outer wrapping parentheses", word)
 
                         owl = ow.strip().lower()
                         if owl in seen_m:
@@ -1571,6 +1731,13 @@ def validate_all(report_dir: Path) -> int:
                         if is_syn:
                             true_count += 1
                             multi_true_total += 1
+                            f4_true_slots += 1
+                            if word and ow.strip()[:1].upper() == word[:1].upper():
+                                f4_true_same_init += 1
+                            if owl in f1_source_hw[source_id]:
+                                f4_true_same_lib += 1
+                            if owl in f1_global_hw:
+                                f4_true_all_corp += 1
                             if owl in ant_lowers:
                                 collector.error(source_id, eid, "multi_syn_true_in_antonyms", mf, f"Option {ow!r} marked isSynonym=true but is in entry.antonyms", word)
                             elif owl in corp_direct_ants.get(wl, set()) and not w.get("isContronym"):
@@ -1578,6 +1745,20 @@ def validate_all(report_dir: Path) -> int:
                             if owl not in syn_lowers:
                                 multi_true_not_in_syns += 1
                         else:
+                            f4_dist_slots += 1
+                            if word and ow.strip()[:1].upper() == word[:1].upper():
+                                f4_dist_same_init += 1
+                            if owl in f1_source_hw[source_id]:
+                                f4_dist_same_lib += 1
+                            if owl in f1_global_hw:
+                                f4_dist_all_corp += 1
+                            f4_dist_freq[owl] += 1
+                            f4_dist_entries[owl].append(eid)
+                            if w.get("isContronym") and owl in ant_lowers:
+                                collector.error(source_id, eid, "f4_contronym_antonym_distractor", mf, f"Contronym {word!r} has antonym {ow!r} as multiSynonyms distractor", word)
+                            pos_l_ms = str(pos or "").lower().strip()
+                            if pos_l_ms and owl in f1_headword_pos and pos_l_ms not in f1_headword_pos[owl] and owl not in DUAL_POS_ALLOWLIST:
+                                collector.warn(source_id, eid, "f4_pos_mismatch", mf, f"Distractor {ow!r} ({word}, {pos_l_ms}) is single/other-POS headword {sorted(f1_headword_pos[owl])}", word)
                             if owl in syn_lowers:
                                 collector.error(source_id, eid, "multi_syn_false_in_synonyms", mf, f"Option {ow!r} marked isSynonym=false but is in entry.synonyms", word)
                             elif owl in corp_direct_syns.get(wl, set()):
@@ -1590,6 +1771,125 @@ def validate_all(report_dir: Path) -> int:
                         collector.error(source_id, eid, "multi_syn_true_count", "multiSynonyms.options", f"Degenerate true synonym count: {true_count}/{len(mopts)}", word)
                     elif true_count != 3:
                         collector.warn(source_id, eid, "multi_syn_true_count", "multiSynonyms.options", f"True synonym count is {true_count} (expected 3)", word)
+
+            # 7b. Optional curated F1 singleSynonymQuestion / singleAntonymQuestion
+            pos_l = str(pos or "").lower().strip()
+            is_contra_entry = bool(w.get("isContronym"))
+            f1_corp_syns = f1_same_pos_syns(wl, pos_l) if pos_l else set()
+            f1_corp_ants = f1_same_pos_ants(wl, pos_l) if pos_l else set()
+            for short_m, field_name, allowed_correct, same_pool, opp_pool, same_label in (
+                ("syn", "singleSynonymQuestion", set(syn_lowers), f1_corp_syns, f1_corp_ants, "synonym"),
+                ("ant", "singleAntonymQuestion", set(ant_lowers), f1_corp_ants, f1_corp_syns, "antonym"),
+            ):
+                if field_name not in w:
+                    continue
+                fq = w[field_name]
+                fs = f1_stats[short_m]
+                if not isinstance(fq, dict):
+                    collector.error(source_id, eid, "f1_schema", field_name, f"{field_name} must be an object", word)
+                    continue
+                fq_keys = set(fq.keys())
+                fq_miss = {"options", "correctIndex"} - fq_keys
+                fq_extra = fq_keys - ALLOWED_SINGLE_CHOICE_KEYS
+                if fq_miss:
+                    collector.error(source_id, eid, "f1_schema", field_name, f"Missing keys: {sorted(fq_miss)}", word)
+                if fq_extra:
+                    collector.error(source_id, eid, "f1_schema", field_name, f"Unexpected extra keys: {sorted(fq_extra)}", word)
+
+                fopts = fq.get("options")
+                fcidx = fq.get("correctIndex")
+                if "optionMeaningsBn" in fq:
+                    fmbn = fq["optionMeaningsBn"]
+                    if not isinstance(fmbn, list) or len(fmbn) != 4:
+                        collector.error(source_id, eid, "f1_schema", f"{field_name}.optionMeaningsBn", "optionMeaningsBn must be a list of 4 strings", word)
+                    else:
+                        for oi, m in enumerate(fmbn):
+                            if not isinstance(m, str) or not m.strip():
+                                collector.error(source_id, eid, "f1_schema", f"{field_name}.optionMeaningsBn[{oi}]", "optionMeaningsBn item must be non-empty string", word)
+                            else:
+                                check_common_text(collector, source_id, eid, word, f"{field_name}.optionMeaningsBn[{oi}]", m, is_bengali=True, is_prose=False, min_len=2, max_len=160)
+
+                if not isinstance(fopts, list) or len(fopts) != 4:
+                    collector.error(source_id, eid, "f1_options", f"{field_name}.options", "Expected exactly 4 options", word)
+                    continue
+                if type(fcidx) is not int or not (0 <= fcidx <= 3):
+                    collector.error(source_id, eid, "f1_correct_index", f"{field_name}.correctIndex", f"correctIndex must be int in 0..3, got {fcidx!r}", word)
+                    continue
+
+                seen_fopts: set[str] = set()
+                opp_hits: list[str] = []
+                valid_fopts = True
+                for oi, opt in enumerate(fopts):
+                    of = f"{field_name}.options[{oi}]"
+                    if not isinstance(opt, str) or not opt:
+                        collector.error(source_id, eid, "f1_options", of, "Option must be non-empty string", word)
+                        valid_fopts = False
+                        continue
+                    if opt != opt.strip():
+                        collector.error(source_id, eid, "f1_option_hygiene", of, f"Leading/trailing whitespace: {opt!r}", word)
+                    if "  " in opt:
+                        collector.error(source_id, eid, "f1_option_hygiene", of, f"Consecutive double spaces: {opt!r}", word)
+                    if "\u2014" in opt:
+                        collector.error(source_id, eid, "f1_option_hygiene", of, f"Em dash (U+2014) found: {opt!r}", word)
+                    if not opt.isascii():
+                        collector.error(source_id, eid, "f1_option_hygiene", of, f"Non-ASCII character in option: {opt!r}", word)
+                    os_ = opt.strip()
+                    if os_ and not os_[0].isupper():
+                        collector.error(source_id, eid, "f1_option_case", of, f"Option must start with uppercase: {opt!r}", word)
+                    if os_ and len(os_) >= 2 and os_.isupper():
+                        collector.error(source_id, eid, "f1_option_case", of, f"Option must not be ALL-CAPS: {opt!r}", word)
+                    if os_ and not re.fullmatch(r"[A-Za-z][A-Za-z'\-]*(?: [A-Za-z][A-Za-z'\-]*)*", os_):
+                        collector.error(source_id, eid, "f1_option_hygiene", of, f"Disallowed characters in option: {opt!r}", word)
+                    ol = os_.lower()
+                    if ol in seen_fopts:
+                        collector.error(source_id, eid, "f1_duplicate_option", f"{field_name}.options", f"Duplicate option {opt!r}", word)
+                    seen_fopts.add(ol)
+                    if ol == wl:
+                        collector.error(source_id, eid, "f1_self_option", of, f"Option equals headword {word!r}", word)
+
+                    if oi == fcidx:
+                        if ol not in allowed_correct:
+                            collector.error(source_id, eid, "f1_answer_mismatch", of, f"Correct option {opt!r} not in entry.{same_label}s", word)
+                    else:
+                        if ol in same_pool:
+                            collector.error(source_id, eid, "f1_distractor_collision", of, f"Distractor {opt!r} collides with same-POS {same_label} in corpus", word)
+                        elif ol in opp_pool:
+                            opp_hits.append(opt)
+
+                if not valid_fopts:
+                    continue
+
+                if is_contra_entry:
+                    if opp_hits:
+                        collector.error(source_id, eid, "f1_contronym_trap", field_name, f"Opposite-sense trap forbidden on contronym: {opp_hits}", word)
+                else:
+                    if len(opp_hits) > 1:
+                        collector.error(source_id, eid, "f1_multiple_traps", field_name, f"Found {len(opp_hits)} opposite-sense traps (max 1): {opp_hits}", word)
+
+                fs["count"] += 1
+                fs["correct_idx"][fcidx] += 1
+                if type(set_num) is int:
+                    fs["set_correct_idx"][set_num][fcidx] += 1
+                if not is_contra_entry:
+                    fs["non_contra"] += 1
+                    if len(opp_hits) == 1:
+                        fs["traps"] += 1
+                for oi, opt in enumerate(fopts):
+                    ol = opt.strip().lower()
+                    if oi == fcidx:
+                        if ol in f1_global_hw:
+                            fs["corr_global_hw"] += 1
+                        if ol in f1_source_hw[source_id]:
+                            fs["corr_same_hw"] += 1
+                    else:
+                        fs["dist_slots"] += 1
+                        if word and opt.strip()[:1].upper() == word[:1].upper():
+                            fs["same_initial"] += 1
+                        if ol in f1_global_hw:
+                            fs["dist_global_hw"] += 1
+                        if ol in f1_source_hw[source_id]:
+                            fs["dist_same_hw"] += 1
+                        fs["dist_freq"][ol] += 1
 
         # Duplicate headwords within source -> ERROR
         for wl, items in sorted(headwords_by_source[source_id].items()):
@@ -1605,6 +1905,120 @@ def validate_all(report_dir: Path) -> int:
             if spread > 10.0:
                 collector.warn(source_id, source_id, "sc_index_imbalance", "sentenceCompletion.correctIndex", f"correctIndex spread {spread:.1f}pp: {pcts}")
 
+        # F1 curated balance checks & summary payload
+        f1_summary: dict[str, Any] = {}
+        for short_m, field_name in (("syn", "singleSynonymQuestion"), ("ant", "singleAntonymQuestion")):
+            fs = f1_stats[short_m]
+            cnt = fs["count"]
+            if cnt == 0:
+                continue
+            c_counts = {i: fs["correct_idx"][i] for i in range(4)}
+            c_pcts = {i: round(c_counts[i] * 100.0 / cnt, 2) for i in range(4)}
+            spread = max(c_pcts.values()) - min(c_pcts.values())
+            if spread > 4.0:
+                collector.warn(
+                    source_id, source_id, "f1_index_imbalance", f"{field_name}.correctIndex",
+                    f"{field_name} library correctIndex spread {spread:.2f}pp > 4pp: {c_counts} ({c_pcts}%)"
+                )
+            for snum, scnt in sorted(fs["set_correct_idx"].items()):
+                vals = [scnt[i] for i in range(4)]
+                if max(vals) - min(vals) > 2:
+                    collector.warn(
+                        source_id, f"{source_id}-set{snum}", "f1_set_index_imbalance", f"{field_name}.correctIndex",
+                        f"Set {snum} correctIndex max-min={max(vals)-min(vals)} > 2: {vals}"
+                    )
+            non_c = fs["non_contra"]
+            dslots = fs["dist_slots"]
+            f1_summary[short_m] = {
+                "coverage": f"{cnt}/{n}",
+                "count": cnt,
+                "correctIndex": {str(i): c_counts[i] for i in range(4)},
+                "correctIndexPct": {str(i): c_pcts[i] for i in range(4)},
+                "correctIndexSpreadPp": round(spread, 2),
+                "trapRatePct": round(fs["traps"] * 100.0 / non_c, 2) if non_c else 0.0,
+                "traps": f"{fs['traps']}/{non_c}",
+                "sameInitialPct": round(fs["same_initial"] * 100.0 / dslots, 2) if dslots else 0.0,
+                "sameInitial": f"{fs['same_initial']}/{dslots}",
+                "correctIn3CorpusPct": round(fs["corr_global_hw"] * 100.0 / cnt, 2),
+                "correctInSameLibPct": round(fs["corr_same_hw"] * 100.0 / cnt, 2),
+                "distractorsIn3CorpusPct": round(fs["dist_global_hw"] * 100.0 / dslots, 2) if dslots else 0.0,
+                "distractorsInSameLibPct": round(fs["dist_same_hw"] * 100.0 / dslots, 2) if dslots else 0.0,
+                "topRepeatedDistractors": fs["dist_freq"].most_common(12),
+            }
+
+        # F4 multiSynonyms library-wide checks & metrics
+        f4_reused_over_3 = [(dw, c) for dw, c in f4_dist_freq.most_common() if c > 3]
+        f4_max_reuse = max(f4_dist_freq.values()) if f4_dist_freq else 0
+        f4_si_true_pct = round(f4_true_same_init * 100.0 / f4_true_slots, 2) if f4_true_slots else 0.0
+        f4_si_dist_pct = round(f4_dist_same_init * 100.0 / f4_dist_slots, 2) if f4_dist_slots else 0.0
+        f4_sl_true_pct = round(f4_true_same_lib * 100.0 / f4_true_slots, 2) if f4_true_slots else 0.0
+        f4_sl_dist_pct = round(f4_dist_same_lib * 100.0 / f4_dist_slots, 2) if f4_dist_slots else 0.0
+        f4_ac_true_pct = round(f4_true_all_corp * 100.0 / f4_true_slots, 2) if f4_true_slots else 0.0
+        f4_ac_dist_pct = round(f4_dist_all_corp * 100.0 / f4_dist_slots, 2) if f4_dist_slots else 0.0
+
+        f4_is_strict = source_id in strict_f4
+        for dw, c in f4_reused_over_3:
+            sample_ids = ", ".join(f4_dist_entries[dw][:6])
+            if len(f4_dist_entries[dw]) > 6:
+                sample_ids += f" (+{len(f4_dist_entries[dw]) - 6} more)"
+            collector.add(
+                "error" if f4_is_strict else "warning",
+                source_id,
+                source_id,
+                "f4_distractor_reuse_cap",
+                "multiSynonyms.options",
+                f"Distractor {dw!r} reused {c} times (> 3 cap): {sample_ids}",
+            )
+        if f4_dist_slots > 0:
+            if f4_si_dist_pct < 8.0:
+                collector.warn(
+                    source_id,
+                    source_id,
+                    "f4_same_initial_skew",
+                    "multiSynonyms.options",
+                    f"Same-initial distractor rate {f4_si_dist_pct:.2f}% < 8% (true={f4_si_true_pct:.2f}%)",
+                )
+            elif f4_si_true_pct > 0 and (
+                f4_si_dist_pct > 2.0 * f4_si_true_pct or f4_si_true_pct > 2.0 * f4_si_dist_pct
+            ):
+                collector.warn(
+                    source_id,
+                    source_id,
+                    "f4_same_initial_skew",
+                    "multiSynonyms.options",
+                    f"Same-initial rate diverges >2x (true={f4_si_true_pct:.2f}% vs dist={f4_si_dist_pct:.2f}%)",
+                )
+        if f4_dist_slots > 0 and f4_true_slots > 0:
+            if abs(f4_sl_true_pct - f4_sl_dist_pct) > 25.0:
+                collector.warn(
+                    source_id,
+                    source_id,
+                    "f4_corpus_membership_skew",
+                    "multiSynonyms.options",
+                    f"Same-lib membership skew > 25pp (true={f4_sl_true_pct:.2f}% vs dist={f4_sl_dist_pct:.2f}%)",
+                )
+            if abs(f4_ac_true_pct - f4_ac_dist_pct) > 25.0:
+                collector.warn(
+                    source_id,
+                    source_id,
+                    "f4_corpus_membership_skew",
+                    "multiSynonyms.options",
+                    f"3-corpus membership skew > 25pp (true={f4_ac_true_pct:.2f}% vs dist={f4_ac_dist_pct:.2f}%)",
+                )
+
+        f4_summary: dict[str, Any] = {
+            "uniqueDistractors": len(f4_dist_freq),
+            "reusedOver3": len(f4_reused_over_3),
+            "maxDistractorReuse": f4_max_reuse,
+            "topDistractors": f4_dist_freq.most_common(12),
+            "sameInitialTruePct": f4_si_true_pct,
+            "sameInitialDistPct": f4_si_dist_pct,
+            "sameLibTruePct": f4_sl_true_pct,
+            "sameLibDistPct": f4_sl_dist_pct,
+            "allCorpTruePct": f4_ac_true_pct,
+            "allCorpDistPct": f4_ac_dist_pct,
+        }
+
         source_summaries[source_id] = {
             "totalEntries": len(entries),
             "posCounts": dict(sorted(pos_counter.items())),
@@ -1619,6 +2033,8 @@ def validate_all(report_dir: Path) -> int:
             "multiSynTrueCountDist": dict(sorted(multi_true_counts.items())),
             "multiSynTrueNotInSynonymsField": multi_true_not_in_syns,
             "multiSynTrueTotal": multi_true_total,
+            "f1Curated": f1_summary,
+            "f4MultiSynonyms": f4_summary,
         }
 
     # Duplicate headwords ACROSS sources -> WARNING (with POS/syn/ant conflict check)
@@ -1683,6 +2099,10 @@ def validate_all(report_dir: Path) -> int:
             # (9b) getSingleSynonymQuestion
             ss_q = get_single_synonym_question(w, sources_by_id)
             ss_opts = ss_q["options"]
+            if ss_q.get("isCurated"):
+                sim_stats[source_id]["single_syn_curated"] += 1
+            else:
+                sim_stats[source_id]["single_syn_fallback"] += 1
             if ss_q["usedAdverbPool"]:
                 sim_stats[source_id]["single_syn_adverb_pool"] += 1
             if ss_q["trapWord"] and not ss_q["trapFoundInCorpus"]:
@@ -1690,34 +2110,39 @@ def validate_all(report_dir: Path) -> int:
             if len(ss_opts) < 4:
                 sim_stats[source_id]["single_syn_too_few"] += 1
                 collector.error(source_id, eid, "sim_single_syn_count", "single_synonym", f"Only {len(ss_opts)}/4 options generated (POS={w.get('partOfSpeech')})", word)
-            seen_ss: set[str] = set()
-            corr_ss = ss_q["correctSynonym"].lower().strip()
-            for o in ss_opts:
-                ol = o["word"].lower().strip()
-                if ol in seen_ss:
-                    collector.error(source_id, eid, "sim_single_syn_dup", "single_synonym", f"Duplicate option {o['word']!r}", word)
-                seen_ss.add(ol)
-                if not o["isCorrect"]:
-                    if ol == corr_ss:
-                        collector.error(source_id, eid, "sim_single_syn_eq_correct", "single_synonym", f"Distractor equals correct option {o['word']!r}", word)
-                    if ol == wl:
-                        collector.error(source_id, eid, "sim_single_syn_self", "single_synonym", f"Distractor equals target headword {word!r}", word)
-                    if ol in direct_syns:
-                        sim_stats[source_id]["single_syn_distractor_is_syn"] += 1
-                        collector.error(source_id, eid, "sim_single_syn_conflict", "single_synonym", f"Distractor {o['word']!r} is listed as SYNONYM of {word!r} in corpus (isTrap={o['isTrap']})", word)
-                    elif ol in multi_syns_g:
-                        sim_stats[source_id]["single_syn_distractor_is_multisyn"] += 1
-                        collector.warn(source_id, eid, "sim_single_syn_multisyn_conflict", "single_synonym", f"Distractor {o['word']!r} is marked true multiSynonym of {word!r} in corpus", word)
-                    elif ol in direct_ants and not o["isTrap"]:
-                        if is_contronym:
-                            collector.warn(source_id, eid, "sim_single_syn_contronym_ant", "single_synonym", f"Distractor {o['word']!r} is corpus antonym of contronym {word!r}", word)
-                        else:
-                            sim_stats[source_id]["single_syn_extra_ant_distractor"] += 1
-                            collector.warn(source_id, eid, "sim_single_syn_extra_ant", "single_synonym", f"Non-trap distractor {o['word']!r} is listed as antonym of {word!r} in corpus", word)
+            if not ss_q.get("isCurated"):
+                seen_ss: set[str] = set()
+                corr_ss = ss_q["correctSynonym"].lower().strip()
+                for o in ss_opts:
+                    ol = o["word"].lower().strip()
+                    if ol in seen_ss:
+                        collector.error(source_id, eid, "sim_single_syn_dup", "single_synonym", f"Duplicate option {o['word']!r}", word)
+                    seen_ss.add(ol)
+                    if not o["isCorrect"]:
+                        if ol == corr_ss:
+                            collector.error(source_id, eid, "sim_single_syn_eq_correct", "single_synonym", f"Distractor equals correct option {o['word']!r}", word)
+                        if ol == wl:
+                            collector.error(source_id, eid, "sim_single_syn_self", "single_synonym", f"Distractor equals target headword {word!r}", word)
+                        if ol in direct_syns:
+                            sim_stats[source_id]["single_syn_distractor_is_syn"] += 1
+                            collector.error(source_id, eid, "sim_single_syn_conflict", "single_synonym", f"Distractor {o['word']!r} is listed as SYNONYM of {word!r} in corpus (isTrap={o['isTrap']})", word)
+                        elif ol in multi_syns_g:
+                            sim_stats[source_id]["single_syn_distractor_is_multisyn"] += 1
+                            collector.warn(source_id, eid, "sim_single_syn_multisyn_conflict", "single_synonym", f"Distractor {o['word']!r} is marked true multiSynonym of {word!r} in corpus", word)
+                        elif ol in direct_ants and not o["isTrap"]:
+                            if is_contronym:
+                                collector.warn(source_id, eid, "sim_single_syn_contronym_ant", "single_synonym", f"Distractor {o['word']!r} is corpus antonym of contronym {word!r}", word)
+                            else:
+                                sim_stats[source_id]["single_syn_extra_ant_distractor"] += 1
+                                collector.warn(source_id, eid, "sim_single_syn_extra_ant", "single_synonym", f"Non-trap distractor {o['word']!r} is listed as antonym of {word!r} in corpus", word)
 
             # (9c) getSingleAntonymQuestion
             sa_q = get_single_antonym_question(w, sources_by_id)
             sa_opts = sa_q["options"]
+            if sa_q.get("isCurated"):
+                sim_stats[source_id]["single_ant_curated"] += 1
+            else:
+                sim_stats[source_id]["single_ant_fallback"] += 1
             if sa_q["usedAdverbPool"]:
                 sim_stats[source_id]["single_ant_adverb_pool"] += 1
             if sa_q["trapWord"] and not sa_q["trapFoundInCorpus"]:
@@ -1727,29 +2152,30 @@ def validate_all(report_dir: Path) -> int:
             if len(sa_opts) < 4:
                 sim_stats[source_id]["single_ant_too_few"] += 1
                 collector.error(source_id, eid, "sim_single_ant_count", "single_antonym", f"Only {len(sa_opts)}/4 options generated (POS={w.get('partOfSpeech')})", word)
-            seen_sa: set[str] = set()
-            corr_sa = sa_q["correctAntonym"].lower().strip()
-            for o in sa_opts:
-                ol = o["word"].lower().strip()
-                if ol in seen_sa:
-                    collector.error(source_id, eid, "sim_single_ant_dup", "single_antonym", f"Duplicate option {o['word']!r}", word)
-                seen_sa.add(ol)
-                if not o["isCorrect"]:
-                    if ol == corr_sa:
-                        collector.error(source_id, eid, "sim_single_ant_eq_correct", "single_antonym", f"Distractor equals correct option {o['word']!r}", word)
-                    if ol == wl:
-                        collector.error(source_id, eid, "sim_single_ant_self", "single_antonym", f"Distractor equals target headword {word!r}", word)
-                    if ol in direct_ants:
-                        sim_stats[source_id]["single_ant_distractor_is_ant"] += 1
-                        collector.error(source_id, eid, "sim_single_ant_conflict", "single_antonym", f"Distractor {o['word']!r} is listed as ANTONYM of {word!r} in corpus (isTrap={o['isTrap']})", word)
-                    elif ol in direct_syns and not o["isTrap"]:
-                        if is_contronym:
-                            collector.warn(source_id, eid, "sim_single_ant_contronym_syn", "single_antonym", f"Distractor {o['word']!r} is corpus synonym of contronym {word!r}", word)
-                        else:
-                            sim_stats[source_id]["single_ant_extra_syn_distractor"] += 1
-                            collector.warn(source_id, eid, "sim_single_ant_extra_syn", "single_antonym", f"Non-trap distractor {o['word']!r} is listed as synonym of {word!r} in corpus", word)
-                    elif ol in multi_syns_g and not o["isTrap"]:
-                        collector.warn(source_id, eid, "sim_single_ant_multisyn_conflict", "single_antonym", f"Non-trap distractor {o['word']!r} is marked true multiSynonym of {word!r} in corpus", word)
+            if not sa_q.get("isCurated"):
+                seen_sa: set[str] = set()
+                corr_sa = sa_q["correctAntonym"].lower().strip()
+                for o in sa_opts:
+                    ol = o["word"].lower().strip()
+                    if ol in seen_sa:
+                        collector.error(source_id, eid, "sim_single_ant_dup", "single_antonym", f"Duplicate option {o['word']!r}", word)
+                    seen_sa.add(ol)
+                    if not o["isCorrect"]:
+                        if ol == corr_sa:
+                            collector.error(source_id, eid, "sim_single_ant_eq_correct", "single_antonym", f"Distractor equals correct option {o['word']!r}", word)
+                        if ol == wl:
+                            collector.error(source_id, eid, "sim_single_ant_self", "single_antonym", f"Distractor equals target headword {word!r}", word)
+                        if ol in direct_ants:
+                            sim_stats[source_id]["single_ant_distractor_is_ant"] += 1
+                            collector.error(source_id, eid, "sim_single_ant_conflict", "single_antonym", f"Distractor {o['word']!r} is listed as ANTONYM of {word!r} in corpus (isTrap={o['isTrap']})", word)
+                        elif ol in direct_syns and not o["isTrap"]:
+                            if is_contronym:
+                                collector.warn(source_id, eid, "sim_single_ant_contronym_syn", "single_antonym", f"Distractor {o['word']!r} is corpus synonym of contronym {word!r}", word)
+                            else:
+                                sim_stats[source_id]["single_ant_extra_syn_distractor"] += 1
+                                collector.warn(source_id, eid, "sim_single_ant_extra_syn", "single_antonym", f"Non-trap distractor {o['word']!r} is listed as synonym of {word!r} in corpus", word)
+                        elif ol in multi_syns_g and not o["isTrap"]:
+                            collector.warn(source_id, eid, "sim_single_ant_multisyn_conflict", "single_antonym", f"Non-trap distractor {o['word']!r} is marked true multiSynonym of {word!r} in corpus", word)
 
             # (9d) getMultiSynonymOptions
             ms_opts, used_fallback = get_multi_synonym_options(w, sources_by_id)
@@ -1839,6 +2265,38 @@ def validate_all(report_dir: Path) -> int:
             lines.append(f"  Synonyms len dist: {ss['synonymsLengthDist']} | Antonyms len dist: {ss['antonymsLengthDist']}")
             lines.append(f"  multiSynonyms opt len: {ss['multiSynOptionCountDist']} | true count: {ss['multiSynTrueCountDist']}")
             lines.append(f"  multiSynonyms true not in synonyms[]: {ss['multiSynTrueNotInSynonymsField']}/{ss['multiSynTrueTotal']}")
+            f1c = ss.get("f1Curated", {})
+            if f1c:
+                for sm, label in (("syn", "F1 Single Syn"), ("ant", "F1 Single Ant")):
+                    if sm not in f1c:
+                        continue
+                    fm = f1c[sm]
+                    lines.append(
+                        f"  {label}: coverage={fm['coverage']} | idx={fm['correctIndex']} (spread={fm['correctIndexSpreadPp']}pp)"
+                    )
+                    lines.append(
+                        f"    trap={fm['traps']} ({fm['trapRatePct']}%) | sameInit={fm['sameInitial']} ({fm['sameInitialPct']}%)"
+                    )
+                    lines.append(
+                        f"    register 3-corpus: corr={fm['correctIn3CorpusPct']}% dist={fm['distractorsIn3CorpusPct']}% | "
+                        f"same-lib: corr={fm['correctInSameLibPct']}% dist={fm['distractorsInSameLibPct']}%"
+                    )
+                    lines.append(
+                        f"    top dist: {', '.join(f'{w}({c})' for w, c in fm['topRepeatedDistractors'])}"
+                    )
+            f4m = ss.get("f4MultiSynonyms", {})
+            if f4m:
+                lines.append(
+                    f"  F4 multiSynonyms: uniqueDist={f4m['uniqueDistractors']} | reused>3={f4m['reusedOver3']} | maxReuse={f4m['maxDistractorReuse']}"
+                )
+                lines.append(
+                    f"    sameInit: true={f4m['sameInitialTruePct']}% dist={f4m['sameInitialDistPct']}% | "
+                    f"same-lib: true={f4m['sameLibTruePct']}% dist={f4m['sameLibDistPct']}% | "
+                    f"3-corpus: true={f4m['allCorpTruePct']}% dist={f4m['allCorpDistPct']}%"
+                )
+                lines.append(
+                    f"    top dist: {', '.join(f'{w}({c})' for w, c in f4m['topDistractors'])}"
+                )
         if src in sim_stats and sim_stats[src]:
             lines.append("  Generator simulation stats:")
             for k, v in sorted(sim_stats[src].items()):
@@ -1903,12 +2361,19 @@ def main() -> int:
         help="Directory to write validator_report.json and validator_report.txt",
     )
     parser.add_argument(
+        "--strict-f4-sources",
+        type=str,
+        default="gre333,wordsmart1,wordsmart2",
+        help="Comma-separated sources enforcing F4 distractor reuse <= 3 as error (e.g., gre333,wordsmart1,wordsmart2).",
+    )
+    parser.add_argument(
         "--no-fail",
         action="store_true",
         help="Exit 0 even when validation errors are found.",
     )
     args = parser.parse_args()
-    rc = validate_all(args.report_dir)
+    strict_f4 = {s.strip() for s in args.strict_f4_sources.split(",") if s.strip()}
+    rc = validate_all(args.report_dir, strict_f4_sources=strict_f4)
     return 0 if args.no_fail else rc
 
 
